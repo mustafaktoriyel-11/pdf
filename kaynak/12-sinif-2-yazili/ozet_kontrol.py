@@ -55,4 +55,28 @@ assert (-2 == -3 * 0 - 2) and (-5 == -3 * 1 - 2)
 assert 3 == 3 * 2 - 3 and 6 == 3 * 3 - 3
 # A(-1,6) -> (-4,2) -> (-4,-2)
 assert (-1 - 3, 6 - 4) == (-4, 2)
+# --- kapsam eklemeleri ---
+assert close(math.log(81, 3), 4)                                   # f(x)=3^x, f^-1(81)=4
+assert all((3 ** (x + 1) < 81) == (x < 3) for x in range(-5, 8))   # 3^(x+1) < 81
+assert all(((0.5) ** (x - 1) > 4) == (x < -1) for x in range(-8, 8))   # taban<1 yön değişir
+seq = [3]
+for _ in range(3): seq.append(2 * seq[-1] - 1)
+assert seq == [3, 5, 9, 17]                                        # a1=3, a(n+1)=2a(n)-1
+fib = [1, 1]
+for _ in range(6): fib.append(fib[-1] + fib[-2])
+assert fib == [1, 1, 2, 3, 5, 8, 13, 21] and fib[7] == 21 and fib[6] + fib[5] == 21
+w = [1, 2]
+for _ in range(3): w.append(w[-1] + w[-2])
+assert w == [1, 2, 3, 5, 8] and w[4] == 8                          # merdiven yolları
+# genel çözüm örnekleri
+P = math.pi
+k_sin = sorted(x for k in range(-5, 6) for x in (P / 3 + 2 * k * P, 2 * P / 3 + 2 * k * P) if 0 <= x < 4 * P)
+assert len(k_sin) == 4 and all(close(math.sin(x), math.sqrt(3) / 2) for x in k_sin)
+assert close(k_sin[2], 7 * P / 3) and close(k_sin[3], 8 * P / 3)
+assert all(close(math.tan(x), math.sqrt(3)) for x in (P / 3, 4 * P / 3))
+assert all(close(math.cos(x), .5) for x in (P / 3, 5 * P / 3))
+# bileşke: T1 y eksenine simetri, T2 (4,0) öteleme, A(2,1)
+T1 = lambda p: (-p[0], p[1]); T2 = lambda p: (p[0] + 4, p[1])
+assert T2(T1((2, 1))) == (2, 1) and T1(T2((2, 1))) == (-6, 1)
+assert (lambda p: (p[0], -p[1]))((lambda p: (-p[0], p[1]))((3, 7))) == (-3, -7)
 print('tamam')
