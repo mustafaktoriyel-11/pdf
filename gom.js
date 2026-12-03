@@ -13,6 +13,8 @@
   +'.mf-pdf-tur{align-self:flex-start;font-size:12px;font-weight:700;color:#C45E07;background:rgba(255,138,31,.14);padding:2px 10px;border-radius:999px}'
   +'html.mf-gece .mf-pdf-tur{color:#FFA855}'
   +'.mf-pdf-baslik{margin:0;font-size:18px;font-weight:900;line-height:1.25;color:var(--y)}'
+  +'.mf-pdf-bl{color:inherit;text-decoration:none}.mf-pdf-bl:hover{color:#1E3BD6;text-decoration:underline}html.mf-gece .mf-pdf-bl:hover{color:#AFC0FF}'
+  +'.mf-pdf-tum{margin:-6px 0 18px;font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:700}.mf-pdf-tum a{color:#1E3BD6;text-decoration:none}.mf-pdf-tum a:hover{text-decoration:underline}html.mf-gece .mf-pdf-tum a{color:#AFC0FF}'
   +'.mf-pdf-alt{font-size:13px;color:var(--y2)}'
   +'.mf-pdf-dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}'
   +'.mf-pdf-d{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #1E3BD6;font:700 14px Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#1E3BD6;color:#fff;box-sizing:border-box}'
@@ -45,7 +47,7 @@
   +'@media(max-width:420px){.mf-pdf-kapak{width:78px}.mf-pdf-baslik{font-size:16px}}';
   var IK_GOZ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
   var IK_IND='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>';
-  var cerceveler=[];
+  var cerceveler=[],kurulan=[];
   function gece(){return document.documentElement.classList.contains('mf-gece');}
   try{new MutationObserver(function(){cerceveler.forEach(function(f){try{f.contentWindow.postMessage({mfPdf:'tema',gece:gece()},'*');}catch(e){}});}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
@@ -71,7 +73,7 @@
     var im=new Image();im.className='mf-pdf-kapak';im.src=TABAN+m.kapak;im.alt=m.baslik+' kapak sayfası';im.loading='lazy';
     var b=el('div','mf-pdf-bilgi');
     b.appendChild(el('span','mf-pdf-tur',m.tur));
-    b.appendChild(el('p','mf-pdf-baslik',m.baslik));
+    var bp=el('p','mf-pdf-baslik'),bl=el('a','mf-pdf-bl',m.baslik);bl.href=TABAN+'k/'+m.id+'/';bp.appendChild(bl);b.appendChild(bp);
     b.appendChild(el('div','mf-pdf-alt',(m.sinif?[m.sinif+'. Sınıf',m.ders]:[m.sinav,m.ders]).concat(m.soru?[m.soru+' soru']:[],[m.sayfa+' sayfa']).join(' · ')));
     var d=el('div','mf-pdf-dugmeler');
     var g=el('button','mf-pdf-d');g.type='button';g.setAttribute('aria-expanded','false');g.innerHTML=IK_GOZ;var gy=el('span','','Göz at');g.appendChild(gy);
@@ -86,7 +88,7 @@
       fr.setAttribute('allowfullscreen','');fr.src=TABAN+'g/?d='+encodeURIComponent(m.id)+'&gom=1'+(gece()?'&gece=1':'');cerceveler.push(fr);
       k.appendChild(fr);g.setAttribute('aria-expanded','true');gy.textContent='Kapat';
     });
-    kap.textContent='';kap.appendChild(k);
+    kap.textContent='';kap.appendChild(k);kurulan.push({kap:kap,m:m});
   }
   /* Eski Drive bağlantıları: yazı gövdesinde liste.json'daki "drive" kimliğine giden
      bağlantı varsa yerine kart konur. Bağlantı satırında başka bir şey yoksa satırın tamamı kalkar. */
@@ -199,6 +201,24 @@
       else once.parentNode.insertBefore(kut,once);
     }).catch(function(){});
   }
+  /* Yazı içindeki kartların sonuna tek "Tüm ... PDF'leri" bağlantısı (iç bağlantı). */
+  function tumBaglantisi(){
+    var gor=[];
+    kurulan.forEach(function(x){
+      var kap=x.kap.closest('.post-body,.mf-yazi');if(!kap||!kap.contains(x.kap))return;
+      var g=null;for(var i=0;i<gor.length;i++)if(gor[i].kap===kap)g=gor[i];
+      if(!g){g={kap:kap,son:null,m:null};gor.push(g);}
+      if(!g.son||(g.son.compareDocumentPosition(x.kap)&Node.DOCUMENT_POSITION_FOLLOWING)){g.son=x.kap;g.m=x.m;}
+    });
+    gor.forEach(function(g){
+      if(g.kap.querySelector('.mf-pdf-tum'))return;
+      var s=g.m.sinif?'Yazılı':g.m.sinav,ad=g.m.sinif?'Tüm yazılıya hazırlık PDF\'leri':'Tüm '+g.m.sinav+' PDF\'leri';
+      if(!s)return;
+      var son=g.son;while(son.parentNode!==g.kap&&son.parentNode.closest('[data-pdf]'))son=son.parentNode.closest('[data-pdf]');
+      var d=el('p','mf-pdf-tum'),a=el('a','',ad+' →');a.href=TABAN+'?s='+encodeURIComponent(s);d.appendChild(a);
+      son.parentNode.insertBefore(d,son.nextSibling);
+    });
+  }
   function basla(){
     try{sinifSayfasi();}catch(e){}
     try{yeniPdfler();}catch(e){}
@@ -217,6 +237,7 @@
         else if(t.length){kap.textContent='';t.forEach(function(q){var c=el('div','mf-pdf');c.setAttribute('data-pdf',q.id);c.setAttribute('data-mf-hazir','1');kap.appendChild(c);kur(c,q);});}
         else{kap.textContent='';kap.appendChild(el('div','mf-pdf-hata','PDF bulunamadı: '+id));}
       });
+      try{tumBaglantisi();}catch(e){}
     }).catch(function(){
       [].forEach.call(l,function(kap){kap.textContent='';var a=el('a','mf-pdf-hata','PDF listesi yüklenemedi. PDF kataloğuna git.');a.href=TABAN;kap.appendChild(a);});
     });
