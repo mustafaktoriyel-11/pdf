@@ -1,6 +1,6 @@
 /* MustaFaktoriyel PDF gömme betiği. Kullanım: <div class="mf-pdf" data-pdf="pdf-id"></div>
    Bir yazılının konu özeti + testi birlikte: <div class="mf-pdf" data-pdf="9-sinif-matematik-1-donem-2-yazili"></div>
-   Ana sayfada (/) en yeni PDF'ler "Yeni PDF'ler" bölümünde kendiliğinden çıkar (temada #mf-yeni-pdf varsa oraya, yoksa #mf-siniflar altına). */
+   Ana sayfada (/) en yeni PDF'ler "Son eklenenler" bölümünde kendiliğinden çıkar (temada #mf-yeni-pdf varsa oraya, yoksa #mf-siniflar altına). */
 (function(){
   'use strict';
   var TABAN='https://pdf.mustafaktoriyel.com/';
@@ -186,7 +186,7 @@
     yukle().then(function(liste){
       var L=yeniKutular(liste);if(!L.length)return;
       var kut=el('section','mf-ypdf'+(sonra?'':' mf-ypdf-tek'));kut.id='mf-ypdf';kut.setAttribute('aria-labelledby','mf-ypdf-h');
-      var bas=el('div','mf-baslik-satir'),h=el('h2','','Yeni PDF\'ler');h.id='mf-ypdf-h';bas.appendChild(h);
+      var bas=el('div','mf-baslik-satir'),h=el('h2','','Son eklenenler');h.id='mf-ypdf-h';bas.appendChild(h);
       var tum=el('a','','Tümü');tum.href=TABAN;bas.appendChild(tum);kut.appendChild(bas);
       var ul=el('ul','mf-ypdf-l');
       L.forEach(function(x){
@@ -197,7 +197,9 @@
       });
       kut.appendChild(ul);
       if(yer){yer.textContent='';yer.appendChild(kut);}
-      else if(sonra)sonra.parentNode.insertBefore(kut,sonra.nextSibling);
+      else if(sonra){sonra.parentNode.insertBefore(kut,sonra.nextSibling);
+        /* MF teması: ana sayfadaki Blogger "Son eklenenler" listesi gizlenir (yalnız PDF listesi yüklenince). */
+        var bl=document.getElementById('icerik');if(bl)bl.style.display='none';}
       else once.parentNode.insertBefore(kut,once);
     }).catch(function(){});
   }
