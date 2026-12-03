@@ -117,7 +117,7 @@ Q = {
        ('(%s + %s)/4' % (sq(3), sq(2)), (math.sqrt(3) + math.sqrt(2)) / 4), (sq(3) + '/2', math.sqrt(3) / 2),
        ('(%s + %s)/4' % (sq(6), sq(2)), math.sqrt(6) / 4 + math.sqrt(2) / 4)], t20),
  21: ([('−' + fr(33, 65), -33 / 65), ('−' + fr(16, 65), -16 / 65), (fr(4, 13), 4 / 13), (fr(56, 65), 56 / 65), (fr(63, 65), 63 / 65)], t21),
- 22: ([('−' + fr(3, 5), -3 / 5), (fr(3, 5), 3 / 5), (fr(4, 5), 4 / 5), ('3', 3), ('4', 4)], t22),
+ 22: ([('−' + fr(3, 5), -3 / 5), (fr(3, 5), 3 / 5), (fr(4, 5), 4 / 5), ('−' + fr(4, 5), -4 / 5), (fr(1, 5), 1 / 5)], t22),
  23: ([(st(60, 300), (60, 300)), (st(120, 240), (120, 240)), (st(120, 300), (120, 300)), (st(150, 210), (150, 210)), (st(240, 300), (240, 300))], t23),
  24: ([('1', 1), ('2', 2), ('4', 4), ('6', 6), ('8', 8)], t24),
  25: ([('240°', 240), ('360°', 360), ('480°', 480), ('600°', 600), ('720°', 720)], t25),
@@ -155,7 +155,7 @@ if __name__ == '__main__':
         htmlkey = ''.join(''.join(re.findall(r'<td>([A-E])</td>', r)) for r in rows[1::2])
         # şık metinleri de aynı olmalı
         for n in range(1, 31):
-            blk = re.search(r'<span class="no">%d</span>.*?<div class="siklar">(.*?)</div></div>\n' % n, html, re.S).group(1)
+            blk = re.search(r'<span class="no">%d</span>.*?<div class="siklar[^"]*">(.*?)</div></div>\n' % n, html, re.S).group(1)
             got = re.findall(r'<div class="sik"><b>[A-E]\)</b> (.*?)</div>(?=<div class="sik">|$)', blk, re.S)
             assert got == [o[0] for o in Q[n][0]], ('şık metni uyuşmuyor', n)
     for n in range(1, 31):
