@@ -18,6 +18,9 @@
   +'.mf-pdf-yeni{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#FFF3E6;border-left:5px solid #FF8A1F;border-radius:12px;padding:12px 16px;margin:0 0 18px;font:500 15.5px/1.4 Roboto,system-ui,sans-serif;color:#1B2147}'
   +'.mf-pdf-yeni b{color:#A84F05}.mf-pdf-yeni a{color:#1E3BD6;font-weight:700;text-decoration:none}.mf-pdf-yeni a:hover{text-decoration:underline}'
   +'html.mf-gece .mf-pdf-yeni{background:#2A2232;color:#E6EAFB}html.mf-gece .mf-pdf-yeni b{color:#FFA855}html.mf-gece .mf-pdf-yeni a{color:#AFC0FF}'
+  +'.mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#E2E8FF,#EEF1FD);padding:14px 0 0;align-items:flex-start}html.mf-gece .mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#222B63,#1A2150)}'
+  +'.mf-kart-g img.mf-kart-kapak{width:62%;max-width:190px;height:auto;aspect-ratio:497/702;object-fit:cover;object-position:top;border-radius:8px 8px 0 0;box-shadow:0 4px 14px rgba(20,27,63,.22)}'
+  +'@media(max-width:720px){.mf-kart-g.mf-kart-pdf{padding:8px 0 0}.mf-kart-g img.mf-kart-kapak{width:70%}}'
   +'.mf-pdf-alt{font-size:13px;color:var(--y2)}'
   +'.mf-pdf-dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}'
   +'.mf-pdf-d{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #1E3BD6;font:700 14px Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#1E3BD6;color:#fff;box-sizing:border-box}'
@@ -239,8 +242,25 @@
       kap.insertBefore(d,kap.firstChild);
     });
   }
+  /* Yazı listelerindeki görselsiz kartlar (MF teması .mf-kart-g .mf-bos): yazıya bağlı PDF'in kapağı konur. */
+  function kartKapaklari(){
+    var g=document.querySelectorAll('a.mf-kart-g');if(!g.length)return;
+    var bos=[].filter.call(g,function(a){return a.querySelector('.mf-bos')&&!a.querySelector('img');});if(!bos.length)return;
+    stil();
+    yukle().then(function(liste){
+      var Y={};
+      liste.forEach(function(p){if(!p.yazi||!p.kapak)return;if(!Y[p.yazi]||(Y[p.yazi].tur!=='Konu özeti'&&p.tur==='Konu özeti'))Y[p.yazi]=p;});
+      bos.forEach(function(a){
+        var y;try{y=new URL(a.href,location.href).pathname;}catch(e){return;}
+        var p=Y[y];if(!p)return;
+        var im=new Image();im.src=TABAN+p.kapak;im.alt='';im.loading='lazy';im.className='mf-kart-kapak';
+        var b=a.querySelector('.mf-bos');b.parentNode.replaceChild(im,b);a.classList.add('mf-kart-pdf');
+      });
+    }).catch(function(){});
+  }
   function basla(){
     try{sinifSayfasi();}catch(e){}
+    try{kartKapaklari();}catch(e){}
     try{yeniPdfler();}catch(e){}
     var l=document.querySelectorAll('div.mf-pdf[data-pdf]'),bag=eskiBaglantilar();
     if(!l.length&&!bag.length)return;
