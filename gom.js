@@ -15,6 +15,9 @@
   +'.mf-pdf-baslik{margin:0;font-size:18px;font-weight:900;line-height:1.25;color:var(--y)}'
   +'.mf-pdf-bl{color:inherit;text-decoration:none}.mf-pdf-bl:hover{color:#1E3BD6;text-decoration:underline}html.mf-gece .mf-pdf-bl:hover{color:#AFC0FF}'
   +'.mf-pdf-tum{margin:-6px 0 18px;font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:700}.mf-pdf-tum a{color:#1E3BD6;text-decoration:none}.mf-pdf-tum a:hover{text-decoration:underline}html.mf-gece .mf-pdf-tum a{color:#AFC0FF}'
+  +'.mf-pdf-yeni{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#FFF3E6;border-left:5px solid #FF8A1F;border-radius:12px;padding:12px 16px;margin:0 0 18px;font:500 15.5px/1.4 Roboto,system-ui,sans-serif;color:#1B2147}'
+  +'.mf-pdf-yeni b{color:#A84F05}.mf-pdf-yeni a{color:#1E3BD6;font-weight:700;text-decoration:none}.mf-pdf-yeni a:hover{text-decoration:underline}'
+  +'html.mf-gece .mf-pdf-yeni{background:#2A2232;color:#E6EAFB}html.mf-gece .mf-pdf-yeni b{color:#FFA855}html.mf-gece .mf-pdf-yeni a{color:#AFC0FF}'
   +'.mf-pdf-alt{font-size:13px;color:var(--y2)}'
   +'.mf-pdf-dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}'
   +'.mf-pdf-d{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #1E3BD6;font:700 14px Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#1E3BD6;color:#fff;box-sizing:border-box}'
@@ -221,6 +224,24 @@
       son.parentNode.insertBefore(d,son.nextSibling);
     });
   }
+  /* Eski yazılı yazısı (ör. 1. yazılı) açıldığında, aynı sınıf ve dersin daha yeni sınavına
+     yazının en üstünde bağlantı. Yalnız tek yazı sayfasında. */
+  function sinavNo(k){var m=/(\d+)-donem-(\d+)-yazili$/.exec(k);return m?m[1]*10+ +m[2]:0;}
+  function yeniSinavBaglantisi(liste){
+    if(!/^\/\d{4}\/\d{2}\/[^\/]+\.html$/.test(location.pathname))return;
+    var gor=[];
+    kurulan.forEach(function(x){
+      var kap=x.kap.closest('.post-body,.mf-yazi'),k=sinavKim(x.m);if(!kap||!k||gor.indexOf(kap)>-1)return;gor.push(kap);
+      if(kap.querySelector('.mf-pdf-yeni'))return;
+      var on=k.replace(/-\d+-donem-\d+-yazili$/,''),en=null;
+      liste.forEach(function(p){var q=sinavKim(p);if(q&&q.indexOf(on+'-')===0&&/^\d+-donem-\d+-yazili$/.test(q.slice(on.length+1))&&sinavNo(q)>sinavNo(en||k))en=q;});
+      if(!en)return;
+      var P=sinav(liste,en),p=P[0];
+      var d=el('p','mf-pdf-yeni'),b=el('b','',p.unite.replace(/^\d+\. Dönem /,'')+'ya mı hazırlanıyorsun?'),a=el('a','',p.sinif+'. Sınıf '+p.ders+' '+p.unite+' Konu Özeti ve Test PDF →');
+      a.href=TABAN+'k/'+en+'/';d.appendChild(b);d.appendChild(a);
+      kap.insertBefore(d,kap.firstChild);
+    });
+  }
   function basla(){
     try{sinifSayfasi();}catch(e){}
     try{yeniPdfler();}catch(e){}
@@ -240,6 +261,7 @@
         else{kap.textContent='';kap.appendChild(el('div','mf-pdf-hata','PDF bulunamadı: '+id));}
       });
       try{tumBaglantisi();}catch(e){}
+      try{yeniSinavBaglantisi(liste);}catch(e){}
     }).catch(function(){
       [].forEach.call(l,function(kap){kap.textContent='';var a=el('a','mf-pdf-hata','PDF listesi yüklenemedi. PDF kataloğuna git.');a.href=TABAN;kap.appendChild(a);});
     });
