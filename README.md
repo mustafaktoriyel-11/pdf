@@ -43,3 +43,8 @@ Kart kapak, başlık ve "Göz at" / "İndir" düğmelerini gösterir; "Göz at" 
 3. Eski Google Drive bağlantılarının yazılarda otomatik karta dönmesi için kayda `"drive": ["<Drive dosya kimliği>"]` eklenir. Eski id'ler `"takma"` alanında tutulur.
 
 Katalog bağlantıları: `/?s=TYT`, `/?s=AYT`, `/?s=Yazılı`, arama için `/?q=integral`.
+
+## Arama motoru
+- `python3 araclar/sayfalar.py` her PDF için `k/<id>/` tanıtım sayfası (başlık, açıklama, schema.org LearningResource), `sitemap.xml` ve `robots.txt` üretir. `ekle.py` bunu sonunda kendiliğinden çalıştırır.
+- Görüntüleyici (`/g/`) robots.txt ile taranmaya kapalı; Google tanıtım sayfalarını ve PDF dosyalarını dizinler.
+- PDF'in yeni sürümü aynı konu adıyla yüklenirse adres değişmez, `guncelleme` tarihi yenilenir.

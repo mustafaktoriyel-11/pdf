@@ -93,6 +93,8 @@ def main():
         for k in ('drive','takma','ilgili'):
             if k in eski: d[k] = eski[k]
         d['eklenme'] = eski.get('eklenme', bugun)
+        d['guncelleme'] = bugun
+        if 'yazi' in eski: d['yazi'] = eski['yazi']
         var[d['id']] = d; print('+', d['id'], '<-', f)
     # konu özeti <-> test eşleşmesi
     for p in var.values():
@@ -103,5 +105,6 @@ def main():
     L['pdfler'] = sorted(var.values(), key=sirala)
     open(lj,'w',encoding='utf-8').write(json.dumps(L, ensure_ascii=False, indent=1)+'\n')
     print(len(gelen), 'PDF eklendi; katalogda', len(L['pdfler']), 'PDF')
+    import sayfalar; sayfalar.main()
 
 if __name__ == '__main__': main()

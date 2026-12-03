@@ -9,7 +9,7 @@ a{color:inherit}
 .ust{background:var(--lac);color:#fff;position:sticky;top:0;z-index:20}
 .ust-ic{max-width:1180px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px;min-height:56px}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:#fff;font-weight:900;font-size:18px;letter-spacing:-.2px;flex:1;min-width:0}
-.logo-k{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--mavi-a),var(--mavi-k));display:grid;place-items:center;flex:none;font-weight:900;font-size:18px;color:#fff}
+.logo-k{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--mavi-a),var(--mavi-k));display:flex;align-items:center;justify-content:center;flex:none;font-weight:900;font-size:18px;color:#fff}
 .logo-k b{color:var(--tur);font-weight:900}
 .logo-y{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ikon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -55,3 +55,21 @@ h1{font-weight:900;font-size:clamp(24px,5vw,34px);margin:6px 0 4px;letter-spacin
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .grup{grid-column:1/-1;margin:14px 0 0}.grup:first-child{margin-top:0}.grup h2{margin:0;font-size:20px;font-weight:900;color:var(--yazi)}
+/* Tanıtım sayfası (k/<id>/) */
+.dgm-t{background:var(--tur);color:#fff;border-color:var(--tur)}.dgm-t:hover{background:#FF9A3D;color:#fff}
+.tanit{max-width:980px}
+.yol{font-size:14px;color:var(--yazi2);margin:0 0 12px}.yol a{color:var(--mavi);font-weight:700;text-decoration:none}.yol a:hover{text-decoration:underline}
+html.mf-gece .yol a,html.mf-gece .tanit-il a,html.mf-gece .tanit-diger a{color:#AFC0FF}
+.tanit-ust{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:20px;align-items:start;background:var(--kart);border:1.5px solid var(--kenar);border-radius:20px;padding:18px;box-shadow:var(--golge)}
+.tanit-kapak img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 1px 8px rgba(20,27,63,.2)}
+.tanit-bilgi{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tanit-bilgi h1{margin:4px 0 0;line-height:1.15}.tanit-bilgi .alt{margin:0}
+.tanit-m{margin:0;color:var(--yazi2);font-size:14px}
+.tanit-dg{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+.tanit-il{margin:4px 0 0;font-size:15px}.tanit-il a{color:var(--mavi);font-weight:700;text-decoration:none}.tanit-il a:hover{text-decoration:underline}
+.tanit-bol,.tanit-diger{margin-top:22px}
+.tanit-bol h2,.tanit-diger h2{font-size:20px;font-weight:900;margin:0 0 10px}
+.tanit-bol ul{margin:0;padding-left:22px;line-height:1.7}
+.tanit-diger ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px;font-size:14px}
+.tanit-diger a{color:var(--mavi);text-decoration:none}.tanit-diger a:hover{text-decoration:underline}
+@media(max-width:560px){.tanit-ust{grid-template-columns:96px 1fr;gap:14px;padding:14px}.tanit-bilgi h1{font-size:21px}.tanit-dg .dgm{flex:1 1 auto;white-space:nowrap}}
