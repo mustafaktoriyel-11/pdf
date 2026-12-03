@@ -55,11 +55,39 @@
     });
     kap.textContent='';kap.appendChild(k);
   }
+  /* Eski Drive bağlantıları: yazı gövdesinde liste.json'daki "drive" kimliğine giden
+     bağlantı varsa yerine kart konur. Bağlantı satırında başka bir şey yoksa satırın tamamı kalkar. */
+  function driveId(h){var m=/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:[^#]*&)?id=)([\w-]{20,})|docs\.google\.com\/[^#]*?\/d\/([\w-]{20,})/.exec(h||'');return m?(m[1]||m[2]):null;}
+  function eskiBaglantilar(){
+    var g=document.querySelectorAll('.post-body a[href], .mf-yazi a[href]'),s=[];
+    [].forEach.call(g,function(a){var id=driveId(a.getAttribute('href'));if(id)s.push({a:a,id:id});});
+    return s;
+  }
+  function bosMu(n){if(!n)return false;if(n.nodeType===3)return !n.textContent.trim();return n.nodeType===1&&n.tagName==='BR';}
+  function donustur(liste,bag){
+    var bulunan={};
+    [].forEach.call(document.querySelectorAll('div.mf-pdf[data-pdf]'),function(d){bulunan[d.getAttribute('data-pdf')]=1;});
+    bag.forEach(function(x){
+      var m=liste.filter(function(p){return (p.drive||[]).indexOf(x.id)>-1;})[0];
+      if(!m||!x.a.parentNode)return;
+      if(bulunan[m.id]){var ust0=x.a.parentNode;kaldir(x.a);temizle(ust0);return;}
+      bulunan[m.id]=1;
+      var kap=el('div','mf-pdf');kap.setAttribute('data-pdf',m.id);kap.setAttribute('data-mf-hazir','1');
+      var ust=x.a.parentNode;
+      while(ust&&ust.tagName!=='DIV'&&ust.parentNode&&ust.textContent.trim()===x.a.textContent.trim()&&!ust.matches('.post-body,.mf-yazi')){x.a=ust;ust=ust.parentNode;}
+      while(bosMu(x.a.nextSibling))x.a.nextSibling.remove();
+      ust.replaceChild(kap,x.a);
+      kur(kap,m);
+    });
+  }
+  function kaldir(n){while(bosMu(n.nextSibling))n.nextSibling.remove();n.remove();}
+  function temizle(n){if(n&&n.nodeType===1&&n.parentNode&&!n.matches('.post-body,.mf-yazi')&&!n.textContent.trim()&&!n.querySelector('img,iframe,.mf-pdf'))kaldir(n);}
   function basla(){
-    var l=document.querySelectorAll('div.mf-pdf[data-pdf]');
-    if(!l.length)return;
+    var l=document.querySelectorAll('div.mf-pdf[data-pdf]'),bag=eskiBaglantilar();
+    if(!l.length&&!bag.length)return;
     stil();
     yukle().then(function(liste){
+      if(bag.length)donustur(liste,bag);
       [].forEach.call(l,function(kap){
         if(kap.getAttribute('data-mf-hazir'))return;
         var id=kap.getAttribute('data-pdf');
