@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konu PDF'leri | MustaFaktoriyel</title>
+<meta name="description" content="Matematik konu anlatımı PDF'leri: sınıfa göre filtrele, tarayıcıda oku ya da indir.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Konu PDF'leri | MustaFaktoriyel">
+<meta property="og:description" content="Matematik konu anlatımı PDF'leri: sınıfa göre filtrele, tarayıcıda oku ya da indir.">
+<meta property="og:image" content="https://pdf.mustafaktoriyel.com/apple-touch-icon.png">
+<meta property="og:url" content="https://pdf.mustafaktoriyel.com/">
+<meta name="theme-color" content="#141B3F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>try{var t=localStorage.getItem('mf-tema');if(t==='gece'||t==='dark')document.documentElement.classList.add('mf-gece');}catch(e){}</script>
+</head>
+<body>
+<header class="ust"><div class="ust-ic">
+  <a class="logo" href="https://www.mustafaktoriyel.com" aria-label="MustaFaktoriyel ana site">
+    <span class="logo-k" aria-hidden="true">M<b>!</b></span><span class="logo-y">MustaFaktoriyel</span></a>
+  <button type="button" class="dgm dgm-ust" id="tema"></button>
+</div></header>
+<main class="kap">
+  <h1>Konu PDF'leri</h1>
+  <p class="alt">Konu anlatımlarını tarayıcıda oku ya da indir.</p>
+  <div class="araclar">
+    <div class="ara" role="search">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="sr" for="ara">PDF ara</label>
+      <input id="ara" type="search" placeholder="Başlık, ünite ya da bölüm ara" autocomplete="off">
+    </div>
+    <div class="cipler" role="group" aria-label="Sınıfa göre filtrele" id="cipler">
+      <button type="button" class="cip" data-s="" aria-pressed="true">Tümü</button>
+      <button type="button" class="cip" data-s="9" aria-pressed="false">9</button>
+      <button type="button" class="cip" data-s="10" aria-pressed="false">10</button>
+      <button type="button" class="cip" data-s="11" aria-pressed="false">11</button>
+      <button type="button" class="cip" data-s="12" aria-pressed="false">12</button>
+    </div>
+  </div>
+  <p class="sr" id="durum" role="status" aria-live="polite"></p>
+  <ul class="izgara" id="izgara"></ul>
+  <div class="bos" id="bos" hidden>Aramana uygun PDF bulunamadı.</div>
+  <div class="hata" id="hata" hidden>Liste yüklenemedi. Sayfayı yenileyip tekrar dene.</div>
+</main>
+<footer class="alt-bilgi"><div>
+  <a href="https://www.mustafaktoriyel.com">Ana site</a>
+  <a href="https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html">Gizlilik politikası</a>
+</div></footer>
+<script src="js/tema.js"></script>
+<script src="js/katalog.js"></script>
+</body>
+</html>
