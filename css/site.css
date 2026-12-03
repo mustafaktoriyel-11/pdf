@@ -73,3 +73,7 @@ html.mf-gece .yol a,html.mf-gece .tanit-il a,html.mf-gece .tanit-diger a{color:#
 .tanit-diger ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px;font-size:14px}
 .tanit-diger a{color:var(--mavi);text-decoration:none}.tanit-diger a:hover{text-decoration:underline}
 @media(max-width:560px){.tanit-ust{grid-template-columns:96px 1fr;gap:14px;padding:14px}.tanit-bilgi h1{font-size:21px}.tanit-dg .dgm{flex:1 1 auto;white-space:nowrap}}
+.sinav-h{margin:6px 0 2px;line-height:1.15}
+.sinav-k{display:grid;gap:16px;margin-top:16px}
+.sinav-b{margin:2px 0 0;font-size:20px;font-weight:900;line-height:1.2}.sinav-b a{color:inherit;text-decoration:none}.sinav-b a:hover{text-decoration:underline}
+@media(min-width:900px){.sinav-k{grid-template-columns:1fr 1fr}.sinav-k .tanit-ust{grid-template-columns:minmax(110px,160px) 1fr}}

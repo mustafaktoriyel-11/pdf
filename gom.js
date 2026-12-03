@@ -1,4 +1,5 @@
-/* MustaFaktoriyel PDF gömme betiği. Kullanım: <div class="mf-pdf" data-pdf="pdf-id"></div> */
+/* MustaFaktoriyel PDF gömme betiği. Kullanım: <div class="mf-pdf" data-pdf="pdf-id"></div>
+   Bir yazılının konu özeti + testi birlikte: <div class="mf-pdf" data-pdf="9-sinif-matematik-1-donem-2-yazili"></div> */
 (function(){
   'use strict';
   var TABAN='https://pdf.mustafaktoriyel.com/';
@@ -76,6 +77,10 @@
     return s;
   }
   function bosMu(n){if(!n)return false;if(n.nodeType===3)return !n.textContent.trim();return n.nodeType===1&&n.tagName==='BR';}
+  var TRH={'ç':'c','ğ':'g','ı':'i','ö':'o','ş':'s','ü':'u','Ç':'c','Ğ':'g','İ':'i','Ö':'o','Ş':'s','Ü':'u'};
+  function sinavKim(p){if(!p.sinif)return null;var m=/(\d+)\. Dönem (\d+)\. Yazılı/.exec(p.unite||'');if(!m)return null;
+    return p.sinif+'-sinif-'+p.ders.replace(/[çğıöşüÇĞİÖŞÜ]/g,function(c){return TRH[c];}).toLowerCase().replace(/ /g,'-')+'-'+m[1]+'-donem-'+m[2]+'-yazili';}
+  function sinav(liste,id){return liste.filter(function(p){return sinavKim(p)===id;}).sort(function(a,b){return (a.tur!=='Konu özeti')-(b.tur!=='Konu özeti');});}
   function bul(liste,id){return liste.filter(function(p){return p.id===id||(p.takma||[]).indexOf(id)>-1;})[0];}
   function donustur(liste,bag){
     var bulunan={};
@@ -106,7 +111,10 @@
         var id=kap.getAttribute('data-pdf');
         var m=bul(liste,id);
         kap.setAttribute('data-mf-hazir','1');
-        if(m)kur(kap,m);else{kap.textContent='';kap.appendChild(el('div','mf-pdf-hata','PDF bulunamadı: '+id));}
+        var t=m?null:sinav(liste,id);
+        if(m)kur(kap,m);
+        else if(t.length){kap.textContent='';t.forEach(function(q){var c=el('div','mf-pdf');c.setAttribute('data-pdf',q.id);c.setAttribute('data-mf-hazir','1');kap.appendChild(c);kur(c,q);});}
+        else{kap.textContent='';kap.appendChild(el('div','mf-pdf-hata','PDF bulunamadı: '+id));}
       });
     }).catch(function(){
       [].forEach.call(l,function(kap){kap.textContent='';var a=el('a','mf-pdf-hata','PDF listesi yüklenemedi. PDF kataloğuna git.');a.href=TABAN;kap.appendChild(a);});
