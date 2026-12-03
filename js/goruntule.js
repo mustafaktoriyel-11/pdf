@@ -218,3 +218,39 @@ else basla();
   mq.addEventListener?mq.addEventListener('change',yerlestir):mq.addListener(yerlestir);
   yerlestir();
 })();
+
+// telefon: aşağı kaydırınca alt şeritler (bölüm listesi, "geç" bağlantısı) gizlenir, yukarı kaydırınca döner
+(function(){
+  const mq=matchMedia('(max-width:600px)'),ar=$('ar'),alt=$('altSerit'),ic=$('altIc'),k=$('kap'),bol=$('bol');
+  let son=0,gizli=false,bekle=null,pad=null;
+  function ayarla(g){
+    if(g===gizli)return;gizli=g;
+    ar.classList.toggle('ar-gizli',g);
+    if('inert' in ic)ic.inert=g;
+  }
+  function guncelle(){
+    bekle=null;
+    const t=k.scrollTop;
+    if(!mq.matches||t<40||bol.open||!$('menu').hidden){ayarla(false);son=t;return;}
+    const d=t-son;
+    if(d>12){ayarla(true);son=t;}else if(d<-12){ayarla(false);son=t;}
+  }
+  function iste(){if(!bekle)bekle=requestAnimationFrame(guncelle);}
+  function bosluk(){
+    // şeritler üstte yer kaplamasın diye kaplayan boşluk: kap'ın üst iç boşluğu
+    if(!mq.matches){k.style.paddingTop='';pad=null;ayarla(false);return;}
+    k.style.paddingTop='';
+    const taban=parseFloat(getComputedStyle(k).paddingTop)||0;
+    const yeni=taban+alt.offsetHeight;
+    if(pad!==null&&yeni!==pad&&k.scrollTop>0)k.scrollTop+=yeni-pad;
+    k.style.paddingTop=yeni+'px';pad=yeni;
+  }
+  k.addEventListener('scroll',iste,{passive:true});
+  bol.addEventListener('toggle',()=>{bosluk();guncelle();});
+  ic.addEventListener('focusin',()=>ayarla(false));
+  addEventListener('keydown',e=>{if(e.key==='Tab')ayarla(false);});
+  $('daha').addEventListener('click',()=>setTimeout(guncelle,0));
+  mq.addEventListener?mq.addEventListener('change',bosluk):mq.addListener(bosluk);
+  if(window.ResizeObserver)new ResizeObserver(bosluk).observe(alt);
+  bosluk();
+})();

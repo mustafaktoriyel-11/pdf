@@ -59,3 +59,13 @@ html.gom .ar-menu{top:46px}
 .ar-menu #tema{justify-content:flex-start;padding:0 12px}
 .ar-menu #tema::after{content:attr(aria-label);font-weight:700;font-size:14px}
 html.gom .ar-menu #tema{display:none}
+
+/* telefon: alt şeritler aşağı kaydırınca gizlenir (üst çubuk ve ilerleme şeridi sabit) */
+.alt-serit{overflow:hidden}
+@media(max-width:600px){
+.alt-serit{position:absolute;left:0;right:0;top:100%}
+.alt-ic{transition:transform .25s ease,visibility 0s}
+.ar.ar-gizli .alt-ic{transform:translateY(-100%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+.ar.ar-gizli .alt-serit{pointer-events:none}
+}
+@media(prefers-reduced-motion:reduce){.alt-ic,.ar.ar-gizli .alt-ic{transition:none!important}}
