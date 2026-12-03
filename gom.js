@@ -22,6 +22,9 @@
   +'.mf-pdf-d svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
   +'.mf-pdf-cerceve{display:block;width:100%;height:80vh;border:0;border-top:1.5px solid var(--k);background:transparent}'
   +'.mf-pdf-hata{padding:14px;font-family:Roboto,system-ui,sans-serif;font-size:14px;color:#4A5280}'
+  +'.mf-sinif-pdf{margin:8px 0 22px;font-family:Roboto,system-ui,sans-serif}'
+  +'.mf-sinif-h{font-size:22px;font-weight:900;margin:0 0 4px;color:#1B2147}html.mf-gece .mf-sinif-h{color:#E6EAFB}'
+  +'.mf-sinif-s{font-size:17px;font-weight:700;margin:18px 0 -6px}.mf-sinif-a{color:#1E3BD6;text-decoration:none}.mf-sinif-a:hover{text-decoration:underline}html.mf-gece .mf-sinif-a{color:#AFC0FF}'
   +'@media(max-width:420px){.mf-pdf-kapak{width:78px}.mf-pdf-baslik{font-size:16px}}';
   var IK_GOZ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
   var IK_IND='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>';
@@ -100,7 +103,31 @@
   }
   function kaldir(n){while(bosMu(n.nextSibling))n.nextSibling.remove();n.remove();}
   function temizle(n){if(n&&n.nodeType===1&&n.parentNode&&!n.matches('.post-body,.mf-yazi')&&!n.textContent.trim()&&!n.querySelector('img,iframe,.mf-pdf'))kaldir(n);}
+  /* Sınıf etiket sayfası (/search/label/9. Sınıf): o sınıfın yazılıya hazırlık PDF'leri en üste, en yeni sınav önce. */
+  function sinifSayfasi(){
+    var yol;try{yol=decodeURIComponent(location.pathname);}catch(e){return;}
+    var m=/\/search\/label\/(\d+)\.\s*S[ıi]n[ıi]f\/?$/i.exec(yol);if(!m)return;
+    var sinif=+m[1];if(document.getElementById('mf-sinif-pdf'))return;
+    var hedef=document.querySelector('.blog-posts')||document.querySelector('#Blog1')||document.querySelector('main');if(!hedef)return;
+    stil();
+    yukle().then(function(liste){
+      var S={},sira=[];
+      liste.forEach(function(p){if(p.sinif!==sinif)return;var k=sinavKim(p);if(!k)return;if(!S[k]){S[k]=[];sira.push(k);}S[k].push(p);});
+      if(!sira.length)return;
+      sira.sort(function(a,b){var x=/(\d+)-donem-(\d+)/.exec(a),y=/(\d+)-donem-(\d+)/.exec(b);return (y[1]*10+ +y[2])-(x[1]*10+ +x[2])||a.localeCompare(b);});
+      var kut=el('section','mf-sinif-pdf');kut.id='mf-sinif-pdf';
+      kut.appendChild(el('h2','mf-sinif-h',sinif+'. Sınıf Yazılıya Hazırlık PDF\'leri'));
+      sira.forEach(function(k){
+        var P=sinav(liste,k),p=P[0];
+        var a=el('a','mf-sinif-a',p.sinif+'. Sınıf '+p.ders+' '+p.unite+'ya Hazırlık');a.href=TABAN+'k/'+k+'/';
+        var h=el('h3','mf-sinif-s');h.appendChild(a);kut.appendChild(h);
+        P.forEach(function(q){var c=el('div','mf-pdf');c.setAttribute('data-pdf',q.id);c.setAttribute('data-mf-hazir','1');kut.appendChild(c);kur(c,q);});
+      });
+      hedef.parentNode.insertBefore(kut,hedef);
+    }).catch(function(){});
+  }
   function basla(){
+    try{sinifSayfasi();}catch(e){}
     var l=document.querySelectorAll('div.mf-pdf[data-pdf]'),bag=eskiBaglantilar();
     if(!l.length&&!bag.length)return;
     stil();
