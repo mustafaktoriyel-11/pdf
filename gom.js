@@ -163,7 +163,7 @@
       var k=sinavKim(p),u,t,ek,ad,kp,n;
       if(k){if(K[k])return;var P=sinav(liste,k);P.forEach(function(q){gor[q.id]=1;});p=P[0];
         var m=/(\d+)\. Dönem (\d+)\. Yazılı/.exec(p.unite);n=m[1]*10+ +m[2];
-        u=TABAN+'k/'+k+'/';ad=p.sinif+'. Sınıf '+p.ders+' '+p.unite;ek='Yazılıya hazırlık';
+        u=yaziAdresi(P,TABAN+'k/'+k+'/');ad=p.sinif+'. Sınıf '+p.ders+' '+p.unite;ek='Yazılıya hazırlık';
         t=P.map(function(q){return q.tur==='Konu özeti'?'Konu özeti':'Test'+(q.soru?' ('+q.soru+' soru)':'');}).join(' + ');
         var tarih=P.map(function(q){return q.guncelleme||q.eklenme||'';}).sort().pop();
         K[k]={u:u,ad:ad,ek:ek,alt:t,kapak:p.kapak,tarih:tarih,n:n,i:i};sira.push(K[k]);return;}
@@ -171,7 +171,7 @@
       P2.forEach(function(q){gor[q.id]=1;});
       P2.sort(function(a,b){return (a.tur!=='Konu özeti')-(b.tur!=='Konu özeti');});
       var o=P2[0];
-      sira.push({u:TABAN+'k/'+o.id+'/',ad:o.unite||o.baslik,ek:(o.sinav||'')+(o.ders?' '+o.ders:''),
+      sira.push({u:yaziAdresi(P2,TABAN+'k/'+o.id+'/'),ad:o.unite||o.baslik,ek:(o.sinav||'')+(o.ders?' '+o.ders:''),
         alt:P2.map(function(q){return q.tur+(q.soru?' ('+q.soru+' soru)':'');}).join(' + '),
         kapak:o.kapak,tarih:P2.map(function(q){return q.guncelleme||q.eklenme||'';}).sort().pop(),n:0,i:i});
     });
@@ -226,6 +226,8 @@
   }
   /* Eski yazılı yazısı (ör. 1. yazılı) açıldığında, aynı sınıf ve dersin daha yeni sınavına
      yazının en üstünde bağlantı. Yalnız tek yazı sayfasında. */
+  var BLOG='https://www.mustafaktoriyel.com';
+  function yaziAdresi(P,yedek){for(var i=0;i<P.length;i++)if(P[i].yazi)return BLOG+P[i].yazi;return yedek;}
   function sinavNo(k){var m=/(\d+)-donem-(\d+)-yazili$/.exec(k);return m?m[1]*10+ +m[2]:0;}
   function yeniSinavBaglantisi(liste){
     if(!/^\/\d{4}\/\d{2}\/[^\/]+\.html$/.test(location.pathname))return;
@@ -238,7 +240,7 @@
       if(!en)return;
       var P=sinav(liste,en),p=P[0];
       var d=el('p','mf-pdf-yeni'),b=el('b','',p.unite.replace(/^\d+\. Dönem /,'')+'ya mı hazırlanıyorsun?'),a=el('a','',p.sinif+'. Sınıf '+p.ders+' '+p.unite+' Konu Özeti ve Test PDF →');
-      a.href=TABAN+'k/'+en+'/';d.appendChild(b);d.appendChild(a);
+      a.href=yaziAdresi(P,TABAN+'k/'+en+'/');d.appendChild(b);d.appendChild(a);
       kap.insertBefore(d,kap.firstChild);
     });
   }

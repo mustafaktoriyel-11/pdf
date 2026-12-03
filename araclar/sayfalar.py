@@ -179,6 +179,7 @@ def sinav_sayfa(kim, P, S):
   '''
     li = lambda ks: ''.join(f'<li><a href="../{k}/">{e(sinav_adi(S[k][0]))}</a></li>' for k in ks)
     bolh = ''.join(f'<li>{e(b)}</li>' for b in bol)
+    yazi = next((q['yazi'] for q in P if q.get('yazi')), None)
     return f'''<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -213,6 +214,7 @@ def sinav_sayfa(kim, P, S):
   <div class="sinav-k">
   {kartlar}</div>
   {f'<section class="tanit-bol"><h2>Sınav konuları</h2><ul>{bolh}</ul></section>' if bolh else ''}
+  {f'<p class="tanit-il"><a href="{BLOG}{e(yazi)}">Konu anlatımını ve çözümlü örnekleri sitede oku →</a></p>' if yazi else ''}
   {f'<section class="tanit-diger"><h2>{p["sinif"]}. sınıf {e(p["ders"])} diğer yazılılar</h2><ul>{li(ayni)}</ul></section>' if ayni else ''}
   <section class="tanit-diger"><h2>Diğer sınıfların yazılıları</h2><ul>{li(diger)}</ul></section>
 </main>
