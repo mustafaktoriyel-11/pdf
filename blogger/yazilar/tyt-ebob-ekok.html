@@ -1,0 +1,67 @@
+<p>&nbsp;TYT Matematik'in en çok soru çıkan konularından biri olan Bölme ve Bölünebilme için konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.</p><p><a href="https://drive.google.com/file/d/12Eyp7_xuWgbpodnZUVsioIWF-GZ73GkX/view?usp=drivesdk" target="_blank">Konu Özeti İçin TIKLA </a><br /></p><p><a href="https://drive.google.com/file/d/1EhPHSvYE4SVA819uGlt1prl2IlJclcF-/view?usp=drivesdk" target="_blank">Yeni Nesil 30 Soru İçin TIKLA </a><br /></p>
+
+<p>EBOB ve EKOK, TYT Matematik'te çoğunlukla bir problem kalıbının içinde gelir: kaplama, bölme, dikim, periyodik olay ya da kalanlı sayı. Asıl iş, hangisinin gerektiğine karar vermektir. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Asal çarpanlara ayırma, EBOB ve EKOK</h2>
+<p>Her doğal sayı (1'den büyük) asal çarpanlarının çarpımı olarak tek biçimde yazılır: 60 = 2² · 3 · 5 ve 84 = 2² · 3 · 7. EBOB, ortak asal çarpanların en küçük üslülerinin çarpımıdır: EBOB(60, 84) = 2² · 3 = 12. EKOK ise bütün asal çarpanların en büyük üslülerinin çarpımıdır: EKOK(60, 84) = 2² · 3 · 5 · 7 = 420.</p>
+<p>EBOB sayıların en küçüğünden büyük olamaz, EKOK en büyüğünden küçük olamaz. Sayıların ortak bölenleri EBOB'un bölenleridir; ortak katları ise EKOK'un katlarıdır. Ardışık iki doğal sayı aralarında asaldır, yani EBOB'ları 1 ve EKOK'ları çarpımlarıdır.</p>
+
+<h2>Hangisini kullanmalıyım?</h2>
+<ul>
+<li>EBOB: "en büyük", "en uzun", "en fazla", büyük parçayı eşit küçük parçalara bölme, kare karo ya da küp kutuyla kaplama, eşit aralıklı dikim.</li>
+<li>EKOK: "en küçük", "en az", "ilk kez", "yeniden birlikte", küçük parçalardan büyük bir bütün oluşturma, periyodik olaylar.</li>
+</ul>
+
+<h2>EBOB · EKOK bağıntısı</h2>
+<p>Yalnızca iki sayı için a · b = EBOB(a, b) · EKOK(a, b) olur; üç sayıda bu bağıntı geçerli değildir. EBOB'a d dersek a = d · x ve b = d · y yazılır; burada x ile y aralarında asaldır ve EKOK = d · x · y olur. Örneğin EBOB 6, EKOK 180 ise x · y = 30 çıkar; aralarında asal çiftler (1, 30), (2, 15), (3, 10) ve (5, 6)'dır.</p>
+
+<h2>Kaplama, bölme ve eşit aralıklı dikim</h2>
+<p>Dikdörtgeni kare karolarla en az karoyla kaplarken kenar EBOB'dur, karo sayısı (a/d) · (b/d) olur. Küp kutu için üç boyutun EBOB'u alınır. Uzun bir teli eşit parçalara kestiğinde parça boyu EBOB'dur. Dikimde sayı yola bağlıdır: kapalı çevrede çevre ÷ aralık, açık yolda iki uçta da ağaç varsa uzunluk ÷ aralık + 1 olur. En az ağaç için aralığı en büyük, yani EBOB alırsın.</p>
+
+<h2>Oluşturma ve periyodik olaylar</h2>
+<p>a × b tuğlalarla oluşturulabilen en küçük karenin kenarı EKOK(a, b)'dir; tuğla sayısı (k/a) · (k/b) olur. Periyotları a, b ve c olan olaylar birlikte başladıysa EKOK süre sonra yeniden birlikte olur. Verilen bir süre içinde kaç kez birlikte olduklarını (süre ÷ EKOK) ile bulursun; başlangıç sayılıyorsa 1 eklersin. Saati ve dakikayı karıştırma: önce birimleri eşitle, sonucu istenen birime çevir.</p>
+
+<h2>Kalanlı EKOK problemleri</h2>
+<p>Bölenler farklı, kalanlar aynı (k) ise sayı n = EKOK · t + k biçimindedir. Bölen − kalan farkı hep aynı (d) ise n = EKOK · t − d olur. Sonra t'ye soruda verilen aralığa uyan değerleri verirsin: "üç basamaklı", "100'den az" gibi ifadeler t'yi sınırlar.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> Boyları 72 cm ve 108 cm olan iki tel, hiç artık kalmayacak biçimde eşit uzunlukta parçalara kesilecektir. Parçaların boyu mümkün olan en büyük değer olursa toplam kaç parça elde edilir?</p>
+<p><strong>Çözüm:</strong> Parça boyu EBOB'dur. 72 = 2³ · 3² ve 108 = 2² · 3³ olduğundan EBOB = 2² · 3² = 36 cm. Birinci telden 72 ÷ 36 = 2, ikinci telden 108 ÷ 36 = 3 parça çıkar. Toplam 2 + 3 = 5.</p>
+<p><strong>Sonuç:</strong> 5</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> Bir otogardan A, B ve C hatlarının otobüsleri sırasıyla 12, 20 ve 45 dakikada bir kalkmaktadır. Üçü saat 08.00'de birlikte kalktıktan sonra yeniden ilk kez saat kaçta birlikte kalkar?</p>
+<p><strong>Çözüm:</strong> 12 = 2² · 3, 20 = 2² · 5 ve 45 = 3² · 5 olduğundan EKOK = 2² · 3² · 5 = 180 dakikadır. 180 dakika 3 saattir. 08.00'e 3 saat ekleyince 11.00 bulunur.</p>
+<p><strong>Sonuç:</strong> 11.00</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> Bir doğal sayı 6'ya bölündüğünde 5, 8'e bölündüğünde 7, 10'a bölündüğünde 9 kalanını vermektedir. Bu koşulu sağlayan en büyük üç basamaklı sayı kaçtır?</p>
+<p><strong>Çözüm:</strong> Her bölende bölen − kalan farkı 1'dir. Yani n + 1 sayısı 6, 8 ve 10'a tam bölünür. EKOK(6, 8, 10) = 120 olduğundan n + 1 = 120t ve n = 120t − 1 olur. t = 8 için n = 959, t = 9 için n = 1079 olur ve 1079 dört basamaklıdır. En büyük üç basamaklı sayı 959'dur. Kontrol: 959 = 6 · 159 + 5, 959 = 8 · 119 + 7, 959 = 10 · 95 + 9.</p>
+<p><strong>Sonuç:</strong> 959</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin saat ile dakikayı karıştırmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Soruda EBOB mu EKOK mu kullanacağımı nasıl anlarım?</h3>
+<p>Büyük bir şeyi eşit küçük parçalara bölüyorsan EBOB, küçük parçalardan büyük bir bütün kuruyorsan ya da olaylar yeniden bir araya geliyorsa EKOK gerekir. "En büyük" ve "en az" sözcüklerine de bak.</p>
+
+<h3>EBOB · EKOK = a · b her zaman geçerli mi?</h3>
+<p>Yalnızca iki sayı için geçerlidir. Üç ya da daha fazla sayıda bu çarpım bağıntısını kullanamazsın.</p>
+
+<h3>Ardışık iki sayının EBOB ve EKOK'u nedir?</h3>
+<p>Ardışık iki doğal sayı aralarında asaldır; EBOB 1, EKOK ise çarpımlarıdır. Örneğin 8 ve 9 için EBOB 1, EKOK 72'dir.</p>
+
+<h3>Kalanlı sorularda neden "bölen − kalan" farkına bakıyorum?</h3>
+<p>Fark her bölende d ise n + d sayısı bütün bölenlere tam bölünür, yani EKOK'un bir katıdır. Bu yüzden n = EKOK · t − d yazılır.</p>
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/tyt-ebob-ekok-konu-ozeti/">EBOB ve EKOK konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>

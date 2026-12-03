@@ -1,0 +1,69 @@
+<p>TYT Matematik'in en çok soru çıkan konularından biri olan Bölme ve Bölünebilme için konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.</p><p><a href="https://drive.google.com/file/d/1v6VQh9mHsQh7lpeRrADuGF0xJhDjsy3S/view?usp=drivesdk" target="_blank">Konu Özeti İçin TIKLA</a><br /></p><p><a href="https://drive.google.com/file/d/1qWmAaZHBWpZMFwFjne4q-PvN_in4c8C3/view?usp=drivesdk" target="_blank">Yeni Nesil 30 Soru İçin TIKLA</a><br /></p>
+
+<p>Bölme ve bölünebilme, TYT Matematik'te kalan, döngü, rakamlı sayılar ve takvim gibi birçok soru kalıbının temelidir. Kuralların çoğu kısadır; asıl iş onları doğru sırayla ve koşulları kaçırmadan uygulamaktır. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Bölme işlemi ve bölme işleminde değişimler</h2>
+<p>A sayısı B'ye bölündüğünde bölüm C, kalan K ise A = B · C + K olur ve 0 ≤ K &lt; B koşulu vardır. Kalan bölenden her zaman küçüktür; en büyük kalan B − 1'dir. Kalan k ise bölen en az k + 1 olmalıdır. Bölüm ile kalan eşit ve k ise A = B · k + k = (B + 1) · k olur; burada k ≤ B − 1'dir.</p>
+<p>Bölünene x eklenirse yeni kalan K + x olur; K + x ≥ B ise tekrar B'ye bölünür ve bölüm o kadar artar. Bölünen ve bölen aynı sayıyla çarpılırsa bölüm değişmez, kalan o sayıyla çarpılır. Tam bölünmesi için gereken en az ekleme B − K, en az çıkarma K'dır. İki aşamalı bölmelerde yerine koy: A = 8B + 3 ve B = 5C + 2 ise A = 40C + 19 olur.</p>
+
+<h2>Kalanlarla işlem</h2>
+<p>A'nın n'ye bölümünden kalan a, B'ninki b ise A ± B, A · B ve Aᵏ'nın n'ye bölümünden kalanlar sırasıyla a ± b, a · b ve aᵏ'nın kalanıdır. Sonuç n'den büyük ya da negatif çıkarsa tekrar n'ye bölüp kalanı alırsın. Örneğin 7’ye bölümünden kalanları 3 ve 5 olan iki sayının çarpımının 7’ye bölümünden kalan 15'in kalanı olan 1'dir.</p>
+
+<h2>Döngü problemleri</h2>
+<p>Tekrar eden olaylarda geçen süreyi periyoda bölersin; kalan, döngü içindeki konumu verir. 100 gün = 14 hafta + 2 gün, 1000 saat = 41 gün + 16 saattir. Birler basamağı döngüleri şöyledir: 0, 1, 5 ve 6 ile biten sayıların kuvvetlerinde birler basamağı hep aynı kalır; 4 ve 9 için periyot 2'dir (4, 6 ve 9, 1); 2, 3, 7 ve 8 için periyot 4'tür (2, 4, 8, 6; 3, 9, 7, 1; 7, 9, 3, 1; 8, 4, 2, 6). Üs periyoda tam bölünüyorsa döngünün son elemanını alırsın.</p>
+
+<h2>Bölünebilme kuralları</h2>
+<ul>
+<li>2: birler basamağı çift. 5: birler basamağı 0 ya da 5. 10: birler basamağı 0.</li>
+<li>3 ve 9: rakamlar toplamı sırasıyla 3'ün ve 9'un katı. Sayının 9'a bölümünden kalan, rakamlar toplamının 9'a bölümünden kalanına eşittir.</li>
+<li>4: son iki basamak 4'ün katı (00 dâhil). 8: son üç basamak 8'in katı. 25: son iki basamak 00, 25, 50 ya da 75.</li>
+<li>11: rakamlara sağdan başlayarak +, −, +, − işaretiyle verip toplarsın; sonuç 0 ya da 11'in katıysa sayı 11'e bölünür.</li>
+</ul>
+<p>Bilinmeyen rakamlı sayılarda önce son basamak koşulunu (2, 4, 5, 8, 10), sonra rakam toplamı koşulunu (3, 9) uygula.</p>
+
+<h2>Bileşik bölünebilme</h2>
+<p>Bir sayı, çarpımı bölene eşit ve kendi aralarında asal olan çarpanlarının her birine bölünmelidir: 12 için 3 ve 4, 18 için 2 ve 9, 72 için 8 ve 9. 12'yi 2 · 6 diye düşünemezsin, çünkü 2 ile 6 aralarında asal değildir; 18 hem 2'ye hem 6'ya bölünür ama 12'ye bölünmez.</p>
+
+<h2>Özel sayı yapıları, ortak kalan ve takvim</h2>
+<p>İki basamaklı ab sayısı için ab + ba = 11(a + b) ve ab − ba = 9(a − b) olur. abcabc biçimindeki sayı 1001 · abc'ye eşittir ve 7, 11, 13'e bölünür. Ardışık n doğal sayının çarpımı n!'e bölünür; ardışık tek sayıda (3, 5, …) tam sayının toplamı sayı adedine bölünür.</p>
+<p>Farklı bölenlerde kalanlar eşitse n, bölenlerin EKOK'unun bir katına kalanın eklenmesiyle bulunur. Bölen − kalan farkı eşitse n, ortak katın farkı kadar eksiğidir: 4'e 3, 5'e 4, 6'ya 5 kalan veren n için n + 1, 60'ın katıdır. Artık yıl 4'e bölünen yıldır; ancak 100'e bölünüp 400'e bölünmeyen yıllar (1900 gibi) artık değildir.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> Bir kargo görevlisi paketleri 9'arlı kolilere koyuyor. Dolu koli sayısı artan paket sayısına eşit çıkıyor. Bu durumda en çok kaç paket vardır?</p>
+<p><strong>Çözüm:</strong> Paket sayısı A, bölüm ve kalan k olsun. A = 9k + k = 10k olur. Kalan 9'dan küçük olmalıdır, yani k en çok 8'dir. En büyük A = 10 · 8 = 80 olur.</p>
+<p><strong>Sonuç:</strong> 80</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> 3²⁰²⁷ sayısının birler basamağı kaçtır?</p>
+<p><strong>Çözüm:</strong> 3'ün kuvvetlerinin birler basamağı 3, 9, 7, 1 biçiminde 4'lü bir döngüdür. 2027 = 4 · 506 + 3 olduğundan kalan 3'tür ve döngünün 3. elemanı alınır: 7.</p>
+<p><strong>Sonuç:</strong> 7</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> a3b4 dört basamaklı sayısı 44'e tam bölünüyorsa bu sayı en çok kaç olabilir?</p>
+<p><strong>Çözüm:</strong> 44 = 4 · 11 ve 4 ile 11 aralarında asaldır; sayı ikisine de bölünmelidir. 4'e bölünmesi için son iki basamak olan b4, 4'ün katı olmalıdır; bu yüzden b çifttir. 11 için sağdan başlayarak 4 − b + 3 − a = 7 − (a + b) toplamı 0 ya da 11'in katı olmalıdır. a + b = 7 ya da a + b = 18 olur. a + b = 18 için a = b = 9 gerekir, ancak b çift olmak zorundadır; bu durum olmaz. a + b = 7 ve b çift iken (a, b) = (7, 0), (5, 2), (3, 4), (1, 6) bulunur. En büyük sayı a = 7, b = 0 ile 7304'tür.</p>
+<p><strong>Sonuç:</strong> 7304</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin 12'yi 2 · 6 diye düşünmek) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Kalan bölenden büyük olabilir mi?</h3>
+<p>Hayır. Kalan her zaman 0 ile B − 1 arasındadır. Hesapta bölenden büyük bir kalan bulduysan bir kez daha bölmen gerekir.</p>
+
+<h3>Bir sayı 2'ye ve 6'ya bölünüyorsa 12'ye de bölünür mü?</h3>
+<p>Hayır. 18 hem 2'ye hem 6'ya bölünür ama 12'ye bölünmez. Bileşik bölünebilmede çarpanlar aralarında asal olmalıdır, örneğin 3 ve 4.</p>
+
+<h3>Üssün kalanı 0 çıkarsa birler basamağı kaç olur?</h3>
+<p>Döngünün son elemanını alırsın. Örneğin 7⁴⁸ için üs 4'e tam bölünür ve birler basamağı döngünün son elemanı olan 1'dir.</p>
+
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/tyt-bolme-ve-bolunebilme-konu-ozeti/">Bölme ve Bölünebilme konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>
