@@ -1,0 +1,62 @@
+<p>&nbsp;YKS Matematik'in en çok soru sorulan konularından biri olan Sayma Ve Olasılık konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.</p><p><a href="https://drive.google.com/file/d/15_8SVeCSmtofslF6jlWJBzRiH4zoPI9v/view?usp=drivesdk" target="_blank">Sayma Ve Olasılık Konu Özeti İçin TIKLA</a>&nbsp;</p><p><a href="https://drive.google.com/file/d/1HxZwcPiHMgSO3JuGnhuMWah_y_E0ND4H/view?usp=drivesdk" target="_blank">Sayma Ve Olasılık 30 Yeni Nesil Soru İçin TIKLA</a><br /></p>
+<p>Sayma ve olasılık, AYT'de çoğu zaman aynı soruda birlikte gelir: önce durumları sayarsın, sonra oranlarsın. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Toplama ve çarpma yoluyla sayma</h2>
+<p>Ardışık seçimlerin sayıları n₁, n₂, …, nₖ ise toplam durum sayısı n₁ · n₂ · … · nₖ'dır; 3 gömlek, 2 pantolon ve 2 ayakkabıyla 3 · 2 · 2 = 12 kombin yapılır. "Veya" ile ayrılan ayrık durumlar toplanır, "ve" ile bağlanan durumlar çarpılır. İsteğe bağlı bir seçimde "hiçbirini almama" da bir seçenektir (+1).</p>
+
+<h2>Tekrarlı ve dairesel permütasyon</h2>
+<p>n elemanın n₁, n₂, …, nₖ tanesi özdeşse sıralama sayısı n! / (n₁! · n₂! · … · nₖ!)'dir; ANKARA kelimesinin harfleri bunun örneğidir. Dairesel sıralamada n kişi (n − 1)! farklı biçimde oturur. Yan yana olacaklar tek blok sayılır ve blok içi kendi arasında sıralanır. "Yan yana olmasın" koşulunda tüm durumlardan yan yana olanları çıkar.</p>
+
+<h2>Kombinasyon ve geometri</h2>
+<p>C(n, r) = n! / (r! · (n − r)!) değeri n elemanın r elemanlı alt küme sayısıdır. Aynı doğru üzerindeki noktalar üçgen oluşturmaz; bu yüzden iki paralel doğruda a ve b nokta varsa üçgen sayısı C(a, 2) · b + C(b, 2) · a'dır. Çemberde n noktadan C(n, 3) üçgen çizilir. Paralel çubuklarda dikdörtgen sayısı C(yatay, 2) · C(dikey, 2)'dir.</p>
+
+<h2>En kısa yol ve özdeş dağıtım</h2>
+<p>Yalnızca sağa ve yukarı gidilen ızgarada A'dan B'ye m birim sağa ve n birim yukarı için en kısa yol sayısı C(m + n, m)'dir. Uğranacak nokta varsa yollar çarpılır, kapalı nokta varsa tüm yollardan o noktadan geçenler çıkarılır. n özdeş nesne r kutuya C(n + r − 1, r − 1) biçimde dağıtılır; "her kutuya en az bir" deniyorsa önce birer tane yerleştirilir.</p>
+
+<h2>Binom açılımı ve Pascal üçgeni</h2>
+<p>(x + y)ⁿ açılımında n + 1 terim vardır ve (r + 1). terim C(n, r) · xⁿ⁻ʳ · yʳ'dir. Katsayılar toplamı için değişkenlere 1 yazılır. Sabit terimde x'in kuvvetini sıfır yapan r bulunur. C(n, r) = C(n, n − r) olduğundan katsayılar simetriktir. Pascal üçgeninde her sayı üstündeki iki sayının toplamıdır: C(n − 1, r − 1) + C(n − 1, r) = C(n, r). n. satırdaki sayıların toplamı 2ⁿ'dir.</p>
+
+<h2>Olasılık: sayma ve bağımsız olaylar</h2>
+<p>Sonuçlar eşit olasılıklıysa P(A) = s(A) / s(E)'dir. Örnek uzayı da istenen durumu da aynı sayma yöntemiyle (hep sıralı ya da hep sırasız) hesaplamalısın. A ve B bağımsızsa P(A ∩ B) = P(A) · P(B) olur. Deneysel olasılık, gözlenen sıklığın deneme sayısına oranıdır.</p>
+
+<h2>Koşullu ve toplam olasılık</h2>
+<p>P(B) &gt; 0 olmak üzere P(A | B) = P(A ∩ B) / P(B)'dir. Toplam olasılık: P(B) = P(A) · P(B | A) + P(A') · P(B | A'). "… olduğu bilindiğine göre" ifadesinde payda, bilinen olayın olasılığıdır; ağaç diyagramı bu tür sorularda işini kolaylaştırır.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> 1, 2, 3, 4, 5, 6 rakamları kullanılarak rakamları birbirinden farklı üç basamaklı kaç çift doğal sayı yazılabilir?</p>
+<p><strong>Çözüm:</strong> Sayının çift olması için birler basamağı 2, 4 ya da 6 olmalıdır; 3 seçenek vardır. Birler basamağı seçildikten sonra yüzler basamağı için kalan 5 rakamdan biri, onlar basamağı için kalan 4 rakamdan biri seçilir. Çarpma ilkesiyle 3 · 5 · 4 = 60 bulunur.</p>
+<p><strong>Sonuç:</strong> 60</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> x sıfırdan farklı bir gerçek sayı olmak üzere (x² − 2/x)⁶ açılımında sabit terim kaçtır?</p>
+<p><strong>Çözüm:</strong> (r + 1). terim C(6, r) · (x²)⁶⁻ʳ · (−2/x)ʳ = C(6, r) · (−2)ʳ · x¹²⁻³ʳ'dir. Sabit terim için 12 − 3r = 0 ve r = 4 olur. Terim C(6, 4) · (−2)⁴ = 15 · 16 = 240'tır.</p>
+<p><strong>Sonuç:</strong> 240</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> Bir madeni para atılıyor. Yazı gelirse A torbasından, tura gelirse B torbasından rastgele bir bilye çekiliyor. A torbasında 4 kırmızı 2 mavi, B torbasında 1 kırmızı 5 mavi bilye vardır. Çekilen bilyenin kırmızı olduğu bilindiğine göre bilyenin A torbasından çekilmiş olma olasılığı kaçtır?</p>
+<p><strong>Çözüm:</strong> P(A ve kırmızı) = (1/2) · (4/6) = 1/3'tür. P(B ve kırmızı) = (1/2) · (1/6) = 1/12'dir. Toplam olasılıkla P(kırmızı) = 1/3 + 1/12 = 5/12 olur. İstenen koşullu olasılık (1/3) / (5/12) = 4/5'tir.</p>
+<p><strong>Sonuç:</strong> 4/5</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin sıralı ve sırasız saymayı karıştırmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Permütasyon mu kombinasyon mu kullanacağımı nasıl anlarım?</h3>
+<p>Seçilenlerin sırası sonucu değiştiriyorsa permütasyon, değiştirmiyorsa kombinasyon kullanılır. Komite seçimi sırasızdır; kuyruk ya da basamaklı sayı yazmak sıralıdır.</p>
+
+<h3>"Veya" ile "ve" ne zaman toplama, ne zaman çarpma olur?</h3>
+<p>Birbirini dışlayan durumlar "veya" ile bağlanır ve toplanır. Birlikte gerçekleşen ardışık seçimler "ve" ile bağlanır ve çarpılır.</p>
+
+<h3>Koşullu olasılıkta paydaya ne yazılır?</h3>
+<p>Bilindiği söylenen olayın olasılığı yazılır. "B olduğu bilindiğine göre A" için P(A | B) = P(A ∩ B) / P(B) olur.</p>
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/ayt-sayma-ve-olasilik-konu-ozeti/">Sayma ve Olasılık konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=AYT">tüm AYT PDF'lerine</a> göz atabilirsin.</p>

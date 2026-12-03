@@ -1,0 +1,69 @@
+AYT Matematik'in önemli&nbsp; konularından biri olan Diziler&nbsp; konu özetleri ve testleri bir arada. Önce özetleri oku, sonra testlerle kendini dene.<div><br /></div><div><a href="https://drive.google.com/file/d/1QbO94N6Y3TAramKUR0gHgVZFywpC4de1/view?usp=drivesdk" target="_blank">Aritmetik Dizi Konu Özeti İçin TIKLA</a><br /></div><div><br /></div><div><a href="https://drive.google.com/file/d/1npbQoa7Z6KqzFKnA5obcwuLU_5ROP42K/view?usp=drivesdk" target="_blank">Aritmetik Dizi 30 Yeni Nesil Soru İçin TIKLA</a><br /></div><div><br /></div><div><a href="https://drive.google.com/file/d/1OtwftktR0f-8Cw6n41azxxbk6QlJf2cj/view?usp=drivesdk" target="_blank">Geometrik Dizi Konu Özeti İçin TIKLA </a><br /></div><div><br /></div><div><a href="https://drive.google.com/file/d/1IWrkNIVXzj1P7sGtJjvABGLz6tLZPM4q/view?usp=drivesdk" target="_blank">Geometrik Dizi 30 Yeni Nesil Soru İçin TIKLA</a><br /></div>
+<p>Diziler, AYT'de genel terim, toplam ve problem sorularıyla karşına çıkar; aritmetik ve geometrik dizi birlikte çalışılınca kuralları karıştırmak da kolaylaşır. Bu yazıda iki özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Dizi kavramı, sabit ve eşit diziler</h2>
+<p>Dizi, tanım kümesi pozitif tam sayılar olan bir fonksiyondur: f(n) = aₙ. Her n pozitif tam sayısı için aₙ tanımlı olmalıdır; kesirli genel terimde payda sıfır olmamalıdır. Belli bir terim için n yerine sayı yazılır; eşitsizlik sorusunda n çözülür ve uygun pozitif tam sayılar sayılır. aₙ = (an + b)/(cn + d) dizisi, a/c = b/d iken sabittir ve bütün terimleri eşittir. İki dizi eşitse n'nin katsayıları ile sabit terimler ayrı ayrı eşitlenir.</p>
+
+<h2>İndirgemeli diziler</h2>
+<p>aₙ₊₁ = aₙ + 2n ve a₁ = 2 gibi kuralda verilen ilk terimden başlayıp kuralı adım adım uygularsın: a₂ = 2 + 2 = 4, a₃ = 4 + 4 = 8, a₄ = 8 + 6 = 14.</p>
+
+<h2>Aritmetik dizi ve genel terim</h2>
+<p>Ardışık terimler arasındaki fark sabitse dizi aritmetiktir ve bu fark d ortak farktır: d = aₙ₊₁ − aₙ. Genel terim aₙ = a₁ + (n − 1)d ve aₙ = aₖ + (n − k)d'dir. İki terim verilirse d = (aₘ − aₖ) / (m − k) bulunur. d &gt; 0 ise dizi artan, d &lt; 0 ise azalandır.</p>
+
+<h2>Orta terim ve araya terim yerleştirme</h2>
+<p>Aritmetik dizide aₙ = (aₙ₋ₖ + aₙ₊ₖ) / 2'dir; a, b, c ardışıksa a + c = 2b olur. İndis toplamları eşitse terim toplamları da eşittir: a₅ + a₉ = a₃ + a₁₁ = 2a₇. Üç terim için a − d, a, a + d almak işi kolaylaştırır. a ile b arasına k terim yerleştirilirse ortak fark d = (b − a) / (k + 1) olur. Terim sayısı (son terim − ilk terim) / d + 1'dir; sefer ve kat sayısı sorularında "aralık sayısı + 1" kuralını unutma.</p>
+
+<h2>İlk n terim toplamı</h2>
+<p>Sₙ = n · (a₁ + aₙ) / 2 = n · (2a₁ + (n − 1)d) / 2'dir. 1 + 2 + … + n = n(n + 1)/2 ve 1 + 3 + … + (2n − 1) = n² olur. Terim sayısı tekse Sₙ = n · (ortanca terim) yazılır. aₙ = Sₙ − Sₙ₋₁ (n ≥ 2) ve a₁ = S₁ ile genel terim bulunur. Sₙ = An² + Bn biçimindeyse dizi aritmetiktir ve d = 2A olur. d &lt; 0 ise terimler bir yerden sonra negatife geçer; aₙ &lt; 0 eşitsizliğini çöz.</p>
+
+<h2>Geometrik dizi ve genel terim</h2>
+<p>Ardışık terimlerin oranı sabitse dizi geometriktir: r = aₙ₊₁ / aₙ ortak çarpandır. Genel terim aₙ = a₁ · rⁿ⁻¹ ve aₙ = aₖ · rⁿ⁻ᵏ'dır. İki terim verilirse rᵐ⁻ᵏ = aₘ / aₖ yazılır. r &lt; 0 ise terimlerin işaretleri sırayla değişir. Toplamlar oranında (a₃ + a₄) / (a₁ + a₂) = r² olur.</p>
+
+<h2>Orta terim, büyüme ve azalma modelleri</h2>
+<p>Geometrik dizide aₙ² = aₙ₋ₖ · aₙ₊ₖ'dır; b² = a · c ise a, b, c ardışık terimdir. İndis toplamları eşitse çarpımlar eşittir: a₃ · a₉ = a₅ · a₇ = a₆². Üç terim için a/r, a, a · r alınırsa çarpım a³ olur. Yüzde p artışta r = 1 + p/100, yüzde p azalışta r = 1 − p/100, yarı ömürde r = 1/2'dir; n periyot sonra Aₙ = A₀ · rⁿ olur. "Her T dakikada 2 katı" ifadesinde periyot sayısı süre / T'dir.</p>
+
+<h2>Sıçrayan top, toplam ve desenler</h2>
+<p>Top her sıçrayışta bir önceki yüksekliğin r katına çıkıyorsa n. sıçrayış yüksekliği h · rⁿ'dir. Toplam yolda ilk düşüş bir kez, sonraki her sıçrayış hem çıkış hem iniş olduğundan iki kez sayılır. r ≠ 1 iken Sₙ = a₁ · (rⁿ − 1) / (r − 1)'dir; 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1 olur. Geometrik desenlerde "1. adım" hangi şekilse ona a₁ de; n. adım a₁ · rⁿ⁻¹'dir.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> (aₙ) bir aritmetik dizidir. a₅ = −2 ve a₁₁ = 16 olduğuna göre ilk 12 terimin toplamı kaçtır?</p>
+<p><strong>Çözüm:</strong> Ortak fark d = (16 − (−2)) / (11 − 5) = 18 / 6 = 3'tür. a₁ = a₅ − 4d = −2 − 12 = −14 ve a₁₂ = a₁ + 11d = −14 + 33 = 19 olur. S₁₂ = 12 · (−14 + 19) / 2 = 6 · 5 = 30 bulunur.</p>
+<p><strong>Sonuç:</strong> 30</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> (aₙ) bir geometrik dizidir, a₃ = 12 ve a₆ = 96 olduğuna göre ilk 7 terimin toplamı kaçtır?</p>
+<p><strong>Çözüm:</strong> r³ = a₆ / a₃ = 96 / 12 = 8 olduğundan r = 2'dir. a₃ = a₁ · r² ile 12 = 4a₁ ve a₁ = 3 bulunur. S₇ = 3 · (2⁷ − 1) / (2 − 1) = 3 · 127 = 381'dir.</p>
+<p><strong>Sonuç:</strong> 381</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> Terimlerinin hepsi pozitif olan bir (aₙ) geometrik dizisinde a₂ · a₆ = 64 ve a₆ = 32'dir. Buna göre a₁₀ kaçtır?</p>
+<p><strong>Çözüm:</strong> İndis toplamları eşit olduğundan a₂ · a₆ = a₄² ve a₄² = 64 olur. Terimler pozitif olduğundan a₄ = 8'dir. r² = a₆ / a₄ = 32 / 8 = 4 ve terimler pozitif olduğundan r = 2'dir. a₁₀ = a₆ · r⁴ = 32 · 16 = 512 bulunur.</p>
+<p><strong>Sonuç:</strong> 512</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce Aritmetik Dizi konu özetini, ardından Geometrik Dizi konu özetini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Her testten önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>Aritmetik Dizi'nin 30 soruluk testini 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı süreci Geometrik Dizi özeti ve 30 soruluk testi (yine 50 dakika) için tekrarla.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin aₙ ile Sₙ'yi karıştırmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Aritmetik ve geometrik dizi nasıl ayırt edilir?</h3>
+<p>Ardışık terimlerin farkı sabitse aritmetik, oranı sabitse geometriktir. Her adımda "sabit miktar eklenme" aritmetik, "sabit oranda artış ya da azalış" geometrik dizi demektir.</p>
+
+<h3>Araya terim yerleştirirken neden k + 1 ile böleriz?</h3>
+<p>k terim yerleştirilince a ile b arasında k + 1 aralık oluşur ve her aralık d kadardır. Bu yüzden d = (b − a) / (k + 1) olur.</p>
+
+<h3>aₙ = Sₙ − Sₙ₋₁ formülü her n için geçerli midir?</h3>
+<p>Hayır, n ≥ 2 için geçerlidir. a₁ ayrıca a₁ = S₁ ile bulunur; sonra bulduğun genel terimin n = 1 için de doğru olup olmadığını kontrol et.</p>
+
+<h3>Geometrik dizide r negatif olabilir mi?</h3>
+<p>Evet. Bu durumda terimlerin işareti sırayla değişir. Soru "terimleri pozitif" diyorsa r &gt; 0 alınır.</p>
+
+<p>Konu özetleri için <a href="https://pdf.mustafaktoriyel.com/k/ayt-aritmetik-dizi-konu-ozeti/">Aritmetik Dizi konu özeti sayfasına</a> ve <a href="https://pdf.mustafaktoriyel.com/k/ayt-geometrik-dizi-konu-ozeti/">Geometrik Dizi konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=AYT">tüm AYT PDF'lerine</a> göz atabilirsin.</p>
