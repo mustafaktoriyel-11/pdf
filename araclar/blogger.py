@@ -3,7 +3,8 @@
 BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN, BLOGGER_BLOG_ID.
 Değerler hiçbir zaman ekrana yazılmaz.
 
-Kullanım:  python3 araclar/blogger.py test   # salt okuma: blog adı + son 5 yazı
+Kullanım:  python3 araclar/blogger.py test    # salt okuma: blog adı + son 5 yazı
+           python3 araclar/blogger.py liste   # salt okuma: tüm yazılar (tarih, sözcük, etiket, adres)
 """
 import json, os, sys, urllib.parse, urllib.request, urllib.error
 
@@ -56,5 +57,21 @@ def test():
         print(f"  {y['published'][:10]}  {y['title']}  {y['url']}")
 
 
+def liste():
+    import re, html
+    a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID"); sayfa = None; n = 0
+    while True:
+        p = dict(maxResults=50, fetchBodies="true", status="live")
+        if sayfa: p["pageToken"] = sayfa
+        r = istek(f"/blogs/{bid}/posts", a, **p)
+        for y in r.get("items", []):
+            metin = html.unescape(re.sub(r"<[^>]+>", " ", y.get("content", "")))
+            n += 1
+            print(f"{y['published'][:10]}|{len(metin.split())}|{','.join(y.get('labels', []))}|{y['title']}|{y['url']}")
+        sayfa = r.get("nextPageToken")
+        if not sayfa: break
+    print(f"Toplam {n} yazı")
+
+
 if __name__ == "__main__":
-    {"test": test}.get(sys.argv[1] if len(sys.argv) > 1 else "test", test)()
+    {"test": test, "liste": liste}.get(sys.argv[1] if len(sys.argv) > 1 else "test", test)()
