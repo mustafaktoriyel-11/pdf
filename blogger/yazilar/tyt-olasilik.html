@@ -1,0 +1,69 @@
+<p>&nbsp;YKS Matematik'in en çok soru sorulan konularından biri olan Temel Olaslık konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.</p><p><a href="https://drive.google.com/file/d/11rlbpBm4NK_8De_SssZE5H-v1Y7qaIVf/view?usp=drivesdk" target="_blank">Olasılık Konu Özeti İçin TIKLA</a><br /></p><p><a href="https://drive.google.com/file/d/138wQfr94Us2uCTffqNLC-3wLscgnTy3z/view?usp=drivesdk" target="_blank">Olasılık 30 Yeni Nesil Soru İçin TIKLA</a><br /></p>
+
+<p>Olasılık, TYT'de zar, para, torba ve tablo gibi günlük durumlar üzerinden sorulur; hesap genellikle kısadır ama doğru olayı seçmek dikkat ister. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Deney, örnek uzay, olay</h2>
+<p>Sonucu önceden kesin bilinmeyen işleme deney, tüm olası sonuçların kümesine örnek uzay denir. İstenen sonuçlardan oluşan alt küme olaydır. Sonuçların eşit olasılıklı olduğu durumda P(A) = s(A) / s(E) olur ve 0 ≤ P(A) ≤ 1 sağlanır. Bir zar atılınca örnek uzayda 6, iki zar atılınca 36, üç madeni para atılınca 8 sonuç vardır. Torbada bilinmeyen bir sayı varsa olasılık eşitliğinden denklem kurarsın; bilinmeyen sayma sayısı olduğundan bulduğun değerin tam sayı ve pozitif çıkması gerekir.</p>
+
+<h2>Kesin, imkânsız ve tümleyen olay</h2>
+<p>Mutlaka gerçekleşen olayın olasılığı P(E) = 1, hiçbir zaman gerçekleşmeyen olayın olasılığı P(∅) = 0'dır. Bir olayın gerçekleşmemesi tümleyen olaydır: P(A') = 1 − P(A). “En az bir”, “hiç olmaması”, “farklı gelmesi” gibi ifadelerde doğrudan saymak yerine tümleyeni hesaplayıp 1'den çıkarmak çoğu zaman daha kısadır. Örneğin “en az bir” olasılığı 1 − P(hiç) biçiminde bulunur.</p>
+
+<h2>İki zar ve çark tabloları</h2>
+<p>İki zarın sonuçlarını 6 × 6'lık tabloda göstermek sayımı güvenli yapar. Toplamı 7 olan sonuçlar tablonun bir köşegenini oluşturur ve 6 tanedir; iki zarın aynı gelmesi de 6 sonuçtur. İki çarkta sonuç sayısı, dilim sayılarının çarpımıdır. Zarlar ya da çarklar ayırt edilebiliyorsa (1, 2) ile (2, 1) farklı sonuçlardır.</p>
+
+<h2>Birleşim ve bağımsız olaylar</h2>
+<p>İki olaydan en az birinin gerçekleşmesi için P(A ∪ B) = P(A) + P(B) − P(A ∩ B) kullanılır; ortak kısım iki kez sayıldığı için bir kez çıkarılır. Olaylar ayrıksa, yani A ∩ B = ∅ ise P(A ∪ B) = P(A) + P(B) olur. Bağımsız olaylarda biri diğerinin olasılığını değiştirmez ve P(A ∩ B) = P(A) · P(B) yazılır. Ayrık olay ile bağımsız olay aynı şey değildir: olasılıkları sıfırdan farklı iki ayrık olay bağımsız olamaz, çünkü ikisinin birlikte gerçekleşme olasılığı 0'dır. Soruda “veya” görürsen birleşimi, “ve” görürsen kesişimi düşün. Geri atılan çekimlerde ve ayrı atışlarda olasılıklar değişmez, bu yüzden çarpılır.</p>
+
+<h2>Geri atılmadan çekme (ağaç şeması)</h2>
+<p>Çekilen top torbaya geri konmuyorsa ikinci çekişte hem toplam top sayısı hem de çekilen renkteki top sayısı azalır. Ağaç şemasında bir yolun olasılığı, o yoldaki dalların olasılıklarının çarpımıdır. İstenen sonuca giden birden çok yol varsa bu yolların olasılıkları toplanır. Aynı anda iki top çekmek, sıra önemsenmeden geri atılmadan çekmeye denktir.</p>
+
+<h2>Sayma yöntemleriyle olasılık</h2>
+<p>Olasılık = istenen sıralama ya da seçim sayısı ÷ tüm sıralama ya da seçim sayısıdır. Seçimde C(n, r), sıralamada n! kullanılır. Yan yana durması istenenleri tek blok say, sonra blok içindeki sıralamayı ayrıca çarp. Rakamları farklı sayı sorularında en çok kısıtı olan basamaktan başla.</p>
+
+<h2>Tablo ve koşullu olasılık</h2>
+<p>“B olduğu bilindiğine göre A'nın olasılığı” ifadesinde örnek uzay B'ye daralır: P(A | B) = s(A ∩ B) / s(B). Tabloda bu, yalnızca o satırı ya da sütunu paydaya almaktır. Genel yazılış P(A | B) = P(A ∩ B) / P(B) biçimindedir ve P(B) ≠ 0 olmalıdır.</p>
+
+<h2>Geometrik olasılık</h2>
+<p>Noktanın ya da zamanın rastgele ve her yerde eşit olasılıkla seçildiği durumlarda olasılık, istenen uzunluğun (ya da alanın) toplam uzunluğa (ya da alana) oranıdır. Hedef tahtasında boyalı alan ÷ tüm alan, otobüs beklemede uygun süre ÷ periyot hesaplanır. Alanı bulurken şekli bilinen parçalara ayır.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> Ayırt edilebilen iki hilesiz zar birlikte atılıyor. Üst yüzlere gelen sayıların çarpımının 12 olma olasılığı kaçtır?</p>
+<p><strong>Çözüm:</strong> Örnek uzayda 6 · 6 = 36 sonuç vardır. Çarpımı 12 olan sonuçlar (2, 6), (3, 4), (4, 3) ve (6, 2) ikilileridir; (1, 12) gibi bir sonuç zar üzerinde yoktur. İstenen sonuç sayısı 4 olduğundan olasılık 4/36 = 1/9 olur.</p>
+<p><strong>Sonuç:</strong> 1/9</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> Ayırt edilebilen iki hilesiz zar birlikte atılıyor. Sayıların toplamının 8 olması ya da iki zarın aynı gelmesi olasılığı kaçtır?</p>
+<p><strong>Çözüm:</strong> Toplamı 8 olanlar (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) olmak üzere 5 sonuçtur. Zarların aynı geldiği 6 sonuç vardır. İkisinde de bulunan sonuç (4, 4) olduğundan birleşimde bir kez çıkarılır: 5 + 6 − 1 = 10 sonuç. Olasılık 10/36 = 5/18 bulunur.</p>
+<p><strong>Sonuç:</strong> 5/18</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> Bir torbada 5 kırmızı ve 3 mavi bilye vardır. Torbadan sırayla, geri atmadan iki bilye çekiliyor. İkinci bilyenin mavi olduğu bilindiğine göre birinci bilyenin kırmızı olma olasılığı kaçtır?</p>
+<p><strong>Çözüm:</strong> İkinci bilyenin mavi olduğu iki yol vardır. Kırmızı sonra mavi: 5/8 · 3/7 = 15/56. Mavi sonra mavi: 3/8 · 2/7 = 6/56. İkinci bilyenin mavi olma olasılığı 15/56 + 6/56 = 21/56'dır. Koşullu olasılık P(A | B) = P(A ∩ B) / P(B) olduğundan (15/56) ÷ (21/56) = 15/21 = 5/7 bulunur.</p>
+<p><strong>Sonuç:</strong> 5/7</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin “veya” sorusunda ortak kısmı çıkarmayı unutmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Ayrık olay ile bağımsız olay aynı mıdır?</h3>
+<p>Hayır. Ayrık olaylar aynı anda gerçekleşemez, yani A ∩ B = ∅ olur. Bağımsız olaylarda ise biri diğerinin olasılığını değiştirmez ve P(A ∩ B) = P(A) · P(B) olur.</p>
+
+<h3>Ne zaman 1 − P(A) yoluna gitmeliyim?</h3>
+<p>“En az bir”, “hiç olmayan” ve “farklı gelen” gibi ifadelerde istenen durumları saymak uzun sürer. Bu durumda olmayanı hesaplayıp 1'den çıkar.</p>
+
+<h3>Geri atılan ve atılmayan çekimlerde fark nedir?</h3>
+<p>Geri atılırsa her çekişte torba aynıdır ve olasılıklar çarpılır. Geri atılmazsa ikinci çekişte hem toplam hem de çekilen renkteki sayı azalır; payı ve paydayı buna göre güncellemelisin.</p>
+
+<h3>Olasılık hiç 1'den büyük olabilir mi?</h3>
+<p>Hayır. Her olay için 0 ≤ P(A) ≤ 1 olur. Hesabın 1'den büyük çıkıyorsa bir sonucu birden fazla kez saymışsındır.</p>
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/tyt-olasilik-konu-ozeti/">Olasılık konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>
