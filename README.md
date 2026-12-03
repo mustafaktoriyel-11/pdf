@@ -36,3 +36,10 @@ Yazıya, istenen yere:
 ```
 
 Kart kapak, başlık ve "Göz at" / "İndir" düğmelerini gösterir; "Göz at" görüntüleyiciyi yazının içinde açar. Sitenin gece modu (`html.mf-gece`) desteklenir.
+
+## Toplu ekleme (önerilen)
+1. PDF'leri GitHub'da depo köküne yükle (Add file → Upload files). Dosya adında `Test` geçen test, geçmeyen konu özeti sayılır.
+2. Depo kökünde `python3 araclar/ekle.py` çalıştır: sınav/ders/konu ilk sayfadaki başlıktan okunur, dosya `dosya/<tyt|ayt|sınıf>/` altına taşınır, kapak üretilir, `liste.json` güncellenir, özet ile test eşleştirilir.
+3. Eski Google Drive bağlantılarının yazılarda otomatik karta dönmesi için kayda `"drive": ["<Drive dosya kimliği>"]` eklenir. Eski id'ler `"takma"` alanında tutulur.
+
+Katalog bağlantıları: `/?s=TYT`, `/?s=AYT`, `/?s=Yazılı`, arama için `/?q=integral`.

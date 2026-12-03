@@ -32,7 +32,7 @@ async function basla(){
   let liste;
   try{const r=await fetch('../liste.json');if(!r.ok)throw 0;liste=await r.json();}
   catch(e){hataGoster('Liste yüklenemedi','Bağlantını kontrol edip sayfayı yenile.',[{ad:'PDF kataloğu',href:katalogHref()}]);return;}
-  const m=(liste.pdfler||[]).find(p=>p.id===ID);
+  const m=(liste.pdfler||[]).find(p=>p.id===ID||(p.takma||[]).includes(ID));
   if(!m){hataGoster('PDF bulunamadı','Aradığın PDF listede yok ya da bağlantı hatalı.',[{ad:'PDF kataloğuna dön',href:katalogHref()}]);document.title='PDF bulunamadı | MustaFaktoriyel';return;}
   const url=new URL('../'+m.dosya,location.href).href;
   document.title=m.baslik+' | MustaFaktoriyel';
@@ -40,6 +40,12 @@ async function basla(){
   const ind=$('indir');ind.href=url;ind.setAttribute('download',m.id+'.pdf');
   if(m.bolumler&&m.bolumler.length&&!GOM){
     const ul=$('bolListe');m.bolumler.forEach(b=>{const li=document.createElement('li');li.textContent=b;ul.appendChild(li);});$('bol').hidden=false;
+  }
+  const il=m.ilgili&&(liste.pdfler||[]).find(p=>p.id===m.ilgili);
+  if(il&&!GOM){
+    const d=document.createElement('div');d.className='ilgili';const a=document.createElement('a');
+    a.href='?d='+encodeURIComponent(il.id);a.textContent=(il.tur==='Konu özeti'?'Konu özetine geç':'Testine geç')+' →';
+    d.appendChild(a);$('bol').insertAdjacentElement('afterend',d);
   }
   $('paylas').disabled=false;
   $('paylas').addEventListener('click',()=>paylas(m));

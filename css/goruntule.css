@@ -32,3 +32,4 @@ html.gom #geri,html.gom #tema{display:none}
 html.gom .ar-baslik{font-size:14px}
 html.gom .ar-grup:first-of-type{display:flex}
 @media(max-width:480px){html.gom #eksi,html.gom #arti{display:none}html.gom #sigdir{display:none}}
+.ilgili{display:flex;align-items:center;gap:8px;padding:8px 16px 10px;background:var(--lac);border-top:1px solid rgba(255,255,255,.1)}.ilgili a{color:#fff;background:rgba(255,138,31,.22);border:1.5px solid #FF8A1F;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center;gap:6px}.ilgili a:hover{background:rgba(255,138,31,.35)}

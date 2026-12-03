@@ -3,18 +3,20 @@
   mfTemaDugme(document.getElementById('tema'));
   var izgara=document.getElementById('izgara'),bos=document.getElementById('bos'),hata=document.getElementById('hata'),
       ara=document.getElementById('ara'),durum=document.getElementById('durum'),cipler=document.getElementById('cipler');
-  var liste=[],sinif='';
+  var liste=[],filtre='';
+  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık'};
   function tr(s){return String(s||'').toLocaleLowerCase('tr');}
   function boyut(kb){return kb>=1024?(kb/1024).toLocaleString('tr',{maximumFractionDigits:1})+' MB':kb+' KB';}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function etiket(p){return (p.sinif?[p.sinif+'. Sınıf',p.ders]:[p.sinav,p.ders]).join(' · ');}
   function kart(p){
     var li=el('li','kart');
     var a=el('a','kart-ac');a.href='g/?d='+encodeURIComponent(p.id);a.setAttribute('aria-label',p.baslik+' dosyasını aç');
     var r=el('div','kart-r'),im=new Image();im.src=p.kapak;im.alt=p.baslik+' kapak sayfası';im.loading='lazy';im.width=497;im.height=702;r.appendChild(im);
     var g=el('div','kart-g');
     g.appendChild(el('span','kart-t',p.tur));
-    g.appendChild(el('h2','kart-b',p.baslik));
-    g.appendChild(el('div','kart-s',p.sinif+'. Sınıf · '+p.sinav+' · '+p.unite));
+    g.appendChild(el('h3','kart-b',p.baslik));
+    g.appendChild(el('div','kart-s',etiket(p)));
     var m=el('div','kart-m');if(p.soru)m.appendChild(el('span','',p.soru+' soru'+(p.sure_dk?' · '+p.sure_dk+' dk':'')));m.appendChild(el('span','',p.sayfa+' sayfa'));m.appendChild(el('span','',boyut(p.boyut_kb)));g.appendChild(m);
     a.appendChild(r);a.appendChild(g);li.appendChild(a);
     var d=el('a','dgm dgm-c kart-i');d.href=p.dosya;d.setAttribute('download','');d.setAttribute('aria-label',p.baslik+' dosyasını indir');
@@ -23,11 +25,12 @@
     return li;
   }
   function ciz(){
-    var q=tr(ara.value.trim()),n=0;
+    var q=tr(ara.value.trim()),n=0,son=null;
     izgara.textContent='';
     liste.forEach(function(p){
-      if(sinif&&String(p.sinif)!==sinif)return;
-      if(q){var h=tr([p.baslik,p.unite,p.ders,p.tur].concat(p.bolumler||[]).join(' '));if(h.indexOf(q)<0)return;}
+      if(filtre&&p.sinav!==filtre)return;
+      if(q){var h=tr([p.baslik,p.unite,p.ders,p.tur,p.sinav,p.sinif?p.sinif+'. sınıf':''].concat(p.bolumler||[]).join(' '));if(h.indexOf(q)<0)return;}
+      if(p.sinav!==son){son=p.sinav;var gl=el('li','grup');gl.appendChild(el('h2','',GRUP[p.sinav]||p.sinav));izgara.appendChild(gl);}
       izgara.appendChild(kart(p));n++;
     });
     bos.hidden=n>0;bos.textContent=liste.length?'Aramana uygun PDF bulunamadı.':'Henüz PDF eklenmedi.';
@@ -35,12 +38,17 @@
   }
   cipler.addEventListener('click',function(e){
     var b=e.target.closest('.cip');if(!b)return;
-    sinif=b.dataset.s;
-    [].forEach.call(cipler.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});
-    ciz();
+    sec(b.dataset.s);
+    try{var u=new URL(location.href);if(filtre)u.searchParams.set('s',filtre);else u.searchParams.delete('s');history.replaceState(null,'',u);}catch(e){}
   });
+  function sec(s){
+    filtre=s||'';
+    [].forEach.call(cipler.children,function(c){c.setAttribute('aria-pressed',c.dataset.s===filtre?'true':'false');});
+    ciz();
+  }
   ara.addEventListener('input',ciz);
+  (function(){var u=new URLSearchParams(location.search);var s=u.get('s');if(s&&GRUP[s])filtre=s;if(u.get('q'))ara.value=u.get('q');})();
   fetch('liste.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
-    liste=(j.pdfler||[]).slice().sort(function(a,b){return String(b.eklenme).localeCompare(String(a.eklenme));});ciz();
+    liste=j.pdfler||[];sec(filtre);
   }).catch(function(){hata.hidden=false;});
 })();
