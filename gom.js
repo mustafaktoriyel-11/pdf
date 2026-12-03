@@ -76,9 +76,10 @@
     return s;
   }
   function bosMu(n){if(!n)return false;if(n.nodeType===3)return !n.textContent.trim();return n.nodeType===1&&n.tagName==='BR';}
+  function bul(liste,id){return liste.filter(function(p){return p.id===id||(p.takma||[]).indexOf(id)>-1;})[0];}
   function donustur(liste,bag){
     var bulunan={};
-    [].forEach.call(document.querySelectorAll('div.mf-pdf[data-pdf]'),function(d){bulunan[d.getAttribute('data-pdf')]=1;});
+    [].forEach.call(document.querySelectorAll('div.mf-pdf[data-pdf]'),function(d){var m=bul(liste,d.getAttribute('data-pdf'));if(m)bulunan[m.id]=1;});
     bag.forEach(function(x){
       var m=liste.filter(function(p){return (p.drive||[]).indexOf(x.id)>-1;})[0];
       if(!m||!x.a.parentNode)return;
@@ -103,7 +104,7 @@
       [].forEach.call(l,function(kap){
         if(kap.getAttribute('data-mf-hazir'))return;
         var id=kap.getAttribute('data-pdf');
-        var m=liste.filter(function(p){return p.id===id||(p.takma||[]).indexOf(id)>-1;})[0];
+        var m=bul(liste,id);
         kap.setAttribute('data-mf-hazir','1');
         if(m)kur(kap,m);else{kap.textContent='';kap.appendChild(el('div','mf-pdf-hata','PDF bulunamadı: '+id));}
       });

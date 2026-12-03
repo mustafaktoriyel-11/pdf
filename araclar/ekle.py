@@ -26,7 +26,7 @@ SIRA = {
 def cal(*a): return subprocess.run(a, capture_output=True, text=True, check=True).stdout
 
 def slug(s):
-    s = s.replace('ı','i').replace('İ','i')
+    s = re.sub(r'[^\w]+', '-', s.replace('ı','i').replace('İ','i'))   # – gibi işaretler de ayırıcı olsun
     s = unicodedata.normalize('NFKD', s).encode('ascii','ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+','-', s).strip('-')
 
