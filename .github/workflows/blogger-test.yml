@@ -2,7 +2,7 @@ name: Blogger API testi (salt okuma)
 on:
   workflow_dispatch:
   push:
-    branches: [claude/blogger-api-setup-d3k05p]
+    branches: [claude/blogger-api-setup-d3k05p, claude/site-devir-section-10-oto50i]
     paths: [araclar/blogger.py, .github/workflows/blogger-test.yml]
 permissions:
   contents: read

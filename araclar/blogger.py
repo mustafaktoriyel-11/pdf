@@ -5,8 +5,14 @@ Değerler hiçbir zaman ekrana yazılmaz.
 
 Kullanım:  python3 araclar/blogger.py test    # salt okuma: blog adı + son 5 yazı
            python3 araclar/blogger.py liste   # salt okuma: tüm yazılar (tarih, sözcük, etiket, adres)
+           python3 araclar/blogger.py yedek                       # tüm yazı+sayfa -> blogger-yedek/
+           python3 araclar/blogger.py getir <postId> [cikti.html] # yazı içeriğini dosyaya yaz
+           python3 araclar/blogger.py guncelle <postId> <html> [--kuru]  # yalnız content (korumalı)
+           python3 araclar/blogger.py ekle <json>                 # yalnız TASLAK olarak yeni yazı
+           python3 araclar/blogger.py is <is.json>                # iş listesi
+Yayınlama/silme/geri alma uç noktaları kullanılmaz.
 """
-import json, os, sys, urllib.parse, urllib.request, urllib.error
+import json, os, re, sys, datetime, urllib.parse, urllib.request, urllib.error
 
 API = "https://www.googleapis.com/blogger/v3"
 
@@ -34,7 +40,7 @@ def erisim_anahtari():
 
 
 def istek(yol, anahtar, yontem="GET", govde=None, **param):
-    url = API + yol + ("?" + urllib.parse.urlencode(param) if param else "")
+    url = API + yol + ("?" + urllib.parse.urlencode(param, doseq=True) if param else "")
     veri = json.dumps(govde).encode() if govde is not None else None
     r = urllib.request.Request(url, data=veri, method=yontem, headers={
         "Authorization": "Bearer " + anahtar, "Content-Type": "application/json"})
@@ -73,5 +79,142 @@ def liste():
     print(f"Toplam {n} yazı")
 
 
+YEDEK = "blogger-yedek"
+
+
+def _yaz_json(yol, veri):
+    os.makedirs(os.path.dirname(yol), exist_ok=True)
+    with open(yol, "w", encoding="utf-8") as f:
+        json.dump(veri, f, ensure_ascii=False, indent=2)
+
+
+def _id(d):
+    if not re.fullmatch(r"\d+", str(d)):
+        sys.exit(f"HATA: geçersiz kimlik: {d!r}")
+    return str(d)
+
+
+def _sayfalar(yol, a, **p):
+    tok = None
+    while True:
+        q = dict(p, maxResults=50)
+        if tok: q["pageToken"] = tok
+        r = istek(yol, a, **q)
+        yield from r.get("items", [])
+        tok = r.get("nextPageToken")
+        if not tok: break
+
+
+def yedek():
+    a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID"); n = {"posts": 0, "pages": 0}
+    for y in _sayfalar(f"/blogs/{bid}/posts", a, fetchBodies="true", view="ADMIN",
+                       status=["live", "draft", "scheduled"]):
+        _yaz_json(f"{YEDEK}/posts/{_id(y['id'])}.json", y); n["posts"] += 1
+    for y in _sayfalar(f"/blogs/{bid}/pages", a, fetchBodies="true", view="ADMIN",
+                       status=["live", "draft"]):
+        _yaz_json(f"{YEDEK}/pages/{_id(y['id'])}.json", y); n["pages"] += 1
+    print(f"Yedek: {n['posts']} yazı + {n['pages']} sayfa = {n['posts'] + n['pages']} dosya yazıldı ({YEDEK}/)")
+
+
+def _yazi(a, post):
+    return istek(f"/blogs/{_env('BLOGGER_BLOG_ID')}/posts/{_id(post)}", a, view="ADMIN")
+
+
+def getir(post, cikti=None):
+    a = erisim_anahtari(); y = _yazi(a, post)
+    cikti = cikti or f"{YEDEK}/getir/{_id(post)}.html"
+    os.makedirs(os.path.dirname(cikti) or ".", exist_ok=True)
+    with open(cikti, "w", encoding="utf-8") as f:
+        f.write(y.get("content", ""))
+    print(f"Yazıldı: {cikti} ({len(y.get('content', ''))} karakter) - {y.get('title')}")
+
+
+_DRIVE = ("drive.google.com", "docs.google.com")
+
+
+def koruma_eksikleri(eski, yeni):
+    """Eski HTML'deki mf-pdf div etiketleri, drive/docs href'leri ve img src'leri yenide yoksa listeler."""
+    eksik = []
+    for t in re.findall(r"<div\b[^>]*\bclass\s*=\s*[\"'][^\"']*\bmf-pdf\b[^\"']*[\"'][^>]*>", eski, re.I):
+        if t not in yeni: eksik.append("mf-pdf: " + t)
+    yeni_href = set(re.findall(r"href\s*=\s*[\"']([^\"']*)[\"']", yeni, re.I))
+    for h in re.findall(r"href\s*=\s*[\"']([^\"']*)[\"']", eski, re.I):
+        if any(d in h for d in _DRIVE) and h not in yeni_href: eksik.append("href: " + h)
+    yeni_src = set(re.findall(r"<img\b[^>]*?\bsrc\s*=\s*[\"']([^\"']*)[\"']", yeni, re.I | re.S))
+    for sr in re.findall(r"<img\b[^>]*?\bsrc\s*=\s*[\"']([^\"']*)[\"']", eski, re.I | re.S):
+        if sr not in yeni_src: eksik.append("img src: " + sr)
+    return list(dict.fromkeys(eksik))
+
+
+def guncelle(post, dosya, kuru=False, a=None):
+    with open(dosya, encoding="utf-8") as f:
+        yeni = f.read()
+    a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+    y = _yazi(a, post)
+    z = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    _yaz_json(f"{YEDEK}/once/{_id(post)}-{z}.json", y)
+    eksik = koruma_eksikleri(y.get("content", ""), yeni)
+    if eksik:
+        print(f"KORUMA: {len(eksik)} öğe yeni HTML'de eksik, gönderilmedi:")
+        for e in eksik: print("  -", e)
+        return False
+    if kuru:
+        print(f"KURU: koruma kontrolü geçti, PATCH gönderilmedi ({post}).")
+        return True
+    r = istek(f"/blogs/{bid}/posts/{_id(post)}", a, "PATCH", {"content": yeni})
+    print(f"Güncellendi: {r.get('url')}  updated={r.get('updated')}")
+    return True
+
+
+def ekle(dosya, a=None):
+    with open(dosya, encoding="utf-8") as f:
+        j = json.load(f)
+    if "content_dosya" in j:
+        with open(os.path.join(os.path.dirname(dosya), j["content_dosya"]) if not os.path.exists(j["content_dosya"]) else j["content_dosya"], encoding="utf-8") as f:
+            j["content"] = f.read()
+    if not j.get("title") or "content" not in j:
+        sys.exit("HATA: json'da title ve content/content_dosya gerekli.")
+    a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+    govde = {"title": j["title"], "content": j["content"], "labels": j.get("labels", [])}
+    r = istek(f"/blogs/{bid}/posts/", a, "POST", govde, isDraft="true")
+    print(f"Taslak eklendi: id={r.get('id')} durum={r.get('status')} {r.get('url')}")
+    return True
+
+
+def is_listesi(dosya):
+    with open(dosya, encoding="utf-8") as f:
+        c = json.load(f)
+    kuru = bool(c.get("kuru")); a = None; n = 0
+    for i, is_ in enumerate(c.get("isler", []), 1):
+        k = is_.get("komut"); print(f"[{i}] {k} {is_.get('post', '')} {is_.get('dosya', '')}".rstrip())
+        if k == "yedek": yedek(); ok = True
+        elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
+        elif k == "guncelle":
+            a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a)
+        elif k == "ekle":
+            if kuru: print("KURU: ekle atlandı."); ok = True
+            else: a = a or erisim_anahtari(); ok = ekle(is_["dosya"], a)
+        else:
+            print(f"HATA: bilinmeyen komut: {k!r}"); ok = False
+        if not ok:
+            print(f"İş {i} başarısız, durduruldu."); sys.exit(1)
+        n += 1
+    print(f"{n} iş tamamlandı" + (" (kuru mod)" if kuru else ""))
+
+
+def _main(arg):
+    k = arg[0] if arg else "test"
+    bayrak = [x for x in arg[1:] if x.startswith("--")]
+    arg = [x for x in arg[1:] if not x.startswith("--")]
+    if k == "yedek": yedek()
+    elif k == "getir" and arg: getir(*arg[:2])
+    elif k == "guncelle" and len(arg) == 2: sys.exit(0 if guncelle(arg[0], arg[1], "--kuru" in bayrak) else 1)
+    elif k == "ekle" and arg: ekle(arg[0])
+    elif k == "is" and arg: is_listesi(arg[0])
+    elif k == "liste": liste()
+    elif k == "test": test()
+    else: sys.exit("Kullanım: bkz. dosya başı")
+
+
 if __name__ == "__main__":
-    {"test": test, "liste": liste}.get(sys.argv[1] if len(sys.argv) > 1 else "test", test)()
+    _main(sys.argv[1:])
