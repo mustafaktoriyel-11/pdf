@@ -97,6 +97,7 @@ def main():
     var = {p['id']: p for p in L['pdfler']}
     gelen = sorted(f for f in os.listdir(KOK) if f.lower().endswith('.pdf'))
     bugun = datetime.date.today().isoformat()
+    yeni = []
     for f in gelen:
         d = coz(os.path.join(KOK,f)); klasor = d.pop('klasor')
         os.makedirs(os.path.join(KOK,'dosya',klasor), exist_ok=True); os.makedirs(os.path.join(KOK,'kapak'), exist_ok=True)
@@ -106,10 +107,11 @@ def main():
         eski = var.get(d['id'], {})
         for k in ('drive','takma','ilgili'):
             if k in eski: d[k] = eski[k]
+        if not d.get('bolumler') and eski.get('bolumler'): d['bolumler'] = eski['bolumler']   # yazılılarda elle girilen konular
         d['eklenme'] = eski.get('eklenme', bugun)
         d['guncelleme'] = bugun
         if 'yazi' in eski: d['yazi'] = eski['yazi']
-        var[d['id']] = d; print('+', d['id'], '<-', f)
+        var[d['id']] = d; yeni.append(d['id']); print('+', d['id'], '<-', f)
     # konu özeti <-> test eşleşmesi
     for p in var.values():
         if 'ilgili' in p: continue
@@ -119,6 +121,7 @@ def main():
     L['pdfler'] = sorted(var.values(), key=sirala)
     open(lj,'w',encoding='utf-8').write(json.dumps(L, ensure_ascii=False, indent=1)+'\n')
     print(len(gelen), 'PDF eklendi; katalogda', len(L['pdfler']), 'PDF')
+    import etiketle; etiketle.main(yeni)            # PDF iç bilgileri: başlık, yazar, anahtar kelimeler
     import sayfalar; sayfalar.main()
 
 if __name__ == '__main__': main()

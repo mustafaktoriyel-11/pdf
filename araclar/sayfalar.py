@@ -14,9 +14,16 @@ e = lambda s: html.escape(str(s), quote=True)
 def etiket(p):
     return ' · '.join([f"{p['sinif']}. Sınıf", p['ders']] if p.get('sinif') else [p['sinav'], p['ders']])
 
+def ogretim_yili(p):
+    y, a = int(p['eklenme'][:4]), int(p['eklenme'][5:7])
+    return f"{y}–{y+1}" if a >= 8 else f"{y-1}–{y}"
+
+def yazili_adi(p):                                   # "1. Dönem 2. Yazılı" -> "1. dönem 2. yazılı"
+    return p['unite'].replace('Dönem', 'dönem').replace('Yazılı', 'yazılı')
+
 def aciklama(p):
     ne = {'Konu özeti': 'konu özeti', 'Test': 'yeni nesil test', 'Yazılı testi': 'yazılıya hazırlık testi'}.get(p['tur'], p['tur'].lower())
-    bas = (f"{p['sinif']}. sınıf {p['ders']} 1. yazılıya hazırlık {ne}" if p.get('sinif')
+    bas = (f"{p['sinif']}. sınıf {p['ders']} {yazili_adi(p)}ya hazırlık {'testi' if p['tur'] == 'Yazılı testi' else ne}, {ogretim_yili(p)}" if p.get('sinif')
            else f"{p['sinav']} {p['ders']} {p['unite']} {ne}")
     ek = []
     if p.get('soru'): ek.append(f"{p['soru']} soru" + (f", {p['sure_dk']} dakika" if p.get('sure_dk') else ''))
@@ -32,6 +39,7 @@ def sayfa(p, L):
     by = {q['id']: q for q in L}
     url = f"{SITE}k/{p['id']}/"
     baslik = p['baslik'] if not p.get('sinav') in ('TYT', 'AYT') else f"{p['sinav']} {p['baslik']}"
+    sbaslik = f"{baslik} ({ogretim_yili(p)})" if p.get('sinif') else baslik      # <title>/og:title
     il = by.get(p.get('ilgili'))
     grup = [q for q in L if q['sinav'] == p['sinav'] and q['id'] != p['id']]
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": baslik, "description": aciklama(p),
@@ -41,6 +49,12 @@ def sayfa(p, L):
           "author": {"@type": "Person", "@id": BLOG + "/#mustafa", "name": "Mustafa Gökdemir", "url": BLOG + "/"},
           "publisher": {"@type": "Organization", "@id": BLOG + "/#org", "name": "MustaFaktoriyel"}}
     if p.get('soru'): ld["numberOfQuestions"] = p['soru']
+    if p.get('bolumler'): ld["teaches"] = p['bolumler']
+    ld["datePublished"] = p['eklenme']; ld["dateModified"] = p.get('guncelleme', p['eklenme'])
+    if p.get('sinif'):
+        ld["educationalLevel"] = f"{p['sinif']}. sınıf"
+        ld["keywords"] = ', '.join([f"{p['sinif']}. sınıf {p['ders'].lower()} {yazili_adi(p)}", f"{p['sinif']}. sınıf {p['ders'].lower()} {yazili_adi(p)} soruları",
+                                    f"{p['sinif']}. sınıf {p['ders'].lower()} {yazili_adi(p)} pdf", f"{yazili_adi(p)}ya hazırlık", ogretim_yili(p)] + p.get('bolumler', []))
     if p.get('sure_dk'): ld["timeRequired"] = f"PT{p['sure_dk']}M"
     yol = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Konu PDF'leri", "item": SITE},
@@ -54,11 +68,11 @@ def sayfa(p, L):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(baslik)} PDF | MustaFaktoriyel</title>
+<title>{e(sbaslik)} PDF | MustaFaktoriyel</title>
 <meta name="description" content="{e(aciklama(p))}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{e(baslik)} PDF">
+<meta property="og:title" content="{e(sbaslik)} PDF">
 <meta property="og:description" content="{e(aciklama(p))}">
 <meta property="og:image" content="{SITE}{e(p['kapak'])}">
 <meta property="og:url" content="{url}">
