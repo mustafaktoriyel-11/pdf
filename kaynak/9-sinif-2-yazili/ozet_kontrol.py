@@ -50,4 +50,25 @@ assert 180 - 80 - 40 == 60 and sorted({"BC": 80, "AC": 40, "AB": 60}, key=lambda
 assert [x for x in range(1, 50) if x < 9 and x + 6 > 9 and x + 9 > 6] == [4, 5, 6, 7, 8]
 # hatalar kutusu
 assert abs(-2 - 2) == 4 and abs(6 - 2) == 4 and abs(0 - 2) <= 4
+
+# ---- 8. ters V ve nitel özellikler
+xs = [F(k, 4) for k in range(-80, 81)]
+f1 = lambda x: abs(x - 1) - 3          # V
+g1 = lambda x: -abs(x + 2) + 3         # ters V
+assert min(f1(x) for x in xs) == -3 and f1(F(1)) == -3
+assert max(g1(x) for x in xs) == 3 and g1(F(-2)) == 3
+assert [x for x in range(-20, 20) if f1(x) == 0] == [-2, 4] and [x for x in range(-20, 20) if g1(x) == 0] == [-5, 1]
+assert all(f1(x) > 0 for x in xs if x < -2 or x > 4) and all(f1(x) < 0 for x in xs if -2 < x < 4)
+assert all(g1(x) > 0 for x in xs if -5 < x < 1) and all(g1(x) < 0 for x in xs if x < -5 or x > 1)
+assert all(f1(a) < f1(b) for a, b in zip(xs, xs[1:]) if a >= 1) and all(f1(a) > f1(b) for a, b in zip(xs, xs[1:]) if b <= 1)
+assert all(g1(a) < g1(b) for a, b in zip(xs, xs[1:]) if b <= -2) and all(g1(a) > g1(b) for a, b in zip(xs, xs[1:]) if a >= -2)
+assert [g1(x) for x in (-6, -2, 2)] == [-1, 3, -1]   # şekildeki noktalar
+h1 = lambda x: -abs(x - 3) + 4
+assert max(h1(x) for x in xs) == 4 and h1(F(3)) == 4
+assert [x for x in range(-20, 20) if h1(x) == 0] == [-1, 7] and all(h1(x) > 0 for x in xs if -1 < x < 7)
+assert all(h1(a) < h1(b) for a, b in zip(xs, xs[1:]) if b <= 3) and all(h1(a) > h1(b) for a, b in zip(xs, xs[1:]) if a >= 3)
+# ---- 11. üçgen açıları
+assert 180 - 100 == 80 and (180 - 100) // 2 == 40 and 180 - 40 == 140 == 100 + 40
+assert 180 - 35 - 70 == 75 and 35 + 70 == 105 == 180 - 75
+assert 3 * 120 == 360 and 180 // 3 == 60 and 180 - 60 == 120
 print("tamam")

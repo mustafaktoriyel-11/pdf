@@ -59,4 +59,35 @@ f = lambda t: 2 * math.sin(3 * t) - 1
 xs_ = [i * 2 * math.pi / 30000 for i in range(30001)]
 yakin(round(max(map(f, xs_)), 6), 1); yakin(round(min(map(f, xs_)), 6), -3); yakin(f(0.0), f(2 * math.pi / 3))
 var('2π/3')
+# 14 (eski 14 -> 15). g(x) = 2cos(x - pi/6) + 1
+g = lambda t: 2 * math.cos(t - math.pi / 6) + 1
+N = 200000; xs_ = [2 * math.pi * i / N for i in range(N + 1)]
+yakin(round(max(map(g, xs_)), 6), 3); yakin(round(min(map(g, xs_)), 6), -1)
+assert abs(xs_[max(range(N + 1), key=lambda i: g(xs_[i]))] - math.pi / 6) < 1e-3
+assert abs(xs_[min(range(N + 1), key=lambda i: g(xs_[i]))] - 7 * math.pi / 6) < 1e-3
+for z in (5 * math.pi / 6, 3 * math.pi / 2): yakin(round(g(z), 9), 0)
+yakin(math.cos(2 * math.pi / 3), -0.5); yakin(math.cos(4 * math.pi / 3), -0.5)
+var('x = 5π/6, 3π/2')
+# Denklem örnekleri: aralıkta kök tarama
+def kokler(f, a, b, N=400000):
+    xs = [a + (b - a) * i / N for i in range(N + 1)]; r = []
+    for u, v in zip(xs, xs[1:]):
+        if f(u) * v * 0 == 0 and (f(u) * f(v) < 0 or abs(f(u)) < 1e-9):
+            if not r or u - r[-1] > 1e-3: r.append(u)
+    return r
+pi = math.pi
+r = kokler(lambda x: math.cos(x) - .5, 0, 2 * pi); assert len(r) == 2 and abs(r[0] - pi / 3) < 1e-3 and abs(r[1] - 5 * pi / 3) < 1e-3
+r = kokler(lambda x: math.sin(x) - math.sqrt(3) * math.cos(x), 0, 2 * pi)
+assert len(r) == 2 and abs(r[0] - pi / 3) < 1e-3 and abs(r[1] - 4 * pi / 3) < 1e-3
+r = kokler(lambda x: math.sin(2 * x) - .5, 0, pi); assert len(r) == 2 and abs(r[0] - pi / 12) < 1e-3 and abs(r[1] - 5 * pi / 12) < 1e-3
+r = kokler(lambda x: 2 * math.cos(x) ** 2 + math.cos(x), 0, 2 * pi)
+assert [round(v / pi, 3) for v in r] == [round(v, 3) for v in (1 / 2, 2 / 3, 4 / 3, 3 / 2)], r
+r = kokler(lambda x: math.sin(x) - .3, 0, 4 * pi); assert len(r) == 4
+r = kokler(lambda t: 5 + 3 * math.cos(pi * t / 4) - 5, 0, 8); assert abs(r[0] - 2) < 1e-3 and abs(r[1] - 6) < 1e-3
+var('[0, 2π]\'de 4 kök'); var('t = 6 (ikinci kez)')
+# Tablo: sin/cos/tan/cot periyot, tek-çift, sıfırlar (örnek noktalarla)
+for f, T in ((math.sin, 2 * pi), (math.cos, 2 * pi), (math.tan, pi), (lambda x: 1 / math.tan(x), pi)):
+    yakin(round(f(0.7), 9), round(f(0.7 + T), 9))
+yakin(math.sin(-.7), -math.sin(.7)); yakin(math.cos(-.7), math.cos(.7)); yakin(math.tan(-.7), -math.tan(.7))
+yakin(round(math.cos(pi / 2), 9), 0); yakin(round(1 / math.tan(pi / 2), 9), 0)
 print('tamam')
