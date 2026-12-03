@@ -1,0 +1,84 @@
+<p>&nbsp;YKS Matematik'in temel konularından biri olan Permütasyon ve Kombinasyon konuları özeti ve testleri bir arada. Önce özetleri oku, sonra testlerle kendini dene.</p><p><a href="https://drive.google.com/file/d/1MwrVx5oi_WQHiRuiiQevSa7D1poHhOyH/view?usp=drivesdk" target="_blank">Permütasyon Konu Özeti İçin TIKLA</a><br /></p><p><a href="https://drive.google.com/file/d/1LlEQrG7W-U4EOMCjwUYHwIL-Xg5Igvc5/view?usp=drivesdk" target="_blank">Permütasyon 30 Yeni Nesil Soru İçin TIKLA</a></p><p><a href="https://drive.google.com/file/d/17GAX-iU6yz_gOaHOgpqqi1tXEe0DIq_r/view?usp=drivesdk" target="_blank">Kombinasyon Konu Özeti İçin TIKLA</a><br /></p><p><a href="https://drive.google.com/file/d/1zYP0zTX6RlI0uf8c4O8R83IvEGWbThXh/view?usp=drivesdk" target="_blank">Kombinasyon 30 Yeni Nesil Soru İçin TIKLA</a><br /></p>
+<p>Permütasyon ve kombinasyon, saymayı sistemli yapmayı öğreten iki konudur. İkisini ayıran soru şudur: sıra önemliyse permütasyon, değilse kombinasyon. Bu yazıda iki özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Toplama ve çarpma yoluyla sayma</h2>
+<p>Seçenekler ayrıysa, yani “ya bu ya şu” deniyorsa sayılar toplanır. Seçimler art arda yapılıyorsa, yani “önce bu sonra şu” deniyorsa sayılar çarpılır. A'dan B'ye 3, B'den C'ye 4 yol varsa B üzerinden 3 · 4 = 12 yol vardır; doğrudan 2 yol daha varsa toplam 14 olur.</p>
+
+<h2>Faktöriyel</h2>
+<p>n! = n · (n − 1) · … · 2 · 1 ve 0! = 1! = 1'dir. n! = n · (n − 1)! olduğundan 6!/4! = 6 · 5 = 30 çıkar; (n + 1)!/(n − 1)! ifadesi (n + 1) · n'e eşittir.</p>
+
+<h2>Permütasyon</h2>
+<p>n farklı nesneden r tanesini sıralamanın yolu P(n, r) = n!/(n − r)!'dir. P(7, 3) = 7 · 6 · 5 = 210 olur. n nesnenin tamamı için P(n, n) = n! olur. Kısıtlı elemanın yerini önce seç.</p>
+
+<h2>Rakamlarla sayı yazma</h2>
+<p>İlk basamağa 0 gelemez; bu yüzden kısıtlı basamaktan başla. Çift sayı yazarken son basamağı 0 olanları ve olmayanları ayrı say, sonra topla.</p>
+
+<h2>Yan yana, ayrı ve uçlarda</h2>
+<p>Yan yana duracak kişileri tek kişi gibi say, sonra grubun içini sırala: 5 kişiden 2'si yan yana ise 4! · 2! olur. “Yan yana olmasın” koşulunda tüm durumlardan yan yana olanları çıkar. Uç ya da konum koşullarında önce o konumları yerleştir, kalanları sırala.</p>
+
+<h2>Tekrarlı permütasyon</h2>
+<p>n nesnenin n₁ tanesi aynı, n₂ tanesi aynı… ise dizilişlerin sayısı n!/(n₁! · n₂! · …) olur. ANKARA sözcüğünde 6 harf ve 3 tane A olduğundan 6!/3! = 120 dizilişi vardır. Kareli yolda 4 sağ ve 3 yukarı adımı RRRRUUU dizilişidir; sayısı 7!/(4! · 3!) = 35'tir.</p>
+
+<h2>Dairesel permütasyon</h2>
+<p>n kişinin yuvarlak bir masaya dizilişi (n − 1)! tanedir; bir kişiyi sabitleyip kalanları sıralarsın. Bileklik gibi ters çevrilince aynı olan düzenlerde (n − 1)!/2 olur. Dairesel düzende yan yana koşulunda da grubu tek kişi say: m birim kalıyorsa (m − 1)! · (grup içi diziliş sayısı) olur.</p>
+
+<h2>Tekrarlı seçim ve özel durumlar</h2>
+<p>r farklı nesne n farklı yere tekrar serbestçe yerleştirilirse nʳ durum vardır: 3 mektup, 4 kutu için 4³ = 64. Komşu bölgeler farklı renkte olacaksa her bölge için kalan renk sayılarını çarp; gerekirse durumlara ayır.</p>
+
+<h2>Kombinasyon (seçme)</h2>
+<p>Sıranın önemli olmadığı seçimlerde C(n, r) = n!/(r! · (n − r)!) = P(n, r)/r! kullanılır. 8 kişiden 3 kişilik takım C(8, 3) = 56 biçimde seçilir. Farklı gruplardan seçimlerde sayılar çarpılır: C(5, 2) · C(4, 2) = 60. Görev farklıysa permütasyon da girer: başkan, yardımcı ve kurul seçimi gibi.</p>
+
+<h2>C(n, r) özellikleri</h2>
+<p>C(n, 0) = 1, C(n, 1) = n, C(n, 2) = n(n − 1)/2 ve C(n, r) = C(n, n − r) olur. C(n, a) = C(n, b) ise a = b ya da a + b = n'dir. C(n, r) + C(n, r + 1) = C(n + 1, r + 1) ve C(n, 0) + … + C(n, n) = 2ⁿ olur.</p>
+
+<h2>Koşullu seçim: en az, dâhil, hariç</h2>
+<p>Birini mutlaka almak istiyorsan onu al, kalanlardan r − 1 tane seç. Birini hiç istemiyorsan listeden çıkar. “En az bir” koşulunda tüm seçimlerden hiç olmayanları çıkar. “Birlikte olmasınlar” koşulunda tüm seçimlerden ikisinin birlikte olduğu seçimleri çıkar.</p>
+
+<h2>Gruplama ve dağıtım</h2>
+<p>Farklı nesneleri belirli kişilere dağıtırken seçimleri çarp: 6 kitap, 3 kitaplık ve 3 kitaplık iki kişiye C(6, 3) · C(3, 3) = 20 biçimde dağıtılır. İsimsiz eşit gruplarda sonucu grup sayısının faktöriyeline böl: C(6, 2) · C(4, 2)/3! = 15. Özdeş n nesne r farklı kutuya (boş kalabilir) C(n + r − 1, r − 1) yolla dağıtılır.</p>
+
+<h2>Geometrik sayma, tokalaşma ve maç sayısı</h2>
+<p>Doğru sayısı C(n, 2)'dir; k nokta doğrusalsa C(n, 2) − C(k, 2) + 1 olur. Üçgen sayısı için C(n, 3)'ten doğrusal üçlüleri çıkar. n kenarlı çokgenin köşegen sayısı C(n, 2) − n = n(n − 3)/2'dir. n kişinin birbiriyle birer kez tokalaşması C(n, 2) tanedir. Tek devreli ligde C(n, 2), çift devrelide 2 · C(n, 2) = P(n, 2) maç vardır.</p>
+
+<h2>Dikdörtgen sayma, kareli yol, Pascal üçgeni</h2>
+<p>m yatay ve n düşey paralel doğrunun oluşturduğu dikdörtgen sayısı C(m, 2) · C(n, 2)'dir. Kareli yolda en kısa yol sayısı C(sağ + yukarı, yukarı) ile bulunur. Pascal üçgeninde her sayı üstündeki iki sayının toplamıdır ve n. satır C(n, 0), …, C(n, n) değerleridir. (x + y)ⁿ açılımında n + 1 terim vardır; katsayılar toplamı için x = y = 1 al.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> Bir kasanın şifresinin ilk iki karakteri A, B, C, D, E, F harflerinden, son iki karakteri 0, 1, …, 9 rakamlarından seçilmektedir. İki harf birbirinden farklı ve iki rakam birbirinden farklı olduğuna göre kaç farklı şifre yazılabilir?</p>
+<p><strong>Çözüm:</strong> Seçimler art arda olduğundan çarpma kuralı kullanılır. Birinci harf için 6, ikinci harf için kalan 5 seçenek vardır. Birinci rakam için 10, ikinci rakam için 9 seçenek bulunur. Toplam 6 · 5 · 10 · 9 = 2700 şifre yazılır.</p>
+<p><strong>Sonuç:</strong> 2700</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> Ali ile Ece'nin de bulunduğu 6 kişi yuvarlak bir masanın etrafına oturacaktır. Ali ile Ece yan yana oturmayacağına göre kaç farklı oturma düzeni vardır?</p>
+<p><strong>Çözüm:</strong> 6 kişinin yuvarlak masadaki tüm oturma düzenleri (6 − 1)! = 120'dir. Ali ile Ece yan yana ise ikisini tek kişi sayarız; 5 kişi (5 − 1)! = 24 biçimde oturur ve ikisi kendi aralarında 2! = 2 biçimde yer değiştirir: 24 · 2 = 48. Yan yana olmayan düzen sayısı 120 − 48 = 72'dir.</p>
+<p><strong>Sonuç:</strong> 72</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> Bir düzlemde 8 nokta verilmiştir. Bunlardan 5'i aynı doğru üzerindedir; bu 5 nokta dışında hiçbir üç nokta doğrusal değildir. Köşeleri bu noktalardan seçilen kaç farklı üçgen çizilebilir?</p>
+<p><strong>Çözüm:</strong> Sıra önemsiz olduğundan kombinasyon kullanılır. Tüm seçimler C(8, 3) = 56'dır. Aynı doğru üzerindeki 5 noktadan seçilen üç nokta üçgen oluşturmaz; bu seçimler C(5, 3) = 10 tanedir. Üçgen sayısı 56 − 10 = 46'dır.</p>
+<p><strong>Sonuç:</strong> 46</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce Permütasyon özetini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Permütasyon testini açmadan önce yukarıdaki örnekleri kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk Permütasyon testini 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Kombinasyon için aynı sırayı uygula: özet, 50 dakikalık 30 soruluk test ve cevap anahtarıyla kontrol. Önce permütasyonu, sonra kombinasyonu çalış.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin sıranın önemli olduğu bir soruda kombinasyon kullanmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Permütasyon mu kombinasyon mu kullanacağımı nasıl anlarım?</h3>
+<p>Seçilenlerin sırası sonucu değiştiriyorsa permütasyon, değiştirmiyorsa kombinasyon kullan. Başkan ile yardımcı seçmek sıralıdır; iki kişilik bir ekip seçmek ise sırasızdır.</p>
+
+<h3>Dairesel permütasyonda neden (n − 1)! alıyoruz?</h3>
+<p>Masa döndürülünce oluşan düzenler aynı sayılır. Bu yüzden bir kişiyi sabitleyip kalan n − 1 kişiyi sıralarız.</p>
+
+<h3>Tekrarlı permütasyonda neden faktöriyele bölüyoruz?</h3>
+<p>Aynı nesnelerin kendi aralarındaki yer değişimi yeni bir dizilişi oluşturmaz.Her bir aynı gruptaki nesne sayısının faktöriyeli kadar fazla saymış oluruz, o yüzden bölersin.</p>
+
+<p>Konu özetleri için <a href="https://pdf.mustafaktoriyel.com/k/tyt-permutasyon-konu-ozeti/">Permütasyon konu özeti sayfasına</a> ve <a href="https://pdf.mustafaktoriyel.com/k/tyt-kombinasyon-konu-ozeti/">Kombinasyon konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>

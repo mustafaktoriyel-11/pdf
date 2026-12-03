@@ -1,0 +1,68 @@
+<p>&nbsp;TYT Matematik'in temel konularından biri olan Mantık konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.</p><p><a href="https://drive.google.com/file/d/17IgsWzN87i2lH203PqFhag6zD5Tw0UYi/view?usp=drivesdk" target="_blank">Konu Özeti İçin TIKLA</a><br /></p><p><a href="https://drive.google.com/file/d/1VWAExmpwL4kRmCBa0nJ4-O0TN-7sv4lx/view?usp=drivesdk" target="_blank">30 Yeni Nesil Soru İçin TIKLA</a><br /></p>
+<p>Mantık, işlem yükü az ama kuralları kesin bilmeyi isteyen bir konudur. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Önerme ve doğruluk değeri</h2>
+<p>Doğru ya da yanlış olduğuna kesin hüküm verilebilen ifadeye önerme denir; doğru önerme 1, yanlış önerme 0 ile gösterilir. “7 asal sayıdır” doğru, “2 + 3 = 6” yanlış bir önermedir. Soru, emir, ünlem ve istek cümleleri ile kişiden kişiye değişen yargılar (“Bu film güzel”) önerme değildir.</p>
+
+<h2>Değil, ve, veya, ya da</h2>
+<p>p önermesinin olumsuzu p′ ile gösterilir; p ≡ 1 ise p′ ≡ 0 olur. p ∧ q (“ve”), yalnızca iki önerme de doğruysa doğrudur. p ∨ q (“veya”), en az biri doğruysa doğrudur. p ⊻ q (“ya da”), yalnızca biri doğruysa, yani değerler farklıysa doğrudur. (p′)′ ≡ p'dir; p ∧ p′ her zaman yanlış, p ∨ p′ her zaman doğrudur.</p>
+
+<h2>Koşullu önerme</h2>
+<p>p ⇒ q (“p ise q”) önermesinde p hipotez, q hükümdür. Bu önerme yalnızca p ≡ 1 ve q ≡ 0 iken yanlıştır. Şart gerçekleştiği hâlde söz tutulmazsa yalan söylenmiş olur. p ⇒ q ≡ p′ ∨ q ve (p ⇒ q)′ ≡ p ∧ q′ eşitliklerini bil. (p ∧ q′) ⇒ r yanlışsa p ∧ q′ ≡ 1 ve r ≡ 0'dır.</p>
+
+<h2>İki yönlü koşullu</h2>
+<p>p ⇔ q, iki önermenin değerleri aynıysa doğru, farklıysa yanlıştır. p ⇔ q ≡ (p ⇒ q) ∧ (q ⇒ p) olur. “p ancak ve ancak q” ifadesi bu bağlaçtır. Olumsuzu ise “ya da” bağlacıdır: (p ⇔ q)′ ≡ p ⊻ q.</p>
+
+<h2>Karşıt, ters, karşıt ters</h2>
+<p>p ⇒ q önermesinin karşıtı q ⇒ p, tersi p′ ⇒ q′, karşıt tersi q′ ⇒ p′ biçimindedir. Bunlardan yalnızca karşıt ters, p ⇒ q ile denktir. “Biletin yoksa giremezsin” (p′ ⇒ q′) önermesi, “İçeri girdiysen biletin vardır” (q ⇒ p) önermesine denktir.</p>
+
+<h2>Denklikler ve De Morgan</h2>
+<p>De Morgan kuralları (p ∧ q)′ ≡ p′ ∨ q′ ve (p ∨ q)′ ≡ p′ ∧ q′ biçimindedir. Dağılma: p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r). Yutma kuralları p ∧ (p ∨ q) ≡ p ve p ∨ (p ∧ q) ≡ p'dir. (p ⇒ q) ∧ p ≡ (p′ ∨ q) ∧ p ≡ p ∧ q sadeleştirmesi sık kullanılır.</p>
+
+<h2>Doğruluk tablosu, totoloji, çelişki</h2>
+<p>n önermeli bir ifadenin doğruluk tablosu 2ⁿ satırdır. Her satırda 1 çıkan ifadeye totoloji (p ∨ p′, p ⇒ (p ∨ q)), her satırda 0 çıkana çelişki (p ∧ p′) denir. “Kaç durumda doğru?” sorularında yanlış durumları sayıp 2ⁿ'den çıkarabilirsin.</p>
+
+<h2>Mantık devreleri</h2>
+<p>Seri bağlı anahtarlar “ve” (∧), paralel bağlı anahtarlar “veya” (∨) bağlacıdır. Kapalı anahtar 1, açık anahtar 0 sayılır; lamba yanıyorsa devrenin önermesi 1'dir. p anahtarı seri, q ile r paralel bağlıysa devre p ∧ (q ∨ r) önermesine karşılık gelir.</p>
+
+<h2>Niceleyiciler ve açık önerme</h2>
+<p>∀x “her x için” anlamına gelir; ∃x “en az bir x vardır” anlamındadır. (∀x, p(x))′ ≡ ∃x, p′(x) ve (∃x, p(x))′ ≡ ∀x, p′(x) olur. “Her öğrenci geçti” önermesinin olumsuzu “geçemeyen en az bir öğrenci vardır” biçimindedir. “Her öğrenci geçemedi” olumsuz değildir; dikkat et. Değer verilince önerme olan ifadeye açık önerme denir.</p>
+
+<h2>Mantık bulmacaları</h2>
+<p>Dürüst ve yalancı sorularında her kişi için iki durumu dene, çelişki çıkan durumu ele. “Yalnız biri doğru söylüyor” sorularında suçluyu tek tek varsay ve doğru ifadeleri say. Koşul zincirlerinde kesin bilgiden başla, karşıt tersle geriye git. p ⇒ q ve q ⇒ r ise p ⇒ r olur.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> p, q ve r önermeleri için p ≡ 1, q ≡ 0 ve r ≡ 0'dır. Buna göre (p ⇔ r′) ⊻ (q ⇒ p) önermesinin doğruluk değeri kaçtır?</p>
+<p><strong>Çözüm:</strong> r ≡ 0 olduğundan r′ ≡ 1 olur. p ⇔ r′ için 1 ⇔ 1 ≡ 1 bulunur. q ⇒ p için 0 ⇒ 1 ≡ 1'dir (hipotez yanlış). Son olarak 1 ⊻ 1 ≡ 0'dır, çünkü “ya da” yalnızca değerler farklıysa doğrudur.</p>
+<p><strong>Sonuç:</strong> 0</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> x pozitif tam sayı olmak üzere p: “x, 6'ya bölünür.” ve q: “x, 3'e bölünür.” önermeleri veriliyor. p ⇒ q önermesi ile onun karşıtı, tersi ve karşıt tersinden, her pozitif tam sayı x için doğru olanların sayısı kaçtır?</p>
+<p><strong>Çözüm:</strong> 6'ya bölünen sayı 3'e de bölünür; p ⇒ q doğrudur. Karşıt q ⇒ p için x = 9 karşı örnektir: 3'e bölünür ama 6'ya bölünmez. Ters p′ ⇒ q′ için de x = 9 uygundur: p′ ≡ 1, q′ ≡ 0 olur. İkisi de yanlıştır. Karşıt ters q′ ⇒ p′, asıl önermeye denk olduğu için doğrudur. Doğru olanlar p ⇒ q ve karşıt tersidir.</p>
+<p><strong>Sonuç:</strong> 2</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> p, q ve r önermeleri için doğruluk tablosunun 8 satırından kaç tanesinde (p ⊻ q) ⇒ r önermesi doğrudur?</p>
+<p><strong>Çözüm:</strong> Koşullu önerme yalnızca hipotez doğru, hüküm yanlışken yanlıştır. Hüküm r ≡ 0 olmalıdır ve p ⊻ q ≡ 1 olmalıdır, yani p ile q'nun değerleri farklıdır: (1, 0, 0) ve (0, 1, 0) satırları. Yanlış satır sayısı 2'dir. Doğru satır sayısı 8 − 2 = 6'dır.</p>
+<p><strong>Sonuç:</strong> 6</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Aynı hatayı iki kez yaptıysan (örneğin karşıtı karşıt tersle karıştırmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>“p ise q” neden hipotez yanlışken doğru sayılıyor?</h3>
+<p>Söz verme modelini düşün: “Yağmur yağarsa şemsiye alırım.” Yağmur yağmadıysa sözümü bozmuş olmam. Yalnızca yağmur yağdığı hâlde şemsiye almazsam sözüm yalan olur.</p>
+
+<h3>Karşıt ile karşıt ters aynı şey midir?</h3>
+<p>Hayır. p ⇒ q için karşıt q ⇒ p, karşıt ters q′ ⇒ p′'dür. Yalnızca karşıt ters, asıl önermeye denktir.</p>
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/tyt-mantik-konu-ozeti/">Mantık konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>

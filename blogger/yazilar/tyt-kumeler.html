@@ -1,0 +1,68 @@
+TYT Matematik'in temel konularından biri olan Kümeler konu özeti ve test bir arada. Önce özeti oku, sonra testle kendini dene.<div><br /><div><a href="https://drive.google.com/file/d/1b8F0cH0pdJNnfzd86NwAJz8uCgdArQYZ/view?usp=drivesdk" target="_blank">Konu Özeti İçin TIKLA</a><br /></div></div><div><br /></div><div><a href="https://drive.google.com/file/d/14OWO3jJr-S4XhwIUwzuLHOhHnR8Muv_Y/view?usp=drivesdk" target="_blank">30 Yeni Nesil Soru İçin TIKLA</a><br /></div>
+<p>Kümeler, TYT'de hem tek başına hem de sayma, mantık ve fonksiyon sorularının dili olarak karşına çıkar. Bu yazıda özetteki başlıkları sırayla toparlıyor, üç çözümlü örnek ve çalışma önerileri veriyorum.</p>
+
+<h2>Küme, eleman ve gösterimler</h2>
+<p>Küme, iyi tanımlanmış nesneler topluluğudur. Elemanlar listelenerek A = {1, 2, 3, 4} ya da ortak özellikle A = {x | x ∈ N⁺, x &lt; 5} biçiminde, ya da Venn şemasıyla gösterilir. Aynı eleman bir kez yazılır ve sıra önemli değildir. “KARADENİZ” sözcüğünün harf kümesinde 9 harf olsa da A harfi bir kez yazıldığı için 8 eleman vardır. a ∈ A, “a, A'nın elemanıdır” demektir; s(A) eleman sayısıdır. Hiç elemanı olmayan küme boş kümedir: s(∅) = 0.</p>
+
+<h2>Alt küme ve alt küme sayısı</h2>
+<p>n elemanlı bir kümenin 2ⁿ tane alt kümesi vardır; boş küme ve kümenin kendisi de bunların içindedir. Öz alt kümelerin (kendisi dışındakilerin) ve boş olmayan alt kümelerin sayısı 2ⁿ − 1'dir. Bazı koşullu sayımlar kalıp hâlindedir: k eleman mutlaka alt kümede, m eleman alt kümede yoksa 2ⁿ⁻ᵏ⁻ᵐ alt küme vardır. Belirli k elemandan en az birinin bulunduğu alt kümelerin sayısı 2ⁿ − 2ⁿ⁻ᵏ olur. r elemanlı alt küme sayısı C(n, r)'dir. Malzeme ya da sos seçimi alt küme seçimidir; hiçbir şey seçmemek boş kümedir.</p>
+
+<h2>Küme işlemleri</h2>
+<p>A ∪ B birleşimi, en az birinde olan elemanları; A ∩ B kesişimi, ikisinde birden olanları gösterir. A \ B farkı, A'da olup B'de olmayanlardır.</p>
+
+<h2>Evrensel küme, tümleme ve De Morgan</h2>
+<p>E evrensel küme olmak üzere A' = E \ A ve s(A') = s(E) − s(A) olur. De Morgan kuralları (A ∪ B)' = A' ∩ B' ve (A ∩ B)' = A' ∪ B' biçimindedir. A \ B = A ∩ B' yazılabilir. “Hiçbirinde olmayan” ifadesi (A ∪ B)' demektir.</p>
+
+<h2>İki kümede eleman sayısı</h2>
+<p>İki küme için s(A ∪ B) = s(A) + s(B) − s(A ∩ B) olur. Hiçbirinde olmayanlar s(E) − s(A ∪ B) kadardır.</p>
+
+<h2>Üç kümede Venn şeması</h2>
+<p>Üç küme için s(A ∪ B ∪ C) = s(A) + s(B) + s(C) − s(A ∩ B) − s(A ∩ C) − s(B ∩ C) + s(A ∩ B ∩ C) olur. Venn şemasını içten dışa doldur: önce üçlü kesişim, sonra yalnız iki kümenin ortak bölgeleri, en son yalnız tek kümede olan bölgeler. “İki kulübe üye” ifadesi çoğu zaman yalnız iki kulübe üye demektir; “en az iki” ise üç kulübe de üyeleri kapsar.</p>
+
+<h2>Aralıklar ve sayı doğrusunda kümeler</h2>
+<p>[a, b] aralığında uçlar dâhildir, (a, b) aralığında uçlar dâhil değildir. İki koşulun birlikte sağlanması kesişimi, en az birinin sağlanması birleşimi verir. [5, 8] aralığında 8 − 5 + 1 = 4 tam sayı vardır.</p>
+
+<h2>Katlar ve bölünebilme ile kümeler</h2>
+<p>1'den n'ye kadar k'nın katlarının sayısı n sayısının k'ya bölümünün tam kısmıdır. Ortak katlar EKOK'un katlarıdır: 4'ün ve 5'in katlarının kesişimi 20'nin katlarıdır.</p>
+
+<h2>Kartezyen çarpım</h2>
+<p>A × B = {(a, b) | a ∈ A, b ∈ B} kümesidir ve s(A × B) = s(A) · s(B) olur. (a, b) sıralı ikilidir; (1, 2) ile (2, 1) farklıdır. Genelde A × B ≠ B × A'dır. A × B'nin alt küme sayısı 2 üssü s(A) · s(B) olur.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> A = {x | x, hem 12'yi hem 20'yi bölen pozitif tam sayı} kümesinin öz alt küme sayısı kaçtır?</p>
+<p><strong>Çözüm:</strong> 12'nin pozitif bölenleri 1, 2, 3, 4, 6, 12; 20'nin pozitif bölenleri 1, 2, 4, 5, 10, 20'dir. Ortak bölenler 1, 2 ve 4'tür; A = {1, 2, 4} ve s(A) = 3 olur. Alt küme sayısı 2³ = 8, öz alt küme sayısı 8 − 1 = 7'dir.</p>
+<p><strong>Sonuç:</strong> 7</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> 1'den 100'e kadar (100 dâhil) olan pozitif tam sayılar içinde 4'ün ya da 6'nın katı olan kaç sayı vardır?</p>
+<p><strong>Çözüm:</strong> 4'ün katları 100 : 4 = 25 tanedir. 6'nın katlarının sayısı 100 : 6'nın tam kısmı olan 16'dır. Ortak katlar EKOK(4, 6) = 12'nin katlarıdır ve 100 : 12'nin tam kısmı 8'dir. Bu katlar iki kez sayıldığından birleşimde bir kez çıkarılır: 25 + 16 − 8 = 33.</p>
+<p><strong>Sonuç:</strong> 33</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> A = {1, 2, 3, 4, 5} ve B = {2, 3, 4, 6} kümeleri veriliyor. A × B kümesinin kaç elemanında (a, b) sıralı ikilisi için a + b toplamı çifttir?</p>
+<p><strong>Çözüm:</strong> Toplamın çift olması için a ile b'nin ikisi de tek ya da ikisi de çift olmalıdır. A'da tek elemanlar 1, 3, 5 (3 tane), çift elemanlar 2, 4 (2 tane); B'de tek eleman yalnız 3 (1 tane), çift elemanlar 2, 4, 6 (3 tane) bulunur. Tek ile tek: 3 · 1 = 3 ikili, çift ile çift: 2 · 3 = 6 ikili vardır. Toplam 3 + 6 = 9 ikili olur.</p>
+<p><strong>Sonuç:</strong> 9</p>
+
+<h2>Nasıl çalışmalısın?</h2>
+<ol>
+<li>Önce konu özeti PDF'ini baştan sona oku. Her kutunun köşesinde hangi test sorularına karşılık geldiği yazıyor, bunlara göz at.</li>
+<li>Testi açmadan önce yukarıdaki üç örneği kâğıtta kendin çöz, sonra çözümlerle karşılaştır.</li>
+<li>30 soruluk testi 50 dakika süre tutarak çöz. Takıldığın soruyu işaretleyip geç, süre bitince dön.</li>
+<li>Testin sonundaki cevap anahtarı ve kısa çözümlerle kontrol et. Yanlışını ya da boş bıraktığını özetteki ilgili kutuya göre tekrar et, sonra soruyu yeniden çöz.</li>
+<li>Venn sorularında şemayı kâğıda çiz. Aynı hatayı iki kez yaptıysan (örneğin kesişimi çıkarmayı unutmak) o kuralı defterine tek cümleyle yaz.</li>
+</ol>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>∈ ile ⊂ arasındaki fark nedir?</h3>
+<p>∈ bir elemanın kümeye ait olduğunu, ⊂ bir kümenin başka bir kümenin alt kümesi olduğunu gösterir. 2 ∈ {1, 2, 3} ve {2} ⊂ {1, 2, 3} doğrudur; 2 ⊂ {1, 2, 3} yazılmaz.</p>
+
+<h3>s(A ∪ B) = s(A) + s(B) formülü ne zaman geçerlidir?</h3>
+<p>Yalnızca kümelerin kesişimi boşsa, yani A ∩ B = ∅ ise.</p>
+
+<h3>Öz alt küme ile alt küme aynı şey midir?</h3>
+<p>Hayır. Alt kümeler arasında kümenin kendisi de vardır, öz alt kümeler ise kendisi dışındakilerdir. n elemanlı kümenin 2ⁿ alt kümesi, 2ⁿ − 1 öz alt kümesi vardır.</p>
+
+<p>Konu özeti için <a href="https://pdf.mustafaktoriyel.com/k/tyt-kumeler-konu-ozeti/">Kümeler konu özeti sayfasına</a>, diğer konular için <a href="https://pdf.mustafaktoriyel.com/?s=TYT">tüm TYT PDF'lerine</a> göz atabilirsin.</p>
