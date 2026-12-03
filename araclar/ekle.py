@@ -23,6 +23,8 @@ SIRA = {
          'İntegral 1','İntegral 2','İntegral 3'],
 }
 
+YAZILI = r'(?:(\d+)\.\s*Dönem\s+)?(\d+)\.\s*Yazılı'
+
 def cal(*a): return subprocess.run(a, capture_output=True, text=True, check=True).stdout
 
 def slug(s):
@@ -35,7 +37,7 @@ def coz(yol):
     sayfa = int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1))
     satir = [l.strip() for l in cal('pdftotext','-l','1',yol,'-').splitlines() if l.strip()]
     tum = ' '.join(satir)
-    ust = satir[0]                                   # "TYT Matematik • Mutlak Değer"
+    ust = next((l for l in satir if re.match(r'(TYT|AYT|\d+\.\s*Sınıf)\b', l)), satir[0])                                   # "TYT Matematik • Mutlak Değer"
     sol, _, konu = ust.partition('•'); sol, konu = sol.strip(), konu.strip()
     m = re.match(r'(TYT|AYT)\s+(.+)', sol)
     d = {'sayfa': sayfa, 'boyut_kb': round(os.path.getsize(yol)/1024)}
@@ -54,11 +56,20 @@ def coz(yol):
         d['klasor'] = d['sinav'].lower()
     else:
         s = re.match(r'(\d+)\.\s*Sınıf\s+(.+)', sol)
-        d.update(sinif=int(s.group(1)), sinav='Yazılı', ders=s.group(2), unite='1. Dönem 1. Yazılı',
+        # dönem ve yazılı no: ilk sayfadaki "[N. Dönem] M. Yazılıya Hazırlık" başlığından (dönem yoksa 1)
+        y = next((re.search(YAZILI, l) for l in satir if re.search(YAZILI, l)), None)
+        if not y: sys.exit(f"{os.path.basename(yol)}: ilk sayfada yazılı numarası bulunamadı")
+        donem, yazili = int(y.group(1) or 1), int(y.group(2))
+        d.update(sinif=int(s.group(1)), sinav='Yazılı', ders=s.group(2), unite=f"{donem}. Dönem {yazili}. Yazılı",
                  tur='Yazılı testi' if test else 'Konu özeti')
-        d['baslik'] = f"{d['sinif']}. Sınıf {d['ders']} – 1. Yazılıya Hazırlık " + ('Testi' if test else 'Konu Özeti')
+        sonek = 'hazirlik-testi' if test else 'konu-ozeti'
+        if (donem, yazili) == (1, 1):      # mevcut kayıtların id ve başlığı değişmesin
+            d['baslik'] = f"{d['sinif']}. Sınıf {d['ders']} – 1. Yazılıya Hazırlık " + ('Testi' if test else 'Konu Özeti')
+            d['id'] = slug(f"{d['sinif']}-sinif-{d['ders']}-1-yazili-{sonek}")
+        else:
+            d['baslik'] = f"{d['sinif']}. Sınıf {d['ders']} – {donem}. Dönem {yazili}. Yazılıya Hazırlık " + ('Testi' if test else 'Konu Özeti')
+            d['id'] = slug(f"{d['sinif']}-sinif-{d['ders']}-{donem}-donem-{yazili}-yazili-{sonek}")
         d['bolumler'] = []
-        d['id'] = slug(f"{d['sinif']}-sinif-{d['ders']}-1-yazili-"+('hazirlik-testi' if test else 'konu-ozeti'))
         d['klasor'] = str(d['sinif'])
     q = re.search(r'(\d+)\s+sorudan', tum) or re.search(r'Sorular\s*1\s*[–-]\s*(\d+)', tum)
     if d['tur'] != 'Konu özeti' and q: d['soru'] = int(q.group(1))
@@ -75,7 +86,10 @@ def kapak(pdf, hedef):
 def sirala(p):
     g = {'TYT':0,'AYT':1}.get(p['sinav'], 2)
     s = SIRA.get(p['sinav'], [])
-    k = s.index(p['unite']) if p['unite'] in s else (p.get('sinif',0)*10 + (1 if 'Temel' in p['ders'] else 0))
+    if p['unite'] in s: k = s.index(p['unite'])
+    else:
+        y = re.match(YAZILI, p['unite']) if p['sinav'] == 'Yazılı' else None   # sınıf, dönem, yazılı, ders
+        k = p.get('sinif',0)*1000 + ((int(y.group(1))*10 + int(y.group(2))) * 10 if y else 0) + (1 if 'Temel' in p['ders'] else 0)
     return (g, k, 0 if p['tur']=='Konu özeti' else 1)
 
 def main():
