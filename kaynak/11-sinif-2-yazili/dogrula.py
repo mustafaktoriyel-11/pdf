@@ -68,42 +68,37 @@ def _(o): return eq(o, (8 - 2) * 180 / 8)
 def _(o):
     n = 360 // 40; return eq(o, ncross(n))
 @chk(4)
-def _(o): return eq(o, [n for n in range(3, 60) if ncross(n) == 54][0])
-@chk(5)
 def _(o):
     # Kavramsal: kare = 4 dik açı + karşılıklı kenarlar paralel -> dikdörtgen. Diğerlerinin karşıt örneği var:
     # dikdörtgen 2x1 kare değil; paralelkenar 60-120 dikdörtgen değil; eşkenar dörtgen 60-120 kare değil; yamuk (tek paralel çift) paralelkenar değil.
     assert 'kare' in o[4] and 'dikdörtgen' in o[4]
     return [False, False, False, False, True]
-@chk(6)
+@chk(5)
 def _(o):
     x = (180 - 45) / 3; A = 2 * x + 30; B = x + 15; assert A + B == 180
     return eq(o, A)
-@chk(7)
+@chk(6)
 def _(o):
     # ikizkenar yamuk koordinat: taban açısı 65 -> üst taban açıları 115
     t = math.radians(65); h = math.sin(t); A = (0, 0); B = (10, 0); D = (math.cos(t), h); C = (10 - math.cos(t), h)
     assert abs(dist(A, D) - dist(B, C)) < 1e-9
     assert abs(ang(A, B, D) - 65) < 1e-9
     return eq(o, round(ang(D, A, C)))
-@chk(8)
-def _(o):
-    b = math.sqrt(13 ** 2 - 5 ** 2); return eq(o, round(5 * b, 9))
-@chk(9)
+@chk(7)
 def _(o):
     s = math.hypot(5, 12); return eq(o, 4 * s)
-@chk(10)
+@chk(8)
 def _(o):
     # Beşgenin açıları şekildeki etiketlerden: 100, 110, 120 ve 2x, x; toplamı 540. Koordinatla da kurulabilir (build'de kapandığı denetlendi).
-    for a in ('100°', '110°', '120°', '2x'): assert a in BLK[10]
+    for a in ('100°', '110°', '120°', '2x'): assert a in BLK[8]
     x = (540 - 330) / 3; return eq(o, x)
-@chk(11)
+@chk(9)
 def _(o):
     A = (0, 0); B = (15, 0); D = (0, 12); C = (10, 12)
     assert abs(dist(B, C) - 13) < 1e-9 and abs(dist(D, C) - 10) < 1e-9 and abs(dist(A, B) - 15) < 1e-9
     assert abs(ang(A, B, D) - 90) < 1e-9 and C[1] == D[1] and A[1] == B[1]  # [AB] // [DC], AD ⟂ AB
     return eq(o, shoelace([A, B, C, D]))
-@chk(12)
+@chk(10)
 def _(o):
     P5 = [(math.cos(math.radians(90 + 72 * k)), math.sin(math.radians(90 + 72 * k))) for k in range(5)]
     A, B, C, D, E = P5
@@ -115,21 +110,21 @@ def _(o):
     t = ((x1 - x3) * (y3 - y4) - (y1 - y3) * (x3 - x4)) / den
     P = (x1 + t * (x2 - x1), y1 + t * (y2 - y1))
     return eq(o, round(ang(P, B, C)))
-@chk(13)
+@chk(11)
 def _(o):
     O = (0, 0); u = (math.cos(math.radians(30)), math.sin(math.radians(30)))
     A = (-20, 0); C = (30, 0); B = (14 * u[0], 14 * u[1]); D = (-22 * u[0], -22 * u[1])
     assert abs(dist(A, C) - 50) < 1e-9 and abs(dist(B, D) - 36) < 1e-9 and abs(ang(O, B, C) - 30) < 1e-9
     assert abs(shoelace([A, B, C, D]) - 0.5 * 50 * 36 * math.sin(math.radians(30))) < 1e-9
     return eq(o, shoelace([A, B, C, D]))
-@chk(14)
+@chk(12)
 def _(o):
     ic = lambda n: (n - 2) * 180 / n
     return eq(o, [n for n in range(3, 40) if abs(2 * ic(8) + ic(n) - 360) < 1e-9][0])
-@chk(15)
+@chk(13)
 def _(o):
     n = 10; pairs = n * (n - 1) // 2; return eq(o, pairs - n)  # tüm çiftler - komşu çiftler
-@chk(16)
+@chk(14)
 def _(o):
     # I doğru (kare: 4 dik açı + 4 eşit kenar). II yanlış: deltoit. III doğru (tanım). IV yanlış: ikizkenar yamuk.
     # IV karşıt örneği: koordinatlar
@@ -142,23 +137,23 @@ def _(o):
     exp = ['Yalnız I', 'I ve III', 'I ve IV', 'II ve III', 'I, III ve IV']
     assert o == exp
     return [s == 'I ve III' for s in o]
-@chk(17)
+@chk(15)
 def _(o):
     A = (0, 0); B = (40, 0); C = (32, 6); D = (8, 6)
     assert abs(dist(A, D) - 10) < 1e-9 and abs(dist(B, C) - 10) < 1e-9 and abs(dist(D, C) - 24) < 1e-9 and abs(dist(A, B) - 40) < 1e-9
     return eq(o, shoelace([A, B, C, D]))
-@chk(18)
+@chk(16)
 def _(o):
     A = (-9, 0); B = (0, 12); C = (16, 0); D = (0, -12)
     assert abs(dist(A, B) - 15) < 1e-9 and abs(dist(C, B) - 20) < 1e-9 and abs(dist(B, D) - 24) < 1e-9 and abs(dist(A, D) - 15) < 1e-9
     return eq(o, shoelace([A, B, C, D]))
-@chk(19)
+@chk(17)
 def _(o):
     # Kavramsal: serpilme diyagramı iki NİCEL değişken ister. A: su (L) ve fatura (TL) nicel-nicel; diğerleri nitel içerir.
     nicel = [True, False, False, False, False]
     assert 'su tüketimi' in o[0] and 'cinsiyeti' in o[1] and 'göz rengi' in o[2] and 'şehir' in o[3] and 'renk' in o[4]
     return nicel
-@chk(20)
+@chk(18)
 def _(o):
     # Şekildeki noktalardan r hesapla; −0,9'a en yakın olan diyagram
     rs = {k: pearson(points('20' + k)) for k in ('I', 'II', 'III', 'IV')}
@@ -167,21 +162,21 @@ def _(o):
     assert rs['IV'] < -0.9 and rs['IV'] > -0.97 and rs['III'] > -0.6 and rs['I'] > 0.9 and abs(rs['II']) < 0.15, rs
     assert o[:4] == ['I', 'II', 'III', 'IV'] and o[4] == 'Hiçbiri'
     return [k == best for k in ('I', 'II', 'III', 'IV')] + [False]
-@chk(21)
+@chk(19)
 def _(o):
-    tbl = re.search(r'<table class="tablo"[^>]*>(.*?)</table>', BLK[21], re.S).group(1)
+    tbl = re.search(r'<table class="tablo"[^>]*>(.*?)</table>', BLK[19], re.S).group(1)
     xs = [int(v) for v in re.findall(r'<th>(\d+)</th>', tbl)]
     ys = [int(v) for v in re.findall(r'<td>(\d+)</td>', tbl)]
     r = pearson(list(zip(xs, ys))); assert r < -0.99, r
     # r'ye en yakın seçenek (geçerli: |r - seçenek| <= 0.05 ve yön doğru), diğerleri uzak
     return [abs(val(s) - r) <= 0.05 for s in o]
-@chk(22)
+@chk(20)
 def _(o):
     # Kavramsal: korelasyon != nedensellik; ortak etken (sıcak hava). E doğru.
     exp = ['yol açtığı', "%86", 'hesap hatası', 'kesinlikle', 'üçüncü bir etken']
     assert all(e in s for e, s in zip(exp, o))
     return [False, False, False, False, True]
-@chk(23)
+@chk(21)
 def _(o):
     p = points('23'); r = pearson(p)
     assert len(p) == 9 and abs(r) < 1e-12, r
@@ -190,37 +185,79 @@ def _(o):
     exp = ['eğrisel', 'hiçbir ilişki', 'negatif', 'pozitif', 'hata']
     assert all(e in s for e, s in zip(exp, o))
     return [True, False, False, False, False]
-@chk(24)
+@chk(22)
 def _(o):
     p = points('24'); r = pearson(p); assert len(p) == 12 and r > 0.9
-    m = re.search(r'r = (0,\d\d)', BLK[24]); assert abs(val(m.group(1)) - r) < 0.006, (m.group(1), r)
+    m = re.search(r'r = (0,\d\d)', BLK[22]); assert abs(val(m.group(1)) - r) < 0.006, (m.group(1), r)
     I, II, III = True, False, True   # I: eğilim doğru (r>0); II: kesinlik iddiası yanlış; III: nedensellik kanıtlamaz doğru
     sets = {'Yalnız I': (I and not II and not III), 'Yalnız II': False, 'I ve II': I and II, 'II ve III': II and III, 'I ve III': I and III and not II}
     assert list(sets) == o
     return [sets[s] for s in o]
-@chk(25)
-def _(o):
-    d = math.radians
-    v = math.sin(d(150)) * math.cos(d(300)) + math.tan(d(225)); return eq(o, v)
-@chk(26)
+@chk(23)
 def _(o):
     x, y = -0.5, math.sqrt(3) / 2; assert abs(x * x + y * y - 1) < 1e-12
     th = math.atan2(y, x) % (2 * math.pi)
-    assert 0 <= th < 2 * math.pi
     return eq(o, th)
-@chk(27)
+@chk(24)
 def _(o):
-    s = 3 / 5; c = -math.sqrt(1 - s * s); assert math.pi / 2 < math.atan2(s, c) < math.pi
-    return eq(o, s / c)
-@chk(28)
+    # f(x) = tan 2x: cos 2x = 0 olan x tanımsız
+    return [abs(math.cos(2 * val(s))) < 1e-9 for s in o]
+@chk(25)
 def _(o):
-    # f(x)=a sin(bx)+c: max 2, min -4, periyot pi
-    mx, mn, T = 2, -4, math.pi
+    # f(x)=a sin(bx)+c: max 4, min -2, periyot pi (şekildeki çizgiler)
+    mx, mn, T = 4, -2, math.pi
     a = (mx - mn) / 2; c = (mx + mn) / 2; b = 2 * math.pi / T
     f = lambda x: a * math.sin(b * x) + c
-    xs = [i * math.pi / 2000 for i in range(2001)]
-    assert abs(max(map(f, xs)) - 2) < 1e-6 and abs(min(map(f, xs)) + 4) < 1e-6 and abs(f(0) - f(math.pi)) < 1e-9
+    xs = [i * math.pi / 4000 for i in range(4001)]
+    assert abs(max(map(f, xs)) - 4) < 1e-6 and abs(min(map(f, xs)) + 2) < 1e-6 and abs(f(0) - f(math.pi)) < 1e-9
     return eq(o, a + b + c)
+@chk(26)
+def _(o):
+    # f(x) = 2 sin(x - r), ilk sıfır (artarak) x = pi/3 -> r = pi/3; [0,2pi]'de en büyük değerin x'i
+    r = math.pi / 3
+    f = lambda x: 2 * math.sin(x - r)
+    assert f(0) < 0 and abs(f(math.pi / 3)) < 1e-12 and f(0.001 + math.pi / 3) > 0
+    xs = [i * 2 * math.pi / 200000 for i in range(200001)]
+    xm = max(xs, key=f)
+    return [abs(val(s) - xm) < 1e-3 for s in o]
+def kok_kumesi(s):
+    """'{π/3 + 2kπ, 2π/3 + 2kπ}' -> [(başlangıç, adım)]"""
+    out = []
+    for t in s.strip('{}').split(','):
+        m = re.fullmatch(r'\s*(\d*)π/(\d+)\s*\+\s*(\d*)kπ\s*', t)
+        assert m, t
+        out.append((int(m.group(1) or 1) * math.pi / int(m.group(2)), int(m.group(3) or 1) * math.pi))
+    return out
+@chk(27)
+def _(o):
+    # Gerçek çözüm kümesi: [-4pi, 4pi] içinde sin x = sqrt3/2 kökleri; her seçeneğin ürettiği değerlerle kümece karşılaştır
+    hedef = math.sqrt(3) / 2
+    N = 200000; xs = [-4 * math.pi + 8 * math.pi * i / N for i in range(N + 1)]
+    gercek = set()
+    for a, b in zip(xs, xs[1:]):
+        fa, fb = math.sin(a) - hedef, math.sin(b) - hedef
+        if fa == 0 or fa * fb < 0: gercek.add(round(a, 3))
+    sonuc = []
+    for s in o:
+        uretilen = set()
+        for bas, adim in kok_kumesi(s):
+            for k in range(-20, 21):
+                x = bas + k * adim
+                if -4 * math.pi <= x <= 4 * math.pi: uretilen.add(round(x, 3))
+        # yuvarlama farkları için 0.002 toleransla eşleştir
+        ok = all(any(abs(g - u) < 0.002 for u in uretilen) for g in gercek) and all(any(abs(g - u) < 0.002 for g in gercek) for u in uretilen)
+        sonuc.append(ok)
+    return sonuc
+@chk(28)
+def _(o):
+    g = lambda x: math.sin(x) * (2 * math.sin(x) - 1)    # 2sin^2x - sin x
+    assert abs(g(1.2345) - (2 * math.sin(1.2345) ** 2 - math.sin(1.2345))) < 1e-12
+    N = 400000; xs = [2 * math.pi * i / N for i in range(N + 1)]
+    k = 0
+    for a, b in zip(xs, xs[1:]):
+        if g(a) * g(b) < 0: k += 1
+    k += sum(1 for x in (xs[0], xs[-1]) if abs(g(x)) < 1e-9)
+    return eq(o, k)
 @chk(29)
 def _(o):
     d = lambda t: 3 * math.sin(math.pi * t / 6) + 7
@@ -229,22 +266,18 @@ def _(o):
     tops = [t for t in ts[1:-1] if d(t) >= d(t - .01) and d(t) > d(t + .01) and d(t) > 9.99]
     T = tops[1] - tops[0]
     assert abs(mn - 4) < 1e-4 and abs(T - 12) < 0.02, (mn, T)
-    exp = [(4, 12), (4, 6), (7, 12), (10, 12), (10, 6)]
+    exp = [(4, 6), (4, 12), (7, 12), (10, 12), (10, 6)]
     got = [tuple(int(v) for v in re.findall(r'(\d+)', s)) for s in o]
     assert got == exp, got
     return [abs(a - mn) < 1e-3 and abs(b - T) < 0.05 for a, b in exp]
 @chk(30)
 def _(o):
-    h = lambda t: 11 + 10 * math.sin(math.pi * t / 15)
-    ts = [i / 100 for i in range(0, 18001)]
-    mx = max(h(t) for t in ts)
-    pk = [t for t in ts[1:-1] if h(t) >= h(t - .01) and h(t) > h(t + .01) and h(t) > 20.99]
-    T = pk[1] - pk[0]; tur = round(180 / T)
-    assert abs(T - 30) < 0.02 and tur == 6 and abs(mx - 21) < 1e-3
-    exp = [(3, 11), (3, 21), (6, 10), (12, 21), (6, 21)]
-    got = [tuple(int(v) for v in re.findall(r'(\d+)', s)) for s in o]
-    assert got == exp, got
-    return [a == tur and abs(b - mx) < 1e-3 for a, b in exp]
+    h = lambda t: 11 + 10 * math.sin(math.pi * t / 15) - 16
+    N = 300000; ts = [30 * i / N for i in range(N + 1)]
+    ham = [a for a, b in zip(ts, ts[1:]) if h(a) * h(b) <= 0]
+    kokler = [x for i, x in enumerate(ham) if i == 0 or x - ham[i - 1] > 0.01]
+    assert len(kokler) == 2 and abs(kokler[0] - 2.5) < 1e-3, kokler
+    return [abs(val(s) - kokler[1]) < 1e-3 for s in o]
 
 ok = 0
 for n in range(1, 31):
