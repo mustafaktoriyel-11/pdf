@@ -2,7 +2,9 @@
 """10. Sınıf 1. Dönem 2. Yazılıya Hazırlık Testi - bağımsız doğrulama.
 test.html içindeki şıkları ve cevap anahtarını okur; her sorunun doğru şıkkını Python ile hesaplar,
 anahtarla karşılaştırır ve diğer dört şıkkın YANLIŞ olduğunu da denetler.
-Kullanım: python3 dogrula.py   (sonuç: 30/30)"""
+Kullanım: python3 dogrula.py   (sonuç: 30/30)
+Soru numaraları: eski taslaktaki 2, 21, 25 çıkarıldı; yerlerine sinüs/kosinüs/sinüslü alan soruları (22-24) girdi.
+Eski kontrol fonksiyonları eski numarayla yazılmıştır; YENI->ESKI eşlemesi aşağıdadır."""
 import re, os, math, itertools
 from fractions import Fraction
 
@@ -259,9 +261,40 @@ def _(o):
     assert all(e in s for e, s in zip(exp, o))
     return [False, False, False, False, True]
 
+def kok(s):
+    """'6√2', '3√6', '√89', '13' gibi metni sayıya çevirir."""
+    s = s.strip()
+    m = re.fullmatch(r'(\d*)√(\d+)', s)
+    if m:
+        return (int(m.group(1)) if m.group(1) else 1) * math.sqrt(int(m.group(2)))
+    return float(s)
+
+@chk('S22')
+def _(o):
+    # B=60, C=45, |AC|=6√3 (B karşısı) -> |AB| = |AC| sin45 / sin60 (sinüs teoremi)
+    x = 6 * math.sqrt(3) * math.sin(math.radians(45)) / math.sin(math.radians(60))
+    return [abs(kok(s) - x) < 1e-9 for s in o]
+
+@chk('S23')
+def _(o):
+    # |AB|=5, |AC|=8, A=60 -> x^2 = 25 + 64 - 2*5*8*cos60 = 49
+    x = math.sqrt(5**2 + 8**2 - 2 * 5 * 8 * math.cos(math.radians(60)))
+    return [abs(kok(s) - x) < 1e-9 for s in o]
+
+@chk('S24')
+def _(o):
+    # A = 1/2 * 10 * 8 * sin150 = 20
+    a = 0.5 * 10 * 8 * math.sin(math.radians(150))
+    return [abs(kok(s) - a) < 1e-9 for s in o]
+
+# YENI numara -> kontrol anahtarı (eski numara ya da yeni sinüs/kosinüs soruları)
+ESKI = [1] + list(range(3, 13)) + list(range(13, 21)) + [22, 23, 'S22', 'S23', 'S24', 24] + list(range(26, 31))
+assert len(ESKI) == 30
+MAP = {i + 1: k for i, k in enumerate(ESKI)}
+
 ok = 0
 for n in range(1, 31):
-    truth = CHECK[n](OPTS[n])
+    truth = CHECK[MAP[n]](OPTS[n])
     assert len(truth) == 5, n
     assert sum(1 for t in truth if t) == 1, f'Soru {n}: tam bir doğru şık olmalı, hesap: {truth}'
     hesap = 'ABCDE'[truth.index(True)]
