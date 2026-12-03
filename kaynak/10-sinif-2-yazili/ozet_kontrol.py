@@ -25,4 +25,10 @@ assert F(2)+F(1,2)*0==2 and -1+2*F(3,2)==2 and 3+(-1)*(3-2)==2
 # kareli zemin (0,0),(4,1),(2,3) alanı 5 (testteki S23: (1,1),(7,3),(3,5) farklı)
 assert abs(0*(1-3)+4*(3-0)+2*(0-1))/2==5
 assert F(30,50)==F(3,5) and F(10,40)==F(1,4)
+# sinüs-kosinüs-sinüslü alan örnekleri (testteki S22: 60/45/6√3; S23: 5-8-60°; S24: 10-8-150° ile farklı)
+sd=lambda d:math.sin(math.radians(d)); cd=lambda d:math.cos(math.radians(d))
+assert abs(8*sd(30)/sd(45)-4*math.sqrt(2))<1e-9
+assert abs(7**2+8**2-2*7*8*cd(120)-169)<1e-9 and 7**2+8**2+7*8==169
+assert abs(0.5*7*8*sd(120)-14*math.sqrt(3))<1e-9
+assert abs(sd(120)-sd(60))<1e-12 and abs(sd(150)-sd(30))<1e-12 and abs(cd(120)+0.5)<1e-12 and abs(cd(150)+math.sqrt(3)/2)<1e-12
 print('tamam')
