@@ -33,6 +33,17 @@
     if(!bekleyen)bekleyen=fetch(TABAN+'liste.json').then(function(r){if(!r.ok)throw new Error('liste');return r.json();}).then(function(j){liste=j.pdfler||[];return liste;});
     return bekleyen;
   }
+  /* Başka alan adındaki dosyada tarayıcı download özniteliğini yok sayar ve PDF'i açar.
+     Dosya fetch ile alınıp aynı kökenli blob bağlantısıyla indirilir; olmazsa normal bağlantı açılır. */
+  function indir(e,a,m){
+    if(!window.fetch||!window.URL||!URL.createObjectURL)return;
+    e.preventDefault();if(a.getAttribute('aria-busy'))return;
+    var y=a.querySelector('span'),eski=y.textContent;a.setAttribute('aria-busy','true');y.textContent='İndiriliyor…';
+    fetch(TABAN+m.dosya).then(function(r){if(!r.ok)throw new Error('pdf');return r.blob();}).then(function(bl){
+      var u=URL.createObjectURL(bl),t=document.createElement('a');t.href=u;t.download=m.dosya.split('/').pop();
+      document.body.appendChild(t);t.click();t.remove();setTimeout(function(){URL.revokeObjectURL(u);},60000);
+    }).catch(function(){location.href=TABAN+m.dosya;}).then(function(){a.removeAttribute('aria-busy');y.textContent=eski;});
+  }
   function kur(kap,m){
     var k=el('div','mf-pdf-kart');
     var ust=el('div','mf-pdf-ust');
@@ -44,6 +55,7 @@
     var d=el('div','mf-pdf-dugmeler');
     var g=el('button','mf-pdf-d');g.type='button';g.setAttribute('aria-expanded','false');g.innerHTML=IK_GOZ;var gy=el('span','','Göz at');g.appendChild(gy);
     var i=el('a','mf-pdf-d mf-pdf-ikinci');i.href=TABAN+m.dosya;i.setAttribute('download','');i.setAttribute('aria-label',m.baslik+' dosyasını indir');i.innerHTML=IK_IND;i.appendChild(el('span','','İndir'));
+    i.addEventListener('click',function(e){indir(e,i,m);});
     d.appendChild(g);d.appendChild(i);b.appendChild(d);
     ust.appendChild(im);ust.appendChild(b);k.appendChild(ust);
     var fr=null;
