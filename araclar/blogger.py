@@ -129,6 +129,17 @@ def getir(post, cikti=None):
     print(f"Yazıldı: {cikti} ({len(y.get('content', ''))} karakter) - {y.get('title')}")
 
 
+def goster(yol):
+    """Yayındaki yazıyı adres yolundan bulur, id ve HTML'ini günlüğe basar (yalnız live; içerik zaten herkese açık)."""
+    a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+    y = istek(f"/blogs/{bid}/posts/bypath", a, path=yol)
+    print(f"ID={y['id']} BASLIK={y['title']} URL={y['url']}")
+    print("=====ICERIK-BASI=====")
+    print(y.get("content", ""))
+    print("=====ICERIK-SONU=====")
+    return True
+
+
 _DRIVE = ("drive.google.com", "docs.google.com")
 
 
@@ -188,6 +199,7 @@ def is_listesi(dosya):
     for i, is_ in enumerate(c.get("isler", []), 1):
         k = is_.get("komut"); print(f"[{i}] {k} {is_.get('post', '')} {is_.get('dosya', '')}".rstrip())
         if k == "yedek": yedek(); ok = True
+        elif k == "goster": ok = goster(is_["yol"])
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a)
