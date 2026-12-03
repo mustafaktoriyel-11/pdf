@@ -1,0 +1,12 @@
+# mustafaktoriyel PDF şablonu (A4, Chromium)
+- `sablon.css`: ortak stil. Yazı tipi DejaVu Sans (gövde) / DejaVu Serif (matematik), örnek PDF'lerdeki gömülü tiplerle aynı.
+- `konu-ozeti.html`, `test.html`: örnek sayfalar (konu özeti s.1; test s.1 + cevap anahtarı). Kopyalayıp içeriği değiştirin.
+- Sınıflar: `.baslik-kutusu` (+`.kisa`), `.serit`, `.bolum` (+`.t` turuncu), `.kolonlar > .kolon > .kutu` (`.bas` başlık + `.s` soru no, `.ic` gövde),
+  `.formul`, `.ipucu`, `.uyari`, `.tablo`; test: `.bilgi`, sayfa içinde `.sorular > .soru` (`.no`, `.yn` YENİ NESİL, `.siklar > .sik`), `.matblok`; anahtar: `.anahtar`, `.cozumler > .cozum`.
+- Matematik (ağsız): `<sup>`, `.frac><span>pay</span><span>payda</span>`, `.rad><span>kök içi</span>` (üstü çizgili √), kök/üs için Unicode (√, ², ⁴) da kullanılabilir. Grafik için satır içi SVG.
+- Sayfa sonu: `<div class="sayfa-sonu"></div>`; `.kutu` ve `.soru` sayfa ortasında bölünmez, `.sorular` iki sütunu sayfa boyunca doldurur (column-fill:auto).
+- Üst bilgi sağ yazısı: `<meta name="ust-yazi" content="9. Sınıf Matematik • ...">`. Alt bilgi "Sayfa n / N" otomatik.
+- Basım: `python3 kaynak/bas.py kaynak/test.html cikti.pdf` (A4, arka plan açık, kenar boşlukları 12,2 mm yan / 21,9 mm üst / 14 mm alt).
+- Not: Python `playwright` bu ortamda kurulu değil; `bas.py`, Node Playwright kullanan `bas.js`'i çağırır (NODE_PATH=/opt/node-tools/node_modules varsayılan).
+- Başlık/alt bilgi logosu `logo.svg`'dir (base64 olarak şablona gömülür); logo/üst bilgi biçimi `bas.js` içindedir.
+- Kutu başlıklarında renkler: lacivert #0b1a7a, mavi #1e3fd8, turuncu #ff8a1f (ölçülen değerler; `:root` değişkenleri).

@@ -1,0 +1,74 @@
+/* mustafaktoriyel ortak şablon — yazı tipi: DejaVu Sans / DejaVu Serif (örnek PDF'lerde gömülü olan) */
+:root{--lacivert:#0b1a7a;--mavi:#1e3fd8;--mavi-k:#16207A;--mavi-a:#2346F5;--turuncu:#ff8a1f;--turuncu-y:#C45E07;
+--turuncu-z:#fff6ec;--yesil:#1FA463;--zemin:#FAFBFF;--kenar:#DCE2FF;--mz1:#eef1ff;--mz2:#e6eaff;--metin:#1B2147;--ikincil:#4A5280;--sol:#3a4a8a}
+@page{size:A4}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:"DejaVu Sans",sans-serif;font-size:12px;line-height:1.42;color:#111}
+.serif,.mat{font-family:"DejaVu Serif",serif}
+b,strong{font-weight:700}
+sup,sub{font-size:.7em;line-height:0}
+/* logo */
+.logo{display:flex;align-items:center;gap:6px}
+.logo img{width:55px;height:55px}
+.logo .ad{font-weight:700;color:var(--lacivert);font-size:14.8px;line-height:1.1}
+.logo .cizgi{width:22px;height:2px;background:var(--turuncu);margin:4px 0 5px}
+.baslik-kutusu .logo .alt{font-size:6.2px;line-height:1.2;margin:0;white-space:nowrap;color:var(--sol)}
+/* başlık kutusu */
+.baslik-kutusu{display:flex;align-items:center;gap:24px;border:2.5px solid var(--lacivert);border-radius:14px;
+background:linear-gradient(135deg,#fafbff,#eef1ff);padding:0 24px 0 20px;height:116px;margin-bottom:6px}
+.baslik-kutusu .logo{width:200px;flex:none}
+.baslik-kutusu h1{margin:0;font-size:20px;line-height:28px;color:var(--lacivert)}
+.baslik-kutusu .alt{color:var(--sol);font-size:12.5px;line-height:17px;margin-top:3px}
+.baslik-kutusu.kisa{height:86px;margin-bottom:10px}
+.baslik-kutusu.kisa h1{font-size:19px}
+/* açıklama şeridi */
+.serit{background:var(--turuncu-z);border-left:4px solid var(--turuncu);padding:6px 14px;font-size:11px;line-height:15px;color:#1b1b1b;margin-bottom:7px}
+/* bölüm çubuğu */
+.bolum{background:var(--lacivert);color:#fff;font-weight:700;font-size:13.3px;line-height:28px;height:28px;padding:0 12px;border-radius:3px;margin:0 0 10px}
+.bolum .t{color:var(--turuncu)}
+/* konu kutuları */
+.kolonlar{display:flex;gap:27px;align-items:flex-start}
+.kolonlar>.kolon{flex:1 1 0;min-width:0}
+.kolon>*+*{margin-top:10px}
+.kutu{border:1px solid var(--kenar);border-radius:8px;background:var(--zemin);overflow:hidden;break-inside:avoid}
+.kutu>.bas{background:var(--mavi);color:#fff;font-weight:700;font-size:13px;height:24px;line-height:24px;padding:0 12px;display:flex;justify-content:space-between;align-items:center}
+.kutu>.bas .s{background:rgba(255,255,255,.25);font-weight:400;font-size:9.5px;line-height:16px;padding:0 9px;border-radius:9px}
+.kutu>.ic{padding:10px 8px 9px;font-size:11.8px;line-height:16px}
+.kutu ul{margin:3px 0;padding-left:18px}.kutu li{margin:.5px 0}
+.kutu p{margin:2px 0}
+.kutu .ic>:first-child{margin-top:0}
+.tablo{width:100%;border-collapse:collapse;text-align:center;margin:0 0 6px;font-size:11.5px}
+.tablo th{background:var(--mz2);font-weight:700;padding:1px 4px;border:1px solid #b9c4f2}
+.tablo td{padding:1px 4px;border:1px solid #b9c4f2;line-height:17px}
+.formul{background:var(--mz1);border:1px solid #b7c3f5;border-radius:8px;text-align:center;font-weight:700;color:var(--lacivert);font-size:13px;padding:4px 8px;margin:5px 0}
+.ipucu,.uyari{border-radius:6px;padding:4px 8px;font-size:11px;line-height:15px;margin:6px 0}
+.ipucu{background:var(--turuncu-z)}.uyari{background:#fff0f0}
+.not{font-size:10.5px;color:var(--ikincil);margin:4px 0}
+/* matematik bileşenleri (ağ gerektirmez) */
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin:0 .15em}
+.frac>span:first-child{border-bottom:1px solid currentColor;padding:0 .25em}
+.frac>span:last-child{padding:0 .25em}
+.rad{display:inline-flex;align-items:flex-end}
+.rad::before{content:"√";font-size:1.1em;line-height:1}
+.rad>span{border-top:1px solid currentColor;padding:0 .1em;margin-left:-.05em;line-height:1.1}
+.ust{vertical-align:super;font-size:.7em;line-height:0}
+.matblok{text-align:center;font-family:"DejaVu Serif",serif;font-size:14px;margin:12px 0 18px}
+/* test sayfası */
+.bilgi{display:grid;grid-template-columns:285fr 129fr 129fr 128fr;gap:10.5px;margin:9px 0 9px;font-size:12px;line-height:17px}
+.bilgi span{display:block;border-bottom:1px dotted #555;padding-bottom:2px}
+.sorular{column-count:2;column-gap:34px;column-rule:1px solid #c9cfe6;column-fill:auto;font-size:12.9px;line-height:1.36}
+.soru{break-inside:avoid;margin:0 0 20px}
+.soru .no{display:inline-block;background:var(--mavi);color:#fff;font-weight:700;font-size:12px;min-width:21px;height:21px;line-height:21px;text-align:center;border-radius:6px;padding:0 5px;margin-bottom:5px}
+.yn{display:inline-block;background:var(--turuncu);color:#fff;font-weight:700;font-size:8.5px;letter-spacing:.7px;line-height:15px;height:15px;padding:0 7px;border-radius:8px;margin-left:6px;vertical-align:3px}
+.soru p{margin:0 0 6px}
+.siklar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;gap:4px 0}
+.sik b{color:var(--lacivert)}
+.sayfa-sonu{break-after:page}
+/* cevap anahtarı */
+.anahtar{width:100%;border-collapse:collapse;text-align:center;margin:0 0 12px;table-layout:fixed}
+.anahtar th{background:var(--lacivert);color:#fff;font-size:12.5px;height:27px;border:1px solid #8a93bf}
+.anahtar td{font-weight:700;color:var(--lacivert);font-size:15.5px;height:29px;border:1px solid #8a93bf;background:#fff}
+.cozumler{column-count:2;column-gap:30px;font-size:11.6px;line-height:16px}
+.cozum{break-inside:avoid;margin:0 0 4.5px}
+.cozum b:first-child{color:var(--mavi)}
