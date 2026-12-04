@@ -65,6 +65,17 @@ async function basla(){
   document.title=m.baslik+' | MustaFaktoriyel';
   $('baslik').textContent=m.baslik;
   const ind=$('indir');ind.href=url;ind.setAttribute('download',m.id+'.pdf');
+  /* Yazdır: yalnız fare/dokunmatik olmayan cihazlarda (telefon tarayıcıları sayfa içinden PDF yazdıramıyor). */
+  if(matchMedia('(pointer:fine)').matches){
+    const yz=$('yazdir');yz.hidden=false;yz.disabled=false;
+    yz.addEventListener('click',()=>{
+      if(yz.getAttribute('aria-busy'))return;yz.setAttribute('aria-busy','true');
+      setTimeout(()=>yz.removeAttribute('aria-busy'),8000);
+      const f=document.createElement('iframe');f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+      f.onload=()=>{setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print();}catch(e){open(url,'_blank');}yz.removeAttribute('aria-busy');setTimeout(()=>f.remove(),60000);},300);};
+      f.src=url;document.body.appendChild(f);
+    });
+  }
   if(m.bolumler&&m.bolumler.length&&!GOM){
     const ul=$('bolListe');m.bolumler.forEach(b=>{const li=document.createElement('li');li.textContent=b;ul.appendChild(li);});$('bol').hidden=false;
   }
