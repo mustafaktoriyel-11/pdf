@@ -258,7 +258,17 @@
       });
     }).catch(function(){});
   }
+  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): liste.json'dan sayılır; tema güncellemesi gerekmez. */
+  function sayilar(){
+    var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
+    yukle().then(function(liste){
+      var n={ozet:0,test:0,soru:0};
+      liste.forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
+      [].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});
+    }).catch(function(){});
+  }
   function basla(){
+    try{sayilar();}catch(e){}
     try{sinifSayfasi();}catch(e){}
     try{kartKapaklari();}catch(e){}
     try{yeniPdfler();}catch(e){}
