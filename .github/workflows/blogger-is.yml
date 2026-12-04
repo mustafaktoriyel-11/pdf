@@ -2,7 +2,7 @@ name: Blogger iş listesi
 on:
   workflow_dispatch:
   push:
-    branches: [claude/site-devir-section-10-oto50i]
+    branches: [claude/site-devir-section-10-oto50i, claude/site-devir-section-12-06prjm]
     paths: [blogger/is.json]
 permissions:
   contents: read
