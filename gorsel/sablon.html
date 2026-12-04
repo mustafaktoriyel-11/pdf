@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+@font-face{font-family:R;font-weight:400;src:url(font/roboto-latin-400-normal.woff2)}
+@font-face{font-family:R;font-weight:500;src:url(font/roboto-latin-500-normal.woff2)}
+@font-face{font-family:R;font-weight:700;src:url(font/roboto-latin-700-normal.woff2)}
+@font-face{font-family:R;font-weight:900;src:url(font/roboto-latin-900-normal.woff2)}
+@font-face{font-family:R;font-weight:400;src:url(font/roboto-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:R;font-weight:500;src:url(font/roboto-latin-ext-500-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:R;font-weight:700;src:url(font/roboto-latin-ext-700-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:R;font-weight:900;src:url(font/roboto-latin-ext-900-normal.woff2);unicode-range:U+0100-024F}
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:630px;font-family:R,sans-serif;overflow:hidden}
+.k{position:relative;width:1200px;height:630px;background:linear-gradient(125deg,#141B3F 0%,#16207A 45%,#1E3BD6 100%);color:#fff;padding:56px 64px;display:flex;gap:48px}
+.k:after{content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(74,100,240,.45),rgba(74,100,240,0) 70%)}
+.sol{flex:1;display:flex;flex-direction:column;position:relative;z-index:1}
+.marka{display:flex;align-items:center;gap:14px;font-weight:700;font-size:28px;letter-spacing:-.2px}
+.marka img{width:52px;height:52px;border-radius:14px}
+.hap{margin-top:52px;align-self:flex-start;background:#FF8A1F;color:#fff;font-weight:700;font-size:24px;padding:9px 22px;border-radius:999px}
+h1{margin-top:18px;font-weight:900;font-size:104px;line-height:1;letter-spacing:-2px}
+.alt{margin-top:20px;font-size:32px;font-weight:500;color:#D6DCF2}
+.alt b{color:#fff;font-weight:700}
+.dip{margin-top:auto;font-size:24px;color:#AEB6D3;display:flex;gap:12px;align-items:center}
+.dip i{width:8px;height:8px;border-radius:50%;background:#FF8A1F;display:inline-block}
+.sag{width:468px;text-align:center;align-self:center;position:relative;z-index:1;background:#FAFBFF;border-radius:24px;padding:20px 24px 22px;box-shadow:0 20px 50px rgba(8,12,40,.45)}
+.sag .f{margin-top:8px;font-size:30px;text-align:center;background:#EEF1FD;color:#16207A;border-radius:14px;padding:12px;font-weight:700;font-size:27px}
+</style></head><body><div class="k">
+<div class="sol">
+ <div class="marka"><img src="../logo-ikon.png" alt="">mustafaktoriyel.com</div>
+ <div class="hap">{{etiket}}</div>
+ <h1>{{baslik}}</h1>
+ <div class="alt">{{alt}}</div>
+ <div class="dip"><i></i>Ücretsiz PDF</div>
+</div>
+<div class="sag">
+{{svg}}
+<div class="f">{{formul}}</div>
+</div>
+</div></body></html>
