@@ -143,7 +143,7 @@ def goster(yol):
 _DRIVE = ("drive.google.com", "docs.google.com")
 
 
-def koruma_eksikleri(eski, yeni):
+def koruma_eksikleri(eski, yeni, izin=()):
     """Eski HTML'deki mf-pdf div etiketleri, drive/docs href'leri ve img src'leri yenide yoksa listeler."""
     eksik = []
     for t in re.findall(r"<div\b[^>]*\bclass\s*=\s*[\"'][^\"']*\bmf-pdf\b[^\"']*[\"'][^>]*>", eski, re.I):
@@ -153,18 +153,19 @@ def koruma_eksikleri(eski, yeni):
         if any(d in h for d in _DRIVE) and h not in yeni_href: eksik.append("href: " + h)
     yeni_src = set(re.findall(r"<img\b[^>]*?\bsrc\s*=\s*[\"']([^\"']*)[\"']", yeni, re.I | re.S))
     for sr in re.findall(r"<img\b[^>]*?\bsrc\s*=\s*[\"']([^\"']*)[\"']", eski, re.I | re.S):
-        if sr not in yeni_src: eksik.append("img src: " + sr)
+        if sr not in yeni_src and sr not in izin: eksik.append("img src: " + sr)
     return list(dict.fromkeys(eksik))
 
 
-def guncelle(post, dosya, kuru=False, a=None):
+def guncelle(post, dosya, kuru=False, a=None, izin=()):
+    """izin: kaldırılmasına izin verilen img src adresleri (yalnız bizim eklediğimiz görseller)."""
     with open(dosya, encoding="utf-8") as f:
         yeni = f.read()
     a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
     y = _yazi(a, post)
     z = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     _yaz_json(f"{YEDEK}/once/{_id(post)}-{z}.json", y)
-    eksik = koruma_eksikleri(y.get("content", ""), yeni)
+    eksik = koruma_eksikleri(y.get("content", ""), yeni, izin)
     if eksik:
         print(f"KORUMA: {len(eksik)} öğe yeni HTML'de eksik, gönderilmedi:")
         for e in eksik: print("  -", e)
@@ -202,7 +203,7 @@ def is_listesi(dosya):
         elif k == "goster": ok = goster(is_["yol"])
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
-            a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a)
+            a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
         elif k == "ekle":
             if kuru: print("KURU: ekle atlandı."); ok = True
             else: a = a or erisim_anahtari(); ok = ekle(is_["dosya"], a)
