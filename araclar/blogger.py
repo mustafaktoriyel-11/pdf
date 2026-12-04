@@ -140,6 +140,19 @@ def goster(yol):
     return True
 
 
+def sayfa_goster(yol):
+    """Blogger sayfasını (/p/...) adresinden bulur, HTML'ini günlüğe basar (salt okuma)."""
+    a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+    for y in _sayfalar(f"/blogs/{bid}/pages", a, fetchBodies="true", status="live"):
+        if y.get("url", "").endswith(yol):
+            print(f"ID={y['id']} BASLIK={y['title']} URL={y['url']}")
+            print("=====ICERIK-BASI=====")
+            print(y.get("content", ""))
+            print("=====ICERIK-SONU=====")
+            return True
+    print(f"Sayfa bulunamadı: {yol}"); return False
+
+
 _DRIVE = ("drive.google.com", "docs.google.com")
 
 
@@ -201,6 +214,7 @@ def is_listesi(dosya):
         k = is_.get("komut"); print(f"[{i}] {k} {is_.get('post', '')} {is_.get('dosya', '')}".rstrip())
         if k == "yedek": yedek(); ok = True
         elif k == "goster": ok = goster(is_["yol"])
+        elif k == "sayfa_goster": ok = sayfa_goster(is_["yol"])
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
