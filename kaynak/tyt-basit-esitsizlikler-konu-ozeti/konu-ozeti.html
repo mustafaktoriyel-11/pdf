@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="TYT Matematik • Basit Eşitsizlikler"><meta name="qr" content="https://pdf.mustafaktoriyel.com/k/tyt-basit-esitsizlikler-konu-ozeti/">
+<link rel="stylesheet" href="../sablon.css"><title>Basit Eşitsizlikler – Konu Özeti</title><style>.kutu>.ic{font-size:11.8px;line-height:16.2px}.kutu .ipucu,.kutu .uyari{font-size:11.2px;line-height:15.4px}
+.kutu .tablo{font-size:11.2px}.kutu .tablo td{padding:0 4px}
+.mat{font-family:"DejaVu Serif",serif}
+.lim{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 .2em}.lim>span:last-child{font-size:9px;font-weight:400}
+.ornek{border-left:3px solid var(--mavi);background:#f4f6ff;padding:3px 6px 3px 8px;margin:6px 0;border-radius:0 5px 5px 0}
+.ornek .et{color:var(--mavi);font-size:10.5px;display:block;margin-bottom:1px}
+.ornek div+div{margin-top:1px}
+.chips{display:flex;gap:6px;justify-content:center;margin:2px 0 6px}
+.chip{border:1px solid #b7c3f5;background:#eef1ff;border-radius:7px;padding:3px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;font-size:9.5px;line-height:12px}
+.chip b{font-size:11px;color:var(--lacivert)}.chip.tur{background:var(--turuncu-z);border-color:#f3c79c}.chip.tur b{color:var(--turuncu-y)}.chip.yes{background:#eefaf3;border-color:#a9dcc1}.chip.yes b{color:#127a45}
+.iki{display:flex;justify-content:space-around;text-align:center;font-size:9.5px;font-weight:700;color:var(--lacivert);margin-bottom:4px}.iki div{display:flex;flex-direction:column;align-items:center}</style></head><body>
+<div class="baslik-kutusu">
+ <img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel">
+ <div><h1>TYT Matematik<br>Basit Eşitsizlikler – Konu Özeti</h1><div class="alt">Aralıklar • Eşitsizlik özellikleri • Birinci derece eşitsizlikler • Aralıklarla işlemler • Gerçek yaşam problemleri</div></div>
+</div>
+<div class="serit">Basit eşitsizlikleri ilk kez çalışıyorsan kutuları sırayla oku. Her kutuda önce <b>kural</b>, sonra <b>neden öyle olduğu</b>, ardından <b>çözümlü bir örnek</b> ve en sonda <b>sık yapılan hata</b> var.</div>
+<div class="bolum">BASİT EŞİTSİZLİKLER <span class="t">(TYT Matematik)</span></div>
+<div class="kolonlar"><div class="kolon"><div class="kutu"><div class="bas">1. Eşitsizlik Sembolleri ve Aralıklar</div><div class="ic"><p><b>Kural:</b> &lt; ve &gt; işaretinde uç sayı <b>dâhil değildir</b> (boş nokta, açık parantez). ≤ ve ≥ işaretinde uç sayı <b>dâhildir</b> (dolu nokta, köşeli parantez).</p><table class="tablo"><tr><th>Eşitsizlik</th><th>Aralık</th><th>Sayı doğrusu</th></tr><tr><td>2 &lt; x &lt; 5</td><td>(2, 5)</td><td style="padding:0"><svg viewBox="0 0 104 32" width="104" style="display:block;margin:1px auto;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="14" x2="99" y2="14"/><path d="M102 14l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="31.7" y1="11.5" x2="31.7" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="64.3" y1="11.5" x2="64.3" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="31.7" y1="14" x2="64.3" y2="14" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="31.7" cy="14" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="64.3" cy="14" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="31.7" y="27" text-anchor="middle" fill="#111">2</text>
+<text x="64.3" y="27" text-anchor="middle" fill="#111">5</text>
+
+</svg></td></tr><tr><td>2 ≤ x ≤ 5</td><td>[2, 5]</td><td style="padding:0"><svg viewBox="0 0 104 32" width="104" style="display:block;margin:1px auto;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="14" x2="99" y2="14"/><path d="M102 14l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="31.7" y1="11.5" x2="31.7" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="64.3" y1="11.5" x2="64.3" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="31.7" y1="14" x2="64.3" y2="14" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="31.7" cy="14" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="64.3" cy="14" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="31.7" y="27" text-anchor="middle" fill="#111">2</text>
+<text x="64.3" y="27" text-anchor="middle" fill="#111">5</text>
+
+</svg></td></tr><tr><td>2 ≤ x &lt; 5</td><td>[2, 5)</td><td style="padding:0"><svg viewBox="0 0 104 32" width="104" style="display:block;margin:1px auto;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="14" x2="99" y2="14"/><path d="M102 14l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="31.7" y1="11.5" x2="31.7" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="64.3" y1="11.5" x2="64.3" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="31.7" y1="14" x2="64.3" y2="14" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="31.7" cy="14" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="64.3" cy="14" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="31.7" y="27" text-anchor="middle" fill="#111">2</text>
+<text x="64.3" y="27" text-anchor="middle" fill="#111">5</text>
+
+</svg></td></tr><tr><td>x &gt; 2</td><td>(2, ∞)</td><td style="padding:0"><svg viewBox="0 0 104 32" width="104" style="display:block;margin:1px auto;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="14" x2="99" y2="14"/><path d="M102 14l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="31.7" y1="11.5" x2="31.7" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="31.7" y1="14" x2="99.0" y2="14" stroke="#1e3fd8" stroke-width="3"/>
+<path d="M102.0 14l-6-3.2v6.4z" fill="#1e3fd8"/>
+<circle cx="31.7" cy="14" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="31.7" y="27" text-anchor="middle" fill="#111">2</text>
+
+</svg></td></tr><tr><td>x ≤ 5</td><td>(−∞, 5]</td><td style="padding:0"><svg viewBox="0 0 104 32" width="104" style="display:block;margin:1px auto;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="14" x2="99" y2="14"/><path d="M102 14l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="64.3" y1="11.5" x2="64.3" y2="16.5" stroke="#111" stroke-width="1"/>
+<line x1="2.0" y1="14" x2="64.3" y2="14" stroke="#1e3fd8" stroke-width="3"/>
+<path d="M1.0 14l6-3.2v6.4z" fill="#1e3fd8"/>
+<circle cx="64.3" cy="14" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="64.3" y="27" text-anchor="middle" fill="#111">5</text>
+
+</svg></td></tr></table><p><b>Neden?</b> “Küçüktür” demek sayının kendisini kapsamaz; “küçük eşittir” kendisini de kapsar. Sonsuz bir sayı değil, “bitmeyen” demektir; bu yüzden ∞ yanında hep <b>açık</b> parantez kullanılır.</p><div class="ornek"><b class="et">Örnek</b><div>−2 &lt; x ≤ 3 koşulunu sağlayan tam sayılar hangileridir?</div><div>−2 dâhil değil, 3 dâhil. Aradaki tam sayılar: −1, 0, 1, 2, 3 → <b>5 tane</b>.</div><div><svg viewBox="0 0 250 40" width="250" style="display:block;margin:3px auto 4px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="22" x2="245" y2="22"/><path d="M248 22l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="10.0" y1="19.5" x2="10.0" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="37.8" y1="19.5" x2="37.8" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="65.5" y1="19.5" x2="65.5" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="93.2" y1="19.5" x2="93.2" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="121.0" y1="19.5" x2="121.0" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="148.8" y1="19.5" x2="148.8" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="176.5" y1="19.5" x2="176.5" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="204.2" y1="19.5" x2="204.2" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="232.0" y1="19.5" x2="232.0" y2="24.5" stroke="#111" stroke-width="1"/>
+<line x1="37.8" y1="22" x2="176.5" y2="22" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="37.8" cy="22" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="176.5" cy="22" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<text x="10.0" y="36" text-anchor="middle" fill="#111">−3</text>
+<text x="37.8" y="36" text-anchor="middle" fill="#111">−2</text>
+<text x="65.5" y="36" text-anchor="middle" fill="#111">−1</text>
+<text x="93.2" y="36" text-anchor="middle" fill="#111">0</text>
+<text x="121.0" y="36" text-anchor="middle" fill="#111">1</text>
+<text x="148.8" y="36" text-anchor="middle" fill="#111">2</text>
+<text x="176.5" y="36" text-anchor="middle" fill="#111">3</text>
+<text x="204.2" y="36" text-anchor="middle" fill="#111">4</text>
+<text x="232.0" y="36" text-anchor="middle" fill="#111">5</text>
+
+</svg></div></div><div class="ornek"><b class="et">Örnek 2</b><div>x ∈ [−1, 4) ise x tam sayılarının toplamı kaçtır?</div><div>−1 dâhil, 4 dâhil değil: −1, 0, 1, 2, 3. Toplam: −1 + 0 + 1 + 2 + 3 = <b>5</b>.</div></div><div class="uyari"><b>Sık hata:</b> (−∞, 5] yerine (−∞, 5) ya da [−∞, 5] yazmak. 5 dâhilse köşeli parantez kullan, ∞ tarafı her zaman açık kalır.</div></div></div></div><div class="kolon"><div class="kutu"><div class="bas">2. Eşitsizliğin Özellikleri</div><div class="ic"><ul style="margin-top:0"><li>Her iki tarafa aynı sayıyı ekleyip çıkarırsan <b>yön değişmez</b>.</li><li><b>Pozitif</b> sayıyla çarpıp bölersen <b>yön değişmez</b>.</li><li><b>Negatif</b> sayıyla çarpıp bölersen <b>yön değişir</b>.</li><li>Aynı işaretli sayıların tersini (1/x) alırsan <b>yön değişir</b>.</li></ul><p><b>Neden?</b> Sayı doğrusunda −1 ile çarpmak her sayıyı sıfırın <b>öbür tarafına</b> aynalar. Sağdaki 5 solda kalır, soldaki 2 sağda kalır; sıralama tersine döner. Bu yüzden 2 &lt; 5 iken −2 &gt; −5 olur.</p><svg viewBox="0 0 240 92" width="240" style="display:block;margin:3px auto 2px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="6" y1="26" x2="232" y2="26"/><line x1="6" y1="70" x2="232" y2="70"/><path d="M236 26l-6-2.6v5.2zM236 70l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="40" y1="67.5" x2="40" y2="72.5" stroke="#111"/>
+<line x1="88" y1="67.5" x2="88" y2="72.5" stroke="#111"/>
+<line x1="152" y1="23.5" x2="152" y2="28.5" stroke="#111"/>
+<line x1="200" y1="23.5" x2="200" y2="28.5" stroke="#111"/>
+<line x1="152" y1="30" x2="88" y2="66" stroke="#888" stroke-width="1.1" stroke-dasharray="3 2.5"/><line x1="200" y1="30" x2="40" y2="66" stroke="#888" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<circle cx="152" cy="26" r="3.2" fill="#1e3fd8"/><circle cx="200" cy="26" r="3.2" fill="#ff8a1f"/><circle cx="88" cy="70" r="3.2" fill="#1e3fd8"/><circle cx="40" cy="70" r="3.2" fill="#ff8a1f"/>
+<g text-anchor="middle" fill="#111"><text x="152" y="14">2</text><text x="200" y="14">5</text><text x="88" y="86">−2</text><text x="40" y="86">−5</text></g>
+<text x="206" y="50" font-weight="700" fill="#555">× (−1)</text>
+</svg><div class="not" style="text-align:center">2 &lt; 5 iken −2 &gt; −5 (yön değişti)</div><div class="ornek"><b class="et">Örnek</b><div>−3x + 2 &gt; 11 eşitsizliğini çöz.</div><div>Önce 2’yi at: −3x &gt; 9</div><div>−3 negatif olduğu için bölerken yön değişir:</div><div><b>x &lt; −3</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>−1 &lt; x &lt; 4 ise 3 − 2x hangi aralıktadır?</div><div>−2 ile çarp (yön değişir): −8 &lt; −2x &lt; 2</div><div>3 ekle: −5 &lt; 3 − 2x &lt; 5 → <b>(−5, 5)</b></div></div><div class="ornek"><b class="et">Örnek 3</b><div>2 &lt; x &lt; 5 ise 1/x hangi aralıktadır?</div><div>Aralık pozitif, tersini alınca yön değişir:</div><div><b><span class="frac"><span>1</span><span>5</span></span> &lt; <span class="frac"><span>1</span><span>x</span></span> &lt; <span class="frac"><span>1</span><span>2</span></span></b></div></div><div class="uyari"><b>Sık hata:</b> −2 &lt; x &lt; 3 için tersini alıp “1/3 &lt; 1/x &lt; −1/2” yazmak. Aralık 0’ı içeriyorsa ters alma kuralı <b>kullanılmaz</b>; yalnız iki ucu da pozitif ya da iki ucu da negatif olan aralıklarda kullan.</div></div></div></div></div><div class="sayfa-sonu"></div><div class="kolonlar"><div class="kolon"><div class="kutu"><div class="bas">3. Birinci Derece Eşitsizlik Çözme</div><div class="ic"><p><b>Kural:</b> Eşitsizliği denklem gibi çöz; yalnız negatif sayıyla çarpıp bölerken yönü çevir.</p><p><b>1.</b> Paydalardan kurtul (pozitif sayıyla çarp). <b>2.</b> x’li terimleri bir tarafa, sayıları öbür tarafa topla. <b>3.</b> x’in katsayısına böl; katsayı negatifse yön değişir.</p><p><b>Neden?</b> Eşitsizlikte iki tarafa aynı işlemi yaptığın sürece sıralama bozulmaz; sıralamayı yalnız negatifle çarpma/bölme tersine çevirir.</p><div class="ornek"><b class="et">Örnek</b><div>2(x − 3) ≤ 5x + 3 eşitsizliğini çöz.</div><div>Parantezi aç: 2x − 6 ≤ 5x + 3</div><div>x’leri sola, sayıları sağa: 2x − 5x ≤ 3 + 6</div><div>−3x ≤ 9</div><div>−3’e böl, yön değişir: <b>x ≥ −3</b>.</div><div>Çözüm kümesi: <b>[−3, ∞)</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>Paydalı: <span class="frac"><span>x − 3</span><span>2</span></span> &gt; <span class="frac"><span>x + 1</span><span>3</span></span></div><div>6 ile çarp: 3(x − 3) &gt; 2(x + 1) → 3x − 9 &gt; 2x + 2</div><div><b>x &gt; 11</b></div></div><p><b>Çift taraflı eşitsizlik:</b> işlemi üç parçaya birden uygula.</p><div class="ornek"><b class="et">Örnek 3</b><div>−4 ≤ 2x + 1 &lt; 9 için x’in aralığı ve tam sayıları?</div><div>1’i çıkar: −5 ≤ 2x &lt; 8, 2’ye böl: −2,5 ≤ x &lt; 4</div><div>Tam sayılar: −2, −1, 0, 1, 2, 3 → <b>6 tane</b>.</div><div><svg viewBox="0 0 250 52" width="250" style="display:block;margin:3px auto 4px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="32" x2="245" y2="32"/><path d="M248 32l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="10.0" y1="29.5" x2="10.0" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="34.7" y1="29.5" x2="34.7" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="59.3" y1="29.5" x2="59.3" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="84.0" y1="29.5" x2="84.0" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="108.7" y1="29.5" x2="108.7" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="133.3" y1="29.5" x2="133.3" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="158.0" y1="29.5" x2="158.0" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="182.7" y1="29.5" x2="182.7" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="207.3" y1="29.5" x2="207.3" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="232.0" y1="29.5" x2="232.0" y2="34.5" stroke="#111" stroke-width="1"/>
+<line x1="47.0" y1="32" x2="207.3" y2="32" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="47.0" cy="32" r="3.4" fill="#1e3fd8" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="207.3" cy="32" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="59.3" cy="16" r="2.6" fill="#1FA463"/>
+<circle cx="84.0" cy="16" r="2.6" fill="#1FA463"/>
+<circle cx="108.7" cy="16" r="2.6" fill="#1FA463"/>
+<circle cx="133.3" cy="16" r="2.6" fill="#1FA463"/>
+<circle cx="158.0" cy="16" r="2.6" fill="#1FA463"/>
+<circle cx="182.7" cy="16" r="2.6" fill="#1FA463"/>
+<text x="10.0" y="46" text-anchor="middle" fill="#111">−4</text>
+<text x="34.7" y="46" text-anchor="middle" fill="#111">−3</text>
+<text x="59.3" y="46" text-anchor="middle" fill="#111">−2</text>
+<text x="84.0" y="46" text-anchor="middle" fill="#111">−1</text>
+<text x="108.7" y="46" text-anchor="middle" fill="#111">0</text>
+<text x="133.3" y="46" text-anchor="middle" fill="#111">1</text>
+<text x="158.0" y="46" text-anchor="middle" fill="#111">2</text>
+<text x="182.7" y="46" text-anchor="middle" fill="#111">3</text>
+<text x="207.3" y="46" text-anchor="middle" fill="#111">4</text>
+<text x="232.0" y="46" text-anchor="middle" fill="#111">5</text>
+<text x="47.0" y="8" text-anchor="middle" font-weight="700" fill="#1e3fd8">−2,5</text>
+</svg></div></div><div class="ornek"><b class="et">Örnek 4</b><div>x + 2 &lt; 3x − 4 &lt; x + 10 eşitsizliğini çöz.</div><div>İkiye ayır. Birinci: x + 2 &lt; 3x − 4 → 6 &lt; 2x → x &gt; 3</div><div>İkinci: 3x − 4 &lt; x + 10 → 2x &lt; 14 → x &lt; 7</div><div>Ortak çözüm: <b>(3, 7)</b></div></div><div class="uyari"><b>Sık hata:</b> −2x &lt; 6 → x &lt; −3 yazmak. Negatif sayıya bölünce yön <b>değişir</b>: x &gt; −3.</div></div></div></div><div class="kolon"><div class="kutu"><div class="bas">4. Aralıklarla İşlemler</div><div class="ic"><p><b>Kural:</b> x ve y’nin aralıkları verilince x + y, x − y, x · y için uç değerlere bak; en küçük ve en büyük değer uçlarda olur.</p><table class="tablo"><tr><th>İşlem</th><th>En küçük</th><th>En büyük</th></tr><tr><td>x + y</td><td>x<sub>min</sub> + y<sub>min</sub></td><td>x<sub>max</sub> + y<sub>max</sub></td></tr><tr><td>x − y</td><td>x<sub>min</sub> − y<sub>max</sub></td><td>x<sub>max</sub> − y<sub>min</sub></td></tr><tr><td>x · y</td><td colspan="2">Dört uç çarpımının en küçüğü ve en büyüğü</td></tr></table><p><b>Neden?</b> x − y en küçük olsun istiyorsan x’i en küçük, y’yi en büyük al; çünkü büyük bir sayıyı çıkarmak sonucu küçültür. Çarpımda işaretler karıştığı için dört çarpımı da hesaplayıp karşılaştırmak en güvenlisidir.</p><div style="text-align:center;font-size:10.5px;margin-top:2px"><b style="color:#1e3fd8">x ∈ (−2, 5)</b> &nbsp; <b style="color:#C45E07">y ∈ (1, 4)</b> &nbsp; <b style="color:#1FA463">x + y ∈ (−1, 9)</b></div><svg viewBox="0 0 250 62" width="250" style="display:block;margin:3px auto 4px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="2" y1="44" x2="245" y2="44"/><path d="M248 44l-6-2.6v5.2z" stroke="none"/></g>
+<line x1="10.0" y1="41.5" x2="10.0" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="27.1" y1="41.5" x2="27.1" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="44.2" y1="41.5" x2="44.2" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="61.2" y1="41.5" x2="61.2" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="78.3" y1="41.5" x2="78.3" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="95.4" y1="41.5" x2="95.4" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="112.5" y1="41.5" x2="112.5" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="129.5" y1="41.5" x2="129.5" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="146.6" y1="41.5" x2="146.6" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="163.7" y1="41.5" x2="163.7" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="180.8" y1="41.5" x2="180.8" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="197.8" y1="41.5" x2="197.8" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="214.9" y1="41.5" x2="214.9" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="232.0" y1="41.5" x2="232.0" y2="46.5" stroke="#111" stroke-width="1"/>
+<line x1="27.1" y1="10" x2="146.6" y2="10" stroke="#1e3fd8" stroke-width="3"/>
+<circle cx="27.1" cy="10" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<circle cx="146.6" cy="10" r="3.4" fill="#fff" stroke="#1e3fd8" stroke-width="1.5"/>
+<line x1="78.3" y1="22" x2="129.5" y2="22" stroke="#ff8a1f" stroke-width="3"/>
+<circle cx="78.3" cy="22" r="3.4" fill="#fff" stroke="#ff8a1f" stroke-width="1.5"/>
+<circle cx="129.5" cy="22" r="3.4" fill="#fff" stroke="#ff8a1f" stroke-width="1.5"/>
+<line x1="44.2" y1="34" x2="214.9" y2="34" stroke="#1FA463" stroke-width="3"/>
+<circle cx="44.2" cy="34" r="3.4" fill="#fff" stroke="#1FA463" stroke-width="1.5"/>
+<circle cx="214.9" cy="34" r="3.4" fill="#fff" stroke="#1FA463" stroke-width="1.5"/>
+<text x="10.0" y="58" text-anchor="middle" fill="#111">−3</text>
+<text x="27.1" y="58" text-anchor="middle" fill="#111">−2</text>
+<text x="44.2" y="58" text-anchor="middle" fill="#111">−1</text>
+<text x="61.2" y="58" text-anchor="middle" fill="#111">0</text>
+<text x="78.3" y="58" text-anchor="middle" fill="#111">1</text>
+<text x="95.4" y="58" text-anchor="middle" fill="#111">2</text>
+<text x="112.5" y="58" text-anchor="middle" fill="#111">3</text>
+<text x="129.5" y="58" text-anchor="middle" fill="#111">4</text>
+<text x="146.6" y="58" text-anchor="middle" fill="#111">5</text>
+<text x="163.7" y="58" text-anchor="middle" fill="#111">6</text>
+<text x="180.8" y="58" text-anchor="middle" fill="#111">7</text>
+<text x="197.8" y="58" text-anchor="middle" fill="#111">8</text>
+<text x="214.9" y="58" text-anchor="middle" fill="#111">9</text>
+<text x="232.0" y="58" text-anchor="middle" fill="#111">10</text>
+
+</svg><div class="ornek"><b class="et">Örnek</b><div>x ∈ (−2, 5) ve y ∈ (1, 4) ise x + y, x − y ve x · y hangi aralıktadır?</div><div>x + y: (−2 + 1, 5 + 4) = <b>(−1, 9)</b></div><div>x − y: (−2 − 4, 5 − 1) = <b>(−6, 4)</b></div><div>x · y: (−2)·1 = −2, (−2)·4 = −8, 5·1 = 5, 5·4 = 20 → <b>(−8, 20)</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>x ve y tam sayı, −2 &lt; x &lt; 5 ve 1 &lt; y &lt; 4 ise x − y en çok kaç olur?</div><div>x: −1, 0, 1, 2, 3, 4 ve y: 2, 3. En büyük fark 4 − 2 = <b>2</b>.</div></div><div class="uyari"><b>Sık hata:</b> Tam sayı sorularında (−2, 5) uçlarını (−2 ve 5) kullanmak. Tam sayıda uç değerler <b>aralığın içindeki en yakın tam sayılardır</b> (−1 ve 4).</div></div></div></div></div><div class="sayfa-sonu"></div><div class="kolonlar"><div class="kolon"><div class="kutu"><div class="bas">5. Kare İçeren Aralıklar</div><div class="ic"><p><b>Kural:</b> x’in aralığı verilmişse x² için şuna bak: aralık <b>0’ı içeriyorsa</b> en küçük değer 0’dır; en büyük değer, uzunluğu (mutlak değeri) büyük olan uçun karesidir. Aralık 0’ı içermiyorsa 0’a yakın ucun karesi en küçük, uzak ucun karesi en büyüktür.</p><p><b>Neden?</b> y = x² grafiğinde en alçak nokta orijindir (0, 0). Orijinden uzaklaştıkça eğri yükselir; sağ ve sol uçtan hangisi 0’dan daha uzaksa x² orada daha büyüktür.</p><svg viewBox="0 0 235 132" width="235" style="display:block;margin:3px auto 4px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="10" y1="100" x2="212" y2="100"/><line x1="90" y1="106" x2="90" y2="10"/><path d="M215 100l-6-2.6v5.2zM90 7l-2.6 6h5.2z" stroke="none"/></g>
+<polyline points="54.0,83.0 56.7,85.5 59.4,87.7 62.1,89.8 64.8,91.7 67.5,93.4 70.2,94.9 72.9,96.2 75.6,97.3 78.3,98.2 81.0,98.9 83.7,99.5 86.4,99.8 89.1,100.0 91.8,100.0 94.5,99.7 97.2,99.3 99.9,98.7 102.6,97.9 105.3,96.9 108.0,95.8 110.7,94.4 113.4,92.8 116.1,91.1 118.8,89.1 121.5,87.0 124.2,84.7 126.9,82.1 129.6,79.4 132.3,76.5 135.0,73.4 137.7,70.2 140.4,66.7 143.1,63.0 145.8,59.2 148.5,55.1 151.2,50.9 153.9,46.4 156.6,41.8 159.3,37.0 162.0,32.0" fill="none" stroke="#1e3fd8" stroke-width="1.9"/>
+<g stroke="#999" stroke-width=".9" stroke-dasharray="2.5 2.5"><line x1="54" y1="83" x2="54" y2="100"/><line x1="162" y1="32" x2="162" y2="100"/></g>
+<circle cx="54" cy="83" r="3" fill="#1e3fd8" stroke="#fff" stroke-width=".8"/><circle cx="162" cy="32" r="3" fill="#ff8a1f" stroke="#fff" stroke-width=".8"/><circle cx="90" cy="100" r="3" fill="#ff8a1f" stroke="#fff" stroke-width=".8"/>
+<g fill="#111" text-anchor="middle"><text x="54" y="113">−1</text><text x="162" y="113">2</text></g>
+<text x="82" y="113" text-anchor="end" fill="#111">0</text>
+<g font-weight="700"><text x="46" y="77" text-anchor="end" fill="#1e3fd8">(−1, 1)</text><text x="170" y="35" fill="#C45E07">en büyük: 4</text><text x="90" y="127" text-anchor="middle" fill="#C45E07">en küçük: 0</text></g>
+<g fill="#111" font-style="italic" font-family="DejaVu Serif"><text x="218" y="112">x</text><text x="97" y="12">y</text></g></svg><div class="ornek"><b class="et">Örnek</b><div>−1 ≤ x ≤ 2 ise x² ve 2x² + 1 hangi aralıktadır?</div><div>Aralık 0’ı içerir: en küçük 0. En büyük: 2² = 4 (2, −1’den uzak).</div><div>0 ≤ x² ≤ 4. Önce 2 ile çarp, sonra 1 ekle: 0 ≤ 2x² ≤ 8 → <b>1 ≤ 2x² + 1 ≤ 9</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>1 ≤ x ≤ 3 ise x² hangi aralıktadır?</div><div>Aralık 0’ı içermiyor; uçların karesini al: 1² = 1, 3² = 9 → <b>1 ≤ x² ≤ 9</b></div></div><div class="ornek"><b class="et">Örnek 3</b><div>−3 ≤ x &lt; 2 ise x² − 1 hangi aralıktadır?</div><div>0 aralıkta. En büyük: (−3)² = 9 (−3 dâhil). <span style="white-space:nowrap">0 ≤ x² ≤ 9</span></div><div>1 çıkar: <b>−1 ≤ x² − 1 ≤ 8</b></div></div><div class="uyari"><b>Sık hata:</b> −1 ≤ x ≤ 2 için “1 ≤ x² ≤ 4” yazmak yanlıştır! Aralıkta 0 olduğu için x² en küçük değeri 0 alır: 0 ≤ x² ≤ 4.</div></div></div></div><div class="kolon"><div class="kutu"><div class="bas">6. Sayı Doğrusunda İşaret Yorumu</div><div class="ic"><p><b>Kural:</b> Sayı doğrusunda 0’ın solundaki sayı <b>negatif</b>, sağındaki sayı <b>pozitiftir</b>. Sağda olan, soldakinden büyüktür. 0’a uzaklık mutlak değeri verir.</p><p><b>Neden?</b> İşaretleri sayı doğrusundan okuyabilirsin; sayı vermeden de sonuç bulabilirsin. İki negatif sayıyı çarparsan pozitif, bir negatif bir pozitif çarparsan negatif çıkar.</p><svg viewBox="0 0 250 46" width="250" style="display:block;margin:3px auto 4px;font-family:'DejaVu Serif';font-size:11px;font-style:italic" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="4" y1="18" x2="240" y2="18"/><path d="M246 18l-7-3v6z" stroke="none"/></g>
+<circle cx="23" cy="18" r="3.2" fill="#1e3fd8"/><circle cx="74" cy="18" r="3.2" fill="#ff8a1f"/><circle cx="125" cy="18" r="3.2" fill="#111"/><circle cx="193" cy="18" r="3.2" fill="#1FA463"/>
+<g text-anchor="middle" font-weight="700"><text x="23" y="38" fill="#1e3fd8">a</text><text x="74" y="38" fill="#C45E07">b</text><text x="125" y="38" fill="#111" font-style="normal">0</text><text x="193" y="38" fill="#1FA463">c</text></g></svg><div class="ornek"><b class="et">Örnek</b><div>Şekildeki a, b, c için a + b, a · b, a · c, b − a işaretleri nedir?</div><div>a &lt; b &lt; 0 &lt; c. İkisi de negatif: <b>a + b &lt; 0</b> ve <b>a · b &gt; 0</b>.</div><div>a negatif, c pozitif: <b>a · c &lt; 0</b>.</div><div>b a’nın sağında: b − a pozitif, yani <b>b − a &gt; 0</b>.</div></div><div class="ornek"><b class="et">Örnek 2</b><div>a &lt; b &lt; 0 ise a² ile b², 1/a ile 1/b nasıl sıralanır?</div><div>a, 0’a b’den daha uzak → |a| &gt; |b| → <b>a² &gt; b²</b>.</div><div>Sayı koyup dene: a = −4, b = −2 → 1/a = −0,25, 1/b = −0,5. Demek ki <b>1/a &gt; 1/b</b>.</div></div><div class="ornek"><b class="et">Örnek 3</b><div>x &lt; 0 &lt; y ve |x| &gt; |y| ise x + y işareti nedir?</div><div>x, 0’dan daha uzak olduğu için negatif sayı baskın gelir: <b>x + y &lt; 0</b>.</div></div><div class="uyari"><b>Sık hata:</b> a &lt; b olduğundan a² &lt; b² sanmak. Negatiflerde tersi olur: −3 &lt; −1 ama (−3)² = 9 &gt; 1 = (−1)².</div></div></div></div></div><div class="sayfa-sonu"></div><div class="kolonlar"><div class="kolon"><div class="kutu"><div class="bas">7. Gerçek Yaşam Problemleri</div><div class="ic"><p><b>Kural:</b> Önce sorudaki sözleri eşitsizlik simgesine çevir, sonra bilinmeyene bir harf ver, eşitsizliği kur ve çöz.</p><table class="tablo"><tr><th>Söz</th><th>Simge</th><th>Söz</th><th>Simge</th></tr><tr><td>en az</td><td><svg viewBox="0 0 18 15" width="14" style="vertical-align:-1px" xmlns="http://www.w3.org/2000/svg"><path d="M4 12 L9 3 L14 12 Z" fill="#1e3fd8"/></svg> ≥</td><td>en fazla, en çok</td><td><svg viewBox="0 0 18 15" width="14" style="vertical-align:-1px" xmlns="http://www.w3.org/2000/svg"><path d="M4 3 L9 12 L14 3 Z" fill="#C45E07"/></svg> ≤</td></tr><tr><td>-den fazla</td><td><svg viewBox="0 0 15 15" width="13" style="vertical-align:-1px" xmlns="http://www.w3.org/2000/svg"><path d="M3 2 L12 7.5 L3 13 Z" fill="#1FA463"/></svg> &gt;</td><td>-den az</td><td><svg viewBox="0 0 15 15" width="13" style="vertical-align:-1px" xmlns="http://www.w3.org/2000/svg"><path d="M12 2 L3 7.5 L12 13 Z" fill="#c0392b"/></svg> &lt;</td></tr></table><p>Sık görülen problem türleri ve kurulan eşitsizlikler:</p><table class="tablo"><tr><th>Bütçe</th><th>Kapasite</th></tr><tr><td>20 + 8x ≤ 100</td><td>80 + 25n ≤ 600</td></tr><tr><th>Ortalama</th><th>Tarife</th></tr><tr><td><span class="frac"><span>62 + 75 + x</span><span>3</span></span> ≥ 70</td><td>50 + 0,5x &lt; x</td></tr></table><p><b>Neden?</b> “En az 10” demek 10 ya da daha fazla (≥ 10) demektir; “en fazla 10” ise 10 ya da daha az (≤ 10). “10’dan fazla” demek 10’un kendisi dâhil olmadan büyük (&gt; 10) demektir.</p><p><b>Yuvarlama:</b> Sonuç tam sayı olmalıysa sorunun istediğine göre yuvarla.</p><svg viewBox="0 0 250 58" width="250" style="display:block;margin:3px auto 2px;font-family:'DejaVu Sans';font-size:8.5px" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#111" stroke-width="1" fill="#111"><line x1="4" y1="38" x2="244" y2="38"/><path d="M248 38l-6-2.6v5.2z" stroke="none"/></g>
+<g stroke="#111"><line x1="20.0" y1="35.5" x2="20.0" y2="40.5"/><line x1="90.0" y1="35.5" x2="90.0" y2="40.5"/><line x1="160.0" y1="35.5" x2="160.0" y2="40.5"/><line x1="230.0" y1="35.5" x2="230.0" y2="40.5"/></g>
+<g text-anchor="middle" fill="#111"><text x="20.0" y="52">6</text><text x="90.0" y="52">7</text><text x="160.0" y="52">8</text><text x="230.0" y="52">9</text></g>
+<circle cx="66.9" cy="38" r="3" fill="#1e3fd8"/><circle cx="212.5" cy="38" r="3" fill="#ff8a1f"/>
+<path d="M66.9 33 Q78.5 21 88.5 32" fill="none" stroke="#1e3fd8" stroke-width="1.3"/><path d="M88.5 32l-4.2-.8 2-3.8z" fill="#1e3fd8"/>
+<path d="M212.5 33 Q186.2 21 161.5 32" fill="none" stroke="#C45E07" stroke-width="1.3"/><path d="M161.5 32l4.2-.8-2-3.8z" fill="#C45E07"/>
+<g text-anchor="middle" font-weight="700"><text x="66.9" y="10" fill="#1e3fd8">6,67</text><text x="212.5" y="10" fill="#C45E07">8,75</text></g></svg><div class="not" style="text-align:center">“en az kaç” → yukarı (6,67 → 7); “en fazla kaç” → aşağı (8,75 → 8)</div><div class="ornek"><b class="et">Örnek</b><div>Bir taksinin açılış ücreti 12 TL, her km 7 TL’dir. 100 TL’si olan biri en fazla kaç km gidebilir?</div><div>12 + 7x ≤ 100 → 7x ≤ 88 → x ≤ 12,57</div><div>“En fazla” dediği için aşağı yuvarla: <b>12 km</b>.</div></div><div class="ornek"><b class="et">Örnek 2</b><div>Bir otobüs 28 kişiliktir. 130 öğrenci için en az kaç otobüs gerekir?</div><div>28n ≥ 130 → n ≥ 4,64</div><div>“En az” dediği için yukarı yuvarla: <b>5 otobüs</b>.</div></div><div class="ornek"><b class="et">Örnek 3</b><div>İlk iki sınavdan 58 ve 71 alan öğrenci, 3 sınav ortalamasının en az 70 olması için 3. sınavdan en az kaç almalı?</div><div><span class="frac"><span>58 + 71 + x</span><span>3</span></span> ≥ 70 → 129 + x ≥ 210 → <b>x ≥ 81</b></div></div><div class="uyari"><b>Sık hata:</b> “En az kaç otobüs?” sorusunda 4,64’ü 4’e yuvarlamak. 4 otobüs 112 kişi taşır, yetmez; bu yüzden yukarı, 5’e yuvarla.</div></div></div></div><div class="kolon"><div class="kutu"><div class="bas">8. Geometri Uygulamaları</div><div class="ic"><div class="formul" style="font-size:12.5px">|a − b| &lt; c &lt; a + b</div><p><b>Kural (üçgen eşitsizliği):</b> Bir üçgenin her kenarı, diğer iki kenarın <b>toplamından küçük</b>, <b>farkından büyüktür</b>. Uçlar dâhil değildir.</p><svg viewBox="0 0 240 104" width="240" style="display:block;margin:3px auto 4px;font-family:'DejaVu Serif';font-size:11px;font-style:italic" xmlns="http://www.w3.org/2000/svg">
+<polygon points="40,84 200,84 128,16" fill="#e1f1fb" stroke="#1e3fd8" stroke-width="1.9" stroke-linejoin="round"/>
+<g font-weight="700" text-anchor="middle"><text x="73" y="46" fill="#111">a</text><text x="178" y="46" fill="#111">b</text><text x="120" y="100" fill="#C45E07">c</text></g></svg><p><b>Neden?</b> Bir kenar diğer ikisinin toplamına eşit ya da büyük olsaydı, iki kenar üçüncüye ulaşamaz ya da düz bir çizgiye yatardı; üçgen oluşmazdı.</p><div class="ornek"><b class="et">Örnek</b><div>Bir üçgenin iki kenarı 4 ve 9 ise üçüncü kenar c hangi aralıktadır?</div><div>|4 − 9| &lt; c &lt; 4 + 9 → <b>5 &lt; c &lt; 13</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>Kenarları 6 ve 11 olan üçgenin üçüncü kenarı tam sayıysa çevresi en çok kaç olur?</div><div>5 &lt; c &lt; 17, c tam sayı: en büyük c = 16</div><div>Çevre: 6 + 11 + 16 = <b>33</b></div></div><div class="ornek"><b class="et">Örnek 3</b><div>Kenarları x ve x + 6 olan dikdörtgenin çevresi en çok 52 ise x en çok kaçtır?</div><div>Çevre = 2(x + x + 6) = 4x + 12 ≤ 52 → 4x ≤ 40 → <b>x ≤ 10</b>, yani en çok 10.</div></div><div class="uyari"><b>Sık hata:</b> Kenarların 5 ve 9 olduğu bir üçgende c = 4 ya da c = 14 kabul etmek. Uçlar dâhil değildir: 4 &lt; c &lt; 14.</div></div></div></div></div><div class="sayfa-sonu"></div><div class="kolonlar"><div class="kolon"><div class="kutu"><div class="bas">9. Bölen Sayma ile Eşitsizlik</div><div class="ic"><p><b>Kural:</b> Bir sayıda eşya ya da kişiyi <b>eşit gruplara</b> ayırıyorsan grup büyüklüğü o sayının <b>bölenidir</b>. Önce bölenleri yaz, sonra eşitsizliğe uyanları seç.</p><p><b>Neden?</b> Eşit paylaşım, kalansız bölmedir. Örneğin 120 kişiyi 8’erli gruplara ayırırsan 15 grup olur; 7’şerli ayırsan kalan çıkar, “eşit” olmaz.</p><svg viewBox="0 0 240 34" width="240" style="display:block;margin:3px auto 2px" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="2" width="42" height="29" rx="6" fill="#fff6ec" stroke="#ff8a1f" stroke-width="1.2"/><circle cx="15" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="24" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="33" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="42" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="15" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="24" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="33" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="42" cy="21" r="3.2" fill="#1e3fd8"/><rect x="52" y="2" width="42" height="29" rx="6" fill="#fff6ec" stroke="#ff8a1f" stroke-width="1.2"/><circle cx="61" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="70" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="79" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="88" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="61" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="70" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="79" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="88" cy="21" r="3.2" fill="#1e3fd8"/><rect x="98" y="2" width="42" height="29" rx="6" fill="#fff6ec" stroke="#ff8a1f" stroke-width="1.2"/><circle cx="107" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="116" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="125" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="134" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="107" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="116" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="125" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="134" cy="21" r="3.2" fill="#1e3fd8"/><rect x="144" y="2" width="42" height="29" rx="6" fill="#fff6ec" stroke="#ff8a1f" stroke-width="1.2"/><circle cx="153" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="162" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="171" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="180" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="153" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="162" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="171" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="180" cy="21" r="3.2" fill="#1e3fd8"/><rect x="190" y="2" width="42" height="29" rx="6" fill="#fff6ec" stroke="#ff8a1f" stroke-width="1.2"/><circle cx="199" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="208" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="217" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="226" cy="12" r="3.2" fill="#1e3fd8"/><circle cx="199" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="208" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="217" cy="21" r="3.2" fill="#1e3fd8"/><circle cx="226" cy="21" r="3.2" fill="#1e3fd8"/></svg><div class="not" style="text-align:center">120 öğrenci → 8’erli gruplar → 15 grup</div><div class="ornek"><b class="et">Örnek</b><div>36 kişi, her grup en az 3 en çok 8 kişi olacak biçimde eşit gruplara ayrılacak. Kaç farklı düzen olur?</div><div>36’nın bölenleri: 1, 2, 3, 4, 6, 9, 12, 18, 36</div><div>3 ile 8 arasında (uçlar dâhil): 3, 4, 6 → <b>3 düzen</b></div></div><div class="ornek"><b class="et">Örnek 2</b><div>60 kitap, her rafta en az 5 en çok 15 kitap olacak biçimde eşit sayıda dizilecek. Kaç farklı yerleşim vardır?</div><div>60’ın bölenleri: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60</div><div>[5, 15] içindekiler: 5, 6, 10, 12, 15 → <b>5 yerleşim</b></div></div><div class="uyari"><b>Sık hata:</b> Eşitsizliğin uç değerlerini unutmak ya da yanlış almak. “En az 5, en çok 15” uçları dâhil eder; “5’ten fazla, 15’ten az” dâhil etmez.</div></div></div></div><div class="kolon"></div></div>
+</body></html>
