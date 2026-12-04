@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="TYT Matematik • Bölme ve Bölünebilme"><meta name="qr" content="https://pdf.mustafaktoriyel.com/k/tyt-bolme-ve-bolunebilme-konu-ozeti/">
+<link rel="stylesheet" href="../sablon.css"><title>Bölme ve Bölünebilme – Konu Özeti</title><style>.kutu>.ic{font-size:11.8px;line-height:16.2px}.kutu .ipucu,.kutu .uyari{font-size:11.2px;line-height:15.4px}
+.kutu .tablo{font-size:11.2px}.kutu .tablo td{padding:0 4px}
+.mat{font-family:"DejaVu Serif",serif}
+.lim{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 .2em}.lim>span:last-child{font-size:9px;font-weight:400}
+.ornek{border-left:3px solid var(--mavi);background:#f4f6ff;padding:3px 6px 3px 8px;margin:6px 0;border-radius:0 5px 5px 0}
+.ornek .et{color:var(--mavi);font-size:10.5px;display:block;margin-bottom:1px}
+.ornek div+div{margin-top:1px}
+.chips{display:flex;gap:6px;justify-content:center;margin:2px 0 6px}
+.chip{border:1px solid #b7c3f5;background:#eef1ff;border-radius:7px;padding:3px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;font-size:9.5px;line-height:12px}
+.chip b{font-size:11px;color:var(--lacivert)}.chip.tur{background:var(--turuncu-z);border-color:#f3c79c}.chip.tur b{color:var(--turuncu-y)}.chip.yes{background:#eefaf3;border-color:#a9dcc1}.chip.yes b{color:#127a45}
+.iki{display:flex;justify-content:space-around;text-align:center;font-size:9.5px;font-weight:700;color:var(--lacivert);margin-bottom:4px}.iki div{display:flex;flex-direction:column;align-items:center}.fig{display:block;margin:4px auto 6px;font-family:'DejaVu Sans'}</style></head><body>
+<div class="baslik-kutusu">
+ <img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel">
+ <div><h1>TYT Matematik<br>Bölme ve Bölünebilme – Konu Özeti</h1><div class="alt">Bölme algoritması • Kalan problemleri • Bölünebilme kuralları • Döngü problemleri</div></div>
+</div>
+<div class="serit">Bölme ve bölünebilmeyi ilk kez çalışıyorsan kutuları sırayla oku. Her kutuda önce <b>kural</b>, sonra <b>neden öyle olduğu</b>, ardından <b>çözümlü bir örnek</b> ve en sonda <b>sık yapılan hata</b> var.</div>
+<div class="bolum">BÖLME VE BÖLÜNEBİLME <span class="t">(TYT Matematik)</span></div>
+
+<div class="kolonlar"><div class="kolon">
+<div class="kutu"><div class="bas">1. Bölme İşlemi (Bölme Algoritması)</div><div class="ic">
+<svg class="fig" viewBox="0 0 170 92" width="170" xmlns="http://www.w3.org/2000/svg" font-size="8.5">
+<g stroke="#111" stroke-width="1.3"><line x1="8" y1="44" x2="112" y2="44"/><line x1="56" y1="20" x2="56" y2="44"/></g>
+<g font-family="DejaVu Serif" font-style="italic" font-size="14" text-anchor="middle"><text x="32" y="37" fill="#111">A</text><text x="84" y="37" fill="#111">B</text><text x="84" y="63" fill="#111">C</text><text x="32" y="63" fill="#C45E07">K</text></g>
+<g fill="#4A5280" text-anchor="middle"><text x="32" y="14">bölünen</text><text x="84" y="14">bölen</text><text x="32" y="82">kalan</text><text x="84" y="82">bölüm</text></g></svg>
+<div class="formul">A = B · C + K &nbsp;&nbsp; (0 ≤ K &lt; B)</div>
+<p><b>Kural:</b> Bölünen = bölen × bölüm + kalan. Kalan her zaman <b>bölenden küçüktür</b>; en büyük kalan B − 1’dir. K = 0 ise A, B’ye tam bölünür. Kalan k ise bölen en az k + 1’dir.</p>
+<p><b>Neden?</b> Bölme, eşit gruplara ayırmaktır. 47 kalemi 6’şarlı paketlersen 7 paket olur, 5 kalem artar. Artan kalem sayısı 6 veya daha çok olsaydı bir paket daha yapabilirdin; o yüzden artan hep 6’dan azdır.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>47’yi 6’ya böl.</div><div>6 · 7 = 42, 47 − 42 = 5 → bölüm <b>7</b>, kalan <b>5</b> (47 = 6 · 7 + 5).</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>8’e bölündüğünde bölüm 12, kalan 5 olan sayı kaçtır?</div><div>A = 8 · 12 + 5 = <b>101</b></div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>7’ye bölündüğünde bölüm kalana eşit olan en büyük doğal sayı kaçtır?</div><div>Kalan k olsun: A = 7k + k = 8k. Kalan 7’den küçük olmalı: k ≤ 6.</div><div>En büyük k = 6 → A = <b>48</b> (48 = 7 · 6 + 6).</div></div>
+<div class="uyari"><b>Sık hata:</b> 50 = 6 · 7 + 8 yazmak. Kalan (8) bölenden (6) büyük olamaz; bir paket daha çıkar: 50 = 6 · 8 + 2.</div></div></div>
+</div><div class="kolon">
+<div class="kutu"><div class="bas">2. Bölme İşleminde Değişimler</div><div class="ic">
+<p><b>Kural:</b></p>
+<ul><li><b>Bölünen x artarsa:</b> yeni kalan K + x olur. K + x ≥ B ise tekrar B’ye böl; bölüm o kadar artar.</li>
+<li><b>Bölünen ve bölen k katına çıkarsa:</b> bölüm değişmez, <b>kalan k katına çıkar</b>.</li>
+<li><b>Tam bölünmesi için:</b> en az ekleme B − K, en az çıkarma K.</li>
+<li><b>İki aşamalı bölme:</b> A = 8B + 3 ve B = 5C + 2 ise B’yi yerine yaz: A = 8(5C + 2) + 3 = 40C + 19. A’nın 40’a bölümünden kalan 19’dur.</li></ul>
+<p><b>Neden?</b> Eklediğin sayı önce artan kalemlere katılır; kalem bir pakete yetecek kadar çoğalırsa yeni paket olur. Paketlerin hem büyüklüğünü hem kalem sayısını 3 katına çıkarırsan paket sayısı aynı kalır, artan kalem 3 katına çıkar.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>Bir sayı 9’a bölünürken kalan 7’dir. Sayıya 20 eklenirse kalan ve bölüm nasıl değişir?</div><div>Yeni kalan 7 + 20 = 27 = 3 · 9 + 0 → kalan <b>0</b>, bölüm <b>3 artar</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>47 : 6 işleminde bölünen ve bölen 3 katına çıkarılırsa 141 : 18 olur. Bölüm ve kalan?</div><div>47 = 6 · 7 + 5 idi. Yeni işlem: 141 = 18 · 7 + 15 → bölüm <b>7</b> (aynı), kalan <b>15</b> (3 · 5).</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>100’e kaç eklersen 7 ile tam bölünür, kaç çıkarırsan tam bölünür?</div><div>100 = 7 · 14 + 2, kalan 2. Ekleme: 7 − 2 = <b>5</b> (105), çıkarma: <b>2</b> (98).</div></div>
+<div class="ornek"><b class="et">Örnek 4</b><div>A sayısı 7’ye bölünürken bölüm B, kalan 3; B sayısı 4’e bölünürken kalan 2’dir. A’nın 28’e bölümünden kalan kaçtır?</div><div>B = 4C + 2 → A = 7(4C + 2) + 3 = 28C + 17</div><div>17 &lt; 28 olduğundan kalan <b>17</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> Bölünen ve bölen birlikte katlanınca kalanın değişmediğini sanmak. Bölüm aynı kalır, kalan katlanır.</div></div></div>
+</div></div>
+<div class="sayfa-sonu"></div>
+<div class="kolonlar"><div class="kolon">
+<div class="kutu"><div class="bas">3. Kalanlarla İşlem</div><div class="ic">
+<p><b>Kural:</b> A’nın n’ye bölümünden kalan a, B’ninki b ise</p>
+<div class="formul" style="font-size:12px">A ± B → a ± b &nbsp; • &nbsp; A · B → a · b &nbsp; • &nbsp; A<sup>k</sup> → a<sup>k</sup></div>
+<p>Sonuç n’den büyükse tekrar n’ye bölünüp kalan alınır; negatif çıkarsa n eklenir.</p>
+<p><b>Neden?</b> A = 7m + 3 ve B = 7p + 5 yazalım. A + B = 7(m + p) + 8: 7’nin katları bölünür, geriye 3 + 5 = 8 kalır; 8 de 7’den büyük olduğu için kalan 1 olur. Her sayıyı “7’nin katı + kalan” diye yazınca yalnız kalanlar işleme girer.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>A’nın 7’ye bölümünden kalan 3, B’ninki 5 ise A + B, A · B ve B − A için kalanlar?</div><div>A + B → 3 + 5 = 8 → <b>1</b> &nbsp;|&nbsp; A · B → 15 → <b>1</b> &nbsp;|&nbsp; B − A → 5 − 3 = <b>2</b></div><div>(A − B → 3 − 5 = −2 → −2 + 7 = <b>5</b>)</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>A’nın 9’a bölümünden kalan 4 ise 5A + 7’nin 9’a bölümünden kalanı kaç olur?</div><div>5 · 4 + 7 = 27 → 27 = 3 · 9 → kalan <b>0</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>Dört ardışık çift sayının toplamının 8’e bölümünden kalan kaçtır?</div><div>2n + (2n + 2) + (2n + 4) + (2n + 6) = 8n + 12</div><div>8n bölünür; 12 = 8 + 4 → kalan <b>4</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 4</b><div>Kenarı (6k + 4) olan karenin alanının 12’ye bölümünden kalan?</div><div>(6k + 4)² = 36k² + 48k + 16; 36k² ve 48k, 12’ye bölünür. 16 → kalan <b>4</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> Kalanı negatif bırakmak. 3 − 5 = −2 kalan olamaz; bölen kadar ekle (−2 + 7 = 5).</div></div></div>
+</div><div class="kolon">
+<div class="kutu"><div class="bas">4. Döngü (Periyot) Problemleri</div><div class="ic">
+<svg class="fig" viewBox="0 0 222 72" width="222" xmlns="http://www.w3.org/2000/svg" font-size="8.5">
+<defs><marker id="o4" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#4A5280"/></marker></defs>
+<g stroke="#1e3fd8" stroke-width="1.2" fill="#eef1ff"><rect x="2" y="6" width="26" height="20" rx="4"/><rect x="32" y="6" width="26" height="20" rx="4" fill="#ff8a1f" stroke="#C45E07"/><rect x="62" y="6" width="26" height="20" rx="4"/><rect x="92" y="6" width="26" height="20" rx="4" fill="#1FA463" stroke="#127a45"/><rect x="122" y="6" width="26" height="20" rx="4"/><rect x="152" y="6" width="26" height="20" rx="4"/><rect x="182" y="6" width="26" height="20" rx="4"/></g>
+<g text-anchor="middle" fill="#0b1a7a" font-weight="700"><text x="15" y="20">Pzt</text><text x="45" y="20" fill="#fff">Sal</text><text x="75" y="20">Çar</text><text x="105" y="20" fill="#fff">Per</text><text x="135" y="20">Cum</text><text x="165" y="20">Cmt</text><text x="195" y="20">Paz</text></g>
+<path d="M195 28V42H15V30" fill="none" stroke="#4A5280" stroke-width="1.2" marker-end="url(#o4)"/>
+<text x="111" y="62" text-anchor="middle" fill="#4A5280">7 günde başa döner (periyot 7)</text></svg>
+<p><b>Kural:</b> Tekrar eden olayda geçen süreyi <b>periyoda böl</b>; kalan, döngü içindeki konumu verir.</p>
+<ul><li><b>Günler:</b> periyot 7 → 100 gün = 14 hafta + 2 gün</li><li><b>Saat:</b> periyot 24 → 1000 saat = 41 gün + 16 saat</li><li><b>Desen, nöbet, trafik ışığı:</b> periyot = döngünün tam uzunluğu</li></ul>
+<p><b>Neden?</b> Tam turlar seni başladığın yere geri getirir; yalnız artan kısım yer değiştirir. 14 hafta sonra yine aynı gündesin, geriye 2 gün kalır.</p>
+<p><b>Birler basamağı döngüleri</b> (a<sup>n</sup> için):</p>
+<table class="tablo"><tr><th>Birler basamağı</th><th>Kuvvetlerde döngü</th><th>Periyot</th></tr><tr><td>0, 1, 5, 6</td><td>hep kendisi</td><td>1</td></tr><tr><td>4</td><td>4, 6</td><td>2</td></tr><tr><td>9</td><td>9, 1</td><td>2</td></tr><tr><td>2</td><td>2, 4, 8, 6</td><td>4</td></tr><tr><td>3</td><td>3, 9, 7, 1</td><td>4</td></tr><tr><td>7</td><td>7, 9, 3, 1</td><td>4</td></tr><tr><td>8</td><td>8, 4, 2, 6</td><td>4</td></tr></table>
+<div class="ornek"><b class="et">Örnek 1</b><div>Bugün Salı (şekilde turuncu). 100 gün sonra hangi gün?</div><div>100 = 7 · 14 + 2 → Salı’dan 2 gün ileri: Çar, Per → <b>Perşembe</b> (şekilde yeşil).</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>7<sup>50</sup> sayısının birler basamağı kaçtır?</div><div>Döngü 7, 9, 3, 1 (periyot 4). 50 = 4 · 12 + 2 → döngünün 2. elemanı: <b>9</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>Saat 14.00’ten 1000 saat sonra saat kaçtır?</div><div>1000 = 24 · 41 + 16 → 41 gün geçince saat yine 14.00; 16 saat daha: 30.00 → ertesi gün <b>06.00</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> Kalan 0 çıkınca “0. eleman yok” diye şaşırmak. Kalan 0 ise döngünün <b>son</b> elemanı alınır: 7<sup>48</sup> → 48 = 4 · 12 → <b>1</b>.</div></div></div>
+</div></div>
+<div class="sayfa-sonu"></div>
+<div class="kolonlar"><div class="kolon">
+<div class="kutu"><div class="bas" style="background:var(--turuncu)">5. Bölünebilme Kuralları</div><div class="ic">
+<table class="tablo"><tr><th>Sayı</th><th>Bölünebilme kuralı</th><th>Kalan nasıl bulunur?</th></tr>
+<tr><td><b>2</b></td><td>Birler basamağı çift (0, 2, 4, 6, 8)</td><td>Birler basamağının 2’ye bölümünden</td></tr>
+<tr><td><b>3</b></td><td>Rakamlar toplamı 3’ün katı</td><td>Rakamlar toplamının 3’e bölümünden</td></tr>
+<tr><td><b>4</b></td><td>Son iki basamak 4’ün katı (00 dâhil)</td><td>Son iki basamağın 4’e bölümünden</td></tr>
+<tr><td><b>5</b></td><td>Birler basamağı 0 veya 5</td><td>Birler basamağının 5’e bölümünden</td></tr>
+<tr><td><b>8</b></td><td>Son üç basamak 8’in katı</td><td>Son üç basamağın 8’e bölümünden</td></tr>
+<tr><td><b>9</b></td><td>Rakamlar toplamı 9’un katı</td><td>Rakamlar toplamının 9’a bölümünden</td></tr>
+<tr><td><b>10</b></td><td>Birler basamağı 0</td><td>Birler basamağı</td></tr>
+<tr><td><b>11</b></td><td>Sağdan +, −, +, − ile alınan toplam 11’in katı</td><td>Bu toplamın 11’e bölümünden</td></tr>
+<tr><td><b>25</b></td><td>Son iki basamak 00, 25, 50, 75</td><td>Son iki basamağın 25’e bölümünden</td></tr></table>
+<p><b>Neden?</b> 10 = 9 + 1 olduğundan her basamak, rakamı kadar “1” bırakır; bu yüzden 3 ve 9’da rakamlar toplanır. 10, 100, 1000 sayıları sırasıyla 2 ve 5’e, 4 ve 25’e, 8’e tam bölündüğü için bu sayılarda yalnız son basamaklara bakmak yeter.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>35a üç basamaklı sayısı 9’a bölünüyorsa a kaçtır?</div><div>3 + 5 + a = 8 + a, 9’un katı olmalı → a = <b>1</b> (351 = 9 · 39).</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>73a6 sayısı 8’e bölünüyorsa a’nın alabileceği değerler toplamı kaçtır?</div><div>Son üç basamak “3a6” 8’in katı olmalı. 336 = 8 · 42 ve 376 = 8 · 47 uygun; diğerleri değil.</div><div>a = 3 veya 7 → toplam <b>10</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>57234 sayısının 4’e ve 9’a bölümünden kalanlar?</div><div>4 için son iki basamak 34 → 34 = 4 · 8 + 2 → kalan <b>2</b>.</div><div>9 için rakamlar toplamı 5 + 7 + 2 + 3 + 4 = 21 = 2 · 9 + 3 → kalan <b>3</b>.</div></div>
+<div class="ipucu"><b>İpucu:</b> Bilinmeyen rakamlı sayılarda önce son basamak koşulunu (2, 4, 5, 8, 10), sonra rakam toplamı koşulunu (3, 9) uygula.</div></div></div>
+</div><div class="kolon">
+<div class="kutu"><div class="bas">6. Bileşik Bölünebilme</div><div class="ic">
+<p><b>Kural:</b> Bir sayının, <b>aralarında asal</b> çarpanlarının her birine bölünmesi gerekir.</p>
+<table class="tablo"><tr><th>Sayı</th><th>Aralarında asal çarpanlar</th><th>Sayı</th><th>Aralarında asal çarpanlar</th></tr>
+<tr><td>6</td><td>2 · 3</td><td>20</td><td>4 · 5</td></tr><tr><td>12</td><td>3 · 4</td><td>24</td><td>3 · 8</td></tr><tr><td>15</td><td>3 · 5</td><td>36</td><td>4 · 9</td></tr><tr><td>18</td><td>2 · 9</td><td>45</td><td>5 · 9</td></tr><tr><td></td><td></td><td>72</td><td>8 · 9</td></tr></table>
+<p><b>Neden?</b> Aralarında asal iki sayının ortak çarpanı yoktur; sayı ikisine de bölünüyorsa çarpımlarına da bölünür. 12 = 3 · 4 olduğu için 12’ye bölünen sayı hem 3’e hem 4’e bölünür.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>5a4 üç basamaklı sayısı 18’e bölünüyorsa a’nın değerleri toplamı kaçtır?</div><div>18 = 2 · 9. Birler basamağı 4 çift, 2 tamam. 9 için 5 + a + 4 = 9 + a → a = 0 veya 9.</div><div>504 = 18 · 28, 594 = 18 · 33 → toplam <b>9</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>34a6b sayısı 36’ya bölünüyorsa a’nın alabileceği değerler toplamı kaçtır?</div><div>36 = 4 · 9. Önce 4: “6b” 4’ün katı → b = 0, 4, 8.</div><div>Sonra 9: 3 + 4 + a + 6 + b = 13 + a + b → a + b = 5 veya 14.</div><div>b = 0 → a = 5; b = 4 → a = 1; b = 8 → a = 6. Toplam 5 + 1 + 6 = <b>12</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> 12 = 2 · 6 diye düşünmek. 2 ile 6 aralarında asal değildir. 18 hem 2’ye hem 6’ya bölünür ama 12’ye bölünmez; 12 için 3 ve 4’e bak.</div></div></div>
+
+<div class="kutu"><div class="bas">7. 11 ile Bölünebilme Ayrıntısı</div><div class="ic">
+<p><b>Kural:</b> Rakamlara <b>sağdan başlayarak</b> sırayla +, −, +, − işareti ver ve topla. Sonuç 0 ya da 11’in katıysa sayı 11’e bölünür.</p>
+<div class="formul">3a8b → b − 8 + a − 3 = a + b − 11</div>
+<p><b>Neden?</b> 10 = 11 − 1 olduğundan 10 sayısı 11’e bölününce −1 kalır; 100 → +1, 1000 → −1 … Basamaklar sırayla +, −, + işaretiyle kalana katılır.</p>
+<ul><li>Toplam negatif çıkarsa 11 ekleyerek kalanı bul.</li><li>Tekrarlanan bloklarda (2026 2026 …) bir bloğun katkısını bul, blok uzunluğu çiftse her blok aynı katkıyı verir; blok sayısıyla çarp.</li></ul>
+<div class="ornek"><b class="et">Örnek 1</b><div>328b sayısı 11’e bölünüyorsa b kaçtır?</div><div>b − 8 + 2 − 3 = b − 9 → 0 olmalı → b = <b>9</b> (3289 = 11 · 299).</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>20262026 sayısının 11’e bölümünden kalan?</div><div>Bir blok: 6 − 2 + 0 − 2 = 2. İkinci blokta işaretler yine +, −, +, − olduğu için o da 2 verir.</div><div>Toplam 2 + 2 = <b>4</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> İşaretleri soldan başlatmak. İşaret her zaman <b>birler basamağından</b> başlar (+).</div></div></div>
+</div></div>
+<div class="sayfa-sonu"></div>
+<div class="kolonlar"><div class="kolon">
+<div class="kutu"><div class="bas">8. Özel Sayı Yapıları</div><div class="ic">
+<table class="tablo"><tr><th>İfade</th><th>Eşiti</th><th>Her zaman bölündüğü</th></tr><tr><td>ab + ba</td><td>11(a + b)</td><td>11</td></tr><tr><td>ab − ba</td><td>9(a − b)</td><td>9</td></tr><tr><td>abc − cba</td><td>99(a − c)</td><td>9, 11, 99</td></tr><tr><td>abcabc</td><td>1001 · abc</td><td>7, 11, 13</td></tr></table>
+<ul><li><b>Ardışık sayılar:</b> ardışık n doğal sayının çarpımı n!’e bölünür (3 ardışık → 6, 4 ardışık → 24).</li><li><b>Ardışık tek sayıda</b> (3, 5, …) tam sayının toplamı, sayı adedine bölünür.</li></ul>
+<p><b>Neden?</b> ab = 10a + b, ba = 10b + a olduğundan toplamları 11a + 11b = 11(a + b); farkları 9a − 9b = 9(a − b). abcabc = 1000 · abc + abc = 1001 · abc ve 1001 = 7 · 11 · 13. Ardışık 3 sayıdan biri 3’ün katı, en az biri çifttir; çarpım 6’ya bölünür.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>İki basamaklı ab sayısı ile tersinin toplamı 132 ise a + b kaçtır?</div><div>11(a + b) = 132 → a + b = <b>12</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>ab − ba = 27 ise a − b kaçtır?</div><div>9(a − b) = 27 → a − b = <b>3</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>345345 sayısı 7, 11 ve 13’ten hangilerine bölünür?</div><div>345345 = 1001 · 345 ve 1001 = 7 · 11 · 13 → <b>üçüne de</b> bölünür.</div></div>
+<div class="ornek"><b class="et">Örnek 4</b><div>5 + 7 + 9 toplamı 3’e bölünür mü, kaç?</div><div>Üç ardışık tek sayı: toplam = 3 · ortadaki = 3 · 7 = <b>21</b>, 3’e bölünür.</div></div>
+<div class="uyari"><b>Sık hata:</b> ab’yi a · b diye okumak. İki basamaklı ab sayısı <b>10a + b</b>’dir; bitişik yazılmış harfler çarpım değil, basamaktır.</div></div></div>
+
+<div class="kutu"><div class="bas">9. Ortak Kalan Problemleri</div><div class="ic">
+<ul><li><b>Kalanlar eşitse:</b> n = (bölenlerin ortak katı) + kalan</li><li><b>Bölen − kalan farkı eşitse:</b> n = (ortak kat) − fark</li></ul>
+<div class="formul" style="font-size:12px">4’e 3, 5’e 4, 6’ya 5 kalan → n + 1, 60’ın katı → n = 59, 119, 179, …</div>
+<p>Ortak kat için bölenlerin en küçük ortak katı (EKOK) kullanılır.</p>
+<p><b>Neden?</b> Kalan hep aynıysa, sayıdan o kalanı atınca her bölene tam bölünen bir sayı kalır; yani ortak kat olur. Fark aynıysa sayıya o farkı eklemek hepsini tam böler.</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>6’ya da 8’e bölündüğünde 2 kalan, 100’den büyük en küçük sayı?</div><div>EKOK(6, 8) = 24 → n = 24k + 2. 24k + 2 &gt; 100 → k = 5 → n = <b>122</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>5’e bölümünden 3, 7’ye bölümünden 5 kalan en küçük üç basamaklı sayı?</div><div>Farklar: 5 − 3 = 2 ve 7 − 5 = 2 eşit → n + 2, 35’in katı → n = 35k − 2.</div><div>35k − 2 ≥ 100 → k = 3 → n = <b>103</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> Kalanlar eşitken “+”, farklar eşitken “−” kuralını karıştırmak. Önce kalanları, sonra bölen − kalan farklarını yaz; hangisi eşitse onu kullan.</div></div></div>
+</div><div class="kolon">
+<div class="kutu"><div class="bas">10. Bölen Bulma ve Takvim</div><div class="ic">
+<ul><li>A, B’ye bölündüğünde kalan K ise B, (A − K)’nın <b>K’dan büyük</b> bir bölenidir.</li><li><b>Artık yıl:</b> 4’e bölünen yıllar; ancak 100’e bölünüp 400’e bölünmeyenler (1900, 2100) artık yıl değildir. 2000 artık yıldır.</li><li><b>Aralıktaki katların sayısı:</b> (son − ilk) ÷ adım + 1</li></ul>
+<p><b>Neden?</b> A = B · q + K ise B · q = A − K olur, yani B bu sayıyı tam böler. Kalan K bölenden küçük olacağı için B &gt; K koşulu da gelir. Artık olmayan yılda 365 = 7 · 52 + 1 gün vardır: aynı tarih haftada 1 gün kayar (artık yılda 2 gün).</p>
+<div class="ornek"><b class="et">Örnek 1</b><div>100 sayısı B’ye bölündüğünde kalan 4 ise B kaç farklı değer alır?</div><div>100 − 4 = 96 ve B &gt; 4. 96’nın 4’ten büyük bölenleri: 6, 8, 12, 16, 24, 32, 48, 96 → <b>8</b> değer.</div></div>
+<div class="ornek"><b class="et">Örnek 2</b><div>100 ile 500 arasında 12’nin kaç katı vardır?</div><div>İlk kat 108, son kat 492. (492 − 108) ÷ 12 + 1 = 32 + 1 = <b>33</b>.</div></div>
+<div class="ornek"><b class="et">Örnek 3</b><div>2026 yılının 1 Ocak günü Perşembe ise 2027’nin 1 Ocak günü?</div><div>2026 artık yıl değil (4’e bölünmez): 365 = 7 · 52 + 1 → 1 gün ileri: <b>Cuma</b>.</div></div>
+<div class="uyari"><b>Sık hata:</b> Her 100. yılı artık saymak. 1900 ve 2100 artık değildir (100’e bölünür, 400’e bölünmez); 2000 artıktır.</div></div></div>
+
+<div class="kutu"><div class="bas" style="background:var(--lacivert)">Pratik Hatırlatmalar</div><div class="ic">
+<ul><li>Bir sayının 9’a bölümünden kalan = rakamları toplamının 9’a bölümünden kalan.</li><li>Rakamları farklı en büyük üç basamaklı sayılar: 987, 986, 985, …</li><li>10<sup>n</sup> sayısının 9’a bölümünden kalan hep 1’dir. 11’e bölümünden kalan n çiftse 1, n tekse 10’dur.</li><li>Kalan asla negatif olamaz ve bölene eşit olamaz.</li></ul>
+<p><b>Neden?</b> 10<sup>n</sup> = 99…9 + 1 yazılabilir ve 99…9 sayısı 9’a bölünür. 11’de 10 ≡ −1 olduğundan 10<sup>n</sup> kalanı (−1)<sup>n</sup>’dir: n çiftse 1, n tekse −1, yani 10.</p>
+<div class="ornek"><b class="et">Örnek</b><div>10<sup>25</sup> sayısının 11’e bölümünden kalan kaçtır?</div><div>Üs 25 tek → (−1)<sup>25</sup> = −1 → −1 + 11 = <b>10</b>.</div></div>
+<div class="ipucu"><b>İpucu:</b> Kalan sorusunda önce “bölen kaç, kalan kaç olabilir?” diye yaz; 0 ≤ kalan &lt; bölen aralığı yanlış seçenekleri hemen eler.</div></div></div>
+</div></div>
+</body></html>
