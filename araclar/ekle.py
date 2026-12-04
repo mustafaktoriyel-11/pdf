@@ -15,7 +15,7 @@ SIRA = {
  'TYT': ['Temel Kavramlar 1','Temel Kavramlar 2','Sayı Basamakları','Bölme ve Bölünebilme','EBOB – EKOK',
          'Rasyonel Sayılar','Basit Eşitsizlikler','Mutlak Değer','Üslü İfadeler','Köklü İfadeler',
          'Çarpanlara Ayırma','Oran Orantı','Denklem Çözme','Kümeler','Mantık','Fonksiyonlar 1','Fonksiyonlar 2',
-         'Permütasyon','Kombinasyon','Olasılık','Veri ve İstatistik','Doğruda Açılar','Üçgende Açılar'],
+         'Permütasyon','Kombinasyon','Olasılık','Veri ve İstatistik','Doğruda Açılar','Üçgende Açılar','Dik Üçgen ve Pisagor'],
  'AYT': ['Fonksiyonlar 1','Fonksiyonlar 2','İkinci Dereceden Denklemler','Eşitsizlikler','Parabol','Polinomlar',
          'Trigonometri 1: Temel Kavramlar','Trigonometri 2: Fonksiyonlar ve Üçgende Trigonometri',
          'Trigonometri 3: Formüller ve Denklemler','Meraklısına Trigonometri','Üstel–Logaritmik 1','Üstel–Logaritmik 2',
