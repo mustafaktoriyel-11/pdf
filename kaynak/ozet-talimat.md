@@ -1,6 +1,6 @@
 # §13 konu özeti yenileme talimatı (onaylı pilot: AYT Türev 1)
 
-Depo: /home/user/pdf (dal claude/bolum-13-baslat-oku0w5). COMMIT/PUSH YAPMA. dosya/, liste.json, kapak/ ve başkasının klasörüne dokunma.
+Depo: /home/user/pdf (dal claude/site-devir-14-geometri). COMMIT/PUSH YAPMA. dosya/, liste.json, kapak/ ve başkasının klasörüne dokunma.
 
 ## Örnek (Mustafa onayladı, birebir bu tarzda yaz)
 - Kaynak: /home/user/pdf/kaynak/ayt-turev-1-konu-ozeti/konu-ozeti.html  ← <head>, <style> (.ornek dahil), .kolonlar düzeni, kutu iç yapısı, SVG biçimi buradan kopyalanır.
