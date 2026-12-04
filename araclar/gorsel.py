@@ -2,6 +2,7 @@
 """Blog yazıları için 1200x630 kapak görselleri.
 Kullanım: python3 araclar/gorsel.py [ad ...]   (ad yoksa hepsi)
 Girdi: kaynak/gorsel/konular.json + kaynak/gorsel/cizim/<ad>.svg ; çıktı: gorsel/<ad>.jpg
+İsteğe bağlı "tema": "turuncu" (geometri) / "yesil" (problemler); yoksa mavi (matematik).
 Adres: https://pdf.mustafaktoriyel.com/gorsel/<ad>.jpg"""
 import json, os, sys, subprocess
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -15,6 +16,7 @@ for k in konular:
     if secim and k["ad"] not in secim: continue
     h = sablon
     for a in ("etiket", "baslik", "alt", "formul"): h = h.replace("{{%s}}" % a, k[a])
+    h = h.replace("{{tema}}", k.get("tema", ""))
     h = h.replace("{{svg}}", open(os.path.join(G, "cizim", k["ad"] + ".svg"), encoding="utf-8").read())
     gecici = os.path.join(G, "_gecici.html")
     open(gecici, "w", encoding="utf-8").write(h)
