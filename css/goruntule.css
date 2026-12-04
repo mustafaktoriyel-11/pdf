@@ -70,10 +70,5 @@ html.gom .ar-menu #tema{display:none}
 }
 @media(prefers-reduced-motion:reduce){.alt-ic,.ar.ar-gizli .alt-ic{transition:none!important}}
 
-/* sayfaları koyulaştır (yalnız ekran) */
-.ar-et-m{display:none}
-.ar-menu .ar-et-m{display:inline}
-.ar-menu #koyu{justify-content:flex-start;width:100%;border-radius:12px;padding:0 14px}
-html.gom #koyu{display:none}
-#koyu[aria-pressed=true]{background:var(--tur);color:#141B3F}
-@media screen{html.pdf-koyu .gor-s canvas{filter:invert(.9) hue-rotate(180deg) brightness(.95) contrast(.95)}}
+/* gece modu sayfaları da koyulaştırır (yalnız ekran) */
+@media screen{html.mf-gece .gor-s canvas{filter:invert(.9) hue-rotate(180deg) brightness(.95) contrast(.95)}}
