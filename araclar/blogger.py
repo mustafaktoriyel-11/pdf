@@ -226,11 +226,16 @@ def ekle(dosya, a=None):
     if not j.get("title") or "content" not in j:
         sys.exit("HATA: json'da title ve content/content_dosya gerekli.")
     a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
-    govde = {"title": j["title"], "content": j["content"], "labels": j.get("labels", [])}
+    # Blogger kalıcı bağlantıda "ı/İ" harfini düşürür: "adres_basligi" (ASCII) ile açılır, sonra başlık düzeltilir
+    ilk = j.get("adres_basligi") or j["title"]
+    govde = {"title": ilk, "content": j["content"], "labels": j.get("labels", [])}
     # varsayılan taslak; json'da "yayinla": true ise doğrudan yayınlanır (yalnız Mustafa açıkça istediğinde)
     taslak = "false" if j.get("yayinla") is True else "true"
     r = istek(f"/blogs/{bid}/posts/", a, "POST", govde, isDraft=taslak)
     print(f"{'Taslak eklendi' if taslak == 'true' else 'Yayınlandı'}: id={r.get('id')} durum={r.get('status')} {r.get('url')}")
+    if ilk != j["title"]:
+        r2 = istek(f"/blogs/{bid}/posts/{r['id']}", a, "PATCH", {"title": j["title"]})
+        print(f"Başlık düzeltildi: {r2.get('title')} {r2.get('url')}")
     return True
 
 
@@ -249,6 +254,11 @@ def is_listesi(dosya):
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
+        elif k == "taslaga_al":
+            if kuru: print("KURU: taslaga_al atlandı."); ok = True
+            else:
+                a = a or erisim_anahtari(); r = istek(f"/blogs/{_env('BLOGGER_BLOG_ID')}/posts/{is_['post']}/revert", a, "POST")
+                print(f"Taslağa alındı: id={r.get('id')} durum={r.get('status')}"); ok = True
         elif k == "ekle":
             if kuru: print("KURU: ekle atlandı."); ok = True
             else: a = a or erisim_anahtari(); ok = ekle(is_["dosya"], a)
