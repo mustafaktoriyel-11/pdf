@@ -227,8 +227,10 @@ def ekle(dosya, a=None):
         sys.exit("HATA: json'da title ve content/content_dosya gerekli.")
     a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
     govde = {"title": j["title"], "content": j["content"], "labels": j.get("labels", [])}
-    r = istek(f"/blogs/{bid}/posts/", a, "POST", govde, isDraft="true")
-    print(f"Taslak eklendi: id={r.get('id')} durum={r.get('status')} {r.get('url')}")
+    # varsayılan taslak; json'da "yayinla": true ise doğrudan yayınlanır (yalnız Mustafa açıkça istediğinde)
+    taslak = "false" if j.get("yayinla") is True else "true"
+    r = istek(f"/blogs/{bid}/posts/", a, "POST", govde, isDraft=taslak)
+    print(f"{'Taslak eklendi' if taslak == 'true' else 'Yayınlandı'}: id={r.get('id')} durum={r.get('status')} {r.get('url')}")
     return True
 
 
