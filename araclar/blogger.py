@@ -167,6 +167,18 @@ def karsilastir(post, dosya, a=None):
     return True
 
 
+def html_getir(url):
+    """Salt okuma: sitenin herkese açık bir sayfasının HTML'ini günlüğe basar (yalnız mustafaktoriyel.com)."""
+    import urllib.request
+    if not re.match(r"https://(www\.)?mustafaktoriyel\.com/", url):
+        print(f"İzin yok: {url}"); return False
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30)
+    print("=====HTML-BASI=====")
+    print(r.read().decode("utf-8", "replace"))
+    print("=====HTML-SONU=====")
+    return True
+
+
 _DRIVE = ("drive.google.com", "docs.google.com")
 
 
@@ -231,6 +243,7 @@ def is_listesi(dosya):
         elif k == "sayfa_goster": ok = sayfa_goster(is_["yol"])
         elif k == "karsilastir":
             a = a or erisim_anahtari(); ok = karsilastir(is_["post"], is_["dosya"], a)
+        elif k == "html_getir": ok = html_getir(is_["url"])
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
