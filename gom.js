@@ -153,7 +153,11 @@
     var hedef=document.querySelector('.blog-posts')||document.querySelector('#Blog1')||document.querySelector('main');if(!hedef)return;
     stil();
     yukle().then(function(liste){
-      var L=yeniKutular(liste,function(p){return p.sinif===sinif&&!!sinavKim(p);},20);if(!L.length)return;
+      /* Blogger yazısı bu sayfada zaten kart olarak listelenen sınavlar tekrar gösterilmez (çift görünmesin). */
+      var var_={};[].forEach.call(document.querySelectorAll('a.mf-kart-g, .blog-posts a, #Blog1 a'),function(a){try{var u=new URL(a.href,location.href);if(u.host===location.host)var_[u.pathname]=1;}catch(e){}});
+      var L=yeniKutular(liste,function(p){return p.sinif===sinif&&!!sinavKim(p);},20).filter(function(x){
+        try{var u=new URL(x.u,location.href);return !(u.host===location.host&&var_[u.pathname]);}catch(e){return true;}});
+      if(!L.length)return;
       L.sort(function(x,y){return y.n-x.n||x.i-y.i;});
       var kut=el('section','mf-ypdf mf-ypdf-tek');kut.id='mf-sinif-pdf';kut.setAttribute('aria-labelledby','mf-sinif-h');
       var bas=el('div','mf-baslik-satir'),h=el('h2','',sinif+'. Sınıf Yazılıya Hazırlık');h.id='mf-sinif-h';bas.appendChild(h);
