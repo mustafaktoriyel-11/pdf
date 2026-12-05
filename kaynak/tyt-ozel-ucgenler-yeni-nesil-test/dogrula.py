@@ -132,7 +132,7 @@ if __name__=='__main__':
     assert len(hk)==30
     key='';ok=0
     for n in range(1,31):
-        blk=re.search(r'<span class="no">%d</span>.*?<div class="siklar">(.*?)</div></div>\n'%n,html,re.S).group(1)
+        blk=re.search(r'<span class="no">%d</span>.*?<div class="siklar"[^>]*>(.*?)</div></div>\n'%n,html,re.S).group(1)
         opts=re.findall(r'<div class="sik"><b>[A-E]\)</b> (.*?)</div>',blk)
         assert len(opts)==5,n
         v=S[n]();vals=[val(o) for o in opts]
