@@ -1,0 +1,11 @@
+/* Geometri teması (turuncu): eski TYT Geometri PDF'lerinin renkleri. sablon.css'ten SONRA bağlanır.
+   Kullanım: <link rel="stylesheet" href="../sablon.css"><link rel="stylesheet" href="../geometri.css"> ve <meta name="tema" content="turuncu"> (üst yazı rengi, bas.js) */
+:root{--lacivert:#b85a1c;--mavi:#d2752f;--zemin:#fff;--kenar:#f3d2b0;--mz1:#fef3e6;--mz2:#fde6cf;--sol:#a0582a}
+.baslik-kutusu{background:linear-gradient(135deg,#fffdfb,#fef3e6)}
+.bolum .t{color:#ffe1bf}
+.formul{border-color:#f0c9a0}
+.tablo th,.tablo td{border-color:#efc8a0}
+.ornek{background:#fff8f1!important}
+.chip{border-color:#f0c9a0!important;background:#fef3e6!important}
+.sorular{column-rule-color:#ecd3bd}
+.anahtar th,.anahtar td{border-color:#d9a57c}

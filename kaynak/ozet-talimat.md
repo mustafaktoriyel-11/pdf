@@ -12,6 +12,7 @@ Eski özetteki kutu konuları, sıra numaraları, kuralları, formülleri ve şe
 
 ## Çıktı
 /home/user/pdf/kaynak/<ID>/konu-ozeti.html
+- **Geometri = turuncu tema (Mustafa, kesin):** TYT/AYT Geometri özet ve testlerinde `<head>`e `<meta name="tema" content="turuncu">` koy ve `sablon.css`ten hemen sonra `<link rel="stylesheet" href="../geometri.css">` bağla (başlık kutusu, bölüm çubuğu, kutu başlıkları, formül, örnek, tablo ve üst yazı turuncu olur). Sayfa içi `<style>`a mavi sabit renk (`#f4f6ff`, `#eef1ff`, `#b7c3f5`) yazma; `var(--mavi)`, `var(--mz1)` kullan. Şekillerdeki renkler serbest.
 - `<meta name="ust-yazi" content="<AYT|TYT> Matematik • <Ünite>">` (eski PDF'in sağ üst yazısıyla aynı), `<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/<ID>/">`
 - Başlık kutusu ve alt satır eski PDF'teki gibi. Bölüm şeridi eski gibi.
 - Şerit: "<Konu>'yu ilk kez çalışıyorsan kutuları sırayla oku. Her kutuda önce <b>kural</b>, sonra <b>neden öyle olduğu</b>, ardından <b>çözümlü bir örnek</b> ve en sonda <b>sık yapılan hata</b> var." (Türkçe ek uyumuna dikkat: "Türev 2 konularını ilk kez…" gibi doğal bir kalıp kullan.)

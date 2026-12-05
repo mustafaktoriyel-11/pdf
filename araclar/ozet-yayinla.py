@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Yenilenmiş konu özetlerini yayına hazırlar: kaynak/<id>/konu-ozeti.html -> dosya/..pdf, kapak, liste.json (sayfa, boyut_kb, guncelleme), etiketle, sayfalar.
+"""Yenilenmiş konu özetlerini yayına hazırlar: kaynak/<id>/konu-ozeti.html (yoksa test.html) -> dosya/..pdf, kapak, liste.json (sayfa, boyut_kb, guncelleme), etiketle, sayfalar.
 Kullanım (depo kökünde): python3 araclar/ozet-yayinla.py ID [ID ...]  -- sonra commit + main."""
 import json, os, sys, subprocess, datetime
 KOK=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, KOK+'/araclar'); os.chdir(KOK)
@@ -9,7 +9,8 @@ lj='liste.json'; L=json.load(open(lj,encoding='utf-8')); var={p['id']:p for p in
 bugun=datetime.date.today().isoformat()
 for i in ids:
     p=var[i]; pdf=p['dosya']
-    subprocess.run(['python3','kaynak/bas.py',f'kaynak/{i}/konu-ozeti.html',pdf],check=True)
+    kay=f'kaynak/{i}/konu-ozeti.html' if os.path.exists(f'kaynak/{i}/konu-ozeti.html') else f'kaynak/{i}/test.html'
+    subprocess.run(['python3','kaynak/bas.py',kay,pdf],check=True)
     ekle.kapak(pdf,p['kapak'])
     n=int([l for l in subprocess.run(['pdfinfo',pdf],capture_output=True,text=True).stdout.splitlines() if l.startswith('Pages')][0].split()[1])
     p['sayfa']=n; p['guncelleme']=bugun
