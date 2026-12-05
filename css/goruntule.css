@@ -1,5 +1,5 @@
 body.gor{height:100vh;height:100dvh;overflow:hidden}
-.gor-kap{flex:1;overflow:auto;padding:14px 10px 40px;-webkit-overflow-scrolling:touch}
+.gor-kap{flex:1;overflow:auto;touch-action:pan-x pan-y;padding:14px 10px 40px;-webkit-overflow-scrolling:touch}
 .gor-sayfalar{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;min-width:min-content}
 .gor-s{position:relative;background:#fff;border-radius:6px;box-shadow:0 2px 14px rgba(20,27,63,.18);flex:none;overflow:hidden}
 .gor-s canvas{display:block;width:100%;height:100%}

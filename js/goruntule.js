@@ -171,6 +171,42 @@ function zoomAyarla(z){
 $('eksi').addEventListener('click',()=>zoomAyarla(zoom-ADIM));
 $('arti').addEventListener('click',()=>zoomAyarla(zoom+ADIM));
 $('sigdir').addEventListener('click',()=>zoomAyarla(1));
+// iki parmakla yakınlaştırma (tam ekranda tarayıcının kendi yakınlaştırması kapalı olduğu için kendimiz yapıyoruz)
+(function(){
+  const k=$('kap'),ic=$('sayfalar');let p=null;
+  const uz=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  function bas(e){
+    if(e.touches.length!==2||!sayfalar.length)return;
+    const r=k.getBoundingClientRect();
+    const fx=(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,fy=(e.touches[0].clientY+e.touches[1].clientY)/2-r.top;
+    // parmakların altındaki sayfa ve o sayfa içindeki konum
+    let i=0;for(;i<sayfalar.length-1;i++){if(sayfalar[i].el.getBoundingClientRect().bottom>=r.top+fy)break;}
+    const sr=sayfalar[i].el.getBoundingClientRect();
+    const ir=ic.getBoundingClientRect();
+    p={d0:uz(e.touches),z0:zoom,s:1,fx,fy,i,dx:r.left+fx-sr.left,dy:r.top+fy-sr.top};
+    ic.style.transformOrigin=(r.left+fx-ir.left)+'px '+(r.top+fy-ir.top)+'px';
+  }
+  function hareket(e){
+    if(!p)return;
+    if(e.touches.length!==2){bitir();return;}
+    e.preventDefault();
+    const z=Math.max(ZMIN,Math.min(ZMAX,p.z0*uz(e.touches)/p.d0));
+    p.s=z/p.z0;ic.style.transform='scale('+p.s+')';
+  }
+  function bitir(){
+    if(!p)return;const q=p;p=null;
+    ic.style.transform='';ic.style.transformOrigin='';
+    const z=Math.max(ZMIN,Math.min(ZMAX,Math.round(q.z0*q.s*100)/100));
+    if(Math.abs(z-zoom)<.01)return;
+    const r0=z/zoom;zoom=z;yenidenCiz();
+    const r=k.getBoundingClientRect(),sr=sayfalar[q.i].el.getBoundingClientRect();
+    k.scrollLeft+=(sr.left+q.dx*r0)-(r.left+q.fx);
+    k.scrollTop+=(sr.top+q.dy*r0)-(r.top+q.fy);
+  }
+  k.addEventListener('touchstart',bas,{passive:true});
+  k.addEventListener('touchmove',hareket,{passive:false});
+  k.addEventListener('touchend',bitir);k.addEventListener('touchcancel',bitir);
+})();
 $('kap').addEventListener('scroll',()=>{if(!kayit)kayit=requestAnimationFrame(()=>{kayit=null;guncelleSayi();});},{passive:true});
 let rt=null,sonW=0;
 function yenidenSigdir(){
