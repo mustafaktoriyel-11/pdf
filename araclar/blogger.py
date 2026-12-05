@@ -153,6 +153,20 @@ def sayfa_goster(yol):
     print(f"Sayfa bulunamadı: {yol}"); return False
 
 
+def karsilastir(post, dosya, a=None):
+    """Salt okuma: yayındaki yazı gövdesi depodaki dosyayla aynı mı? Farklıysa kısa diff basar."""
+    import difflib
+    a = a or erisim_anahtari(); canli = _yazi(a, post).get("content", "")
+    with open(dosya, encoding="utf-8") as f:
+        yerel = f.read()
+    if canli.strip() == yerel.strip():
+        print(f"AYNI {dosya}"); return True
+    print(f"FARKLI {dosya}")
+    for l in list(difflib.unified_diff(yerel.splitlines(), canli.splitlines(), "depo", "canli", n=0, lineterm=""))[:40]:
+        print("   ", l[:300])
+    return True
+
+
 _DRIVE = ("drive.google.com", "docs.google.com")
 
 
@@ -215,6 +229,8 @@ def is_listesi(dosya):
         if k == "yedek": yedek(); ok = True
         elif k == "goster": ok = goster(is_["yol"])
         elif k == "sayfa_goster": ok = sayfa_goster(is_["yol"])
+        elif k == "karsilastir":
+            a = a or erisim_anahtari(); ok = karsilastir(is_["post"], is_["dosya"], a)
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
