@@ -6,6 +6,7 @@
 - Matematik (ağsız): `<sup>`, `.frac><span>pay</span><span>payda</span>`, `.rad><span>kök içi</span>` (üstü çizgili √), kök/üs için Unicode (√, ², ⁴) da kullanılabilir. Grafik için satır içi SVG.
 - Sayfa sonu: `<div class="sayfa-sonu"></div>`; `.kutu` ve `.soru` sayfa ortasında bölünmez, `.sorular` iki sütunu sayfa boyunca doldurur (column-fill:auto).
 - **Geometri = turuncu tema (Mustafa, kesin):** TYT/AYT Geometri özet ve testlerinde `<head>`e `<meta name="tema" content="turuncu">` koy ve `sablon.css`ten hemen sonra `<link rel="stylesheet" href="../geometri.css">` bağla (başlık kutusu, bölüm çubuğu, kutu başlıkları, formül, örnek, tablo ve üst yazı turuncu olur). Sayfa içi `<style>`a mavi sabit renk (`#f4f6ff`, `#eef1ff`, `#b7c3f5`) yazma; `var(--mavi)`, `var(--mz1)` kullan. Şekillerdeki renkler serbest.
+- **QR (Mustafa, kesin):** yeni her özet ve testin `<head>`inde `<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/<o PDF'in id>/">` olur; `bas.py` alt bilgiye QR + "Sınıfta çoğaltıp dağıtabilirsiniz" koyar. Eski (kaynağı olmayan) PDF'lere QR eklenmez.
 - Üst bilgi sağ yazısı: `<meta name="ust-yazi" content="9. Sınıf Matematik • ...">`. Alt bilgi "Sayfa n / N" otomatik.
 - Basım: `python3 kaynak/bas.py kaynak/test.html cikti.pdf` (A4, arka plan açık, kenar boşlukları 12,2 mm yan / 21,9 mm üst / 14 mm alt).
 - Not: Python `playwright` bu ortamda kurulu değil; `bas.py`, Node Playwright kullanan `bas.js`'i çağırır (NODE_PATH=/opt/node-tools/node_modules varsayılan).
