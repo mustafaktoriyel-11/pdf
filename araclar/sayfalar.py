@@ -49,6 +49,11 @@ def sinavlar(L):                                     # {kim: [konu özeti, test]
     for v in S.values(): v.sort(key=lambda q: q['tur'] != 'Konu özeti')
     return S
 
+def kanonik(p, url):
+    """Tanıtım sayfasının kanonik adresi: konu yazısı varsa blogdaki yazı (asıl içerik orada,
+    PDF yazıya gömülü). Böylece ince tanıtım sayfası yazıyla yarışmaz; Google sinyali yazıda toplar."""
+    return BLOG + p['yazi'] if p.get('yazi') else url
+
 def sinav_adi(p):
     return f"{p['sinif']}. Sınıf {p['ders']} {p['unite']}ya Hazırlık"
 
@@ -58,6 +63,7 @@ IK_IN = '<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3
 def sayfa(p, L):
     by = {q['id']: q for q in L}
     url = f"{SITE}k/{p['id']}/"
+    kan = kanonik(p, url)
     baslik = p['baslik'] if not p.get('sinav') in ('TYT', 'AYT') else f"{p['sinav']} {p['baslik']}"
     sbaslik = f"{baslik} ({ogretim_yili(p)})" if p.get('sinif') else baslik      # <title>/og:title
     il = by.get(p.get('ilgili'))
@@ -90,12 +96,12 @@ def sayfa(p, L):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(sbaslik)} PDF | MustaFaktoriyel</title>
 <meta name="description" content="{e(aciklama(p))}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{e(kan)}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{e(sbaslik)} PDF">
 <meta property="og:description" content="{e(aciklama(p))}">
 <meta property="og:image" content="{SITE}{e(p['kapak'])}">
-<meta property="og:url" content="{url}">
+<meta property="og:url" content="{e(kan)}">
 <meta property="og:locale" content="tr_TR">
 <meta name="theme-color" content="#141B3F">
 <link rel="icon" href="../../apple-touch-icon.png">
@@ -144,6 +150,7 @@ def sayfa(p, L):
 
 def sinav_sayfa(kim, P, S):
     p = P[0]; url = f"{SITE}k/{kim}/"; ad = sinav_adi(p); yil = ogretim_yili(p)
+    kan = next((BLOG + q['yazi'] for q in P if q.get('yazi')), url)
     bol = []
     for q in P:
         for b in q.get('bolumler', []):
@@ -187,12 +194,12 @@ def sinav_sayfa(kim, P, S):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(ad)} ({yil}) Konu Özeti ve Test PDF | MustaFaktoriyel</title>
 <meta name="description" content="{e(ac)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{e(kan)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(ad)} ({yil}) Konu Özeti ve Test PDF">
 <meta property="og:description" content="{e(ac)}">
 <meta property="og:image" content="{SITE}{e(p['kapak'])}">
-<meta property="og:url" content="{url}">
+<meta property="og:url" content="{e(kan)}">
 <meta property="og:locale" content="tr_TR">
 <meta name="theme-color" content="#141B3F">
 <link rel="icon" href="../../apple-touch-icon.png">
@@ -251,11 +258,13 @@ def main():
     u = [f'<url><loc>{SITE}</loc><lastmod>{son}</lastmod></url>']
     for p in L:
         t = p.get('guncelleme', p.get('eklenme', bugun))
-        u.append(f'<url><loc>{SITE}k/{p["id"]}/</loc><lastmod>{t}</lastmod></url>')
+        if not p.get('yazi'):                       # kanoniği blogda olan tanıtım sayfası sitemap'e girmez
+            u.append(f'<url><loc>{SITE}k/{p["id"]}/</loc><lastmod>{t}</lastmod></url>')
         u.append(f'<url><loc>{SITE}{p["dosya"]}</loc><lastmod>{t}</lastmod></url>')
     for kim, P in S.items():
         t = max(q.get('guncelleme', q.get('eklenme', bugun)) for q in P)
-        u.append(f'<url><loc>{SITE}k/{kim}/</loc><lastmod>{t}</lastmod></url>')
+        if not any(q.get('yazi') for q in P):
+            u.append(f'<url><loc>{SITE}k/{kim}/</loc><lastmod>{t}</lastmod></url>')
     open(os.path.join(KOK, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(u) + '\n</urlset>\n')
     open(os.path.join(KOK, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\nDisallow: /g/\n\nSitemap: {SITE}sitemap.xml\n')
