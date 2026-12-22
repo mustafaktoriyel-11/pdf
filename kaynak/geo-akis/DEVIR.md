@@ -4,7 +4,7 @@ Yazıldı: 23 Aralık 2026. Önce yalnız bu dosyayı ve `brif-aci-kenar-baginti
 
 ## Şu an ne durumda
 - **Üçgende Benzerlik yayında** (23 Aralık 2026). Yazı: /2026/12/ucgende-benzerlik-konu-ozeti-30-yeni.html, post id 7110893062418456968. PDF id'leri: tyt-ucgende-benzerlik-konu-ozeti (4 sayfa), tyt-ucgende-benzerlik-yeni-nesil-test (7 sayfa).
-- **Açık iş (Mustafa'nın onayı gerekir):** /p/yks.html'deki "Benzerlik" düğmesi hâlâ gri; "Benzerlik" etiketini arıyor, yazının etiketi "Üçgende Benzerlik". Çözüm hazır: `claude/sharp-darwin-iq7tf5` dalındaki `sayfa_baglanti` komutu düğmeyi doğrudan yazıya bağlar (`blogger/sayfalar/yks-baglantilar.json`a "Benzerlik" satırı eklenir). O komut main'de yok, önce taşınmalı.
+- /p/yks.html'deki "Benzerlik" düğmesi yazıya bağlandı (23 Aralık 2026). Yeni yazıda da aynısı yapılır: `blogger/sayfalar/yks-yeni.json`a YALNIZ yeni konuyu yaz, is.json komutu `sayfa_baglanti`; önce `"kuru": true` ("1 düğme bağlanacak" görülmeli), sonra `false`.
 - Kalan TYT geometri sırası: Açı–Kenar Bağıntıları → Çokgenler → Dörtgenler → Çember ve Daire → Katı Cisimler.
 
 ## Mustafa'nın kararları (değiştirme)
@@ -58,4 +58,4 @@ Dal: main'in ucundan başla. Push edilecek yerler: `main` ve `claude/site-devir-
 3. Commit, iki yere push, "pages build and deployment" success olana kadar bekle.
 4. `blogger/is.json` = `{"kuru": false, "isler": [{"komut": "ekle", "dosya": "blogger/yeni/<ad>.json"}]}` → YALNIZ dala push → günlükte "Yayınlandı: id=… URL". Bu işi İKİNCİ KEZ çalıştırma (çift yazı olur).
 5. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → is.json'u kuru `karsilastir` yap → iki yere push → günlükte "AYNI".
-6. Etiket, /p/yks.html'deki düğmenin aradığı etiketle BİREBİR aynı olsun; yoksa düğme gri kalır.
+6. YKS düğmesini yazıya bağla (yukarıdaki `sayfa_baglanti` adımı); tam listeyi `yks-baglantilar.json`a da ekle. Etiket yine de /p/yks.html'deki düğmenin aradığı etiketle BİREBİR aynı olsun; yoksa düğme gri kalır.
