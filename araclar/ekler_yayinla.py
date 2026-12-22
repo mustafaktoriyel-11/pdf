@@ -8,6 +8,7 @@ for x in c["yazilar"]:
     y = istek(f"/blogs/{bid}/posts/bypath", a, path=x["yol"]); yeni = open(x["dosya"], encoding="utf-8").read(); e = y["content"].strip()
     if e == yeni.strip(): print("ZATEN", x["yol"]); continue
     k = koruma_eksikleri(e, yeni)
+    if c.get("drive_izin"): k = [z for z in k if not z.startswith("href: https://drive.google.com/")]  # kendi PDF kartına çevrildi
     if hashlib.sha256(e.encode()).hexdigest() != x["eski_sha"] or k: print("FARKLI", x["yol"], k); hata += 1; continue
     plan.append((y, yeni)); print("HAZIR", x["yol"])
 s = _sayfa_bul(a, "/p/yks.html"); ek = open("blogger/ekler/yks-sira.html", encoding="utf-8").read()
