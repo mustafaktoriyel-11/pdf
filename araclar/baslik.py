@@ -11,7 +11,7 @@ with open(sys.argv[1], encoding="utf-8") as f:
 a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID"); plan = []; hata = 0
 for x in c["yazilar"]:
     y = istek(f"/blogs/{bid}/posts/bypath", a, path=x["yol"])
-    if y["title"] not in (x["eski"], x["yeni"]):
+    if " ".join(y["title"].split()) not in (x["eski"], x["yeni"]):  # fazladan boşluk farkı önemsiz
         print(f"BEKLENMEYEN {x['yol']}: {y['title']!r}"); hata += 1
     elif y["title"] == x["yeni"]: print("ZATEN", x["yol"])
     else: plan.append((y, x)); print("HAZIR", x["yol"])
