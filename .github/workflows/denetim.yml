@@ -1,0 +1,13 @@
+name: SEO denetimi
+on:
+  push:
+    branches: [claude/baslik-guncelleme-1223]
+    paths: [araclar/denetim.py]
+permissions:
+  contents: read
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 araclar/denetim.py
