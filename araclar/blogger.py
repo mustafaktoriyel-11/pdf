@@ -217,6 +217,59 @@ def guncelle(post, dosya, kuru=False, a=None, izin=()):
     return True
 
 
+def _sayfa_bul(a, yol):
+    bid = _env("BLOGGER_BLOG_ID")
+    for y in _sayfalar(f"/blogs/{bid}/pages", a, fetchBodies="true", view="ADMIN", status="live"):
+        if y.get("url", "").endswith(yol): return y
+    return None
+
+
+def _konu_metinleri(h):
+    return [m.strip() for m in re.findall(r"<li><a\b[^>]*>([^<]*)</a>", h)]
+
+
+def sayfa_baglanti(dosya, kuru=False, a=None):
+    """YKS gibi bir Blogger sayfasında konu düğmelerini etiket aramasından doğrudan yazı adresine çevirir.
+    dosya: {"yol", "eski_onek", "yeni_onek", "konular": {"<düğme metni>": "/yyyy/mm/yazi.html"}}.
+    Korumalar: önce yedek; her hedef yazı API'de yayında olmalı; düğme metinleri (mf-takip anahtarı),
+    <script>/<style> blokları ve diğer her şey aynen kalır; yalnız eşleşen <li><a ...> açılış etiketi değişir."""
+    with open(dosya, encoding="utf-8") as f:
+        c = json.load(f)
+    a = a or erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+    for metin, yol in c["konular"].items():
+        try:
+            y = istek(f"/blogs/{bid}/posts/bypath", a, path=yol)
+        except Exception as e:
+            print(f"HATA: yazı bulunamadı: {metin} -> {yol} ({e})"); return False
+        if y.get("status", "LIVE") != "LIVE":
+            print(f"HATA: yazı yayında değil: {metin} -> {yol}"); return False
+    s = _sayfa_bul(a, c["yol"])
+    if not s: print(f"Sayfa bulunamadı: {c['yol']}"); return False
+    eski = s.get("content", "")
+    z = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    _yaz_json(f"{YEDEK}/once/sayfa-{_id(s['id'])}-{z}.json", s)
+    bulunan = []
+    def degis(m):
+        metin = m.group(2).strip()
+        if metin not in c["konular"]: return m.group(0)
+        bulunan.append(metin)
+        return f'<li><a href="{c["yeni_onek"]}{c["konular"][metin]}">{m.group(2)}</a>'
+    on = re.escape(c["eski_onek"])
+    yeni = re.sub(r'<li><a\b[^>]*?href="' + on + r'[^"]*"([^>]*)>([^<]*)</a>', degis, eski)
+    eksik = [k for k in c["konular"] if k not in bulunan]
+    if eksik: print(f"HATA: sayfada bulunamayan düğmeler: {eksik}"); return False
+    if _konu_metinleri(eski) != _konu_metinleri(yeni): print("HATA: düğme metinleri değişti"); return False
+    if re.findall(r"<script\b.*?</script>|<style\b.*?</style>", eski, re.S) != re.findall(r"<script\b.*?</script>|<style\b.*?</style>", yeni, re.S):
+        print("HATA: script/style blokları değişti"); return False
+    print(f"{len(bulunan)} düğme doğrudan yazıya bağlanacak; {len(_konu_metinleri(eski)) - len(bulunan)} düğme olduğu gibi kalıyor.")
+    for l in [x for x in yeni.splitlines() if x not in eski.splitlines()][:60]: print("   +", l[:220])
+    if kuru:
+        print("KURU: PATCH gönderilmedi."); return True
+    r = istek(f"/blogs/{bid}/pages/{_id(s['id'])}", a, "PATCH", {"content": yeni})
+    print(f"Sayfa güncellendi: {r.get('url')}  updated={r.get('updated')}")
+    return True
+
+
 def ekle(dosya, a=None):
     with open(dosya, encoding="utf-8") as f:
         j = json.load(f)
@@ -254,6 +307,8 @@ def is_listesi(dosya):
         elif k == "getir": getir(is_["post"], is_.get("cikti")); ok = True
         elif k == "guncelle":
             a = a or erisim_anahtari(); ok = guncelle(is_["post"], is_["dosya"], kuru, a, is_.get("izin", ()))
+        elif k == "sayfa_baglanti":
+            a = a or erisim_anahtari(); ok = sayfa_baglanti(is_["dosya"], kuru, a)
         elif k == "taslaga_al":
             if kuru: print("KURU: taslaga_al atlandı."); ok = True
             else:
