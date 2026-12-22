@@ -1,3 +1,5 @@
+> GÜNCELLEME (23 Aralık 2026): Özet ve test düzeni değişti, artık ŞEKİL AĞIRLIKLI. Önce DEVIR.md oku; bu dosyayla çelişen yerde DEVIR.md geçerli.
+
 # Yeni TYT geometri konusu: özet + yeni nesil test (genel brif)
 
 Depo /home/user/pdf. COMMIT/PUSH YAPMA. dosya/, liste.json, kapak/, k/, blogger/ ve başka konuların klasörlerine DOKUNMA. Betiklerini yalnız kendi klasörüne koy: /tmp/claude-0/s/238859694648/scratchpad/geo/<KONU-SLUG>/ (başka ajanlar aynı anda çalışıyor).
