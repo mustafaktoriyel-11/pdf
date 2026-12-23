@@ -1,61 +1,72 @@
-# Devir notu – sıradaki konu: Açı–Kenar Bağıntıları (TYT Geometri)
+# Devir notu – sıradaki konu: Çokgenler (TYT Geometri)
 
-Yazıldı: 23 Aralık 2026. Önce yalnız bu dosyayı ve `brif-aci-kenar-bagintilari.md`yi oku. Eski talimatlar (brif-genel, ozet-talimat, yayin-talimat) buradakiyle çelişirse BU dosya geçerli.
+Yazıldı: 23 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun varsayılan dalı eskidir). `yayin-talimat.md`, `brif-genel.md` ve eski brifler OKUNMAZ; gereken her şey burada.
 
-## Şu an ne durumda
-- **Üçgende Benzerlik yayında** (23 Aralık 2026). Yazı: /2026/12/ucgende-benzerlik-konu-ozeti-30-yeni.html, post id 7110893062418456968. PDF id'leri: tyt-ucgende-benzerlik-konu-ozeti (4 sayfa), tyt-ucgende-benzerlik-yeni-nesil-test (7 sayfa).
-- /p/yks.html'deki "Benzerlik" düğmesi yazıya bağlandı (23 Aralık 2026). Yeni yazıda da aynısı yapılır: `blogger/sayfalar/yks-yeni.json`a YALNIZ yeni konuyu yaz, is.json komutu `sayfa_baglanti`; önce `"kuru": true` ("1 düğme bağlanacak" görülmeli), sonra `false`.
-- Kalan TYT geometri sırası: Açı–Kenar Bağıntıları → Çokgenler → Dörtgenler → Çember ve Daire → Katı Cisimler.
+## Durum
+- Üçgende Benzerlik ve Açı–Kenar Bağıntıları yayında, YKS düğmeleri bağlı. Açık iş yok.
+- Açı–Kenar: /2026/12/acikenar-bagintilari-konu-ozeti-30-yeni.html, post id 5922440023770099632.
+- Kalan sıra: **Çokgenler** → Dörtgenler → Çember ve Daire → Katı Cisimler.
+- Şablon (en güncel ve onaylı): `kaynak/tyt-aci-kenar-bagintilari-konu-ozeti/uret.py`, `…-yeni-nesil-test/uret.py` (+`olc.js`), `kaynak/geo-akis/blog-aci-kenar.py`. Çizim kütüphanesi: `sekil.py`.
 
 ## Mustafa'nın kararları (değiştirme)
-- Geometri şekil ağırlıklı, yazı az. "Neden?" paragrafı ve düz yazı çözüm YOK. Her örneğin kendi şekli var, çözüm 1–2 satır işlem.
-- Özet kutusu: üstte büyük şekil + formül + tek kısa cümle; altta Örnek 1 | Örnek 2 | Sık hata (✗ ve ✓ iki küçük şekil). 8 kutu, 4 sayfa. Son kutu "Sık Tuzaklar" (2×2).
-- Renk + yay: eşit açılar aynı sayıda yayla da işaretlenir (fotokopide de okunsun). Turuncu tema, logo ve başlık kutusu aynı.
-- Test: 30 soru, nesnenin KENDİSİ çizilir (düz üçgene "arsa" deme). Metin en çok 2–3 satır, ölçüler şekilde. İpucu verecek eşleştirme renkleri testte kullanılmaz. Kolaydan zora; özetteki sayı ve sahneler tekrar edilmez.
-- Şekiller ölçekli. Yazı çizgiye, dolguya, başka yazıya değmez; SVG kenarında kesilmez.
-- Emoji yok, "sen" dili. Soruların üstünde "YENİ NESİL" etiketi yok.
-- "Düzeltelim / değiştirelim" derse önce ne istediğini anla; söylenmeden alternatif üretme. Sorunları o sormadan söyle.
-- Her aşama ona gösterilir, onaysız hiçbir şey yayınlanmaz.
+- Özet **şekil odaklı, kelime sayısı az**; Açı–Kenar özetindeki yoğunluk aşılmaz. "Neden?" paragrafı ve düz yazı çözüm yok. Başlık 2–5 sözcük, kutuda tek kısa cümle, çözüm 1–2 satır işlem.
+- 8 kutu, 4 sayfa. Kutu: üstte büyük şekil + formül + tek cümle; altta Örnek 1 | Örnek 2 | Sık hata (✗/✓ iki küçük şekil). Son kutu "Sık Tuzaklar" (2×2).
+- Eşit açılar aynı sayıda yayla da gösterilir. Turuncu tema, logo ve başlık kutusu aynı.
+- Test 30 soru: nesnenin kendisi çizilir, metin en çok 2–3 satır, ölçüler şekilde, ipucu veren renk yok, kolaydan zora, özetteki sayı/sahne tekrar edilmez.
+- Emoji yok, "sen" dili, "YENİ NESİL" etiketi yok.
+- "Düzeltelim / değiştirelim" derse önce ne istediğini anla. Söylemeden alternatif üretme. Kusurları o sormadan söyle.
+- Onaysız yayın yok. Bu nota yalnız o isteyince yazılır.
 
-## Aşamalar (her ONAY'da dur)
-1. Özetin tamamı → göster → ONAY (düzen artık belli, ayrıca örnek sayfa gerekmez)
-2. Test + tek bağımsız kontrol → göster → ONAY
-3. Blog yazısı + kapak → göster → ONAY
-4. Yayın → kontrol → kısa rapor
+## Akış (3 onay)
+1. Kısa brif (ana oturum) → özet → göster → ONAY
+2. Test → tek bağımsız kontrol → düzeltme → göster → ONAY
+3. Blog + kapak → göster ("onaylarsan yayınlanır" diye sor) → ONAY
+4. Yayın + YKS düğmesi → kontrol → kısa rapor
 
-## Görev dağılımı (kota için)
-Ana oturum **Sonnet** ile açılsın; Opus yalnız çözülemeyen bir çizim ya da matematik sorununda.
+## Kota kuralları
+- **Her konu yeni bir oturumda**, ana model Sonnet. Opus yalnız çözülemeyen çizim/matematik sorununda.
+- Ana oturum betik yazmaz; brif, onay, son bakış ve küçük düzeltme yapar.
+- Her iş **yeni** ajana verilir; eski ajan sürdürülmez (birikmiş bağlamı her adımda yeniden taşır). Ajanlar sırayla çalışır.
+- Ajana uzun talimat yazma: "DEVIR.md + brif + şablon dosyasını oku, şunu üret" yeter. Rapor en çok 10 satır.
+- Sayfaları ikişer birleştir (`convert a.png b.png +append`, 80–110 dpi). Ana oturum her sayfaya bir kez bakar; düzeltmede yalnız değişen yeri kırpar.
+- Siteyi tarayıcıda açma; `WebFetch` ile tek soru sor.
 
-| İş | Kim | Sınır |
-|---|---|---|
-| Kapsam, onay sorma, sayfalara son bakış | Ana oturum (Sonnet) | Her sayfaya en çok 2 kez bak |
-| Özet betiği (8 kutu) | 1 Sonnet ajan | En çok 3 basım turu |
-| Test betiği (30 soru + çözüm) | 1 Sonnet ajan | En çok 3 basım turu |
-| Bağımsız kontrol: özet + test BİRLİKTE, tek seferde | 1 yeni Sonnet ajan | Tek tur; düzeltmeyi ana oturum yapar |
-| Blog metni + 10 şekil + kapak | Testi yazan Sonnet ajan sürdürür | 1 tur |
-| ekle.py, commit, push, iş listesi, bekleme, QR ve adres denetimi | 1 Haiku ajan | HATA görürse durur, yeniden denemez |
+| İş | Kim | Sınır | Açı–Kenar'da harcanan (ajan token) |
+|---|---|---|---|
+| Brif (en çok 25 satır) | Ana oturum | – | – |
+| Özet (8 kutu) | 1 Sonnet ajan | 2 basım turu | ≈150 bin |
+| Test (30 soru + çözüm) | 1 Sonnet ajan | 3 basım turu | ≈215 bin |
+| Özet + test kontrolü birlikte, yalnız rapor | 1 Sonnet ajan | tek tur | ≈90 bin |
+| Blog + 10 şekil + kapak | 1 Sonnet ajan, `blog-aci-kenar.py` uyarlanır | 1 tur | – |
+| Yayın | 1 Haiku ajan, aşağıdaki adımlar aynen | hata görürse durur | ≈120 bin |
 
-Aynı anda ajan çalıştırma; sırayla git. Benzerlik'te iki ayrı kontrol ajanı yaklaşık 108 bin ve 104 bin token harcadı; bu yüzden kontrol artık tek seferde.
+Kontrol ajanı atlanmaz: Açı–Kenar'da metniyle çelişen bir şekli o buldu.
 
-**Kotayı en çok yiyenler, kaçın:**
-- Çizimi sıfırdan yazmak → `sekil.py` hazır.
-- Her düzeltmede bütün sayfalara yeniden bakmak → yalnız değişen yeri `pdftoppm -r 150 -x -y -W -H` ile kırp.
-- Sayfaları tek tek açmak → `convert a.png b.png +append` ile ikişer birleştir, 110–120 dpi yeter.
-- Tarayıcıda site açmak (YKS ve PDF sayfalarının metni çok uzun) → `WebFetch` ile tek soru sor; tarayıcıyı yalnız son görsel denetimde bir kez kullan.
-- Eski konuların HTML'ini baştan sona okumak → gerek yok; örnek gerekiyorsa `ornek-benzerlik/` içinde ilgili kutuyu `grep` ile bul.
+## Ajanlara aynen verilecek hata listesi
+- Şekil metinle çelişmez (dar açı geniş görünmez). Bilinmeyen uzunluk cevabı ele vermez ama verilen koşulu da bozmaz.
+- Gerekli köşe harfleri ve ölçüler eksiksiz. Verilen veriden sonuç gerçekten çıkmalı.
+- "En çok / en az / kaç değer" sorusunda "x tam sayı" yazılır.
+- Sıkı olmayan sınırdan "en büyük/en küçük" sorusu üretilmez.
+- Kenar/bölge renkleri kuralla ve yanındaki açıklamayla uyuşur; uymuyorsa nötr renk.
+- Birbirine ya da özetin şekline çok benzeyen soru olmaz.
+- Yazı çizgiye, dolguya, yazıya değmez, SVG kenarında kesilmez (alt köşe harflerine pay).
+- Testte `KIRLAR=()` ile başla (sütunlar kendi aksın). Son soru sayfasında 2 soru kalmasın.
+- Her cevap ve uzunluk `assert` ile denetlenir. Trigonometri ve TYT dışı bilgi yok.
+- Ajan commit/push yapmaz, DEVIR.md'ye yazmaz, paket kurmaz.
 
 ## Araçlar
-- `sekil.py`: çizim kütüphanesi, `ozet_sayfa(...)` ve `test_sayfa(...)`. Kullanım en üstteki açıklamada.
-- `ornek-benzerlik/1…5`: Benzerlik'i üreten betikler (zincir hâlinde birbirini çağırır). Çalıştırırsan Benzerlik kaynaklarını YENİDEN YAZAR; yalnız okumak için.
-- Basım: `python3 kaynak/bas.py kaynak/<ID>/konu-ozeti.html cikti.pdf` (testte test.html).
-- Sütunlar: testte 1. sayfa 4 soru, tam sayfa 5–6 soru. Son sayfa 2 soruyla kalmasın diye `test_sayfa(kir=(...))` ile böl.
-- Şekil doğruluğu: betiğe `assert` koy (uzunlukları `math.dist` ile denetle).
+- Basım: `python3 kaynak/bas.py kaynak/<ID>/konu-ozeti.html cikti.pdf` (testte `test.html`).
+- ID'ler: `tyt-cokgenler-konu-ozeti`, `tyt-cokgenler-yeni-nesil-test`.
+- `ornek-benzerlik/` betikleri ÇALIŞTIRILMAZ (Benzerlik kaynaklarını yeniden yazar).
 
-## Yayın adımları (Haiku'ya aynen ver)
-Dal: main'in ucundan başla. Push edilecek yerler: `main` ve `claude/site-devir-14-cc2gkv` (Blogger işini yalnız bu dala push başlatır). Force push yok; `git merge-base --is-ancestor origin/main HEAD` sağlanmıyorsa dur.
-1. İki PDF'i `<ID>.pdf` adıyla köke koy → `python3 araclar/ekle.py` → çıkan id'ler brifteki id'lerle aynı olmalı. `git checkout -- araclar/__pycache__`.
-2. Kapak: `kaynak/gorsel/konular.json` + `kaynak/gorsel/cizim/<ad>.svg` → `python3 araclar/gorsel.py <ad>`. Blog şekilleri: `gorsel/<ad>-1.png … -ornek-3.png`.
+## Yayın adımları (Haiku'ya aynen)
+Başlangıç main'in ucu. Push: `main` ve `claude/site-devir-14-cc2gkv`. Force push yok; `git merge-base --is-ancestor origin/main HEAD` sağlanmıyorsa dur. `__pycache__` commit'e girmez. Commit sonuna kendi oturumunun imza satırları.
+1. İki PDF'i `<ID>.pdf` adıyla köke koy → `python3 araclar/ekle.py` → id'ler yukarıdakilerle aynı olmalı. `liste.json`da `bolumler`, başlık kutusundaki listenin tamamı olmalı.
+2. Kapak: `kaynak/gorsel/konular.json` + `kaynak/gorsel/cizim/<ad>.svg` → `python3 araclar/gorsel.py <ad>`. Blog şekilleri `gorsel/<ad>-*.png`. Yazı json'u `blogger/yeni/<ad>.json` ("ı/İ" varsa `adres_basligi`).
 3. Commit, iki yere push, "pages build and deployment" success olana kadar bekle.
-4. `blogger/is.json` = `{"kuru": false, "isler": [{"komut": "ekle", "dosya": "blogger/yeni/<ad>.json"}]}` → YALNIZ dala push → günlükte "Yayınlandı: id=… URL". Bu işi İKİNCİ KEZ çalıştırma (çift yazı olur).
-5. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → is.json'u kuru `karsilastir` yap → iki yere push → günlükte "AYNI".
-6. YKS düğmesini yazıya bağla (yukarıdaki `sayfa_baglanti` adımı); tam listeyi `yks-baglantilar.json`a da ekle. Etiket yine de /p/yks.html'deki düğmenin aradığı etiketle BİREBİR aynı olsun; yoksa düğme gri kalır.
+4. `blogger/is.json` = `{"kuru": false, "isler": [{"komut": "ekle", "dosya": "blogger/yeni/<ad>.json"}]}` → YALNIZ dala push → günlükte "Yayınlandı: id=… URL". İKİNCİ KEZ çalıştırma (çift yazı olur).
+5. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → is.json kuru `karsilastir` → iki yere push → günlükte "AYNI".
+6. YKS düğmesi: `blogger/sayfalar/yks-yeni.json`a YALNIZ yeni konu, is.json komutu `sayfa_baglanti`; önce `"kuru": true` ("1 düğme"), sonra `false`, sonra yine `true`. Aynı kaydı `yks-baglantilar.json`a ekle.
+   - Anahtar, /p/yks.html'deki düğme metniyle **birebir** aynı olmalı ("Çokgenler"). Çizgili adlar boşluklu uzun çizgiyle yazılır: "Açı – Kenar Bağıntıları".
+   - İş, yalnız `blogger/is.json` değişen bir push ile başlar.
+7. `WebFetch` ile: yazı açılıyor mu, YKS düğmesi yazıya gidiyor mu. PDF görünümünü Mustafa'dan telefonda bakmasını iste.
