@@ -11,7 +11,7 @@ Mustafa: "Konular yazı içinde boğuluyor, matematik böyle bir şey değil." E
 | – | 9-sinif-matematik-1-donem-2-yazili-konu-ozeti | 9-sinif-2-yazili-yeni / 9-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~65 kelime/sayfa) |
 | 1 | 10-sinif-matematik-1-donem-2-yazili-konu-ozeti | 10-sinif-2-yazili-yeni / 10-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~97 kelime/sayfa; Mustafa bu hâliyle onayladı) |
 | 2 | 11-sinif-matematik-1-donem-2-yazili-konu-ozeti | 11-sinif-2-yazili-yeni / 11-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~100 kelime/sayfa; Mustafa bu hâliyle onayladı) |
-| 3 | 12-sinif-matematik-1-donem-2-yazili-konu-ozeti | 12-sinif-2-yazili-yeni / 12-sinif-2-yazili | bekliyor |
+| 3 | 12-sinif-matematik-1-donem-2-yazili-konu-ozeti | 12-sinif-2-yazili-yeni / 12-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~115 kelime/sayfa; Mustafa bu hâliyle onayladı) |
 | 4 | 11-sinif-temel-matematik-1-donem-2-yazili-konu-ozeti | 11-temel-2-yazili-yeni / 11-temel-2-yazili | ✅ YAYINDA (4 sayfa, 8 kutu, ~83 kelime/sayfa; sayfadaki konu listesi (bolumler) eski hâliyle korundu) |
 
 Hedef: 4 Ocak'tan önce hepsi (2. yazılılar 4–15 Ocak haftalarında; 9. sınıf ülke geneli sınav 6 Ocak 2027). Yetişmezse 10. sınıf öncelikli: trafiğin çoğu 9 ve 10. sınıf yazılarından geliyor.
@@ -35,6 +35,7 @@ Pilot tek Sonnet ajanıyla ~157 bin token tuttu (yardımcılar sıfırdan yazıl
 ## Araçlar
 - `kaynak/yazili-akis/grafik.py`: sayı doğrusu, koordinat düzlemi, üçgen, kutu, sayfa. Kullanımı en üstteki açıklamada. Gerekirse BURAYA yeni yardımcı ekle (birim çember, çubuk grafik, çapraz tablo…), kopyalama.
 - `grafik.py`ye 10. sınıfta eklenenler: `oksema` (ok şeması), `karo` (rakam kutucukları), `usler` (asal çarpan tablosu). Çapraz tablo ve sütun grafiği örneği: `kaynak/10-sinif-2-yazili-yeni/uret.py` 10. kutu.
+- 12. sınıfta eklenenler: `kutup`, `cizgi`, `egri`, `cember`, `kesik`, `zen`/`zenh` (alt/üst simge), `yayok` (yaylı ok), `cubuklar` (sütunlar).
 - Tam örnek: `kaynak/9-sinif-2-yazili-yeni/uret.py`. Baştan sona okuma; `grep -n "^B7=" -A12` gibi bak.
 - Basım: `python3 kaynak/bas.py kaynak/<klasör>/konu-ozeti.html /tmp/ozet.pdf`
 - Yayın: `python3 kaynak/yazili-akis/yayinla.py ID /tmp/ozet.pdf YYYY-AA-GG "Bölüm 1|Bölüm 2|…"` (PDF, kapak, etiket, liste.json, tanıtım sayfaları; commit yapmaz).
@@ -49,7 +50,7 @@ Pilot tek Sonnet ajanıyla ~157 bin token tuttu (yardımcılar sıfırdan yazıl
 ## Kutu önerileri (konular eski özetten; sayıları eski PDF'ten al ve doğrula)
 **10. sınıf (YAPILDI, son hâli):** 1 Asal çarpanlar ve bölen sayısı · 2 EBOB ve EKOK · 3 Bölünebilme ve kalan · 4 Fonksiyon olma · 5 Bire bir ve örten · 6 Tek ve çift · 7 Grafikten okuma · 8 Üçgende alan · 9 Sinüs, kosinüs ve alan · 10 Çapraz tablo. (Öneriden fark: EBOB–EKOK birleşti, alan ile sinüs–kosinüs ayrıldı; tek kutuya sığmıyordu.)
 **11. sınıf (10 kutu):** 1 Çokgende açı ve köşegen · 2 Düzgün çokgen · 3 Dörtgen ailesi (şema) · 4 Paralelkenar, eşkenar dörtgen, dikdörtgen, kare · 5 Yamuk ve deltoit · 6 Dörtgende alan · 7 Serpilme ve korelasyon · 8 Birim çember, derece–radyan · 9 Trigonometrik grafikler ve dönüşüm · 10 Trigonometrik denklem
-**12. sınıf (10 kutu):** 1 Üstel fonksiyon · 2 Logaritma ve özellikleri · 3 Üstel/logaritmik denklem ve eşitsizlik · 4 Gerçek hayat modelleri · 5 Dizi ve indirgeme · 6 Aritmetik dizi · 7 Geometrik dizi · 8 Toplam–fark ve iki kat açı · 9 Trigonometrik denklem · 10 Öteleme, simetri, dönme
+**12. sınıf (YAPILDI; 1 ve 2 değişti):** 1 Üstel ve logaritma grafiği · 2 Logaritma özellikleri · 3 Üstel/logaritmik denklem ve eşitsizlik · 4 Gerçek hayat modelleri · 5 Dizi ve indirgeme · 6 Aritmetik dizi · 7 Geometrik dizi · 8 Toplam–fark ve iki kat açı · 9 Trigonometrik denklem · 10 Öteleme, simetri, dönme
 **11. sınıf Temel (8 kutu):** 1 Doğru orantı · 2 Ters orantı · 3 g(x) = b/x grafiği · 4 Doğru–ters orantı kesişimi ve eşitsizlik · 5 En az / en çok · 6 Dörtgenin temel özellikleri · 7 Özel dörtgenler · 8 Dörtgende açı ve alan
 
 ## Yayın adımları

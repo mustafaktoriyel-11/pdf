@@ -8,6 +8,7 @@ KD(x1,x2,y1,y2,birim): koordinat düzlemi -> .taban(ax,ay) .ciz(f,a,b,renk,kir=k
 merkez(a,r): |x-a|<=r sayı doğrusu | aciT(A,B,C,u): açıları verilen ölçekli üçgen | yay, aciyaz, kenar, kose, kutuk
 kutu(no,ad,şekil,kural,cümle,(soru,şekil,satır..),(soru,şekil,satır..),(yanlış şekil,yazı,doğru şekil,yazı))
 oksema(A,B,oklar,W,H): ok şeması (oklar: (i,j[,renk])) | karo(x,y,yazılar,renkler): rakam kutucukları | usler(satırlar,seçim): asal çarpan tablosu (min=EBOB, max=EKOK)
+kutup(c,r,açı): matematik yönünde nokta | cizgi, egri, cember, kesik | zen('log_{a} b^{n}'): SVG'de alt/üst simge, zenh: HTML'de | cubuklar(...): yaylı sütunlar (dizi)
 yaz_sayfa(D,sinif_adi,qr_id,kutular,alt): konu-ozeti.html yazar; kutu sayısı ÇİFT olmalı (sayfada 2 kutu).
 Tam örnek: ../9-sinif-2-yazili-yeni/uret.py (baştan sona okuma; gereken kutuyu grep ile bul)."""
 import os,sys,math
@@ -152,6 +153,37 @@ def usler(sayilar,asallar,sec,W=222,h=25):
             o+=et(cx,i*h,(str(p)+(str(r[j]).translate(UST) if r[j]>1 else '')) if r[j] else '–',CV if se else K if r[j] else GRI,14)
     for i,v in enumerate(sayilar):o+=et(20,i*h,f'{v}',XR,14)+et(44,i*h,'=',K,13)
     return svg(0,-14,W+4,h*(len(sayilar)-1)+28,o),son
+
+# ---------- 12. sınıfta eklenenler ----------
+import re as _re
+def kutup(c,r,a):return (c[0]+r*math.cos(math.radians(a)),c[1]-r*math.sin(math.radians(a)))
+def cizgi(pts,c,w=2.4,d=''):
+    return '<polyline points="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linejoin="round"%s/>'%(' '.join('%.1f,%.1f'%p for p in pts),c,w,f' stroke-dasharray="{d}"' if d else '')
+def egri(f,a,b,X,Y,c,w=2.4,d='',n=90):return cizgi([(X(a+(b-a)*i/n),Y(f(a+(b-a)*i/n))) for i in range(n+1)],c,w,d)
+def cember(c,r,k=K,w=1.8,f='none'):return f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="{r}" fill="{f}" stroke="{k}" stroke-width="{w}"/>'
+def kesik(p,q,c=GRI,w=1.4,d='4 3'):return ln(p,q,c,w,d)
+def zen(s,z=12):
+    "SVG içinde _{alt} ve ^{üst}"
+    o='';k=0
+    for t in _re.split(r'([_^]\{[^}]*\})',s):
+        if not t:continue
+        h=z*.28 if t[:2]=='_{' else -z*.38 if t[:2]=='^{' else 0
+        o+=f'<tspan dy="{h-k:.1f}"'+(f' font-size="{z*.74:.1f}">{t[2:-1]}' if h else f'>{t}')+'</tspan>';k=h
+    return o
+def zenh(s):return _re.sub(r'\^\{([^}]*)\}',r'<sup>\1</sup>',_re.sub(r'_\{([^}]*)\}',r'<sub>\1</sub>',s))
+def yayok(p,q,yuk,s='',c=CV,z=11,w=1.8):
+    "p'den q'ya yukarı kavisli ok, tepesinde yazı"
+    m=((p[0]+q[0])/2,min(p[1],q[1])-yuk*2);a=math.atan2(q[1]-m[1],q[0]-m[0]);u=lambda t:(q[0]-7*math.cos(a+t),q[1]-7*math.sin(a+t))
+    o=f'<path d="M{p[0]:.1f} {p[1]:.1f} Q{m[0]:.1f} {m[1]:.1f} {q[0]:.1f} {q[1]:.1f}" fill="none" stroke="{c}" stroke-width="{w}"/>'
+    o+=f'<polygon points="{q[0]:.1f},{q[1]:.1f} {u(.45)[0]:.1f},{u(.45)[1]:.1f} {u(-.45)[0]:.1f},{u(-.45)[1]:.1f}" fill="{c}"/>'
+    return o+(et(m[0],(p[1]+q[1])/4+m[1]/2-8,s,c,z) if s else '')
+def cubuklar(v,x,y,w,ara_,k,c=YR,yazilar=None,z=11,f='#dff3e7',dash=''):
+    "tabanı y olan sütunlar, boy=k*değer; (svg, tepe noktaları)"
+    o='';T=[]
+    for i,a in enumerate(v):
+        X=x+i*(w+ara_);h=a*k
+        o+=rc(X,y-h,w,h,f,c)+(et(X+w/2,y-h-8,(yazilar or [sayiyaz(b) for b in v])[i],c,z) if yazilar!=() else '');T.append((X+w/2,y-h))
+    return o,T
 
 # ---------- kutu düzeni ----------
 def kutu(no,ad,sekil,kural,cumle,o1,o2,h,cls=''):
