@@ -12,7 +12,7 @@ Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriy
 
 ## Kurulum
 - `pdf` deposu (yazma izniyle) ve `odak` deposu (yalnız okuma). Bağlı değilse add_repo ile iste.
-- `pdf`'de **`claude/baslik-guncelleme-1223`** dalında çalış: Blogger'a yazan iş yalnız bu dala gönderince çalışır. Önce `git merge origin/main` (ileri sarma). Zorla gönderme yok.
+- `pdf`'de **`claude/baslik-guncelleme-1223`** dalında çalış: Blogger'a yazan iş yalnız bu dala gönderince çalışır. Önce `git fetch origin main && git merge FETCH_HEAD`. Zorla gönderme yok.
 - `git clone --depth 1 https://github.com/mustafaktoriyel-11/odak /tmp/odak`
 - Kabuk siteye erişemez (403), canlı kontrol WebFetch ile (`?x=1` ekleyerek).
 
