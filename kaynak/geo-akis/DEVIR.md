@@ -16,7 +16,7 @@ Yazıldı: 23 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun
 - Testte **senaryolu yeni nesil sorular araya serpiştirilir** (yaklaşık üçte bir; Çokgenler'de 11).
 - Emoji yok, "sen" dili, "YENİ NESİL" etiketi yok.
 - "Düzeltelim / değiştirelim" derse önce ne istediğini anla. Söylemeden alternatif üretme. Kusurları o sormadan söyle.
-- Onaysız yayın yok. Yayın onayını sorarken işi adıyla say (\"yazı Blogger'da yayınlanacak, YKS düğmesi ve önceki yazının bağlantısı güncellenecek; onaylıyor musun?\").
+- Onaysız yayın yok. Yayın onayını sorarken işi adıyla say ("yazı Blogger'da yayınlanacak, YKS düğmesi ve önceki yazının bağlantısı güncellenecek; onaylıyor musun?").
 - Bu nota yalnız o isteyince yazılır.
 
 ## Akış (3 onay)
