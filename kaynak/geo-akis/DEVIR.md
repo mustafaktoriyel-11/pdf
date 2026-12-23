@@ -1,12 +1,13 @@
-# Devir notu – sıradaki konu: Çember ve Daire (TYT Geometri)
+# Devir notu – sıradaki konu: Katı Cisimler (TYT Geometri)
 
-Yazıldı: 23 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun varsayılan dalı eskidir). `yayin-talimat.md`, `brif-genel.md` ve eski brifler OKUNMAZ; gereken her şey burada.
+Yazıldı: 24 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun varsayılan dalı eskidir). `yayin-talimat.md`, `brif-genel.md` ve eski brifler OKUNMAZ; gereken her şey burada.
 
 ## Durum
-- Dörtgenler yayında: /2026/12/dortgenler-yamuk-paralelkenar-eskenar.html, post id 5278154567834630402. YKS düğmesi bağlı, Çokgenler yazısındaki "Sıradaki konu" bağlandı. Açık iş yok (Mustafa "her şey güzel" dedi).
+- Çember ve Daire yayında: /2026/12/cember-ve-daire-kiris-cevre-aci-teget.html, post id 6325645081099400687. YKS düğmesi bağlandı, Dörtgenler yazısındaki "Sıradaki konu" bağlandı.
+- Açık uç: Mustafa'dan telefonda PDF görünümüne ve YKS "Çember ve Daire" düğmesine bakması istendi, henüz yanıtlamadı.
 - `main`e başka oturumlar da iş gönderiyor (`kaynak/yazili-akis/`, soru bankası): onların dosyalarına dokunma.
-- Kalan sıra: **Çember ve Daire** → Katı Cisimler. YKS düğme metni: "Çember ve Daire". Geniş konu: brifte kapsamı 8 kutuya sığdır.
-- Şablon (en güncel, onaylı): `kaynak/tyt-dortgenler-konu-ozeti/uret.py`, `…-yeni-nesil-test/uret.py` (+`olc.js`), `kaynak/geo-akis/blog-dortgenler.py`, brif örneği `brif-dortgenler.md`. Çizim kütüphanesi: `sekil.py`.
+- Kalan son konu: **Katı Cisimler** (prizma, küp, silindir, piramit, koni, küre; kapsamı 8 kutuya sığdır). YKS düğme metni: "Katı Cisimler" (sayfadaki metinle birebir doğrula).
+- Şablon (en güncel, onaylı): `kaynak/tyt-cember-ve-daire-konu-ozeti/uret.py`, `…-yeni-nesil-test/uret.py` (+`olc.js`), `kaynak/geo-akis/blog-cember-ve-daire.py`, brif örneği `brif-cember-ve-daire.md`. Çizim kütüphanesi: `sekil.py` (2 boyutlu; cisimlerde gizli ayrıtlar kesikli çizilir).
 
 ## Mustafa'nın kararları (değiştirme)
 - Özet **şekil odaklı, kelime sayısı az**; Çokgenler özetindeki yoğunluk aşılmaz. "Neden?" paragrafı ve düz yazı çözüm yok. Başlık 2–5 sözcük, kutuda tek kısa cümle, çözüm 1–2 satır işlem.
@@ -33,19 +34,19 @@ Yazıldı: 23 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun
 - Sayfaları ikişer birleştir (`convert a.png b.png +append`, 80–110 dpi). Ana oturum her sayfaya bir kez bakar; düzeltmede yalnız değişen yeri kırpar.
 - Siteyi tarayıcıda açma; `WebFetch` ile tek soru sor (adresin sonuna `?m=0` eklemek eski önbellek kopyasını aşar).
 
-| İş | Kim | Sınır | Dörtgenler'de harcanan (ajan token) |
+| İş | Kim | Sınır | Çember'de harcanan (ajan token) |
 |---|---|---|---|
 | Brif (en çok 25 satır) | Ana oturum | – | – |
-| Özet (8 kutu) | 1 Sonnet ajan | 2 basım turu | ≈140 bin (+120 bin kusur düzeltme) |
-| Test (30 soru + çözüm) | 1 Sonnet ajan | 3 basım turu | ≈165 bin |
-| Özet + test kontrolü, yalnız rapor | 1 Sonnet ajan | tek tur | ≈105 bin |
-| Kontrol düzeltmeleri | 1 Sonnet ajan | 2 tur | ≈150 bin |
-| Blog + 10 şekil + kapak | 1 Sonnet ajan, `blog-dortgenler.py` uyarlanır | 1 tur | ≈120 bin |
-| Yayın | Adım 1–3: 1 Haiku ajan. Adım 4–8: ana oturum | hata görürse durur | ≈90 bin (adım 1–3) |
+| Özet (8 kutu) | 1 Sonnet ajan | 2 basım turu | ≈140 bin (küçük düzeltmeler ana oturumda) |
+| Test (30 soru + çözüm) | 1 Sonnet ajan | 3 basım turu | ≈150 bin |
+| Özet + test kontrolü, yalnız rapor | 1 Sonnet ajan | tek tur | ≈75 bin |
+| Kontrol düzeltmeleri | 1 Sonnet ajan | 2 tur | ≈135 bin |
+| Blog + 10 şekil + kapak | 1 Sonnet ajan, `blog-cember-ve-daire.py` uyarlanır | 1 tur | ≈120 bin |
+| Yayın | Adım 1–3: 1 Haiku ajan. Adım 4–8: ana oturum | hata görürse durur | ≈85 bin (adım 1–3) |
 
-Kontrol ajanı atlanmaz: Dörtgenler'de yanlış okunan "x", üst üste binen açı etiketleri ve eksik köşe harfleri buldu.
+Kontrol ajanı atlanmaz: Çember'de BD/FC gibi okunan ölçüler, tanımsız bir "bu çizgi" ve özete çok benzeyen 6 soru buldu.
 
-Dörtgenler'de Haiku ajanının Blogger yayınını (adım 4) otomatik izin denetimi reddetti. Ana oturum, Mustafa'dan işi adıyla sayan yeni bir onay aldıktan sonra yayını kendisi yaptı. Yine reddedilirse başka yol deneme, Mustafa'ya söyle.
+Yayın onayı işi adıyla sayılarak alınınca adım 1–8 hiç reddedilmeden geçti. Reddedilirse başka yol deneme, Mustafa'ya söyle. Push için depo yazma erişimiyle eklenir (`add_repo`, `access: push`) ve ayrıca klonlanır.
 
 ## Ajanlara aynen verilecek hata listesi
 - Şekil metinle çelişmez (dar açı geniş görünmez). Bilinmeyen uzunluk cevabı ele vermez ama verilen koşulu da bozmaz.
@@ -63,11 +64,15 @@ Dörtgenler'de Haiku ajanının Blogger yayınını (adım 4) otomatik izin dene
 - Yazı çizgiye, dolguya, yazıya değmez, SVG kenarında kesilmez (alt köşe harflerine pay).
 - Testte `KIRLAR=()` ile başla (sütunlar kendi aksın). Son soru sayfasında 2 soru kalmasın.
 - Her cevap ve uzunluk `assert` ile denetlenir. Trigonometri ve TYT dışı bilgi yok.
-- Ajan commit/push yapmaz, DEVIR.md'ye yazmaz, paket kurmaz.
+- Özetteki örneklerin kurgusu testte tekrar edilmez (aynı şekil + başka sayı da tekrar sayılır). Test ajanına bunu ayrıca söyle.
+- Kenarın tamamını gösteren uzunluk mutlaka ölçü çizgisiyle verilir (parça uzunluğu sanılmasın).
+- Genel şekilde kesişim noktası merkezde görünmez.
+- Testte küçük yazılı şekil `BOYLAR` sözlüğünden büyütülür (soru no: en çok yükseklik).
+- Ajan commit/push yapmaz (Haiku yayın ajanı hariç), DEVIR.md'ye yazmaz, paket kurmaz.
 
 ## Araçlar
 - Basım: `python3 kaynak/bas.py kaynak/<ID>/konu-ozeti.html cikti.pdf` (testte `test.html`).
-- ID'ler: `tyt-cember-ve-daire-konu-ozeti`, `tyt-cember-ve-daire-yeni-nesil-test` (`ekle.py`nin ürettiği id farklı çıkarsa onu kullan ve Mustafa'ya söyle).
+- ID'ler: `tyt-kati-cisimler-konu-ozeti`, `tyt-kati-cisimler-yeni-nesil-test` (`ekle.py`nin ürettiği id farklı çıkarsa onu kullan ve Mustafa'ya söyle).
 - `ornek-benzerlik/` betikleri ÇALIŞTIRILMAZ (Benzerlik kaynaklarını yeniden yazar).
 
 ## Yayın adımları (aynen)
@@ -81,5 +86,5 @@ Başlangıç main'in ucu. Push: `main` ve `claude/site-devir-14-cc2gkv`. Her pus
 5. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → is.json `{"kuru": true, "isler": [{"komut": "karsilastir", "post": "<id>", "dosya": "blogger/yazilar/<ad>.html"}]}` (dosya HTML'dir, json değil) → iki yere push → günlükte "AYNI".
 6. YKS düğmesi: `blogger/sayfalar/yks-yeni.json`a YALNIZ yeni konu, is.json komutu `{"komut": "sayfa_baglanti", "dosya": "blogger/sayfalar/yks-yeni.json"}`; önce `"kuru": true` ("1 düğme"), sonra `false`. **Sonrasında tekrar kuru çalıştırma** (bağlanan düğme artık bulunamaz, hata verir). Aynı kaydı `yks-baglantilar.json`a ekle.
    - Anahtar, /p/yks.html'deki düğme metniyle birebir aynı. İş, yalnız `blogger/is.json` değişen bir push ile başlar.
-7. Dörtgenler yazısında (`blogger/yazilar/tyt-dortgenler.html`, post 5278154567834630402) "Sıradaki konu: Çember ve Daire" metnini bağlantı yap: önce is.json `karsilastir` ("AYNI" olmalı), sonra dosyayı düzelt, sonra `{"komut": "guncelle", "post": "…", "dosya": "…"}` önce kuru, sonra canlı.
-8. `WebFetch` ile: yazı açılıyor mu, YKS düğmesi yazıya gidiyor mu. PDF görünümünü Mustafa'dan telefonda bakmasını iste.
+7. Çember yazısında (`blogger/yazilar/tyt-cember-ve-daire.html`, post 6325645081099400687) "Sıradaki konu: Katı Cisimler" metnini bağlantı yap: önce is.json `karsilastir` ("AYNI" olmalı), sonra dosyayı düzelt, sonra `{"komut": "guncelle", "post": "…", "dosya": "…"}` önce kuru, sonra canlı. Katı Cisimler son konu: kendi yazısında "Sıradaki konu" satırı olmaz.
+8. `WebFetch` ile: yazı açılıyor mu, YKS düğmesi yazıya gidiyor mu. PDF görünümünü Mustafa'dan telefonda bakmasını iste. `WebFetch` eski saklı kopya döndürebilir; o zaman Blogger iş günlüğüne güven ve Mustafa'ya söyle.
