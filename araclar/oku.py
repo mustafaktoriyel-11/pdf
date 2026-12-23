@@ -5,3 +5,4 @@ for tur in ("pages", "posts"):
     for y in _sayfalar(f"/blogs/{bid}/{tur}", a, fetchBodies="false", view="ADMIN"):
         print("|".join([tur, y.get("status", "?"), y.get("url", "-"), y["title"], ",".join(y.get("labels", []))]))
 print("LISTESON")
+# 1798069045
