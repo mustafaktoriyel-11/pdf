@@ -1,8 +1,7 @@
-"""Salt okuma: canlı sayfaları ve yazıları (etiketleriyle) günlüğe basar."""
-from blogger import _env, _sayfalar, erisim_anahtari
-a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID"); print("LISTEBAS")
-for tur in ("pages", "posts"):
-    for y in _sayfalar(f"/blogs/{bid}/{tur}", a, fetchBodies="false", view="ADMIN"):
-        print("|".join([tur, y.get("status", "?"), y.get("url", "-"), y["title"], ",".join(y.get("labels", []))]))
+"""Salt okuma: YKS sayfasının içeriğini günlüğe basar."""
+import base64
+from blogger import _sayfa_bul, erisim_anahtari
+s = _sayfa_bul(erisim_anahtari(), "/p/yks.html")["content"]; b = base64.b64encode(s.encode()).decode()
+print("LISTEBAS")
+for i in range(0, len(b), 4000): print("B:" + b[i:i+4000])
 print("LISTESON")
-# 1798069045
