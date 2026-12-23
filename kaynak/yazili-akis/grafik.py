@@ -7,6 +7,7 @@ SD(lo,hi,genişlik): sayı doğrusu -> .eksen(y,tikler,etiketler) .aralik(a,b,y,
 KD(x1,x2,y1,y2,birim): koordinat düzlemi -> .taban(ax,ay) .ciz(f,a,b,renk,kir=kırılma x'leri) .nk nokta .kes kesikli .yaz beyaz zeminli etiket .svg(içerik)
 merkez(a,r): |x-a|<=r sayı doğrusu | aciT(A,B,C,u): açıları verilen ölçekli üçgen | yay, aciyaz, kenar, kose, kutuk
 kutu(no,ad,şekil,kural,cümle,(soru,şekil,satır..),(soru,şekil,satır..),(yanlış şekil,yazı,doğru şekil,yazı))
+oksema(A,B,oklar,W,H): ok şeması (oklar: (i,j[,renk])) | karo(x,y,yazılar,renkler): rakam kutucukları | usler(satırlar,seçim): asal çarpan tablosu (min=EBOB, max=EKOK)
 yaz_sayfa(D,sinif_adi,qr_id,kutular,alt): konu-ozeti.html yazar; kutu sayısı ÇİFT olmalı (sayfada 2 kutu).
 Tam örnek: ../9-sinif-2-yazili-yeni/uret.py (baştan sona okuma; gereken kutuyu grep ile bul)."""
 import os,sys,math
@@ -111,6 +112,46 @@ def kose(T,adlar,d=13):
 def kutuk(pts,ic,sol=6,sag=6,ust=6,alt=6):
     xs=[p[0] for p in pts];ys=[p[1] for p in pts]
     return svg(round(min(xs)-sol,1),round(min(ys)-ust,1),round(max(xs)-min(xs)+sol+sag),round(max(ys)-min(ys)+ust+alt),ic)
+
+# ---------- ok şeması, rakam kutucuğu, asal çarpan tablosu ----------
+def oksema(A,B,oklar,W=200,H=150,x=0,y=0,adlar=('A','B'),vurgu=(),acik=(),z=14,rx=None):
+    "vurgu: B'de görüntü olan sıra numaraları (turuncu halka); acik: B'de açıkta kalanlar (kırmızı kesikli halka)"
+    rx=rx or W*.17;xa,xb=x+rx+2,x+W-rx-2;yy=lambda n,i:y+H*(i+1)/(n+1)
+    o=''.join(f'<ellipse cx="{c:.1f}" cy="{y+H/2:.1f}" rx="{rx:.1f}" ry="{H/2:.1f}" fill="#f4f5ff" stroke="{r}" stroke-width="1.8"/>' for c,r in((xa,XR),(xb,YR)))
+    for ok_ in oklar:
+        i,j,c=(*ok_,K)[:3];o+=okuc((xa+z*.8,yy(len(A),i)),(xb-z*.95,yy(len(B),j)),c,2,8)
+    for i,s in enumerate(A):o+=et(xa,yy(len(A),i),s,XR,z)
+    for j,s in enumerate(B):
+        if j in vurgu or j in acik:o+=f'<circle cx="{xb:.1f}" cy="{yy(len(B),j):.1f}" r="{z*.86:.1f}" fill="#fff" stroke="{CV if j in vurgu else KR}" stroke-width="1.8"'+('' if j in vurgu else ' stroke-dasharray="3 2"')+'/>'
+        o+=et(xb,yy(len(B),j),s,YR,z)
+    if adlar:o+=et(xa,y-11,adlar[0],XR,12)+et(xb,y-11,adlar[1],YR,12)
+    return o
+def karo(x,y,yazilar,renkler,b=30,z=16):
+    "yan yana rakam kutucukları; renk None ise soluk"
+    o=''
+    for i,(s,c) in enumerate(zip(yazilar,renkler)):
+        o+=rc(x+i*(b+3),y,b,b,'#fff' if not c else ({CV:'#fdeadb',XR:'#e3e8ff',YR:'#dff3e7',KR:'#fde3e3'}.get(c,'#f1e8fb')),c or '#c9cce0',4)+et(x+i*(b+3)+b/2,y+b/2,s,c or GRI,z)
+    return o
+UST=str.maketrans('0123456789','⁰¹²³⁴⁵⁶⁷⁸⁹')
+def usler(sayilar,asallar,sec,W=222,h=25):
+    "her sayının asal kuvvetleri; sec=min (EBOB) / max (EKOK) seçilen turuncu. (svg, sonuç)"
+    o='';n=len(asallar);sx=(W-52)/n;tab=[]
+    for v in sayilar:
+        r=[]
+        for p in asallar:
+            k=0
+            while v%p==0:v//=p;k+=1
+            r.append(k)
+        assert v==1;tab.append(r)
+    son=1
+    for j,p in enumerate(asallar):
+        k=sec(r[j] for r in tab);son*=p**k;i0=next(i for i,r in enumerate(tab) if r[j]==k)
+        for i,r in enumerate(tab):
+            cx=52+sx*(j+.5);se=i==i0 and k>0
+            if se:o+=rc(cx-17,i*h-11,34,22,'#fdeadb',CV,6)
+            o+=et(cx,i*h,(str(p)+(str(r[j]).translate(UST) if r[j]>1 else '')) if r[j] else '–',CV if se else K if r[j] else GRI,14)
+    for i,v in enumerate(sayilar):o+=et(20,i*h,f'{v}',XR,14)+et(44,i*h,'=',K,13)
+    return svg(0,-14,W+4,h*(len(sayilar)-1)+28,o),son
 
 # ---------- kutu düzeni ----------
 def kutu(no,ad,sekil,kural,cumle,o1,o2,h,cls=''):
