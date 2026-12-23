@@ -4,6 +4,7 @@ Yazıldı: 23 Aralık 2026. **Yalnız bu dosyayı oku** (main dalından; deponun
 
 ## Durum
 - Üçgende Benzerlik ve Açı–Kenar Bağıntıları yayında, YKS düğmeleri bağlı. Açık iş yok.
+- `main`e başka oturumlar da iş gönderiyor (yazılı özetleri `kaynak/yazili-akis/`, soru bankası): onların dosyalarına dokunma.
 - Açı–Kenar: /2026/12/acikenar-bagintilari-konu-ozeti-30-yeni.html, post id 5922440023770099632.
 - Kalan sıra: **Çokgenler** → Dörtgenler → Çember ve Daire → Katı Cisimler.
 - Şablon (en güncel ve onaylı): `kaynak/tyt-aci-kenar-bagintilari-konu-ozeti/uret.py`, `…-yeni-nesil-test/uret.py` (+`olc.js`), `kaynak/geo-akis/blog-aci-kenar.py`. Çizim kütüphanesi: `sekil.py`.
@@ -60,13 +61,16 @@ Kontrol ajanı atlanmaz: Açı–Kenar'da metniyle çelişen bir şekli o buldu.
 - `ornek-benzerlik/` betikleri ÇALIŞTIRILMAZ (Benzerlik kaynaklarını yeniden yazar).
 
 ## Yayın adımları (Haiku'ya aynen)
-Başlangıç main'in ucu. Push: `main` ve `claude/site-devir-14-cc2gkv`. Force push yok; `git merge-base --is-ancestor origin/main HEAD` sağlanmıyorsa dur. `__pycache__` commit'e girmez. Commit sonuna kendi oturumunun imza satırları.
+Başlangıç main'in ucu. Push: `main` ve `claude/site-devir-14-cc2gkv`. Her push'tan önce `git fetch origin main`; main ilerlediyse birleştir (çakışma varsa dur). Force push yok. `__pycache__` commit'e girmez. Commit sonuna kendi oturumunun imza satırları.
 1. İki PDF'i `<ID>.pdf` adıyla köke koy → `python3 araclar/ekle.py` → id'ler yukarıdakilerle aynı olmalı. `liste.json`da `bolumler`, başlık kutusundaki listenin tamamı olmalı.
 2. Kapak: `kaynak/gorsel/konular.json` + `kaynak/gorsel/cizim/<ad>.svg` → `python3 araclar/gorsel.py <ad>`. Blog şekilleri `gorsel/<ad>-*.png`. Yazı json'u `blogger/yeni/<ad>.json` ("ı/İ" varsa `adres_basligi`).
+   - **Başlık:** "<Konu> Konu Özeti & 30 Yeni Nesil Soru" kalıbı KULLANILMAZ. Alt başlıkları içeren, o yazıya özgü, en çok 65 karakter (örn. "Kenarortay ve Ağırlık Merkezi: Konu Anlatımı ve 30 Soru"). Yayındaki başlıklar değiştirilmez.
+   - **Bağlantı:** yazının sonunda `<!-- mf-ilgili -->` bölümü ("Önce bunları bil" / "Sıradaki konu"; örnek `blogger/yazilar/tyt-kenarortay.html`).
 3. Commit, iki yere push, "pages build and deployment" success olana kadar bekle.
 4. `blogger/is.json` = `{"kuru": false, "isler": [{"komut": "ekle", "dosya": "blogger/yeni/<ad>.json"}]}` → YALNIZ dala push → günlükte "Yayınlandı: id=… URL". İKİNCİ KEZ çalıştırma (çift yazı olur).
 5. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → is.json kuru `karsilastir` → iki yere push → günlükte "AYNI".
 6. YKS düğmesi: `blogger/sayfalar/yks-yeni.json`a YALNIZ yeni konu, is.json komutu `sayfa_baglanti`; önce `"kuru": true` ("1 düğme"), sonra `false`, sonra yine `true`. Aynı kaydı `yks-baglantilar.json`a ekle.
    - Anahtar, /p/yks.html'deki düğme metniyle **birebir** aynı olmalı ("Çokgenler"). Çizgili adlar boşluklu uzun çizgiyle yazılır: "Açı – Kenar Bağıntıları".
-   - İş, yalnız `blogger/is.json` değişen bir push ile başlar.
-7. `WebFetch` ile: yazı açılıyor mu, YKS düğmesi yazıya gidiyor mu. PDF görünümünü Mustafa'dan telefonda bakmasını iste.
+   - İş, yalnız `blogger/is.json` değişen bir push ile başlar. Sayfanın sonundaki `mf-sira` bölümü korunur.
+7. Önceki konunun (Açı–Kenar) yazısına yeni konu bağlantısı ekle: `blogger/yazilar/tyt-aci-kenar-bagintilari.html` → is.json `guncelle` (önce kuru; alanlar `araclar/blogger.py` içindeki `is_listesi`nde).
+8. `WebFetch` ile: yazı açılıyor mu, YKS düğmesi yazıya gidiyor mu. PDF görünümünü Mustafa'dan telefonda bakmasını iste.
