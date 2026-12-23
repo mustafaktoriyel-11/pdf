@@ -1,0 +1,18 @@
+name: Blogger oku
+on:
+  push:
+    branches: [claude/baslik-guncelleme-1223]
+    paths: [araclar/oku.py]
+permissions:
+  contents: read
+jobs:
+  baslik:
+    runs-on: ubuntu-latest
+    env:
+      BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+      BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+      BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+      BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 araclar/oku.py
