@@ -1,0 +1,454 @@
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E2E8FF}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(5,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg.ana{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:359px){.mfs .mfs-no span{width:25px;height:25px;font-size:13px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="9-mutlak-deger">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+<svg class="mfs-g" viewBox="0 0 254 220" style="max-width:284px" role="img" aria-label="f(x)=|x−a|+b grafiği: tepe noktası (a, b), simetri ekseni x=a"><path class="ek" d="M12 174H242M48 210V10"/><path class="ok" d="M248 174l-8 -4v8zM48 4l-4 8h8z"/><path class="ks" d="M123.0 129.0L123.0 24"/><polyline class="f1" points="18,24 123.0,129.0 228,24"/><text class="tk" x="42" y="188" text-anchor="end">0</text><text class="ad" x="242" y="165" text-anchor="middle">x</text><text class="ad" x="59" y="15">y</text><circle class="nk" cx="123.0" cy="129.0" r="4.2"/><text class="et" x="123.0" y="150.0" text-anchor="middle">tepe (a, b)</text><text class="et " x="151.5" y="31.5" text-anchor="middle">x = a</text></svg>
+<ul>
+<li><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − <i>a</i>| + <i>b</i></span> grafiğinin tepe noktası <span class="m">(<i>a</i>, <i>b</i>)</span>, simetri ekseni <span class="m"><i>x</i> = <i>a</i></span> doğrusudur.</li>
+<li>Mutlak değerin önünde eksi varsa kollar aşağı bakar.</li>
+<li><span class="m">|<i>x</i>| = 5</span> ise <span class="m"><i>x</i> = 5</span> ya da <span class="m"><i>x</i> = −5</span> olur.</li>
+<li><span class="m">|<i>x</i>| ≤ 5</span> ise <span class="m">−5 ≤ <i>x</i> ≤ 5</span> olur.</li>
+</ul></details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s9-0037" data-t="0" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 3| + 2</span> ise <span class="m"><i>f</i>(−1)</span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>f</i>(−1)</span> <span class="m">= |−1 − 3| + 2</span> <span class="m">= 4 + 2</span> <span class="m">= 6</span> bulunur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0038" data-t="0" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">|<i>x</i> − 2| = 5</span> denkleminin çözüm kümesindeki elemanların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>x</i> − 2 = 5</span> ise <span class="m"><span class="m"><i>x</i> = 7</span>;</span> <span class="m"><i>x</i> − 2 = −5</span> ise <span class="m"><span class="m"><i>x</i> = −3</span>.</span> Toplam <span class="m">7 + (−3) = 4</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0346" data-t="0" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekilde bir mutlak değer fonksiyonunun grafiği verilmiştir. Bu grafiğin simetri ekseni aşağıdakilerden hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 344 250" style="max-width:385px" role="img" aria-label="Tepe noktası (2, 3) olan, kolları aşağı bakan ters V biçimli grafik"><path class="iz" d="M18 234V24M48 234V24M78 234V24M108 234V24M138 234V24M168 234V24M198 234V24M228 234V24M258 234V24M288 234V24M318 234V24M18 234H318M18 204H318M18 174H318M18 144H318M18 114H318M18 84H318M18 54H318M18 24H318"/><path class="ek" d="M12 174H332M108 240V10"/><path class="ok" d="M338 174l-8 -4v8zM108 4l-4 8h8z"/><polyline class="f1" points="18,234 168,84 318,234"/><text class="tk" x="18" y="188" text-anchor="middle">−3</text><text class="tk" x="48" y="188" text-anchor="middle">−2</text><text class="tk" x="78" y="188" text-anchor="middle">−1</text><text class="tk" x="138" y="188" text-anchor="middle">1</text><text class="tk" x="168" y="188" text-anchor="middle">2</text><text class="tk" x="198" y="188" text-anchor="middle">3</text><text class="tk" x="228" y="188" text-anchor="middle">4</text><text class="tk" x="258" y="188" text-anchor="middle">5</text><text class="tk" x="288" y="188" text-anchor="middle">6</text><text class="tk" x="318" y="188" text-anchor="middle">7</text><text class="tk" x="102" y="238" text-anchor="end">−2</text><text class="tk" x="102" y="208" text-anchor="end">−1</text><text class="tk" x="102" y="148" text-anchor="end">1</text><text class="tk" x="102" y="118" text-anchor="end">2</text><text class="tk" x="102" y="88" text-anchor="end">3</text><text class="tk" x="102" y="58" text-anchor="end">4</text><text class="tk" x="102" y="28" text-anchor="end">5</text><text class="tk" x="102" y="188" text-anchor="end">0</text><text class="ad" x="332" y="165" text-anchor="middle">x</text><text class="ad" x="119" y="15">y</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><i>y</i> = 3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><i>x</i> = 5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><i>x</i> = −2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><i>x</i> = 2</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m"><i>x</i> = −1</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mutlak değer fonksiyonunun grafiği, tepe noktasından geçen düşey doğruya göre simetriktir. Tepe <span class="m">(2, 3)</span> olduğundan eksen <span class="m"><span class="m"><i>x</i> = 2</span>'dir</span>. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0124" data-t="0" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |2<i>x</i> − 10|</span> fonksiyonunun <span class="m"><i>x</i> &lt; 5</span> için alacağı cebirsel biçim aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2<i>x</i> − 10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−2<i>x</i> − 10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">−2<i>x</i> + 10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2<i>x</i> + 10</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">−<i>x</i> + 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>x</i> &lt; 5</span> iken <span class="m">2<i>x</i> − 10 &lt; 0</span> olur. Negatif ifadenin mutlak değeri ters işaretlisidir: <span class="m"><i>f</i>(<i>x</i>)</span> <span class="m">= −(2<i>x</i> − 10)</span> <span class="m"><span class="m">= −2<i>x</i> + 10</span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0122" data-t="0" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = −|<i>x</i> − 3| + 2</span> fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(−∞, 2]</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[2, ∞)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(−∞, 3]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">[3, ∞)</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">ℝ</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|<i>x</i> − 3| ≥ 0</span> olduğundan <span class="m">−|<i>x</i> − 3| ≤ 0</span> ve <span class="m"><i>f</i>(<i>x</i>) ≤ 2</span> olur. Tepe noktası <span class="m">(3, 2)</span> olup kollar aşağı bakar; görüntü kümesi <span class="m"><span class="m">(−∞, 2]</span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0237" data-t="0" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bütün gerçek sayılarda tanımlı bir mutlak değer fonksiyonunun grafiği şekilde verilmiştir. Bu fonksiyonun artan olduğu en geniş aralık aşağıdakilerden hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 344 220" style="max-width:385px" role="img" aria-label="Tepe noktası (1, 4) olan, kolları aşağı bakan ters V biçimli grafik"><path class="iz" d="M18 204V24M48 204V24M78 204V24M108 204V24M138 204V24M168 204V24M198 204V24M228 204V24M258 204V24M288 204V24M318 204V24M18 204H318M18 174H318M18 144H318M18 114H318M18 84H318M18 54H318M18 24H318"/><path class="ek" d="M12 174H332M138 210V10"/><path class="ok" d="M338 174l-8 -4v8zM138 4l-4 8h8z"/><polyline class="f1" points="48,174 168,54 288,174"/><text class="tk" x="18" y="188" text-anchor="middle">−4</text><text class="tk" x="48" y="188" text-anchor="middle">−3</text><text class="tk" x="78" y="188" text-anchor="middle">−2</text><text class="tk" x="108" y="188" text-anchor="middle">−1</text><text class="tk" x="168" y="188" text-anchor="middle">1</text><text class="tk" x="198" y="188" text-anchor="middle">2</text><text class="tk" x="228" y="188" text-anchor="middle">3</text><text class="tk" x="258" y="188" text-anchor="middle">4</text><text class="tk" x="288" y="188" text-anchor="middle">5</text><text class="tk" x="318" y="188" text-anchor="middle">6</text><text class="tk" x="132" y="208" text-anchor="end">−1</text><text class="tk" x="132" y="148" text-anchor="end">1</text><text class="tk" x="132" y="118" text-anchor="end">2</text><text class="tk" x="132" y="88" text-anchor="end">3</text><text class="tk" x="132" y="58" text-anchor="end">4</text><text class="tk" x="132" y="28" text-anchor="end">5</text><text class="tk" x="132" y="188" text-anchor="end">0</text><text class="ad" x="332" y="165" text-anchor="middle">x</text><text class="ad" x="149" y="15">y</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[−3, 1]</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[0, 4]</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">[1, ∞)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(−∞, 1]</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">(−∞, 4]</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktası <span class="m"><span class="m">(1, 4)</span>'tür</span> ve kollar aşağı doğrudur. Grafik tepeye kadar yükselir, sonra alçalır; fonksiyon <span class="m">(−∞, 1]</span> aralığında artandır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0480" data-t="0" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 3| + 2</span> fonksiyonu veriliyor. <span class="m"><i>f</i>(<i>x</i>) = 7</span> eşitliğini sağlayan <span class="m"><i>x</i></span> değerlerinin çarpımı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−16</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">−72</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−40</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|<i>x</i> − 3| = 5</span> olur. <span class="m"><i>x</i> − 3 = 5</span> ise <span class="m"><span class="m"><i>x</i> = 8</span>,</span> <span class="m"><i>x</i> − 3 = −5</span> ise <span class="m"><span class="m"><i>x</i> = −2</span>'dir</span>. Çarpım <span class="m">−16</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0235" data-t="0" data-c="4">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bütün gerçek sayılarda tanımlı bir mutlak değer fonksiyonunun grafiği şekilde verilmiştir. Bu fonksiyonun görüntü kümesi aşağıdakilerden hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 344 250" style="max-width:385px" role="img" aria-label="Tepe noktası (2, −3) olan, kolları yukarı bakan V biçimli grafik"><path class="iz" d="M18 234V24M48 234V24M78 234V24M108 234V24M138 234V24M168 234V24M198 234V24M228 234V24M258 234V24M288 234V24M318 234V24M18 234H318M18 204H318M18 174H318M18 144H318M18 114H318M18 84H318M18 54H318M18 24H318"/><path class="ek" d="M12 114H332M108 240V10"/><path class="ok" d="M338 114l-8 -4v8zM108 4l-4 8h8z"/><polyline class="f1" points="48,84 168,204 288,84"/><text class="tk" x="18" y="128" text-anchor="middle">−3</text><text class="tk" x="48" y="128" text-anchor="middle">−2</text><text class="tk" x="78" y="128" text-anchor="middle">−1</text><text class="tk" x="138" y="128" text-anchor="middle">1</text><text class="tk" x="168" y="128" text-anchor="middle">2</text><text class="tk" x="198" y="128" text-anchor="middle">3</text><text class="tk" x="228" y="128" text-anchor="middle">4</text><text class="tk" x="258" y="128" text-anchor="middle">5</text><text class="tk" x="288" y="128" text-anchor="middle">6</text><text class="tk" x="318" y="128" text-anchor="middle">7</text><text class="tk" x="102" y="238" text-anchor="end">−4</text><text class="tk" x="102" y="208" text-anchor="end">−3</text><text class="tk" x="102" y="178" text-anchor="end">−2</text><text class="tk" x="102" y="148" text-anchor="end">−1</text><text class="tk" x="102" y="88" text-anchor="end">1</text><text class="tk" x="102" y="58" text-anchor="end">2</text><text class="tk" x="102" y="28" text-anchor="end">3</text><text class="tk" x="102" y="128" text-anchor="end">0</text><text class="ad" x="332" y="105" text-anchor="middle">x</text><text class="ad" x="119" y="15">y</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[2, ∞)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[3, ∞)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">[−3, 1]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(−∞, −3]</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">[−3, ∞)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktası <span class="m"><span class="m">(2, −3)</span>'tür</span> ve kollar yukarı doğrudur. En küçük değer <span class="m">−3</span> olduğundan görüntü kümesi <span class="m"><span class="m">[−3, ∞)</span>'tir</span>. <strong>Cevap: E</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0236" data-t="0" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Tabloda <span class="m"><i>m</i>(<i>x</i>) = |<i>x</i> − <i>a</i>| + <i>b</i></span> biçimindeki bir fonksiyonun bazı değerleri verilmiştir. <span class="m"><i>m</i></span> fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?</div>
+<div class="mfs-f"><table class="mfs-t"><tr><th>x</th><td>−2</td><td>−1</td><td>0</td></tr><tr><th>m(x)</th><td>−2</td><td>−3</td><td>−2</td></tr></table></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[3, ∞)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[−2, ∞)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(−∞, −3]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">[−3, ∞)</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">[−1, ∞)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>m</i>(−2) = <i>m</i>(0)</span> olduğundan grafik <span class="m"><i>x</i> = −1</span> doğrusuna göre simetriktir; tepe apsisi <span class="m"><span class="m">−1</span>'dir</span> ve tepe değeri <span class="m"><span class="m"><i>m</i>(−1) = −3</span>'tür</span>. Kollar yukarı olduğundan görüntü kümesi <span class="m"><span class="m">[−3, ∞)</span>'tir</span>. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0123" data-t="0" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Şekilde grafiği verilen mutlak değer fonksiyonu aşağıdakilerden hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 284 220" style="max-width:318px" role="img" aria-label="Tepe noktası (−2, −3) olan, y eksenini (0, −1) noktasında kesen V biçimli grafik"><path class="ek" d="M12 84H272M168 210V10"/><path class="ok" d="M278 84l-8 -4v8zM168 4l-4 8h8z"/><polyline class="f1" points="18,84 108,174 258,24"/><text class="tk" x="162" y="98" text-anchor="end">0</text><text class="ad" x="272" y="75" text-anchor="middle">x</text><text class="ad" x="179" y="15">y</text><circle class="nk" cx="108" cy="174" r="4.2"/><text class="et" x="108" y="194" text-anchor="middle">(−2, −3)</text><circle class="nk" cx="168" cy="114" r="4.2"/><text class="et" x="177" y="120" text-anchor="start">(0, −1)</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 2| − 3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> + 2| − 3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> + 3| − 2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 3| + 2</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m"><i>f</i>(<i>x</i>) = −|<i>x</i> + 2| + 3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktası <span class="m">(−2, −3)</span> olduğundan <span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> + 2| − 3</span> biçimindedir. Kontrol: <span class="m"><i>f</i>(0) = 2 − 3 = −1</span> olup grafikteki <span class="m">(0, −1)</span> noktasıyla uyuşur. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Orta</span></h3>
+<section class="mfs-q" id="s9-0040" data-t="1" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">|<i>x</i> + 2| ≤ 3</span> eşitsizliğini sağlayan kaç farklı tam sayı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">−3 ≤ <i>x</i> + 2 ≤ 3</span> ise <span class="m">−5 ≤ <i>x</i> ≤ 1</span> olur. Tam sayılar <span class="m">−5, −4, …, 1</span> olup <span class="m">7</span> tanedir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0039" data-t="1" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |2<i>x</i> − 6| − 4</span> fonksiyonunun grafiğinin tepe noktasının koordinatları toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−1</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|2<i>x</i> − 6| = 0</span> iken <span class="m"><i>x</i> = 3</span> ve <span class="m"><i>f</i>(3) = −4</span> olur. Tepe noktası <span class="m"><span class="m">(3, −4)</span>;</span> koordinatlar toplamı <span class="m"><span class="m">−1</span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0041" data-t="1" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekilde <span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − <i>a</i>| + <i>b</i></span> biçimindeki fonksiyonun grafiği verilmiştir. <span class="m"><i>f</i>(7)</span> kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 254 220" style="max-width:284px" role="img" aria-label="Tepe noktası (2, 1) olan, y eksenini (0, 3) noktasında kesen V biçimli grafik"><path class="ek" d="M12 174H242M48 210V10"/><path class="ok" d="M248 174l-8 -4v8zM48 4l-4 8h8z"/><polyline class="f1" points="18,54 108,144 228,24"/><text class="tk" x="42" y="188" text-anchor="end">0</text><text class="ad" x="242" y="165" text-anchor="middle">x</text><text class="ad" x="59" y="15">y</text><circle class="nk" cx="108" cy="144" r="4.2"/><text class="et" x="108" y="164" text-anchor="middle">(2, 1)</text><circle class="nk" cx="48" cy="84" r="4.2"/><text class="et" x="58" y="88" text-anchor="start">(0, 3)</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktası <span class="m">(2, 1)</span> olduğundan <span class="m"><span class="m"><i>a</i> = 2</span>,</span> <span class="m"><i>b</i> = 1</span> ve <span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 2| + 1</span> olur. <span class="m"><span class="m"><i>f</i>(7) = 5 + 1 = 6</span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0044" data-t="1" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i>| − 2<i>x</i></span> ise <span class="m"><i>f</i>(−3) + <i>f</i>(3)</span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>f</i>(−3) = 3 + 6 = 9</span> ve <span class="m"><i>f</i>(3) = 3 − 6 = −3</span> olur. Toplam <span class="m"><span class="m">9 + (−3) = 6</span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0364" data-t="1" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m"><span class="m">A</span>,</span> <span class="m"><i>m</i>(<i>x</i>) = 3 − |<i>x</i> − 1|</span> fonksiyonunun görüntü kümesi ve <span class="m">B = [−2, ∞)</span> olduğuna göre <span class="m">A ∩ B</span> aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[3, ∞)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[−2, ∞)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">[−2, 1]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">[−2, 3]</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">(−∞, 3]</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|<i>x</i> − 1| ≥ 0</span> olduğundan <span class="m"><span class="m"><i>m</i>(<i>x</i>) ≤ 3</span>,</span> <span class="m"><span class="m">A = (−∞, 3]</span>.</span> <span class="m"><span class="m">A ∩ B = [−2, 3]</span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0127" data-t="1" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |4 − 2<i>x</i>| − 3</span> fonksiyonu aşağıdaki aralıkların hangisinde azalandır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(−∞, 2)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(2, ∞)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(−∞, 4)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(−∞, −2)</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">(−2, ∞)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|4 − 2<i>x</i>| = 2|<i>x</i> − 2|</span> olduğundan tepe noktası <span class="m"><i>x</i> = 2</span> noktasındadır. Tepe noktasının solunda fonksiyon azalan, sağında artandır; azalan aralık <span class="m"><span class="m">(−∞, 2)</span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0238" data-t="1" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekilde <span class="m"><i>y</i> = |<i>x</i>|</span> fonksiyonunun grafiği ile tepe noktası <span class="m">A</span> olan <span class="m"><i>g</i></span> fonksiyonunun grafiği verilmiştir. <span class="m"><span class="m"><i>g</i></span>'nin</span> grafiği, <span class="m"><i>y</i> = |<i>x</i>|</span> grafiğinin nasıl ötelenmesiyle elde edilir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 284 250" style="max-width:318px" role="img" aria-label="Tepesi (0, 0) olan y=|x| grafiği ile tepesi A(−1, −2) olan g grafiği"><path class="iz" d="M18 234V24M48 234V24M78 234V24M108 234V24M138 234V24M168 234V24M198 234V24M228 234V24M258 234V24M18 234H258M18 204H258M18 174H258M18 144H258M18 114H258M18 84H258M18 54H258M18 24H258"/><path class="ek" d="M12 144H272M138 240V10"/><path class="ok" d="M278 144l-8 -4v8zM138 4l-4 8h8z"/><polyline class="f1" points="18,24 138,144 258,24"/><polyline class="f2" points="18,114 108,204 258,54"/><text class="tk" x="18" y="158" text-anchor="middle">−4</text><text class="tk" x="48" y="158" text-anchor="middle">−3</text><text class="tk" x="78" y="158" text-anchor="middle">−2</text><text class="tk" x="108" y="158" text-anchor="middle">−1</text><text class="tk" x="168" y="158" text-anchor="middle">1</text><text class="tk" x="198" y="158" text-anchor="middle">2</text><text class="tk" x="228" y="158" text-anchor="middle">3</text><text class="tk" x="258" y="158" text-anchor="middle">4</text><text class="tk" x="132" y="238" text-anchor="end">−3</text><text class="tk" x="132" y="208" text-anchor="end">−2</text><text class="tk" x="132" y="178" text-anchor="end">−1</text><text class="tk" x="132" y="118" text-anchor="end">1</text><text class="tk" x="132" y="88" text-anchor="end">2</text><text class="tk" x="132" y="58" text-anchor="end">3</text><text class="tk" x="132" y="28" text-anchor="end">4</text><text class="tk" x="132" y="158" text-anchor="end">0</text><text class="ad" x="272" y="135" text-anchor="middle">x</text><text class="ad" x="149" y="15">y</text><circle class="nk" cx="108" cy="204" r="4.2"/><text class="et" x="108" y="224" text-anchor="middle">A</text><text class="et c1" x="81.0" y="39.0" text-anchor="middle">y = |x|</text><text class="et c2" x="244.5" y="97.5" text-anchor="middle">g</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span> birim sola, <span class="m">2</span> birim aşağı</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1</span> birim sağa, <span class="m">2</span> birim yukarı</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span> birim sola, <span class="m">1</span> birim aşağı</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span> birim sola, <span class="m">2</span> birim yukarı</span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">1</span> birim sağa, <span class="m">2</span> birim aşağı</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="m"><i>y</i> = |<i>x</i>|</span>'in</span> tepesi <span class="m"><span class="m">(0, 0)</span>,</span> <span class="m"><span class="m"><i>g</i></span>'nin</span> tepesi <span class="m"><span class="m">A(−1, −2)</span>'dir</span>. Tepe <span class="m">1</span> birim sola ve <span class="m">2</span> birim aşağı gitmiştir; <span class="m"><span class="m"><i>g</i>(<i>x</i>) = |<i>x</i> + 1| − 2</span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0043" data-t="1" data-c="4">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">|3<i>x</i> − 1| = |<i>x</i> + 5|</span> denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">−3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3<i>x</i> − 1 = <i>x</i> + 5</span> ise <span class="m"><span class="m"><i>x</i> = 3</span>;</span> <span class="m">3<i>x</i> − 1 = −(<i>x</i> + 5)</span> ise <span class="m"><span class="m"><i>x</i> = −1</span>.</span> Çarpım <span class="m">3 · (−1) = −3</span> olur. <strong>Cevap: E</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0118" data-t="1" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = −|<i>x</i> + 1| + 4</span> fonksiyonunun grafiğinin <span class="m"><i>x</i></span> eksenini kestiği iki nokta arasındaki uzaklık kaç birimdir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">−|<i>x</i> + 1| + 4 = 0</span> ise <span class="m">|<i>x</i> + 1| = 4</span> olur. <span class="m"><i>x</i> = 3</span> veya <span class="m"><i>x</i> = −5</span> bulunur. Noktalar arası uzaklık <span class="m"><span class="m">3 − (−5) = 8</span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0712" data-t="1" data-c="0">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 4|</span> fonksiyonu için <span class="m"><i>f</i>(√10) + <i>f</i>(√20)</span> toplamı kaçtır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2√5 − √10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8 − √10 − 2√5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">√10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">√10 + 2√5 − 8</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">√10 − 2√5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">√10 &lt; 4 &lt; √20</span> olduğundan toplam <span class="m">(4 − √10) + (√20 − 4)</span> olur. <span class="m">√20 = 2√5</span> olduğundan sonuç <span class="m"><span class="m">2√5 − √10</span>'dur</span>. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s9-0242" data-t="2" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekilde grafiği verilen mutlak değer fonksiyonu <span class="m"><i>m</i></span> için <span class="m"><i>m</i>(−1) = <i>m</i>(<i>k</i>)</span> ve <span class="m"><i>k</i> ≠ −1</span> ise <span class="m"><i>k</i></span> kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 324 292" style="max-width:363px" role="img" aria-label="Tepe noktası (1, −2) olan, (0, 0) ve (2, 0) noktalarından geçen V biçimli grafik"><path class="iz" d="M18 276V24M46 276V24M74 276V24M102 276V24M130 276V24M158 276V24M186 276V24M214 276V24M242 276V24M270 276V24M298 276V24M18 276H298M18 248H298M18 220H298M18 192H298M18 164H298M18 136H298M18 108H298M18 80H298M18 52H298M18 24H298"/><path class="ek" d="M12 192H312M130 282V10"/><path class="ok" d="M318 192l-8 -4v8zM130 4l-4 8h8z"/><polyline class="f1" points="46,24 158,248 270,24"/><text class="tk" x="18" y="206" text-anchor="middle">−4</text><text class="tk" x="46" y="206" text-anchor="middle">−3</text><text class="tk" x="74" y="206" text-anchor="middle">−2</text><text class="tk" x="102" y="206" text-anchor="middle">−1</text><text class="tk" x="158" y="206" text-anchor="middle">1</text><text class="tk" x="186" y="206" text-anchor="middle">2</text><text class="tk" x="214" y="206" text-anchor="middle">3</text><text class="tk" x="242" y="206" text-anchor="middle">4</text><text class="tk" x="270" y="206" text-anchor="middle">5</text><text class="tk" x="298" y="206" text-anchor="middle">6</text><text class="tk" x="124" y="280" text-anchor="end">−3</text><text class="tk" x="124" y="252" text-anchor="end">−2</text><text class="tk" x="124" y="224" text-anchor="end">−1</text><text class="tk" x="124" y="168" text-anchor="end">1</text><text class="tk" x="124" y="140" text-anchor="end">2</text><text class="tk" x="124" y="112" text-anchor="end">3</text><text class="tk" x="124" y="84" text-anchor="end">4</text><text class="tk" x="124" y="56" text-anchor="end">5</text><text class="tk" x="124" y="28" text-anchor="end">6</text><text class="tk" x="124" y="206" text-anchor="end">0</text><text class="ad" x="312" y="183" text-anchor="middle">x</text><text class="ad" x="141" y="15">y</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Grafik tepe noktasından geçen <span class="m"><i>x</i> = 1</span> doğrusuna göre simetriktir. <span class="m"><span class="m">−1</span>,</span> <span class="m"><span class="m"><i>x</i> = 1</span>'e</span> <span class="m">2</span> birim uzaktadır; simetrik nokta <span class="m"><span class="m">1 + 2 = 3</span>'tür</span>. Kontrol: <span class="m"><span class="m"><i>m</i>(−1) = <i>m</i>(3) = 2</span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0348" data-t="2" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tanım kümesi <span class="m">[−2, 3]</span> olan <span class="m"><i>m</i>(<i>x</i>) = 2|<i>x</i> − 1| − 3</span> fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[−2, 3]</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[1, 3]</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">[−3, 3]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">[−3, 1]</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">[−3, ∞)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En küçük değer tepede <span class="m"><span class="m"><i>m</i>(1) = −3</span>'tür</span>. Uçlarda <span class="m"><i>m</i>(−2) = 3</span> ve <span class="m"><i>m</i>(3) = 1</span> olur. Görüntü kümesi <span class="m"><span class="m">[−3, 3]</span>'tür</span>. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0241" data-t="2" data-c="4">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Aşağıdaki fonksiyonlardan hangisinin grafiği <span class="m"><i>x</i></span> eksenini iki farklı noktada keser?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><i>f</i>(<i>x</i>) = −|<i>x</i> + 1| − 4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 3| + 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><i>f</i>(<i>x</i>) = |2<i>x</i> − 8|</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><i>f</i>(<i>x</i>) = −|3<i>x</i> + 6|</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> + 2| − 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|<i>x</i> + 2| − 5 = 0</span> ise <span class="m"><span class="m">|<i>x</i> + 2| = 5</span>,</span> <span class="m"><i>x</i> = 3</span> ya da <span class="m"><span class="m"><i>x</i> = −7</span>:</span> iki kesim noktası. <span class="m">|<i>x</i> − 3| + 2</span> ve <span class="m">−|<i>x</i> + 1| − 4</span> eksene hiç değmez; <span class="m">|2<i>x</i> − 8|</span> ve <span class="m">−|3<i>x</i> + 6|</span> tepe noktalarında ekseni yalnız bir noktada keser. <strong>Cevap: E</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0347" data-t="2" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m"><i>m</i>(<i>x</i>) = |2<i>x</i> − <i>a</i>| + 3</span> fonksiyonunun grafiği <span class="m"><i>x</i> = 4</span> doğrusuna göre simetrik olduğuna göre <span class="m"><i>m</i>(1)</span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">−3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktasında <span class="m">2<i>x</i> − <i>a</i> = 0</span> ve <span class="m"><i>x</i> = 4</span> olduğundan <span class="m"><span class="m"><i>a</i> = 8</span>'dir</span>. <span class="m"><span class="m"><i>m</i>(1) = |2 − 8| + 3 = 9</span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0125" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |2<i>x</i> + 6| − 4</span> fonksiyonunun parçalı gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><i>x</i> ≥ 3</span> iken <span class="m"><span class="m">2<i>x</i> − 10</span>;</span> <span class="m"><i>x</i> &lt; 3</span> iken <span class="m">−2<i>x</i> + 2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><i>x</i> ≥ −3</span> iken <span class="m"><span class="m">2<i>x</i> + 10</span>;</span> <span class="m"><i>x</i> &lt; −3</span> iken <span class="m">−2<i>x</i> − 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><i>x</i> ≥ −3</span> iken <span class="m"><span class="m"><i>x</i> − 1</span>;</span> <span class="m"><i>x</i> &lt; −3</span> iken <span class="m">−<i>x</i> − 7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><i>x</i> ≥ −3</span> iken <span class="m"><span class="m">2<i>x</i> + 2</span>;</span> <span class="m"><i>x</i> &lt; −3</span> iken <span class="m">−2<i>x</i> − 10</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m"><i>x</i> ≥ −3</span> iken <span class="m"><span class="m">−2<i>x</i> − 10</span>;</span> <span class="m"><i>x</i> &lt; −3</span> iken <span class="m">2<i>x</i> + 2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2<i>x</i> + 6 ≥ 0</span> yani <span class="m"><i>x</i> ≥ −3</span> için <span class="m"><i>f</i>(<i>x</i>)</span> <span class="m">= 2<i>x</i> + 6 − 4</span> <span class="m"><span class="m">= 2<i>x</i> + 2</span>;</span> <span class="m"><i>x</i> &lt; −3</span> için <span class="m"><i>f</i>(<i>x</i>)</span> <span class="m">= −(2<i>x</i> + 6) − 4</span> <span class="m">= −2<i>x</i> − 10</span> olur. <span class="m"><i>x</i> = −3</span> noktasında iki parça da <span class="m">−4</span> değerini verir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0239" data-t="2" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekilde grafiği verilen mutlak değer fonksiyonu <span class="m"><i>m</i></span> için <span class="m"><i>x</i> &lt; −1</span> iken <span class="m"><i>m</i>(<i>x</i>)</span> aşağıdakilerden hangisine eşittir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 248 244" style="max-width:278px" role="img" aria-label="Tepe noktası (−1, −3) olan, (−3, 1) ve (1, 1) noktalarından geçen V biçimli grafik"><path class="iz" d="M18 228V24M52 228V24M86 228V24M120 228V24M154 228V24M188 228V24M222 228V24M18 228H222M18 194H222M18 160H222M18 126H222M18 92H222M18 58H222M18 24H222"/><path class="ek" d="M12 92H236M154 234V10"/><path class="ok" d="M242 92l-8 -4v8zM154 4l-4 8h8z"/><polyline class="f1" points="35.0,24 120,194 205.0,24"/><text class="tk" x="18" y="106" text-anchor="middle">−4</text><text class="tk" x="52" y="106" text-anchor="middle">−3</text><text class="tk" x="86" y="106" text-anchor="middle">−2</text><text class="tk" x="120" y="106" text-anchor="middle">−1</text><text class="tk" x="188" y="106" text-anchor="middle">1</text><text class="tk" x="222" y="106" text-anchor="middle">2</text><text class="tk" x="148" y="232" text-anchor="end">−4</text><text class="tk" x="148" y="198" text-anchor="end">−3</text><text class="tk" x="148" y="164" text-anchor="end">−2</text><text class="tk" x="148" y="130" text-anchor="end">−1</text><text class="tk" x="148" y="62" text-anchor="end">1</text><text class="tk" x="148" y="28" text-anchor="end">2</text><text class="tk" x="148" y="106" text-anchor="end">0</text><text class="ad" x="236" y="83" text-anchor="middle">x</text><text class="ad" x="165" y="15">y</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−2<i>x</i> − 5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−2<i>x</i> − 1</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2<i>x</i> − 1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−2<i>x</i> + 1</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">2<i>x</i> + 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe <span class="m"><span class="m">(−1, −3)</span>,</span> kolların eğimi <span class="m"><span class="m">±2</span>'dir</span>: <span class="m"><span class="m"><i>m</i>(<i>x</i>) = 2|<i>x</i> + 1| − 3</span>.</span> <span class="m"><i>x</i> &lt; −1</span> için <span class="m">|<i>x</i> + 1| = −(<i>x</i> + 1)</span> olduğundan <span class="m"><i>m</i>(<i>x</i>)</span> <span class="m">= −2(<i>x</i> + 1) − 3</span> <span class="m">= −2<i>x</i> − 5</span> (<span class="m"><i>x</i> = −3</span> için <span class="m"><span class="m">1</span>,</span> grafikle uyumlu). <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0376" data-t="2" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekilde <span class="m"><i>m</i></span> mutlak değer fonksiyonunun grafiği verilmiştir. Grafik önce <span class="m"><i>x</i></span> eksenine göre yansıtılıp sonra <span class="m">4</span> birim yukarı ötelenirse hangi fonksiyonun grafiği elde edilir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 284 220" style="max-width:318px" role="img" aria-label="Tepe noktası (2, 1) olan, kolları yukarı bakan V biçimli grafik"><path class="iz" d="M18 204V24M48 204V24M78 204V24M108 204V24M138 204V24M168 204V24M198 204V24M228 204V24M258 204V24M18 204H258M18 174H258M18 144H258M18 114H258M18 84H258M18 54H258M18 24H258"/><path class="ek" d="M12 174H272M78 210V10"/><path class="ok" d="M278 174l-8 -4v8zM78 4l-4 8h8z"/><polyline class="f1" points="18,24 138,144 258,24"/><text class="tk" x="18" y="188" text-anchor="middle">−2</text><text class="tk" x="48" y="188" text-anchor="middle">−1</text><text class="tk" x="108" y="188" text-anchor="middle">1</text><text class="tk" x="138" y="188" text-anchor="middle">2</text><text class="tk" x="168" y="188" text-anchor="middle">3</text><text class="tk" x="198" y="188" text-anchor="middle">4</text><text class="tk" x="228" y="188" text-anchor="middle">5</text><text class="tk" x="258" y="188" text-anchor="middle">6</text><text class="tk" x="72" y="208" text-anchor="end">−1</text><text class="tk" x="72" y="148" text-anchor="end">1</text><text class="tk" x="72" y="118" text-anchor="end">2</text><text class="tk" x="72" y="88" text-anchor="end">3</text><text class="tk" x="72" y="58" text-anchor="end">4</text><text class="tk" x="72" y="28" text-anchor="end">5</text><text class="tk" x="72" y="188" text-anchor="end">0</text><text class="ad" x="272" y="165" text-anchor="middle">x</text><text class="ad" x="89" y="15">y</text><circle class="nk" cx="138" cy="144" r="4.2"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><i>y</i> = −|<i>x</i> − 2| + 3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><i>y</i> = |<i>x</i> − 2| + 5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><i>y</i> = −|<i>x</i> + 2| + 3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><i>y</i> = −|<i>x</i> − 2| − 5</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m"><i>y</i> = −|<i>x</i> − 6| − 1</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Grafik <span class="m"><span class="m"><i>y</i> = |<i>x</i> − 2| + 1</span>'dir</span>. Yansıyınca <span class="m"><span class="m"><i>y</i> = −|<i>x</i> − 2| − 1</span>,</span> <span class="m">4</span> birim yukarı ötelenince <span class="m"><i>y</i> = −|<i>x</i> − 2| + 3</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0593" data-t="2" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 2| − 4</span> fonksiyonunun tanım kümesi <span class="m"><span class="m">[−1, 7]</span>'dir</span>. <span class="m"><span class="m"><i>f</i></span>'nin</span> görüntü kümesi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">[−4, 1]</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">[−7, 1]</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">[0, 5]</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">[−1, 1]</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">[−4, −1]</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En küçük değer köşede, <span class="m"><i>x</i> = 2</span> için <span class="m"><span class="m">−4</span>'tür</span>. Uçlarda <span class="m"><i>f</i>(−1) = −1</span> ve <span class="m"><span class="m"><i>f</i>(7) = 1</span>'dir</span>. Görüntü kümesi <span class="m">[−4, 1]</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0240" data-t="2" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekilde doğrusal <span class="m"><i>h</i></span> fonksiyonunun grafiği verilmiştir. <span class="m"><i>g</i>(<i>x</i>) = |<i>h</i>(<i>x</i>)|</span> olduğuna göre <span class="m"><i>g</i>(<i>x</i>) = 6</span> denkleminin çözüm kümesindeki elemanların toplamı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 260 268" style="max-width:291px" role="img" aria-label="(0, −3), (1, 0) ve (3, 6) noktalarından geçen doğru"><path class="iz" d="M18 252V24M54 252V24M90 252V24M126 252V24M162 252V24M198 252V24M234 252V24M18 252H234M18 233H234M18 214H234M18 195H234M18 176H234M18 157H234M18 138H234M18 119H234M18 100H234M18 81H234M18 62H234M18 43H234M18 24H234"/><path class="ek" d="M12 138H248M90 258V10"/><path class="ok" d="M254 138l-8 -4v8zM90 4l-4 8h8z"/><polyline class="f1" points="54,252 198,24"/><text class="tk" x="18" y="152" text-anchor="middle">−2</text><text class="tk" x="54" y="152" text-anchor="middle">−1</text><text class="tk" x="126" y="152" text-anchor="middle">1</text><text class="tk" x="162" y="152" text-anchor="middle">2</text><text class="tk" x="198" y="152" text-anchor="middle">3</text><text class="tk" x="234" y="152" text-anchor="middle">4</text><text class="tk" x="84" y="256" text-anchor="end">−6</text><text class="tk" x="84" y="199" text-anchor="end">−3</text><text class="tk" x="84" y="85" text-anchor="end">3</text><text class="tk" x="84" y="28" text-anchor="end">6</text><text class="tk" x="84" y="152" text-anchor="end">0</text><text class="ad" x="248" y="129" text-anchor="middle">x</text><text class="ad" x="101" y="15">y</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">−1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">0</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Grafikten <span class="m"><i>h</i>(<i>x</i>) = 3<i>x</i> − 3</span> bulunur. <span class="m">|<i>h</i>(<i>x</i>)| = 6</span> için <span class="m"><i>h</i>(<i>x</i>) = 6</span> ya da <span class="m"><i>h</i>(<i>x</i>) = −6</span> olur: <span class="m"><i>x</i> = 3</span> ve <span class="m"><span class="m"><i>x</i> = −1</span>.</span> Toplam <span class="m"><span class="m">3 + (−1) = 2</span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0492" data-t="2" data-c="4">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 1| + 2</span> fonksiyonunun grafiği <span class="m">3</span> birim sola ve <span class="m">5</span> birim aşağı ötelenerek <span class="m"><i>g</i></span> fonksiyonunun grafiği elde ediliyor. <span class="m"><span class="m"><i>g</i></span>'nin</span> grafiğinin <span class="m"><i>x</i></span> eksenini kestiği noktaların apsisleri çarpımı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">−21</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−45</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">−5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>g</i>(<i>x</i>) = |<i>x</i> + 2| − 3</span> olur. <span class="m">|<i>x</i> + 2| = 3</span> ise <span class="m"><i>x</i> = 1</span> ya da <span class="m"><span class="m"><i>x</i> = −5</span>;</span> çarpım <span class="m"><span class="m">−5</span>'tir</span>. <strong>Cevap: E</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Zor</span></h3>
+<section class="mfs-q" id="s9-0215" data-t="3" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m"><i>f</i>(<i>x</i>) = |<i>x</i> − 1| − 3</span> fonksiyonunun grafiği eksenleri üç noktada kesmektedir. Bu üç noktanın köşe olduğu üçgenin alanı kaç birimkaredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|<i>x</i> − 1| = 3</span> ise <span class="m"><i>x</i> = 4</span> ya da <span class="m"><span class="m"><i>x</i> = −2</span>;</span> taban <span class="m">6</span> birim. <span class="m"><i>f</i>(0) = |−1| − 3 = −2</span> olduğundan <span class="m"><i>y</i></span> eksenini <span class="m"><span class="m">(0, −2)</span>'de</span> keser; yükseklik <span class="m"><span class="m">2</span>.</span> Alan <span class="m"><span class="mfs-k"><span>6 · 2</span><span>2</span></span> = 6</span>. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0244" data-t="3" data-c="4">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m"><i>m</i>(<i>x</i>) = |<i>x</i> − <i>a</i>| + <i>c</i></span> fonksiyonunun grafiği şekilde işaretli <span class="m">A</span> ve <span class="m">B</span> noktalarından geçmektedir. <span class="m"><i>m</i>(5)</span> kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 344 240" style="max-width:385px" role="img" aria-label="Aynı yükseklikteki A(−2, 6) ve B(8, 6) noktaları"><path class="iz" d="M18.0 224.0V24.0M43.0 224.0V24.0M68.0 224.0V24.0M93.0 224.0V24.0M118.0 224.0V24.0M143.0 224.0V24.0M168.0 224.0V24.0M193.0 224.0V24.0M218.0 224.0V24.0M243.0 224.0V24.0M268.0 224.0V24.0M293.0 224.0V24.0M318.0 224.0V24.0M18.0 224.0H318.0M18.0 199.0H318.0M18.0 174.0H318.0M18.0 149.0H318.0M18.0 124.0H318.0M18.0 99.0H318.0M18.0 74.0H318.0M18.0 49.0H318.0M18.0 24.0H318.0"/><path class="ek" d="M12.0 199.0H332.0M93.0 230.0V10.0"/><path class="ok" d="M338.0 199.0l-8 -4v8zM93.0 4.0l-4 8h8z"/><path class="ks" d="M43.0 49.0L293.0 49.0"/><path class="ks" d="M43.0 199.0L43.0 49.0"/><path class="ks" d="M293.0 199.0L293.0 49.0"/><text class="tk" x="43.0" y="213.0" text-anchor="middle">−2</text><text class="tk" x="293.0" y="213.0" text-anchor="middle">8</text><text class="tk" x="87.0" y="53.0" text-anchor="end">6</text><text class="tk" x="87.0" y="213.0" text-anchor="end">0</text><text class="ad" x="332.0" y="190.0" text-anchor="middle">x</text><text class="ad" x="104.0" y="15.0">y</text><circle class="nk" cx="43.0" cy="49.0" r="4.2"/><text class="et" x="43.0" y="39.0" text-anchor="middle">A</text><circle class="nk" cx="293.0" cy="49.0" r="4.2"/><text class="et" x="293.0" y="39.0" text-anchor="middle">B</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−1</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>m</i>(−2) = <i>m</i>(8)</span> olduğundan grafik <span class="m"><i>x</i> = <span class="mfs-k"><span>−2 + 8</span><span>2</span></span> = 3</span> doğrusuna göre simetriktir; <span class="m"><span class="m"><i>a</i> = 3</span>.</span> <span class="m"><i>m</i>(−2) = |−2 − 3| + <i>c</i> = 6</span> ise <span class="m"><span class="m"><i>c</i> = 1</span>.</span> <span class="m"><span class="m"><i>m</i>(5) = |5 − 3| + 1 = 3</span>.</span> <strong>Cevap: E</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0243" data-t="3" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m"><i>m</i>(<i>x</i>)</span> <span class="m">= |3<i>x</i> − 6| + 2<i>k</i> − 10</span> fonksiyonunun grafiği <span class="m"><i>x</i></span> eksenini yalnız bir noktada kesiyorsa <span class="m"><i>k</i></span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">|3<i>x</i> − 6| ≥ 0</span> olduğundan <span class="m"><span class="m"><i>m</i></span>'nin</span> en küçük değeri tepe noktasında, <span class="m"><span class="m">2<i>k</i> − 10</span>'dur</span>. Grafik <span class="m"><i>x</i></span> eksenini yalnız bir noktada kesiyorsa tepe eksen üzerindedir: <span class="m"><span class="m">2<i>k</i> − 10 = 0</span>,</span> <span class="m"><span class="m"><i>k</i> = 5</span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0126" data-t="3" data-c="4">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekilde grafiği verilen <span class="m"><i>f</i>(<i>x</i>) = |<i>ax</i> + <i>b</i>| + <i>c</i></span> fonksiyonunun tepe noktası <span class="m">(3, −2)</span> ve <span class="m"><i>y</i></span> eksenini kestiği nokta <span class="m"><span class="m">(0, 4)</span>'tür</span>. <span class="m"><i>a</i> &gt; 0</span> ise <span class="m"><i>a</i> · <i>b</i></span> kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 314 280" style="max-width:352px" role="img" aria-label="Tepe noktası (3, −2) olan, y eksenini (0, 4) noktasında kesen V biçimli grafik"><path class="ek" d="M12 174H302M78 270V10"/><path class="ok" d="M308 174l-8 -4v8zM78 4l-4 8h8z"/><polyline class="f1" points="63.0,24 168,234 273.0,24"/><text class="tk" x="72" y="188" text-anchor="end">0</text><text class="ad" x="302" y="165" text-anchor="middle">x</text><text class="ad" x="89" y="15">y</text><circle class="nk" cx="168" cy="234" r="4.2"/><text class="et" x="168" y="254" text-anchor="middle">(3, −2)</text><circle class="nk" cx="78" cy="54" r="4.2"/><text class="et" x="88" y="59" text-anchor="start">(0, 4)</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−3</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">−12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktasında <span class="m"><i>ax</i> + <i>b</i> = 0</span> ve <span class="m"><i>c</i> = −2</span> olur; <span class="m">3<i>a</i> + <i>b</i> = 0</span> ise <span class="m"><span class="m"><i>b</i> = −3<i>a</i></span>.</span> <span class="m"><i>f</i>(0)</span> <span class="m">= |<i>b</i>| + <i>c</i></span> <span class="m">= 3<i>a</i> − 2</span> <span class="m">= 4</span> ise <span class="m"><i>a</i> = 2</span> ve <span class="m"><span class="m"><i>b</i> = −6</span>.</span> Buradan <span class="m"><span class="m"><i>a</i> · <i>b</i> = −12</span>.</span> <strong>Cevap: E</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0349" data-t="3" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekilde <span class="m"><i>m</i>(<i>x</i>) = |<i>x</i> − <i>a</i>| + <i>b</i></span> fonksiyonunun grafiği verilmiştir. <span class="m"><i>m</i>(<i>x</i>) = 9</span> denklemini sağlayan <span class="m"><i>x</i></span> değerlerinden büyük olanı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 284 304" style="max-width:318px" role="img" aria-label="Tepe noktasının apsisi 3 olan, y eksenini 7 noktasında kesen V biçimli grafik"><path class="ek" d="M12 264H272M66 294V10"/><path class="ok" d="M278 264l-8 -4v8zM66 4l-4 8h8z"/><path class="ks" d="M138 264L138 168"/><polyline class="f1" points="18,48 138,168 258,48"/><text class="tk" x="138" y="278" text-anchor="middle">3</text><text class="tk" x="60" y="100" text-anchor="end">7</text><text class="tk" x="60" y="278" text-anchor="end">0</text><text class="ad" x="272" y="255" text-anchor="middle">x</text><text class="ad" x="77" y="15">y</text><circle class="nk" cx="138" cy="168" r="4.2"/><circle class="nk" cx="66" cy="96" r="4.2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe apsisi <span class="m"><span class="m"><i>a</i> = 3</span>'tür</span>. <span class="m"><i>m</i>(0) = 3 + <i>b</i> = 7</span> ise <span class="m"><i>b</i> = 4</span> olur. <span class="m">|<i>x</i> − 3| + 4 = 9</span> ise <span class="m"><i>x</i> = 8</span> veya <span class="m"><span class="m"><i>x</i> = −2</span>;</span> büyük olan <span class="m"><span class="m">8</span>'dir</span>. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0129" data-t="3" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m"><i>g</i>(<i>x</i>) = −2|<i>x</i> + 1| + 6</span> fonksiyonunun grafiği ile <span class="m"><i>x</i></span> ekseni arasında kalan üçgensel bölgenin alanı kaç birimkaredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe noktası <span class="m"><span class="m">(−1, 6)</span>'dır</span>. <span class="m"><i>g</i>(<i>x</i>) = 0</span> ise <span class="m">|<i>x</i> + 1| = 3</span> ve <span class="m"><i>x</i> = −4</span> ya da <span class="m"><i>x</i> = 2</span> olur. Taban <span class="m"><span class="m">6</span>,</span> yükseklik <span class="m">6</span> olduğundan alan <span class="m"><span class="mfs-k"><span>6 · 6</span><span>2</span></span> = 18</span>. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-y001" data-t="3" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Sayı doğrusunda <span class="m">3</span> sayısına uzaklığı, <span class="m">−5</span> sayısına uzaklığının <span class="m">3</span> katı olan gerçek sayıların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">−12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">−6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sayıya <span class="m"><i>x</i></span> diyelim: <span class="m"><span class="m">|<i>x</i> − 3| = 3|<i>x</i> + 5|</span>.</span> <span class="m"><i>x</i> − 3 = 3(<i>x</i> + 5)</span> ise <span class="m"><span class="m"><i>x</i> = −9</span>;</span> <span class="m"><i>x</i> − 3 = −3(<i>x</i> + 5)</span> ise <span class="m"><i>x</i> = −3</span> olur. Kontrol: <span class="m">−9</span> için uzaklıklar <span class="m">12</span> ve <span class="m"><span class="m">4</span>,</span> <span class="m">−3</span> için <span class="m">6</span> ve <span class="m"><span class="m">2</span>.</span> Toplam <span class="m"><span class="m">−9 + (−3) = −12</span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0128" data-t="3" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekilde <span class="m"><i>f</i>(<i>x</i>) = 2|<i>x</i> − 3| − 4</span> (mavi) ve <span class="m"><i>g</i>(<i>x</i>) = −|<i>x</i> − 3| + 2</span> (turuncu) fonksiyonlarının grafikleri verilmiştir. Grafiklerin kesiştiği <span class="m">A</span> ve <span class="m">B</span> noktaları arasındaki uzaklık kaç birimdir?</div>
+<div class="mfs-f"><svg class="mfs-g" viewBox="0 0 284 250" style="max-width:318px" role="img" aria-label="f ve g grafikleri x ekseni üzerindeki A ve B noktalarında kesişiyor"><path class="ek" d="M12 114H272M48 240V10"/><path class="ok" d="M278 114l-8 -4v8zM48 4l-4 8h8z"/><polyline class="f1" points="33.0,24 138,234 243.0,24"/><polyline class="f2" points="18,174 138,54 258,174"/><text class="tk" x="42" y="128" text-anchor="end">0</text><text class="ad" x="272" y="105" text-anchor="middle">x</text><text class="ad" x="59" y="15">y</text><circle class="nk" cx="78" cy="114" r="4.2"/><text class="et" x="68" y="105" text-anchor="middle">A</text><circle class="nk" cx="198" cy="114" r="4.2"/><text class="et" x="209" y="105" text-anchor="middle">B</text><text class="et c1" x="219.0" y="39.0" text-anchor="middle">f</text><text class="et c2" x="258" y="150.0" text-anchor="middle">g</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kesişim için <span class="m">2|<i>x</i> − 3| − 4</span> <span class="m">= −|<i>x</i> − 3| + 2</span> ise <span class="m">|<i>x</i> − 3| = 2</span> olur. <span class="m"><i>x</i> = 1</span> ve <span class="m"><i>x</i> = 5</span> bulunur; her ikisinde de <span class="m"><i>y</i> = 0</span> olduğundan <span class="m">A(1, 0)</span> ve <span class="m">B(5, 0)</span> ve <span class="m"><span class="m">|AB| = 4</span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0042" data-t="3" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">|<i>x</i> − 2| + |<i>x</i> + 4| = 10</span> denkleminin çözüm kümesindeki elemanların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>x</i> ≥ 2</span> için <span class="m">2<i>x</i> + 2 = 10</span> ise <span class="m"><span class="m"><i>x</i> = 4</span>.</span> <span class="m"><i>x</i> ≤ −4</span> için <span class="m">−2<i>x</i> − 2 = 10</span> ise <span class="m"><span class="m"><i>x</i> = −6</span>.</span> <span class="m">−4 &lt; <i>x</i> &lt; 2</span> aralığında ifade <span class="m">6</span> olur. Toplam <span class="m"><span class="m">4 + (−6) = −2</span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s9-0045" data-t="3" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m">|<i>x</i> − 1| + |<i>x</i> − 5| ≤ 8</span> eşitsizliğini sağlayan kaç tam sayı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>E</b><span><span class="m">11</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>x</i> ≥ 5</span> için <span class="m">2<i>x</i> − 6 ≤ 8</span> ise <span class="m"><span class="m"><i>x</i> ≤ 7</span>.</span> <span class="m"><i>x</i> ≤ 1</span> için <span class="m">6 − 2<i>x</i> ≤ 8</span> ise <span class="m"><span class="m"><i>x</i> ≥ −1</span>.</span> <span class="m">1 &lt; <i>x</i> &lt; 5</span> iken ifade <span class="m"><span class="m">4</span>'tür</span>, hepsi uygundur. <span class="m">−1 ≤ <i>x</i> ≤ 7</span> aralığında <span class="m">9</span> tam sayı vardır. <strong>Cevap: C</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">40 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=['Kolay','Orta','Orta','Zor'];
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<9&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T[0].forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i],x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?'40 soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>

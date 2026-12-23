@@ -1,0 +1,25 @@
+"""blogger/ekler/yeni.json'daki yeni yazı ve sayfaları sırayla açar. Adres ASCII başlıkla oluşur, sonra gerçek başlık yazılır.
+Aynı adres zaten varsa açmaz. İçerideki site bağlantılarının hepsi yayında (ya da bu listede) olmalı."""
+import json, re, sys
+from blogger import _env, _sayfalar, erisim_anahtari, istek
+S = "https://www.mustafaktoriyel.com"; c = json.load(open("blogger/ekler/yeni.json", encoding="utf-8"))
+a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
+def canli():
+    return {y["url"].replace("http://", "https://"): y for t in ("posts", "pages") for y in _sayfalar(f"/blogs/{bid}/{t}", a, fetchBodies="false", view="ADMIN", status="live")}
+v = canli(); hedef = {S + y["yol"] for y in c["yeni"]}; kotu = 0
+for y in c["yeni"]:
+    y["content"] = open(y["dosya"], encoding="utf-8").read()
+    for h in set(re.findall(r'href="(' + re.escape(S) + r'/[^"#]+)', y["content"])):
+        if h not in v and h not in hedef: print("ÖLÜ BAĞLANTI", y["yol"], h); kotu += 1
+    print("VAR" if S + y["yol"] in v else "AÇILACAK", y["tur"], y["yol"], "|", y["title"], len(y["content"]))
+if kotu: sys.exit(1)
+if c["kuru"]: print("KURU: hiçbir şey yazılmadı"); sys.exit(0)
+for y in c["yeni"]:
+    if S + y["yol"] in v: print("ATLANDI", y["yol"]); continue
+    g = {"title": y["adres_basligi"], "content": y["content"]}
+    if y["tur"] == "posts": g["labels"] = y["labels"]
+    r = istek(f"/blogs/{bid}/{y['tur']}", a, "POST", g, isDraft="false")
+    r = istek(f"/blogs/{bid}/{y['tur']}/{r['id']}", a, "PATCH", {"title": y["title"]})
+    ok = r["url"].replace("http://", "https://") == S + y["yol"] and r["title"] == y["title"] and r["content"].strip() == y["content"].strip()
+    print("TAMAM" if ok else "FARK", r["url"], "|", r["title"], "| durum", r.get("status"))
+    if not ok: sys.exit(1)
