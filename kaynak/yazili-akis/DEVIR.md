@@ -9,7 +9,7 @@ Mustafa: "Konular yazı içinde boğuluyor, matematik böyle bir şey değil." E
 | Sıra | Özet (id) | Klasör (yeni / eski kaynak) | Durum |
 |---|---|---|---|
 | – | 9-sinif-matematik-1-donem-2-yazili-konu-ozeti | 9-sinif-2-yazili-yeni / 9-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~65 kelime/sayfa) |
-| 1 | 10-sinif-matematik-1-donem-2-yazili-konu-ozeti | 10-sinif-2-yazili-yeni / 10-sinif-2-yazili | bekliyor |
+| 1 | 10-sinif-matematik-1-donem-2-yazili-konu-ozeti | 10-sinif-2-yazili-yeni / 10-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~97 kelime/sayfa; Mustafa bu hâliyle onayladı) |
 | 2 | 11-sinif-matematik-1-donem-2-yazili-konu-ozeti | 11-sinif-2-yazili-yeni / 11-sinif-2-yazili | bekliyor |
 | 3 | 12-sinif-matematik-1-donem-2-yazili-konu-ozeti | 12-sinif-2-yazili-yeni / 12-sinif-2-yazili | bekliyor |
 | 4 | 11-sinif-temel-matematik-1-donem-2-yazili-konu-ozeti | 11-temel-2-yazili-yeni / 11-temel-2-yazili | bekliyor |
@@ -34,18 +34,20 @@ Pilot tek Sonnet ajanıyla ~157 bin token tuttu (yardımcılar sıfırdan yazıl
 
 ## Araçlar
 - `kaynak/yazili-akis/grafik.py`: sayı doğrusu, koordinat düzlemi, üçgen, kutu, sayfa. Kullanımı en üstteki açıklamada. Gerekirse BURAYA yeni yardımcı ekle (birim çember, çubuk grafik, çapraz tablo…), kopyalama.
+- `grafik.py`ye 10. sınıfta eklenenler: `oksema` (ok şeması), `karo` (rakam kutucukları), `usler` (asal çarpan tablosu). Çapraz tablo ve sütun grafiği örneği: `kaynak/10-sinif-2-yazili-yeni/uret.py` 10. kutu.
 - Tam örnek: `kaynak/9-sinif-2-yazili-yeni/uret.py`. Baştan sona okuma; `grep -n "^B7=" -A12` gibi bak.
 - Basım: `python3 kaynak/bas.py kaynak/<klasör>/konu-ozeti.html /tmp/ozet.pdf`
 - Yayın: `python3 kaynak/yazili-akis/yayinla.py ID /tmp/ozet.pdf YYYY-AA-GG "Bölüm 1|Bölüm 2|…"` (PDF, kapak, etiket, liste.json, tanıtım sayfaları; commit yapmaz).
 
 ## Bilinen tuzaklar
 - 1. SAYFADA yer az (başlık kutusu): büyük şekil en çok ~170 px yüksek olsun, yoksa alttaki örnekler sessizce KESİLİR. Diğer sayfalarda ~250 px. Basımdan sonra her örneğin şekli ve yazısı görünüyor mu bak.
+- `KD.yaz` beyaz zeminlidir: etiketi noktadan ÖNCE çiz, yoksa noktanın üstünü örter. Örnek başlığı tek satıra sığsın (~30 karakter). Üstte ~200 px, örnekte ~130 px yükseklik iki kutuya rahat sığıyor.
 - Şekil genişliği üstte en çok ~440 px, örneklerde ~226 px.
 - `SD`/`KD` ile çizilen her şeyi `assert` ile sayısal kontrol et.
 - Pilotta zayıf kalanlar, tekrarlama: 9. kutuda üstteki üçgenler küçük kaldı (boş alan); 5. kutuda "Sık hata" yazısı dar sütuna sıkıştı → "Sık hata" yazısı en çok 4–5 kelime.
 
 ## Kutu önerileri (konular eski özetten; sayıları eski PDF'ten al ve doğrula)
-**10. sınıf (10 kutu):** 1 Asal çarpanlar ve bölen sayısı (çarpan ağacı) · 2 EBOB (kareye bölme) · 3 EKOK (iki zaman çizgisi) · 4 Bölünebilme ve kalan · 5 Fonksiyon olma (ok şeması + dikey doğru) · 6 Bire bir / örten (yatay doğru) · 7 Tek ve çift fonksiyon (simetri) · 8 Grafikten okuma · 9 Üçgende alan (kareli zemin; sinüslü alan; sinüs–kosinüs teoremi) · 10 Çapraz tablo
+**10. sınıf (YAPILDI, son hâli):** 1 Asal çarpanlar ve bölen sayısı · 2 EBOB ve EKOK · 3 Bölünebilme ve kalan · 4 Fonksiyon olma · 5 Bire bir ve örten · 6 Tek ve çift · 7 Grafikten okuma · 8 Üçgende alan · 9 Sinüs, kosinüs ve alan · 10 Çapraz tablo. (Öneriden fark: EBOB–EKOK birleşti, alan ile sinüs–kosinüs ayrıldı; tek kutuya sığmıyordu.)
 **11. sınıf (10 kutu):** 1 Çokgende açı ve köşegen · 2 Düzgün çokgen · 3 Dörtgen ailesi (şema) · 4 Paralelkenar, eşkenar dörtgen, dikdörtgen, kare · 5 Yamuk ve deltoit · 6 Dörtgende alan · 7 Serpilme ve korelasyon · 8 Birim çember, derece–radyan · 9 Trigonometrik grafikler ve dönüşüm · 10 Trigonometrik denklem
 **12. sınıf (10 kutu):** 1 Üstel fonksiyon · 2 Logaritma ve özellikleri · 3 Üstel/logaritmik denklem ve eşitsizlik · 4 Gerçek hayat modelleri · 5 Dizi ve indirgeme · 6 Aritmetik dizi · 7 Geometrik dizi · 8 Toplam–fark ve iki kat açı · 9 Trigonometrik denklem · 10 Öteleme, simetri, dönme
 **11. sınıf Temel (8 kutu):** 1 Doğru orantı · 2 Ters orantı · 3 g(x) = b/x grafiği · 4 Doğru–ters orantı kesişimi ve eşitsizlik · 5 En az / en çok · 6 Dörtgenin temel özellikleri · 7 Özel dörtgenler · 8 Dörtgende açı ve alan
