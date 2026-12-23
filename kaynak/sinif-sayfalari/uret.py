@@ -1,6 +1,6 @@
 """Sınıf sayfaları (9-12). Çalıştır: python3 kaynak/sinif-sayfalari/uret.py -> blogger/sayfalar/<n>-sinif.html
-Yeni soru bankası yazısı çıkınca BANKA'ya, yeni konu yazısı çıkınca ilgili temaya ekle."""
-S='https://www.mustafaktoriyel.com'; Y=S+'/2026/'
+Yeni konu yazısı çıkınca ilgili temaya ekle."""
+S='https://www.mustafaktoriyel.com'; Y=S+'/2026/'; YB=S+'/'
 K=dict(uslu=('10/uslu-ifadeler-konu-ozeti-yeni-nesil-30','Üslü sayılar'),koklu=('10/koklu-saylar-konu-ozeti-30-yeni-nesil','Köklü sayılar'),kume=('11/kumeler-konu-ozeti-30-yeni-nesil-soru','Kümeler'),
 fonk=('11/fonksiyonlar-konu-ozeti-60-yeni-nesil','Fonksiyonlar'),mutlak=('11/mutlak-deger-konu-ozeti-30-yeni-nesil','Mutlak değer'),esit=('11/basit-esitsizlikler-konu-ozeti-30-yeni','Basit eşitsizlikler'),denk=('11/denklem-cozme-konu-ozeti-ve-30-yeni','Denklem çözme'),
 aci=('11/aclar-konu-ozeti-60-yeni-nesil-soru','Doğruda ve üçgende açılar'),ackn=('12/acikenar-bagintilari-konu-ozeti-30-yeni','Açı–kenar bağıntıları'),benz=('12/ucgende-benzerlik-konu-ozeti-30-yeni','Üçgende benzerlik'),pis=('12/dik-ucgen-ve-pisagor-konu-ozeti-30-yeni','Dik üçgen ve Pisagor'),
@@ -10,7 +10,13 @@ bol=('10/bolme-ve-bolunebilme-konu-ozeti-yeni','Bölme ve bölünebilme'),ebob=(
 aolas=('11/sayma-ve-olaslk-konu-ozeti-30-yeni','Sayma ve olasılık (AYT)'),log=('11/logaritma-konu-ozeti-60-yeni-nesil-soru','Logaritma ve üstel fonksiyon'),fuyg=('11/fonksiyonlarda-uygulamalar-konu-ozeti','Fonksiyonlarda uygulamalar'),
 dizi=('11/diziler-konu-ozeti-60-yeni-nesil-soru','Diziler'),lim=('11/limit-ve-sureklilik-konu-ozeti-60-yeni','Limit ve süreklilik'),turev=('11/turev-konu-ozeti-90-yeni-nesil-soru','Türev'),integ=('11/integral-konu-ozeti-90-yeni-nesil-soru','İntegral'))
 P=lambda n:f'12/{n}-sinif-matematik-1-donem-2-yazili-konu-ozeti-pdf'
-BANKA={9:[('12/9-sinif-mutlak-deger-sorulari','Mutlak değer: 40 soru','4 test, kolaydan zora, çözümlü')]}
+# Soru bankası kartları kendiliğinden: kaynak/soru-bankasi/konular/*.py içinden, yazısı üretilmiş olanlar, konu sırasıyla
+import glob,os,runpy,sys
+KOK=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.chdir(KOK); sys.path.insert(0,KOK+'/kaynak/soru-bankasi'); BANKA={}
+for f in glob.glob('kaynak/soru-bankasi/konular/*.py'):
+    c=runpy.run_path(f); ad=os.path.basename(f)[:-3]
+    if os.path.exists('blogger/yazilar/'+ad.replace('-','-sinif-',1)+'-sorulari.html'): BANKA.setdefault(c['SINIF'],[]).append(([int(x) for x in c['KONU'].split('.')],ad,(c['TARIH']+'/'+c['ADRES'].lower().replace(' ','-'),)+tuple(c['KART'])))
+BANKA={n:[x[2] for x in sorted(l)] for n,l in BANKA.items()}
 SAYFA={
 9:dict(giris='9. sınıf matematik konuları, yazılı özetleri ve çözümlü testler bu sayfada. Yazılıya çalışıyorsan özetle başla, eksik konun varsa aşağıdaki konu listesinden devam et.',
  yazili=[(P(9),'1. dönem 2. yazılı','6 Ocak 2027 Çarşamba, ülke genelinde ortak sınav',30),('10/9-snf-matematik-1-yazl-konu-ozeti-pdf','1. dönem 1. yazılı','Üslü ve köklü ifadeler, aralıklar, özdeşlikler',30)],
@@ -64,7 +70,7 @@ for n,d in SAYFA.items():
         o+=f'<a class="mf-s9-k{" mf-s9-a" if i==0 else ""}" href="{Y}{u}.html"><b>{b}</b><span>{a}</span><u>Özeti ve {q} soruluk testi aç</u></a>\n'
     o+='</div>\n'
     if n in BANKA:
-        o+='<h2>Soru bankası</h2>\n<p>Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. Kaldığın yer telefonunda saklanır.</p>\n<div class="mf-s9-y">\n'+''.join(f'<a class="mf-s9-k" href="{Y}{u}.html"><b>{b}</b><span>{a}</span><u>Çözmeye başla</u></a>\n' for u,b,a in BANKA[n])+'</div>\n'
+        o+='<h2>Soru bankası</h2>\n<p>Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. Kaldığın yer telefonunda saklanır.</p>\n<div class="mf-s9-y">\n'+''.join(f'<a class="mf-s9-k" href="{YB}{u}.html"><b>{b}</b><span>{a}</span><u>Çözmeye başla</u></a>\n' for u,b,a in BANKA[n])+'</div>\n'
     o+=f'<h2>{n}. sınıf matematik konuları</h2>\n<p>Konular okuldaki işleniş sırasıyla. Altlarındaki düğmeler sitedeki konu anlatımlarına gider. {d["not_"]}</p>\n'
     for i,(a,b,l) in enumerate(d['konu'],1):
         li=''.join(f'<li><a href="{Y}{K[k][0]}.html">{K[k][1]}</a></li>' for k in l.split())

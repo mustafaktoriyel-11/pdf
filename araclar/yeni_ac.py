@@ -1,6 +1,6 @@
 """blogger/ekler/yeni.json'daki yeni yazı ve sayfaları sırayla açar. Adres ASCII başlıkla oluşur, sonra gerçek başlık yazılır.
 Aynı adres zaten varsa açmaz. İçerideki site bağlantılarının hepsi yayında (ya da bu listede) olmalı."""
-import json, re, sys
+import hashlib, json, re, sys
 from blogger import _env, _sayfalar, erisim_anahtari, istek
 S = "https://www.mustafaktoriyel.com"; c = json.load(open("blogger/ekler/yeni.json", encoding="utf-8"))
 a = erisim_anahtari(); bid = _env("BLOGGER_BLOG_ID")
@@ -12,6 +12,14 @@ for y in c["yeni"]:
     for h in set(re.findall(r'href="(' + re.escape(S) + r'/[^"#]+)', y["content"])):
         if h not in v and h not in hedef: print("ÖLÜ BAĞLANTI", y["yol"], h); kotu += 1
     print("VAR" if S + y["yol"] in v else "AÇILACAK", y["tur"], y["yol"], "|", y["title"], len(y["content"]))
+sha = lambda x: hashlib.sha256(x.strip().encode()).hexdigest()
+for g in c.get("guncelle", []):
+    s = istek(f"/blogs/{bid}/pages/{v[S + g['yol']]['id']}", a); g["s"] = s; g["yeni"] = open(g["dosya"], encoding="utf-8").read()
+    g["ayni"] = sha(s["content"]) == sha(g["yeni"])
+    if not g["ayni"] and sha(s["content"]) != g["eski_sha"]: print("HATA: canlı içerik beklenen değil", g["yol"]); kotu += 1
+    for h in set(re.findall(r'href="(' + re.escape(S) + r'/[^"#]+)', g["yeni"])):
+        if h not in v and h not in hedef: print("ÖLÜ BAĞLANTI", g["yol"], h); kotu += 1
+    print("ZATEN" if g["ayni"] else "GÜNCELLENECEK", g["yol"])
 if kotu: sys.exit(1)
 if c["kuru"]: print("KURU: hiçbir şey yazılmadı"); sys.exit(0)
 for y in c["yeni"]:
@@ -22,4 +30,9 @@ for y in c["yeni"]:
     r = istek(f"/blogs/{bid}/{y['tur']}/{r['id']}", a, "PATCH", {"title": y["title"]})
     ok = r["url"].replace("http://", "https://") == S + y["yol"] and r["title"] == y["title"] and r["content"].strip() == y["content"].strip()
     print("TAMAM" if ok else "FARK", r["url"], "|", r["title"], "| durum", r.get("status"))
+    if not ok: sys.exit(1)
+for g in c.get("guncelle", []):
+    if g["ayni"]: continue
+    r = istek(f"/blogs/{bid}/pages/{g['s']['id']}", a, "PATCH", {"content": g["yeni"]}); ok = r["content"].strip() == g["yeni"].strip() and r["url"] == g["s"]["url"] and r["title"] == g["s"]["title"]
+    print("TAMAM" if ok else "FARK", r["url"])
     if not ok: sys.exit(1)

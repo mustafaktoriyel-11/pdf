@@ -1,0 +1,72 @@
+# Soru bankası devir notu
+
+Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriyel.com'a koyuyoruz. Her konu bir Blogger yazısı.
+Örnek (yayında, tasarımı onaylı): https://www.mustafaktoriyel.com/2026/12/9-sinif-mutlak-deger-sorulari.html
+
+## Mustafa'nın kararları
+- Tasarım onaylandı: ekranda tek soru, 10'arlık testler, numara şeridi, sonuç, "yanlışlarımı tekrar çöz", listeleme. **Tasarımı yeniden açma.**
+- Tarihi gelmemiş (`ilk`) sorular da konur; oyunu bozacağı itirazı yersiz.
+- PDF değil, web yazısı. Modüle (odak deposu) dokunulmaz, sorular yalnızca kopyalanır.
+- Her parti **yayından önce ona gösterilir**, açık onayı olmadan `--yayinla` çalıştırılmaz.
+- Kısa ve düz konuş, kendi kafana göre kapsam değiştirme.
+
+## Kurulum
+- `pdf` deposu (yazma izniyle) ve `odak` deposu (yalnız okuma). Bağlı değilse add_repo ile iste.
+- `pdf`'de **`claude/baslik-guncelleme-1223`** dalında çalış: Blogger'a yazan iş yalnız bu dala gönderince çalışır. Önce `git merge origin/main` (ileri sarma). Zorla gönderme yok.
+- `git clone --depth 1 https://github.com/mustafaktoriyel-11/odak /tmp/odak`
+- Kabuk siteye erişemez (403), canlı kontrol WebFetch ile (`?x=1` ekleyerek).
+
+## Bir konunun adımları (`kaynak/soru-bankasi/` içinde)
+1. `python3 cek.py 9.2.1 9-dogrusal-fonksiyon` → soruları kopyalar, `konular/<ad>.py` taslağını açar. 70'ten kalabalık konu: `... 1/2` ve `... 2/2`, iki ayrı adla.
+2. `/tmp/dene/<ad>.txt` dosyasını oku, **her soruyu kendin çöz**, cevabı karşılaştır. `<ad>-sekiller.png` görüntüsüne bak: şekil soruyla uyuşuyor mu, yazı çizgiye biniyor mu.
+3. `konular/<ad>.py` dosyasını doldur. Örnek: `konular/9-mutlak-deger.py`.
+   - `TESTLER` hazır bölünmüş gelir; aynı kalıbın art arda gelmesini boz.
+   - Kapsam dışı ya da tekrar soru: `TESTLER`'den çıkar, `CIKAR`'a sebebiyle yaz. Yerine `EK` ile yeni soru (id: `9-y002` gibi, `$...$` yazımı).
+   - Yanlış ya da belirsiz soru: `DUZELT` ile düzelt, Mustafa'ya söyle (modülde de düzeltilmesi gerekir, onu sen yapma).
+   - Sıkışık grafik: `SEKIL`'e `G(...)` ile yeniden çiz. Diğer şekiller modülden gelir, gece moduna kendiliğinden uyar.
+   - `ANLATIM`: konunun sitedeki yazısı (adresler `kaynak/sinif-sayfalari/uret.py` içindeki `K`). Yoksa `None`.
+   - `HATIRLATMA`: 3-5 kısa kural, `$...$` ile.
+4. `python3 uret.py <ad>` sonra `python3 dene.py <ad>` → `TAMAM` demeli. `-test1.png`, zor testin görüntüsü ve `-gece1.png`'ye bak.
+5. Mustafa'ya göster: `-test1.png` ile şekilli bir test görüntüsü, kısa liste (konu, soru sayısı, çıkarılan/düzeltilen sorular). Sayfayı artifact yapmaya gerek yok. Onay iste.
+6. Partinin hepsi birden: `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, hiçbir şey yazmaz), onaydan sonra aynı komut `--yayinla` ile. Yazıları açar, sınıf sayfasındaki "Soru bankası" kartlarını ekler, main'i eşitler. Her satır `TAMAM` olmalı.
+7. WebFetch ile bir yazıya ve sınıf sayfasına bak. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console'da dizine ekleyecek).
+
+## Dikkat
+- `latex.py` tanımadığı komutta hata verir; komutu tabloya ekle, elle HTML yazma.
+- `ADRES` Türkçe harfsiz ve en çok 39 harf (Blogger ı'yı siler, uzunu keser).
+- `9-mutlak-deger` için `uret.py`'yi `--cikti`'siz çalıştırma: yayındaki sürüm eski üreticiyle çıktı, kaynak dosyası canlıyla aynı kalmalı.
+- 9. sınıf matematik ortak yazılısı 6 Ocak 2027 (MEB takvimi). Kapsam: 9.1.2'den 9.3.1'e kadar. Kılavuz çıkarsa kapsamı ondan doğrula.
+- Yazının içindeki bağlantılar yayında olmayan bir adrese giderse yayın durur.
+- `yks-sira`, geometri yazıları ve `is.json` başka oturumların işi, dokunma.
+
+## Partiler
+Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
+
+| Parti | Konular (no, ad, soru) | Durum |
+|---|---|---|
+| 0 | 9.2.2 mutlak değer 40 | yayında, 23 Aralık |
+| 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | sırada (6 Ocak yazılısı) |
+| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | 6 Ocak yazılısı |
+| 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | 2. yazılı |
+| 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | 2. yazılı |
+| 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | 2. yazılı |
+| 6 | 11.2.1 dortgenler 71 (iki sayfa) · 11.2.5 cokgen-problemleri 41 · 11.3.1 trigonometrik-fonksiyonlar 62 | 2. yazılı |
+| 7 | 12.1.2 logaritma 47 · 12.1.3 ustel-logaritmik-denklemler 47 · 12.2.1 diziler 49 | 2. yazılı |
+| 8 | 12.3.1 toplam-fark-formulleri 62 · 12.3.2 trigonometrik-denklemler 58 · 12.1.1 ustel-fonksiyon 38 | 2. yazılı |
+| 9 | 9.1.1 uslu-koklu 45 · 9.4.1 geometrik-donusumler 30 · 9.4.2 eslik-benzerlik 44 | |
+| 10 | 9.4.3 benzer-ucgenler 30 · 9.4.4 tales-oklid-pisagor 53 · 9.4.5 benzerlik-problemleri 42 | |
+| 11 | 10.1.1 trigonometrik-oranlar 39 · 10.1.2 yardimci-elemanlar 42 · 10.4.2 karesel-fonksiyonlar 44 | |
+| 12 | 10.4.3 karekok-fonksiyonlar 43 · 10.4.4 rasyonel-fonksiyonlar 43 · 10.4.5 ters-fonksiyonlar 62 | |
+| 13 | 11.3.2 trigonometrik-denklemler 43 · 11.4.1 ustel-fonksiyonlar 38 · 11.4.2 logaritma 26 | |
+| 14 | 12.4.1 donusumler 37 · 12.5.1 limit-sureklilik 51 · 12.5.2 turev 104 (iki sayfa) | |
+| 15 | 9.5.1 algoritma 70 · 9.5.2 mantik 41 · 9.7.1 + 9.7.2 olasilik 18+30 | |
+| 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | |
+| 17 | 10.2.1 + 10.2.2 kategorik-veri 34+20 · 10.4.6 fonksiyon-problemleri 49 · 10.5.1 sayma 59 | |
+| 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | |
+| 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | |
+| 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | |
+| 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | |
+| 22 | 12.5.3 turevin-uygulamalari 92 (iki sayfa) · 12.6.1 belirsiz-integral 62 | |
+| 23 | 12.6.2 belirli-integral 110 (iki sayfa) | |
+
+Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
