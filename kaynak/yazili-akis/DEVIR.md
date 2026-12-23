@@ -12,7 +12,7 @@ Mustafa: "Konular yazı içinde boğuluyor, matematik böyle bir şey değil." E
 | 1 | 10-sinif-matematik-1-donem-2-yazili-konu-ozeti | 10-sinif-2-yazili-yeni / 10-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~97 kelime/sayfa; Mustafa bu hâliyle onayladı) |
 | 2 | 11-sinif-matematik-1-donem-2-yazili-konu-ozeti | 11-sinif-2-yazili-yeni / 11-sinif-2-yazili | ✅ YAYINDA (5 sayfa, 10 kutu, ~100 kelime/sayfa; Mustafa bu hâliyle onayladı) |
 | 3 | 12-sinif-matematik-1-donem-2-yazili-konu-ozeti | 12-sinif-2-yazili-yeni / 12-sinif-2-yazili | bekliyor |
-| 4 | 11-sinif-temel-matematik-1-donem-2-yazili-konu-ozeti | 11-temel-2-yazili-yeni / 11-temel-2-yazili | bekliyor |
+| 4 | 11-sinif-temel-matematik-1-donem-2-yazili-konu-ozeti | 11-temel-2-yazili-yeni / 11-temel-2-yazili | ✅ YAYINDA (4 sayfa, 8 kutu, ~83 kelime/sayfa; sayfadaki konu listesi (bolumler) eski hâliyle korundu) |
 
 Hedef: 4 Ocak'tan önce hepsi (2. yazılılar 4–15 Ocak haftalarında; 9. sınıf ülke geneli sınav 6 Ocak 2027). Yetişmezse 10. sınıf öncelikli: trafiğin çoğu 9 ve 10. sınıf yazılarından geliyor.
 Biten satırı bu tabloda ✅ yap.
