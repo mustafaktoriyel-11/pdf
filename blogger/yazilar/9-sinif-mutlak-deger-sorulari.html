@@ -12,6 +12,7 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 /* test seçimi */
 .mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
 .mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
 .mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
 .mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
 .mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
@@ -23,6 +24,7 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 .mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
 .mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
 .mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
 .mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
 .mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
 .mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
@@ -48,6 +50,7 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 .mfs .mfs-o{display:grid;gap:8px}
 .mfs .mfs-o.kisa{grid-template-columns:repeat(5,minmax(0,1fr))}
 .mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
 .mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
 .mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
 .mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
@@ -62,7 +65,8 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 .mfs .mfs-c strong{white-space:nowrap}
 .mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
 .mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
-.mfs .mfs-dg.ana{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
 .mfs .mfs-dg:disabled{opacity:.4;cursor:default}
 /* sonuç */
 .mfs .mfs-r{padding:24px 18px 20px;text-align:center}
@@ -71,6 +75,7 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 .mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
 .mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
 .mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
 .mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
 .mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
 .mfs [hidden]{display:none!important}
@@ -87,7 +92,8 @@ html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#3641
 .mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
 .mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
 @media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
-@media(max-width:359px){.mfs .mfs-no span{width:25px;height:25px;font-size:13px}.mfs .kisa .mfs-b{font-size:16px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
 </style>
 <div class="mfs" id="mfs" data-ad="9-mutlak-deger">
 <details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>

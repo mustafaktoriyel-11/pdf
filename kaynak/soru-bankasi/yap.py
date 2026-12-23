@@ -1,6 +1,6 @@
 import json,re,html
 from cizim import SEKIL,OZET
-Q={q['id']:q for q in json.load(open('/tmp/sb/md.json',encoding='utf-8'))}
+Q={q['id']:q for q in json.load(open('9-mutlak-deger.json',encoding='utf-8'))}
 del Q['9-0605'],SEKIL['9-0605']
 Q['9-y001']={'id':'9-y001','s':"Sayı doğrusunda $3$ sayısına uzaklığı, $-5$ sayısına uzaklığının $3$ katı olan gerçek sayıların toplamı kaçtır?",
  'o':['$-9$','$-3$','$-12$','$-6$','$12$'],'c':2,
@@ -51,6 +51,9 @@ for t,(ad,ids) in enumerate(T):
           +'<p class="mfs-d" role="status"></p>\n'
           +f'<details class="mfs-c"><summary>Çözümü göster</summary><div>{cev(q["a"])} <strong>Cevap: {"ABCDE"[q["c"]]}</strong></div></details>\n</section>\n')
 blok=open('sablon.html',encoding='utf-8').read().replace('<!--SORULAR-->',sorular).replace('<!--OZET-->',OZET)
-open('blok.html','w',encoding='utf-8').write(blok)
-sayfa=open('sayfa.html',encoding='utf-8').read().replace('<!--BLOK-->',blok)
-open('index.html','w',encoding='utf-8').write(sayfa); print(len(blok)//1024,'KB')
+S='https://www.mustafaktoriyel.com'
+o=f'''<p>9. sınıf mutlak değer konusundan 40 çözümlü soru, 4 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. Bu konu <a href="{S}/2026/12/9-sinif-matematik-1-donem-2-yazili-konu-ozeti-pdf.html">1. dönem 2. yazılının</a> da kapsamında.</p>
+{blok}
+<p>Konuyu baştan çalışmak istersen <a href="{S}/2026/11/mutlak-deger-konu-ozeti-30-yeni-nesil.html">mutlak değer konu anlatımına</a>, diğer konular için <a href="{S}/p/9-sinif-matematik.html">9. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
+'''
+open('../../blogger/yazilar/9-sinif-mutlak-deger-sorulari.html','w',encoding='utf-8').write(o); print(len(o)//1024,'KB')
