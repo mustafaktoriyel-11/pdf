@@ -3,3 +3,4 @@
 - Kareköklü İfadeler: paket bitti, denetim + değişen 6 soruya kör çözüm geçti. Kusur: sütun altlarında boşluk; yazıdaki köklerde çizgi ayrık; S17 şekli ölçekli.
 - Cebirsel İfadeler: paket bitti, denetim geçti. Kusur: test s.4 şekilleri küçük; soru 14 şekli bilerek ölçeksiz.
 - Eşitsizlikler: paket bitti, denetim geçti. Kusur: soru 5 ve 11 aynı aileden.
+- Doğrusal Denklemler: paket bitti, denetim geçti. Kusur: S3 şekli ölçekli değil; S18-19 özet örneklerine uzaktan benziyor.
