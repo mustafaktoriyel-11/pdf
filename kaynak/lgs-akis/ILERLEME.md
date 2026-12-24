@@ -1,3 +1,4 @@
 - Çarpanlar ve Katlar: özet(8s)+test+yazı+kapak bitti, bağımsız denetim geçti. Kusur: testte bazı sorular arası geniş boşluk (özellikle 3. sayfa).
 - Veri Analizi: paket bitti, denetim geçti. Kusur: testte sütun altlarında yer yer boşluk; soru 9 özet kutu 8'e yakın (ters yönden).
 - Kareköklü İfadeler: paket bitti, denetim + değişen 6 soruya kör çözüm geçti. Kusur: sütun altlarında boşluk; yazıdaki köklerde çizgi ayrık; S17 şekli ölçekli.
+- Cebirsel İfadeler: paket bitti, denetim geçti. Kusur: test s.4 şekilleri küçük; soru 14 şekli bilerek ölçeksiz.
