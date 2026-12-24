@@ -69,8 +69,8 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 9 | 9.1.1 uslu-koklu 45 · 9.4.1 geometrik-donusumler 30 · 9.4.2 eslik-benzerlik 44 | yayında, 24 Aralık |
 | 10 | 9.4.3 benzer-ucgenler 30 · 9.4.4 tales-oklid-pisagor 53 · 9.4.5 benzerlik-problemleri 42 | yayında, 24 Aralık |
 | 11 | 10.1.1 trigonometrik-oranlar 39 · 10.1.2 yardimci-elemanlar 42 · 10.4.2 karesel-fonksiyonlar 44 | yayında, 24 Aralık |
-| 12 | 10.4.3 karekok-fonksiyonlar 43 · 10.4.4 rasyonel-fonksiyonlar 43 · 10.4.5 ters-fonksiyonlar 62 | **sırada** |
-| 13 | 11.3.2 trigonometrik-denklemler 43 · 11.4.1 ustel-fonksiyonlar 38 · 11.4.2 logaritma 26 | |
+| 12 | 10.4.3 karekok-fonksiyonlar 43 · 10.4.4 rasyonel-fonksiyonlar 43 · 10.4.5 ters-fonksiyonlar 62 | yayında, 24 Aralık |
+| 13 | 11.3.2 trigonometrik-denklemler 43 · 11.4.1 ustel-fonksiyonlar 38 · 11.4.2 logaritma 26 | **sırada** |
 | 14 | 12.4.1 donusumler 37 · 12.5.1 limit-sureklilik 51 · 12.5.2 turev 104 (iki sayfa) | |
 | 15 | 9.5.1 algoritma 70 · 9.5.2 mantik 41 · 9.7.1 + 9.7.2 olasilik 18+30 | |
 | 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | |
