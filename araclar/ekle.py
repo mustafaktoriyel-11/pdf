@@ -14,7 +14,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIRA = {
  'TYT': ['Temel Kavramlar 1','Temel Kavramlar 2','Sayı Basamakları','Bölme ve Bölünebilme','EBOB – EKOK',
          'Rasyonel Sayılar','Basit Eşitsizlikler','Mutlak Değer','Üslü İfadeler','Köklü İfadeler',
-         'Çarpanlara Ayırma','Oran Orantı','Denklem Çözme','Kümeler','Mantık','Fonksiyonlar 1','Fonksiyonlar 2',
+         'Çarpanlara Ayırma','Oran Orantı','Denklem Çözme','Sayı ve Kesir Problemleri','Yaş Problemleri','Hız ve Hareket Problemleri','Kümeler','Mantık','Fonksiyonlar 1','Fonksiyonlar 2',
          'Permütasyon','Kombinasyon','Olasılık','Veri ve İstatistik','Doğruda Açılar','Üçgende Açılar','Dik Üçgen ve Pisagor','Özel Üçgenler','Açıortay','Kenarortay','Üçgende Alan','Üçgende Benzerlik','Açı–Kenar Bağıntıları','Çokgenler','Dörtgenler','Dörtgenler 1','Dörtgenler 2','Dörtgenler 3','Çember ve Daire','Katı Cisimler','Analitik Geometri'],
  'AYT': ['Fonksiyonlar 1','Fonksiyonlar 2','İkinci Dereceden Denklemler','Eşitsizlikler','Parabol','Polinomlar',
          'Trigonometri 1: Temel Kavramlar','Trigonometri 2: Fonksiyonlar ve Üçgende Trigonometri',
