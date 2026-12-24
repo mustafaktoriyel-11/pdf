@@ -2,7 +2,13 @@ const $=id=>document.getElementById(id);
 const qs=new URLSearchParams(location.search);
 const ID=qs.get('d')||'';
 const GOM=qs.get('gom')==='1';
-mfTemaDugme($('tema'));
+// PDF sayfasının rengi sitenin gece modundan bağımsızdır: hep açık başlar, koyu seçilirse hatırlanır.
+(function(){
+  const h=document.documentElement,b=$('renk');
+  function yaz(){const k=h.classList.contains('pdf-koyu'),t=k?'Açık renge dön':'Koyu renk yap';b.setAttribute('aria-pressed',k);b.setAttribute('aria-label',t);b.title=t;b.querySelector('.ar-et').textContent=t;}
+  b.addEventListener('click',()=>{const k=h.classList.toggle('pdf-koyu');try{k?localStorage.setItem('mf-pdf-renk','koyu'):localStorage.removeItem('mf-pdf-renk');}catch(e){}yaz();});
+  yaz();
+})();
 if(GOM)addEventListener('message',e=>{const d=e.data;if(d&&d.mfPdf==='tema')document.documentElement.classList.toggle('mf-gece',!!d.gece);});
 if(GOM){document.documentElement.classList.add('gom');$('yeni').hidden=false;
   const u=new URL(location.href);u.searchParams.delete('gom');$('yeni').href=u.href;}
@@ -158,7 +164,7 @@ function guncelleSayi(){
     const g=Math.min(r.bottom,alt)-Math.max(r.top,ust);
     if(g>eniyi){eniyi=g;en=i;}
   }
-  $('say').textContent='Sayfa '+(en+1)+' / '+sayfalar.length;
+  $('say').innerHTML='<span class="say-u">Sayfa </span>'+(en+1)+' / '+sayfalar.length;
   const maks=kk.scrollHeight-kk.clientHeight;
   const o=maks>1?Math.max(0,Math.min(1,kk.scrollTop/maks)):1;
   $('ilerleDolu').style.transform='scaleX('+o+')';
@@ -247,14 +253,13 @@ else basla();
   function ac(a){menu.hidden=!a;daha.setAttribute('aria-expanded',a?'true':'false');}
   function yerlestir(){
     if(mq.matches){
-      [g1,$('paylas'),$('yeni'),$('tema')].forEach(e=>menu.appendChild(e));
+      [g1,$('paylas'),$('yeni')].forEach(e=>menu.appendChild(e));
       daha.hidden=false;
     }else{
       ac(false);daha.hidden=true;
       ic.insertBefore(g1,g2);
-      g2.insertBefore($('paylas'),$('tam'));
+      g2.insertBefore($('paylas'),$('renk'));
       g2.insertBefore($('yeni'),daha);
-      g2.insertBefore($('tema'),daha);
     }
   }
   daha.addEventListener('click',e=>{e.stopPropagation();const a=menu.hidden;ac(a);if(a){const f=menu.querySelector('button:not(:disabled),a[href]:not([hidden])');if(f)f.focus();}});
