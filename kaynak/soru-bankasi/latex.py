@@ -1,9 +1,9 @@
 """Modüldeki $...$ yazımını düz HTML'ye çevirir. Tanımadığı komutta hata verir (sessizce bozuk yazı üretmez)."""
 import re,html
 REL={r'\le':'≤',r'\leq':'≤',r'\ge':'≥',r'\geq':'≥',r'\ne':'≠',r'\neq':'≠',r'\in':'∈',r'\notin':'∉',r'\to':'→',r'\leftarrow':'←',r'\leftrightarrow':'↔',r'\Leftrightarrow':'⇔',r'\Rightarrow':'⇒',r'\sim':'∼',r'\cong':'≅',r'\approx':'≈',r'\equiv':'≡',r'\parallel':'∥',r'\perp':'⊥',r'\subset':'⊂',r'\subseteq':'⊆','=':'=','<':'&lt;','>':'&gt;',':':':'}
-BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘'}
+BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘',r'\vee':'∨',r'\wedge':'∧'}
 ORD={r'\pi':'π',r'\alpha':'α',r'\beta':'β',r'\gamma':'γ',r'\theta':'θ',r'\varphi':'φ',r'\Delta':'Δ',r'\infty':'∞',r'\dots':'…',r'\ldots':'…',r'\cdots':'⋯',r'\square':'□',r'\varnothing':'∅',r'\emptyset':'∅',r'\%':'%'}
-FN={r'\sin':'sin',r'\cos':'cos',r'\tan':'tan',r'\cot':'cot',r'\log':'log',r'\ln':'ln',r'\min':'min',r'\max':'max'}
+FN={r'\sin':'sin',r'\cos':'cos',r'\tan':'tan',r'\cot':'cot',r'\log':'log',r'\ln':'ln',r'\arcsin':'arcsin',r'\arccos':'arccos',r'\arctan':'arctan',r'\min':'min',r'\max':'max'}
 BB=dict(R='ℝ',N='ℕ',Z='ℤ',Q='ℚ',C='ℂ')
 TK=re.compile(r"\\text\{[^{}]*\}|\\[A-Za-z]+|\\.|\d+(?:\{,\}\d+)*|\s+|.",re.S)
 class _P:
@@ -34,6 +34,8 @@ class _P:
             if s.t[s.i:s.i+2]==[',','}']: s.i+=2; return 'ord',','
             r=s.liste('}',k); s.i+=1; return 'ord',r
         if c in(r'\dfrac',r'\frac',r'\tfrac'): a=s.arg(k); b=s.arg(k); return 'ord',f'<span class="mfs-k"><span>{a}</span><span>{b}</span></span>'
+        if c==r'\binom': a=s.arg(k); b=s.arg(k); return 'ord',f'\x03(\x04<span class="mfs-k bn"><span>{a}</span><span>{b}</span></span>\x03)\x04'
+        if c==r'\displaystyle': return 'bos',''
         if c==r'\sqrt':
             n=''
             if s.bak()=='[':
@@ -101,7 +103,7 @@ class _P:
 def mat(t):
     p=_P(t); r=p.liste(None,parca=True)
     if p.i<len(p.t): raise ValueError('kapanmayan: '+t)
-    b='mfs-k"' in r
+    b='class="mfs-k' in r and 'class="mfs-k"' in r or ' bn"' in r
     r=re.sub('\x03(.)\x04',(lambda m:f'<span class="mfs-pr">{m[1]}</span>') if b else r'\1',r)
     r=re.sub(r' +',' ',r).strip()
     p=[x.strip() for x in r.split('\x05')]; duz=re.sub('<[^>]+>','',r)
