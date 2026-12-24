@@ -1,0 +1,48 @@
+<p>Her dersin doğru ve yanlış sayısını gir; netini ve tahmini LGS puanını gör. 3 yanlış 1 doğruyu götürür.</p>
+<style>
+.mf-lp .g{font-size:14px;font-weight:700;color:var(--metin2);margin:18px 0 8px}
+.mf-lp .d{display:grid;grid-template-columns:1fr 66px 66px 54px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--kenar)}
+.mf-lp .d b{font-size:16px;line-height:1.3;color:var(--baslik)}
+.mf-lp .d b small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mf-lp .h{border:0;padding:0;font-size:13px;color:var(--metin2);text-align:center}
+.mf-lp input{width:100%;box-sizing:border-box;min-height:44px;border:1.5px solid var(--kenar);border-radius:12px;background:var(--kart);color:var(--metin);font-size:17px;text-align:center}
+.mf-lp input.x{border-color:#c0392b}
+.mf-lp output{text-align:right;font-weight:700;color:var(--link)}
+.mf-lp .s{margin:18px 0 10px;padding:20px;border-radius:18px;background:var(--mavi-z);border:1px solid var(--kenar);text-align:center}
+.mf-lp .s strong{display:block;font-size:44px;line-height:1.15;color:var(--baslik)}
+.mf-lp .u{color:#c0392b;font-weight:700;min-height:1.4em;margin:8px 0 0}
+.mf-lp button{min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--link);font-size:16px;font-weight:700}
+</style>
+<div class="mf-lp">
+<div class="s" aria-live="polite">Tahmini LGS puanın<strong id="lpP">–</strong><span id="lpN">Sonuç için netlerini gir.</span></div>
+<p class="u" id="lpU"></p>
+<div id="lpF"></div>
+<p><button type="button" id="lpS">Temizle</button></p>
+<h2>Bu puan ne kadar kesin?</h2>
+<p>Kesin değil. Gerçek puan, o yıl sınava girenlerin ortalamasına ve dağılımına göre hesaplanır; bunlar sınavdan önce bilinemez. Buradaki sonuç 2024 LGS katsayılarıyla yapılmış bir tahmindir. Denemelerde gelişimini izlemek için kullan.</p>
+</div>
+<script>
+(function(){
+var D=[["Sözel bölüm"],["Türkçe",20,4.1076],["T.C. İnkılap Tarihi",10,1.7293],["Din Kültürü",10,1.8182],["Yabancı Dil",10,1.5308],["Sayısal bölüm"],["Matematik",20,4.6325],["Fen Bilimleri",20,3.8901]],T=196.6174,F=document.getElementById("lpF"),R=[];
+D.forEach(function(d){
+if(d.length<2){F.insertAdjacentHTML("beforeend",'<div class="g">'+d[0]+'</div><div class="d h"><span></span><span>Doğru</span><span>Yanlış</span><span>Net</span></div>');return}
+var e=document.createElement("div");e.className="d";
+e.innerHTML='<b>'+d[0]+'<small>'+d[1]+' soru</small></b><input type="number" inputmode="numeric" min="0" max="'+d[1]+'" aria-label="'+d[0]+' doğru"><input type="number" inputmode="numeric" min="0" max="'+d[1]+'" aria-label="'+d[0]+' yanlış"><output>0</output>';
+F.appendChild(e);var i=e.getElementsByTagName("input");R.push({d:d,a:i[0],b:i[1],o:e.lastChild})});
+function f(x){return x.toFixed(2).replace(".",",")}
+function h(){
+var p=T,n=0,hata="",dolu=false;
+R.forEach(function(r){
+var a=+r.a.value,b=+r.b.value,m=r.d[1],k=a<0||b<0||a%1||b%1||a+b>m||r.a.validity.badInput||r.b.validity.badInput;
+if(r.a.value!==""||r.b.value!=="")dolu=true;
+r.a.classList.toggle("x",!!k);r.b.classList.toggle("x",!!k);
+if(k){hata=r.d[0]+": doğru ve yanlış toplamı 0 ile "+m+" arasında tam sayı olmalı.";r.o.textContent="–";return}
+var t=a-b/3;n+=t;p+=t*r.d[2];r.o.textContent=f(t)});
+document.getElementById("lpU").textContent=hata;
+var ok=dolu&&!hata;
+document.getElementById("lpP").textContent=ok?f(Math.min(500,Math.max(100,p))):"–";
+document.getElementById("lpN").textContent=ok?"Toplam net: "+f(n)+" / 90":"Sonuç için netlerini gir."}
+F.addEventListener("input",h);
+document.getElementById("lpS").onclick=function(){R.forEach(function(r){r.a.value="";r.b.value=""});h()};
+})();
+</script>
