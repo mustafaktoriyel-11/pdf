@@ -1,4 +1,4 @@
-"""AYT konu özeti ortak kısmı (mavi tema): sayfa iskeleti, kutu, örnek, sık hata, grafik çizici.
+"""AYT ve TYT konu özeti ortak kısmı (mavi tema; TYT için yaz(..., sinav='TYT')): sayfa iskeleti, kutu, örnek, sık hata, grafik çizici.
 
 Konu uret.py'si: kutu(no, ad, kural, ust, ornek(..), ornek(..), hata(..)) ile kutuları kurar,
 yaz(klasor, ...) ile konu-ozeti.html'i üretir. Sayfalar verilen kutu gruplarıdır."""
@@ -182,14 +182,14 @@ svg.graf{display:block;flex:none}
 '''
 
 
-def yaz(klasor, pid, konu, baslik_satiri, altlar, serit, bolum, sayfalar):
+def yaz(klasor, pid, konu, baslik_satiri, altlar, serit, bolum, sayfalar, sinav='AYT'):
     """sayfalar: her biri kutu HTML'lerinden oluşan liste; ilk sayfanın üstüne başlık gelir."""
     bas = ('<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel">'
-           f'<div><h1>AYT Matematik<br>{baslik_satiri}</h1><div class="alt">{"&nbsp;• ".join(altlar)}</div></div></div>'
-           + (f'<div class="serit">{serit}</div>' if serit else '') + f'<div class="bolum">{bolum} <span class="t">(AYT Matematik)</span></div>')
+           f'<div><h1>{sinav} Matematik<br>{baslik_satiri}</h1><div class="alt">{"&nbsp;• ".join(altlar)}</div></div></div>'
+           + (f'<div class="serit">{serit}</div>' if serit else '') + f'<div class="bolum">{bolum} <span class="t">({sinav} Matematik)</span></div>')
     govde = ''.join(f'<div class="sayfa">{bas if i == 0 else ""}{"".join(k)}</div>' for i, k in enumerate(sayfalar))
     h = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
-         f'<meta name="ust-yazi" content="AYT Matematik • {konu}">'
+         f'<meta name="ust-yazi" content="{sinav} Matematik • {konu}">'
          f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{pid}/">'
          f'<link rel="stylesheet" href="../sablon.css"><title>{konu} – Konu Özeti</title><style>{CSS}</style></head>'
          f'<body>{govde}</body></html>')
