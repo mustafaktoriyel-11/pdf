@@ -1,0 +1,1110 @@
+[
+{
+"id": "9-0496",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Şekildeki algoritma yürütülürse yazılan $x$ ve $y$ değerleri hangisidir? ($\\leftarrow$ : sağdaki değer soldakine yazılır.)",
+"o": [
+"$x=12$, $y=7$",
+"$x=14$, $y=19$",
+"$x=7$, $y=19$",
+"$x=5$, $y=12$",
+"$x=7$, $y=12$"
+],
+"c": 4,
+"a": "Sırayla $x=12-7=5$, sonra $y=7+5=12$, en son $x=12-5=7$ olur. Yazılan değerler $x=7$ ve $y=12$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← 12</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← 7</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← x − y</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← y + x</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← y − x</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ve y değerlerini yaz</text></svg>"
+},
+{
+"id": "9-0497",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Verilen sözde kodda sayının rakamları sağdan başlayarak tek tek inceleniyor. Kod çalıştırılınca yazılan $s$ değeri kaçtır?",
+"o": [
+"$4$",
+"$3$",
+"$1$",
+"$5$",
+"$16$"
+],
+"c": 0,
+"a": "İncelenen rakamlar sırayla $6$, $0$, $8$, $2$ ve $5$'tir. Bunlardan ilk dördü çift olduğundan $s=4$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← 52806, s ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 0 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ← n sayısının 10 ile bölümünden kalan</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer r çift ise s ← s + 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← (n − r) ÷ 10</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">s değerini yaz</text></svg>"
+},
+{
+"id": "9-0498",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Aşağıdaki algoritmanın sonunda ekrana hangi $T$ değeri yazılır?",
+"o": [
+"$15$",
+"$40$",
+"$38$",
+"$26$",
+"$14$"
+],
+"c": 3,
+"a": "Döngüde $k$ sırayla $2$, $5$, $8$ ve $11$ değerlerini alır. $k=14$ olunca döngü biter. $T=2+5+8+11=26$.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← 0, k ← 2</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k &lt; 12 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + k</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← k + 3</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0502",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Akış şemasındaki algoritma önce $x=10$, sonra $x=14$ için çalıştırılıyor. Yazılan iki $y$ değerinin toplamı kaçtır?",
+"o": [
+"$57$",
+"$38$",
+"$80$",
+"$34$",
+"$61$"
+],
+"c": 0,
+"a": "$10>10$ yanlış olduğundan $y=3\\cdot10+4=34$ olur. $14>10$ doğru olduğundan $y=2\\cdot14-5=23$ olur. Toplam $57$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x sayısını al</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x > 10 mu?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y ← 2x − 5</text><rect x=\"174\" y=\"227\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y ← 3x + 4</text><polygon points=\"32,227 134,227 124,253 22,253\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y değerini yaz</text><rect x=\"44\" y=\"281\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"134,132 226,132 226,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,227 229,221 223,221\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"78,199 78,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,227 81,221 75,221\" fill=\"#141B3F\"/><polyline points=\"174,240 130,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"130,240 136,237 136,243\" fill=\"#141B3F\"/><polyline points=\"78,253 78,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,281 81,275 75,275\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0503",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Şekildeki akış şemasında çıktı $9$ olmuştur. Bu çıktıyı veren bütün pozitif tam sayı girişlerinin toplamı kaçtır?",
+"o": [
+"$32$",
+"$5$",
+"$8$",
+"$40$",
+"$27$"
+],
+"c": 0,
+"a": "Evet kolunda $n\\div3=9$ ise $n=27$ olur. Hayır kolunda $n+4=9$ ise $n=5$ olur ve $5$, $3$'e tam bölünmez. Toplam $32$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n sayısını al</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3'ün katı mı?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n ← n ÷ 3</text><rect x=\"174\" y=\"227\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n ← n + 4</text><polygon points=\"32,227 134,227 124,253 22,253\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n değerini yaz</text><rect x=\"44\" y=\"281\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"134,132 226,132 226,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,227 229,221 223,221\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"78,199 78,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,227 81,221 75,221\" fill=\"#141B3F\"/><polyline points=\"174,240 130,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"130,240 136,237 136,243\" fill=\"#141B3F\"/><polyline points=\"78,253 78,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,281 81,275 75,275\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0504",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Akış şemasına pozitif bir $n$ tam sayısı giriliyor. Sonunda yazılan $s$ değeri her girişte neyi gösterir?",
+"o": [
+"$n$'den küçük kaç tane çift sayı olduğunu",
+"$n$'nin asal çarpanlara ayrılışında kaç tane $2$ olduğunu",
+"$n$'nin $2$ ile bölünmesinden elde edilen bölümü",
+"$n$'nin kaç tane çift pozitif böleni olduğunu",
+"$n$'nin birbirinden farklı kaç asal çarpanı olduğunu"
+],
+"c": 1,
+"a": "Sayı çift olduğu sürece $2$'ye bölünür ve her bölmede $s$ bir artar. Sayı tek olunca döngü biter; $s$, çarpanlardaki $2$ sayısıdır.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n al, s ← 0</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">n çift mi?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n ← n÷2, s ← s+1</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">s değerini yaz</text><rect x=\"192\" y=\"173\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"26,186 12,186 12,132 22,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"22,132 16,135 16,129\" fill=\"#141B3F\"/><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"226,145 226,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,173 229,167 223,167\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0508",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Şekildeki algoritma adımlarını tek bir cebirsel ifadeyle göstermek istersek, $x$ girdisi için yazılan $c$ aşağıdakilerden hangisidir?",
+"o": [
+"$4x+12$",
+"$3x+12$",
+"$2x+12$",
+"$2x+4$",
+"$-2x-12$"
+],
+"c": 2,
+"a": "$a=x+4$, $b=3(x+4)=3x+12$ ve $c=3x+12-x=2x+12$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← x + 4</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">b ← 3 · a</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c ← b − x</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c değerini yaz</text></svg>"
+},
+{
+"id": "9-0509",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Algoritmanın, girilen sayının karesinin $2$ katının $7$ eksiğini yazması isteniyor. Şekilde boş bırakılan adım hangisi olmalıdır?",
+"o": [
+"$c \\leftarrow  2\\cdot(a-7)$",
+"$c \\leftarrow  7-2\\cdot a$",
+"$c \\leftarrow  a-2\\cdot7$",
+"$c \\leftarrow  (2\\cdot a)\\cdot(2\\cdot a)-7$",
+"$c \\leftarrow  2\\cdot a-7$"
+],
+"c": 4,
+"a": "$a$ sayının karesidir. Karenin $2$ katı $2a$, bunun $7$ eksiği $2a-7$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 88\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← n · n</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">……………</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c değerini yaz</text></svg>"
+},
+{
+"id": "9-0512",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Bir sayının tek mi çift mi olduğunu bulmak için şekildeki algoritma yazılmıştır. Hangi giriş için algoritma YANLIŞ sonuç verir?",
+"o": [
+"$86$",
+"$130$",
+"$1002$",
+"$248$",
+"$357$"
+],
+"c": 1,
+"a": "Listede $0$ rakamı yoktur. $130$'un birler basamağı $0$ olduğu için algoritma \"Tek\" yazar, oysa $130$ çifttir.",
+"sekil": "<svg viewBox=\"0 0 300 88\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">b ← n sayısının birler basamağı</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer b, 2-4-6-8 listesinde ise \"Çift\" yaz</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse \"Tek\" yaz</text></svg>"
+},
+{
+"id": "9-0516",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Art arda çıkarma ile bölme yapan şekildeki algoritmaya $a=83$ ve $b=9$ girilirse ne yazılır?",
+"o": [
+"$q=8$, $r=11$",
+"$q=10$, $r=-7$",
+"$q=2$, $r=9$",
+"$q=1$, $r=74$",
+"$q=9$, $r=2$"
+],
+"c": 4,
+"a": "$83$'ten $9$ sayısı $9$ kez çıkarılabilir ve geriye $2$ kalır. $2<9$ olduğundan döngü biter: $q=9$, $r=2$.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ve b sayılarını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">q ← 0, r ← a</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ≥ b olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ← r − b</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">q ← q + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">q ve r değerlerini yaz</text></svg>"
+},
+{
+"id": "9-0517",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "$a=8q+r$ ve $0\\le r<8$ olacak biçimde bölüm ve kalan bulan bir algoritma, girilen doğal sayı için $q=6$ yazıyor. Girilmiş olabilecek en büyük $a$ kaçtır?",
+"o": [
+"$53$",
+"$54$",
+"$56$",
+"$48$",
+"$55$"
+],
+"c": 4,
+"a": "Kalan en çok $7$ olabilir. En büyük değer $a=8\\cdot6+7=55$'tir."
+},
+{
+"id": "9-0521",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "$84$ sayısı için asal çarpan bulma algoritması çalıştırılıyor. Ekrana sırasıyla hangi sayılar gelir?",
+"o": [
+"$2$, $2$, $3$",
+"$2$, $3$, $7$",
+"$2$, $2$, $3$, $7$",
+"$2$, $2$, $21$",
+"$4$, $3$, $7$"
+],
+"c": 2,
+"a": "$84\\div2=42$, $42\\div2=21$, $21\\div3=7$ ve $7\\div7=1$ olur. Yazılanlar $2$, $2$, $3$, $7$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← 2</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 1 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer n, k'ye bölünüyorsa:</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"52\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k değerini yaz, n ← n ÷ k</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"40\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse k ← k + 1</text></svg>"
+},
+{
+"id": "9-0525",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "$2$'den $100$'e kadar sayılara şekildeki Eratosthenes kalburu uygulanıyor. $91$ sayısı hangi sayının katları silinirken listeden ilk kez çıkar?",
+"o": [
+"$11$'in katları silinirken",
+"Hiç silinmez, listede kalır",
+"$13$'ün katları silinirken",
+"$3$'ün katları silinirken",
+"$7$'nin katları silinirken"
+],
+"c": 4,
+"a": "$91=7\\cdot13$'tür. $2$, $3$ ve $5$ ile bölünmez; bu yüzden ilk kez $7$'nin katları silinirken çıkar.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">2'den 100'e kadar sayıları listele</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">p ← 2</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">p · p ≤ 100 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">p'nin p'den büyük katlarını sil</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">p ← listede p'den sonraki ilk sayı</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Kalan sayıları yaz</text></svg>"
+},
+{
+"id": "9-0526",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Eratosthenes kalburunda yalnız $2$'nin ve $3$'ün katları (kendileri hariç) silinmiştir. Aşağıdakilerden hangisi listede durduğu halde asal DEĞİLDİR?",
+"o": [
+"$31$",
+"$27$",
+"$38$",
+"$35$",
+"$43$"
+],
+"c": 3,
+"a": "$35=5\\cdot7$ olduğundan $2$ ve $3$'ün katları silinirken çıkmaz ama asal değildir."
+},
+{
+"id": "9-0530",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Onluk sistemdeki $22$ sayısı bu adımlarla ikilik sisteme çevrildiğinde hangi sonuç elde edilir?",
+"o": [
+"$(10110)_2$",
+"$(0110)_2$",
+"$(01101)_2$",
+"$(10010)_2$",
+"$(1011)_2$"
+],
+"c": 0,
+"a": "Kalanlar sırayla $0$, $1$, $1$, $0$, $1$ çıkar. Her yeni kalan sola yazıldığından sonuç $(10110)_2$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 0 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ← n sayısının 2 ile bölümünden kalan</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r rakamını yazının soluna ekle</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← (n − r) ÷ 2</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yazıyı göster</text></svg>"
+},
+{
+"id": "9-0531",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Beş lambalı bir göstergede açık lambaların değerleri toplanarak sayı okunuyor. Tablodaki durum hangi sayıyı gösterir?",
+"o": [
+"$3$",
+"$31$",
+"$25$",
+"$19$",
+"$12$"
+],
+"c": 3,
+"a": "Açık lambaların değerleri $16$, $2$ ve $1$'dir. Toplam $19$, yani $(10011)_2$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Değer</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Lamba</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Açık</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kapalı</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kapalı</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Açık</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Açık</text></svg>"
+},
+{
+"id": "9-0535",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Her harf, A, B, C, Ç, D, E, F, G sırasında kendisinden $3$ sonraki harfle değiştirilerek şifreleniyor. \"BACA\" sözcüğünün şifresi hangisidir?",
+"o": [
+"\"DÇEA\"",
+"\"DÇEÇ\"",
+"\"DAEA\"",
+"\"EDFD\"",
+"\"ÇCDC\""
+],
+"c": 1,
+"a": "B yerine D, A yerine Ç, C yerine E gelir. Sözcüğün şifresi \"DÇEÇ\" olur."
+},
+{
+"id": "9-0536",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Tablodaki harf numaraları, \"numaranın $3$ katından $2$ çıkar\" kuralıyla şifreleniyor. \"KAR\" sözcüğünün şifresi hangisidir?",
+"o": [
+"$42$, $3$, $60$",
+"$40$, $1$, $58$",
+"$44$, $5$, $62$",
+"$36$, $-3$, $54$",
+"$14$, $1$, $20$"
+],
+"c": 1,
+"a": "K için $3\\cdot14-2=40$, A için $3\\cdot1-2=1$, R için $3\\cdot20-2=58$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Harf</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Numara</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">R</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "9-0540",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Çizgede noktalar durakları, kenarlardaki sayılar yol uzunluklarını (km) gösteriyor. $A$'dan $F$'ye en kısa yol kaç km'dir?",
+"o": [
+"$10$",
+"$15$",
+"$13$",
+"$14$",
+"$20$"
+],
+"c": 0,
+"a": "$A-B-D-E-F$ yolu $6+2+1+1=10$ km'dir. $A$'dan $F$'ye giden diğer yolların hepsi bundan uzundur.",
+"sekil": "<svg viewBox=\"0 0 300 183.1\"><line x1=\"32.8\" y1=\"83.8\" x2=\"90.8\" y2=\"25.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"32.8\" y1=\"99.3\" x2=\"90.8\" y2=\"157.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"98.5\" y1=\"154.1\" x2=\"98.5\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"18\" x2=\"190.5\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"165.1\" x2=\"190.5\" y2=\"165.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"201.5\" y1=\"29\" x2=\"201.5\" y2=\"154.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"25.8\" x2=\"267.2\" y2=\"83.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"157.3\" x2=\"267.2\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"55.4\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">6</text><text x=\"68.1\" y=\"125.9\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">9</text><text x=\"107.5\" y=\"83.8\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"150\" y=\"13\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"150\" y=\"160.1\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">5</text><text x=\"210.5\" y=\"95.5\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"244.6\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">7</text><text x=\"244.6\" y=\"138.7\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><circle cx=\"25\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"98.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"98.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"201.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"201.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0544",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Altı oyunculu turnuvada her iki oyuncu tam bir maç yapacaktır. Çizgedeki her kenar, oynanmış bir maçı gösteriyor. Daha kaç maç oynanmalıdır?",
+"o": [
+"$16$",
+"$15$",
+"$8$",
+"$23$",
+"$7$"
+],
+"c": 2,
+"a": "Toplam maçlar $5+4+3+2+1=15$ tanedir. Çizgede $7$ kenar vardır. Kalan maç sayısı $15-7=8$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 197.8\"><line x1=\"94.8\" y1=\"18\" x2=\"205.2\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"93.8\" y1=\"22.6\" x2=\"265\" y2=\"101.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"222.3\" y1=\"27.2\" x2=\"268.9\" y2=\"97.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"268.1\" y1=\"114.8\" x2=\"223\" y2=\"171.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"205.2\" y1=\"179.8\" x2=\"94.8\" y2=\"179.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"77\" y1=\"171.2\" x2=\"31.9\" y2=\"114.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"77.7\" y1=\"27.2\" x2=\"31.1\" y2=\"97.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"83.8\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"83.8\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"216.2\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"216.2\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"275\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"216.2\" cy=\"179.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"216.2\" y=\"183.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"83.8\" cy=\"179.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"83.8\" y=\"183.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"25\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0548",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Görünüşü aynı $9$ paradan biri diğerlerinden hafiftir. Eşit kollu teraziyle, ağırlık kullanmadan, hafif parayı her durumda kesin bulmak için en az kaç tartım yeterlidir?",
+"o": [
+"$8$",
+"$3$",
+"$2$",
+"$1$",
+"$4$"
+],
+"c": 2,
+"a": "Paralar üçerli üç gruba ayrılır. İki grup tartılınca hafif paranın grubu, ikinci tartımda o gruptaki para bulunur. Tek tartım $9$ durumu ayıramaz."
+},
+{
+"id": "9-0596",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Şekildeki algoritmaya $x=-4$ girilirse yazılan $y$ değeri kaç olur? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$7$",
+"$9$",
+"$-1$",
+"$1$",
+"$5$"
+],
+"c": 2,
+"a": "$-4\\ge1$ olmadığından $y=1-(-4)=5$ olur. Sonra $y=4-5=-1$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer x ≥ 1 ise y ← x − 1</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse y ← 1 − x</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← 4 − y</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y değerini yaz</text></svg>"
+},
+{
+"id": "9-0597",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Şekildeki algoritmanın sonunda yazılan nokta hangisidir?",
+"o": [
+"$(3,\\,-5)$",
+"$(7,\\,-5)$",
+"$(7,\\,5)$",
+"$(5,\\,5)$",
+"$(1,\\,5)$"
+],
+"c": 1,
+"a": "Noktalar sırasıyla $(3,\\,-5)$, $(5,\\,5)$ ve $(7,\\,-5)$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">P noktasını (1, 5) olarak al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">3 kez tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">P'yi x eksenine göre yansıt</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">P'yi 2 birim sağa ötele</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">P noktasını yaz</text></svg>"
+},
+{
+"id": "9-0686",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Kumbara hesabını yapan şekildeki algoritma çalıştırıldığında hangi sayı yazılır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$6$",
+"$4$",
+"$7$",
+"$110$",
+"$5$"
+],
+"c": 4,
+"a": "$B$ sırasıyla $50$, $65$, $80$, $95$, $110$ olur. $110<100$ olmadığından döngü beşinci turdan sonra biter ve $h=5$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">B ← 35</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">h ← 0</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">B &lt; 100 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">B ← B + 15</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">h ← h + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">h değerini yaz</text></svg>"
+},
+{
+"id": "9-0689",
+"konu": "9.5.1",
+"zorluk": 1,
+"s": "Bir otopark, $s$ saatlik park için ücreti (TL) şemadaki gibi belirliyor. Üç araç $1$, $4$ ve $6$ saat park ederse toplam kaç TL öderler?",
+"o": [
+"$190$",
+"$130$",
+"$170$",
+"$210$",
+"$230$"
+],
+"c": 2,
+"a": "$1$ saatte $30$ TL, $4$ saatte $50$ TL, $6$ saatte $90$ TL yazılır. Toplam $170$ TL'dir.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><polygon points=\"32,11 134,11 124,37 22,37\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">s sayısını al</text><polygon points=\"22,78 78,59 134,78 78,97\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">s ≤ 1 mi?</text><polygon points=\"180,65 282,65 272,91 170,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">30 yaz</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">s ≤ 4 mü?</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">50 yaz</text><polygon points=\"32,173 134,173 124,199 22,199\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">90 yaz</text><polyline points=\"78,37 78,59\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,59 81,53 75,53\" fill=\"#141B3F\"/><polyline points=\"134,78 174,78\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,78 168,81 168,75\" fill=\"#141B3F\"/><text x=\"136\" y=\"73\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,97 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><text x=\"83\" y=\"106\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0499",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şekildeki sözde kodda $a$ ve $b$ her turda birbirini kullanarak güncelleniyor. Yazılan $b$ değeri kaçtır?",
+"o": [
+"$199$",
+"$76$",
+"$47$",
+"$29$",
+"$24$"
+],
+"c": 1,
+"a": "Turların sonunda $(a, b)$ sırayla $(3, 4)$, $(7, 11)$, $(18, 29)$ ve $(47, 76)$ olur. Bu yüzden $b=76$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← 2, b ← 1, c ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c &lt; 4 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← a + b</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">b ← a + b</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c ← c + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">b değerini yaz</text></svg>"
+},
+{
+"id": "9-0500",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir öğrenci şekildeki algoritmayı elle yürütüyor. Öğrenci doğru yürüttüyse en sonda hangi sayıyı yazar?",
+"o": [
+"$24$",
+"$5$",
+"$26$",
+"$47$",
+"$25$"
+],
+"c": 2,
+"a": "$n$ sırayla $11$, $8$, $4$, $2$ ve $1$ olur; $n=1$ iken döngü biter. $T=11+8+4+2+1=26$.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← 22, T ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 1 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer n çift ise n ← n ÷ 2</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse n ← n − 3</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + n</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0505",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$x=7$ girişiyle başlatılan akışta, algoritma bitene kadar karar kutusundan toplam kaç kez geçilir?",
+"o": [
+"$4$",
+"$5$",
+"$6$",
+"$7$",
+"$193$"
+],
+"c": 2,
+"a": "Karar kutusunda $x$ sırayla $7$, $13$, $25$, $49$, $97$ ve $193$ iken kontrol yapılır. Son kontrolde koşul sağlanır. Toplam $6$ geçiş vardır.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x sayısını al</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x > 100 mü?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x ← 2x − 1</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x değerini yaz</text><rect x=\"192\" y=\"173\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"26,186 12,186 12,132 22,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"22,132 16,135 16,129\" fill=\"#141B3F\"/><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"226,145 226,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,173 229,167 223,167\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0506",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Aşağıdakilerden hangisi şemaya $a$ olarak girildiğinde çıktı \"Eşit\" olur?",
+"o": [
+"$25$",
+"$11$",
+"$13$",
+"$30$",
+"$18$"
+],
+"c": 4,
+"a": "$18$ için $3$ kez $5$ çıkarılır: $T=3$ ve $a=3$ olduğundan \"Eşit\" yazılır. Diğer girişlerde döngü sonunda $T$ ile $a$ farklıdır.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">a al, T ← 0</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">a ≥ 5 mi?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">a ← a−5, T ← T+1</text><polygon points=\"170,240 226,221 282,240 226,259\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">T = a mı?</text><polygon points=\"180,281 282,281 272,307 170,307\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Eşit\" yaz</text><polygon points=\"32,227 134,227 124,253 22,253\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Farklı\" yaz</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"26,186 12,186 12,132 22,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"22,132 16,135 16,129\" fill=\"#141B3F\"/><polyline points=\"134,132 226,132 226,221\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,221 229,215 223,215\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"226,259 226,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,281 229,275 223,275\" fill=\"#141B3F\"/><text x=\"231\" y=\"268\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"170,240 130,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"130,240 136,237 136,243\" fill=\"#141B3F\"/><text x=\"168\" y=\"235\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0510",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Algoritma $f(x)=ax+b$ $(a\\neq0)$ fonksiyonunun sıfırını buluyor. $f(x)=10-4(x-2)$ için girilmesi gereken $a$, $b$ ve yazılan $x$ hangisidir?",
+"o": [
+"$a=4$, $b=18$, $x=-4{,}5$",
+"$a=-4$, $b=2$, $x=0{,}5$",
+"$a=-4$, $b=18$, $x=4{,}5$",
+"$a=6$, $b=-12$, $x=2$",
+"$a=-4$, $b=10$, $x=2{,}5$"
+],
+"c": 2,
+"a": "$f(x)=10-4x+8=-4x+18$ olduğundan $a=-4$ ve $b=18$'dir. Algoritma $x=(0-18)\\div(-4)=4{,}5$ yazar.",
+"sekil": "<svg viewBox=\"0 0 300 88\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ve b sayılarını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">c ← 0 − b</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← c ÷ a</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x değerini yaz</text></svg>"
+},
+{
+"id": "9-0511",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Akış şemasının her gerçek sayı girdisi için yazdığı $y$, aşağıdaki fonksiyonlardan hangisiyle aynıdır?",
+"o": [
+"$f(x)=|x+3|+2$",
+"$f(x)=|x-3|+2$",
+"$f(x)=|x-1|$",
+"$f(x)=|x-3|-2$",
+"$f(x)=|x-2|+3$"
+],
+"c": 1,
+"a": "$x\\ge3$ ise $y=x-1=(x-3)+2$, $x<3$ ise $y=5-x=(3-x)+2$ olur. İki durum birlikte $y=|x-3|+2$ demektir.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x sayısını al</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x ≥ 3 mü?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y ← x − 1</text><rect x=\"174\" y=\"227\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y ← 5 − x</text><polygon points=\"32,227 134,227 124,253 22,253\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">y değerini yaz</text><rect x=\"44\" y=\"281\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"134,132 226,132 226,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,227 229,221 223,221\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"78,199 78,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,227 81,221 75,221\" fill=\"#141B3F\"/><polyline points=\"174,240 130,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"130,240 136,237 136,243\" fill=\"#141B3F\"/><polyline points=\"78,253 78,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,281 81,275 75,275\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0513",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şekildeki algoritmadan $1$'den $n$'ye kadar ($n$ dahil) tam sayıların toplamını yazması bekleniyor. Her pozitif $n$ için doğru çalışması için hangi değişiklik yapılmalıdır?",
+"o": [
+"Döngüdeki iki atamanın yeri değiştirilmeli",
+"Döngü koşulu $k\\le n-1$ yapılmalı",
+"Döngü koşulu $k\\le n$ yapılmalı",
+"Başlangıçta $k \\leftarrow  0$ alınmalı",
+"Başlangıçta $T \\leftarrow  1$ alınmalı"
+],
+"c": 2,
+"a": "Koşul $k<n$ iken $k=n$ eklenmeden döngü biter. Örneğin $n=3$ için $6$ yerine $3$ yazılır. $k\\le n$ olunca $n$ de toplanır.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← 0, k ← 1</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k &lt; n olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + k</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← k + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0514",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Aşağıdaki girişlerden hangisi için şekildeki algoritma hiç sona ermez?",
+"o": [
+"$32$",
+"$12$",
+"$20$",
+"$14$",
+"$11$"
+],
+"c": 1,
+"a": "$12$ için değerler $6$, $3$, $6$, $3$ diye tekrar eder ve $1$ olmaz. Diğer girişler sonunda $1$'e ulaşır.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n pozitif tam sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n, 1'den farklı olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer n çift ise n ← n ÷ 2</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse n ← n + 3</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">\"Bitti\" yaz</text></svg>"
+},
+{
+"id": "9-0518",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$1$'den $123$'e numaralı kartlar sırayla beş kişiye dağıtılıyor. Kartın sahibi, numarasının $5$ ile bölümünden kalana göre tablodaki gibidir. Kaan'ın son kartının numarası ile aldığı kart sayısının toplamı kaçtır?",
+"o": [
+"$148$",
+"$146$",
+"$144$",
+"$147$",
+"$141$"
+],
+"c": 3,
+"a": "Kaan'ın kartları kalanı $2$ olanlardır: $2, 7, \\ldots , 122$. Bunlar $25$ tanedir. Toplam $122+25=147$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kalan</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kişi</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ece</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kaan</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mert</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Su</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ali</text></svg>"
+},
+{
+"id": "9-0519",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Algoritmaya dört basamaklı $7\\square 86$ sayısı girildiğinde çıktı $2$ oluyor. $\\square$ yerindeki rakam kaçtır?",
+"o": [
+"$7$",
+"$5$",
+"$6$",
+"$8$",
+"$1$"
+],
+"c": 3,
+"a": "Algoritma rakamlar toplamının $9$ ile bölümünden kalanı bulur. Toplam $21+\\square$'dır. Kalanın $2$ olması için toplam $29$, yani $\\square =8$ olmalıdır.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← n sayısının rakamlarının toplamı</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ≥ 9 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T − 9</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0522",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "İki sayının aralarında asal olup olmadığını bulan şekildeki algoritmaya $14$ ve $15$ giriliyor. $k$ sayısının kaç farklı değeri için ortak bölen kontrolü yapılır?",
+"o": [
+"$6$",
+"$1$",
+"$13$",
+"$12$",
+"$14$"
+],
+"c": 2,
+"a": "$14$ ve $15$'in $1$'den büyük ortak böleni yoktur. Bu yüzden $k$, $2$'den $14$'e kadar bütün değerleri alır: $13$ değer.",
+"sekil": "<svg viewBox=\"0 0 300 156\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"148\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ve b sayılarını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← 2</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k, küçük sayıyı geçmediği sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer a, k'ye bölünüyorsa:</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"52\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer b de k'ye bölünüyorsa:</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"64\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">\"Aralarında asal değil\" yaz, bitir</text><text x=\"22\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">7.</text><text x=\"40\" y=\"124\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← k + 1</text><text x=\"22\" y=\"141\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">8.</text><text x=\"28\" y=\"141\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">\"Aralarında asal\" yaz</text></svg>"
+},
+{
+"id": "9-0523",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir sayı, en küçük asaldan başlayarak bölme algoritmasıyla asal çarpanlarına ayrılıyor. Tabloda her adımda bölünen $n$ ve bölen $k$ yazılmıştır. 1. adımda $\\square$ yerine gelen sayı kaçtır?",
+"o": [
+"$210$",
+"$17$",
+"$42$",
+"$105$",
+"$70$"
+],
+"c": 0,
+"a": "Her adımda sonraki $n$, öncekinin $k$'ye bölümüdür. Geriye doğru $35\\cdot3=105$ ve $105\\cdot2=210$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">k</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">▢</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">▢</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "9-0527",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$2$'den $50$'ye kadar sayılarla kalbur yapılırken önce $2$'nin, sonra $3$'ün katları (kendileri hariç) siliniyor. $3$'ün katları silinirken listeden ilk kez çıkan kaç sayı vardır?",
+"o": [
+"$8$",
+"$16$",
+"$6$",
+"$15$",
+"$7$"
+],
+"c": 4,
+"a": "Daha önce silinmeyen katlar, $3$'ten büyük tek katlardır: $9$, $15$, $21$, $27$, $33$, $39$, $45$. Toplam $7$ sayı."
+},
+{
+"id": "9-0528",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$2$'den $N$'ye kadar kalburda asalların katları küçükten büyüğe siliniyor. $7$'nin katları silinirken en az bir sayının ilk kez silinmesi için $N$ en az kaç olmalıdır?",
+"o": [
+"$21$",
+"$14$",
+"$49$",
+"$77$",
+"$35$"
+],
+"c": 2,
+"a": "$7$'nin $7\\cdot7$'den küçük katlarının $7$'den küçük bir asal böleni vardır. İlk yeni silinen sayı $49$'dur."
+},
+{
+"id": "9-0532",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$(1101)_2$ sayısının sağına iki tane $0$ yazılarak yeni bir ikilik sayı elde ediliyor. Sayının değeri kaç artar?",
+"o": [
+"$26$",
+"$39$",
+"$4$",
+"$52$",
+"$13$"
+],
+"c": 1,
+"a": "$(1101)_2=13$'tür. Sağa eklenen her $0$ değeri $2$ katına çıkarır; yeni değer $52$ olur. Artış $52-13=39$'dur."
+},
+{
+"id": "9-0533",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Akış şemasına bir pozitif tam sayı giriliyor. $n\\div 2$ işleminde yalnız bölüm alınıyor, kalan atılıyor. Çıktının $6$ olmasını sağlayan kaç farklı giriş vardır?",
+"o": [
+"$31$",
+"$64$",
+"$63$",
+"$32$",
+"$33$"
+],
+"c": 3,
+"a": "Şema, sayının ikilik yazılışındaki basamak sayısını bulur. $6$ basamaklılar $32$'den $63$'e kadardır: $32$ sayı.",
+"sekil": "<svg viewBox=\"0 0 300 264\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n al, s ← 0</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">n > 0 mı?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n ← n÷2 bölümü</text><rect x=\"26\" y=\"227\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">s ← s + 1</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">s değerini yaz</text><rect x=\"192\" y=\"173\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Bitir</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,199 78,227\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,227 81,221 75,221\" fill=\"#141B3F\"/><polyline points=\"26,240 12,240 12,132 22,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"22,132 16,135 16,129\" fill=\"#141B3F\"/><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"226,145 226,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,173 229,167 223,167\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "9-0537",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir harfin numarası $x$, şekildeki algoritmayla $y$ şifresine dönüştürülüyor. Şifreden numarayı geri veren adım hangisidir?",
+"o": [
+"$x \\leftarrow  (y+1)\\div2+3$",
+"$x \\leftarrow  (y+1)\\div2-3$",
+"$x \\leftarrow  y\\div2+1-3$",
+"$x \\leftarrow  (y-1)\\div2+3$",
+"$x \\leftarrow  (y-3)\\div2+1$"
+],
+"c": 1,
+"a": "Sondan başa gidilir: önce $1$ eklenir, sonra $2$'ye bölünür, en son $3$ çıkarılır.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← x + 3</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">b ← 2 · a</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← b − 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y değerini yaz</text></svg>"
+},
+{
+"id": "9-0538",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir şifrelemede numara önce sabit bir sayıyla çarpılıyor, sonra sabit bir sayı ekleniyor. Tabloda üç örnek verilmiştir. Şifresi $39$ olan numara kaçtır?",
+"o": [
+"$13$",
+"$12$",
+"$120$",
+"$14$",
+"$32$"
+],
+"c": 1,
+"a": "Numara $3$ artınca şifre $9$ artıyor; çarpan $3$'tür. $3\\cdot2+3=9$ olduğundan eklenen $3$'tür. $(39-3)\\div3=12$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Numara</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Şifre</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text></svg>"
+},
+{
+"id": "9-0541",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir kurye $A$'dan çıkıp $F$'ye gidecek ve yolda $C$ noktasına mutlaka uğrayacaktır. Çizgedeki sayılar dakikadır. Kuryenin yolculuğu en az kaç dakika sürer?",
+"o": [
+"$9$",
+"$12$",
+"$19$",
+"$11$",
+"$14$"
+],
+"c": 1,
+"a": "$C$'den geçen en kısa yol $A-C-E-F$'dir: $7+2+3=12$ dakika. $A-B-D-F$ yolu $11$ dakikadır ama $C$'ye uğramaz.",
+"sekil": "<svg viewBox=\"0 0 300 183.1\"><line x1=\"32.8\" y1=\"83.8\" x2=\"90.8\" y2=\"25.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"32.8\" y1=\"99.3\" x2=\"90.8\" y2=\"157.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"98.5\" y1=\"29\" x2=\"98.5\" y2=\"154.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"18\" x2=\"190.5\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"165.1\" x2=\"190.5\" y2=\"165.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"201.5\" y1=\"29\" x2=\"201.5\" y2=\"154.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"25.8\" x2=\"267.2\" y2=\"83.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"157.3\" x2=\"267.2\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"55.4\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">4</text><text x=\"68.1\" y=\"125.9\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">7</text><text x=\"107.5\" y=\"83.8\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">5</text><text x=\"150\" y=\"13\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"150\" y=\"160.1\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"210.5\" y=\"95.5\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">8</text><text x=\"244.6\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">4</text><text x=\"244.6\" y=\"138.7\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><circle cx=\"25\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"98.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"98.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"201.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"201.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0542",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Çizgedeki sayılar km cinsinden yol uzunluklarıdır. $D$ ile $E$ arasındaki yol kapanırsa $A$'dan $F$'ye en kısa yol kaç km uzar?",
+"o": [
+"$0$",
+"$4$",
+"$2$",
+"$3$",
+"$15$"
+],
+"c": 2,
+"a": "Önce en kısa yol $A-B-D-E-F$: $13$ km. Yol kapanınca en kısa yol $A-C-E-F$: $15$ km olur. Uzama $2$ km'dir.",
+"sekil": "<svg viewBox=\"0 0 300 183.1\"><line x1=\"32.8\" y1=\"83.8\" x2=\"90.8\" y2=\"25.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"32.8\" y1=\"99.3\" x2=\"90.8\" y2=\"157.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"98.5\" y1=\"29\" x2=\"98.5\" y2=\"154.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"18\" x2=\"190.5\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"165.1\" x2=\"190.5\" y2=\"165.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"201.5\" y1=\"29\" x2=\"201.5\" y2=\"154.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"25.8\" x2=\"267.2\" y2=\"83.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"209.2\" y1=\"157.3\" x2=\"267.2\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"55.4\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"68.1\" y=\"125.9\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">5</text><text x=\"107.5\" y=\"83.8\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">4</text><text x=\"150\" y=\"13\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">6</text><text x=\"150\" y=\"160.1\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">8</text><text x=\"210.5\" y=\"95.5\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"244.6\" y=\"52.4\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">7</text><text x=\"244.6\" y=\"138.7\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><circle cx=\"25\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"98.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"98.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"201.5\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"201.5\" cy=\"165.1\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"201.5\" y=\"169.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"91.5\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"95.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0545",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Çizgede kenarlar tanışan kişileri birleştiriyor. $A$ ile tanışmayan fakat $A$'nın en az bir tanıdığıyla tanışan kaç kişi vardır?",
+"o": [
+"$2$",
+"$6$",
+"$5$",
+"$3$",
+"$4$"
+],
+"c": 3,
+"a": "$A$; $B$, $C$ ve $D$ ile tanışır. Bunların tanıdıkları arasında $A$'nın tanımadıkları $E$, $F$ ve $G$'dir: $3$ kişi.",
+"sekil": "<svg viewBox=\"0 0 300 202.7\"><line x1=\"32.8\" y1=\"93.6\" x2=\"100.6\" y2=\"25.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"101.3\" x2=\"97.3\" y2=\"101.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"32.8\" y1=\"109.1\" x2=\"100.6\" y2=\"176.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"108.3\" y1=\"29\" x2=\"108.3\" y2=\"90.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"119.3\" y1=\"18\" x2=\"180.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"119.3\" y1=\"101.3\" x2=\"180.7\" y2=\"101.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"116.1\" y1=\"25.8\" x2=\"183.9\" y2=\"93.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"119.3\" y1=\"184.7\" x2=\"180.7\" y2=\"184.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"202.7\" y1=\"18\" x2=\"264\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"202.7\" y1=\"184.7\" x2=\"264\" y2=\"184.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"25\" cy=\"101.3\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"105.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"108.3\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"108.3\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"108.3\" cy=\"101.3\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"108.3\" y=\"105.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108.3\" cy=\"184.7\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"108.3\" y=\"188.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"191.7\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"191.7\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"191.7\" cy=\"101.3\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"191.7\" y=\"105.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"191.7\" cy=\"184.7\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"191.7\" y=\"188.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"275\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"275\" cy=\"184.7\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"188.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "9-0546",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Çizgede kenarlar, birbirine doğrudan haber verebilen kişileri birleştiriyor. Haberi bilen herkes her gün tüm komşularına iletiyor. Haberin herkese en kısa sürede ulaşması için ilk kimden başlanmalıdır?",
+"o": [
+"C",
+"D",
+"H",
+"A",
+"E"
+],
+"c": 1,
+"a": "$D$'den başlanırsa $1$. gün $C$, $E$, $H$; $2$. gün $A$, $B$, $F$, $G$ öğrenir. Diğer başlangıçlarda en az $3$ gün gerekir.",
+"sekil": "<svg viewBox=\"0 0 300 192.2\"><line x1=\"32.8\" y1=\"57\" x2=\"79.7\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"32.8\" y1=\"166.5\" x2=\"79.7\" y2=\"119.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"98.5\" y1=\"111.8\" x2=\"139\" y2=\"111.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"161\" y1=\"111.8\" x2=\"201.5\" y2=\"111.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"220.3\" y1=\"104\" x2=\"267.2\" y2=\"57\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"220.3\" y1=\"119.5\" x2=\"267.2\" y2=\"166.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"100.8\" x2=\"150\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"25\" cy=\"49.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"53.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"25\" cy=\"174.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"178.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"87.5\" cy=\"111.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"87.5\" y=\"115.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"150\" cy=\"111.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"150\" y=\"115.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"212.5\" cy=\"111.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212.5\" y=\"115.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"49.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"53.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"275\" cy=\"174.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"178.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"150\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"150\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "9-0549",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Zeynep $1$'den $60$'a kadar bir sayı tutuyor. Ali yalnız “evet” ya da “hayır” ile cevaplanan sorular soracak. Tutulan sayıyı her durumda kesin belirlemek için en az kaç soru yeterlidir?",
+"o": [
+"$7$",
+"$59$",
+"$5$",
+"$30$",
+"$6$"
+],
+"c": 4,
+"a": "Her soruda olasılıklar en kötü durumda yarıya iner: $60$, $30$, $15$, $8$, $4$, $2$, $1$. Bu $6$ sorudur; $5$ soru en çok $32$ sayıyı ayırır."
+},
+{
+"id": "9-0550",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "$6$ kilidin her birini $6$ anahtardan yalnız biri açıyor ve anahtarlar karışmıştır. En kötü durumda, her anahtarın kilidini belirlemek için en az kaç deneme yeterlidir?",
+"o": [
+"$36$",
+"$30$",
+"$15$",
+"$5$",
+"$21$"
+],
+"c": 2,
+"a": "İlk kilit için en çok $5$ deneme yeter; altıncı anahtar kalmışsa denemeye gerek yoktur. Sonra $4$, $3$, $2$, $1$ deneme gerekir: toplam $15$."
+},
+{
+"id": "9-0598",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şekildeki akış şemasına, $a\\le b\\le c$ olacak biçimde üç pozitif uzunluk giriliyor. Şemanın her üçlü için doğru sonucu vermesi için \"?\" yerine hangi soru yazılmalıdır?",
+"o": [
+"$a+b<c$ mi?",
+"$a+c>b$ mi?",
+"$a+b\\ge c$ mi?",
+"$b+c>a$ mı?",
+"$a+b>c$ mi?"
+],
+"c": 4,
+"a": "$c$ en büyük kenar olduğundan $a+c>b$ ve $b+c>a$ her zaman doğrudur. Denetlenmesi gereken tek koşul $a+b>c$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">a, b, c al</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><polygon points=\"32,173 134,173 124,199 22,199\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Olur\" yaz</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Olmaz\" yaz</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0599",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şekildeki algoritmaya her gerçek sayı girilebilmektedir. Yazılabilecek bütün $y$ değerlerinin kümesi aşağıdakilerden hangisidir? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$[-2,\\,8]$",
+"$[-1,\\,4]$",
+"$\\mathbb{R}$",
+"$[-1,\\,9]$",
+"$(-1,\\,9)$"
+],
+"c": 3,
+"a": "Koşullardan sonra $x\\in[-1,\\,4]$ olur. $y=2x+1$ artan olduğundan değerler $-1$ ile $9$ arasındadır; uçlar da elde edilir.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer x &lt; −1 ise x ← −1</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse eğer x > 4 ise x ← 4</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← 2x + 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y değerini yaz</text></svg>"
+},
+{
+"id": "9-0600",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şekildeki algoritmanın yazdığı $T$ sayısı kaçtır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$6+3\\sqrt2$",
+"$6+6\\sqrt2$",
+"$6+7\\sqrt2$",
+"$2+3\\sqrt2$",
+"$4\\sqrt2$"
+],
+"c": 0,
+"a": "Eklenen sayılar $\\sqrt2$, $2$, $2\\sqrt2$, $4$'tür. Toplam $6+3\\sqrt2$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← √2, T ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">4 kez tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + x</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← x · √2</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0687",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Rakamları sağdan sola işleyen algoritmaya $n=86153$ girilirse ne yazılır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$14$",
+"$-1$",
+"$-5$",
+"$5$",
+"$23$"
+],
+"c": 3,
+"a": "Çift rakamlar $6$ ve $8$, toplamları $14$; tek rakamlar $3$, $5$ ve $1$, toplamları $9$'dur. Yazılan sayı $14-9=5$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 139\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"131\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al, E ← 0, T ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 0 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ← n sayısının birler basamağı</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer r çift ise E ← E + r</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse T ← T + r</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"40\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısından birler basamağını sil</text><text x=\"22\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">7.</text><text x=\"28\" y=\"124\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">E − T değerini yaz</text></svg>"
+},
+{
+"id": "9-0688",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Elif'in birikimi $K$, Lale'ninki $L$ TL'dir. Algoritmanın, Lale'nin birikiminin Elif'inkini ilk kez geçtiği hafta sayısını yazması için boş bırakılan (?) koşul ne olmalıdır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$L \\le K$",
+"$K \\le L$",
+"$L < K$",
+"$L > K$",
+"$L \\ne K$"
+],
+"c": 0,
+"a": "Döngü, Lale geçmediği sürece yani $L\\le K$ iken sürmelidir. $6$. haftada ikisi de $320$ TL'dir; $7$. haftada $L=365$ ve $K=340$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">K ← 200, L ← 50, h ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">(?) olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">K ← K + 20</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">L ← L + 45</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">h ← h + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">h değerini yaz</text></svg>"
+},
+{
+"id": "9-0690",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Şemaya ayrı ayrı girildiğinde aynı çıktıyı veren sayı ikilisi aşağıdakilerden hangisidir?",
+"o": [
+"$10$ ve $32$",
+"$8$ ve $28$",
+"$2$ ve $16$",
+"$4$ ve $26$",
+"$7$ ve $20$"
+],
+"c": 1,
+"a": "$8<10$ olduğundan çıktı $2\\cdot8+6=22$'dir. $28$ iki soruya da Hayır verir; çıktı $28-6=22$ olur. Öteki ikililerde çıktılar farklıdır.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><polygon points=\"32,11 134,11 124,37 22,37\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x sayısını al</text><polygon points=\"22,78 78,59 134,78 78,97\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x &lt; 10 mu?</text><polygon points=\"180,65 282,65 272,91 170,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">2x + 6 yaz</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x &lt; 20 mi?</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">40 − x yaz</text><polygon points=\"32,173 134,173 124,199 22,199\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">x − 6 yaz</text><polyline points=\"78,37 78,59\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,59 81,53 75,53\" fill=\"#141B3F\"/><polyline points=\"134,78 174,78\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,78 168,81 168,75\" fill=\"#141B3F\"/><text x=\"136\" y=\"73\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,97 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><text x=\"83\" y=\"106\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0692",
+"konu": "9.5.1",
+"zorluk": 2,
+"s": "Bir kasada dört rakamlı kod şöyle şifreleniyor: her rakama $7$ eklenip sonucun birler basamağı yazılıyor, sonra rakamların sırası ters çevriliyor. Şifresi $5208$ olan kod hangisidir?",
+"o": [
+"$2975$",
+"$1358$",
+"$5792$",
+"$8531$",
+"$1752$"
+],
+"c": 1,
+"a": "Sıra ters çevrilince $8025$ bulunur. Her rakamdan $7$ çıkarılır; sonuç negatifse $10$ eklenir. $8,0,2,5$ rakamlarından $1,3,5,8$ elde edilir; kod $1358$'dir."
+},
+{
+"id": "9-0501",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Şekildeki algoritmaya bir pozitif tam sayı girildiğinde $n=127$ ve $s=4$ yazılıyor. Girilen sayı kaçtır?",
+"o": [
+"$7$",
+"$63$",
+"$3$",
+"$15$",
+"$8$"
+],
+"c": 0,
+"a": "Her turun tersi 'bir çıkar, ikiye böl' işlemidir. $127$'den $4$ kez geri gidilirse $63$, $31$, $15$ ve $7$ bulunur. Girilen sayı $7$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">s ← 0</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n &lt; 100 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← 2 · n + 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">s ← s + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ve s değerlerini yaz</text></svg>"
+},
+{
+"id": "9-0507",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Akış şemasındaki algoritmada \"Az\" çıktısını veren en küçük pozitif tam sayı girişi kaçtır?",
+"o": [
+"$50$",
+"$38$",
+"$27$",
+"$14$",
+"$26$"
+],
+"c": 4,
+"a": "\"Az\" için döngü en çok $2$ kez dönmelidir. Bunun için $n+24\\ge50$, yani $n\\ge26$ olmalıdır. En küçük giriş $26$'dır.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><rect x=\"44\" y=\"11\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Başla</text><polygon points=\"32,65 134,65 124,91 22,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n al, k ← 0</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">n &lt; 50 mi?</text><rect x=\"26\" y=\"173\" width=\"104\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">n ← n+12, k ← k+1</text><polygon points=\"170,240 226,221 282,240 226,259\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">k &lt; 3 mü?</text><polygon points=\"180,281 282,281 272,307 170,307\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Az\" yaz</text><polygon points=\"32,227 134,227 124,253 22,253\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">\"Çok\" yaz</text><polyline points=\"78,37 78,65\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,65 81,59 75,59\" fill=\"#141B3F\"/><polyline points=\"78,91 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"26,186 12,186 12,132 22,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"22,132 16,135 16,129\" fill=\"#141B3F\"/><polyline points=\"134,132 226,132 226,221\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,221 229,215 223,215\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"226,259 226,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"226,281 229,275 223,275\" fill=\"#141B3F\"/><text x=\"231\" y=\"268\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"170,240 130,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"130,240 136,237 136,243\" fill=\"#141B3F\"/><text x=\"168\" y=\"235\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0515",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Algoritma, $2$'den $100$'e kadar her tam sayı için ayrı ayrı çalıştırılıyor. Yanlış sonuç aldığı girişlerin toplamı kaçtır?",
+"o": [
+"$74$",
+"$83$",
+"$38$",
+"$384$",
+"$87$"
+],
+"c": 4,
+"a": "Koşul $k\\cdot k<n$ olduğundan $k\\cdot k=n$ durumu denenmez. Daha küçük böleni olmayan $4$, $9$, $25$ ve $49$ \"Asal\" sayılır. Toplam $87$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 139\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"131\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← 2</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k · k &lt; n olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer n, k'ye bölünüyorsa:</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"52\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">\"Asal değil\" yaz ve bitir</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"40\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← k + 1</text><text x=\"22\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">7.</text><text x=\"28\" y=\"124\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">\"Asal\" yaz</text></svg>"
+},
+{
+"id": "9-0520",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Şekildeki algoritma $1$'den $100$'e kadar olan tam sayıları sırayla deniyor. Yazdığı bütün sayıların toplamı kaçtır?",
+"o": [
+"$224$",
+"$48$",
+"$126$",
+"$168$",
+"$624$"
+],
+"c": 3,
+"a": "$q=r$ ise $a=7q+q=8q$ olur. $r<7$ olduğundan $q$, $1$'den $6$'ya kadardır. Toplam $8+16+24+32+40+48=168$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← 1</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ≤ 100 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">q ← a sayısının 7 ile bölümündeki bölüm</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">r ← a sayısının 7 ile bölümünden kalan</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer q = r ise a değerini yaz</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"40\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a ← a + 1</text></svg>"
+},
+{
+"id": "9-0524",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Şekildeki algoritma bir giriş için $s=3$ ve $k=5$ yazmıştır. Algoritmaya girilmiş olabilecek bütün $n$ sayılarının toplamı kaçtır?",
+"o": [
+"$300$",
+"$30$",
+"$345$",
+"$220$",
+"$95$"
+],
+"c": 2,
+"a": "Son bölen $5$, bölme sayısı $3$'tür. Yani $n$, en büyüğü $5$ olan üç asalın çarpımıdır: $20$, $30$, $45$, $50$, $75$, $125$. Toplam $345$'tir.",
+"sekil": "<svg viewBox=\"0 0 300 139\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"131\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← 2, s ← 0</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n > 1 olduğu sürece tekrarla:</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer n, k'ye bölünüyorsa:</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"52\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n ← n ÷ k, s ← s + 1</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"40\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse k ← k + 1</text><text x=\"22\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">7.</text><text x=\"28\" y=\"124\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">s ve k değerlerini yaz</text></svg>"
+},
+{
+"id": "9-0529",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "$2$'den $100$'e kadar kalbur uygulanıyor. $5$ adımında ilk kez silinen en büyük sayı ile $7$ adımında ilk kez silinen en büyük sayının toplamı kaçtır?",
+"o": [
+"$186$",
+"$193$",
+"$172$",
+"$176$",
+"$198$"
+],
+"c": 0,
+"a": "$5$ adımında ilk kez silinenler $2$ ve $3$'e bölünmez; en büyüğü $95$'tir. $7$ adımında ise en büyüğü $91=7\\cdot13$'tür. Toplam $186$."
+},
+{
+"id": "9-0534",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "$16$'dan $31$'e kadar (dahil) bütün sayılar tek tek şekildeki adımlardan geçiriliyor. Kaç sayı için \"Aynı\" yazılır?",
+"o": [
+"$2$",
+"$8$",
+"$4$",
+"$3$",
+"$16$"
+],
+"c": 2,
+"a": "Bu sayılar $5$ basamaklıdır. Ters çevrilince değişmeyenler $10001$, $10101$, $11011$ ve $11111$'dir; yani $4$ sayı.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← n sayısının ikilik yazılışı</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"28\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y ← x yazısının sondan başa okunuşu</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Eğer x ile y aynıysa \"Aynı\" yaz</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">değilse \"Farklı\" yaz</text></svg>"
+},
+{
+"id": "9-0539",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Harf numarası $4$ basamaklı ikilik yazılıp her basamak $1010$ anahtarıyla karşılaştırılıyor: aynıysa $0$, farklıysa $1$ yazılıyor. Gelen şifre sırayla $0111$ ve $0010$ ise çözülen harfler sırasıyla hangileridir?",
+"o": [
+"\"AE\"",
+"\"EA\"",
+"\"KM\"",
+"\"TL\"",
+"\"MK\""
+],
+"c": 4,
+"a": "Anahtarla yeniden karşılaştırınca ilk şifreler $1101$ ve $1000$ olur. Bunlar $13$ ve $8$'dir; harfler M ve K'dir.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Harf</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">No</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Harf</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">No</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">T</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text></svg>"
+},
+{
+"id": "9-0543",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Çizgede $x$ bir pozitif tam sayıdır. $A$'dan $F$'ye tek bir en kısa yol olması ve bu yolun $x$ uzunluklu kenardan geçmesi için $x$ en çok kaç olabilir?",
+"o": [
+"$6$",
+"$4$",
+"$12$",
+"$5$",
+"$7$"
+],
+"c": 1,
+"a": "$x$'ten geçen en kısa yol $A-C-D-F$'dir: $8+x$. Öbür yolların en kısası $A-E-D-F$, yani $13$'tür. $8+x<13$ için $x$ en çok $4$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 197.8\"><line x1=\"33.8\" y1=\"99.6\" x2=\"133.8\" y2=\"24.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"151.8\" y1=\"24.1\" x2=\"265.8\" y2=\"100.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"106.2\" x2=\"87.5\" y2=\"106.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.5\" y1=\"106.2\" x2=\"175.8\" y2=\"106.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"197.8\" y1=\"106.2\" x2=\"264\" y2=\"106.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"34.3\" y1=\"112.1\" x2=\"133.3\" y2=\"173.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"148.3\" y1=\"170.3\" x2=\"181.1\" y2=\"115.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"152.3\" y1=\"174.4\" x2=\"265.4\" y2=\"111.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78.4\" y=\"58.9\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">4</text><text x=\"213.8\" y=\"58.6\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">11</text><text x=\"67.6\" y=\"101.2\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"142.6\" y=\"101.2\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"223.8\" y=\"101.2\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">5</text><text x=\"88.5\" y=\"160.5\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">6</text><text x=\"153.5\" y=\"148.3\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"213.2\" y=\"154.9\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">9</text><circle cx=\"25\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"142.6\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"142.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"98.5\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"98.5\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"186.8\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"186.8\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"142.6\" cy=\"179.8\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"142.6\" y=\"183.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"106.2\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"110.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0547",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Bir buluşmaya tablodaki aileler katılıyor. Herkes, kendi ailesinden olmayan her kişiyle tam bir kez tokalaşıyor. Toplam kaç tokalaşma olur?",
+"o": [
+"$13$",
+"$40$",
+"$106$",
+"$53$",
+"$66$"
+],
+"c": 3,
+"a": "$12$ kişi arasında $66$ çift vardır. Aile içi çiftler $6+3+1+3=13$ tanedir. Tokalaşma sayısı $66-13=53$'tür.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Aile</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kişi</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ak</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Demir</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kaya</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Er</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "9-0551",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Bir oyunda bilgisayar $1$ ile $N$ arasında (ikisi de dâhil) bir tam sayı tutuyor. Her tahmine \"Doğru\", \"Daha büyük\" ya da \"Daha küçük\" yanıtı veriyor. Sayıyı her durumda en çok $4$ tahminde (\"Doğru\" yanıtı alınan tahmin de sayılır) bulmak mümkünse $N$ en çok kaç olabilir?",
+"o": [
+"$15$",
+"$7$",
+"$31$",
+"$8$",
+"$16$"
+],
+"c": 0,
+"a": "Tek tahminle $1$ sayı bulunur. Ortadaki sayı tahmin edilirse altında ve üstünde birer grup kalır: $2$ tahminle $1+1+1=3$, $3$ tahminle $3+1+3=7$, $4$ tahminle $7+1+7=15$ sayı ayırt edilebilir."
+},
+{
+"id": "9-0601",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "$n$ pozitif bir tam sayıdır. Şekildeki algoritma $48$ yazdığına göre $n$ kaçtır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$24$",
+"$6$",
+"$7$",
+"$16$",
+"$48$"
+],
+"c": 1,
+"a": "Toplamda ara kareler birbirini götürür: $T=(n+1)^2-1$. $(n+1)^2=49$ ve $n\\ge1$ olduğundan $n=6$'dır.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">n sayısını al, T ← 0, k ← 1</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ≤ n olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + (k + 1)² − k²</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">k ← k + 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0691",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Kütlesi tam sayı $k$ kg olan kargoda ilk $5$ kg için $60$ TL alınır. $5$ kg'ı aşan kısımda $20$ kg'a kadar her kg $8$ TL, $20$ kg'ı aşan her kg $5$ TL'dir. Şemada \"?\" yerine ne yazılmalıdır?",
+"o": [
+"$8k+20$",
+"$5k-40$",
+"$5k+60$",
+"$180+5k$",
+"$5k+80$"
+],
+"c": 4,
+"a": "$20$ kg'da ücret $60+8\\cdot15=180$ TL'dir. Üstündeki her kg $5$ TL olduğundan ücret $180+5(k-20)=5k+80$ TL olur.",
+"sekil": "<svg viewBox=\"0 0 300 210\"><polygon points=\"32,11 134,11 124,37 22,37\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">k sayısını al</text><polygon points=\"22,78 78,59 134,78 78,97\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">k ≤ 5 mi?</text><polygon points=\"180,65 282,65 272,91 170,91\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">60 yaz</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">k ≤ 20 mi?</text><polygon points=\"180,119 282,119 272,145 170,145\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">8k + 20 yaz</text><polygon points=\"32,173 134,173 124,199 22,199\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">? yaz</text><polyline points=\"78,37 78,59\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,59 81,53 75,53\" fill=\"#141B3F\"/><polyline points=\"134,78 174,78\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,78 168,81 168,75\" fill=\"#141B3F\"/><text x=\"136\" y=\"73\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,97 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><text x=\"83\" y=\"106\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"134,132 174,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"174,132 168,135 168,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "9-0693",
+"konu": "9.5.1",
+"zorluk": 3,
+"s": "Çizgedeki sayılar duraklar arası yolculuk süreleridir (dakika). Bir servis $A$'dan $F$'ye gidecek, yolda geçtiği her ara durakta ayrıca $4$ dakika bekleyecektir. $A$ ve $F$'de bekleme sayılmaz. Yolculuk en az kaç dakika sürer?",
+"o": [
+"$19$",
+"$23$",
+"$15$",
+"$8$",
+"$20$"
+],
+"c": 0,
+"a": "$A$–$B$–$D$–$E$–$F$ yolu $8+3\\cdot4=20$ dakikadır. $A$–$C$–$F$ yolu $15+4=19$ dakikadır. Diğer yollar daha uzun sürer.",
+"sekil": "<svg viewBox=\"0 0 300 174.9\"><line x1=\"31.9\" y1=\"78.9\" x2=\"73.7\" y2=\"26.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"91.6\" y1=\"18\" x2=\"139\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"161\" y1=\"18\" x2=\"208.4\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"226.3\" y1=\"26.6\" x2=\"268.1\" y2=\"78.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"34.6\" y1=\"92.8\" x2=\"140.4\" y2=\"151.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"159.6\" y1=\"151.5\" x2=\"265.4\" y2=\"92.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"159.6\" y1=\"23.3\" x2=\"265.4\" y2=\"82.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"85.5\" y1=\"27.8\" x2=\"145.1\" y2=\"147.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"45.7\" y=\"51.1\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"115.3\" y=\"13\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"184.7\" y=\"13\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"249.8\" y=\"45.5\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"91.9\" y=\"118.3\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">7</text><text x=\"208.1\" y=\"118.3\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">8</text><text x=\"208.1\" y=\"64.6\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">8</text><text x=\"117.8\" y=\"76.3\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><circle cx=\"25\" cy=\"87.4\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"25\" y=\"91.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"80.6\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"80.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"150\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"219.4\" cy=\"18\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"219.4\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"275\" cy=\"87.4\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"275\" y=\"91.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"150\" cy=\"156.9\" r=\"11\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"150\" y=\"160.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+}
+]

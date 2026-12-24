@@ -1,7 +1,7 @@
 """Modüldeki $...$ yazımını düz HTML'ye çevirir. Tanımadığı komutta hata verir (sessizce bozuk yazı üretmez)."""
 import re,html
 REL={r'\le':'≤',r'\leq':'≤',r'\ge':'≥',r'\geq':'≥',r'\ne':'≠',r'\neq':'≠',r'\in':'∈',r'\notin':'∉',r'\to':'→',r'\leftarrow':'←',r'\leftrightarrow':'↔',r'\Leftrightarrow':'⇔',r'\Rightarrow':'⇒',r'\sim':'∼',r'\cong':'≅',r'\approx':'≈',r'\equiv':'≡',r'\parallel':'∥',r'\perp':'⊥',r'\subset':'⊂',r'\subseteq':'⊆','=':'=','<':'&lt;','>':'&gt;',':':':'}
-BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘',r'\vee':'∨',r'\wedge':'∧'}
+BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘',r'\vee':'∨',r'\wedge':'∧',r'\land':'∧',r'\lor':'∨',r'\lnot':'¬',r'\neg':'¬'}
 ORD={r'\pi':'π',r'\alpha':'α',r'\beta':'β',r'\gamma':'γ',r'\theta':'θ',r'\varphi':'φ',r'\Delta':'Δ',r'\infty':'∞',r'\dots':'…',r'\ldots':'…',r'\cdots':'⋯',r'\square':'□',r'\varnothing':'∅',r'\emptyset':'∅',r'\%':'%'}
 FN={r'\sin':'sin',r'\cos':'cos',r'\tan':'tan',r'\cot':'cot',r'\log':'log',r'\ln':'ln',r'\arcsin':'arcsin',r'\arccos':'arccos',r'\arctan':'arctan',r'\min':'min',r'\max':'max'}
 BB=dict(R='ℝ',N='ℕ',Z='ℤ',Q='ℚ',C='ℂ')
