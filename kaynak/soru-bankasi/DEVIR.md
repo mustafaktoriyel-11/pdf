@@ -57,7 +57,7 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 |---|---|---|
 | 0 | 9.2.2 mutlak değer 40 | yayında, 23 Aralık |
 | 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | yayında, 24 Aralık |
-| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | 9.1.2 ve 9.1.3 yayında; **9.1.4 onaylı, sınır yüzünden açılamadı**: `python3 yayin.py 9-islem-ozellikleri --yayinla` |
+| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | yayında, 24 Aralık |
 | 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | **sırada** (2. yazılı) |
 | 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | 2. yazılı |
 | 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | 2. yazılı |
