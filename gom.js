@@ -70,6 +70,10 @@
   var cerceveler=[],kurulan=[];
   function gece(){return document.documentElement.classList.contains('mf-gece');}
   try{new MutationObserver(function(){cerceveler.forEach(function(f){try{f.contentWindow.postMessage({mfPdf:'tema',gece:gece()},'*');}catch(e){}});}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
+  /* Ortaokul (LGS) ve lise PDF'leri karışmaz: tema ortaokul sayfalarında <html>'e mf-oo sınıfını koyar. */
+  function ortaPdf(p){return p.sinav==='LGS';}
+  function ortaSayfa(){return document.documentElement.classList.contains('mf-oo');}
+  function ayni(L){return L.filter(function(p){return ortaPdf(p)===ortaSayfa();});}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function stil(){if(document.getElementById('mf-pdf-stil'))return;var s=document.createElement('style');s.id='mf-pdf-stil';s.textContent=CSS;document.head.appendChild(s);}
   function yukle(){
@@ -217,7 +221,7 @@
     if(!yer&&!sonra&&!once)return;
     stil();
     yukle().then(function(liste){
-      var L=yeniKutular(liste);if(!L.length)return;
+      var L=yeniKutular(ayni(liste));if(!L.length)return;
       var kut=el('section','mf-ypdf'+(sonra?'':' mf-ypdf-tek'));kut.id='mf-ypdf';kut.setAttribute('aria-labelledby','mf-ypdf-h');
       var bas=el('div','mf-baslik-satir'),h=el('h2','','Son eklenenler');h.id='mf-ypdf-h';bas.appendChild(h);
       var tum=el('a','','Tümü');tum.href=TABAN;bas.appendChild(tum);kut.appendChild(bas);
@@ -289,7 +293,7 @@
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
     yukle().then(function(liste){
       var n={ozet:0,test:0,soru:0};
-      liste.forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
+      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
       [].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});
     }).catch(function(){});
   }

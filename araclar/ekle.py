@@ -40,6 +40,9 @@ def coz(yol):
     ust = next((l for l in satir if re.match(r'(TYT|AYT|\d+\.\s*Sınıf)\b', l)), satir[0])                                   # "TYT Matematik • Mutlak Değer"
     sol, _, konu = ust.partition('•'); sol, konu = sol.strip(), konu.strip()
     m = re.match(r'(TYT|AYT)\s+(.+)', sol)
+    if os.path.basename(yol).startswith('lgs-'):        # ortaokul: "8. Sınıf Matematik • Konu"
+        m = re.match(r'(LGS|\d+\.\s*Sınıf)\s+(.+)', sol)
+        m = m and re.match(r'(LGS) (.+)', 'LGS ' + m.group(2))
     d = {'sayfa': sayfa, 'boyut_kb': round(os.path.getsize(yol)/1024)}
     test = 'test' in os.path.basename(yol).lower()   # dosya adında Test/Testi geçiyorsa test, yoksa konu özeti
     if m:
@@ -49,7 +52,7 @@ def coz(yol):
         # alt başlık: "a • b • c" satırları (başlıktan sonra, açıklama paragrafından önce)
         alt = []
         for l in satir[2:8]:
-            if '•' in l and not l.startswith(('TYT','AYT')): alt.append(l)
+            if '•' in l and not re.match(r'(TYT|AYT|\d+\.\s*Sınıf)\b', l): alt.append(l)
             elif alt: break
         d['bolumler'] = [x.strip() for x in ' '.join(alt).split('•') if x.strip()]
         d['id'] = slug(d['sinav']+'-'+konu+('-yeni-nesil-test' if test else '-konu-ozeti'))
@@ -84,7 +87,7 @@ def kapak(pdf, hedef):
     Image.open(on+'.png').convert('RGB').save(hedef, quality=80); os.remove(on+'.png')
 
 def sirala(p):
-    g = {'TYT':0,'AYT':1}.get(p['sinav'], 2)
+    g = {'TYT':0,'AYT':1,'LGS':3}.get(p['sinav'], 2)
     s = SIRA.get(p['sinav'], [])
     if p['unite'] in s: k = s.index(p['unite'])
     else:

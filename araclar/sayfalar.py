@@ -8,7 +8,7 @@ import json, os, shutil, html, datetime
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://pdf.mustafaktoriyel.com/'
 BLOG = 'https://www.mustafaktoriyel.com'
-GRUP = {'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık'}
+GRUP = {'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS'}
 e = lambda s: html.escape(str(s), quote=True)
 
 def etiket(p):
@@ -64,13 +64,13 @@ def sayfa(p, L):
     by = {q['id']: q for q in L}
     url = f"{SITE}k/{p['id']}/"
     kan = kanonik(p, url)
-    baslik = p['baslik'] if not p.get('sinav') in ('TYT', 'AYT') else f"{p['sinav']} {p['baslik']}"
+    baslik = p['baslik'] if not p.get('sinav') in ('TYT', 'AYT', 'LGS') else f"{p['sinav']} {p['baslik']}"
     sbaslik = f"{baslik} ({ogretim_yili(p)})" if p.get('sinif') else baslik      # <title>/og:title
     il = by.get(p.get('ilgili'))
     grup = [q for q in L if q['sinav'] == p['sinav'] and q['id'] != p['id']]
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": baslik, "description": aciklama(p),
           "url": url, "inLanguage": "tr", "learningResourceType": p['tur'], "educationalLevel": GRUP.get(p['sinav'], p['sinav']),
-          "about": p['unite'] if p.get('sinav') in ('TYT', 'AYT') else p['ders'], "isAccessibleForFree": True,
+          "about": p['unite'] if p.get('sinav') in ('TYT', 'AYT', 'LGS') else p['ders'], "isAccessibleForFree": True,
           "image": SITE + p['kapak'], "encoding": {"@type": "MediaObject", "contentUrl": SITE + p['dosya'], "encodingFormat": "application/pdf"},
           "author": {"@type": "Person", "@id": BLOG + "/#mustafa", "name": "Mustafa Gökdemir", "url": BLOG + "/"},
           "publisher": {"@type": "Organization", "@id": BLOG + "/#org", "name": "MustaFaktoriyel"}}
@@ -87,6 +87,7 @@ def sayfa(p, L):
         {"@type": "ListItem", "position": 2, "name": GRUP.get(p['sinav'], p['sinav']), "item": SITE + '?s=' + p['sinav']},
         {"@type": "ListItem", "position": 3, "name": p['baslik'], "item": url}]}
     bol = ''.join(f'<li>{e(b)}</li>' for b in p.get('bolumler', []))
+    kok = '../../?s=LGS' if p['sinav'] == 'LGS' else '../../'
     bilgi = [e(p['tur'])] + ([f"{p['soru']} soru"] if p.get('soru') else []) + ([f"{p['sure_dk']} dk"] if p.get('sure_dk') else []) + [f"{p['sayfa']} sayfa"]
     diger = ''.join(f'<li><a href="../{e(q["id"])}/">{e(q["baslik"])}</a></li>' for q in grup)
     return f'''<!DOCTYPE html>
@@ -117,7 +118,7 @@ def sayfa(p, L):
   <button type="button" class="dgm dgm-ust" id="tema"></button>
 </div></header>
 <main class="kap tanit">
-  <nav class="yol" aria-label="Konum"><a href="../../">Konu PDF'leri</a> <span aria-hidden="true">›</span> <a href="../../?s={e(p['sinav'])}">{e(GRUP.get(p['sinav'], p['sinav']))}</a></nav>
+  <nav class="yol" aria-label="Konum"><a href="{kok}">Konu PDF'leri</a> <span aria-hidden="true">›</span> <a href="../../?s={e(p['sinav'])}">{e(GRUP.get(p['sinav'], p['sinav']))}</a></nav>
   <div class="tanit-ust">
     <a class="tanit-kapak" href="../../g/?d={e(p['id'])}"><img src="../../{e(p['kapak'])}" alt="{e(p['baslik'])} ilk sayfa" width="497" height="702"></a>
     <div class="tanit-bilgi">
@@ -138,7 +139,7 @@ def sayfa(p, L):
   <section class="tanit-diger"><h2>Diğer {e(GRUP.get(p['sinav'], p['sinav']))} PDF&#39;leri</h2><ul>{diger}</ul></section>
 </main>
 <footer class="alt-bilgi"><div>
-  <a href="../../">Tüm PDF'ler</a>
+  <a href="{kok}">Tüm PDF'ler</a>
   <a href="{BLOG}">Ana site</a>
   <a href="{BLOG}/p/gizlilik-politikasi.html">Gizlilik politikası</a>
 </div></footer>
