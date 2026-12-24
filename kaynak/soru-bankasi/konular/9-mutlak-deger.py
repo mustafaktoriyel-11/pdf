@@ -15,7 +15,8 @@ CIKAR={'9-0605':'döngü ve algoritma bilgisi istiyor, 2. yazılı kapsamı dı�
 EK=[{'id':'9-y001','s':"Sayı doğrusunda $3$ sayısına uzaklığı, $-5$ sayısına uzaklığının $3$ katı olan gerçek sayıların toplamı kaçtır?",
  'o':['$-9$','$-3$','$-12$','$-6$','$12$'],'c':2,
  'a':"Sayıya $x$ diyelim: $|x-3|=3|x+5|$. $x-3=3(x+5)$ ise $x=-9$; $x-3=-3(x+5)$ ise $x=-3$ olur. Kontrol: $-9$ için uzaklıklar $12$ ve $4$, $-3$ için $6$ ve $2$. Toplam $-9+(-3)=-12$."}]
-DUZELT={}                                       # {'9-0001':{'a':'yeni çözüm'}} gibi
+# 24 Aralık: iki doğru şık vardı (A ve D); kök düzeltildi, modülde de düzeltilmeli
+DUZELT={'9-0127':{'s':'$f(x)=|4-2x|-3$ fonksiyonunun azalan olduğu en geniş aralık aşağıdakilerden hangisidir?'}}
 SEKIL={
 '9-0123':G((-5,3),(-4,2),[('f1',[(-5,0),(-2,-3),(3,2)])],[(-2,-3,'(-2, -3)',0,20,'middle'),(0,-1,'(0, -1)',9,6,'start')],izgara=False,tikx=[],tiky=[],alt='Tepe noktası (−2, −3) olan, y eksenini (0, −1) noktasında kesen V biçimli grafik'),
 '9-0235':G((-3,7),(-4,3),[('f1',[(-2,1),(2,-3),(6,1)])],alt='Tepe noktası (2, −3) olan, kolları yukarı bakan V biçimli grafik'),
