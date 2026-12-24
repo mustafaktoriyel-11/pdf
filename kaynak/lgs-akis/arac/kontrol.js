@@ -1,0 +1,17 @@
+const {chromium}=require('playwright');const path=require('path');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:701,height:1000}});
+await p.goto('file://'+path.resolve(process.argv[2]));await p.emulateMedia({media:'print'});
+const r=await p.evaluate(()=>{const o=[];const s=[...document.querySelectorAll('.sayfa')];
+s.forEach((e,i)=>{const sr=e.getBoundingClientRect();if(e.scrollHeight>e.clientHeight+1)o.push(`UYARI sayfa ${i+1} dikey taşma ${e.scrollHeight-e.clientHeight}px`);
+ const k=[...e.querySelectorAll('.kutu')];const son=k.length?k[k.length-1].getBoundingClientRect().bottom:0;if(son>sr.bottom+1)o.push(`UYARI sayfa ${i+1} son kutu ${Math.round(son-sr.bottom)}px dışarıda`);});
+document.querySelectorAll('.kutu').forEach((k,i)=>{const ad=k.querySelector('.bas').textContent;const kr=k.getBoundingClientRect();
+ if(k.scrollHeight>k.clientHeight+1)o.push(`UYARI ${ad}: kutu içeriği kesiliyor ${k.scrollHeight-k.clientHeight}px`);
+ k.querySelectorAll('*').forEach(e=>{if(e.ownerSVGElement)return;const q=e.getBoundingClientRect();if(q.width&&(q.right>kr.right+1||q.left<kr.left-1||q.bottom>kr.bottom+1))o.push(`UYARI ${ad}: taşan öğe ${e.tagName}.${e.className&&e.className.baseVal===undefined?e.className:''} "${e.textContent.slice(0,30)}"`)});
+});
+document.querySelectorAll('svg').forEach(v=>{const vr=v.getBoundingClientRect();const k=v.closest('.kutu');const ad=k?k.querySelector('.bas').textContent:'?';
+ const t=[...v.querySelectorAll('text')].map(t=>[t,t.getBoundingClientRect()]);
+ t.forEach(([e,q],i)=>{if(q.left<vr.left-1||q.right>vr.right+1||q.top<vr.top-2||q.bottom>vr.bottom+2)o.push(`UYARI ${ad}: svg yazısı kesik "${e.textContent}"`);
+  for(let j=i+1;j<t.length;j++){const z=t[j][1];if(Math.min(q.right,z.right)-Math.max(q.left,z.left)>2&&Math.min(q.bottom,z.bottom)-Math.max(q.top,z.top)>4)o.push(`UYARI ${ad}: yazılar üst üste "${e.textContent}" / "${t[j][0].textContent}"`)}});
+});
+return [`sayfa bloğu: ${s.length}, kutu: ${document.querySelectorAll('.kutu').length}`,...new Set(o)].slice(0,40)});
+console.log(r.join('\n'));await b.close()})();
