@@ -1,0 +1,708 @@
+[
+{
+"id": "12-0015",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$5^{x-1}=125$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$6$",
+"$5$",
+"$4$",
+"$3$",
+"$2$"
+],
+"c": 2,
+"a": "$125=5^{3}$ olduğundan $x-1=3$ ve $x=4$ bulunur."
+},
+{
+"id": "12-0016",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$\\log_{3}(2x-1)=2$ denkleminin çözümü kaçtır?",
+"o": [
+"$9$",
+"$5$",
+"$4$",
+"$3$",
+"$10$"
+],
+"c": 1,
+"a": "$2x-1=3^{2}=9$ ise $2x=10$ ve $x=5$ olur. Logaritmanın içi $9>0$ olduğundan çözüm uygundur."
+},
+{
+"id": "12-0091",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$3^{2x-1}=27$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$2$",
+"$1$",
+"$4$",
+"$\\dfrac{5}{2}$",
+"$3$"
+],
+"c": 0,
+"a": "$3^{2x-1}=3^{3}$ ise $2x-1=3$ ve $x=2$ bulunur."
+},
+{
+"id": "12-0092",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$\\log_{2}(x+3)=4$ denkleminin çözümü kaçtır?",
+"o": [
+"$7$",
+"$13$",
+"$19$",
+"$1$",
+"$5$"
+],
+"c": 1,
+"a": "$x+3=2^{4}=16$ ise $x=13$ olur."
+},
+{
+"id": "12-0093",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$2^{x}<16$ eşitsizliğini sağlayan en büyük tam sayı değeri kaçtır?",
+"o": [
+"$3$",
+"$2$",
+"$4$",
+"$15$",
+"$16$"
+],
+"c": 0,
+"a": "$2^{x}<2^{4}$ ve taban $1$'den büyük olduğundan $x<4$ olur. En büyük tam sayı $3$'tür."
+},
+{
+"id": "12-0170",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "Aşağıdaki denklemlerden hangisinin çözüm kümesi boş kümedir?",
+"o": [
+"$\\ln x=0$",
+"$\\left(\\dfrac{1}{2}\\right)^{x}=4$",
+"$2^{x}+3=3$",
+"$\\log_{2}x=-3$",
+"$3^{x}=\\dfrac{1}{9}$"
+],
+"c": 2,
+"a": "$2^{x}+3=3$ ise $2^{x}=0$ olur; $2^{x}>0$ olduğundan çözüm yoktur. Diğerlerinin çözümleri sırasıyla $\\dfrac18$, $-2$, $1$ ve $-2$'dir."
+},
+{
+"id": "12-0171",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "Şekilde $f(x)=2^{x}$ ve $g(x)=-x+3$ fonksiyonlarının grafikleri ile kesişim noktaları verilmiştir. Buna göre $f(x)<g(x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(1,\\infty)$",
+"$(-\\infty,2)$",
+"$(-\\infty,1)$",
+"$(0,1)$",
+"$(-\\infty,1]$"
+],
+"c": 2,
+"a": "Kesişim noktası $(1,2)$'dir. $x<1$ için $f$'nin grafiği $g$'nin grafiğinin altında kalır. Çözüm kümesi $(-\\infty,1)$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M73.6 216V16M102.1 216V16M130.7 216V16M159.3 216V16M187.9 216V16M216.4 216V16M73.6 216H216.4M73.6 187.4H216.4M73.6 158.9H216.4M73.6 130.3H216.4M73.6 101.7H216.4M73.6 73.1H216.4M73.6 44.6H216.4M73.6 16H216.4\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"73.6\" y1=\"184.9\" x2=\"73.6\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"73.6\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"102.1\" y1=\"184.9\" x2=\"102.1\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102.1\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"159.3\" y1=\"184.9\" x2=\"159.3\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"159.3\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"187.9\" y1=\"184.9\" x2=\"187.9\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"187.9\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"216.4\" y1=\"184.9\" x2=\"216.4\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"216.4\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"128.2\" y1=\"216\" x2=\"133.2\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"128.2\" y1=\"158.9\" x2=\"133.2\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"161.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"128.2\" y1=\"130.3\" x2=\"133.2\" y2=\"130.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"133.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"128.2\" y1=\"101.7\" x2=\"133.2\" y2=\"101.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"104.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"128.2\" y1=\"73.1\" x2=\"133.2\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"76.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"128.2\" y1=\"44.6\" x2=\"133.2\" y2=\"44.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"47.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"128.2\" y1=\"16\" x2=\"133.2\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"69.6\" y1=\"187.4\" x2=\"226.4\" y2=\"187.4\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"130.7\" y1=\"220\" x2=\"130.7\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"125.7\" y=\"198.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"230.4,187.4 223.4,184.4 223.4,190.4\" fill=\"#141B3F\"/><polygon points=\"130.7,2 127.7,9 133.7,9\" fill=\"#141B3F\"/><text x=\"228.4\" y=\"181.4\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"136.7\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"73.6,44.6 216.4,187.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"73.6,180.3 75.2,180 76.7,179.7 78.3,179.4 79.8,179.1 81.4,178.8 83.1,178.4 84.5,178.1 86.2,177.7 87.6,177.4 89.3,177 90.7,176.6 92.4,176.2 94,175.7 95.5,175.3 97.1,174.8 98.6,174.3 100.2,173.8 101.7,173.3 103.3,172.7 104.8,172.2 106.2,171.7 107.9,171 109.3,170.4 111,169.7 112.4,169.1 113.8,168.5 115.5,167.7 116.9,167 118.3,166.3 119.8,165.5 121.4,164.6 122.9,163.8 124.3,163 125.7,162.1 127.1,161.2 128.6,160.3 130,159.3 131.4,158.4 132.9,157.3 134.3,156.3 135.7,155.2 137.1,154 138.6,152.9 139.8,151.8 141.2,150.6 142.4,149.5 143.8,148.2 145,147 146.4,145.6 147.6,144.4 149,142.9 150.2,141.5 151.4,140.2 152.6,138.8 153.8,137.4 155,135.9 156.2,134.4 157.4,132.9 158.6,131.3 159.8,129.6 160.7,128.3 161.9,126.5 162.9,125.1 164,123.3 165,121.8 166.2,119.9 167.1,118.3 168.1,116.7 169,115 170.2,112.9 171.2,111.2 172.1,109.4 173.1,107.5 173.8,106.1 174.8,104.2 175.7,102.3 176.7,100.3 177.4,98.8 178.3,96.7 179.3,94.6 180,93 181,90.8 181.7,89.1 182.4,87.4 183.3,85 184,83.2 184.8,81.4 185.5,79.6 186.2,77.7 186.9,75.8 187.6,73.8 188.3,71.8 189,69.8 189.8,67.7 190.5,65.6 191.2,63.5 191.9,61.4 192.6,59.1 193.1,57.7 193.8,55.4 194.5,53.1 195,51.5 195.7,49.1 196.2,47.5 196.9,45.1 197.4,43.4 198.1,40.9 198.6,39.2 199.3,36.6 199.8,34.9 200.2,33.1 201,30.4 201.4,28.6 201.9,26.7 202.4,24.9 203.1,22 203.6,20.1 204,18.2 204.6,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"159.3\" cy=\"130.3\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "12-0172",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "Bir ilacın kandaki miktarı, ilaç alındıktan $t$ saat sonra $M(t)=64\\cdot\\left(\\dfrac{1}{2}\\right)^{t/4}$ mg ile modelleniyor. Buna göre aşağıdakilerden hangisi doğrudur?",
+"o": [
+"$12$ saat sonra kandaki miktar $16$ mg olur.",
+"$8$ saat sonra kandaki miktar $0$ mg olur.",
+"$8$ saat sonra kandaki miktar $32$ mg olur.",
+"$16$ saat sonra kandaki miktar $0$ mg olur.",
+"$12$ saat sonra kandaki miktar $8$ mg olur."
+],
+"c": 4,
+"a": "$M(12)=64\\cdot\\left(\\dfrac12\\right)^{3}=8$ mg. Miktar her $4$ saatte yarıya iner; $M(8)=16$ mg, $M(16)=4$ mg olur ve miktar hiçbir zaman $0$ olmaz."
+},
+{
+"id": "12-0173",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$\\log_{3}\\left(x^{2}+1\\right)>0$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\mathbb{R}$",
+"$\\varnothing$",
+"$(1,\\infty)$",
+"$\\mathbb{R}\\setminus\\{0\\}$",
+"$(0,\\infty)$"
+],
+"c": 3,
+"a": "Taban $3>1$ olduğundan $x^{2}+1>3^{0}=1$, yani $x^{2}>0$ olmalı. $x=0$ dışındaki tüm gerçek sayılar çözümdür."
+},
+{
+"id": "12-0315",
+"konu": "12.1.3",
+"zorluk": 1,
+"s": "$0<x<\\dfrac{\\pi}{2}$ olmak üzere $2^{\\sin x}=\\sqrt2$ denkleminin çözümü aşağıdakilerden hangisidir?",
+"o": [
+"$\\dfrac{\\pi}{12}$",
+"$\\dfrac{\\pi}{3}$",
+"$\\dfrac{\\pi}{6}$",
+"$\\dfrac{\\pi}{4}$",
+"$\\dfrac{\\pi}{2}$"
+],
+"c": 2,
+"a": "$\\sqrt2=2^{\\dfrac12}$ olduğundan $\\sin x=\\dfrac12$, buradan $x=\\dfrac{\\pi}{6}$."
+},
+{
+"id": "12-0017",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\left(\\dfrac{1}{2}\\right)^{x}>8$ eşitsizliğini sağlayan en büyük tam sayı değeri kaçtır?",
+"o": [
+"$3$",
+"$-3$",
+"$-2$",
+"$-4$",
+"$-5$"
+],
+"c": 3,
+"a": "$\\left(\\dfrac{1}{2}\\right)^{x}>\\left(\\dfrac{1}{2}\\right)^{-3}$ olur. Taban $1$'den küçük olduğundan eşitsizlik yön değiştirir: $x<-3$. En büyük tam sayı $-4$'tür."
+},
+{
+"id": "12-0018",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{2}x+\\log_{2}(x-2)=3$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{-2,4\\}$",
+"$\\{3,4\\}$",
+"$\\{2\\}$",
+"$\\{-2\\}$",
+"$\\{4\\}$"
+],
+"c": 4,
+"a": "$\\log_{2}[x(x-2)]=3$ ise $x^{2}-2x-8=0$ ve $x=4$ veya $x=-2$ bulunur. $x>2$ koşulu gerektiğinden yalnızca $x=4$ uygundur."
+},
+{
+"id": "12-0019",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{\\frac{1}{3}}(x-1)\\geq -2$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$8$",
+"$10$",
+"$9$",
+"$11$",
+"$7$"
+],
+"c": 2,
+"a": "Taban $\\dfrac{1}{3}$ olduğundan $0<x-1\\leq \\left(\\dfrac{1}{3}\\right)^{-2}=9$ olur. Buradan $1<x\\leq 10$ ve tam sayılar $2,3,\\dots,10$ olup $9$ tanedir."
+},
+{
+"id": "12-0020",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$4^{x}-6\\cdot 2^{x}+8=0$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?",
+"o": [
+"$8$",
+"$1$",
+"$2$",
+"$3$",
+"$6$"
+],
+"c": 2,
+"a": "$2^{x}=t$ ile $t^{2}-6t+8=0$ ve $t=2$ veya $t=4$ bulunur. Buradan $x=1$ veya $x=2$ olur; çarpım $2$'dir."
+},
+{
+"id": "12-0067",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$10\\,000$ TL anapara yıllık $\\%20$ bileşik faizle bankaya yatırılıyor. $3$ yıl sonunda hesaptaki para kaç TL olur?",
+"o": [
+"$16000$",
+"$17280$",
+"$17200$",
+"$18000$",
+"$17000$"
+],
+"c": 1,
+"a": "Her yıl para $1{,}2$ katına çıkar: $10\\,000\\cdot1{,}2^{3}=10\\,000\\cdot1{,}728=17\\,280$ TL olur."
+},
+{
+"id": "12-0068",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "Bir radyoaktif maddenin miktarı her $5$ yılda yarıya inmektedir. Başlangıçta $640$ gram olan madde $20$ yıl sonra kaç gram olur?",
+"o": [
+"$160$",
+"$80$",
+"$320$",
+"$20$",
+"$40$"
+],
+"c": 4,
+"a": "$20$ yıl, $4$ yarılanma süresidir: $640\\cdot\\left(\\dfrac{1}{2}\\right)^{4}=40$ gram olur."
+},
+{
+"id": "12-0094",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$9^{x}-3^{x+1}-54=0$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{9\\}$",
+"$\\{2\\}$",
+"$\\{-6,9\\}$",
+"$\\varnothing$",
+"$\\{3\\}$"
+],
+"c": 1,
+"a": "$t=3^{x}>0$ olsun. $t^{2}-3t-54=0$ ise $(t-9)(t+6)=0$ olur. $t>0$ olduğundan $t=9$ ve $x=2$ bulunur."
+},
+{
+"id": "12-0095",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log(x+1)+\\log(x-2)=1$ denkleminin çözümü kaçtır?",
+"o": [
+"$3$",
+"$4$",
+"$11$",
+"$5$",
+"$-3$"
+],
+"c": 1,
+"a": "$(x+1)(x-2)=10$ ise $x^{2}-x-12=0$ ve $x=4$ ya da $x=-3$ olur. Logaritmanın tanımı gereği $x>2$ olmalıdır; bu yüzden $x=4$ bulunur."
+},
+{
+"id": "12-0096",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$2^{x+3}-2^{x}=56$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$3$",
+"$7$",
+"$4$",
+"$8$",
+"$2$"
+],
+"c": 0,
+"a": "$2^{x}(8-1)=56$ ise $2^{x}=8$ ve $x=3$ olur."
+},
+{
+"id": "12-0097",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{2}(x-1)<3$ eşitsizliğini sağlayan kaç tam sayı değeri vardır?",
+"o": [
+"$8$",
+"$9$",
+"$6$",
+"$10$",
+"$7$"
+],
+"c": 4,
+"a": "Tanım için $x>1$, eşitsizlik için $x-1<8$ yani $x<9$ olur. $1<x<9$ aralığında $2,3,\\ldots,8$ olmak üzere $7$ tam sayı vardır."
+},
+{
+"id": "12-0098",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\left(\\dfrac{1}{3}\\right)^{x^{2}-4}>\\dfrac{1}{81}$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$4$",
+"$7$",
+"$5$",
+"$3$",
+"$6$"
+],
+"c": 2,
+"a": "Taban $1$'den küçük olduğundan $x^{2}-4<4$ yani $x^{2}<8$ olur. Bu eşitsizliği $-2,-1,0,1,2$ olmak üzere $5$ tam sayı sağlar."
+},
+{
+"id": "12-0100",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{2}(x^{2}-2x)=3$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?",
+"o": [
+"$0$",
+"$6$",
+"$4$",
+"$2$",
+"$-2$"
+],
+"c": 3,
+"a": "$x^{2}-2x=8$ ise $x^{2}-2x-8=0$ ve $x=4$ ya da $x=-2$ olur. Her iki değer için $x^{2}-2x=8>0$ olduğundan ikisi de geçerlidir; toplam $2$ bulunur."
+},
+{
+"id": "12-0103",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{x}(x+6)=2$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$9$",
+"$3$",
+"$6$",
+"$-2$",
+"$2$"
+],
+"c": 1,
+"a": "$x^{2}=x+6$ ise $x^{2}-x-6=0$ ve $x=3$ ya da $x=-2$ olur. Taban pozitif olmalı; bu yüzden $x=3$ bulunur."
+},
+{
+"id": "12-0104",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "Bir kültürdeki bakteri sayısı $t$ saat sonra $N(t)=500\\cdot2^{t/3}$ ile modelleniyor. Bakteri sayısı kaç saat sonra $16\\,000$ olur?",
+"o": [
+"$9$",
+"$32$",
+"$45$",
+"$15$",
+"$5$"
+],
+"c": 3,
+"a": "$500\\cdot2^{t/3}=16000$ ise $2^{t/3}=32=2^{5}$ olur. Buradan $\\dfrac{t}{3}=5$ ve $t=15$ bulunur."
+},
+{
+"id": "12-0174",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "Bir depremin büyüklüğü, sismografın kaydettiği en büyük genlik $A$ ile $M=\\log A+c$ ($c$ sabit) bağıntısına göre hesaplanıyor. $7{,}5$ büyüklüğündeki bir depremin genliği, $6$ büyüklüğündeki bir depremin genliğinin kaç katıdır?",
+"o": [
+"$\\dfrac{3}{2}$",
+"$\\sqrt{10}$",
+"$10\\sqrt{10}$",
+"$15$",
+"$\\dfrac{5}{4}$"
+],
+"c": 2,
+"a": "$\\log A_{1}-\\log A_{2}=7{,}5-6=1{,}5$, yani $\\dfrac{A_{1}}{A_{2}}=10^{1{,}5}=10\\sqrt{10}$."
+},
+{
+"id": "12-0175",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "Ses şiddeti $I$ olan bir sesin düzeyi $L=10\\log\\dfrac{I}{I_{0}}$ desibel ile verilir. Bir sesin şiddeti $8$ katına çıkarılırsa ses düzeyi kaç desibel artar? ($\\log2=0{,}3$ alınız.)",
+"o": [
+"$90$",
+"$8$",
+"$0{,}9$",
+"$24$",
+"$9$"
+],
+"c": 4,
+"a": "$L_{2}-L_{1}=10\\log\\dfrac{8I}{I_{0}}-10\\log\\dfrac{I}{I_{0}}=10\\log8=10\\cdot3\\cdot0{,}3=9$ desibel."
+},
+{
+"id": "12-0176",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "pH değeri $\\text{pH}=-\\log[H^{+}]$ ile hesaplanır. pH değeri $3{,}4$ olan bir çözeltiye su eklenerek $[H^{+}]$ derişimi $\\dfrac15$ katına düşürülüyor. Yeni pH değeri kaç olur? ($\\log2=0{,}3$ alınız.)",
+"o": [
+"$2{,}7$",
+"$0{,}68$",
+"$4{,}1$",
+"$3{,}7$",
+"$8{,}4$"
+],
+"c": 2,
+"a": "Yeni derişim $\\dfrac{[H^{+}]}{5}$ olur. $\\text{pH}'=-\\log\\dfrac{[H^{+}]}{5}=3{,}4+\\log5=3{,}4+(1-0{,}3)=4{,}1$."
+},
+{
+"id": "12-0177",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "Sıcaklığı $20^\\circ$C olan bir odaya $100^\\circ$C'deki bir çay bırakılıyor. $t$ dakika sonra çayın sıcaklığı $T(t)=20+80\\cdot\\left(\\dfrac{1}{2}\\right)^{t/10}$ derece olarak modelleniyor. Çayın sıcaklığı kaç dakika sonra $40^\\circ$C olur?",
+"o": [
+"$30$",
+"$10$",
+"$2$",
+"$20$",
+"$40$"
+],
+"c": 3,
+"a": "$20+80\\cdot\\left(\\dfrac12\\right)^{t/10}=40$ ise $\\left(\\dfrac12\\right)^{t/10}=\\dfrac14=\\left(\\dfrac12\\right)^{2}$. Buradan $\\dfrac{t}{10}=2$, $t=20$ dakika."
+},
+{
+"id": "12-0178",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\left(\\dfrac{2}{3}\\right)^{x+1}=\\left(\\dfrac{9}{4}\\right)^{x}$ denkleminin çözümü kaçtır?",
+"o": [
+"$-\\dfrac13$",
+"$-\\dfrac12$",
+"$1$",
+"$\\dfrac13$",
+"$-3$"
+],
+"c": 0,
+"a": "$\\dfrac94=\\left(\\dfrac23\\right)^{-2}$ olduğundan $\\left(\\dfrac23\\right)^{x+1}=\\left(\\dfrac23\\right)^{-2x}$. Bire birlikten $x+1=-2x$, $x=-\\dfrac13$."
+},
+{
+"id": "12-0179",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$2^{x+1}\\cdot5^{x-1}=400$ denkleminin çözümü kaçtır?",
+"o": [
+"$1+\\log16$",
+"$2+\\log4$",
+"$3$",
+"$1+\\log2$",
+"$2$"
+],
+"c": 2,
+"a": "$2^{x+1}\\cdot5^{x-1}=2\\cdot2^{x}\\cdot\\dfrac{5^{x}}{5}=\\dfrac25\\cdot10^{x}$. $\\dfrac25\\cdot10^{x}=400$ ise $10^{x}=1000$ ve $x=3$."
+},
+{
+"id": "12-0180",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$x^{\\log x}=1000x^{2}$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?",
+"o": [
+"$100$",
+"$-3$",
+"$1000$",
+"$\\dfrac{1}{10}$",
+"$2$"
+],
+"c": 0,
+"a": "$x>0$ için iki tarafın $\\log$'u: $(\\log x)^{2}=3+2\\log x$. $t=\\log x$ ile $t^{2}-2t-3=0$, $t=3$ ya da $t=-1$. $x=1000$, $x=\\dfrac1{10}$; çarpım $100$."
+},
+{
+"id": "12-0181",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\log_{\\dfrac{1}{3}}(x-2)\\ge\\log_{\\dfrac{1}{3}}(14-3x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(2,4)$",
+"$(-\\infty,4]$",
+"$\\left(2,\\dfrac{14}{3}\\right)$",
+"$\\left[4,\\dfrac{14}{3}\\right)$",
+"$(2,4]$"
+],
+"c": 4,
+"a": "Tanım koşulu: $x>2$ ve $x<\\dfrac{14}{3}$. Taban $\\dfrac13<1$ olduğundan $x-2\\le14-3x$, yani $x\\le4$. Kesişim: $(2,4]$."
+},
+{
+"id": "12-0204",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$a_{1}=3$ ve ortak çarpanı $2$ olan geometrik dizinin ilk $n$ teriminin toplamı $3\\,069$ olduğuna göre $n$ kaçtır?",
+"o": [
+"$9$",
+"$10$",
+"$1\\,024$",
+"$11$",
+"$1\\,023$"
+],
+"c": 1,
+"a": "$S_{n}=3\\cdot\\dfrac{2^{n}-1}{2-1}=3069$ ise $2^{n}-1=1023$, $2^{n}=1024=2^{10}$. Bu durumda $n=10$."
+},
+{
+"id": "12-0320",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "İlk terimi $5$, ortak çarpanı $3$ olan geometrik dizinin $1000$'den büyük ilk terimi kaçıncı terimdir?",
+"o": [
+"$6$",
+"$8$",
+"$7$",
+"$4$",
+"$5$"
+],
+"c": 0,
+"a": "$5\\cdot3^{n-1}>1000$ için $3^{n-1}>200$ gerekir. $3^4=81$, $3^5=243$ olduğundan $n-1=5$, $n=6$."
+},
+{
+"id": "12-0322",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$\\dfrac{9^{\\cos^2x}}{3}=\\sqrt3$ denkleminin $(0,\\pi)$ aralığında iki kökü vardır. Büyük kök ile küçük kökün farkı kaçtır?",
+"o": [
+"$\\dfrac{2\\pi}{3}$",
+"$\\pi$",
+"$\\dfrac{\\pi}{6}$",
+"$\\dfrac{4\\pi}{3}$",
+"$\\dfrac{\\pi}{3}$"
+],
+"c": 0,
+"a": "Sol yan $3^{2\\cos^2x-1}=3^{\\cos2x}$ olur. $\\cos2x=\\dfrac12$ ise $2x=\\dfrac{\\pi}{3}$ ya da $\\dfrac{5\\pi}{3}$. Kökler $\\dfrac{\\pi}{6}$ ve $\\dfrac{5\\pi}{6}$, fark $\\dfrac{2\\pi}{3}$."
+},
+{
+"id": "12-0432",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$k$ bir gerçek sayı olmak üzere $x<k$ için $f(x)=9^x$, $x\\ge k$ için $f(x)=4\\cdot3^x-3$ olarak tanımlanan $f$ fonksiyonu gerçek sayılarda süreklidir. $k$'nin alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$1$",
+"$0$",
+"$3$",
+"$2$",
+"$4$"
+],
+"c": 0,
+"a": "Süreklilik için $9^k=4\\cdot3^k-3$ olmalı. $(3^k-1)(3^k-3)=0$ eşitliğinden $k=0$ veya $k=1$ bulunur; toplam $1$'dir."
+},
+{
+"id": "12-0541",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$f(x)=x^3-6x^2+9x$ olduğuna göre $f'(\\log_2x)=0$ denkleminin köklerinin çarpımı kaçtır?",
+"o": [
+"$4$",
+"$16$",
+"$10$",
+"$3$",
+"$9$"
+],
+"c": 1,
+"a": "$f'(t)=3(t-1)(t-3)=0$. $\\log_2x=1$ ise $x=2$, $\\log_2x=3$ ise $x=8$. Çarpım $16$."
+},
+{
+"id": "12-0655",
+"konu": "12.1.3",
+"zorluk": 2,
+"s": "$f(x)=x^3-3x$ olduğuna göre $\\log_2\\left(f'(x)\\right)<7$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+"o": [
+"$5$",
+"$13$",
+"$12$",
+"$10$",
+"$6$"
+],
+"c": 3,
+"a": "$f'(x)=3x^2-3$ ve $0<3x^2-3<128$ olmalı. Buradan $1<x^2<\\dfrac{131}{3}$, $|x|\\in\\{2,3,4,5,6\\}$: $10$ tam sayı."
+},
+{
+"id": "12-0021",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$3^{x}+3^{2-x}=10$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?",
+"o": [
+"$1$",
+"$9$",
+"$0$",
+"$3$",
+"$2$"
+],
+"c": 4,
+"a": "$3^{x}=t$ olsun. $t+\\dfrac{9}{t}=10$ ise $t^{2}-10t+9=0$ ve $t=1$ veya $t=9$ olur. Buradan $x=0$ veya $x=2$; toplam $2$ bulunur."
+},
+{
+"id": "12-0022",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$\\log_{2}(x^{2}-3x)\\leq 2$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$2$",
+"$5$",
+"$1$",
+"$4$",
+"$3$"
+],
+"c": 0,
+"a": "Önce $x^{2}-3x>0$ olmalıdır: $x<0$ veya $x>3$. Ayrıca $x^{2}-3x\\leq 4$ ise $-1\\leq x\\leq 4$ olur. Ortak çözüm $[-1,0)\\cup(3,4]$ olup tam sayılar $-1$ ve $4$'tür."
+},
+{
+"id": "12-0099",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$\\log_{2}x+\\log_{x}2=\\dfrac{5}{2}$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?",
+"o": [
+"$5$",
+"$4$",
+"$2 \\sqrt{2}$",
+"$8$",
+"$4 \\sqrt{2}$"
+],
+"c": 4,
+"a": "$t=\\log_{2}x$ olsun. $t+\\dfrac{1}{t}=\\dfrac{5}{2}$ ise $t=2$ ya da $t=\\dfrac{1}{2}$ olur. Buradan $x=4$ ve $x=\\sqrt{2}$ bulunur; çarpım $4\\sqrt{2}$ olur."
+},
+{
+"id": "12-0101",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$3^{x}+3^{x+1}+3^{x+2}=351$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$27$",
+"$13$",
+"$4$",
+"$2$",
+"$3$"
+],
+"c": 4,
+"a": "$3^{x}(1+3+9)=351$ ise $3^{x}=27$ ve $x=3$ bulunur."
+},
+{
+"id": "12-0102",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$4^{x}-3\\cdot2^{x}-4\\leq0$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[0,2]$",
+"$(0,4]$",
+"$(-\\infty,2]$",
+"$(-\\infty,4]$",
+"$[2,\\infty)$"
+],
+"c": 2,
+"a": "$t=2^{x}>0$ için $t^{2}-3t-4\\leq0$ ise $(t-4)(t+1)\\leq0$ ve $0<t\\leq4$ olur. $2^{x}\\leq4$ ise $x\\leq2$ bulunur."
+},
+{
+"id": "12-0182",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$4^{x}-2^{x+2}+m=0$ denkleminin iki farklı gerçek kökü olması için $m$'nin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+"o": [
+"$1$",
+"$4$",
+"$10$",
+"$6$",
+"$0$"
+],
+"c": 3,
+"a": "$t=2^{x}>0$ ile $t^{2}-4t+m=0$ iki farklı pozitif kök vermeli. $\\Delta=16-4m>0$ ise $m<4$; kökler çarpımı $m>0$ ve toplamı $4>0$. $0<m<4$: $1+2+3=6$."
+},
+{
+"id": "12-0183",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "Bir deneyde $X$ türü bakterilerin sayısı $t$ saat sonra $500\\cdot2^{t/3}$, $Y$ türü bakterilerin sayısı $2000\\cdot2^{t/6}$ olarak modelleniyor. İki türün sayıları kaç saat sonra eşit olur?",
+"o": [
+"$6$",
+"$12$",
+"$24$",
+"$2$",
+"$4$"
+],
+"c": 1,
+"a": "$500\\cdot2^{t/3}=2000\\cdot2^{t/6}$ ise $2^{t/3-t/6}=4$, yani $2^{t/6}=2^{2}$. Buradan $t=12$ saat."
+},
+{
+"id": "12-0184",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$3^{x}\\cdot9^{y}=243$ ve $\\log_{2}(x+y)=2$ olduğuna göre $x\\cdot y$ kaçtır?",
+"o": [
+"$-3$",
+"$3$",
+"$-5$",
+"$0$",
+"$4$"
+],
+"c": 1,
+"a": "$3^{x+2y}=3^{5}$ ise $x+2y=5$. $\\log_{2}(x+y)=2$ ise $x+y=4$. Çıkarınca $y=1$, $x=3$. $xy=3$."
+},
+{
+"id": "12-0548",
+"konu": "12.1.3",
+"zorluk": 3,
+"s": "$y=4^x$ grafiği $12$ birim yukarı ötelenerek $g$, $y=2^x$ grafiği $3$ birim sola ötelenerek $h$ grafiği elde ediliyor. Buna göre $g(x)\\le h(x)$ eşitsizliğinin çözüm kümesi hangisidir?",
+"o": [
+"$[1,\\,\\log_2 6]$",
+"Boş küme",
+"$[1,\\,3]$",
+"$[2,\\,6]$",
+"$(-\\infty,\\,1]\\cup[\\log_2 6,\\,\\infty)$"
+],
+"c": 0,
+"a": "$4^x+12\\le2^{x+3}$; $t=2^x$ ile $t^2-8t+12\\le0$, $2\\le t\\le6$. Buradan $1\\le x\\le\\log_26$."
+}
+]

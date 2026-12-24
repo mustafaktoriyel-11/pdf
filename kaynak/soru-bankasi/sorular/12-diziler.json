@@ -1,0 +1,744 @@
+[
+{
+"id": "12-0023",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Genel terimi $a_{n}=3n-2$ olan dizinin $10$. terimi kaçtır?",
+"o": [
+"$31$",
+"$28$",
+"$30$",
+"$32$",
+"$25$"
+],
+"c": 1,
+"a": "$a_{10}=3\\cdot 10-2=28$ bulunur."
+},
+{
+"id": "12-0024",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Bir aritmetik dizide $a_{3}=11$ ve $a_{7}=23$ olduğuna göre $a_{20}$ kaçtır?",
+"o": [
+"$57$",
+"$60$",
+"$62$",
+"$59$",
+"$65$"
+],
+"c": 2,
+"a": "$a_{7}-a_{3}=4d=12$ ise $d=3$ olur. $a_{1}=11-2\\cdot 3=5$ ve $a_{20}=5+19\\cdot 3=62$ bulunur."
+},
+{
+"id": "12-0027",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Bir aritmetik dizide $a_{4}+a_{10}=44$ olduğuna göre $a_{7}$ kaçtır?",
+"o": [
+"$20$",
+"$22$",
+"$24$",
+"$44$",
+"$11$"
+],
+"c": 1,
+"a": "$a_{4}+a_{10}=2a_{7}$ olduğundan $a_{7}=\\dfrac{44}{2}=22$ bulunur."
+},
+{
+"id": "12-0105",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Genel terimi $a_{n}=n^{2}-3n$ olan dizinin $5$. terimi kaçtır?",
+"o": [
+"$15$",
+"$5$",
+"$12$",
+"$10$",
+"$20$"
+],
+"c": 3,
+"a": "$a_{5}=25-15=10$ bulunur."
+},
+{
+"id": "12-0106",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "$4,9,14,19,\\ldots$ aritmetik dizisinin $12$. terimi kaçtır?",
+"o": [
+"$60$",
+"$64$",
+"$59$",
+"$54$",
+"$55$"
+],
+"c": 2,
+"a": "İlk terim $4$, ortak fark $5$'tir. $a_{12}=4+11\\cdot5=59$ olur."
+},
+{
+"id": "12-0107",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "$2,6,18,\\ldots$ geometrik dizisinin $5$. terimi kaçtır?",
+"o": [
+"$54$",
+"$108$",
+"$96$",
+"$162$",
+"$486$"
+],
+"c": 3,
+"a": "Ortak çarpan $3$'tür. $a_{5}=2\\cdot3^{4}=162$ olur."
+},
+{
+"id": "12-0185",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Aşağıdaki kurallardan hangisi bir dizi tanımlar?",
+"o": [
+"$a_{n}=\\dfrac{1}{n-3}$, $n\\in\\mathbb{Z}^{+}$",
+"$a_{n}=n^{2}$, $n\\in\\mathbb{Z}$",
+"$a_{n}=\\dfrac{n}{n+2}$, $n\\in\\mathbb{Z}^{+}$",
+"$a_{n}=2n+1$, $n\\in\\mathbb{R}$",
+"$a_{n}=\\sqrt{n-5}$, $n\\in\\mathbb{Z}^{+}$"
+],
+"c": 2,
+"a": "Dizi, tanım kümesi pozitif tam sayılar olan bir fonksiyondur ve her $n\\in\\mathbb{Z}^{+}$ için tanımlı olmalıdır. $\\dfrac{n}{n+2}$ her pozitif tam sayıda tanımlıdır. Diğerlerinde tanım kümesi uygun değildir ya da kural bazı $n$ için tanımsızdır."
+},
+{
+"id": "12-0186",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "$a_{n}=(2m-6)n+m+1$ genel terimli dizi sabit dizi olduğuna göre $a_{5}$ kaçtır?",
+"o": [
+"$20$",
+"$0$",
+"$3$",
+"$4$",
+"$-40$"
+],
+"c": 3,
+"a": "Sabit dizide $n$'nin katsayısı $0$ olmalı: $2m-6=0$, $m=3$. Bu durumda $a_{n}=m+1=4$ ve $a_{5}=4$."
+},
+{
+"id": "12-0187",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "$a_{n}=(p+2)n+q$ ve $b_{n}=5n+2p$ dizileri eşit olduğuna göre $p+q$ kaçtır?",
+"o": [
+"$3$",
+"$15$",
+"$9$",
+"$21$",
+"$12$"
+],
+"c": 2,
+"a": "Eşit dizilerde karşılıklı terimler eşittir: $p+2=5$ ve $q=2p$. $p=3$, $q=6$; $p+q=9$."
+},
+{
+"id": "12-0188",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Şekilde bir dizinin ilk dört teriminin grafiği verilmiştir. Bu dizinin genel terimi aşağıdakilerden hangisidir?",
+"o": [
+"$a_{n}=2n+1$",
+"$a_{n}=n+2$",
+"$a_{n}=2n+3$",
+"$a_{n}=3n$",
+"$a_{n}=2^{n}+1$"
+],
+"c": 0,
+"a": "Noktalar $(1,3)$, $(2,5)$, $(3,7)$, $(4,9)$'dur. Terimler arası fark sabit $2$, ilk terim $3$: $a_{n}=3+(n-1)\\cdot2=2n+1$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M95 216V16M115 216V16M135 216V16M155 216V16M175 216V16M195 216V16M95 216H195M95 196H195M95 176H195M95 156H195M95 136H195M95 116H195M95 96H195M95 76H195M95 56H195M95 36H195M95 16H195\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"115\" y1=\"213.5\" x2=\"115\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"135\" y1=\"213.5\" x2=\"135\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"155\" y1=\"213.5\" x2=\"155\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"155\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"175\" y1=\"213.5\" x2=\"175\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"175\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"195\" y1=\"213.5\" x2=\"195\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"92.5\" y1=\"196\" x2=\"97.5\" y2=\"196\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"199\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"92.5\" y1=\"176\" x2=\"97.5\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"179\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"92.5\" y1=\"156\" x2=\"97.5\" y2=\"156\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"159\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"92.5\" y1=\"136\" x2=\"97.5\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"139\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"92.5\" y1=\"116\" x2=\"97.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"92.5\" y1=\"96\" x2=\"97.5\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"99\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"92.5\" y1=\"76\" x2=\"97.5\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"79\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"92.5\" y1=\"56\" x2=\"97.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"59\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"92.5\" y1=\"36\" x2=\"97.5\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"39\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"92.5\" y1=\"16\" x2=\"97.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"91\" y1=\"216\" x2=\"205\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"95\" y1=\"220\" x2=\"95\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"90\" y=\"227\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"209,216 202,213 202,219\" fill=\"#141B3F\"/><polygon points=\"95,2 92,9 98,9\" fill=\"#141B3F\"/><text x=\"207\" y=\"210\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"101\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><circle cx=\"115\" cy=\"156\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"135\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"155\" cy=\"76\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"175\" cy=\"36\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "12-0189",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Aşağıdaki genel terimlerden hangisi bir aritmetik dizi belirtir?",
+"o": [
+"$a_{n}=\\ln e^{n+1}$",
+"$a_{n}=n^{2}$",
+"$a_{n}=e^{n}$",
+"$a_{n}=\\ln n$",
+"$a_{n}=\\dfrac{n+1}{n}$"
+],
+"c": 0,
+"a": "$a_{n}=\\ln e^{n+1}=n+1$ olur ve $a_{n+1}-a_{n}=1$ sabittir. $e^{n}$ geometrik dizidir; $\\ln n$, $n^{2}$ ve $\\dfrac{n+1}{n}$ için ardışık farklar sabit değildir."
+},
+{
+"id": "12-0202",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "İlk terimi $3$ ve ikinci terimi $24$ olan bir geometrik dizinin $a_{n}$ terimleri için $b_{n}=\\log_{2}a_{n}$ dizisinin ortak farkı kaçtır?",
+"o": [
+"$3$",
+"$\\log_{2}24$",
+"$21$",
+"$\\log_{2}3$",
+"$8$"
+],
+"c": 0,
+"a": "Ortak çarpan $r=\\dfrac{24}{3}=8$. $b_{n+1}-b_{n}=\\log_{2}\\dfrac{a_{n+1}}{a_{n}}=\\log_{2}8=3$."
+},
+{
+"id": "12-0314",
+"konu": "12.2.1",
+"zorluk": 1,
+"s": "Bir aritmetik dizinin ilk terimi $\\log_2 3$, ikinci terimi $\\log_2 6$'dır. Buna göre bu dizinin $5$. terimi aşağıdakilerden hangisidir?",
+"o": [
+"$\\log_2 48$",
+"$\\log_2 24$",
+"$\\log_2 243$",
+"$\\log_2 96$",
+"$\\log_2 15$"
+],
+"c": 0,
+"a": "Ortak fark $\\log_2 6-\\log_2 3=1$'dir. $a_5=\\log_2 3+4=\\log_2 48$."
+},
+{
+"id": "12-0025",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "İlk terimi $5$, ortak farkı $3$ olan aritmetik dizinin ilk $20$ teriminin toplamı kaçtır?",
+"o": [
+"$335$",
+"$620$",
+"$670$",
+"$1340$",
+"$640$"
+],
+"c": 2,
+"a": "$S_{20}=\\dfrac{20}{2}\\,[2\\cdot 5+19\\cdot 3]=10\\cdot 67=670$ bulunur."
+},
+{
+"id": "12-0026",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir geometrik dizide $a_{2}=6$ ve $a_{5}=162$ olduğuna göre $a_{6}$ kaçtır?",
+"o": [
+"$480$",
+"$324$",
+"$486$",
+"$1458$",
+"$243$"
+],
+"c": 2,
+"a": "$\\dfrac{a_{5}}{a_{2}}=r^{3}=27$ ise $r=3$ olur. $a_{1}=\\dfrac{6}{3}=2$ ve $a_{6}=2\\cdot 3^{5}=486$ bulunur."
+},
+{
+"id": "12-0028",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Genel terimi $a_{n}=\\dfrac{2n+1}{n+3}$ olan dizinin kaçıncı terimi $\\dfrac{3}{2}$'dir?",
+"o": [
+"$8$",
+"$7$",
+"$6$",
+"$9$",
+"$5$"
+],
+"c": 1,
+"a": "$\\dfrac{2n+1}{n+3}=\\dfrac{3}{2}$ ise $4n+2=3n+9$ olur. Buradan $n=7$ bulunur."
+},
+{
+"id": "12-0029",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$3+6+12+24+\\dots$ geometrik dizisinin ilk $8$ teriminin toplamı kaçtır?",
+"o": [
+"$381$",
+"$765$",
+"$768$",
+"$1533$",
+"$510$"
+],
+"c": 1,
+"a": "İlk terim $3$, ortak çarpan $2$'dir. $S_{8}=3\\cdot\\dfrac{2^{8}-1}{2-1}=3\\cdot 255=765$ bulunur."
+},
+{
+"id": "12-0030",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$a_{1}=1$ ve $a_{n+1}=a_{n}+2n$ ($n\\geq 1$) eşitliğiyle tanımlanan dizinin $5$. terimi kaçtır?",
+"o": [
+"$21$",
+"$17$",
+"$19$",
+"$31$",
+"$25$"
+],
+"c": 0,
+"a": "$a_{2}=1+2=3$, $a_{3}=3+4=7$, $a_{4}=7+6=13$, $a_{5}=13+8=21$ bulunur."
+},
+{
+"id": "12-0108",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$5$ ile $41$ arasına $8$ terim eklenerek aritmetik dizi oluşturuluyor. Dizinin ortak farkı kaçtır?",
+"o": [
+"$5$",
+"$3$",
+"$6$",
+"$\\dfrac{9}{2}$",
+"$4$"
+],
+"c": 4,
+"a": "Toplam $10$ terim olur; $41=5+9d$ ise $d=4$ bulunur."
+},
+{
+"id": "12-0110",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir aritmetik dizide $a_{5}=14$ olduğuna göre ilk $9$ terimin toplamı kaçtır?",
+"o": [
+"$252$",
+"$126$",
+"$63$",
+"$112$",
+"$140$"
+],
+"c": 1,
+"a": "$S_{9}=9\\cdot a_{5}=9\\cdot14=126$ olur (ortadaki terim ile terim sayısının çarpımı)."
+},
+{
+"id": "12-0111",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$7,12,17,\\ldots,102$ aritmetik dizisinde kaç terim vardır?",
+"o": [
+"$20$",
+"$22$",
+"$19$",
+"$21$",
+"$18$"
+],
+"c": 0,
+"a": "$102=7+(n-1)\\cdot5$ ise $n-1=19$ ve $n=20$ bulunur."
+},
+{
+"id": "12-0112",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir geometrik dizide $a_{3}=12$ ve $a_{6}=96$ olduğuna göre ilk $6$ terimin toplamı kaçtır?",
+"o": [
+"$186$",
+"$192$",
+"$189$",
+"$93$",
+"$378$"
+],
+"c": 2,
+"a": "$r^{3}=\\dfrac{96}{12}=8$ ve $r=2$ olur; $a_{1}=3$ bulunur. $S_{6}=3\\cdot\\dfrac{2^{6}-1}{2-1}=189$ olur."
+},
+{
+"id": "12-0114",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Genel terimi $a_{n}=\\dfrac{3n-1}{n+2}$ olan dizinin kaç terimi $2$'den küçüktür?",
+"o": [
+"$6$",
+"$4$",
+"$3$",
+"$5$",
+"$2$"
+],
+"c": 1,
+"a": "$\\dfrac{3n-1}{n+2}<2$ ise $3n-1<2n+4$ ve $n<5$ olur. $n=1,2,3,4$ için $4$ terim vardır."
+},
+{
+"id": "12-0115",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir dizinin ilk $n$ teriminin toplamı $S_{n}=2^{n}-1$ ile veriliyor. Bu dizinin $5$. terimi kaçtır?",
+"o": [
+"$32$",
+"$15$",
+"$8$",
+"$31$",
+"$16$"
+],
+"c": 4,
+"a": "$a_{5}=S_{5}-S_{4}=31-15=16$ olur."
+},
+{
+"id": "12-0117",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$a_{1}=2$ ve $a_{n+1}=3a_{n}-1$ ($n\\geq1$) bağıntısıyla tanımlanan dizinin $4$. terimi kaçtır?",
+"o": [
+"$38$",
+"$40$",
+"$122$",
+"$41$",
+"$14$"
+],
+"c": 3,
+"a": "$a_{2}=3\\cdot2-1=5$, $a_{3}=3\\cdot5-1=14$, $a_{4}=3\\cdot14-1=41$ bulunur."
+},
+{
+"id": "12-0190",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Şekildeki örüntü eş kibrit çöpleriyle oluşturulmuştur; her adımda şekle sağdan iki kareli bir sütun ekleniyor. $190$ kibrit çöpüyle bu örüntünün en çok kaçıncı şekli tek başına yapılabilir?",
+"o": [
+"$38$",
+"$63$",
+"$46$",
+"$37$",
+"$23$"
+],
+"c": 3,
+"a": "$n.$ şekilde $3n$ yatay ve $2(n+1)$ dikey çöp vardır: $a_{n}=5n+2$. $5n+2\\le190$ ise $n\\le37{,}6$. En çok $37.$ şekil yapılabilir.",
+"sekil": "<svg viewBox=\"0 0 238.4 109\"><line x1=\"24\" y1=\"66.8\" x2=\"24\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"44.4\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"66.8\" x2=\"46.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"44.4\" x2=\"46.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"66.8\" x2=\"46.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"44.4\" x2=\"46.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"46.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"66.8\" x2=\"74.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"44.4\" x2=\"74.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"66.8\" x2=\"96.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"44.4\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"119.2\" y1=\"66.8\" x2=\"119.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"119.2\" y1=\"44.4\" x2=\"119.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"66.8\" x2=\"96.8\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"66.8\" x2=\"119.2\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"44.4\" x2=\"96.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"44.4\" x2=\"119.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"22\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"22\" x2=\"119.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"147.2\" y1=\"66.8\" x2=\"147.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"147.2\" y1=\"44.4\" x2=\"147.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"66.8\" x2=\"169.6\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"44.4\" x2=\"169.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"66.8\" x2=\"192\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"44.4\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"214.4\" y1=\"66.8\" x2=\"214.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"214.4\" y1=\"44.4\" x2=\"214.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"147.2\" y1=\"66.8\" x2=\"169.6\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"66.8\" x2=\"192\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"66.8\" x2=\"214.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"147.2\" y1=\"44.4\" x2=\"169.6\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"44.4\" x2=\"192\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"44.4\" x2=\"214.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"147.2\" y1=\"22\" x2=\"169.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"22\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"214.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"74.4\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"74.4\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"74.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"96.8\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"96.8\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"96.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"119.2\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"119.2\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"119.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"147.2\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"147.2\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"147.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"169.6\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"169.6\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"169.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"214.4\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"214.4\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"214.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"35.2\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. şekil</text><text x=\"96.8\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. şekil</text><text x=\"180.8\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. şekil</text></svg>"
+},
+{
+"id": "12-0191",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$a_{1}=2$, $a_{2}=3$ ve $n\\ge1$ için $a_{n+2}=a_{n+1}-a_{n}$ bağıntısıyla tanımlanan dizinin $2026.$ terimi kaçtır?",
+"o": [
+"$3$",
+"$-2$",
+"$2$",
+"$1$",
+"$-1$"
+],
+"c": 1,
+"a": "Terimler: $2,3,1,-2,-3,-1,2,3,\\dots$ Dizi $6$ terimde bir tekrarlar. $2026=6\\cdot337+4$ olduğundan $a_{2026}=a_{4}=-2$."
+},
+{
+"id": "12-0192",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Toplamları $18$ olan üç pozitif sayı artan bir aritmetik dizinin ardışık terimleridir. Üçüncü sayıya $1$ eklenirse üç sayı geometrik dizinin ardışık terimleri olur. Başlangıçtaki üç sayının çarpımı kaçtır?",
+"o": [
+"$210$",
+"$216$",
+"$144$",
+"$162$",
+"$192$"
+],
+"c": 4,
+"a": "Sayılar $6-d$, $6$, $6+d$ olsun. $6^{2}=(6-d)(7+d)$ ise $d^{2}+d-6=0$, $d=2$ ya da $d=-3$. Dizi artan olduğundan $d=2$: $4,6,8$. Çarpım $192$."
+},
+{
+"id": "12-0193",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Tabloda bir dizinin ilk $n$ teriminin toplamı $S_{n}$ verilmiştir. Buna göre $a_{1}+a_{4}$ kaçtır?",
+"o": [
+"$33$",
+"$15$",
+"$12$",
+"$9$",
+"$21$"
+],
+"c": 1,
+"a": "$a_{1}=S_{1}=6$. $a_{4}=S_{4}-S_{3}=27-18=9$. Toplam $15$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İlk n terim toplamı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">27</text></svg>"
+},
+{
+"id": "12-0194",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir aritmetik dizide $a_{3}=31$ ve $a_{7}=15$ olduğuna göre bu dizinin ilk $n$ teriminin toplamı $S_{n}$'in en büyük olduğu $n$ değeri kaçtır?",
+"o": [
+"$11$",
+"$21$",
+"$9$",
+"$20$",
+"$10$"
+],
+"c": 4,
+"a": "$d=\\dfrac{15-31}{4}=-4$, $a_{1}=39$, $a_{n}=43-4n$. $a_{10}=3>0$ ve $a_{11}=-1<0$ olduğundan pozitif terimlerin hepsi toplanınca $S_{n}$ en büyük olur: $n=10$."
+},
+{
+"id": "12-0195",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir salonda ilk sırada $7$ koltuk vardır ve sonraki her sırada bir öncekinden $3$ fazla koltuk bulunmaktadır. Son sırada $49$ koltuk olduğuna göre salonda toplam kaç koltuk vardır?",
+"o": [
+"$420$",
+"$840$",
+"$343$",
+"$392$",
+"$735$"
+],
+"c": 0,
+"a": "$7+(n-1)\\cdot3=49$ ise $n=15$ sıra vardır. Toplam $\\dfrac{15(7+49)}{2}=420$."
+},
+{
+"id": "12-0196",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Ela bir kitabın ilk gün $10$ sayfasını, sonraki her gün bir önceki günden $2$ sayfa fazlasını okuyor. Kaan aynı gün başlayıp her gün $22$ sayfa okuyor. İkisinin o güne kadar okuduğu toplam sayfa sayıları kaçıncı günün sonunda eşit olur?",
+"o": [
+"$12$",
+"$2$",
+"$7$",
+"$13$",
+"$6$"
+],
+"c": 3,
+"a": "Ela $n$ günde $\\dfrac{n(2\\cdot10+(n-1)\\cdot2)}{2}=n(n+9)$ sayfa, Kaan $22n$ sayfa okur. $n(n+9)=22n$ ve $n>0$ ise $n=13$."
+},
+{
+"id": "12-0197",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Bir top $128$ cm yükseklikten yere bırakılıyor. Top her yere çarpışından sonra bir önceki yüksekliğin yarısı kadar yükseliyor. Top $5.$ kez yere çarptığı ana kadar toplam kaç cm yol almıştır?",
+"o": [
+"$240$",
+"$248$",
+"$368$",
+"$376$",
+"$496$"
+],
+"c": 2,
+"a": "İlk düşüş $128$ cm. Sonra $64,32,16,8$ cm yükselip aynı miktarda düşer: $128+2(64+32+16+8)=128+240=368$ cm."
+},
+{
+"id": "12-0198",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$F_{1}=F_{2}=1$ ve $n\\ge3$ için $F_{n}=F_{n-1}+F_{n-2}$ ile tanımlanan Fibonacci dizisinde $F_{11}=89$ ve $F_{12}=144$ olduğuna göre $F_{9}$ kaçtır?",
+"o": [
+"$55$",
+"$34$",
+"$-34$",
+"$21$",
+"$233$"
+],
+"c": 1,
+"a": "$F_{10}=F_{12}-F_{11}=55$. $F_{9}=F_{11}-F_{10}=89-55=34$."
+},
+{
+"id": "12-0321",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$2\\cos x=-1$ denkleminin pozitif kökleri küçükten büyüğe sıralanarak $(a_n)$ dizisi oluşturuluyor. Buna göre $a_5$ kaçtır?",
+"o": [
+"$\\dfrac{13\\pi}{3}$",
+"$\\dfrac{10\\pi}{3}$",
+"$\\dfrac{26\\pi}{3}$",
+"$\\dfrac{16\\pi}{3}$",
+"$\\dfrac{14\\pi}{3}$"
+],
+"c": 4,
+"a": "Kökler sırasıyla $\\dfrac{2\\pi}{3}$, $\\dfrac{4\\pi}{3}$, $\\dfrac{8\\pi}{3}$, $\\dfrac{10\\pi}{3}$, $\\dfrac{14\\pi}{3}$ olur. $a_5=\\dfrac{14\\pi}{3}$."
+},
+{
+"id": "12-0433",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$(a_n)$ aritmetik dizisinde $a_1=3$'tür. $\\lim\\limits_{x\\to a_4}\\dfrac{x^2-(a_4)^2}{x-a_4}=30$ olduğuna göre dizinin ortak farkı kaçtır?",
+"o": [
+"$9$",
+"$3$",
+"$5$",
+"$12$",
+"$4$"
+],
+"c": 4,
+"a": "Limit $x+a_4$ ifadesinden $2a_4=30$ olur, $a_4=15$. $3+3d=15$, $d=4$."
+},
+{
+"id": "12-0540",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "$f(x)=x^2+3x$ olmak üzere bir $(a_n)$ dizisi $a_n=f'(n)$ biçiminde tanımlanıyor. Bu dizinin ilk $10$ teriminin toplamı kaçtır?",
+"o": [
+"$23$",
+"$140$",
+"$550$",
+"$110$",
+"$230$"
+],
+"c": 1,
+"a": "$a_n=2n+3$ aritmetik dizidir: $a_1=5$, $a_{10}=23$. Toplam $\\dfrac{10\\cdot(5+23)}{2}=140$."
+},
+{
+"id": "12-0544",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Pozitif terimli bir $(a_n)$ geometrik dizisinin bazı terimlerinin $2$ tabanında logaritmaları tabloda verilmiştir. Buna göre $a_1+a_2+a_3+a_4$ toplamı kaçtır?",
+"o": [
+"$170$",
+"$128$",
+"$85$",
+"$16$",
+"$120$"
+],
+"c": 0,
+"a": "$\\log_2a_n$ aritmetik dizidir: $\\log_2a_n=2n-1$. Terimler $2$, $8$, $32$, $128$; toplam $170$.",
+"sekil": "<svg viewBox=\"0 0 290 50\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">7</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">log₂ aₙ</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text></svg>"
+},
+{
+"id": "12-0656",
+"konu": "12.2.1",
+"zorluk": 2,
+"s": "Genel terimi $a_n=n^3-12n^2+36n+5$ olan dizinin ilk $8$ teriminden en büyüğü ile en küçüğünün farkı kaçtır?",
+"o": [
+"$32$",
+"$5$",
+"$37$",
+"$27$",
+"$25$"
+],
+"c": 0,
+"a": "$f(x)=x^3-12x^2+36x+5$ için $f'(x)=3(x-2)(x-6)$. $a_2=37$, $a_6=5$, $a_1=30$, $a_8=37$. Fark $37-5=32$."
+},
+{
+"id": "12-0031",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Bir dizinin ilk $n$ teriminin toplamı $S_{n}=n^{2}+4n$ ile veriliyor. Bu dizinin $10$. terimi kaçtır?",
+"o": [
+"$21$",
+"$23$",
+"$140$",
+"$24$",
+"$25$"
+],
+"c": 1,
+"a": "$a_{10}=S_{10}-S_{9}=(100+40)-(81+36)=140-117=23$ bulunur."
+},
+{
+"id": "12-0109",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "$3$ ile $192$ arasına $5$ pozitif terim eklenerek geometrik dizi oluşturuluyor. Eklenen terimlerin toplamı kaçtır?",
+"o": [
+"$93$",
+"$381$",
+"$192$",
+"$189$",
+"$186$"
+],
+"c": 4,
+"a": "Toplam $7$ terim vardır; $192=3r^{6}$ ise $r^{6}=64$ ve terimler pozitif olduğundan $r=2$ olur. Eklenen terimler $6,12,24,48,96$ ve toplamları $186$'dır."
+},
+{
+"id": "12-0113",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Toplamları $27$, çarpımları $693$ olan üç sayı bir aritmetik dizinin ardışık terimleridir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"$11$",
+"$12$",
+"$9$",
+"$13$",
+"$15$"
+],
+"c": 0,
+"a": "Sayılar $9-d,\\ 9,\\ 9+d$ olsun. $9(81-d^{2})=693$ ise $d^{2}=4$ ve sayılar $7,9,11$ olur. En büyük sayı $11$'dir."
+},
+{
+"id": "12-0116",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Bir aritmetik dizinin ilk $5$ teriminin toplamı $40$, ilk $10$ teriminin toplamı $155$'tir. Bu dizinin $20$. terimi kaçtır?",
+"o": [
+"$65$",
+"$57$",
+"$59$",
+"$62$",
+"$56$"
+],
+"c": 2,
+"a": "$S_{5}=5a_{1}+10d=40$ ve $S_{10}=10a_{1}+45d=155$ denklemlerinden $a_{1}=2$, $d=3$ bulunur. $a_{20}=2+19\\cdot3=59$ olur."
+},
+{
+"id": "12-0199",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Tabloda $(a_{n})$ ve $(b_{n})$ aritmetik dizilerinin ilk dört terimi verilmiştir. $(a_{n})$ dizisinin ilk $60$ terimi arasında $(b_{n})$ dizisinin de terimi olan kaç terim vardır?",
+"o": [
+"$11$",
+"$13$",
+"$12$",
+"$21$",
+"$10$"
+],
+"c": 2,
+"a": "$a_{n}=3n+2$, $b_{n}=5n-3$. Ortak terimler $17$ ile başlar, fark $3$ ile $5$'in ortak katı $15$'tir: $17+15(k-1)$. $a_{60}=182$ ve $17+15\\cdot11=182$ olduğundan $k\\le12$: $12$ terim.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">a dizisi</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">b dizisi</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text></svg>"
+},
+{
+"id": "12-0200",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Pozitif tam sayılar, tabloda ilk dört grubu gösterildiği biçimde, $k.$ grupta $k$ sayı olacak şekilde gruplanıyor. $15.$ gruptaki sayıların toplamı kaçtır?",
+"o": [
+"$1\\,695$",
+"$1\\,680$",
+"$1\\,379$",
+"$7\\,260$",
+"$3\\,390$"
+],
+"c": 0,
+"a": "İlk $14$ grupta $\\dfrac{14\\cdot15}{2}=105$ sayı vardır. $15.$ grup $106$'dan $120$'ye kadardır: $\\dfrac{15(106+120)}{2}=1\\,695$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Grup</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayılar</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2, 3</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4, 5, 6</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7, 8, 9, 10</text></svg>"
+},
+{
+"id": "12-0201",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Artan bir aritmetik dizide $a_{2}+a_{6}=28$ ve $a_{2}\\cdot a_{6}=192$ olduğuna göre $a_{10}$ kaçtır?",
+"o": [
+"$21$",
+"$24$",
+"$20$",
+"$8$",
+"$26$"
+],
+"c": 2,
+"a": "$a_{2}+a_{6}=28$ ve $a_{2}a_{6}=192$ ise sayılar $12$ ve $16$'dır. Dizi artan: $a_{2}=12$, $a_{6}=16$, $4d=4$, $d=1$. $a_{10}=a_{6}+4d=20$."
+},
+{
+"id": "12-0323",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Ortak farkı pozitif olan bir aritmetik dizide $a_1+a_2+a_3=6$ ve $2^{a_1}+2^{a_2}+2^{a_3}=21$ olduğuna göre $a_{10}$ kaçtır?",
+"o": [
+"$34$",
+"$16$",
+"$-14$",
+"$18$",
+"$20$"
+],
+"c": 3,
+"a": "$a_2=2$'dir. $t=2^d$ için $\\dfrac4t+4+4t=21$, $t=4$ (çünkü $d>0$). $d=2$, $a_1=0$ ve $a_{10}=18$."
+},
+{
+"id": "12-0324",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Her nokta önce $y=x$ doğrusuna göre yansıtılıp sonra $2$ birim sağa ötelenerek bir sonraki nokta bulunuyor. Şekilde $P_1$, $P_2$ ve $P_3$ noktaları verilmiştir. Buna göre $P_{15}$ noktasının koordinatları çarpımı kaçtır?",
+"o": [
+"$255$",
+"$289$",
+"$225$",
+"$31$",
+"$323$"
+],
+"c": 0,
+"a": "Tek sıradaki noktalar $(3,1)$, $(5,3)$, $(7,5)$ biçiminde ikişer artar. $P_{15}$ sekizinci tek noktadır: $(17,15)$. Çarpım $255$.",
+"sekil": "<svg viewBox=\"0 0 302 210.6\"><path d=\"M26 194.6V16M61.7 194.6V16M97.4 194.6V16M133.1 194.6V16M168.9 194.6V16M204.6 194.6V16M240.3 194.6V16M276 194.6V16M26 194.6H276M26 158.9H276M26 123.1H276M26 87.4H276M26 51.7H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"61.7\" y1=\"192.1\" x2=\"61.7\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"97.4\" y1=\"192.1\" x2=\"97.4\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"97.4\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"133.1\" y1=\"192.1\" x2=\"133.1\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"133.1\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"168.9\" y1=\"192.1\" x2=\"168.9\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"168.9\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"204.6\" y1=\"192.1\" x2=\"204.6\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"204.6\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"240.3\" y1=\"192.1\" x2=\"240.3\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"240.3\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"276\" y1=\"192.1\" x2=\"276\" y2=\"197.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"206.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"23.5\" y1=\"158.9\" x2=\"28.5\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"161.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"123.1\" x2=\"28.5\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"126.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"23.5\" y1=\"87.4\" x2=\"28.5\" y2=\"87.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"90.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"23.5\" y1=\"51.7\" x2=\"28.5\" y2=\"51.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"54.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"22\" y1=\"194.6\" x2=\"286\" y2=\"194.6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"198.6\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"205.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,194.6 283,191.6 283,197.6\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"188.6\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><circle cx=\"133.1\" cy=\"158.9\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"138.1\" y=\"153.9\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P₁</text><circle cx=\"133.1\" cy=\"87.4\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"138.1\" y=\"82.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P₂</text><circle cx=\"204.6\" cy=\"87.4\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"209.6\" y=\"82.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P₃</text></svg>"
+},
+{
+"id": "12-0437",
+"konu": "12.2.1",
+"zorluk": 3,
+"s": "Genel terimi $a_n=2^{n-3}$ olan dizinin ilk $n$ teriminin çarpımı $1024$'ten büyüktür. Buna göre $n$ en az kaçtır?",
+"o": [
+"$10$",
+"$14$",
+"$13$",
+"$8$",
+"$7$"
+],
+"c": 3,
+"a": "Çarpım $2^{-2-1+\\ldots+(n-3)}=2^{\\dfrac{n(n-5)}{2}}$ olur. $\\dfrac{n(n-5)}{2}>10$ koşulu $n=7$ için sağlanmaz (üs $7$), $n=8$ için sağlanır (üs $12$)."
+}
+]
