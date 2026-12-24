@@ -8,7 +8,8 @@ Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriy
 - Tasarım onaylandı: ekranda tek soru, 10'arlık testler, numara şeridi, sonuç, "yanlışlarımı tekrar çöz", listeleme. **Tasarımı yeniden açma.**
 - Tarihi gelmemiş (`ilk`) sorular da konur; oyunu bozacağı itirazı yersiz.
 - PDF değil, web yazısı. Modüle (odak deposu) dokunulmaz, sorular yalnızca kopyalanır.
-- Her parti **yayından önce ona gösterilir**, açık onayı olmadan `--yayinla` çalıştırılmaz.
+- **24 Aralık 15:16: Partiler yayından önce ona GÖSTERİLMEZ, onay beklenmez.** Deneme (`yayin.py` `--yayinla`’sız) hatasızsa doğrudan yayınla, sonunda adresleri ve çıkarılan/düzeltilen soruları kısaca yaz. Deneme hata verirse yayınlama, ona söyle.
+- Oturumu **Sonnet** ile aç; Opus gerekmez.
 - Kısa ve düz konuş, kendi kafana göre kapsam değiştirme.
 
 ## Kurulum
@@ -31,8 +32,8 @@ Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
    - `HATIRLATMA`: 3-5 kısa kural, `$...$` ile. Bunları ana model okur; yeni yazılan tek metin budur.
 4. `python3 uret.py <ad>` ve `python3 dene.py <ad>` → `TAMAM` demeli. 320 genişlikte tek tük taşma önemsiz.
 5. Ana model konu başına bir görüntüye bakar: en çok şekilli test (`/tmp/dene/<ad>-test<k>.png`). Çizgiye binen, okunmayan yazı varsa `SEKIL` ile düzelt; küçük kusuru bırak.
-6. Mustafa'ya iki görüntü ve kısa liste (konu, soru sayısı, çıkarılan/düzeltilen). Onay iste.
-7. `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, siteye yazmaz), onaydan sonra aynı komut `--yayinla` ile. Her satır `TAMAM` olmalı.
+6. `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, siteye yazmaz). `SONUÇ: success` ise aynı komut `--yayinla` ile; her satır `TAMAM` ya da `ATLANDI` olmalı.
+7. Bir yazıya WebFetch ile bak, açılıyor mu.
 8. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console).
 
 ## Blogger yazı açma sınırı

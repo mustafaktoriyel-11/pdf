@@ -1,5 +1,5 @@
 """python3 yayin.py <ad> [<ad>...]          deneme: hiçbir şey yazmaz, yalnız denetler
-python3 yayin.py <ad> [<ad>...] --yayinla  Mustafa onayladıktan sonra: yazıları açar, sınıf sayfasını günceller, main'i eşitler"""
+python3 yayin.py <ad> [<ad>...] --yayinla  deneme hatasızsa: yazıları açar, sınıf sayfasını günceller, main'i eşitler"""
 import sys,json,subprocess,hashlib,time
 from ortak import *
 D='claude/baslik-guncelleme-1223'; ad=[x for x in sys.argv[1:] if x[0]!='-']; yay='--yayinla' in sys.argv
