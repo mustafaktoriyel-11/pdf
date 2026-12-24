@@ -8,7 +8,9 @@ import json, os, shutil, html, datetime
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://pdf.mustafaktoriyel.com/'
 BLOG = 'https://www.mustafaktoriyel.com'
-GRUP = {'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS'}
+GRUP = {'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS', '5. Sınıf': '5. Sınıf Matematik'}
+ORTA = ('LGS', '5. Sınıf', '6. Sınıf', '7. Sınıf', '8. Sınıf')     # ortaokul: liseyle karışmaz
+KONU = ('TYT', 'AYT') + ORTA
 e = lambda s: html.escape(str(s), quote=True)
 
 def etiket(p):
@@ -64,13 +66,13 @@ def sayfa(p, L):
     by = {q['id']: q for q in L}
     url = f"{SITE}k/{p['id']}/"
     kan = kanonik(p, url)
-    baslik = p['baslik'] if not p.get('sinav') in ('TYT', 'AYT', 'LGS') else f"{p['sinav']} {p['baslik']}"
+    baslik = p['baslik'] if not p.get('sinav') in KONU else f"{p['sinav']} {p['baslik']}"
     sbaslik = f"{baslik} ({ogretim_yili(p)})" if p.get('sinif') else baslik      # <title>/og:title
     il = by.get(p.get('ilgili'))
     grup = [q for q in L if q['sinav'] == p['sinav'] and q['id'] != p['id']]
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": baslik, "description": aciklama(p),
           "url": url, "inLanguage": "tr", "learningResourceType": p['tur'], "educationalLevel": GRUP.get(p['sinav'], p['sinav']),
-          "about": p['unite'] if p.get('sinav') in ('TYT', 'AYT', 'LGS') else p['ders'], "isAccessibleForFree": True,
+          "about": p['unite'] if p.get('sinav') in KONU else p['ders'], "isAccessibleForFree": True,
           "image": SITE + p['kapak'], "encoding": {"@type": "MediaObject", "contentUrl": SITE + p['dosya'], "encodingFormat": "application/pdf"},
           "author": {"@type": "Person", "@id": BLOG + "/#mustafa", "name": "Mustafa Gökdemir", "url": BLOG + "/"},
           "publisher": {"@type": "Organization", "@id": BLOG + "/#org", "name": "MustaFaktoriyel"}}
@@ -87,9 +89,9 @@ def sayfa(p, L):
         {"@type": "ListItem", "position": 2, "name": GRUP.get(p['sinav'], p['sinav']), "item": SITE + '?s=' + p['sinav']},
         {"@type": "ListItem", "position": 3, "name": p['baslik'], "item": url}]}
     bol = ''.join(f'<li>{e(b)}</li>' for b in p.get('bolumler', []))
-    sinif_ = ' class="mf-lgs"' if p['sinav'] == 'LGS' else ''
+    sinif_ = ' class="mf-lgs"' if p['sinav'] in ORTA else ''
     css_ = '?v=251226b' if sinif_ else ''
-    kok = '../../?s=LGS' if p['sinav'] == 'LGS' else '../../'
+    kok = '../../?s=LGS' if p['sinav'] in ORTA else '../../'
     bilgi = [e(p['tur'])] + ([f"{p['soru']} soru"] if p.get('soru') else []) + ([f"{p['sure_dk']} dk"] if p.get('sure_dk') else []) + [f"{p['sayfa']} sayfa"]
     diger = ''.join(f'<li><a href="../{e(q["id"])}/">{e(q["baslik"])}</a></li>' for q in grup)
     return f'''<!DOCTYPE html>
