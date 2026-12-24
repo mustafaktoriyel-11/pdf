@@ -153,6 +153,7 @@ Y=f'''<p style="text-align:center"><a href="{OZU}"><img src="https://pdf.mustafa
 <p><strong>Önce bunları bil:</strong></p>
 <ul>
 <li><a href="{W}/2026/11/denklem-cozme-konu-ozeti-ve-30-yeni.html">Denklem Çözme</a>: bilinmeyen süreyi bulmak için</li>
+<li><a href="{W}/2026/12/sayi-ve-kesir-problemleri-cumleyi.html">Sayı ve Kesir Problemleri</a>: cümleyi denkleme çevirme</li>
 <li><a href="{W}/2026/11/rasyonel-saylar-konu-ozeti-30-yeni.html">Rasyonel Sayılar</a>: kesirleri toplama ve çıkarma</li>
 <li><a href="{W}/2026/11/oran-orant-konu-ozeti-30-yeni-nesil-soru.html">Oran Orantı</a>: hız ile süre, işçi ile gün ilişkisi</li>
 <li><a href="{W}/2026/10/ebob-ve-ekok-konu-ozeti-ve-30-yeni.html">EBOB ve EKOK</a>: işe birim verme</li>
