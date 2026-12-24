@@ -24,6 +24,8 @@ SIRA = {
  'LGS': ['Çarpanlar ve Katlar','Üslü İfadeler','Kareköklü İfadeler','Veri Analizi','Olasılık',
          'Cebirsel İfadeler ve Özdeşlikler','Doğrusal Denklemler','Eşitsizlikler','Üçgenler','Eşlik ve Benzerlik',
          'Dönüşüm Geometrisi','Geometrik Cisimler'],
+ '5. Sınıf': ['Geometrik Şekiller','Doğal Sayılar','Çevre ve Alan','Kesirler ve Yüzde','İstatistiksel Araştırma',
+              'Cebirsel Düşünme','Veriden Olasılığa'],
 }
 
 YAZILI = r'(?:(\d+)\.\s*Dönem\s+)?(\d+)\.\s*Yazılı'
@@ -46,6 +48,10 @@ def coz(yol):
     if os.path.basename(yol).startswith('lgs-'):        # ortaokul: "8. Sınıf Matematik • Konu"
         m = re.match(r'(LGS|\d+\.\s*Sınıf)\s+(.+)', sol)
         m = m and re.match(r'(LGS) (.+)', 'LGS ' + m.group(2))
+    ort = re.match(r'([5-8])-sinif-.+-(konu-ozeti|yeni-nesil-test)\.pdf$', os.path.basename(yol))
+    if ort and 'hazirlik' not in yol and '-yazili' not in yol:   # ortaokul konu paketi: sınav alanı "5. Sınıf", id dosya adından
+        m = re.match(r'([5-8]\. Sınıf) (.+)', re.sub(r'\s+', ' ', sol))
+    else: ort = None
     d = {'sayfa': sayfa, 'boyut_kb': round(os.path.getsize(yol)/1024)}
     test = 'test' in os.path.basename(yol).lower()   # dosya adında Test/Testi geçiyorsa test, yoksa konu özeti
     if m:
@@ -60,6 +66,7 @@ def coz(yol):
         d['bolumler'] = [x.strip() for x in ' '.join(alt).split('•') if x.strip()]
         d['id'] = slug(d['sinav']+'-'+konu+('-yeni-nesil-test' if test else '-konu-ozeti'))
         d['klasor'] = d['sinav'].lower()
+        if ort: d['id'] = os.path.basename(yol)[:-4]; d['klasor'] = ort.group(1)
     else:
         s = re.match(r'(\d+)\.\s*Sınıf\s+(.+)', sol)
         # dönem ve yazılı no: ilk sayfadaki "[N. Dönem] M. Yazılıya Hazırlık" başlığından (dönem yoksa 1)
@@ -90,7 +97,7 @@ def kapak(pdf, hedef):
     Image.open(on+'.png').convert('RGB').save(hedef, quality=80); os.remove(on+'.png')
 
 def sirala(p):
-    g = {'TYT':0,'AYT':1,'LGS':3}.get(p['sinav'], 2)
+    g = {'TYT':0,'AYT':1,'LGS':3,'8. Sınıf':4,'7. Sınıf':5,'6. Sınıf':6,'5. Sınıf':7}.get(p['sinav'], 2)
     s = SIRA.get(p['sinav'], [])
     if p['unite'] in s: k = s.index(p['unite'])
     else:

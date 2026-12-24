@@ -4,7 +4,9 @@
   var izgara=document.getElementById('izgara'),bos=document.getElementById('bos'),hata=document.getElementById('hata'),
       ara=document.getElementById('ara'),durum=document.getElementById('durum'),cipler=document.getElementById('cipler');
   var liste=[],filtre='';
-  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'Ortaokul · LGS'};
+  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf'};
+  /* Ortaokul: LGS (8. sınıf) ve sınıf adıyla kayıtlı konular. ?s=LGS hepsini, ?s=5. Sınıf yalnız o sınıfı gösterir. */
+  function orta(s){return s==='LGS'||/^[5-8]\. Sınıf$/.test(s);}
   function tr(s){return String(s||'').toLocaleLowerCase('tr');}
   function boyut(kb){return kb>=1024?(kb/1024).toLocaleString('tr',{maximumFractionDigits:1})+' MB':kb+' KB';}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
@@ -28,8 +30,8 @@
     var q=tr(ara.value.trim()),n=0,son=null;
     izgara.textContent='';
     liste.forEach(function(p){
-      if((p.sinav==='LGS')!==(filtre==='LGS'))return;   /* ortaokul ve lise hiç karışmaz */
-      if(filtre&&p.sinav!==filtre)return;
+      if(orta(p.sinav)!==orta(filtre))return;   /* ortaokul ve lise hiç karışmaz */
+      if(filtre&&filtre!=='LGS'&&p.sinav!==filtre)return;
       if(q){var h=tr([p.baslik,p.unite,p.ders,p.tur,p.sinav,p.sinif?p.sinif+'. sınıf':''].concat(p.bolumler||[]).join(' '));if(h.indexOf(q)<0)return;}
       if(p.sinav!==son){son=p.sinav;var gl=el('li','grup');gl.appendChild(el('h2','',GRUP[p.sinav]||p.sinav));izgara.appendChild(gl);}
       izgara.appendChild(kart(p));n++;
@@ -49,14 +51,15 @@
   }
   ara.addEventListener('input',ciz);
   (function(){var u=new URLSearchParams(location.search);var s=u.get('s');if(s&&GRUP[s])filtre=s;if(u.get('q'))ara.value=u.get('q');})();
-  if(filtre==='LGS'){
+  if(orta(filtre)){
+    var ob=filtre==='LGS'?'Ortaokul · LGS PDF\'leri':filtre+' Matematik PDF\'leri';
     document.documentElement.classList.add('mf-lgs');
     cipler.hidden=true;
     var h1=document.querySelector('main h1'),alt=document.querySelector('main .alt'),logo=document.querySelector('.logo');
-    if(h1)h1.textContent='Ortaokul · LGS PDF\'leri';
+    if(h1)h1.textContent=ob;
     if(alt)alt.textContent='Konu özetleri ve yeni nesil testler. Tarayıcıda oku ya da indir.';
-    if(logo)logo.href='https://www.mustafaktoriyel.com/p/lgs.html';
-    document.title='Ortaokul · LGS PDF\'leri | MustaFaktoriyel';
+    if(logo)logo.href='https://www.mustafaktoriyel.com/p/'+(filtre==='LGS'?'lgs':filtre.charAt(0)+'-sinif-matematik')+'.html';
+    document.title=ob+' | MustaFaktoriyel';
   }
   fetch('liste.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     liste=j.pdfler||[];sec(filtre);

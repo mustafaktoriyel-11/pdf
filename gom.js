@@ -71,7 +71,7 @@
   function gece(){return document.documentElement.classList.contains('mf-gece');}
   try{new MutationObserver(function(){cerceveler.forEach(function(f){try{f.contentWindow.postMessage({mfPdf:'tema',gece:gece()},'*');}catch(e){}});}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
   /* Ortaokul (LGS) ve lise PDF'leri karışmaz: tema ortaokul sayfalarında <html>'e mf-oo sınıfını koyar. */
-  function ortaPdf(p){return p.sinav==='LGS';}
+  function ortaPdf(p){return p.sinav==='LGS'||/^[5-8]\. Sınıf$/.test(p.sinav||'');}
   function ortaSayfa(){return document.documentElement.classList.contains('mf-oo');}
   function ayni(L){return L.filter(function(p){return ortaPdf(p)===ortaSayfa();});}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
