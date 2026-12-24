@@ -4,7 +4,7 @@ const ID=qs.get('d')||'';
 const GOM=qs.get('gom')==='1';
 // PDF sayfasının rengi sitenin gece modundan bağımsızdır: hep açık başlar, koyu seçilirse hatırlanır.
 (function(){
-  const h=document.documentElement,b=$('renk');
+  const h=document.documentElement,b=$('renk');if(!b)return; // önbellekteki eski sayfa
   function yaz(){const k=h.classList.contains('pdf-koyu'),t=k?'Açık renge dön':'Koyu renk yap';b.setAttribute('aria-pressed',k);b.setAttribute('aria-label',t);b.title=t;b.querySelector('.ar-et').textContent=t;}
   b.addEventListener('click',()=>{const k=h.classList.toggle('pdf-koyu');try{k?localStorage.setItem('mf-pdf-renk','koyu'):localStorage.removeItem('mf-pdf-renk');}catch(e){}yaz();});
   yaz();
@@ -258,7 +258,7 @@ else basla();
     }else{
       ac(false);daha.hidden=true;
       ic.insertBefore(g1,g2);
-      g2.insertBefore($('paylas'),$('renk'));
+      g2.insertBefore($('paylas'),$('renk')||$('tam'));
       g2.insertBefore($('yeni'),daha);
     }
   }
