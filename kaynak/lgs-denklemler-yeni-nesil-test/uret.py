@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import TEMALAR, Graf, kesir
 
-PID = 'lgs-denklemler-yeni-nesil-test'
+PID = 'lgs-dogrusal-denklemler-yeni-nesil-test'
 K, KK, DOLGU, ACIK, KOYU = '#007A91', '#00525F', '#d4eef2', '#ecf9fb', '#222'
 A_ = '#a86400'
 

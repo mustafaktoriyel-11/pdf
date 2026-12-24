@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
 
-PID = 'lgs-denklemler-konu-ozeti'
+PID = 'lgs-dogrusal-denklemler-konu-ozeti'
 k = kesir
 # tema renkleri: ana = turkuaz, ikinci vurgu = amber
 K, KK, KA, A, AA, KOYU, SOLUK = '#007A91', '#00525F', '#c9ecf1', '#a86400', '#ffe6a8', '#222', '#5f7378'

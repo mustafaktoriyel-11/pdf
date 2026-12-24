@@ -12,7 +12,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import TEMALAR, kesir
 from sekil import *
 
-PID = 'lgs-eslik-yeni-nesil-test'
+PID = 'lgs-eslik-ve-benzerlik-yeni-nesil-test'
 ES, BZ = '≅', '∼'
 
 

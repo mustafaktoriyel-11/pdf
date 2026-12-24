@@ -10,7 +10,7 @@ from ayt_ozet import *
 from sekil import *
 from sekil import svg, yazi, cz, daire
 
-PID = 'lgs-eslik-konu-ozeti'
+PID = 'lgs-eslik-ve-benzerlik-konu-ozeti'
 ES, BZ = '≅', '∼'
 SAYAC = [0]
 

@@ -8,7 +8,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import *
 from sekil import *
 
-PID = 'lgs-cisimler-konu-ozeti'
+PID = 'lgs-geometrik-cisimler-konu-ozeti'
 SOLUK = '#5f7378'
 SAYAC = [0]
 

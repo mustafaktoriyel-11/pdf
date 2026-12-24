@@ -9,7 +9,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import TEMALAR, kesir, kok
 from math import isqrt
 
-PID = 'lgs-karekoklu-yeni-nesil-test'
+PID = 'lgs-karekoklu-ifadeler-yeni-nesil-test'
 K, KK, DOLGU, ACIK, KOYU = '#007A91', '#00525F', '#d4eef2', '#ecf9fb', '#222'
 
 

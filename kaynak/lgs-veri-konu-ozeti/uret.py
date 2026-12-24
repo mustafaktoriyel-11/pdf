@@ -7,7 +7,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import *
 from grafik import K, KK, AMBER, AK, MOR, KOYU, SOLUK, STIL, yazi, cz, dik, cubuk, anahtar, sutun, cizgi, pasta
 
-PID = 'lgs-veri-konu-ozeti'
+PID = 'lgs-veri-analizi-konu-ozeti'
 ACIK, DOLGU = '#ecf9fb', '#c9ecf1'
 SAYAC = [0]
 

@@ -11,7 +11,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import TEMALAR
 from sekil import *
 
-PID = 'lgs-cisimler-yeni-nesil-test'
+PID = 'lgs-geometrik-cisimler-yeni-nesil-test'
 P3 = 3  # sorularda π = 3
 
 SORU = []

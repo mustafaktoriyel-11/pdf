@@ -10,7 +10,7 @@ sys.dont_write_bytecode = True
 from ayt_ozet import TEMALAR
 from grafik import K, KK, AMBER, AK, MOR, KOYU, SOLUK, STIL, yazi, cz, dik, cubuk, anahtar, sutun, cizgi, pasta, dik_aci
 
-PID = 'lgs-veri-yeni-nesil-test'
+PID = 'lgs-veri-analizi-yeni-nesil-test'
 LILA = '#ece6f6'
 
 
