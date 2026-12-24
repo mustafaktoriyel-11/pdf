@@ -1,4 +1,4 @@
-import {kalemKur} from './kalem.js?v=241224c';
+import {kalemKur} from './kalem.js?v=241224d';
 const $=id=>document.getElementById(id);
 const qs=new URLSearchParams(location.search);
 const ID=qs.get('d')||'';
@@ -117,6 +117,10 @@ async function basla(){
     obs=new IntersectionObserver(es=>{es.forEach(e=>{const s=sayfalar[+e.target.dataset.i];if(e.isIntersecting){aktif.set(s,1);ciz(s);}else{aktif.delete(s);}});},{root:$('kap'),rootMargin:'100% 0px'});
     sayfalar.forEach(s=>obs.observe(s.el));
     guncelleSayi();
+    if(GOM&&$('ciz')&&window.PointerEvent&&window.indexedDB){ // yazının içinde: tam sayfada kalemle aç
+      const b=$('ciz');b.hidden=false;b.removeAttribute('aria-pressed');b.setAttribute('aria-label','Üzerine yaz (tam ekranda açılır)');b.title='Üzerine yaz';b.querySelector('.ar-et').textContent='Üzerine yaz';
+      b.addEventListener('click',()=>{window.open(new URL('?d='+encodeURIComponent(m.id)+'&ciz=1&yazi=1',location.href).href,'_top');});
+    }
     if(!GOM&&window.PointerEvent&&window.indexedDB){
       kalem=kalemKur({id:m.id,kap:$('kap'),sayfalar,olay:{sayfa:()=>simdiki}});
       const b=$('ciz');if(b){b.hidden=false;const yz=()=>{const a=kalem.acikMi();b.setAttribute('aria-pressed',a);b.setAttribute('aria-label',a?'Çizimi bitir':'Üzerine yaz');b.title=a?'Çizimi bitir':'Üzerine yaz';b.querySelector('.ar-et').textContent=a?'Bitir':'Üzerine yaz';};
@@ -270,7 +274,7 @@ else basla();
   function ac(a){menu.hidden=!a;daha.setAttribute('aria-expanded',a?'true':'false');}
   function yerlestir(){
     if(mq.matches){
-      [g1,$('paylas'),$('yeni')].concat(!GOM&&$('ciz')?[$('indir')]:[]).forEach(e=>menu.appendChild(e));
+      [g1,$('paylas'),$('yeni')].concat($('ciz')?[$('indir')]:[]).forEach(e=>menu.appendChild(e));
       daha.hidden=false;
     }else{
       ac(false);daha.hidden=true;
@@ -281,7 +285,7 @@ else basla();
     }
   }
   // siteden gelen geri düğmesiyle yazısına döner
-  if(!GOM&&/^https:\/\/(www\.)?mustafaktoriyel\.com\//.test(document.referrer)&&history.length>1){$('geri').setAttribute('aria-label','Yazıya dön');$('geri').title='Yazıya dön';$('geri').addEventListener('click',e=>{e.preventDefault();history.back();});}
+  if(!GOM&&(qs.get('yazi')==='1'||/^https:\/\/(www\.)?mustafaktoriyel\.com\//.test(document.referrer))&&history.length>1){$('geri').setAttribute('aria-label','Yazıya dön');$('geri').title='Yazıya dön';$('geri').addEventListener('click',e=>{e.preventDefault();history.back();});}
   daha.addEventListener('click',e=>{e.stopPropagation();const a=menu.hidden;ac(a);if(a){const f=menu.querySelector('button:not(:disabled),a[href]:not([hidden])');if(f)f.focus();}});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){ac(false);daha.focus();}});
   document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target)&&e.target!==daha&&!daha.contains(e.target))ac(false);});
