@@ -5,3 +5,4 @@
 - Eşitsizlikler: paket bitti, denetim geçti. Kusur: soru 5 ve 11 aynı aileden.
 - Doğrusal Denklemler: paket bitti, denetim geçti. Kusur: S3 şekli ölçekli değil; S18-19 özet örneklerine uzaktan benziyor.
 - Olasılık: paket bitti, denetim geçti.
+- Geometrik Cisimler: paket bitti, denetim geçti (r/a=α/360 program dışı bulunup çıkarıldı).
