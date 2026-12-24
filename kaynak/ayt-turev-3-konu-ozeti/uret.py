@@ -1,0 +1,265 @@
+"""AYT Türev 3 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+import os, sys
+D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(D, '..', 'ortak'))
+sys.dont_write_bytecode = True
+from ayt_ozet import *
+from math import pi, hypot
+
+PID = 'ayt-turev-3-konu-ozeti'
+T = turev
+T2 = lambda f, x, h=1e-4: (f(x + h) - 2 * f(x) + f(x - h)) / h ** 2
+def aralik(a, b, n=60000): return [a + (b - a) * i / n for i in range(n + 1)]
+def svg(w, h, ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{ic}</svg>'
+def yz(x, y, m, renk=LACIVERT, boy=13, hiza='middle'):
+    return (f'<text x="{x}" y="{y}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+# ================= 1. Kapalı aralıkta en büyük - en küçük =================
+f1 = lambda x: (x ** 3 / 3 - 3 * x * x + 8 * x) / 2 - .2     # tepe x = 2, çukur x = 4
+assert yakin(T(f1, 2), 0) and yakin(T(f1, 4), 0)
+a, b = .6, 6
+g = Graf(-.6, 6.9, -.5, 6.4, 46, 14)
+g.egri(f1, a, b)
+for x in (2, 4):
+    g.parca((x - .6, f1(x)), (x + .6, f1(x)), TURUNCU, 2.2)
+for x, ad in ((a, 'a'), (2, 'c'), (4, 'd'), (b, 'b')):
+    g.kilavuz(x, f1(x)); g.isaret_x(x, ad)
+for x in (2, 4): g.nokta(x, f1(x))
+assert max(f1(x) for x in (a, 2, 4, b)) == f1(b) and min(f1(x) for x in (a, 2, 4, b)) == f1(a)
+g.nokta(a, f1(a), KIRMIZI); g.nokta(b, f1(b), YESIL)
+g.yazi(b, f1(b), 'en büyük', YESIL, 12, 'end', dx=-12, dy=-2)
+g.yazi(a, f1(a), 'en küçük', KIRMIZI, 10.5, 'start', dx=3, dy=14)
+g.yazi(2, f1(2), 'f′ = 0', TURUNCU, 12, dy=-9)
+g.yazi(4, f1(4), 'f′ = 0', TURUNCU, 12, dy=-10)
+G1 = g.svg()
+
+h1 = lambda x: x ** 3 - 3 * x * x - 6
+assert yakin(max(h1(x) for x in aralik(-1, 4)), 10, 1e-6)
+h2 = lambda x: x + 4 / x
+degerler = [h2(x) for x in aralik(1, 5)]
+assert [n for n in range(-20, 21) if min(degerler) - 1e-9 <= n <= max(degerler) + 1e-9] == [4, 5]
+B1 = kutu(1, 'En Büyük ve En Küçük Değer', '[a, b]’de sürekli f için f′ = 0 noktaları ile uç noktalardaki değerleri karşılaştır.',
+    G1,
+    ornek(1, 'f(x) = x³ − 3x² + k fonksiyonunun [−1, 4] aralığındaki en büyük değeri 10 ise k kaçtır?',
+          ['f′ = 0: x = 0, 2. f(−1) = f(2) = k − 4', 'f(0) = k, f(4) = k + 16 = 10'], 'k = −6'),
+    ornek(2, f"f(x) = x + {kesir(4, 'x')} fonksiyonu [1, 5] aralığında kaç farklı tam sayı değeri alır?",
+          ['f′ = 0: x = 2. f(1) = 5, f(2) = 4, f(5) = 5,8', 'Değerler [4; 5,8]: 4 ve 5'], '2'),
+    hata('[0, 3]’te f(x) = (x − 1)²', 'En büyük f(1) = 0', 'Uçta: f(3) = 4'))
+
+# ================= 2. Optimizasyon adımları =================
+def adim(n, ad, alt):
+    return (f'<div class="formul" style="flex-direction:column;gap:0;font-size:14px;line-height:19px;padding:2px 10px">'
+            f'<span>{n}. {ad}</span><span style="font-weight:400;font-size:12.5px">{alt}</span></div>')
+adimlar = ('<div style="display:grid;grid-template-columns:auto auto;gap:6px">' + adim(1, 'Değişken seç', 'x ve aralığı')
+           + adim(2, 'Fonksiyon kur', 'koşulu kullan, tek değişken') + adim(3, 'Türevi sıfırla', 'f′(x) = 0')
+           + adim(4, 'Kontrol et', 'işaret tablosu, uçlar') + '</div>')
+p = lambda x: 4 - (x - 3) ** 2
+g = Graf(-.6, 6.2, -.6, 4.9, 40, 18)
+g.egri(p, 1, 5)
+g.parca((2, 4), (4, 4), TURUNCU, 2.4); g.kilavuz(3, 4); g.nokta(3, 4)
+g.isaret_x(3, 'x₀')
+g.yazi(3, 4, 'f′(x₀) = 0', TURUNCU, 12, dy=-10)
+g.yazi(1.6, 2.4, 'f′ &gt; 0', YESIL, 12, 'end')
+g.yazi(4.4, 2.4, 'f′ &lt; 0', KIRMIZI, 12, 'start')
+G2 = g.svg()
+
+pr = lambda a: a * a * (9 - 2 * a)        # 8a + 4h = 36  =>  h = 9 - 2a
+assert yakin(max(pr(a) for a in aralik(0, 4.5)), 27, 1e-5) and yakin(pr(3), 27)
+kare = lambda x: (x / 4) ** 2 + ((40 - x) / 4) ** 2
+assert yakin(min(kare(x) for x in aralik(0, 40)), 50, 1e-5)
+B2 = kutu(2, 'Optimizasyon Adımları', '“En çok, en az” soruluyorsa büyüklüğü tek değişkenli fonksiyon yap.',
+    f'<div class="yandan">{adimlar}{G2}</div>',
+    ornek(1, 'Ayrıtlarının uzunlukları toplamı 36 cm olan bir kare dik prizmanın hacmi en çok kaç cm³ olabilir?',
+          ['8a + 4h = 36, V = a²(9 − 2a)', 'V′ = 18a − 6a² = 0, a = 3'], 'V(3) = 27'),
+    ornek(2, '40 cm’lik tel iki parçaya kesilip her parçadan bir kare yapılıyor. Alanlar toplamı en az kaç cm²’dir?',
+          ['A = (x² + (40 − x)²) / 16', 'A′ = 0, x = 20'], '50'),
+    hata('Soru hacmin en büyüğünü istiyor', 'Cevap: a = 3', 'Cevap: V(3) = 27'))
+
+# ================= 3. Geometrik optimizasyon =================
+def c(x1, y1, x2, y2, renk='#222', k=1.4, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+# karton: a = 120 px, x = 20 px
+kart = '<rect x="22" y="20" width="120" height="120" fill="#e8edff" stroke="#1e3fd8" stroke-width="2"/>'
+for X, Y in ((22, 20), (122, 20), (22, 120), (122, 120)):
+    kart += f'<rect x="{X}" y="{Y}" width="20" height="20" fill="#fff" stroke="{KIRMIZI}" stroke-width="1.4" stroke-dasharray="4 3"/>'
+kart += yz(82, 13, 'a') + yz(12, 35, 'x') + yz(32, 156, 'x') + yz(82, 85, 'a − 2x')
+# nehir kenarı: L = 4x
+neh = ('<rect x="14" y="30" width="144" height="18" fill="#bfe0fa"/>' + yz(86, 43, 'nehir', boy=12)
+       + '<rect x="30" y="48" width="112" height="56" fill="#e6f7ec"/>'
+       + c(30, 48, 30, 104, YESIL, 2.6) + c(142, 48, 142, 104, YESIL, 2.6) + c(30, 104, 142, 104, YESIL, 2.6)
+       + yz(19, 81, 'x') + yz(153, 81, 'x') + yz(86, 124, 'L − 2x'))
+# köşegeni sabit dikdörtgen: kare
+kg = ('<rect x="30" y="30" width="90" height="90" fill="#e8edff" stroke="#1e3fd8" stroke-width="2"/>'
+      + c(30, 120, 120, 30, TURUNCU, 2) + yz(63, 70, 'k', TURUNCU) + yz(75, 140, 'x') + yz(132, 80, 'x'))
+def sek(s, ad, f): return (s, f'<div style="text-align:center">{ad}<br><b style="color:{MAVI};font-size:13.5px">{f}</b></div>')
+sekiller = yanyana(sek(svg(160, 165, kart), 'Köşelerden kare kes', 'en büyük V: x = a/6'),
+                   sek(svg(172, 135, neh), 'Üç kenarı L telle çevir', 'en büyük A: x = L/4'),
+                   sek(svg(150, 148, kg), 'Köşegeni k sabit', 'en büyük alan: kare'))
+kutu_v = lambda x: x * (6 - 2 * x) ** 2
+assert abs(max(aralik(0, 3), key=kutu_v) - 1) < 1e-3
+assert abs(max(aralik(0, 4), key=lambda x: x * (8 - 2 * x)) - 2) < 1e-3
+assert abs(max(aralik(0, 10), key=lambda x: x * (100 - x * x) ** .5) ** 2 - 50) < .01
+assert yakin(min(hypot(x, 14 - x) for x in aralik(0, 14)), 7 * 2 ** .5, 1e-6)
+assert yakin(max(pi * r * r * (15 - r) for r in aralik(0, 15)) / pi, 500, 1e-5)
+B3 = kutu(3, 'Geometrik Optimizasyon', 'Şekli çiz, x’i yerleştir; en kısa uzaklıkta d yerine d²’nin türevini al.',
+    sekiller,
+    ornek(1, 'Çevresi 28 cm olan bir dikdörtgenin köşegeni en az kaç cm olabilir?',
+          ['d² = x² + (14 − x)²', '(d²)′ = 4x − 28 = 0, x = 7'], 'd = 7√2'),
+    ornek(2, 'Çevresi 30 cm olan bir dikdörtgen bir kenarı etrafında döndürülüyor. Oluşan silindirin hacmi en çok kaç cm³’tür?',
+          ['h = 15 − r, V = π(15r² − r³)', 'V′ = π(30r − 3r²) = 0, r = 10'], '500π'),
+    hata('Kesilen x için aralık', 'x &gt; 0 yeter', '0 &lt; x &lt; a/2'))
+
+# ================= 4. İkinci türev ve çukurluk =================
+def cuk(yon, renk):
+    g = Graf(-3, 3.2, -.6, 5.8, 36, 19)
+    f = (lambda x: .5 * x * x + 1) if yon > 0 else (lambda x: 5.2 - .5 * x * x)
+    g.egri(f, -2.5, 2.5, renk, 2.6)
+    for x0 in (-1.6, 1.6):
+        m = T(f, x0)
+        g.parca((x0 - .7, f(x0) - .7 * m), (x0 + .7, f(x0) + .7 * m), TURUNCU, 2)
+        g.nokta(x0, f(x0), renk)
+    sol, sag = (('eğim −', 'eğim +') if yon > 0 else ('eğim +', 'eğim −'))
+    y = .45 if yon > 0 else 1.6
+    g.yazi(-1.5, y, sol, TURUNCU, 12); g.yazi(1.5, y, sag, TURUNCU, 12)
+    return g.svg()
+q = lambda x: x ** 4 + 4 * x ** 3 + 6 * x * x
+assert min(a for a in range(-10, 30) if all(T2(lambda x: x ** 4 + 4 * x ** 3 + a * x * x, x) >= -1e-4 for x in aralik(-6, 6, 1200))) == 6
+r4 = lambda x: x ** 4 - 8 * x * x + 3
+assert yakin(T(r4, 0), 0) and T2(r4, 0) < 0 and r4(0) == 3
+B4 = kutu(4, 'İkinci Türev ve Çukurluk', 'f″ &gt; 0 ise eğim artar: çukur yukarı. f″ &lt; 0 ise eğim azalır: çukur aşağı.',
+    yanyana((cuk(1, YESIL), 'f″ &gt; 0: çukur yukarı (∪)'), (cuk(-1, KIRMIZI), 'f″ &lt; 0: çukur aşağı (∩)'))
+    + formul('f′(a) = 0, f″(a) &gt; 0: yerel min', 'f′(a) = 0, f″(a) &lt; 0: yerel maks'),
+    ornek(1, 'f(x) = x⁴ + 4x³ + ax² her yerde çukur yukarı <span style="white-space:nowrap">(f″(x) ≥ 0)</span> ise a tam sayısı en az kaçtır?',
+          ['f″ = 12x² + 24x + 2a ≥ 0', 'Δ = 576 − 96a ≤ 0, a ≥ 6'], '6'),
+    ornek(2, 'f(x) = x⁴ − 8x² + 3 fonksiyonunun yerel maksimum değeri kaçtır?',
+          ['f′ = 4x³ − 16x = 0: x = −2, 0, 2', 'f″ = 12x² − 16, yalnız f″(0) &lt; 0'], 'f(0) = 3'),
+    hata('f′(a) = 0 ve f″(a) &gt; 0', 'a’da yerel maksimum', 'a’da yerel minimum'))
+
+# ================= 5. Büküm noktası =================
+k3 = lambda x: (x ** 3 - 3 * x) / 1.0
+g = Graf(-2.7, 2.9, -2.8, 3.2, 36, 20)
+g.egri(k3, -2.05, 0, KIRMIZI, 2.6); g.egri(k3, 0, 2.05, YESIL, 2.6)
+g.nokta(0, 0, TURUNCU)
+g.yazi(-1.1, -.9, 'f″ &lt; 0', KIRMIZI, 12)
+g.yazi(1.1, .7, 'f″ &gt; 0', YESIL, 12)
+g.yazi(.25, 1.9, 'büküm', TURUNCU, 12, 'start')
+g.cizgi_px(g.X(.55), g.Y(1.75), g.X(.06), g.Y(.2), TURUNCU, 1.2)
+Ga = g.svg()
+g = Graf(-2.2, 4.2, -.8, 5.8, 36, 20)
+g.egri(lambda x: x ** 4, -1.53, 1.53, MAVI, 2.6); g.nokta(0, 0)
+g.yazi(1.25, .6, 'f(x) = x⁴', MAVI, 12, 'start', dx=6)
+Gb = g.svg()
+
+m3 = lambda x: x ** 3 + 3 * x * x - 4
+assert yakin(T2(m3, -1), 0, 1e-3) and yakin(T(m3, -1), -3)
+m4 = lambda x: x ** 4 - 6 * x ** 3 + 12 * x * x
+assert yakin(T2(m4, 1), 0, 1e-3) and yakin(T2(m4, 2), 0, 1e-3) and T2(m4, .9) > 0 > T2(m4, 1.5) and T2(m4, 2.1) > 0
+assert (m4(2) - m4(1)) / 1 == 9
+B5 = kutu(5, 'Büküm Noktası', 'Grafiğin sürekli olduğu bir noktada f″ işaret değiştiriyorsa orası büküm noktasıdır.',
+    yanyana((Ga, f'{VAR} İşaret değişiyor: büküm var'), (Gb, f'{YOK} f″(0) = 0 ama büküm yok'))
+    + formul(f"f(x) = ax³ + bx² + cx + d için büküm apsisi: x = −{kesir('b', '3a')}"),
+    ornek(1, 'f(x) = x³ + 3x² − 4 grafiğine büküm noktasında çizilen teğetin eğimi kaçtır?',
+          ['f″ = 6x + 6 = 0, x = −1', 'f′(−1) = 3 − 6'], '−3'),
+    ornek(2, 'f(x) = x⁴ − 6x³ + 12x² grafiğinin büküm noktalarından geçen doğrunun eğimi kaçtır?',
+          ['f″ = 12(x − 1)(x − 2) = 0: x = 1, 2', 'f(1) = 7, f(2) = 16'], '9'),
+    hata('f(x) = x⁴, f″(0) = 0', '(0, 0) büküm noktası', 'f″ işaret değiştirmez'))
+
+# ================= 6. f, f′, f″ ilişkisi =================
+F = lambda x: x ** 3 / 3 - x * x
+F1 = lambda x: x * x - 2 * x
+F2 = lambda x: 2 * x - 2
+assert all(yakin(T(F, x), F1(x)) and yakin(T(F1, x), F2(x)) for x in (-1, 0, 1, 2, 3))
+def panel(f, a, b, y0, y1, by, renk, isaretler, noktalar):
+    g = Graf(-1.5, 3.5, y0, y1, 36, by)
+    g.egri(f, a, b, renk, 2.6)
+    for x in isaretler: g.nokta(x, f(x), TURUNCU)
+    for x, ust in noktalar: g.isaret_x(x, ust=ust)
+    return g
+g = panel(F, -1, 3.2, -2.4, 1.8, 23, MAVI, (0, 1, 2), ((1, True), (2, True)))
+g.kilavuz(1, F(1)); g.kilavuz(2, F(2))
+g.yazi(-.15, F(0), 'maks', TURUNCU, 11, 'end', dy=-8); g.yazi(2, F(2), 'min', TURUNCU, 11, dy=18)
+g.yazi(.68, -1.4, 'büküm', TURUNCU, 11, dy=4)
+P1 = g.svg()
+g = panel(F1, -.9, 2.9, -1.8, 3.4, 19, YESIL, (0, 1, 2), ((1, True),))
+g.kilavuz(1, -1); g.yazi(2, 0, '2', '#222', 12, dx=9, dy=15)
+g.yazi(1, -1, 'tepe', TURUNCU, 11, dy=18)
+P2 = g.svg()
+g = panel(F2, -.8, 2.8, -4.2, 4.2, 12, KIRMIZI, (1,), ())
+g.yazi(1, 0, '1', '#222', 12, dx=-9, dy=-7)
+P3 = g.svg()
+
+az = lambda x: x ** 3 / 3 - 3 * x * x
+assert [n for n in range(-20, 21) if T(az, n) < -1e-3 and T2(az, n) > 1e-3] == [4, 5]
+d1 = lambda x: (x - 3) ** 2 * (x + 1)
+assert [n for n in (-1, 3) if d1(n - .01) * d1(n + .01) < 0] == [-1]
+B6 = kutu(6, 'f, f′, f″ İlişkisi', 'f′ işaret değiştirirse f’de ekstremum, f′ ekstremum yaparsa f’de büküm olur.',
+    yanyana((P1, 'f: kübik'), (P2, 'f′: parabol'), (P3, 'f″: doğru'))
+    + '<table class="tb" style="font-size:13px"><tr style="height:24px"><th>İşaret</th><td>f′ &gt; 0</td><td>f′ &lt; 0</td><td>f″ &gt; 0</td><td>f″ &lt; 0</td></tr>'
+      '<tr><th>Anlamı</th><td>f artan</td><td>f azalan</td><td>f′ artan, f ∪</td><td>f′ azalan, f ∩</td></tr></table>',
+    ornek(1, 'f′(x) = x² − 6x ise f’nin hem azalan hem çukur yukarı olduğu aralıkta kaç x tam sayısı vardır?',
+          ['Azalan: 0 &lt; x &lt; 6', 'f″ = 2x − 6 &gt; 0: x &gt; 3. Tam sayılar 4, 5'], '2'),
+    ornek(2, 'f′(x) = (x − 3)² · (x + 1) ise f’nin kaç yerel ekstremumu vardır?',
+          ['x = 3’te f′ işaret değiştirmez.', 'Yalnız x = −1’de (− → +)'], '1'),
+    hata('f′ grafiği x eksenini keserek geçiyor', 'f’nin kökü', 'f’nin ekstremumu'))
+
+# ================= 7. Hareket =================
+def kutucuk(x, w, ust, alt, renk, zemin):
+    return (f'<rect x="{x}" y="6" width="{w}" height="46" rx="10" fill="{zemin}" stroke="{renk}" stroke-width="1.6"/>'
+            + yz(x + w / 2, 27, ust, renk, 15) + yz(x + w / 2, 44, alt, renk, 11.5))
+def ok(x1, y1, x2, renk='#222'):
+    s = 1 if x2 > x1 else -1
+    return c(x1, y1, x2 - 7 * s, y1, renk, 2.4) + f'<path d="M{x2} {y1}l{-9*s} -5v10z" fill="{renk}"/>'
+zincir = (kutucuk(20, 110, 's(t)', 'konum', LACIVERT, '#eef1ff') + ok(140, 29, 190)
+          + kutucuk(200, 130, 'v = s′(t)', 'hız', YESIL, '#eefaf3') + ok(340, 29, 390)
+          + kutucuk(400, 130, 'a = v′(t)', 'ivme', TURUNCU, '#fff5ea'))
+yol = (c(30, 108, 535, 108, '#222', 1.3)
+       + ''.join(c(x, 103, x, 113) for x in (70, 190, 370, 500))
+       + yz(70, 130, 's(0)') + yz(190, 130, 's(t₂)') + yz(370, 130, 's(t₁)') + yz(500, 130, 's(b)')
+       + ok(70, 46, 370, MAVI) + yz(220, 38, 'ileri', MAVI, 12)
+       + ok(370, 68, 190, KIRMIZI) + yz(280, 61, 'geri (v &lt; 0)', KIRMIZI, 12)
+       + ok(190, 90, 500, MAVI) + yz(345, 84, 'ileri', MAVI, 12)
+       + c(370, 46, 370, 68, GRI, 1, True) + c(190, 68, 190, 90, GRI, 1, True))
+yol = yol.replace('y="38"', 'y="38"')
+G7 = svg(550, 56, zincir) + f'<svg class="graf" viewBox="0 26 550 110" width="550" height="110">{yol}</svg>'
+s = lambda t: t ** 3 - 9 * t * t + 15 * t
+zam = aralik(0, 7)
+assert yakin(sum(max(s(u) - s(w), 0) for u, w in zip(zam, zam[1:])), 32, 1e-4)
+assert yakin(min(T(lambda t: t ** 3 - 6 * t * t + 17 * t, t) for t in aralik(0, 6, 6000)), 5, 1e-3)
+B7 = kutu(7, 'Konum, Hız, İvme', 'v = 0 olup işaret değiştirince yön değişir; en büyük, en küçük hızda a = 0’a ve uçlara bak.',
+    G7 + formul('Toplam yol = |s(t₁) − s(0)| + |s(t₂) − s(t₁)| + |s(b) − s(t₂)|'),
+    ornek(1, 's(t) = t³ − 9t² + 15t (m, sn; t ≥ 0) ile hareket eden cisim geri yönde toplam kaç metre yol alır?',
+          ['v = 3(t − 1)(t − 5) &lt; 0: 1 &lt; t &lt; 5', 's(1) = 7, s(5) = −25'], '32 m'),
+    ornek(2, 's(t) = t³ − 6t² + kt (t ≥ 0) hareketinde hızın en küçük değeri 5 m/sn ise k kaçtır?',
+          ['a = 6t − 12 = 0, t = 2', 'v(2) = k − 12 = 5'], 'k = 17'),
+    hata('[0, b]’de toplam yol', '|s(b) − s(0)|', 'Dönüş anlarında böl'))
+
+# ================= 8. En dik nokta ve ekonomi =================
+S = lambda x: -(x - 3) ** 3 / 8 + .9 * (x - 3) + 3
+assert yakin(T2(S, 3), 0, 1e-3) and T(S, 3) > max(T(S, 2.5), T(S, 3.5))
+g = Graf(-.6, 6.6, -.6, 5.8, 34, 20)
+g.egri(S, .5, 5.5)
+m = T(S, 3)
+g.parca((1.4, 3 - 1.6 * m), (4.6, 3 + 1.6 * m), TURUNCU, 2)
+g.kilavuz(3, 3); g.isaret_x(3, 'x₀'); g.nokta(3, 3, TURUNCU)
+g.yazi(2.7, 4, 'en dik yer', TURUNCU, 12, 'end')
+g.yazi(3.4, 2.2, 'f″(x₀) = 0', TURUNCU, 12, 'start')
+G8 = g.svg()
+u = lambda x: x ** 3 - 9 * x * x + 30 * x
+assert abs(min(aralik(-2, 8), key=lambda x: T(u, x)) - 3) < 1e-3 and yakin(T(u, 3), 3) and u(3) == 3 * 3 + 27
+kar = lambda x: x * (100 - x) - (20 * x + 300)
+assert max(kar(x) for x in range(101)) == 1300
+B8 = kutu(8, 'En Dik Nokta ve Ekonomi', 'Eğimin en büyük ya da en küçük değeri istenirse f′’nün türevini al.',
+    yandan(('En dik: f″(x) = 0, işaret değişir', 'Gelir = birim fiyat · adet', 'Kâr = gelir − maliyet',
+            f"Birim maliyet = {kesir('C(x)', 'x')}"), G8).replace('<div class="fs">', '<div class="fs" style="gap:4px">'),
+    ornek(1, 'f(x) = x³ − 9x² + 30x grafiğinin eğimi en küçük olan teğetinin denklemi nedir?',
+          ['f″ = 6x − 18 = 0, x = 3', 'f′(3) = 3, f(3) = 36'], 'y = 3x + 27'),
+    ornek(2, 'x ürünün her biri (100 − x) TL’ye satılıyor, toplam maliyet (20x + 300) TL’dir. Kâr en çok kaç TL olur?',
+          ['K(x) = x(100 − x) − 20x − 300', 'K′ = 80 − 2x = 0, x = 40'], '1300 TL'),
+    hata('En küçük birim maliyet', 'C′(x) = 0', '(C(x)/x)′ = 0'))
+
+yaz(D, PID, 'Türev 3', 'Türev 3 – Konu Özeti',
+    ['En büyük–en küçük', 'Optimizasyon', 'Geometri', 'Çukurluk', 'Büküm', 'f–f′–f″', 'Hareket', 'Ekonomi'],
+    '', 'TÜREV 3', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
