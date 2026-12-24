@@ -1,0 +1,468 @@
+[
+{
+"id": "10-0773",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Hilesiz bir zar atılıyor. Üste gelen sayının $1$'den büyük olduğu bilindiğine göre bu sayının asal olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{5}{6}$",
+"$1$",
+"$\\dfrac{2}{5}$"
+],
+"c": 0,
+"a": "Koşulu sağlayan sonuçlar $2$, $3$, $4$, $5$ ve $6$'dır. Bunlardan $2$, $3$ ve $5$ asaldır; olasılık $\\dfrac35$ olur."
+},
+{
+"id": "10-0774",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Üzerinde $1$'den $25$'e kadar (dahil) tam sayılar yazılı özdeş kartlardan biri rastgele çekiliyor. Çekilen sayının iki basamaklı olduğu bilindiğine göre $5$'in katı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{4}{25}$",
+"$\\dfrac{5}{16}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{4}{15}$",
+"$\\dfrac{4}{5}$"
+],
+"c": 2,
+"a": "İki basamaklı kartlar $10$'dan $25$'e $16$ tanedir. Bunlardan $10$, $15$, $20$ ve $25$ sayıları $5$'in katıdır: $\\dfrac{4}{16}=\\dfrac14$."
+},
+{
+"id": "10-0775",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Tablo, bir sınıftaki öğrencilerin seçtiği kulübü gösteriyor. Rastgele seçilen bir öğrencinin kız olduğu bilindiğine göre satranç kulübünde olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{20}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{3}{10}$",
+"$\\dfrac{3}{7}$",
+"$\\dfrac{3}{8}$"
+],
+"c": 2,
+"a": "Örnek uzay yalnız kızlardır: $6+14=20$ kişi. Bunların $6$'sı satrançtadır, olasılık $\\dfrac{6}{20}=\\dfrac{3}{10}$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satranç</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Müzik</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text></svg>"
+},
+{
+"id": "10-0776",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Şekildeki çark $8$ eş dilime ayrılmıştır. Çevrilen çarkta ibrenin mavi bir dilimde durduğu bilindiğine göre bu dilimdeki sayının çift olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{5}{8}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{2}{5}$"
+],
+"c": 4,
+"a": "Mavi dilimlerde $1$, $2$, $4$, $5$ ve $7$ yazılıdır. Bunlardan $2$ ve $4$ çifttir; olasılık $\\dfrac25$'tir.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><text x=\"97.6\" y=\"46.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"122.5\" y=\"71.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"122.5\" y=\"106.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"97.6\" y=\"131.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"62.4\" y=\"131.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"37.5\" y=\"106.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"37.5\" y=\"71.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"62.4\" y=\"46.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text></svg>"
+},
+{
+"id": "10-0777",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Hilesiz bir $1$ TL ile hilesiz bir $50$ kuruş birlikte atılıyor. Paralardan en az birinin yazı geldiği bilindiğine göre iki paranın farklı yüzlerinin gelme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{2}$",
+"$1$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{2}{3}$"
+],
+"c": 4,
+"a": "Koşulu sağlayan sonuçlar (ilki $1$ TL) yazı-yazı, yazı-tura ve tura-yazıdır. İkisinde yüzler farklıdır: $\\dfrac23$."
+},
+{
+"id": "10-0778",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Bir torbada renkleri dışında özdeş toplar tablodaki gibidir. Art arda iki top, çekilen top geri atılmadan alınıyor. İlk topun beyaz olduğu bilindiğine göre ikinci topun da beyaz olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{5}$",
+"$\\dfrac{4}{9}$",
+"$\\dfrac{2}{15}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{3}{10}$"
+],
+"c": 3,
+"a": "İlk beyaz top çıktıktan sonra torbada $9$ top kalır, bunların $3$'ü beyazdır: $\\dfrac39=\\dfrac13$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Top sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kırmızı</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Beyaz</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "10-0779",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Bir torbadaki renkleri dışında özdeş $3$ mavi ve $5$ sarı toptan ikisi, çekilen top geri atılmadan art arda alınıyor. Şekildeki ağaç şemasında “?” yerine hangi sayı yazılmalıdır?",
+"o": [
+"$\\dfrac{4}{7}$",
+"$\\dfrac{5}{7}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{5}{8}$",
+"$\\dfrac{3}{7}$"
+],
+"c": 0,
+"a": "İlk top sarı ise torbada $7$ top kalır ve bunların $4$'ü sarıdır. Bu yüzden dala $\\dfrac47$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 304 154\"><line x1=\"12\" y1=\"75\" x2=\"104\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"58\" y=\"53\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3/8</text><text x=\"108\" y=\"45\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Mavi</text><line x1=\"136.8\" y1=\"41\" x2=\"212\" y2=\"26\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174.4\" y=\"28.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2/7</text><text x=\"216\" y=\"30\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><line x1=\"136.8\" y1=\"41\" x2=\"212\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174.4\" y=\"61.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5/7</text><text x=\"216\" y=\"60\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Sarı</text><line x1=\"12\" y1=\"75\" x2=\"104\" y2=\"109\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"58\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5/8</text><text x=\"108\" y=\"113\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Sarı</text><line x1=\"136.8\" y1=\"109\" x2=\"212\" y2=\"94\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"216\" y=\"98\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><line x1=\"136.8\" y1=\"109\" x2=\"212\" y2=\"124\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174.4\" y=\"129.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><text x=\"216\" y=\"128\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Sarı</text><circle cx=\"12\" cy=\"75\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1. top - 2. top</text></svg>"
+},
+{
+"id": "10-0780",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "Aşağıdaki durumların hangisinde ikinci olayın olasılığı, birinci olayın gerçekleşmesinden etkilenmez (olaylar bağımsızdır)?",
+"o": [
+"Zar bir kez atılıyor: tek sayı gelmesi, çift sayı gelmesi",
+"Bir sınıftan önce başkan, sonra yardımcı seçiliyor: ilkinin kız, ikincisinin kız olması",
+"Torbadan geri atmadan iki top çekiliyor: ilkinin yeşil, ikincisinin yeşil olması",
+"Desteden geri koymadan iki kart çekiliyor: ilkinin as, ikincisinin as olması",
+"Zar iki kez atılıyor: ilkinde $6$ gelmesi, ikincisinde $6$ gelmesi"
+],
+"c": 4,
+"a": "İki atış birbirini etkilemez; ilk sonuç ne olursa olsun ikinci atışta $6$ gelme olasılığı $\\dfrac16$'dır. Diğerlerinde birinci olay ikincisinin olasılığını değiştirir."
+},
+{
+"id": "10-0797",
+"konu": "10.7.1",
+"zorluk": 1,
+"s": "$36$'nın pozitif bölenlerinin her biri ayrı bir özdeş karta yazılıyor ve kartlardan biri rastgele çekiliyor. Çekilen sayının çift olduğu bilindiğine göre tam kare olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{4}{9}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{2}{9}$"
+],
+"c": 3,
+"a": "Çift bölenler $2$, $4$, $6$, $12$, $18$ ve $36$'dır. Tam kare olanlar $4$ ile $36$'dır: $\\dfrac26=\\dfrac13$."
+},
+{
+"id": "10-0781",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Hilesiz iki zar birlikte atılıyor. Üste gelen sayıların toplamının $8$ olduğu bilindiğine göre zarlardan birinde $5$ gelmiş olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{18}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{11}{36}$"
+],
+"c": 0,
+"a": "Toplamı $8$ olan sonuçlar $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$ ve $(6,2)$'dir. İkisinde $5$ vardır: $\\dfrac25$."
+},
+{
+"id": "10-0782",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "İki hilesiz zar atıldığında en az birinde $3$ geldiği görülüyor. Bu bilgiye göre iki zardaki sayıların toplamının tek olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{11}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{6}{11}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 3,
+"a": "En az bir $3$ içeren $11$ sonuç vardır. Toplamın tek olması için öteki zar çift olmalıdır; bu $3+3=6$ sonuçtur: $\\dfrac{6}{11}$."
+},
+{
+"id": "10-0783",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Tabloda A ve B kutularındaki özdeş kartların üzerindeki sayılar verilmiştir. Her kutudan rastgele birer kart çekiliyor. Sayıların çarpımının $6$'nın katı olduğu bilindiğine göre A'dan çekilenin $3$ olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{2}{7}$",
+"$\\dfrac{1}{8}$"
+],
+"c": 3,
+"a": "Uygun (A, B) ikilileri $(1,6)$, $(2,3)$, $(2,6)$, $(3,2)$, $(3,6)$, $(4,3)$, $(4,6)$ olup $7$ tanedir. İkisinde A'daki sayı $3$'tür: $\\dfrac27$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kutu</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kartlar</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1, 2, 3, 4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2, 3, 5, 6</text></svg>"
+},
+{
+"id": "10-0784",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Tabloda bir gruptaki öğrencilerin etkinlik seçimi verilmiştir. Rastgele seçilen bir öğrencinin koroda olduğu bilindiğine göre kız olma olasılığı $\\dfrac35$'tir. Buna göre $x$ kaçtır?",
+"o": [
+"$50$",
+"$12$",
+"$30$",
+"$18$",
+"$60$"
+],
+"c": 2,
+"a": "Korodakiler $x+20$ kişidir ve $\\dfrac{x}{x+20}=\\dfrac35$ olmalıdır. Kızlar $3$ pay, erkekler $2$ pay olduğundan $2$ pay $20$, $x=30$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tiyatro</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Koro</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "10-0785",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Tablodan rastgele bir öğrenci seçiliyor. $p$: geç kaldığı bilinen öğrencinin kahvaltı yapmamış olma olasılığı; $q$: kahvaltı yapmadığı bilinen öğrencinin geç kalmış olma olasılığı. $p-q$ kaçtır?",
+"o": [
+"$0$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{67}{100}$",
+"$\\dfrac{7}{20}$"
+],
+"c": 4,
+"a": "Geç kalan $16$ kişinin $12$'si kahvaltı yapmamıştır: $p=\\dfrac34$. Kahvaltı yapmayan $30$ kişinin $12$'si geç kalmıştır: $q=\\dfrac25$. $p-q=\\dfrac{7}{20}$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kahvaltı</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Geç</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Zamanında</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yapan</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">46</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yapmayan</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text></svg>"
+},
+{
+"id": "10-0786",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Bir atölyede denetlenen ürünler tabloda verilmiştir. Rastgele seçilen bir ürünün kusurlu olması ile gece vardiyasında üretilmiş olması bağımsız olaylar olduğuna göre $x$ kaçtır?",
+"o": [
+"$18$",
+"$9$",
+"$12$",
+"$48$",
+"$8$"
+],
+"c": 4,
+"a": "Kusurlu olma olasılığı vardiyaya göre değişmemelidir. Gündüz oran $\\dfrac{12}{120}=\\dfrac1{10}$'dur. $\\dfrac{x}{x+72}=\\dfrac1{10}$ için $72$ sağlam $9$ pay, $x=8$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Vardiya</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kusurlu</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sağlam</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Gündüz</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">108</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Gece</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72</text></svg>"
+},
+{
+"id": "10-0787",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Bir basketbolcunun ilk serbest atışta isabet olasılığı $0{,}8$'dir. İkinci atıştaki isabet olasılığı ilk atışın sonucuna göre tabloda verilmiştir. İkinci atışın isabetli olma olasılığı kaçtır?",
+"o": [
+"$0{,}75$",
+"$0{,}84$",
+"$0{,}9$",
+"$0{,}54$",
+"$0{,}72$"
+],
+"c": 1,
+"a": "İsabet sonrası isabet $0{,}8\\cdot0{,}9=0{,}72$, kaçırma sonrası isabet $0{,}2\\cdot0{,}6=0{,}12$'dir. Toplam $0{,}84$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İlk atış</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2. atışta isabet olasılığı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">İsabet</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,9</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kaçırma</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,6</text></svg>"
+},
+{
+"id": "10-0788",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Bir torbada renkleri dışında özdeş $3$ siyah ve $2$ beyaz top vardır. Rastgele çekilen top torbaya geri atılıyor ve yanına öteki renkten bir top ekleniyor. Sonra çekilen ikinci topun beyaz olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{6}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{5}{12}$",
+"$\\dfrac{3}{10}$",
+"$\\dfrac{13}{30}$"
+],
+"c": 4,
+"a": "İlk top beyazsa siyah eklenir: $\\dfrac25\\cdot\\dfrac26$. İlk top siyahsa beyaz eklenir: $\\dfrac35\\cdot\\dfrac36$. Toplam $\\dfrac{4}{30}+\\dfrac{9}{30}=\\dfrac{13}{30}$."
+},
+{
+"id": "10-0789",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Şekildeki ağaç şeması, yarın havanın durumuna göre Deniz'in okula geç kalma ya da zamanında varma olasılıklarını gösteriyor. Deniz'in yarın okula zamanında varma olasılığı kaçtır?",
+"o": [
+"$0{,}85$",
+"$0{,}87$",
+"$0{,}63$",
+"$0{,}13$",
+"$0{,}24$"
+],
+"c": 1,
+"a": "$\\dfrac{3}{10}\\cdot\\dfrac45+\\dfrac{7}{10}\\cdot\\dfrac{9}{10}=0{,}24+0{,}63=0{,}87$.",
+"sekil": "<svg viewBox=\"0 0 304 154\"><line x1=\"12\" y1=\"75\" x2=\"104\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"58\" y=\"53\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3/10</text><text x=\"108\" y=\"45\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Yağmurlu</text><line x1=\"161.6\" y1=\"41\" x2=\"212\" y2=\"26\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"186.8\" y=\"28.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1/5</text><text x=\"216\" y=\"30\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Geç</text><line x1=\"161.6\" y1=\"41\" x2=\"212\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"186.8\" y=\"61.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4/5</text><text x=\"216\" y=\"60\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Zamanında</text><line x1=\"12\" y1=\"75\" x2=\"104\" y2=\"109\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"58\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">7/10</text><text x=\"108\" y=\"113\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Yağmursuz</text><line x1=\"167.8\" y1=\"109\" x2=\"212\" y2=\"94\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"189.9\" y=\"96.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1/10</text><text x=\"216\" y=\"98\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Geç</text><line x1=\"167.8\" y1=\"109\" x2=\"212\" y2=\"124\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"189.9\" y=\"129.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9/10</text><text x=\"216\" y=\"128\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Zamanında</text><circle cx=\"12\" cy=\"75\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Hava - varış</text></svg>"
+},
+{
+"id": "10-0790",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Hilesiz bir zar atılıyor. Aşağıdaki olaylardan hangisi “üste gelen sayı çifttir” olayından bağımsızdır?",
+"o": [
+"Üste gelen sayı tektir.",
+"Üste gelen sayı $4$'ten küçüktür.",
+"Üste gelen sayı asaldır.",
+"Üste gelen sayı $3$'ün katıdır.",
+"Üste gelen sayı $3$'ten büyüktür."
+],
+"c": 3,
+"a": "Çift gelme olasılığı $\\dfrac12$'dir. $3$'ün katı olan $3$ ve $6$ sayılarından biri çifttir; bu bilgiyle olasılık yine $\\dfrac12$ olur."
+},
+{
+"id": "10-0791",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Ali ile Berk hedefe birer atış yapıyor; atışlar birbirinden bağımsızdır. Vurma olasılıkları tabloda verilmiştir. Hedefi yalnız birinin vurma olasılığı kaçtır?",
+"o": [
+"$0{,}88$",
+"$0{,}28$",
+"$0{,}46$",
+"$0{,}12$",
+"$0{,}42$"
+],
+"c": 2,
+"a": "Yalnız Ali: $0{,}7\\cdot0{,}4=0{,}28$. Yalnız Berk: $0{,}3\\cdot0{,}6=0{,}18$. Toplam $0{,}46$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Oyuncu</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Vurma olasılığı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ali</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,7</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Berk</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,6</text></svg>"
+},
+{
+"id": "10-0792",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Tablodaki gruptan bir kişi rastgele seçiliyor. Ece: “Satranç bilen kızlar erkeklerden çok, öyleyse kız olmak ile satranç bilmek bağımlıdır.” diyor. Ece'nin yorumu için hangisi doğrudur?",
+"o": [
+"Doğrudur; satranç bilenlerin $\\%60$'ı kız olduğu için olaylar bağımlıdır.",
+"Yanlıştır; iki grupta da satranç bilme olasılığı aynı olduğundan olaylar bağımsızdır.",
+"Yanlıştır; bağımsızlık için tablodaki dört sayının birbirine eşit olması gerekir.",
+"Doğrudur; $12$ sayısı $8$'den büyük olduğu için olaylar bağımlıdır.",
+"Doğrudur; bir kişi hem kız hem satranç bilen olabildiği için olaylar bağımlıdır."
+],
+"c": 1,
+"a": "Kızlarda satranç bilme olasılığı $\\dfrac{12}{30}=\\dfrac25$, erkeklerde $\\dfrac{8}{20}=\\dfrac25$'tir. Cinsiyet bilgisi olasılığı değiştirmez.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Biliyor</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilmiyor</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "10-0798",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Dört basamaklı $\\overline{71a2}$ sayısındaki $a$ yerine $0$'dan $9$'a kadar olan rakamlardan biri rastgele yazılıyor. Oluşan sayının $4$ ile tam bölündüğü bilindiğine göre $3$ ile de tam bölünme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{1}{10}$",
+"$\\dfrac{2}{5}$"
+],
+"c": 0,
+"a": "$\\overline{a2}$ sayısı $4$'e bölünmeli: $a=1,3,5,7,9$. Rakamlar toplamı $10+a$'nın $3$'e bölünmesi bunlardan yalnız $a=5$ için olur: $\\dfrac15$."
+},
+{
+"id": "10-0799",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Tablodaki öğrenciler arasından iki kişilik bir ekip rastgele seçiliyor. Ekipteki iki öğrencinin aynı sınıf düzeyinden olduğu bilindiğine göre ikisinin de $10.$ sınıf olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{5}{7}$",
+"$\\dfrac{7}{15}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 1,
+"a": "İki $10.$ sınıf $\\dfrac{6\\cdot5}{2}=15$, iki $9.$ sınıf $\\dfrac{4\\cdot3}{2}=6$ farklı biçimde seçilir. Olasılık $\\dfrac{15}{21}=\\dfrac57$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "10-0800",
+"konu": "10.7.1",
+"zorluk": 2,
+"s": "Aralarında Ali ile Banu'nun da bulunduğu $5$ kişi yan yana rastgele sıralanıyor. Ali ile Banu'nun yan yana durduğu bilindiğine göre Ali'nin sıranın uçlarından birinde olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{5}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{10}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{1}{8}$"
+],
+"c": 1,
+"a": "Yan yana sıralamalar $2\\cdot4!=48$ tanedir. Ali uçta ise Banu yanındadır, kalanlar $3!=6$ biçimde dizilir; iki uç için $12$. Olasılık $\\dfrac{12}{48}=\\dfrac14$."
+},
+{
+"id": "10-0793",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "Bir torbada $4$ kırmızı ve bir miktar mavi top vardır; toplar renkleri dışında özdeştir. İki top, çekilen geri atılmadan art arda alınıyor. İlk top mavi ise ikincinin de mavi olma olasılığı $\\dfrac59$'dur. İki topun da kırmızı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{5}$",
+"$\\dfrac{4}{25}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{2}{15}$",
+"$\\dfrac{1}{6}$"
+],
+"c": 3,
+"a": "Mavi sayısı $m$ ise $\\dfrac{m-1}{m+3}=\\dfrac59$, buradan $m=6$. İki kırmızı: $\\dfrac{4}{10}\\cdot\\dfrac39=\\dfrac{2}{15}$."
+},
+{
+"id": "10-0794",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "Akış şeması hilesiz bir zarla oynanan oyunu gösteriyor: $a$ ilk, $b$ gerekirse yapılan ikinci atışın sonucudur. Oyuncunun kazanma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{12}$",
+"$\\dfrac{5}{18}$",
+"$\\dfrac{5}{9}$",
+"$\\dfrac{4}{9}$",
+"$\\dfrac{1}{6}$"
+],
+"c": 3,
+"a": "İlk atışta $6$: $\\dfrac{6}{36}$. $a=2,3,4,5$ için daha büyük $b$ sayısı $4,3,2,1$ tanedir: $\\dfrac{10}{36}$. Toplam $\\dfrac{16}{36}=\\dfrac49$.",
+"sekil": "<svg viewBox=\"0 0 300 318\"><polygon points=\"32,11 134,11 124,37 22,37\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">a değerini al</text><polygon points=\"22,78 78,59 134,78 78,97\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">a = 6 mı?</text><polygon points=\"22,132 78,113 134,132 78,151\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">a = 1 mi?</text><polygon points=\"32,173 134,173 124,199 22,199\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"190\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">b değerini al</text><polygon points=\"22,240 78,221 134,240 78,259\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"244\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">b > a mı?</text><rect x=\"192\" y=\"227\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"244\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Kazandı</text><rect x=\"44\" y=\"281\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"78\" y=\"298\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Kaybetti</text><rect x=\"192\" y=\"65\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"82\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Kazandı</text><rect x=\"192\" y=\"119\" width=\"68\" height=\"26\" rx=\"13\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"226\" y=\"136\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#141B3F\">Kaybetti</text><polyline points=\"78,37 78,59\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,59 81,53 75,53\" fill=\"#141B3F\"/><polyline points=\"78,97 78,113\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,113 81,107 75,107\" fill=\"#141B3F\"/><text x=\"83\" y=\"106\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"134,78 192,78\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"192,78 186,81 186,75\" fill=\"#141B3F\"/><text x=\"136\" y=\"73\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,151 78,173\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,173 81,167 75,167\" fill=\"#141B3F\"/><text x=\"83\" y=\"160\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><polyline points=\"134,132 192,132\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"192,132 186,135 186,129\" fill=\"#141B3F\"/><text x=\"136\" y=\"127\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,199 78,221\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,221 81,215 75,215\" fill=\"#141B3F\"/><polyline points=\"134,240 192,240\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"192,240 186,243 186,237\" fill=\"#141B3F\"/><text x=\"136\" y=\"235\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><polyline points=\"78,259 78,281\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"78,281 81,275 75,275\" fill=\"#141B3F\"/><text x=\"83\" y=\"268\" font-size=\"9\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text></svg>"
+},
+{
+"id": "10-0795",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "Renkleri dışında özdeş $4$ beyaz ve $3$ siyah topun bulunduğu torbadan üç top, çekilen geri atılmadan art arda alınıyor. İlk topun beyaz olduğu bilindiğine göre sonraki iki toptan tam birinin siyah olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{4}{7}$",
+"$\\dfrac{3}{10}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 0,
+"a": "Geriye $3$ beyaz, $3$ siyah kalır. İki sıra vardır: $\\dfrac36\\cdot\\dfrac35+\\dfrac36\\cdot\\dfrac35=\\dfrac35$."
+},
+{
+"id": "10-0796",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "Tablodan rastgele bir öğrenci seçiliyor. Öğrenci kız ise yüzme bilme olasılığı $\\dfrac34$, yüzme biliyorsa kız olma olasılığı $\\dfrac35$'tir. Seçilen öğrencinin yüzme bilmediği biliniyorsa kız olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{8}{11}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{2}{15}$",
+"$\\dfrac{1}{4}$"
+],
+"c": 2,
+"a": "$\\dfrac{x}{x+12}=\\dfrac35$ olduğundan $x=18$. $\\dfrac{18}{18+y}=\\dfrac34$ olduğundan $y=6$. Bilmeyenler $6+9=15$ kişi: $\\dfrac{6}{15}=\\dfrac25$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Biliyor</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilmiyor</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "10-0801",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "$g(x)=(x-5)^2-4$ fonksiyonu veriliyor. $1$'den $12$'ye kadar (dahil) tam sayılardan biri rastgele $x$ olarak seçiliyor. $g(x)>0$ olduğu bilindiğine göre $g(x)\\le12$ olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{2}{7}$",
+"$\\dfrac{4}{9}$",
+"$\\dfrac{4}{7}$"
+],
+"c": 4,
+"a": "$g(x)>0$ veren sayılar $1,2,8,9,10,11,12$'dir. $g(x)\\le12$ için $(x-5)^2\\le16$ gerekir; bunlardan $1,2,8,9$ uyar: $\\dfrac47$."
+},
+{
+"id": "10-0802",
+"konu": "10.7.1",
+"zorluk": 3,
+"s": "Şekildeki yedi noktadan farklı ikisi rastgele seçiliyor. Seçilen noktaları birleştiren doğru parçasının orta noktasının $x$ ekseni üzerinde olduğu bilindiğine göre bu parçanın $6$ birimden uzun olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{7}$",
+"$\\dfrac{3}{7}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{5}{7}$",
+"$\\dfrac{4}{7}$"
+],
+"c": 1,
+"a": "Ordinatları toplamı sıfır olan $7$ ikili vardır. Uzunluk karesi $36$'dan büyük olanlar $AE$, $CD$ ($80$) ve $KL$ ($68$)'dir: $\\dfrac37$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M65 216V16M85 216V16M105 216V16M125 216V16M145 216V16M165 216V16M185 216V16M205 216V16M225 216V16M245 216V16M45 216H245M45 196H245M45 176H245M45 156H245M45 136H245M45 116H245M45 96H245M45 76H245M45 56H245M45 36H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"113.5\" x2=\"45\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"65\" y1=\"113.5\" x2=\"65\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"65\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"85\" y1=\"113.5\" x2=\"85\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"105\" y1=\"113.5\" x2=\"105\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"105\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"145\" y1=\"113.5\" x2=\"145\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"165\" y1=\"113.5\" x2=\"165\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"165\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"185\" y1=\"113.5\" x2=\"185\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"185\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"205\" y1=\"113.5\" x2=\"205\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"205\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"225\" y1=\"113.5\" x2=\"225\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"245\" y1=\"113.5\" x2=\"245\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"122.5\" y1=\"216\" x2=\"127.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−5</text><line x1=\"122.5\" y1=\"196\" x2=\"127.5\" y2=\"196\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"199\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−4</text><line x1=\"122.5\" y1=\"176\" x2=\"127.5\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"179\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"122.5\" y1=\"156\" x2=\"127.5\" y2=\"156\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"159\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"122.5\" y1=\"136\" x2=\"127.5\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"139\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"122.5\" y1=\"96\" x2=\"127.5\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"99\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"122.5\" y1=\"76\" x2=\"127.5\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"79\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"122.5\" y1=\"56\" x2=\"127.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"59\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"122.5\" y1=\"36\" x2=\"127.5\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"39\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"122.5\" y1=\"16\" x2=\"127.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"41\" y1=\"116\" x2=\"255\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"125\" y1=\"220\" x2=\"125\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"120\" y=\"127\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,116 252,113 252,119\" fill=\"#141B3F\"/><polygon points=\"125,2 122,9 128,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"110\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"131\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><circle cx=\"65\" cy=\"76\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"70\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"145\" cy=\"156\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"150\" y=\"151\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"225\" cy=\"76\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"230\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"65\" cy=\"156\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"70\" y=\"151\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"225\" cy=\"156\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"230\" y=\"151\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"145\" cy=\"36\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"150\" y=\"31\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"105\" cy=\"196\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"110\" y=\"191\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+}
+]
