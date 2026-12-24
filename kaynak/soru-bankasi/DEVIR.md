@@ -39,6 +39,10 @@ Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
 ## Blogger yazı açma sınırı
 24 Aralık'ta 6. yazıda 429 (`rateLimitExceeded`) geldi; aynı gün başka oturum da yazı açıyordu. **Günde bir parti (3 yazı) yayınla.** 429 gelirse zorlama: açılanlar kalır, ertesi gün aynı `yayin.py ... --yayinla` komutu açılmış olanları `ATLANDI` diye geçer. O arada sınıf sayfasında ölü kart kalmasın diye açılamayanın `blogger/yazilar/` HTML'ini sil, komutu yalnız açılanlarla çalıştır.
 
+### Bekleyen 13 yazı (25 Aralık 2026)
+Konu dosyaları doldurulmuş ve `dene.py` ile denetlenmiş durumda; yeniden hazırlama, yalnız yayınla (HTML'i `yayin.py` üretir):
+`python3 yayin.py 11-korelasyon-yorumlari 11-logaritmik-fonksiyonlar 11-ustel-logaritmik-problemler 11-bileske-fonksiyon-1 11-bileske-fonksiyon-2 11-fonksiyonlarda-dort-islem-1 11-fonksiyonlarda-dort-islem-2 12-cemberin-analitigi 12-turevin-uygulamalari-1 12-turevin-uygulamalari-2 12-belirsiz-integral 12-belirli-integral-1 12-belirli-integral-2` (önce böyle, sonra `--yayinla`).
+
 ## Modülde de düzeltilecekler (odak deposu, bu işten ayrı)
 - 9-0127, 9-0111, 9-0074, 9-0585: "hangi aralıkta" kökünde birden çok doğru şık var; yeni kökler konu dosyalarındaki `DUZELT`'te.
 
@@ -75,12 +79,12 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 15 | 9.5.1 algoritma 70 · 9.5.2 mantik 41 · 9.7.1 + 9.7.2 olasilik 18+30 | yayında, 25 Aralık |
 | 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | yayında, 25 Aralık |
 | 17 | 10.2.1 + 10.2.2 kategorik-veri 34+20 · 10.4.6 fonksiyon-problemleri 49 · 10.5.1 sayma 59 | yayında, 25 Aralık |
-| 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | **sırada** |
-| 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | |
-| 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | |
-| 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | |
-| 22 | 12.5.3 turevin-uygulamalari 92 (iki sayfa) · 12.6.1 belirsiz-integral 62 | |
-| 23 | 12.6.2 belirli-integral 110 (iki sayfa) | |
+| 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | yayında, 25 Aralık |
+| 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | serpme yayında; korelasyon + logaritmik **hazır, yayın bekliyor** (429) |
+| 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | **hazır, yayın bekliyor** |
+| 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | **hazır, yayın bekliyor** |
+| 22 | 12.5.3 turevin-uygulamalari 92 (iki sayfa) · 12.6.1 belirsiz-integral 62 | **hazır, yayın bekliyor** |
+| 23 | 12.6.2 belirli-integral 110 (iki sayfa) | **hazır, yayın bekliyor** |
 
 Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
 

@@ -1,0 +1,934 @@
+[
+{
+"id": "11-0502",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\left(\\sqrt5\\right)^{x-3}=\\dfrac{1}{25}$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$7$",
+"$2$",
+"$-7$",
+"$1$",
+"$-1$"
+],
+"c": 4,
+"a": "$5^{\\dfrac{x-3}{2}}=5^{-2}$ olduğundan $x-3=-4$, $x=-1$."
+},
+{
+"id": "11-0503",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$2\\cdot5^{x+1}=30$ denklemini sağlayan $x$ değeri aşağıdakilerden hangisidir?",
+"o": [
+"$\\log_5 15$",
+"$\\log_5 3$",
+"$\\log_3 5$",
+"$\\log_5 15+1$",
+"$\\log 3$"
+],
+"c": 1,
+"a": "$5^{x+1}=15$, $x+1=\\log_5 15=1+\\log_5 3$. Buradan $x=\\log_5 3$."
+},
+{
+"id": "11-0504",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$4^{x+1}+2^{2x+1}=48$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$\\log_4 12$",
+"$2$",
+"$3$",
+"$\\log_4\\dfrac{48}{5}$",
+"$\\dfrac32$"
+],
+"c": 4,
+"a": "$4\\cdot4^x+2\\cdot4^x=48$ olduğundan $4^x=8$, $2^{2x}=2^3$, $x=\\dfrac32$."
+},
+{
+"id": "11-0505",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$7-3^x=k$ denkleminin gerçek kökünün olmadığı $k$ değeri aşağıdakilerden hangisidir?",
+"o": [
+"$0$",
+"$1$",
+"$6$",
+"$8$",
+"$-5$"
+],
+"c": 3,
+"a": "$3^x=7-k$ denkleminin kökü olması için $7-k>0$ gerekir. $k=8$ için $3^x=-1$ olur; kök yoktur."
+},
+{
+"id": "11-0506",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\log_{\\dfrac13}(2x+5)=-2$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$\\dfrac32$",
+"$2$",
+"$-\\dfrac{17}{6}$",
+"$-7$",
+"$-\\dfrac{22}{9}$"
+],
+"c": 1,
+"a": "$2x+5=\\left(\\dfrac13\\right)^{-2}=9$, $x=2$. İçteki ifade pozitiftir."
+},
+{
+"id": "11-0507",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\log_5(3x-4)=\\log_5(x+12)$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$\\dfrac{16}{3}$",
+"$16$",
+"$6$",
+"$8$",
+"$4$"
+],
+"c": 3,
+"a": "Tabanlar aynıdır: $3x-4=x+12$, $x=8$. Bu değerde iki taraftaki içler de pozitiftir."
+},
+{
+"id": "11-0514",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "Şekilde $y=2^x$ ve $y=4-x^2$ grafikleri verilmiştir. Buna göre $2^x+x^2-4=0$ denkleminin kaç farklı gerçek kökü vardır?",
+"o": [
+"$1$",
+"$0$",
+"$3$",
+"$4$",
+"$2$"
+],
+"c": 4,
+"a": "Denklem $2^x=4-x^2$ biçimindedir. İki grafik iki noktada kesiştiğinden $2$ farklı kök vardır.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M56.1 216V16M78.3 216V16M100.6 216V16M122.8 216V16M145 216V16M167.2 216V16M189.4 216V16M211.7 216V16M233.9 216V16M56.1 216H233.9M56.1 193.8H233.9M56.1 171.6H233.9M56.1 149.3H233.9M56.1 127.1H233.9M56.1 104.9H233.9M56.1 82.7H233.9M56.1 60.4H233.9M56.1 38.2H233.9M56.1 16H233.9\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"56.1\" y1=\"146.8\" x2=\"56.1\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56.1\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"78.3\" y1=\"146.8\" x2=\"78.3\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"78.3\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"100.6\" y1=\"146.8\" x2=\"100.6\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.6\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"122.8\" y1=\"146.8\" x2=\"122.8\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"167.2\" y1=\"146.8\" x2=\"167.2\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.2\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"189.4\" y1=\"146.8\" x2=\"189.4\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"189.4\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"211.7\" y1=\"146.8\" x2=\"211.7\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"211.7\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"233.9\" y1=\"146.8\" x2=\"233.9\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"233.9\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"142.5\" y1=\"216\" x2=\"147.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"142.5\" y1=\"193.8\" x2=\"147.5\" y2=\"193.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"196.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"142.5\" y1=\"171.6\" x2=\"147.5\" y2=\"171.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"174.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"142.5\" y1=\"127.1\" x2=\"147.5\" y2=\"127.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"130.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"142.5\" y1=\"104.9\" x2=\"147.5\" y2=\"104.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"107.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"142.5\" y1=\"82.7\" x2=\"147.5\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"142.5\" y1=\"60.4\" x2=\"147.5\" y2=\"60.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"63.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"142.5\" y1=\"38.2\" x2=\"147.5\" y2=\"38.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"41.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"142.5\" y1=\"16\" x2=\"147.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"52.1\" y1=\"149.3\" x2=\"243.9\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"145\" y1=\"220\" x2=\"145\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"140\" y=\"160.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"247.9,149.3 240.9,146.3 240.9,152.3\" fill=\"#141B3F\"/><polygon points=\"145,2 142,9 148,9\" fill=\"#141B3F\"/><text x=\"245.9\" y=\"143.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"151\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"86.2,216 89.2,200.8 92.1,186.4 95,172.8 98,160 100.9,148 103.8,136.7 106.8,126.2 109.7,116.4 112.7,107.5 115.6,99.3 118.5,91.9 121.5,85.3 124.4,79.5 127.4,74.4 130.3,70.2 133.2,66.7 136.2,64 139.1,62 142.1,60.8 145,60.4 147.9,60.8 150.9,62 153.8,64 156.8,66.7 159.7,70.2 162.6,74.4 165.6,79.5 168.5,85.3 171.5,92 174.4,99.3 177.3,107.5 180.3,116.4 183.2,126.2 186.2,136.7 189.1,148 192,160 195,172.8 197.9,186.4 200.8,200.8 203.8,216\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"56.1,147.9 57.9,147.9 59.7,147.8 61.4,147.7 63.2,147.6 65,147.5 66.5,147.4 68.3,147.3 70,147.2 71.8,147.1 73.6,146.9 75.4,146.8 77.1,146.7 78.9,146.5 80.7,146.3 82.5,146.2 84.3,146 85.7,145.8 87.5,145.6 89.3,145.4 91.1,145.2 92.9,145 94.6,144.7 96.4,144.5 98.2,144.2 99.7,143.9 101.4,143.6 103.2,143.3 105,143 106.8,142.6 108.6,142.2 110,141.9 111.8,141.4 113.6,141 115.4,140.5 117.1,140 118.6,139.6 120.4,139 122.2,138.4 123.7,137.9 125.4,137.3 126.9,136.7 128.7,136 130.5,135.2 132,134.5 133.7,133.7 135.2,133 136.7,132.2 138.5,131.2 140,130.3 141.4,129.4 142.9,128.5 144.4,127.5 145.9,126.5 147.4,125.4 148.9,124.3 150.3,123.1 151.8,121.8 153.3,120.5 154.5,119.5 156,118.1 157.1,116.9 158.3,115.7 159.8,114.1 161,112.7 162.2,111.4 163.4,109.9 164.6,108.4 165.7,106.9 166.9,105.3 167.8,104.1 169,102.4 170.2,100.6 171.1,99.2 172.3,97.3 173.1,95.9 174,94.4 174.9,92.8 176.1,90.7 177,89 177.9,87.3 178.8,85.6 179.4,84.4 180.3,82.6 181.1,80.7 182,78.8 182.6,77.5 183.5,75.4 184.4,73.4 185,72 185.9,69.8 186.5,68.3 187.1,66.8 188,64.5 188.6,62.9 189.1,61.3 190,58.8 190.6,57.1 191.2,55.4 191.8,53.6 192.4,51.8 193,50 193.6,48.2 194.2,46.3 194.8,44.4 195.4,42.4 196,40.4 196.6,38.4 196.9,37.3 197.4,35.3 198,33.1 198.6,31 199.2,28.7 199.5,27.6 200.1,25.4 200.7,23 201,21.9 201.6,19.5 201.9,18.3 202.4,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0517",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "Bir maya kültüründeki hücre sayısı eşit sürelerde aynı katla artıyor. İlk iki ölçüm tablodadır. Hücre sayısı başlangıçtan kaç saat sonra $10\\,800$ olur?",
+"o": [
+"$40{,}5$",
+"$13{,}5$",
+"$4{,}5$",
+"$3$",
+"$270$"
+],
+"c": 2,
+"a": "$400\\cdot3^n=10\\,800$ ise $3^n=27$, $n=3$. Süre $3\\cdot90=270$ dakika, yani $4{,}5$ saattir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Zaman (dakika)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hücre sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">400</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1200</text></svg>"
+},
+{
+"id": "11-0526",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\dfrac19<3^{x+1}\\le 27$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$5$",
+"$6$",
+"$3$",
+"$1$",
+"$4$"
+],
+"c": 0,
+"a": "$3^{-2}<3^{x+1}\\le 3^3$ ve taban $1$'den büyük olduğundan $-2<x+1\\le 3$, yani $-3<x\\le 2$. Tam sayılar $-2$'den $2$'ye kadar $5$ tanedir."
+},
+{
+"id": "11-0527",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\left(\\dfrac25\\right)^{3x-4}\\ge\\left(\\dfrac{25}{4}\\right)^{x-3}$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\left(-\\infty,-\\dfrac25\\right]$",
+"$[-2,\\infty)$",
+"$[2,\\infty)$",
+"$(-\\infty,2]$",
+"$(-\\infty,-2]$"
+],
+"c": 3,
+"a": "$\\dfrac{25}{4}=\\left(\\dfrac25\\right)^{-2}$ olduğundan sağ taraf $\\left(\\dfrac25\\right)^{6-2x}$ olur. Taban $1$'den küçük olduğundan $3x-4\\le 6-2x$, yani $x\\le 2$."
+},
+{
+"id": "11-0530",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$0<\\log_4(x-3)\\le\\dfrac12$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[4,5]$",
+"$(1,2]$",
+"$(4,5]$",
+"$(4,19]$",
+"$(3,5]$"
+],
+"c": 2,
+"a": "$4^0<x-3\\le 4^{\\dfrac12}$, yani $1<x-3\\le 2$. Buradan $4<x\\le 5$. Bu aralıkta $x-3$ pozitiftir."
+},
+{
+"id": "11-0534",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "Şekilde logaritmik bir $f$ fonksiyonu ile doğrusal bir $g$ fonksiyonunun grafikleri, kesişim noktaları $A$ ve $B$ ile verilmiştir. Buna göre $f(x)\\ge g(x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[1,2]$",
+"$(1,2)$",
+"$(0,2]$",
+"$(0,1]\\cup[2,\\infty)$",
+"$[0,1]$"
+],
+"c": 0,
+"a": "Eğri, doğrunun üstünde ya da üzerinde yalnız $A$ ile $B$ arasında kalır. Bu noktaların apsisleri $1$ ve $2$ olduğundan çözüm $[1,2]$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M59.3 216V16M87.9 216V16M116.4 216V16M145 216V16M173.6 216V16M202.1 216V16M230.7 216V16M59.3 216H230.7M59.3 187.4H230.7M59.3 158.9H230.7M59.3 130.3H230.7M59.3 101.7H230.7M59.3 73.1H230.7M59.3 44.6H230.7M59.3 16H230.7\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"59.3\" y1=\"127.8\" x2=\"59.3\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"59.3\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"116.4\" y1=\"127.8\" x2=\"116.4\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116.4\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"145\" y1=\"127.8\" x2=\"145\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"173.6\" y1=\"127.8\" x2=\"173.6\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"173.6\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"202.1\" y1=\"127.8\" x2=\"202.1\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"202.1\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"230.7\" y1=\"127.8\" x2=\"230.7\" y2=\"132.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"230.7\" y=\"142.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"85.4\" y1=\"216\" x2=\"90.4\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"85.4\" y1=\"187.4\" x2=\"90.4\" y2=\"187.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"190.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"85.4\" y1=\"158.9\" x2=\"90.4\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"161.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"85.4\" y1=\"101.7\" x2=\"90.4\" y2=\"101.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"104.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"85.4\" y1=\"73.1\" x2=\"90.4\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"76.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"85.4\" y1=\"44.6\" x2=\"90.4\" y2=\"44.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"47.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"85.4\" y1=\"16\" x2=\"90.4\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.9\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"55.3\" y1=\"130.3\" x2=\"240.7\" y2=\"130.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"87.9\" y1=\"220\" x2=\"87.9\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"82.9\" y=\"141.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"244.7,130.3 237.7,127.3 237.7,133.3\" fill=\"#141B3F\"/><polygon points=\"87.9,2 84.9,9 90.9,9\" fill=\"#141B3F\"/><text x=\"242.7\" y=\"124.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"93.9\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"59.3,187.4 230.7,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"91.4,216 91.6,214.4 91.9,211.3 92.1,208.5 92.4,205.8 92.7,203.3 93,201 93.3,198.7 93.6,196.6 93.9,194.6 94.4,190.9 94.7,189.1 95,187.4 95.3,185.8 95.6,184.3 96.1,181.3 96.4,179.9 97,177.3 97.3,176 97.9,173.6 98.4,171.3 98.7,170.2 99.3,168.1 99.9,166 100.4,164.1 101,162.3 101.6,160.5 102.4,158 103,156.5 103.9,154.2 104.4,152.7 105.3,150.7 105.9,149.3 106.7,147.4 107.6,145.6 108.4,143.8 109.3,142.1 110.4,140 111.3,138.5 112.4,136.5 113.3,135.1 114.4,133.3 115.3,132 116.4,130.3 117.6,128.7 118.7,127.1 119.9,125.6 121,124.2 122.4,122.4 123.6,121.1 124.7,119.8 126.1,118.2 127.3,117 128.7,115.5 130.1,114.1 131.3,113 132.7,111.7 134.1,110.4 135.6,109.1 137,107.9 138.4,106.8 139.9,105.6 141.3,104.5 142.7,103.4 144.1,102.3 145.9,101.1 147.3,100.1 148.7,99.1 150.1,98.2 151.9,97 153.3,96.1 155,95.1 156.4,94.2 157.9,93.3 159.6,92.4 161,91.5 162.7,90.6 164.4,89.7 165.9,88.9 167.6,88 169,87.3 170.7,86.4 172.4,85.6 173.9,84.9 175.6,84.1 177.3,83.3 178.7,82.6 180.4,81.8 182.1,81.1 183.9,80.3 185.3,79.7 187,79 188.7,78.3 190.4,77.6 191.9,77 193.6,76.4 195.3,75.7 197,75 198.7,74.4 200.4,73.8 201.9,73.2 203.6,72.6 205.3,72 207,71.4 208.7,70.8 210.4,70.3 212.1,69.7 213.9,69.1 215.6,68.6 217.3,68 218.7,67.6 220.4,67 222.1,66.5 223.9,66 225.6,65.5 227.3,64.9 229,64.4 230.7,63.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"116.4\" cy=\"130.3\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"121.4\" y=\"125.3\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"145\" cy=\"101.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"150\" y=\"96.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0537",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "Bir arıtma sisteminde her filtre, kendisine gelen sudaki kirletici maddenin $\\%60$'ını tutuyor. Kirletici miktarını başlangıçtakinin en çok $\\%2$'sine indirmek için su, art arda en az kaç filtreden geçmelidir?",
+"o": [
+"$8$",
+"$4$",
+"$7$",
+"$2$",
+"$5$"
+],
+"c": 4,
+"a": "$n$ filtreden sonra kalan oran $(0{,}4)^n$ olur. $(0{,}4)^4=0{,}0256>0{,}02$ ve $(0{,}4)^5\\approx 0{,}0102\\le 0{,}02$ olduğundan en az $5$ filtre gerekir."
+},
+{
+"id": "11-0606",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\left(2\\sqrt2\\right)^{x}=16\\cdot 2^{x}$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$4$",
+"$0$",
+"$-8$",
+"$\\dfrac83$",
+"$8$"
+],
+"c": 4,
+"a": "$2\\sqrt2=2^{\\dfrac32}$ ve $16\\cdot2^x=2^{x+4}$. $\\dfrac{3x}{2}=x+4$ eşitliğinden $x=8$."
+},
+{
+"id": "11-0607",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\log_2 x+\\log_2 y=5$ ve $x-y=4$ olduğuna göre $x+y$ kaçtır?",
+"o": [
+"$-12$",
+"$12$",
+"$8$",
+"$16$",
+"$32$"
+],
+"c": 1,
+"a": "$xy=32$ ve $x=y+4$ olur. $y^2+4y-32=0$ denkleminin pozitif kökü $y=4$'tür; $x=8$, toplam $12$."
+},
+{
+"id": "11-0609",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\left(2^x-\\dfrac14\\right)\\left(3^x-27\\right)\\le0$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$2$",
+"$5$",
+"$3$",
+"$6$",
+"$4$"
+],
+"c": 3,
+"a": "Çarpanlar $x=-2$ ve $x=3$'te sıfırdır; çarpım bu ikisi arasında negatiftir. $-2\\le x\\le3$ aralığında $6$ tam sayı vardır."
+},
+{
+"id": "11-0614",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "Bir gölde $d$ metre derinlikteki ışık şiddeti $I(d)=800\\cdot 2^{-\\dfrac d4}$ lükstür. Işık şiddeti kaç metre derinlikte $100$ lüks olur?",
+"o": [
+"$3$",
+"$32$",
+"$28$",
+"$16$",
+"$12$"
+],
+"c": 4,
+"a": "$2^{-\\dfrac d4}=\\dfrac18=2^{-3}$ olduğundan $d=12$ metredir."
+},
+{
+"id": "11-0734",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$\\log_2(3x-a)=4$ denkleminin kökü $7$ olduğuna göre $a$ kaçtır?",
+"o": [
+"$17$",
+"$5$",
+"$37$",
+"$13$",
+"$-5$"
+],
+"c": 1,
+"a": "$3\\cdot7-a=2^4=16$ olduğundan $a=5$ bulunur."
+},
+{
+"id": "11-0735",
+"konu": "11.4.4",
+"zorluk": 1,
+"s": "$2^{x+1}=32$ ve $\\log_3(x+k)=2$ denklemlerinin kökleri aynı olduğuna göre $k$ kaçtır?",
+"o": [
+"$13$",
+"$-2$",
+"$5$",
+"$2$",
+"$4$"
+],
+"c": 2,
+"a": "$x+1=5$ olduğundan $x=4$. $4+k=3^2=9$ ve $k=5$ olur."
+},
+{
+"id": "11-0508",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$2\\log_3 x-\\log_3(x+6)=1$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{9\\}$",
+"$\\{-3,6\\}$",
+"$\\{-18\\}$",
+"$\\{3\\}$",
+"$\\{6\\}$"
+],
+"c": 4,
+"a": "$\\dfrac{x^2}{x+6}=3$, $x^2-3x-18=0$, kökler $6$ ve $-3$. $x>0$ olmalı; çözüm kümesi $\\{6\\}$."
+},
+{
+"id": "11-0509",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$\\log_3(x^2-10)=\\log_3(3x)$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{2\\}$",
+"$\\{-2\\}$",
+"$\\{5\\}$",
+"$\\{-2,5\\}$",
+"$\\{-5,2\\}$"
+],
+"c": 2,
+"a": "$x^2-3x-10=0$, kökler $5$ ve $-2$. $x=-2$ için $3x<0$ olur; çözüm kümesi $\\{5\\}$."
+},
+{
+"id": "11-0510",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$\\log_2(x-3)=\\log_4(x+3)$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$4$",
+"$7$",
+"$6$",
+"$9$",
+"$1$"
+],
+"c": 2,
+"a": "$\\log_4(x-3)^2=\\log_4(x+3)$: $x^2-7x+6=0$, kökler $1$ ve $6$. $x>3$ olmalı; $x=6$."
+},
+{
+"id": "11-0511",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$3^x-27\\cdot3^{-x}=6$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{-3,9\\}$",
+"$\\{1,2\\}$",
+"$\\{9\\}$",
+"$\\{\\log_3 33\\}$",
+"$\\{2\\}$"
+],
+"c": 4,
+"a": "$t=3^x>0$: $t^2-6t-27=0$, $t=9$ ya da $t=-3$. $3^x=9$ olduğundan $x=2$."
+},
+{
+"id": "11-0512",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$(\\log_2 x)^2-\\log_2 x^3=4$ denkleminin köklerinin çarpımı kaçtır?",
+"o": [
+"$3$",
+"$\\dfrac{33}{2}$",
+"$-4$",
+"$16$",
+"$8$"
+],
+"c": 4,
+"a": "$t=\\log_2 x$: $t^2-3t-4=0$, $t=4$ ya da $t=-1$. $x=16$ ya da $x=\\dfrac12$; çarpım $8$."
+},
+{
+"id": "11-0515",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Şekilde $y=\\log_2 x$ fonksiyonunun grafiği verilmiştir. $x+\\log_2 x=5$ denkleminin kökü hangi iki ardışık tam sayı arasındadır?",
+"o": [
+"$4$ ile $5$",
+"$3$ ile $4$",
+"$1$ ile $2$",
+"$2$ ile $3$",
+"$5$ ile $6$"
+],
+"c": 1,
+"a": "Kök, grafiğin $y=5-x$ doğrusunu kestiği yerdir. $3+\\log_2 3<5$ ve $4+\\log_2 4=6>5$ olduğundan kök $3$ ile $4$ arasındadır.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M67.2 216V16M89.4 216V16M111.7 216V16M133.9 216V16M156.1 216V16M178.3 216V16M200.6 216V16M222.8 216V16M245 216V16M45 216H245M45 193.8H245M45 171.6H245M45 149.3H245M45 127.1H245M45 104.9H245M45 82.7H245M45 60.4H245M45 38.2H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"146.8\" x2=\"45\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"89.4\" y1=\"146.8\" x2=\"89.4\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"89.4\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"111.7\" y1=\"146.8\" x2=\"111.7\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111.7\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"133.9\" y1=\"146.8\" x2=\"133.9\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"133.9\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"156.1\" y1=\"146.8\" x2=\"156.1\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"156.1\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"178.3\" y1=\"146.8\" x2=\"178.3\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"178.3\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"200.6\" y1=\"146.8\" x2=\"200.6\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"200.6\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"222.8\" y1=\"146.8\" x2=\"222.8\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"222.8\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"245\" y1=\"146.8\" x2=\"245\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"64.7\" y1=\"216\" x2=\"69.7\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"64.7\" y1=\"193.8\" x2=\"69.7\" y2=\"193.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"196.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"64.7\" y1=\"171.6\" x2=\"69.7\" y2=\"171.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"174.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"64.7\" y1=\"127.1\" x2=\"69.7\" y2=\"127.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"130.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"64.7\" y1=\"104.9\" x2=\"69.7\" y2=\"104.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"107.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"64.7\" y1=\"82.7\" x2=\"69.7\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"64.7\" y1=\"60.4\" x2=\"69.7\" y2=\"60.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"63.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"64.7\" y1=\"38.2\" x2=\"69.7\" y2=\"38.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"41.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"64.7\" y1=\"16\" x2=\"69.7\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.2\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"41\" y1=\"149.3\" x2=\"255\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"67.2\" y1=\"220\" x2=\"67.2\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"62.2\" y=\"160.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,149.3 252,146.3 252,152.3\" fill=\"#141B3F\"/><polygon points=\"67.2,2 64.2,9 70.2,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"143.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"73.2\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"70,216 70.3,212.4 70.7,209.1 71,206.1 71.3,203.4 71.7,200.9 72,198.6 72.3,196.5 72.7,194.4 73,192.5 73.7,189 74,187.4 74.3,185.9 75,183 75.3,181.6 76,179.1 76.3,177.9 77,175.7 77.7,173.5 78.3,171.6 79,169.7 79.7,167.9 80.3,166.2 81.3,163.9 82,162.4 83,160.3 83.7,159 84.7,157.1 85.7,155.3 86.7,153.6 88,151.5 89,150 90.3,148.1 91.3,146.7 92.7,145 94,143.4 95.3,141.8 96.7,140.3 98,138.9 99.7,137.2 101,135.9 102.3,134.7 104,133.2 105.7,131.8 107,130.7 108.7,129.4 110.3,128.1 112,126.9 113.7,125.7 115.3,124.6 117,123.5 118.7,122.4 120.7,121.2 122.3,120.2 124,119.3 126,118.1 127.7,117.3 129.7,116.2 131.3,115.4 133.3,114.4 135,113.6 137,112.6 138.7,111.9 140.7,111 142.3,110.3 144.3,109.4 146.3,108.6 148,108 150,107.2 152,106.4 154,105.7 155.7,105 157.7,104.3 159.7,103.6 161.7,102.9 163.7,102.3 165.3,101.7 167.3,101.1 169.3,100.4 171.3,99.8 173.3,99.2 175.3,98.6 177.3,98 179.3,97.4 181,97 183,96.4 185,95.9 187,95.3 189,94.8 191,94.3 193,93.8 195,93.3 197,92.8 199,92.3 201,91.8 203,91.3 205,90.8 207,90.4 209,89.9 211,89.5 213,89 215,88.6 217,88.2 219,87.7 221,87.3 223,86.9 225,86.5 227,86.1 229,85.7 231,85.3 233,84.9 235,84.5 237,84.1 239,83.8 241,83.4 243,83 245,82.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0516",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Şekilde $y=2^x$ grafiği ile $y=m-x$ doğrusu $K$ noktasında kesişiyor. Buna göre $m$ kaçtır?",
+"o": [
+"$8$",
+"$11$",
+"$3$",
+"$264$",
+"$5$"
+],
+"c": 1,
+"a": "$2^x=8$ olduğundan $K$'nin apsisi $3$'tür. $8=m-3$, $m=11$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M59.3 216V16M73.6 216V16M87.9 216V16M102.1 216V16M116.4 216V16M130.7 216V16M145 216V16M159.3 216V16M173.6 216V16M187.9 216V16M202.1 216V16M216.4 216V16M230.7 216V16M245 216V16M45 216H245M45 201.7H245M45 187.4H245M45 173.1H245M45 158.9H245M45 144.6H245M45 130.3H245M45 116H245M45 101.7H245M45 87.4H245M45 73.1H245M45 58.9H245M45 44.6H245M45 30.3H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"71.1\" y1=\"87.4\" x2=\"76.1\" y2=\"87.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"90.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"41\" y1=\"201.7\" x2=\"255\" y2=\"201.7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"73.6\" y1=\"220\" x2=\"73.6\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"68.6\" y=\"212.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,201.7 252,198.7 252,204.7\" fill=\"#141B3F\"/><polygon points=\"73.6,2 70.6,9 76.6,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"195.7\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"79.6\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"59.3,30.3 230.7,201.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"45,198.1 46.7,197.8 48.7,197.4 50.3,197.1 52,196.7 53.7,196.3 55.7,195.7 57.3,195.2 59,194.7 60.7,194.1 62.3,193.4 64,192.7 65.7,192 67.3,191.2 69,190.3 70.3,189.5 72,188.5 73.3,187.6 75,186.4 76.3,185.4 77.7,184.3 79,183.1 80.3,181.9 81.7,180.6 83,179.1 84,178 85.3,176.4 86.3,175.2 87.3,173.9 88.7,172 89.7,170.5 90.7,169 91.3,167.9 92.3,166.2 93.3,164.4 94,163.2 95,161.3 95.7,160 96.7,157.9 97.3,156.5 98,155 98.7,153.4 99.3,151.9 100,150.2 100.7,148.5 101.3,146.8 102,145 102.7,143.1 103.3,141.2 103.7,140.2 104.3,138.2 105,136.1 105.3,135 106,132.8 106.3,131.7 107,129.4 107.3,128.2 108,125.8 108.3,124.6 109,122 109.3,120.7 109.7,119.4 110.3,116.7 110.7,115.3 111,113.9 111.3,112.5 112,109.5 112.3,108 112.7,106.5 113,104.9 113.3,103.4 113.7,101.8 114,100.1 114.3,98.5 114.7,96.8 115,95.1 115.3,93.3 115.7,91.6 116,89.8 116.3,88 116.7,86.1 117,84.2 117.3,82.3 117.7,80.4 118,78.4 118.3,76.4 118.7,74.3 119,72.2 119.3,70.1 119.7,68 120,65.8 120.3,63.6 120.7,61.3 121,59 121.3,56.7 121.7,54.4 122,52 122.3,49.5 122.7,47 123,44.5 123.3,41.9 123.7,39.3 124,36.7 124.3,34 124.7,31.3 125,28.5 125.3,25.7 125.7,22.8 126,19.9 126.3,16.9 126.4,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><polyline points=\"73.6,87.4 116.4,87.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"116.4\" cy=\"87.4\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"121.4\" y=\"82.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "11-0518",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Yıllık $\\%25$ getirili bir birikim hesabındaki para $t$ yıl sonra $B(t)=5000\\cdot(1{,}25)^t$ TL'dir. Tablodaki yaklaşık değerlere göre para kaç yılda $20\\,000$ TL olur?",
+"o": [
+"$4$",
+"$2{,}4$",
+"$3{,}2$",
+"$6$",
+"$12$"
+],
+"c": 3,
+"a": "$1{,}25^t=4$. $t=\\dfrac{2\\log 2}{\\log 5-2\\log 2}=\\dfrac{0{,}6}{0{,}1}=6$ yıl.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Onluk logaritması</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,30</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,70</text></svg>"
+},
+{
+"id": "11-0519",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Fırından çıkan bir seramik parçanın sıcaklığı $t$ dakika sonra $T(t)=22+64\\cdot e^{-0{,}05t}$ derecedir. Parça kaç dakika sonra $38$ dereceye iner? ($\\ln$, $e$ tabanında logaritmadır; $\\ln 2\\approx 0{,}69$)",
+"o": [
+"$80$",
+"$55{,}2$",
+"$13{,}8$",
+"$27{,}6$",
+"$15$"
+],
+"c": 3,
+"a": "$64e^{-0{,}05t}=16$, $e^{0{,}05t}=4$, $0{,}05t=2\\ln 2\\approx1{,}38$, $t\\approx27{,}6$."
+},
+{
+"id": "11-0520",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Suya atılan $60$ g tuzun $t$ dakikada çözünen kısmı $m(t)=60\\left(1-2^{-\\dfrac t3}\\right)$ gramdır. $52{,}5$ g tuz kaçıncı dakikada çözünmüş olur?",
+"o": [
+"$24$",
+"$12$",
+"$9$",
+"$3$",
+"$6$"
+],
+"c": 2,
+"a": "$60\\cdot2^{-\\dfrac t3}=7{,}5$, $2^{-\\dfrac t3}=\\dfrac18$, $\\dfrac t3=3$, $t=9$."
+},
+{
+"id": "11-0521",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Radyoaktif bir örneğin miktarı tabloda verilmiştir. Madde sabit yarılanma süresiyle bozunduğuna göre yarılanma süresi kaç gündür?",
+"o": [
+"$4{,}5$",
+"$3$",
+"$54$",
+"$2{,}25$",
+"$6$"
+],
+"c": 4,
+"a": "$\\dfrac{30}{240}=\\dfrac18=\\left(\\dfrac12\\right)^3$. $18$ günde $3$ yarılanma olmuştur; süre $6$ gündür.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Zaman (gün)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Miktar (g)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">240</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text></svg>"
+},
+{
+"id": "11-0523",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Bir öğrenci $\\log_5(x-1)^2=2$ denklemini tablodaki adımlarla çözüyor ve bir kökü yitiriyor. İlk hata hangi adımdadır?",
+"o": [
+"$2$. adım",
+"$3$. adım",
+"$1$. adım",
+"$4$. adım",
+"$5$. adım"
+],
+"c": 2,
+"a": "$\\log_5(x-1)^2=2\\log_5|x-1|$'dir. $2\\log_5(x-1)$ yazılınca $x>1$ koşulu eklenir ve $x=-4$ kökü yiter.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yazılan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2·log₅(x − 1) = 2</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">log₅(x − 1) = 1</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x − 1 = 5</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x = 6</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Çözüm kümesi {6}</text></svg>"
+},
+{
+"id": "11-0528",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$\\dfrac{8}{2^{x}-1}\\ge 2^{x}+1$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(0,\\log_2 3]$",
+"$[\\log_2 3,\\infty)$",
+"$(-\\infty,\\log_2 3]$",
+"$(0,3]$",
+"$(1,3]$"
+],
+"c": 0,
+"a": "$t=2^x>0$. $t<1$ iken sol taraf negatif, sağ taraf pozitiftir. $t>1$ iken $8\\ge t^2-1$, yani $t\\le 3$. $1<2^x\\le 3$ olduğundan $0<x\\le\\log_2 3$."
+},
+{
+"id": "11-0529",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$10<3^{x-1}\\le 500$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+"o": [
+"$22$",
+"$15$",
+"$3$",
+"$18$",
+"$12$"
+],
+"c": 1,
+"a": "$3$'ün kuvvetlerinden $10$'dan büyük ve $500$'ü aşmayanlar $27$, $81$ ve $243$'tür. $x-1$ sırasıyla $3$, $4$, $5$; $x$ ise $4$, $5$, $6$ olur. Toplam $15$'tir."
+},
+{
+"id": "11-0531",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$2\\log_3(x-2)\\le\\log_3(x+10)$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$3$",
+"$12$",
+"$8$",
+"$5$",
+"$4$"
+],
+"c": 4,
+"a": "Tanım için $x>2$. $(x-2)^2\\le x+10$ olmalı: $x^2-5x-6\\le 0$, yani $-1\\le x\\le 6$. Kesişim $(2,6]$ olup $3$, $4$, $5$, $6$ tam sayılarını içerir."
+},
+{
+"id": "11-0532",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$(\\log_2 x)^2-\\log_2 x^{3}-4<0$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+"o": [
+"$16$",
+"$3$",
+"$1$",
+"$14$",
+"$15$"
+],
+"c": 4,
+"a": "$t=\\log_2 x$ ile $t^2-3t-4<0$, yani $-1<t<4$. Buradan $\\dfrac12<x<16$. Tam sayılar $1$'den $15$'e kadar $15$ tanedir."
+},
+{
+"id": "11-0535",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Şekilde üstel bir $f$ fonksiyonu ile doğrusal bir $g$ fonksiyonunun grafikleri verilmiştir; $K$ kesişim noktasıdır. Buna göre $0<f(x)\\le g(x)$ koşulunu sağlayan $x$ değerlerinin kümesi hangisidir?",
+"o": [
+"$(1,4)$",
+"$(-\\infty,2]$",
+"$(0,2]$",
+"$(1,2]$",
+"$[2,\\infty)$"
+],
+"c": 3,
+"a": "Eğri $x$ eksenini $x=1$'de keser ve $x>1$ iken pozitiftir. $x\\le 2$ iken eğri doğrunun altında ya da üzerindedir. İki koşul birlikte $(1,2]$ verir.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M56.1 216V16M78.3 216V16M100.6 216V16M122.8 216V16M145 216V16M167.2 216V16M189.4 216V16M211.7 216V16M233.9 216V16M56.1 216H233.9M56.1 193.8H233.9M56.1 171.6H233.9M56.1 149.3H233.9M56.1 127.1H233.9M56.1 104.9H233.9M56.1 82.7H233.9M56.1 60.4H233.9M56.1 38.2H233.9M56.1 16H233.9\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"56.1\" y1=\"146.8\" x2=\"56.1\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56.1\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"78.3\" y1=\"146.8\" x2=\"78.3\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"78.3\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"100.6\" y1=\"146.8\" x2=\"100.6\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.6\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"145\" y1=\"146.8\" x2=\"145\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"167.2\" y1=\"146.8\" x2=\"167.2\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.2\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"189.4\" y1=\"146.8\" x2=\"189.4\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"189.4\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"211.7\" y1=\"146.8\" x2=\"211.7\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"211.7\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"233.9\" y1=\"146.8\" x2=\"233.9\" y2=\"151.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"233.9\" y=\"161.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"120.3\" y1=\"216\" x2=\"125.3\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"120.3\" y1=\"193.8\" x2=\"125.3\" y2=\"193.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"196.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"120.3\" y1=\"171.6\" x2=\"125.3\" y2=\"171.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"174.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"120.3\" y1=\"127.1\" x2=\"125.3\" y2=\"127.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"130.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"120.3\" y1=\"104.9\" x2=\"125.3\" y2=\"104.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"107.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"120.3\" y1=\"82.7\" x2=\"125.3\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"120.3\" y1=\"60.4\" x2=\"125.3\" y2=\"60.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"63.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"120.3\" y1=\"38.2\" x2=\"125.3\" y2=\"38.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"41.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"120.3\" y1=\"16\" x2=\"125.3\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"118.8\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"52.1\" y1=\"149.3\" x2=\"243.9\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"122.8\" y1=\"220\" x2=\"122.8\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"117.8\" y=\"160.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"247.9,149.3 240.9,146.3 240.9,152.3\" fill=\"#141B3F\"/><polygon points=\"122.8,2 119.8,9 125.8,9\" fill=\"#141B3F\"/><text x=\"245.9\" y=\"143.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"128.8\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"78.3,16 233.9,171.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"56.1,191 57.9,190.8 60,190.6 61.7,190.5 63.8,190.2 65.6,190 67.4,189.8 69.4,189.6 71.2,189.3 73.3,189 75.1,188.8 76.9,188.5 78.9,188.1 80.7,187.8 82.5,187.5 84.6,187 86.3,186.6 88.1,186.2 90.2,185.7 92,185.3 93.7,184.8 95.8,184.2 97.6,183.6 99.4,183.1 101.1,182.5 102.9,181.8 104.7,181.1 106.5,180.4 108.3,179.6 110,178.8 111.8,178 113.6,177.1 115.4,176.1 117.1,175.1 118.6,174.3 120.4,173.1 122.2,172 123.7,170.9 125.1,169.9 126.9,168.5 128.4,167.3 129.9,166 131.4,164.7 132.9,163.4 134.3,161.9 135.8,160.4 137.3,158.8 138.5,157.5 140,155.8 141.1,154.4 142.3,152.9 143.8,150.9 145,149.3 146.2,147.7 147.4,145.9 148.3,144.6 149.4,142.7 150.6,140.8 151.5,139.3 152.7,137.3 153.6,135.7 154.8,133.5 155.7,131.8 156.6,130 157.4,128.3 158.3,126.4 159.2,124.5 160.1,122.6 161,120.6 161.9,118.5 162.8,116.4 163.4,115 164.3,112.7 165.1,110.5 165.7,108.9 166.6,106.5 167.2,104.9 168.1,102.4 168.7,100.7 169.3,98.9 169.9,97.2 170.8,94.5 171.4,92.6 172,90.7 172.6,88.8 173.1,86.8 173.7,84.8 174.3,82.8 174.9,80.7 175.5,78.6 176.1,76.5 176.7,74.3 177.3,72.1 177.9,69.8 178.2,68.6 178.8,66.3 179.4,63.9 180,61.5 180.3,60.3 180.9,57.8 181.4,55.3 181.7,54 182.3,51.4 182.6,50 183.2,47.4 183.5,46 184.1,43.2 184.4,41.8 185,39 185.3,37.6 185.9,34.7 186.2,33.2 186.8,30.2 187.1,28.7 187.4,27.1 188,24 188.3,22.5 188.6,20.9 189.1,17.6 189.4,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><polyline points=\"56.1,193.8 233.9,193.8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"167.2\" cy=\"104.9\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"172.2\" y=\"99.9\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"145\" cy=\"149.3\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "11-0536",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Gerçek sayılarda tanımlı $f$ fonksiyonu artan, $g$ fonksiyonu azalandır; bazı değerleri tabloda verilmiştir. Buna göre $\\log_{0{,}5}f(x)\\ge\\log_{0{,}5}g(x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(-\\infty,3]$",
+"$[3,\\infty)$",
+"$(1,3]$",
+"$(1,4]$",
+"$(1,3)$"
+],
+"c": 2,
+"a": "Taban $1$'den küçük olduğundan $0<f(x)\\le g(x)$ gerekir. $f$ artan ve $f(1)=0$ olduğundan $x>1$. $f-g$ artan ve $x=3$'te sıfır olduğundan $x\\le 3$. Çözüm $(1,3]$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">f(x)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">g(x)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text></svg>"
+},
+{
+"id": "11-0538",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Deniz seviyesinden $h$ km yükseklikte hava basıncı yaklaşık $P(h)=100\\cdot 2^{-h/5}$ kPa'dır. Bir ölçüm cihazı basınç en az $20$ kPa iken çalışıyor. Cihaz en çok kaç tam km yükseklikte çalışır? ($\\log 2=0{,}3$ ve $\\log 5=0{,}7$ alınız.)",
+"o": [
+"$12$",
+"$11$",
+"$2$",
+"$25$",
+"$8$"
+],
+"c": 1,
+"a": "$100\\cdot 2^{-h/5}\\ge 20$ ise $2^{h/5}\\le 5$. Logaritma alınırsa $\\dfrac h5\\cdot 0{,}3\\le 0{,}7$, yani $h\\le\\dfrac{35}{3}$. En büyük tam değer $11$'dir."
+},
+{
+"id": "11-0539",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Bir uygulamanın $16\\,000$ olan kullanıcı sayısı her yıl bir önceki yıla göre $\\%50$ artıyor. Kullanıcı sayısı ilk kez kaçıncı yılın sonunda $200\\,000$'i aşar? Gerekli yaklaşık logaritma değerleri tablodadır.",
+"o": [
+"$7$",
+"$9$",
+"$4$",
+"$6$",
+"$24$"
+],
+"c": 0,
+"a": "$16\\,000\\cdot(1{,}5)^n>200\\,000$ ise $(1{,}5)^n>12{,}5$. Buradan $n>\\dfrac{1{,}097}{0{,}176}\\approx 6{,}2$. İlk tam yıl $7$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">log x</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1,5</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,176</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12,5</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1,097</text></svg>"
+},
+{
+"id": "11-0540",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Bir havuzda $5$ mg/L olan klor derişimi her saat $\\%20$ azalıyor. Derişim $2$ mg/L'nin altına düşmeden klor eklenmesi gerekiyor. Klor en geç kaçıncı tam saatin sonunda eklenmelidir? Gerekli yaklaşık logaritma değerleri tablodadır.",
+"o": [
+"$8$",
+"$4$",
+"$2$",
+"$5$",
+"$3$"
+],
+"c": 1,
+"a": "$5\\cdot(0{,}8)^t\\ge 2$ ise $(0{,}8)^t\\ge 0{,}4$. $\\log 0{,}8$ negatif olduğundan yön değişir: $t\\le\\dfrac{-0{,}398}{-0{,}097}\\approx 4{,}1$. En geç $4$. saatin sonunda eklenmelidir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">log x</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,4</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-0,398</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,8</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-0,097</text></svg>"
+},
+{
+"id": "11-0608",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$x>y$ olmak üzere $2^x+2^y=20$ ve $x+y=6$ olduğuna göre $x-y$ kaçtır?",
+"o": [
+"$8$",
+"$12$",
+"$4$",
+"$2$",
+"$6$"
+],
+"c": 3,
+"a": "$2^x\\cdot2^y=64$ ve toplamları $20$ olduğundan bu sayılar $16$ ve $4$'tür. $x=4$, $y=2$; fark $2$."
+},
+{
+"id": "11-0610",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$f(x)=\\sqrt{\\log_{\\dfrac12}(x-2)+3}$ fonksiyonunun en geniş tanım kümesinde kaç tam sayı vardır?",
+"o": [
+"$8$",
+"$10$",
+"$9$",
+"$7$",
+"$1$"
+],
+"c": 0,
+"a": "$x>2$ ve $\\log_{\\dfrac12}(x-2)\\ge-3$ gerekir. Taban $1$'den küçük olduğundan $x-2\\le8$. $2<x\\le10$ aralığında $8$ tam sayı vardır."
+},
+{
+"id": "11-0611",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$5\\cdot3^x\\le m$ eşitsizliğini sağlayan en büyük $x$ tam sayısı $2$ olduğuna göre $m$ kaç farklı tam sayı değeri alabilir?",
+"o": [
+"$18$",
+"$30$",
+"$90$",
+"$89$",
+"$91$"
+],
+"c": 2,
+"a": "$x=2$ sağlamalı, $x=3$ sağlamamalıdır: $45\\le m<135$. Bu aralıkta $90$ tam sayı vardır."
+},
+{
+"id": "11-0612",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Şekilde $f(x)=a\\cdot b^x$ biçimindeki üstel fonksiyonun grafiği verilmiştir. Buna göre $f(x)>96$ eşitsizliğini sağlayan en küçük $x$ tam sayısı kaçtır?",
+"o": [
+"$7$",
+"$5$",
+"$6$",
+"$3$",
+"$32$"
+],
+"c": 2,
+"a": "Grafikten $f(0)=3$, $f(1)=6$, yani $f(x)=3\\cdot2^x$. $3\\cdot2^x>96$ ise $2^x>32$, $x>5$; en küçük tam sayı $6$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><path d=\"M26 186V16M60.3 186V16M94.6 186V16M128.9 186V16M163.1 186V16M197.4 186V16M231.7 186V16M266 186V16M26 186H266M26 161.7H266M26 137.4H266M26 113.1H266M26 88.9H266M26 64.6H266M26 40.3H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"183.5\" x2=\"26\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"60.3\" y1=\"183.5\" x2=\"60.3\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"60.3\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"94.6\" y1=\"183.5\" x2=\"94.6\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.6\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"163.1\" y1=\"183.5\" x2=\"163.1\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.1\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"197.4\" y1=\"183.5\" x2=\"197.4\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"197.4\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"231.7\" y1=\"183.5\" x2=\"231.7\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"231.7\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"126.4\" y1=\"161.7\" x2=\"131.4\" y2=\"161.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"164.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"126.4\" y1=\"137.4\" x2=\"131.4\" y2=\"137.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"140.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"126.4\" y1=\"113.1\" x2=\"131.4\" y2=\"113.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"116.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"126.4\" y1=\"88.9\" x2=\"131.4\" y2=\"88.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"91.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"126.4\" y1=\"64.6\" x2=\"131.4\" y2=\"64.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"67.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"126.4\" y1=\"40.3\" x2=\"131.4\" y2=\"40.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"43.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">12</text><line x1=\"126.4\" y1=\"16\" x2=\"131.4\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">14</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"128.9\" y1=\"190\" x2=\"128.9\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"123.9\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"128.9,2 125.9,9 131.9,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"180\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"134.9\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,181.4 28.8,181.2 31.2,180.9 34,180.6 36.8,180.3 39.2,180.1 42,179.7 44.8,179.3 47.2,179 50,178.6 52.4,178.2 55.2,177.8 57.6,177.4 60.4,176.9 62.8,176.4 65.6,175.9 68,175.4 70.8,174.7 73.2,174.2 76,173.5 78.4,172.9 80.8,172.2 83.2,171.5 86,170.7 88.4,169.9 90.8,169.1 93.2,168.3 95.6,167.4 98,166.5 100.4,165.5 102.4,164.7 104.8,163.6 107.2,162.5 109.2,161.5 111.6,160.3 113.6,159.2 115.6,158.1 118,156.8 120,155.5 122,154.3 124,153 126,151.6 127.6,150.5 129.6,149 131.6,147.5 133.2,146.2 135.2,144.6 136.8,143.2 138.4,141.8 140,140.4 141.6,138.9 143.2,137.3 144.8,135.7 146.4,134.1 148,132.4 149.2,131 150.8,129.2 152,127.8 153.6,125.9 154.8,124.5 156.4,122.4 157.6,120.9 158.8,119.3 160,117.6 161.2,115.9 162.4,114.2 163.6,112.5 164.8,110.7 166,108.8 166.8,107.6 168,105.6 169.2,103.7 170,102.3 171.2,100.3 172,98.9 173.2,96.7 174,95.3 175.2,93 176,91.5 176.8,90 178,87.6 178.8,86 179.6,84.4 180.4,82.7 181.6,80.2 182.4,78.5 183.2,76.7 184,74.9 184.8,73.1 185.6,71.3 186.4,69.4 187.2,67.5 188,65.6 188.4,64.6 189.2,62.6 190,60.6 190.8,58.6 191.6,56.5 192,55.4 192.8,53.3 193.6,51.1 194.4,48.9 194.8,47.8 195.6,45.6 196,44.4 196.8,42.1 197.6,39.8 198,38.6 198.8,36.2 199.2,35 200,32.5 200.4,31.3 201.2,28.7 201.6,27.5 202.4,24.9 202.8,23.6 203.2,22.3 204,19.6 204.4,18.2 205.1,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"128.9\" cy=\"149.6\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"133.9\" y=\"144.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"163.1\" cy=\"113.1\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"168.1\" y=\"108.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0615",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "İkinci el bir aracın değeri her yıl bir öncekinin aynı oranıyla azalıyor ve $t$ yıl sonra $V(t)=a\\cdot b^t$ ile bulunuyor. Tabloya göre aracın yeni iken değeri kaç bin TL'dir?",
+"o": [
+"$800$",
+"$1000$",
+"$1250$",
+"$921{,}6$",
+"$896$"
+],
+"c": 1,
+"a": "$b=\\dfrac{512}{640}=0{,}8$. $a\\cdot0{,}8^2=640$ eşitliğinden $a=\\dfrac{640}{0{,}64}=1000$ bin TL.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yıl (t)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Değer (bin TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">640</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">512</text></svg>"
+},
+{
+"id": "11-0616",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Bir göletteki nilüferlerin kapladığı alan $t$ gün sonra $A(t)=5\\cdot2^{\\dfrac t4}$ m$^2$ oluyor. Alan $40$ m$^2$'den $320$ m$^2$'ye kaç günde çıkar?",
+"o": [
+"$32$",
+"$3$",
+"$24$",
+"$36$",
+"$12$"
+],
+"c": 4,
+"a": "$5\\cdot2^{\\dfrac t4}=40$ ise $t=12$; $5\\cdot2^{\\dfrac t4}=320$ ise $t=24$. Geçen süre $12$ gündür."
+},
+{
+"id": "11-0631",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$[0,3\\pi]$ aralığında $\\log_4(\\cos x)=-\\dfrac12$ denkleminin köklerinin toplamı kaçtır?",
+"o": [
+"$\\dfrac{7\\pi}{3}$",
+"$6\\pi$",
+"$2\\pi$",
+"$\\dfrac{13\\pi}{3}$",
+"$\\dfrac{14\\pi}{3}$"
+],
+"c": 3,
+"a": "$\\cos x=4^{-\\dfrac12}=\\dfrac12$ olur. $[0,3\\pi]$ aralığında kökler $\\dfrac{\\pi}{3}$, $\\dfrac{5\\pi}{3}$, $\\dfrac{7\\pi}{3}$; toplam $\\dfrac{13\\pi}{3}$."
+},
+{
+"id": "11-0632",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$f(x)=3^x$ ve $g(x)=2x$ olduğuna göre $(f\\circ g)(x)=(g\\circ f)(x)$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{\\log_2 3\\}$",
+"$\\{0,\\log_3 2\\}$",
+"$\\{\\log_3 2\\}$",
+"$\\{0\\}$",
+"$\\{2\\}$"
+],
+"c": 2,
+"a": "$3^{2x}=2\\cdot3^x$ olur. $3^x>0$ olduğundan $3^x=2$, yani $x=\\log_3 2$."
+},
+{
+"id": "11-0736",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Tablodaki yaklaşık logaritma değerleri kullanılırsa $2^x=18$ denkleminin kökü yaklaşık kaç olur?",
+"o": [
+"$5{,}2$",
+"$4{,}2$",
+"$0{,}96$",
+"$9$",
+"$2{,}6$"
+],
+"c": 1,
+"a": "$x=\\dfrac{\\log18}{\\log2}$ ve $\\log18=\\log2+2\\log3\\approx1{,}26$ olduğundan $x\\approx4{,}2$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">a</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">log a</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,30</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,48</text></svg>"
+},
+{
+"id": "11-0737",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "$h(x)=\\sqrt{16-2^x}+\\log_3(x+2)$ fonksiyonunun en geniş tanım kümesinde kaç tam sayı vardır?",
+"o": [
+"$6$",
+"$4$",
+"$7$",
+"$5$",
+"$10$"
+],
+"c": 0,
+"a": "$2^x\\le16$ için $x\\le4$, logaritma için $x>-2$ olmalıdır. Tam sayılar $-1$'den $4$'e kadar $6$ tanedir."
+},
+{
+"id": "11-0738",
+"konu": "11.4.4",
+"zorluk": 2,
+"s": "Kalınlığı $0{,}1$ mm olan büyük bir kâğıt her ortadan katlandığında toplam kalınlık iki katına çıkıyor. Kalınlığın $5$ cm'yi geçmesi için kâğıt en az kaç kez katlanmalıdır?",
+"o": [
+"$13$",
+"$6$",
+"$9$",
+"$8$",
+"$250$"
+],
+"c": 2,
+"a": "$5$ cm $=50$ mm. $0{,}1\\cdot2^n>50$ ise $2^n>500$. $2^8=256$, $2^9=512$ olduğundan $n=9$ olur."
+},
+{
+"id": "11-0513",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$4^x-9\\cdot2^x+k=0$ denkleminin iki gerçek kökünün toplamı $3$ olduğuna göre $k$ kaçtır?",
+"o": [
+"$8$",
+"$9$",
+"$64$",
+"$6$",
+"$3$"
+],
+"c": 0,
+"a": "$t=2^x$ için $t_1t_2=k$ ve $t_1t_2=2^{x_1+x_2}=2^3$. $k=8$; bu değerde $t=1$ ve $t=8$ kökleri gerçekten vardır."
+},
+{
+"id": "11-0522",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "Eski bir uygulamanın kullanıcı sayısı $t$ ay sonra $E(t)=48\\,000\\cdot2^{-\\dfrac t6}$, yeni uygulamanınki $Y(t)=750\\cdot2^{\\dfrac t3}$ ile modelleniyor. Kaç ay sonra iki uygulamanın kullanıcı sayıları eşit olur?",
+"o": [
+"$54$",
+"$18$",
+"$36$",
+"$12$",
+"$6$"
+],
+"c": 3,
+"a": "$2^{\\dfrac t3+\\dfrac t6}=\\dfrac{48\\,000}{750}=64$. $\\dfrac t2=6$, $t=12$."
+},
+{
+"id": "11-0524",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$\\log_2\\left[(x-3)(x-6)\\right]=2$ denklemi tablodaki iki yolla çözülüyor. I. yolda çözüm kümesi $\\{7\\}$, II. yolda $\\{2,7\\}$ bulunuyor. Aşağıdaki değerlendirmelerden hangisi doğrudur?",
+"o": [
+"I doğrudur; II. yol fazladan $x=2$ kökünü bulur.",
+"II doğrudur; I. yol $x=2$ kökünü yitirir.",
+"İkisi de yanlıştır; çözüm kümesi $\\{3,6\\}$ olur.",
+"I doğrudur; $x=2$ için logaritmanın içi negatif olur.",
+"İkisi de doğrudur; denklemin iki ayrı çözüm kümesi olur."
+],
+"c": 1,
+"a": "$x=2$ için $(x-3)(x-6)=4>0$ ve $\\log_2 4=2$'dir. I. yoldaki ayırma yalnız iki çarpan da pozitifken geçerlidir; kökler $2$ ve $7$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yol</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İlk yazılan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">log₂(x−3) + log₂(x−6) = 2</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">II</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(x−3)(x−6) = 4</text></svg>"
+},
+{
+"id": "11-0525",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$(\\log_3 x)^2+p\\cdot\\log_3 x+q=0$ denkleminin kökleri $\\dfrac13$ ve $27$ olduğuna göre $p+q$ kaçtır?",
+"o": [
+"$-5$",
+"$5$",
+"$-\\dfrac{55}{3}$",
+"$-1$",
+"$1$"
+],
+"c": 0,
+"a": "$t=\\log_3 x$ kökleri $-1$ ve $3$'tür. $p=-(-1+3)=-2$, $q=(-1)\\cdot3=-3$, $p+q=-5$."
+},
+{
+"id": "11-0533",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$\\log_{\\dfrac13}(x^2-6x+m)\\le -1$ eşitsizliği her $x$ gerçek sayısı için sağlanıyorsa $m$'nin alabileceği en küçük tam sayı değeri kaçtır?",
+"o": [
+"$12$",
+"$13$",
+"$10$",
+"$9$",
+"$6$"
+],
+"c": 0,
+"a": "Taban $1$'den küçük olduğundan $x^2-6x+m\\ge 3$ olmalı; bu koşul pozitifliği de sağlar. Sol tarafın en küçük değeri $m-9$'dur. $m-9\\ge 3$ ise $m\\ge 12$."
+},
+{
+"id": "11-0541",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "Bir hoparlörden $d$ metre uzakta ses düzeyi $L(d)=110-20\\log d$ desibeldir. Seyirciler, ses düzeyinin en az $70$, en çok $84$ desibel olduğu yerlere alınacaktır. Hoparlörden uzaklaşan düz bir hat üzerinde bu bölümün uzunluğu kaç metredir? ($\\log 2=0{,}3$ alınız.)",
+"o": [
+"$120$",
+"$80$",
+"$0{,}7$",
+"$20$",
+"$100$"
+],
+"c": 1,
+"a": "$110-20\\log d\\le84$ ise $\\log d\\ge1{,}3$, $d\\ge20$. $110-20\\log d\\ge70$ ise $\\log d\\le2$, $d\\le100$. Bölüm $20$ m ile $100$ m arasındadır: $80$ m."
+},
+{
+"id": "11-0613",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "Şekilde tanım kümesi $[-4,4]$ olan $g$ fonksiyonunun grafiği verilmiştir. $2^{g(x)}=k$ denkleminin üç farklı kökü olmasını sağlayan kaç $k$ tam sayısı vardır?",
+"o": [
+"$7$",
+"$8$",
+"$6$",
+"$5$",
+"$2$"
+],
+"c": 2,
+"a": "$g(x)=c$ denklemi yalnız $0<c<3$ iken üç kök verir. $c=\\log_2 k$ olduğundan $1<k<8$; $k$ için $6$ tam sayı vardır.",
+"sekil": "<svg viewBox=\"0 0 302 232\"><path d=\"M26 216V16M51 216V16M76 216V16M101 216V16M126 216V16M151 216V16M176 216V16M201 216V16M226 216V16M251 216V16M276 216V16M26 216H276M26 191H276M26 166H276M26 141H276M26 116H276M26 91H276M26 66H276M26 41H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"163.5\" x2=\"26\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"51\" y1=\"163.5\" x2=\"51\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"76\" y1=\"163.5\" x2=\"76\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"76\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"101\" y1=\"163.5\" x2=\"101\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"101\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"126\" y1=\"163.5\" x2=\"126\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"176\" y1=\"163.5\" x2=\"176\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"201\" y1=\"163.5\" x2=\"201\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"226\" y1=\"163.5\" x2=\"226\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"251\" y1=\"163.5\" x2=\"251\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"276\" y1=\"163.5\" x2=\"276\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"148.5\" y1=\"216\" x2=\"153.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"148.5\" y1=\"191\" x2=\"153.5\" y2=\"191\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"194\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"148.5\" y1=\"141\" x2=\"153.5\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"144\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"148.5\" y1=\"116\" x2=\"153.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"148.5\" y1=\"91\" x2=\"153.5\" y2=\"91\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"148.5\" y1=\"66\" x2=\"153.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"148.5\" y1=\"41\" x2=\"153.5\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"44\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"148.5\" y1=\"16\" x2=\"153.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"147\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"22\" y1=\"166\" x2=\"286\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"151\" y1=\"220\" x2=\"151\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"146\" y=\"177\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,166 283,163 283,169\" fill=\"#141B3F\"/><polygon points=\"151,2 148,9 154,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"160\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"157\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"51,191 126,91 176,166 251,41\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0617",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "Dolu bir pilin doluluk yüzdesi kullanımda $t$ saat sonra $100\\cdot2^{-\\dfrac t5}$ olur. Doluluk $\\%25$'e inince şarja takılıyor; şarjda $s$ saat sonra $100-75\\cdot2^{-s}$ olur. Doluluğun $\\%90$'ı geçtiği ilk tam saatte şarj bitiriliyor. Baştan toplam kaç saat geçer?",
+"o": [
+"$14$",
+"$3$",
+"$12$",
+"$13$",
+"$10$"
+],
+"c": 3,
+"a": "$100\\cdot2^{-\\dfrac t5}=25$ ise $t=10$. $100-75\\cdot2^{-s}>90$ ise $2^s>7{,}5$, ilk tam saat $s=3$. Toplam $13$ saat."
+},
+{
+"id": "11-0633",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$[0,2\\pi]$ aralığında $2^{\\cos x}+2^{-\\cos x}=\\dfrac52$ denkleminin kaç farklı kökü vardır?",
+"o": [
+"$2$",
+"$4$",
+"$6$",
+"$1$",
+"$3$"
+],
+"c": 4,
+"a": "$t=2^{\\cos x}$ için $t+\\dfrac1t=\\dfrac52$, $t=2$ ya da $\\dfrac12$. $\\cos x=\\pm1$ olur: kökler $0$, $\\pi$, $2\\pi$."
+},
+{
+"id": "11-0739",
+"konu": "11.4.4",
+"zorluk": 3,
+"s": "$\\log_3(x+1)<2$ ve $2^x>m$ eşitsizliklerini birlikte sağlayan tam $3$ tam sayı bulunduğuna göre $m$ kaç farklı pozitif tam sayı değeri alabilir?",
+"o": [
+"$32$",
+"$2$",
+"$16$",
+"$17$",
+"$15$"
+],
+"c": 2,
+"a": "$-1<x<8$'dir. Çözümler yalnız $5$, $6$, $7$ olmalıdır: $2^4\\le m<2^5$. Bu da $16$ değerdir."
+}
+]

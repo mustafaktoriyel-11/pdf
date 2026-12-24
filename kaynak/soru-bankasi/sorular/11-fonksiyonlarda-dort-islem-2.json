@@ -1,0 +1,562 @@
+[
+{
+"id": "11-0639",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "$f=\\{(1,7),(2,9),(4,6),(7,-1)\\}$ ve $g=\\{(2,5),(4,2),(6,3),(7,4)\\}$ fonksiyonları sıralı ikililerle verilmiştir. Buna göre $(f\\cdot g)(4)$ kaçtır?",
+"o": [
+"$48$",
+"$8$",
+"$9$",
+"$12$",
+"$3$"
+],
+"c": 3,
+"a": "İlk bileşeni $4$ olan ikililerden $f(4)=6$ ve $g(4)=2$ bulunur. $(f\\cdot g)(4)=6\\cdot 2=12$ olur."
+},
+{
+"id": "11-0641",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "$f(x)=x^2-1$ fonksiyonu veriliyor. $g$ fonksiyonunun grafiği ise şekildeki gibidir. Buna göre $(f\\cdot g)(3)$ kaçtır?",
+"o": [
+"$10$",
+"$-16$",
+"$16$",
+"$3$",
+"$6$"
+],
+"c": 1,
+"a": "$f(3)=8$ olur. Grafikten $g(3)=-2$ okunur. Çarpım $8\\cdot(-2)=-16$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M70 216V16M95 216V16M120 216V16M145 216V16M170 216V16M195 216V16M220 216V16M245 216V16M45 216H245M45 191H245M45 166H245M45 141H245M45 116H245M45 91H245M45 66H245M45 41H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"138.5\" x2=\"45\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"70\" y1=\"138.5\" x2=\"70\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"70\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"120\" y1=\"138.5\" x2=\"120\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"145\" y1=\"138.5\" x2=\"145\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"170\" y1=\"138.5\" x2=\"170\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"195\" y1=\"138.5\" x2=\"195\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"220\" y1=\"138.5\" x2=\"220\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"220\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"245\" y1=\"138.5\" x2=\"245\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"92.5\" y1=\"216\" x2=\"97.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"92.5\" y1=\"191\" x2=\"97.5\" y2=\"191\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"194\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"92.5\" y1=\"166\" x2=\"97.5\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"169\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"92.5\" y1=\"116\" x2=\"97.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"92.5\" y1=\"91\" x2=\"97.5\" y2=\"91\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"92.5\" y1=\"66\" x2=\"97.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"92.5\" y1=\"41\" x2=\"97.5\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"44\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"92.5\" y1=\"16\" x2=\"97.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"41\" y1=\"141\" x2=\"255\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"95\" y1=\"220\" x2=\"95\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"90\" y=\"152\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,141 252,138 252,144\" fill=\"#141B3F\"/><polygon points=\"95,2 92,9 98,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"135\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"101\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"70,41 120,141 170,191 220,91\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0644",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "$f(x)=\\sqrt{x-2}$ ve $g(x)=\\sqrt{9-x}$ olduğuna göre $f+g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(2,9)$",
+"$[2,\\infty)$",
+"$(-\\infty,9]$",
+"$(-\\infty,\\infty)$",
+"$[2,9]$"
+],
+"c": 4,
+"a": "$f$ için $x\\ge 2$, $g$ için $x\\le 9$ gerekir. İkisinin kesişimi $[2,9]$ aralığıdır."
+},
+{
+"id": "11-0650",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $(f-g)(x)=0$ eşitliğini sağlayan $x$ değerlerinin toplamı kaçtır?",
+"o": [
+"$4$",
+"$2$",
+"$-1$",
+"$-3$",
+"$3$"
+],
+"c": 1,
+"a": "$(f-g)(x)=0$ olması $f(x)=g(x)$ demektir. Grafikler $x=-1$ ve $x=3$'te kesişir. Toplam $2$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M65 216V16M85 216V16M105 216V16M125 216V16M145 216V16M165 216V16M185 216V16M205 216V16M225 216V16M245 216V16M45 216H245M45 196H245M45 176H245M45 156H245M45 136H245M45 116H245M45 96H245M45 76H245M45 56H245M45 36H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"153.5\" x2=\"45\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"65\" y1=\"153.5\" x2=\"65\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"65\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"85\" y1=\"153.5\" x2=\"85\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"105\" y1=\"153.5\" x2=\"105\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"105\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"145\" y1=\"153.5\" x2=\"145\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"165\" y1=\"153.5\" x2=\"165\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"165\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"185\" y1=\"153.5\" x2=\"185\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"185\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"205\" y1=\"153.5\" x2=\"205\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"205\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"225\" y1=\"153.5\" x2=\"225\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"245\" y1=\"153.5\" x2=\"245\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"122.5\" y1=\"216\" x2=\"127.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"122.5\" y1=\"196\" x2=\"127.5\" y2=\"196\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"199\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"122.5\" y1=\"176\" x2=\"127.5\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"179\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"122.5\" y1=\"136\" x2=\"127.5\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"139\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"122.5\" y1=\"116\" x2=\"127.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"122.5\" y1=\"96\" x2=\"127.5\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"99\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"122.5\" y1=\"76\" x2=\"127.5\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"79\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"122.5\" y1=\"56\" x2=\"127.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"59\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"122.5\" y1=\"36\" x2=\"127.5\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"39\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"122.5\" y1=\"16\" x2=\"127.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"41\" y1=\"156\" x2=\"255\" y2=\"156\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"125\" y1=\"220\" x2=\"125\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"120\" y=\"167\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,156 252,153 252,159\" fill=\"#141B3F\"/><polygon points=\"125,2 122,9 128,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"150\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"131\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"65,96 105,156 145,196 185,76 225,116\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"65,196 225,36\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"96\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"60\" y=\"91\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"65\" cy=\"196\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"60\" y=\"210\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0659",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Gerçek sayılarda tanımlı $f$ yalnız $x=-1$'de, $g$ yalnız $x=2$'de sıfır olmaktadır. İşaretleri tablodaki gibidir. $(f\\cdot g)(x)>0$ eşitsizliğinin çözüm kümesi hangisidir?",
+"o": [
+"$(2,\\infty)$",
+"$(-\\infty,-1)$",
+"$(-1,2)$",
+"$(-\\infty,2)$",
+"$(-\\infty,-1)\\cup(2,\\infty)$"
+],
+"c": 2,
+"a": "Çarpım, iki fonksiyon aynı işaretliyken pozitiftir. Bu yalnız $-1<x<2$ aralığında olur; orada ikisi de negatiftir.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Aralık</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">f</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">g</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x &lt; -1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">+</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1 &lt; x &lt; 2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x > 2</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">+</text></svg>"
+},
+{
+"id": "11-0667",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Bir depoda başlangıçta $200$ L su vardır. Tabloda ilk $t$ dakikada depoya giren toplam su $a(t)$ ve çıkan toplam su $b(t)$ verilmiştir. $20.$ dakikanın sonunda depoda kaç litre su olur?",
+"o": [
+"$330$",
+"$70$",
+"$660$",
+"$130$",
+"$990$"
+],
+"c": 0,
+"a": "Depodaki su $200+a(t)-b(t)$ ile bulunur. $t=20$ için $200+460-330=330$ L olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">t (dk)</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">a(t) (L)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">b(t) (L)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">250</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">460</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">330</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">640</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">520</text></svg>"
+},
+{
+"id": "11-0694",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Tabloda $f$ ve $g$ fonksiyonlarıyla ilgili bazı değerler verilmiş, bazı hücreler boş bırakılmıştır. Buna göre $K+L$ toplamı kaçtır?",
+"o": [
+"$-7$",
+"$-34$",
+"$15$",
+"$64$",
+"$-22$"
+],
+"c": 1,
+"a": "$g(2)=3-7=-4$ olduğundan $L=7\\cdot(-4)=-28$. $K\\cdot(-3)=18$ olduğundan $K=-6$. Toplam $-34$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">5</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f(x)</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">g(x)</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(f+g)(x)</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(f·g)(x)</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text></svg>"
+},
+{
+"id": "11-0696",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Şekilde A noktasından geçen $f$ ve B noktasından geçen $h=f\\cdot g$ fonksiyonlarının grafikleri verilmiştir. Aşağıdaki noktalardan hangisi $g$ fonksiyonunun grafiği üzerindedir?",
+"o": [
+"$(2,-12)$",
+"$\\left(2,-\\dfrac13\\right)$",
+"$(2,8)$",
+"$(2,4)$",
+"$(2,-3)$"
+],
+"c": 4,
+"a": "Grafiklerden $f(2)=-2$ ve $h(2)=6$ okunur. $g(2)=\\dfrac{h(2)}{f(2)}=-3$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M80.7 216V16M95 216V16M109.3 216V16M123.6 216V16M137.9 216V16M152.1 216V16M166.4 216V16M180.7 216V16M195 216V16M209.3 216V16M80.7 216H209.3M80.7 201.7H209.3M80.7 187.4H209.3M80.7 173.1H209.3M80.7 158.9H209.3M80.7 144.6H209.3M80.7 130.3H209.3M80.7 116H209.3M80.7 101.7H209.3M80.7 87.4H209.3M80.7 73.1H209.3M80.7 58.9H209.3M80.7 44.6H209.3M80.7 30.3H209.3M80.7 16H209.3\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"80.7\" y1=\"113.5\" x2=\"80.7\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"80.7\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"95\" y1=\"113.5\" x2=\"95\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"109.3\" y1=\"113.5\" x2=\"109.3\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"109.3\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"137.9\" y1=\"113.5\" x2=\"137.9\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"137.9\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"152.1\" y1=\"113.5\" x2=\"152.1\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"152.1\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"166.4\" y1=\"113.5\" x2=\"166.4\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"166.4\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"180.7\" y1=\"113.5\" x2=\"180.7\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180.7\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"195\" y1=\"113.5\" x2=\"195\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"209.3\" y1=\"113.5\" x2=\"209.3\" y2=\"118.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"209.3\" y=\"128\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"121.1\" y1=\"216\" x2=\"126.1\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−7</text><line x1=\"121.1\" y1=\"201.7\" x2=\"126.1\" y2=\"201.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"204.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−6</text><line x1=\"121.1\" y1=\"187.4\" x2=\"126.1\" y2=\"187.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"190.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−5</text><line x1=\"121.1\" y1=\"173.1\" x2=\"126.1\" y2=\"173.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"176.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−4</text><line x1=\"121.1\" y1=\"158.9\" x2=\"126.1\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"161.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"121.1\" y1=\"144.6\" x2=\"126.1\" y2=\"144.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"147.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"121.1\" y1=\"130.3\" x2=\"126.1\" y2=\"130.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"133.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"121.1\" y1=\"101.7\" x2=\"126.1\" y2=\"101.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"104.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"121.1\" y1=\"87.4\" x2=\"126.1\" y2=\"87.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"90.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"121.1\" y1=\"73.1\" x2=\"126.1\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"76.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"121.1\" y1=\"58.9\" x2=\"126.1\" y2=\"58.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"61.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"121.1\" y1=\"44.6\" x2=\"126.1\" y2=\"44.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"47.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"121.1\" y1=\"30.3\" x2=\"126.1\" y2=\"30.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"33.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"121.1\" y1=\"16\" x2=\"126.1\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.6\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"76.7\" y1=\"116\" x2=\"219.3\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"123.6\" y1=\"220\" x2=\"123.6\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"118.6\" y=\"127\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"223.3,116 216.3,113 216.3,119\" fill=\"#141B3F\"/><polygon points=\"123.6,2 120.6,9 126.6,9\" fill=\"#141B3F\"/><text x=\"221.3\" y=\"110\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"129.6\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"80.7,216 209.3,87.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"93,216 95.6,197.5 98.2,180 100.8,163.5 103.4,147.9 106,133.2 108.6,119.5 111.2,106.7 113.8,94.9 116.4,84 119,74 121.6,65 124.2,57 126.8,49.9 129.4,43.8 132,38.5 134.6,34.3 137.2,31 139.8,28.6 142.4,27.2 145,26.7 145,26.7 147.6,27.2 150.2,28.6 152.8,31 155.4,34.3 158,38.5 160.6,43.7 163.2,49.9 165.8,57 168.4,65 171,74 173.6,84 176.2,94.9 178.8,106.7 181.4,119.5 184,133.2 186.6,147.9 189.2,163.5 191.8,180 194.4,197.5 197,216\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"101.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"200\" y=\"115.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"166.4\" cy=\"58.9\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"171.4\" y=\"53.9\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0702",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Şekilde A noktasından geçen $f$ ve B noktasından geçen $g$ doğrusal fonksiyonlarının grafikleri verilmiştir. Hangi $x$ değerinde $f$ grafiğindeki nokta, $g$ grafiğindeki noktanın $3$ birim yukarısındadır?",
+"o": [
+"$0$",
+"$-4$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 2,
+"a": "$f(x)=x+1$, $g(x)=-\\dfrac x2+4$. $f(x)-g(x)=\\dfrac{3x}{2}-3=3$ ise $x=4$ olur.",
+"sekil": "<svg viewBox=\"0 0 292 232\"><path d=\"M26 216V16M46 216V16M66 216V16M86 216V16M106 216V16M126 216V16M146 216V16M166 216V16M186 216V16M206 216V16M226 216V16M246 216V16M266 216V16M26 216H266M26 196H266M26 176H266M26 156H266M26 136H266M26 116H266M26 96H266M26 76H266M26 56H266M26 36H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"153.5\" x2=\"26\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"46\" y1=\"153.5\" x2=\"46\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"66\" y1=\"153.5\" x2=\"66\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"86\" y1=\"153.5\" x2=\"86\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"106\" y1=\"153.5\" x2=\"106\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"146\" y1=\"153.5\" x2=\"146\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"166\" y1=\"153.5\" x2=\"166\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"166\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"186\" y1=\"153.5\" x2=\"186\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"206\" y1=\"153.5\" x2=\"206\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"226\" y1=\"153.5\" x2=\"226\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"246\" y1=\"153.5\" x2=\"246\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"246\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"266\" y1=\"153.5\" x2=\"266\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"168\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"123.5\" y1=\"216\" x2=\"128.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"123.5\" y1=\"196\" x2=\"128.5\" y2=\"196\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"199\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"123.5\" y1=\"176\" x2=\"128.5\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"179\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"123.5\" y1=\"136\" x2=\"128.5\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"139\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"123.5\" y1=\"116\" x2=\"128.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"123.5\" y1=\"96\" x2=\"128.5\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"99\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"123.5\" y1=\"76\" x2=\"128.5\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"79\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"123.5\" y1=\"56\" x2=\"128.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"59\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"123.5\" y1=\"36\" x2=\"128.5\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"39\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"123.5\" y1=\"16\" x2=\"128.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"22\" y1=\"156\" x2=\"276\" y2=\"156\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"126\" y1=\"220\" x2=\"126\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"121\" y=\"167\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,156 273,153 273,159\" fill=\"#141B3F\"/><polygon points=\"126,2 123,9 129,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"150\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"132\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"46,216 246,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"46,36 246,136\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"136\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"131\" y=\"131\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"126\" cy=\"76\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"131\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0709",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Gerçek sayılarda tanımlı $f$ ve $g$ fonksiyonları için her $x$'te $g(x)<0$ ve $\\left(\\dfrac fg\\right)(x)>1$'dir. Buna göre her $x$ için aşağıdakilerden hangisi kesinlikle doğrudur?",
+"o": [
+"$f(x)>g(x)$",
+"$f(x)>0$",
+"$(f+g)(x)>0$",
+"$f(x)<g(x)$",
+"$(f\\cdot g)(x)<0$"
+],
+"c": 3,
+"a": "$\\dfrac{f(x)}{g(x)}>1$ eşitsizliği negatif $g(x)$ ile çarpılırsa yön değişir: $f(x)<g(x)$ olur."
+},
+{
+"id": "11-0718",
+"konu": "11.5.2",
+"zorluk": 1,
+"s": "Bir müzeye $t.$ gün gelen grup $k(t)$ kişidir. $x$ kişilik bir grupta kişi başı bilet ücreti $u(x)$ TL'dir. $t.$ gün bu gruptan toplanan toplam parayı veren fonksiyon aşağıdakilerden hangisidir?",
+"o": [
+"$u(k(t))$",
+"$k(t)+u(k(t))$",
+"$k(t)\\cdot u(k(t))$",
+"$k(u(t))$",
+"$k(t)\\cdot u(t)$"
+],
+"c": 2,
+"a": "Kişi başı ücret grup büyüklüğüne bağlıdır: $u(k(t))$. Toplam para kişi sayısıyla çarpımıdır: $k(t)\\cdot u(k(t))$."
+},
+{
+"id": "11-0642",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Tabloda $f+g$ ve $f-g$ fonksiyonlarının $x=2$ için aldığı değerler verilmiştir. Buna göre $(f\\cdot g)(2)$ kaçtır?",
+"o": [
+"$216$",
+"$72$",
+"$-72$",
+"$-288$",
+"$108$"
+],
+"c": 2,
+"a": "Taraf tarafa toplanırsa $2f(2)=-24$, yani $f(2)=-12$ bulunur. Buradan $g(2)=-6-(-12)=6$ ve $f(2)\\cdot g(2)=-72$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fonksiyon</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x = 2 için değeri</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f + g</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-6</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f - g</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-18</text></svg>"
+},
+{
+"id": "11-0646",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "$f(x)=\\log_2(x+4)$ ve $g(x)=\\dfrac{x}{x-1}$ olduğuna göre $f\\cdot g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(-4,\\infty)-\\{1\\}$",
+"$(-4,\\infty)$",
+"$(-4,\\infty)-\\{0,1\\}$",
+"$[-4,\\infty)-\\{1\\}$",
+"$(-\\infty,\\infty)-\\{1\\}$"
+],
+"c": 0,
+"a": "$f$ için $x+4>0$, $g$ için $x\\ne 1$ gerekir. Çarpmada $g(x)=0$ olmasında sakınca yoktur. Kesişim $(-4,\\infty)-\\{1\\}$ olur."
+},
+{
+"id": "11-0651",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $f+g$ fonksiyonu aşağıdaki aralıkların hangisinde sabittir?",
+"o": [
+"$[-2,1]$",
+"$[3,5]$",
+"$[-2,3]$",
+"$[1,3]$",
+"$[-4,-2]$"
+],
+"c": 0,
+"a": "$[-2,1]$ aralığında $f$ birim başına $1$ azalır, $g$ birim başına $1$ artar. Toplam değişmez; uçlarda da $(f+g)(-2)=(f+g)(1)=7$'dir.",
+"sekil": "<svg viewBox=\"0 0 302 213.8\"><path d=\"M26 197.8V16M48.7 197.8V16M71.5 197.8V16M94.2 197.8V16M116.9 197.8V16M139.6 197.8V16M162.4 197.8V16M185.1 197.8V16M207.8 197.8V16M230.5 197.8V16M253.3 197.8V16M276 197.8V16M26 197.8H276M26 175.1H276M26 152.4H276M26 129.6H276M26 106.9H276M26 84.2H276M26 61.5H276M26 38.7H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"172.6\" x2=\"26\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"48.7\" y1=\"172.6\" x2=\"48.7\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.7\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"71.5\" y1=\"172.6\" x2=\"71.5\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.5\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"94.2\" y1=\"172.6\" x2=\"94.2\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.2\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"116.9\" y1=\"172.6\" x2=\"116.9\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116.9\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"162.4\" y1=\"172.6\" x2=\"162.4\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"162.4\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"185.1\" y1=\"172.6\" x2=\"185.1\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"185.1\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"207.8\" y1=\"172.6\" x2=\"207.8\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"207.8\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"230.5\" y1=\"172.6\" x2=\"230.5\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"230.5\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"253.3\" y1=\"172.6\" x2=\"253.3\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"253.3\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"276\" y1=\"172.6\" x2=\"276\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"187.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"137.1\" y1=\"197.8\" x2=\"142.1\" y2=\"197.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"200.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"137.1\" y1=\"152.4\" x2=\"142.1\" y2=\"152.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"155.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"137.1\" y1=\"129.6\" x2=\"142.1\" y2=\"129.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"132.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"137.1\" y1=\"106.9\" x2=\"142.1\" y2=\"106.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"109.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"137.1\" y1=\"84.2\" x2=\"142.1\" y2=\"84.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"87.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"137.1\" y1=\"61.5\" x2=\"142.1\" y2=\"61.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"64.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"137.1\" y1=\"38.7\" x2=\"142.1\" y2=\"38.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"41.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"137.1\" y1=\"16\" x2=\"142.1\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"22\" y1=\"175.1\" x2=\"286\" y2=\"175.1\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"139.6\" y1=\"201.8\" x2=\"139.6\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"134.6\" y=\"186.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,175.1 283,172.1 283,178.1\" fill=\"#141B3F\"/><polygon points=\"139.6,2 136.6,9 142.6,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"169.1\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"145.6\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"48.7,175.1 94.2,84.2 162.4,152.4 207.8,152.4 253.3,61.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"48.7,61.5 94.2,106.9 162.4,38.7 207.8,129.6 253.3,175.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"48.7\" cy=\"175.1\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"43.7\" y=\"170.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"48.7\" cy=\"61.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"43.7\" y=\"56.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0653",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri $[0,6]$ aralığında verilmiştir. $f-g$ fonksiyonunun en büyük değeri kaçtır?",
+"o": [
+"$1$",
+"$5$",
+"$11$",
+"$7$",
+"$2$"
+],
+"c": 1,
+"a": "$x=0,2,4,6$ için $f-g$ sırasıyla $1$, $4$, $-1$, $5$ olur. Parçalar doğrusal olduğundan en büyük değer $5$'tir.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M56.1 216V16M78.3 216V16M100.6 216V16M122.8 216V16M145 216V16M167.2 216V16M189.4 216V16M211.7 216V16M233.9 216V16M56.1 216H233.9M56.1 193.8H233.9M56.1 171.6H233.9M56.1 149.3H233.9M56.1 127.1H233.9M56.1 104.9H233.9M56.1 82.7H233.9M56.1 60.4H233.9M56.1 38.2H233.9M56.1 16H233.9\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"56.1\" y1=\"213.5\" x2=\"56.1\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56.1\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"100.6\" y1=\"213.5\" x2=\"100.6\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.6\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"122.8\" y1=\"213.5\" x2=\"122.8\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"145\" y1=\"213.5\" x2=\"145\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"167.2\" y1=\"213.5\" x2=\"167.2\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.2\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"189.4\" y1=\"213.5\" x2=\"189.4\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"189.4\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"211.7\" y1=\"213.5\" x2=\"211.7\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"211.7\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"233.9\" y1=\"213.5\" x2=\"233.9\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"233.9\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"75.8\" y1=\"193.8\" x2=\"80.8\" y2=\"193.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"196.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"75.8\" y1=\"171.6\" x2=\"80.8\" y2=\"171.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"174.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"75.8\" y1=\"149.3\" x2=\"80.8\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"152.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"75.8\" y1=\"127.1\" x2=\"80.8\" y2=\"127.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"130.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"75.8\" y1=\"104.9\" x2=\"80.8\" y2=\"104.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"107.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"75.8\" y1=\"82.7\" x2=\"80.8\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"75.8\" y1=\"60.4\" x2=\"80.8\" y2=\"60.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"63.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"75.8\" y1=\"38.2\" x2=\"80.8\" y2=\"38.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"41.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"75.8\" y1=\"16\" x2=\"80.8\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74.3\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"52.1\" y1=\"216\" x2=\"243.9\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"78.3\" y1=\"220\" x2=\"78.3\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"73.3\" y=\"227\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"247.9,216 240.9,213 240.9,219\" fill=\"#141B3F\"/><polygon points=\"78.3,2 75.3,9 81.3,9\" fill=\"#141B3F\"/><text x=\"245.9\" y=\"210\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"84.3\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"78.3,171.6 122.8,82.7 167.2,104.9 211.7,38.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"78.3,193.8 122.8,171.6 167.2,82.7 211.7,149.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"78.3\" cy=\"171.6\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"73.3\" y=\"166.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"78.3\" cy=\"193.8\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"73.3\" y=\"207.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0657",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "$f(x)=ax+2$ ve $g(x)=x-b$ fonksiyonları veriliyor. Her $x$ gerçek sayısı için $(f\\cdot g)(x)=3x^2+cx-8$ olduğuna göre $c$ kaçtır?",
+"o": [
+"$-12$",
+"$14$",
+"$-2$",
+"$-10$",
+"$4$"
+],
+"c": 3,
+"a": "$(ax+2)(x-b)=ax^2+(2-ab)x-2b$ olur. Buradan $a=3$, $b=4$ ve $c=2-12=-10$ bulunur."
+},
+{
+"id": "11-0660",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Şekilde $[-4,6]$ aralığında tanımlı, $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $(f\\cdot g)(x)<0$ koşulunu sağlayan kaç tam sayı vardır?",
+"o": [
+"$3$",
+"$7$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 3,
+"a": "$f$, $-1$'den önce negatif, sonra pozitiftir; $g$, $4$'ten önce pozitif, sonra negatiftir. Çarpım $x=-4,-3,-2,5,6$ için negatiftir.",
+"sekil": "<svg viewBox=\"0 0 302 219.5\"><path d=\"M26 203.5V16M46.8 203.5V16M67.7 203.5V16M88.5 203.5V16M109.3 203.5V16M130.2 203.5V16M151 203.5V16M171.8 203.5V16M192.7 203.5V16M213.5 203.5V16M234.3 203.5V16M255.2 203.5V16M276 203.5V16M26 203.5H276M26 182.7H276M26 161.8H276M26 141H276M26 120.2H276M26 99.3H276M26 78.5H276M26 57.7H276M26 36.8H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"117.7\" x2=\"26\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"46.8\" y1=\"117.7\" x2=\"46.8\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46.8\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"67.7\" y1=\"117.7\" x2=\"67.7\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"67.7\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"88.5\" y1=\"117.7\" x2=\"88.5\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88.5\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"109.3\" y1=\"117.7\" x2=\"109.3\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"109.3\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"151\" y1=\"117.7\" x2=\"151\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"151\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"171.8\" y1=\"117.7\" x2=\"171.8\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"171.8\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"192.7\" y1=\"117.7\" x2=\"192.7\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"192.7\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"213.5\" y1=\"117.7\" x2=\"213.5\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213.5\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"234.3\" y1=\"117.7\" x2=\"234.3\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"234.3\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"255.2\" y1=\"117.7\" x2=\"255.2\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"255.2\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"276\" y1=\"117.7\" x2=\"276\" y2=\"122.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"132.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"127.7\" y1=\"203.5\" x2=\"132.7\" y2=\"203.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"206.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−4</text><line x1=\"127.7\" y1=\"182.7\" x2=\"132.7\" y2=\"182.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"185.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"127.7\" y1=\"161.8\" x2=\"132.7\" y2=\"161.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"164.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"127.7\" y1=\"141\" x2=\"132.7\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"144\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"127.7\" y1=\"99.3\" x2=\"132.7\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"102.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"127.7\" y1=\"78.5\" x2=\"132.7\" y2=\"78.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"81.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"127.7\" y1=\"57.7\" x2=\"132.7\" y2=\"57.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"60.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"127.7\" y1=\"36.8\" x2=\"132.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"39.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"127.7\" y1=\"16\" x2=\"132.7\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.2\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"22\" y1=\"120.2\" x2=\"286\" y2=\"120.2\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"130.2\" y1=\"207.5\" x2=\"130.2\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"125.2\" y=\"131.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,120.2 283,117.2 283,123.2\" fill=\"#141B3F\"/><polygon points=\"130.2,2 127.2,9 133.2,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"114.2\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"136.2\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"46.8,182.7 109.3,120.2 171.8,57.7 255.2,36.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"46.8,36.8 151,57.7 213.5,120.2 255.2,161.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"46.8\" cy=\"182.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"41.8\" y=\"196.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"46.8\" cy=\"36.8\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"41.8\" y=\"31.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0663",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "“Gerçek sayılarda artan iki fonksiyonun çarpımı da artandır.” iddiasını aşağıdaki $f$ ve $g$ seçimlerinden hangisi çürütür?",
+"o": [
+"$f(x)=x^2$, $g(x)=x+1$",
+"$f(x)=2^x$, $g(x)=3^x$",
+"$f(x)=2^x$, $g(x)=2^x+1$",
+"$f(x)=x$, $g(x)=-x$",
+"$f(x)=x$, $g(x)=x-2$"
+],
+"c": 4,
+"a": "Karşı örnekte $f$ ve $g$ artan, çarpım artan olmamalıdır. $x(x-2)$ çarpımı $x=0$'da $0$, $x=1$'de $-1$ olur; yani artan değildir."
+},
+{
+"id": "11-0668",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Bir kentin nüfusu $t$ yıl sonra $N(t)=40+2t$ (bin kişi), kişi başı günlük su tüketimi $k(t)=150-3t$ litredir. Kentin günlük toplam tüketimi $10$ yılda nasıl değişir?",
+"o": [
+"$1200$ bin litre artar.",
+"$7200$ bin litre artar.",
+"$3000$ bin litre artar.",
+"$10$ bin litre azalır.",
+"$600$ bin litre azalır."
+],
+"c": 0,
+"a": "Toplam tüketim $N\\cdot k$'dir. Başlangıçta $40\\cdot150=6000$, $10$ yıl sonra $60\\cdot120=7200$ bin litredir. Artış $1200$ bin litredir."
+},
+{
+"id": "11-0670",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Bir tesiste saat $06.00$'dan $t$ saat sonra güneş panelleri $P(t)=36-(t-6)^2$, rüzgâr türbini $R(t)=2t+4$ kilovat güç üretiyor ($0\\le t\\le 12$). $P-R$ farkının en büyük değeri kaç kilovattır?",
+"o": [
+"$21$",
+"$25$",
+"$8$",
+"$53$",
+"$20$"
+],
+"c": 0,
+"a": "$(P-R)(t)=-t^2+10t-4$ olur. Tepe noktası $t=5$'tir ve $(P-R)(5)=21$ kilovattır."
+},
+{
+"id": "11-0673",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Tabloda $f$ ve $g$ fonksiyonlarının değerleri verilmiştir. $h=f\\cdot g$ olduğuna göre $(h\\circ f)(2)$ kaçtır?",
+"o": [
+"$16$",
+"$1$",
+"$5$",
+"$6$",
+"$2$"
+],
+"c": 3,
+"a": "$f(2)=4$ olduğundan istenen $h(4)$'tür. $h(4)=f(4)\\cdot g(4)=2\\cdot3=6$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">f(x)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">g(x)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "11-0677",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Birim çember üzerindeki $P$ noktası şekildeki gibidir. $f(x)=\\sin x$ ve $g(x)=\\cos x$ olduğuna göre $(f-g)(\\alpha)$ kaçtır?",
+"o": [
+"$-\\dfrac75$",
+"$\\dfrac75$",
+"$\\dfrac15$",
+"$-\\dfrac43$",
+"$-\\dfrac{12}{25}$"
+],
+"c": 1,
+"a": "$P$'nin apsisi $\\cos\\alpha=-\\dfrac35$, ordinatı $\\sin\\alpha=\\dfrac45$'tir. $(f-g)(\\alpha)=\\dfrac45+\\dfrac35=\\dfrac75$ olur.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 118 96\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"114.8,98.4 121.9,96.8 118.3,92\" fill=\"#FF8A1F\"/><text x=\"143.9\" y=\"88.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"83.2\" y2=\"49.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"83.2\" cy=\"49.6\" r=\"3\" fill=\"#141B3F\"/><text x=\"77.8\" y=\"46.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">P(−3/5, 4/5)</text></svg>"
+},
+{
+"id": "11-0699",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "$f(x)=\\sqrt{6-x}$ ve $g(x)=x^2-4x$ olmak üzere $\\dfrac fg$ ve $\\dfrac gf$ fonksiyonlarının en geniş tanım kümeleri yazılıyor. Bu kümelerin yalnız birinde bulunan gerçek sayıların kümesi hangisidir?",
+"o": [
+"$\\varnothing$",
+"$\\{4,6\\}$",
+"$\\{6\\}$",
+"$\\{0,4\\}$",
+"$\\{0,4,6\\}$"
+],
+"c": 4,
+"a": "$\\dfrac fg$ için $x\\le6$, $x\\ne0$, $x\\ne4$. $\\dfrac gf$ için $x<6$. Yalnız birinde olanlar $0$, $4$ ve $6$'dır."
+},
+{
+"id": "11-0703",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Şekilde A noktasından geçen $f$ ve B noktasından geçen $g$ doğrusal fonksiyonlarının grafikleri verilmiştir. $f+g$ fonksiyonunun grafiği $x$ eksenini hangi apsisli noktada keser?",
+"o": [
+"$\\dfrac85$",
+"$-\\dfrac{12}{5}$",
+"$\\dfrac83$",
+"$-4$",
+"$6$"
+],
+"c": 3,
+"a": "Grafikten $f(x)=2x+1$ ve $g(x)=-\\dfrac x2+5$ bulunur. $(f+g)(x)=\\dfrac{3x}{2}+6=0$ ise $x=-4$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M61.7 216V16M78.3 216V16M95 216V16M111.7 216V16M128.3 216V16M145 216V16M161.7 216V16M178.3 216V16M195 216V16M211.7 216V16M228.3 216V16M61.7 216H228.3M61.7 199.3H228.3M61.7 182.7H228.3M61.7 166H228.3M61.7 149.3H228.3M61.7 132.7H228.3M61.7 116H228.3M61.7 99.3H228.3M61.7 82.7H228.3M61.7 66H228.3M61.7 49.3H228.3M61.7 32.7H228.3M61.7 16H228.3\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"61.7\" y1=\"163.5\" x2=\"61.7\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"78.3\" y1=\"163.5\" x2=\"78.3\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"78.3\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"95\" y1=\"163.5\" x2=\"95\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"111.7\" y1=\"163.5\" x2=\"111.7\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111.7\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"145\" y1=\"163.5\" x2=\"145\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"161.7\" y1=\"163.5\" x2=\"161.7\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"161.7\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"178.3\" y1=\"163.5\" x2=\"178.3\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"178.3\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"195\" y1=\"163.5\" x2=\"195\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"211.7\" y1=\"163.5\" x2=\"211.7\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"211.7\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"228.3\" y1=\"163.5\" x2=\"228.3\" y2=\"168.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.3\" y=\"178\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"125.8\" y1=\"216\" x2=\"130.8\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"125.8\" y1=\"199.3\" x2=\"130.8\" y2=\"199.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"202.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"125.8\" y1=\"182.7\" x2=\"130.8\" y2=\"182.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"185.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"125.8\" y1=\"149.3\" x2=\"130.8\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"152.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"125.8\" y1=\"132.7\" x2=\"130.8\" y2=\"132.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"135.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"125.8\" y1=\"116\" x2=\"130.8\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"125.8\" y1=\"99.3\" x2=\"130.8\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"102.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"125.8\" y1=\"82.7\" x2=\"130.8\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"125.8\" y1=\"66\" x2=\"130.8\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"125.8\" y1=\"49.3\" x2=\"130.8\" y2=\"49.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"52.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"125.8\" y1=\"32.7\" x2=\"130.8\" y2=\"32.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"35.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"125.8\" y1=\"16\" x2=\"130.8\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"57.7\" y1=\"166\" x2=\"238.3\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"128.3\" y1=\"220\" x2=\"128.3\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"123.3\" y=\"177\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"242.3,166 235.3,163 235.3,169\" fill=\"#141B3F\"/><polygon points=\"128.3,2 125.3,9 131.3,9\" fill=\"#141B3F\"/><text x=\"240.3\" y=\"160\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"134.3\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"95,216 195,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"61.7,49.3 228.3,132.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"161.7\" cy=\"82.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"166.7\" y=\"77.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"195\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"200\" y=\"111\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0707",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "$f(x)=x^2+k$ ve $g(x)=6x-2$ fonksiyonları veriliyor. $f-g$ fonksiyonunun grafiği $x$ eksenine teğet olduğuna göre $k$ kaçtır?",
+"o": [
+"$7$",
+"$1$",
+"$9$",
+"$34$",
+"$11$"
+],
+"c": 0,
+"a": "$(f-g)(x)=x^2-6x+k+2$. Teğetlik için $36-4(k+2)=0$, yani $k=7$ olur."
+},
+{
+"id": "11-0710",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Grafikleri kesintisiz birer eğri olan $f$ artan, $g$ azalan fonksiyonlardır; bazı değerleri tablodadır. $(f-g)(x)=0$ denkleminin kökü hangi iki ardışık tam sayı arasındadır?",
+"o": [
+"$2$ ile $3$",
+"$3$ ile $4$",
+"$0$ ile $1$",
+"$1$ ile $2$",
+"$4$ ile $5$"
+],
+"c": 1,
+"a": "$f-g$ değerleri sırasıyla $-23$, $-11$, $-1$, $11$, $28$'dir. İşaret $x=3$ ile $x=4$ arasında değişir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">f(x)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">g(x)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">27</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"51.7\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"145\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "11-0713",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Gerçek sayılarda tanımlı $f$ ve $g$ tek, $h$ çift fonksiyondur ve üçü de sıfır fonksiyonundan farklıdır. Aşağıdakilerden hangisi, tanımlı olduğu her yerde tek fonksiyon olma özelliğini kesinlikle taşır?",
+"o": [
+"$\\dfrac fg$",
+"$(f+g)\\cdot h$",
+"$f\\cdot g\\cdot h$",
+"$f+h$",
+"$f\\cdot g+h$"
+],
+"c": 1,
+"a": "$f+g$ tektir. Tek ile çift fonksiyonun çarpımı tektir: $(f+g)(-x)\\cdot h(-x)=-(f+g)(x)\\cdot h(x)$."
+},
+{
+"id": "11-0717",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Grafikte bir ilin yıllık karbon salımı $S$ ile ağaçların yıllık tuttuğu karbon $T$ verilmiştir. Değişimler aynı biçimde sürerse net salım $S-T$ başlangıçtan kaç yıl sonra sıfır olur?",
+"o": [
+"$18$",
+"$24$",
+"$12$",
+"$6$",
+"$30$"
+],
+"c": 2,
+"a": "$S$ yılda $2$ azalır, $T$ yılda $2$ artar. Başlangıçta fark $48$ bin tondur ve yılda $4$ kapanır; $48:4=12$ yıl.",
+"sekil": "<svg viewBox=\"0 0 292 216\"><path d=\"M26 186V16M66 186V16M106 186V16M146 186V16M186 186V16M226 186V16M266 186V16M26 186H266M26 171.8H266M26 157.7H266M26 143.5H266M26 129.3H266M26 115.2H266M26 101H266M26 86.8H266M26 72.7H266M26 58.5H266M26 44.3H266M26 30.2H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"183.5\" x2=\"66\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"106\" y1=\"183.5\" x2=\"106\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"146\" y1=\"183.5\" x2=\"146\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"186\" y1=\"183.5\" x2=\"186\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"226\" y1=\"183.5\" x2=\"226\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"23.5\" y1=\"171.8\" x2=\"28.5\" y2=\"171.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"174.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"160.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">12</text><line x1=\"23.5\" y1=\"143.5\" x2=\"28.5\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"146.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">18</text><line x1=\"23.5\" y1=\"129.3\" x2=\"28.5\" y2=\"129.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"132.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">24</text><line x1=\"23.5\" y1=\"115.2\" x2=\"28.5\" y2=\"115.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"118.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">30</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">36</text><line x1=\"23.5\" y1=\"86.8\" x2=\"28.5\" y2=\"86.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"89.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">42</text><line x1=\"23.5\" y1=\"72.7\" x2=\"28.5\" y2=\"72.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"75.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">48</text><line x1=\"23.5\" y1=\"58.5\" x2=\"28.5\" y2=\"58.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"61.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">54</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"47.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">60</text><line x1=\"23.5\" y1=\"30.2\" x2=\"28.5\" y2=\"30.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"33.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">66</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">72</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"210\" font-size=\"11\" text-anchor=\"end\" fill=\"#141B3F\">Yıl</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Bin ton</text><polyline points=\"26,44.3 266,72.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"26,157.7 266,129.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"53.8\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"111\" y=\"48.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">S</text><circle cx=\"106\" cy=\"148.2\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"111\" y=\"143.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">T</text></svg>"
+},
+{
+"id": "11-0720",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "Şekilde A noktasından geçen $f$ ve B noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $\\left(g\\circ(f-g)\\right)(3)$ kaçtır?",
+"o": [
+"$0$",
+"$3$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 0,
+"a": "Grafikten $f(3)=6$, $g(3)=2$ okunur; fark $4$'tür. $g(4)=0$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M70 216V16M95 216V16M120 216V16M145 216V16M170 216V16M195 216V16M220 216V16M245 216V16M45 216H245M45 191H245M45 166H245M45 141H245M45 116H245M45 91H245M45 66H245M45 41H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"188.5\" x2=\"45\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"95\" y1=\"188.5\" x2=\"95\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"120\" y1=\"188.5\" x2=\"120\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"145\" y1=\"188.5\" x2=\"145\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"170\" y1=\"188.5\" x2=\"170\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"195\" y1=\"188.5\" x2=\"195\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"220\" y1=\"188.5\" x2=\"220\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"220\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"245\" y1=\"188.5\" x2=\"245\" y2=\"193.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"203\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"67.5\" y1=\"216\" x2=\"72.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"67.5\" y1=\"166\" x2=\"72.5\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"169\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"67.5\" y1=\"141\" x2=\"72.5\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"144\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"67.5\" y1=\"116\" x2=\"72.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"67.5\" y1=\"91\" x2=\"72.5\" y2=\"91\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"67.5\" y1=\"66\" x2=\"72.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"67.5\" y1=\"41\" x2=\"72.5\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"44\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"67.5\" y1=\"16\" x2=\"72.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"41\" y1=\"191\" x2=\"255\" y2=\"191\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"220\" x2=\"70\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"65\" y=\"202\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,191 252,188 252,194\" fill=\"#141B3F\"/><polygon points=\"70,2 67,9 73,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"185\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"76\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"70,41 145,41 220,91\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"70,141 120,91 170,191 220,66\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"41\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"100\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"120\" cy=\"91\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"125\" y=\"86\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0723",
+"konu": "11.5.2",
+"zorluk": 2,
+"s": "$f(x)=\\log_6(4x)$ ve $g(x)=\\log_6\\dfrac{9}{x}$ olduğuna göre $f+g$ fonksiyonu için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"$x>0$ için sabittir ve değeri $36$'dır.",
+"$x>0$ için azalandır.",
+"Her $x\\ne0$ için sabittir ve değeri $2$'dir.",
+"$x>0$ için sabittir ve değeri $2$'dir.",
+"$x>0$ için artandır."
+],
+"c": 3,
+"a": "Ortak tanım kümesi $x>0$'dır. $(f+g)(x)=\\log_6\\left(4x\\cdot\\dfrac9x\\right)=\\log_6 36=2$ olur."
+},
+{
+"id": "11-0648",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "$f(x)=\\sqrt{x+3}$ fonksiyonu veriliyor. $g$'nin grafiği şekildeki gibidir; tanım kümesi grafiğin gösterdiği kadardır. Buna göre $\\dfrac{f}{g}$ fonksiyonunun tanım kümesinde kaç tam sayı vardır?",
+"o": [
+"$9$",
+"$7$",
+"$6$",
+"$3$",
+"$5$"
+],
+"c": 2,
+"a": "$f$ için $x\\ge -3$, grafikten $-4\\le x\\le 5$ gerekir; kesişimde $-3$'ten $5$'e $9$ tam sayı vardır. $g$'nin sıfırları $-2$, $2$ ve $5$ çıkarılınca $6$ sayı kalır.",
+"sekil": "<svg viewBox=\"0 0 302 191.1\"><path d=\"M26 175.1V16M48.7 175.1V16M71.5 175.1V16M94.2 175.1V16M116.9 175.1V16M139.6 175.1V16M162.4 175.1V16M185.1 175.1V16M207.8 175.1V16M230.5 175.1V16M253.3 175.1V16M276 175.1V16M26 175.1H276M26 152.4H276M26 129.6H276M26 106.9H276M26 84.2H276M26 61.5H276M26 38.7H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"104.4\" x2=\"26\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"48.7\" y1=\"104.4\" x2=\"48.7\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.7\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"71.5\" y1=\"104.4\" x2=\"71.5\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.5\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"94.2\" y1=\"104.4\" x2=\"94.2\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.2\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"116.9\" y1=\"104.4\" x2=\"116.9\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116.9\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"162.4\" y1=\"104.4\" x2=\"162.4\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"162.4\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"185.1\" y1=\"104.4\" x2=\"185.1\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"185.1\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"207.8\" y1=\"104.4\" x2=\"207.8\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"207.8\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"230.5\" y1=\"104.4\" x2=\"230.5\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"230.5\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"253.3\" y1=\"104.4\" x2=\"253.3\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"253.3\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"276\" y1=\"104.4\" x2=\"276\" y2=\"109.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"118.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"137.1\" y1=\"175.1\" x2=\"142.1\" y2=\"175.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"178.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"137.1\" y1=\"152.4\" x2=\"142.1\" y2=\"152.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"155.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"137.1\" y1=\"129.6\" x2=\"142.1\" y2=\"129.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"132.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"137.1\" y1=\"84.2\" x2=\"142.1\" y2=\"84.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"87.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"137.1\" y1=\"61.5\" x2=\"142.1\" y2=\"61.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"64.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"137.1\" y1=\"38.7\" x2=\"142.1\" y2=\"38.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"41.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"137.1\" y1=\"16\" x2=\"142.1\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"22\" y1=\"106.9\" x2=\"286\" y2=\"106.9\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"139.6\" y1=\"179.1\" x2=\"139.6\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"134.6\" y=\"117.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,106.9 283,103.9 283,109.9\" fill=\"#141B3F\"/><polygon points=\"139.6,2 136.6,9 142.6,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"100.9\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"145.6\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"48.7,61.5 94.2,106.9 139.6,152.4 185.1,106.9 207.8,61.5 253.3,106.9\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"48.7\" cy=\"61.5\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"253.3\" cy=\"106.9\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "11-0662",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "Şekilde $[-2,4]$ aralığında tanımlı, $A$ noktasından geçen parabol $f$'nin, $B$ noktasından geçen doğru parçası $g$'nin grafiğidir. $\\left(\\dfrac{f}{g}\\right)(x)\\le 0$ koşulunu sağlayan tam sayıların toplamı kaçtır?",
+"o": [
+"$7$",
+"$6$",
+"$2$",
+"$5$",
+"$4$"
+],
+"c": 1,
+"a": "$f$ sıfırları $-1$ ve $3$, $g$ sıfırı $1$'dir. İşaretler incelenince koşulu $-1$, $0$, $3$ ve $4$ sağlar. Toplam $6$'dır.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M72.3 216V16M90.5 216V16M108.6 216V16M126.8 216V16M145 216V16M163.2 216V16M181.4 216V16M199.5 216V16M217.7 216V16M72.3 216H217.7M72.3 197.8H217.7M72.3 179.6H217.7M72.3 161.5H217.7M72.3 143.3H217.7M72.3 125.1H217.7M72.3 106.9H217.7M72.3 88.7H217.7M72.3 70.5H217.7M72.3 52.4H217.7M72.3 34.2H217.7M72.3 16H217.7\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"72.3\" y1=\"122.6\" x2=\"72.3\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"72.3\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"90.5\" y1=\"122.6\" x2=\"90.5\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"90.5\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"108.6\" y1=\"122.6\" x2=\"108.6\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"108.6\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"145\" y1=\"122.6\" x2=\"145\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"163.2\" y1=\"122.6\" x2=\"163.2\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.2\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"181.4\" y1=\"122.6\" x2=\"181.4\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"181.4\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"199.5\" y1=\"122.6\" x2=\"199.5\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"199.5\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"217.7\" y1=\"122.6\" x2=\"217.7\" y2=\"127.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"217.7\" y=\"137.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"124.3\" y1=\"216\" x2=\"129.3\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−5</text><line x1=\"124.3\" y1=\"197.8\" x2=\"129.3\" y2=\"197.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"200.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−4</text><line x1=\"124.3\" y1=\"179.6\" x2=\"129.3\" y2=\"179.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"182.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"124.3\" y1=\"161.5\" x2=\"129.3\" y2=\"161.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"164.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"124.3\" y1=\"143.3\" x2=\"129.3\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"146.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"124.3\" y1=\"106.9\" x2=\"129.3\" y2=\"106.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"109.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"124.3\" y1=\"88.7\" x2=\"129.3\" y2=\"88.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"91.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"124.3\" y1=\"70.5\" x2=\"129.3\" y2=\"70.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"73.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"124.3\" y1=\"52.4\" x2=\"129.3\" y2=\"52.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"55.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"124.3\" y1=\"34.2\" x2=\"129.3\" y2=\"34.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"37.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"124.3\" y1=\"16\" x2=\"129.3\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.8\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"68.3\" y1=\"125.1\" x2=\"227.7\" y2=\"125.1\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"126.8\" y1=\"220\" x2=\"126.8\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"121.8\" y=\"136.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"231.7,125.1 224.7,122.1 224.7,128.1\" fill=\"#141B3F\"/><polygon points=\"126.8,2 123.8,9 129.8,9\" fill=\"#141B3F\"/><text x=\"229.7\" y=\"119.1\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"132.8\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"90.5,70.5 199.5,179.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"90.5,34.2 93.2,50.1 95.9,65.3 98.6,79.6 101.4,93.1 104.1,105.8 106.8,117.6 109.5,128.7 112.3,138.9 115,148.3 117.7,156.9 120.5,164.7 123.2,171.6 125.9,177.8 128.6,183.1 131.4,187.6 134.1,191.3 136.8,194.1 139.5,196.2 142.3,197.4 145,197.8 147.7,197.4 150.5,196.2 153.2,194.1 155.9,191.3 158.6,187.6 161.4,183.1 164.1,177.8 166.8,171.6 169.5,164.7 172.3,156.9 175,148.3 177.7,138.9 180.5,128.7 183.2,117.6 185.9,105.8 188.6,93.1 191.4,79.6 194.1,65.3 196.8,50.1 199.5,34.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"199.5\" cy=\"34.2\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"204.5\" y=\"29.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"90.5\" cy=\"70.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"85.5\" y=\"84.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0671",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "Bir atölyede $n$ ürünün toplam maliyeti $C(n)=3600+14n$ TL'dir. Birim maliyet $\\dfrac{C(n)}{n}$ ile hesaplanıyor. Birim maliyetin $100$ üründeki değerinden $20$ TL düşük olması için kaç ürün üretilmelidir?",
+"o": [
+"$125$",
+"$225$",
+"$600$",
+"$120$",
+"$180$"
+],
+"c": 1,
+"a": "$100$ üründe birim maliyet $50$ TL'dir; hedef $30$ TL olur. $\\dfrac{3600}{n}+14=30$ eşitliğinden $n=225$ bulunur."
+},
+{
+"id": "11-0701",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "$f(x)=\\sqrt{10-x}$ ve $g(x)=\\log_5(x-k)$ fonksiyonları veriliyor; $k$ bir tam sayıdır. $\\dfrac fg$ fonksiyonunun en geniş tanım kümesinde tam $6$ tam sayı bulunduğuna göre $k$ kaçtır?",
+"o": [
+"$5$",
+"$-3$",
+"$3$",
+"$4$",
+"$2$"
+],
+"c": 2,
+"a": "$x\\le10$, $x>k$ ve $x\\ne k+1$ olmalıdır. Tam sayı sayısı $(10-k)-1=9-k$'dir. $9-k=6$ ise $k=3$."
+},
+{
+"id": "11-0711",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "$f$ ve $g$ doğrusal fonksiyonlardır. $(f\\cdot g)(x)=0$ denkleminin kökleri $-2$ ve $3$ olup $f$'nin sıfırı $g$'ninkinden küçüktür. Şekilde A noktasından geçen doğru $f+g$'dir. $(f-g)(4)$ kaçtır?",
+"o": [
+"$-12$",
+"$-13$",
+"$12$",
+"$11$",
+"$13$"
+],
+"c": 4,
+"a": "$f(x)=p(x+2)$, $g(x)=r(x-3)$ ve $f+g=x+7$'dir. $p+r=1$, $2p-3r=7$ olduğundan $p=2$, $r=-1$. $f(4)-g(4)=12-(-1)=13$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M61.7 216V16M78.3 216V16M95 216V16M111.7 216V16M128.3 216V16M145 216V16M161.7 216V16M178.3 216V16M195 216V16M211.7 216V16M228.3 216V16M61.7 216H228.3M61.7 199.3H228.3M61.7 182.7H228.3M61.7 166H228.3M61.7 149.3H228.3M61.7 132.7H228.3M61.7 116H228.3M61.7 99.3H228.3M61.7 82.7H228.3M61.7 66H228.3M61.7 49.3H228.3M61.7 32.7H228.3M61.7 16H228.3\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"61.7\" y1=\"196.8\" x2=\"61.7\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"78.3\" y1=\"196.8\" x2=\"78.3\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"78.3\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"95\" y1=\"196.8\" x2=\"95\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"111.7\" y1=\"196.8\" x2=\"111.7\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111.7\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"128.3\" y1=\"196.8\" x2=\"128.3\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"128.3\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"161.7\" y1=\"196.8\" x2=\"161.7\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"161.7\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"178.3\" y1=\"196.8\" x2=\"178.3\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"178.3\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"195\" y1=\"196.8\" x2=\"195\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"211.7\" y1=\"196.8\" x2=\"211.7\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"211.7\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"228.3\" y1=\"196.8\" x2=\"228.3\" y2=\"201.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.3\" y=\"211.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"142.5\" y1=\"216\" x2=\"147.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"142.5\" y1=\"182.7\" x2=\"147.5\" y2=\"182.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"185.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"142.5\" y1=\"166\" x2=\"147.5\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"169\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"142.5\" y1=\"149.3\" x2=\"147.5\" y2=\"149.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"152.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"142.5\" y1=\"132.7\" x2=\"147.5\" y2=\"132.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"135.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"142.5\" y1=\"116\" x2=\"147.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"142.5\" y1=\"99.3\" x2=\"147.5\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"102.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"142.5\" y1=\"82.7\" x2=\"147.5\" y2=\"82.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"85.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"142.5\" y1=\"66\" x2=\"147.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"142.5\" y1=\"49.3\" x2=\"147.5\" y2=\"49.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"52.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"142.5\" y1=\"32.7\" x2=\"147.5\" y2=\"32.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"35.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"142.5\" y1=\"16\" x2=\"147.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"141\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">11</text><line x1=\"57.7\" y1=\"199.3\" x2=\"238.3\" y2=\"199.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"145\" y1=\"220\" x2=\"145\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"140\" y=\"210.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"242.3,199.3 235.3,196.3 235.3,202.3\" fill=\"#141B3F\"/><polygon points=\"145,2 142,9 148,9\" fill=\"#141B3F\"/><text x=\"240.3\" y=\"193.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"151\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"61.7,166 211.7,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"132.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"100\" y=\"127.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "11-0721",
+"konu": "11.5.2",
+"zorluk": 3,
+"s": "$f(x)=2x+1$ ve $g$ doğrusal bir fonksiyondur. Her $x$ için $(f\\circ g)(x)-(g\\circ f)(x)=4$ ve $(f+g)(2)=14$ olduğuna göre $g(4)$ kaçtır?",
+"o": [
+"$14$",
+"$\\dfrac{64}{3}$",
+"$13$",
+"$9$",
+"$\\dfrac{55}{3}$"
+],
+"c": 2,
+"a": "$g(x)=ax+b$ için fark $b+1-a=4$, yani $b=a+3$. $f(2)=5$ olduğundan $g(2)=9$; $3a+3=9$, $a=2$. $g(4)=13$."
+}
+]
