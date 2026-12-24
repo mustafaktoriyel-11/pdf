@@ -1,6 +1,6 @@
 """5. Sınıf Kesirler, Ondalık Gösterim ve Yüzde yeni nesil test (20 soru, 4 şık). Kullanım: python3 uret.py  ->  test.html
 Her cevap sorunun verilerinden (şekli çizen listeler) kesirli (tam) aritmetikle yeniden hesaplanır; yalnız bir şık doğrudur."""
-import os, sys, math
+import os, re, sys, math
 from collections import Counter
 from fractions import Fraction as Q
 D = os.path.dirname(os.path.abspath(__file__))
@@ -197,10 +197,21 @@ ekle('Bir tabletin pilinde kalan şarj şekilde yüzde olarak gösteriliyor.', s
      [ks(9, 25), ks(9, 20), ks(9, 10), ks(45, 10)], Q(SARJ, 100),
      f'%45 = {k(45, 100)} = {k(9, 20)}', senaryo=True)
 
-# ===== 9 %6 =====
-ss = [(k(3, 50), Q(3, 50)), (k(6, 10), Q(6, 10)), ('0,6', Q('0.6')), (k(60, 100), Q(60, 100))]
-ekle('', '<div class="ifade">%6</div>', 'Yukarıdaki yüzdeye eşit olan sayı hangisidir?',
-     ss, Q(6, 100), f'%6 = {k(6, 100)} = {k(3, 50)}', sirali=False)
+# ===== 9 yumurta kolileri =====
+KOLI = [10, 10, 4]
+g = []
+for i, dolu in enumerate(KOLI):
+    x = 3 + i * 106
+    g.append(dik(x, 6, 100, 50, '#e9dcc3', '#8a6a3a', 1.8, 8))
+    for j in range(10):
+        cx, cy = x + 12 + (j % 5) * 19, 19 + (j // 5) * 24
+        g.append(daire(cx, cy, 8.5, '#d8c6a2', '#a88c5c', 1))
+        if j < dolu:
+            g.append(f'<ellipse cx="{cx}" cy="{cy}" rx="6.5" ry="8" fill="#fffaf0" stroke="{AMBER}" stroke-width="1.4"/>')
+ekle('Yumurtalar 10 gözlü eş kolilere diziliyor. Her dolu gözde bir yumurta vardır.', svg(318, 62, *g),
+     'Yumurtalar kaç koli eder? Virgülle yazılışını seç.',
+     [('2,4', Q('2.4')), ('4,2', Q('4.2')), ('20,4', Q('20.4')), ('24', Q(24))], Q(sum(KOLI), 10),
+     f'2 dolu koli ve 1 kolinin {k(4, 10)} kadarı: {tk(2, 4, 10)} = 2,4')
 
 # ===== 10 sınav (senaryo) =====
 YANLIS = {3, 8, 11, 17, 20, 24}
@@ -328,7 +339,7 @@ for i, c in enumerate(CICEK):
         g.append(daire(x, y - 2, 4, '#ffd24d', AMBER, 1))
     g.append(cok([(x - 11, y + 16), (x + 11, y + 16), (x + 8, y + 34), (x - 8, y + 34)], '#d98b5f', '#8a4a28'))
 ekle('Balkonda eş saksılar vardır. Saksıların bir kısmında çiçek açmıştır.', svg(320, 130, *g),
-     'Çiçek açan saksıların tüm saksılara oranını gösteren en sade kesir hangisidir?',
+     'Çiçek açan saksılar, tüm saksıların kaçta kaçıdır? En sade kesri seç.',
      [ks(2, 5), ks(1, 2), ks(3, 5), ks(3, 4)], Q(sum(CICEK), len(CICEK)),
      f'{len(CICEK)} saksının {sum(CICEK)} tanesi çiçekli: {k(12, 20)} = {k(3, 5)}')
 
@@ -348,18 +359,36 @@ assert not any(anahtar[i] == anahtar[i + 1] == anahtar[i + 2] for i in range(18)
 
 
 # ---------- sayfa ----------
-BOSLUK = {3: 130, 5: 60, 6: 60, 8: 70, 9: 70, 11: 90, 13: 90, 14: 70, 19: 170}
-
-
 def soru(n, z):
     k = 2 if n == 17 else 4
-    return (f'<div class="soru" style="padding-bottom:{BOSLUK.get(n, 22)}px"><span class="no">{n}</span><p>{z["metin"]}</p>{z["sekil"]}<p>{z["sor"]}</p>'
+    return (f'<div class="soru"><span class="no">{n}</span><p>{z["metin"]}</p>{buyut(z["sekil"], KAT.get(n, 1.15))}<p>{z["sor"]}</p>'
             f'<div class="siklar" style="grid-template-columns:repeat({k},1fr)">'
             + ''.join(f'<div class="sik"><b>{h})</b> {o}</div>' for h, o in zip('ABCD', z['sik'])) + '</div></div>')
 
 
-KIR = (3, 5, 8, 11, 13, 16, 19)
-sorular = ''.join(('<div style="break-after:column"></div>' if i in KIR else '') + soru(i, z) for i, z in enumerate(SORU, 1))
+# sayfa sayfa iki sütun; her sütundaki sorular sütun boyunu eşit paylaşır (altta işlem yeri kalır)
+SUTUN = [[(1, 2), (3, 4)], [(5, 6, 7), (8, 9, 10)], [(11, 12), (13, 14, 15)], [(16, 17), (18, 19, 20)]]
+assert [n for sf in SUTUN for st in sf for n in st] == list(range(1, 21))
+KAT = {}
+ISLEM = (2, 3)  # "İşlem alanın" kutusu olan sayfalar
+
+
+def buyut(h, kat):
+    """şekli sütun genişliğini aşmadan büyütür."""
+    def f(m):
+        w, y = float(m[1]), float(m[2])
+        o = min(kat, 322 / w)
+        return f'width="{w * o:.0f}" height="{y * o:.0f}">'
+    return re.sub(r'width="([\d.]+)" height="([\d.]+)">', f, h, count=1) if '<svg' in h else h
+
+
+def sayfa(i, sf):
+    ek = ' islem' if i in ISLEM else ''
+    return (f'<div class="sorular s{i}{ek}">' + ''.join(
+        '<div class="sutun">' + ''.join(soru(n, SORU[n - 1]) for n in st) + '</div>' for st in sf) + '</div>')
+
+
+sorular = ''.join(sayfa(i, sf) for i, sf in enumerate(SUTUN))
 tablo = ('<table class="anahtar">' + ''.join(
     '<tr>' + ''.join(f'<th>{i + j + 1}</th>' for j in range(10)) + '</tr><tr>'
     + ''.join(f'<td>{SORU[i + j]["harf"]}</td>' for j in range(10)) + '</tr>' for i in (0, 10)) + '</table>')
@@ -368,10 +397,14 @@ cozumler = ''.join(f'<div class="cozum"><b>{i}.</b> {z["cozum"]}</div>' for i, z
 CSS = TEMALAR['lgs'] + '''
 .tk{white-space:nowrap}.tk .frac{margin-left:.15em}.sik .frac{font-size:.95em}
 .serit{background:var(--mz1);border-left-color:var(--mavi)}
-.sorular{column-rule-color:#c4e3e8;font-size:13.5px;line-height:1.45;height:auto}
-.soru{margin:0}.ifade{margin-right:2px!important}.soru p{margin:0 0 6px}
+.sorular{column-count:auto;display:grid;grid-template-columns:1fr 1fr;column-gap:34px;font-size:14.2px;line-height:1.45;height:972px;break-before:page}
+.sorular.s0{height:720px;break-before:auto}
+.sutun{display:flex;flex-direction:column;min-width:0}.sutun+.sutun{border-left:1px solid #c4e3e8;padding-left:17px;margin-left:-17px}
+.soru{margin:0;flex:1 0 auto;padding-bottom:8px}
+.islem .soru{display:flex;flex-direction:column;padding-bottom:14px}.islem .soru svg{flex:none}.islem .no{align-self:flex-start}
+.islem .soru::after{content:"İşlem alanın";flex:1;min-height:30px;margin-top:8px;border:1px dashed #9fc9d1;border-radius:10px;padding:3px 9px;font-size:12px;color:#5f7378;background:radial-gradient(#b4d3d9 1px,transparent 1.2px) 0 0/18px 18px}.ifade{margin-right:2px!important}.soru p{margin:0 0 6px}
 .soru svg{display:block;margin:6px auto 9px}
-.siklar{margin-top:8px;gap:8px 6px;font-size:14.5px}
+.siklar{margin-top:8px;gap:8px 6px;font-size:15px}
 .sik{white-space:nowrap}
 .us{white-space:nowrap}
 sup{font-size:.74em}
@@ -381,16 +414,16 @@ sup{font-size:.74em}
 body>.serit,body>.bolum,.baslik-kutusu{margin-right:2px}
 '''
 H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
-     '<meta name="ust-yazi" content="5. Sınıf Matematik • Kesirler"><meta name="tema" content="lgs">'
+     '<meta name="ust-yazi" content="5. Sınıf Matematik • Kesirler ve Yüzde"><meta name="tema" content="lgs">'
      f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/">'
-     f'<link rel="stylesheet" href="../sablon.css"><title>Kesirler – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
+     f'<link rel="stylesheet" href="../sablon.css"><title>Kesirler ve Yüzde – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
      '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>5. Sınıf Matematik<br>'
      'Kesirler ve Yüzde – Yeni Nesil Test</h1><div class="alt">Birim kesir&nbsp;• Denk kesirler&nbsp;• Ondalık gösterim&nbsp;• '
      'Yüzde&nbsp;• Karşılaştırma</div></div></div>'
      '<div class="bilgi"><span class="a">Adı Soyadı:</span><span class="b">Sınıf:</span><span class="c">No:</span><span class="d">Süre: 40 dk</span></div>'
      '<div class="serit">Bu test <b>20 sorudan</b> oluşmaktadır. Her sorunun yalnızca bir doğru cevabı vardır. '
-     'Önce <b>Kesirler Konu Özetini</b> gözden geçirmen önerilir.</div>'
-     f'<div class="bolum">KESİRLER, ONDALIK GÖSTERİM VE YÜZDE <span class="t">(Sorular 1–20)</span></div><div class="sorular">{sorular}</div>'
+     'Önce <b>Kesirler ve Yüzde Konu Özetini</b> gözden geçirmen önerilir.</div>'
+     f'<div class="bolum">KESİRLER VE YÜZDE <span class="t">(Sorular 1–20)</span></div>{sorular}'
      f'<div style="break-before:page"></div><div class="bolum">CEVAP ANAHTARI</div>{tablo}'
      f'<div class="bolum">KISA ÇÖZÜMLER</div><div class="cozumler">{cozumler}</div></body></html>')
 with open(os.path.join(D, 'test.html'), 'w', encoding='utf-8') as f:

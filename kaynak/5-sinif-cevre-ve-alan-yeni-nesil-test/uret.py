@@ -122,9 +122,10 @@ def ip(x, y, w, h):
     return dik(x, y, w, h, 'none', '#c0392b', 4.5, 3)
 
 
-s3 = svg(316, 132, ip(10, 20, 140, 60), yazi(80, 104, '7 cm', 15), yazi(80, 56, '3 cm yüksek', 12),
-         '<path d="M166 50h24" stroke="#a86400" stroke-width="3"/><path d="M198 50l-11 -6v12z" fill="#a86400"/>',
-         ip(208, 4, 100, 100), yazi(258, 60, 'kare', 14), yazi(258, 126, '? cm', 16))
+s3 = svg(322, 150, ip(61, 24, 133, 57), olcu(47, 24, 47, 81), yazi(39, 57, '3 cm', 14, KK, 'end'),
+         olcu(61, 96, 194, 96), yazi(127, 118, '7 cm', 15),
+         '<path d="M200 52h12" stroke="#a86400" stroke-width="3"/><path d="M220 52l-10 -6v12z" fill="#a86400"/>',
+         ip(222, 5, 95, 95), yazi(269, 58, 'kare', 14), olcu(222, 114, 317, 114), yazi(269, 136, '? cm', 16))
 ekle('Elif, bir iple 7 cm’ye 3 cm’lik dikdörtgen yapıyor. Sonra aynı ipin tamamıyla bir kare yapıyor.', s3,
      'Karenin bir kenarı kaç santimetredir?', sayi(4, 5, 10, 20), next(k for k in range(1, 30) if Cv(k, k) == Cv(7, 3)),
      'İpin boyu 7 + 3 + 7 + 3 = 20 cm; 20 ÷ 4 = 5 cm', senaryo=True)
@@ -155,7 +156,7 @@ for i in range(12):
     g.append(cz(x0 + i * u, 130, x0 + i * u, 143, KOYU, 1.4) + yazi(x0 + i * u, 161, str(i), 13, KOYU))
 for i in (2, 9):
     g.append(cz(x0 + i * u, 112, x0 + i * u, 130, KOYU, 1.1, True))
-g.append(yazi(x0 + 5.5 * u, 66, '4 cm yüksek', 15))
+g.append(olcu(x0 + 2 * u - 14, 8, x0 + 2 * u - 14, 8 + 4 * u) + yazi(x0 + 2 * u - 24, 8 + 2 * u + 5, '4 cm', 15, KK, 'end'))
 s6 = svg(320, 174, *g)
 ekle('Bir dikdörtgen, santimetre cetvelinin üstüne şekildeki gibi yerleştirilmiştir.', s6, 'Dikdörtgenin alanı kaç santimetrekaredir?',
      sayi(22, 28, 36, 44), Al(9 - 2, 4), 'Alt kenar 9 − 2 = 7 cm; 7 × 4 = 28 cm²')
@@ -174,21 +175,21 @@ ekle('Üç eş kare karo, kenar kenara tek sıra birleştirilecektir.', s7, 'Olu
 ciftler = [(1, 10), (4, 7), (8, 4), (5, 6)]
 g = []
 for i, (a, b) in enumerate(ciftler):
-    x, y = 14 + (i % 2) * 150, 6 + (i // 2) * 72
-    g.append(dik(x, y, 134, 60, '#fff', KK, 1.8, 9) + yazi(x + 67, y + 36, f'{a} cm, {b} cm', 15))
-s8 = svg(312, 140, *g)
+    x, y = 14 + (i % 2) * 150, 6 + (i // 2) * 94
+    g.append(dik(x, y, 134, 80, '#fff', KK, 1.8, 9) + yazi(x + 67, y + 46, f'{a} cm, {b} cm', 15))
+s8 = svg(312, 186, *g)
 ekle('Çevresi 22 cm olan bir dikdörtgenin yan yana iki kenarı ölçülüp kartlara yazılacaktır.', s8,
      'Aşağıdakilerden hangisi bu kartlardan biri <u>olamaz</u>?',
      [(f'{a} cm, {b} cm', Cv(a, b) != 22) for a, b in ciftler], True,
      'İki kenarın toplamı 22 ÷ 2 = 11 olmalı; 8 + 4 = 12 olur.', sirali=False)
 
 # ===== 9 fayans duvarı (senaryo) =====
-u = 40
+u = 45
 dolu = {(i, j) for i in range(7) for j in (2, 3, 4)} | {(0, 0), (0, 1)}
-g = [dik(10, 8, 7 * u, 5 * u, '#f4f1ea', AMB, 2.4)]
-g += [dik(10 + i * u, 8 + j * u, u, u, DOLGU if (i + j) % 2 else '#a8dbe3', KK, 1.2) for i, j in sorted(dolu)]
-g.append(yazi(10 + 4 * u, 8 + u + 6, 'boş yer', 15, AMB))
-s9 = svg(300, 216, *g)
+g = [dik(3, 4, 7 * u, 5 * u, '#f4f1ea', AMB, 2.4)]
+g += [dik(3 + i * u, 4 + j * u, u, u, DOLGU if (i + j) % 2 else '#a8dbe3', KK, 1.2) for i, j in sorted(dolu)]
+g.append(yazi(3 + 4 * u, 4 + u + 6, 'boş yer', 16, AMB))
+s9 = svg(321, 233, *g)
 assert len(dolu) == 23
 ekle('Ali Usta, dikdörtgen bir duvarı eş kare fayanslarla kaplıyor. Duvarın bir kısmı henüz boştur.', s9,
      'Duvarın tamamlanması için kaç fayans daha gerekir?', sayi(12, 23, 35, 47), len(kareler(7, 5) - dolu),
@@ -241,7 +242,7 @@ s14 = svg(316, 124, dik(12, 8, 84, 84, SARI, AMB, 2.4), olcu(12, 104, 96, 104), 
           '<path d="M110 50h24" stroke="#a86400" stroke-width="3"/><path d="M142 50l-11 -6v12z" fill="#a86400"/>',
           dik(156, 22, 126, 56, SARI, AMB, 2.4), olcu(156, 104, 282, 104), yazi(219, 122, '9 cm', 14),
           yazi(298, 56, '?', 19))
-ekle('Kare biçimindeki bir karton parçalara kesiliyor. Parçaların tamamıyla, boşluk bırakmadan bir dikdörtgen yapılıyor.', s14,
+ekle('Kare biçimindeki bir karton parçalara kesiliyor. Parçaların tamamı boşluksuz ve üst üste konmadan birleştirilip dikdörtgen yapılıyor.', s14,
      'Dikdörtgenin öteki kenarı kaç santimetredir?', sayi(2, 3, 4, 9), next(k for k in range(1, 40) if Al(9, k) == Al(6, 6)),
      'Alan değişmez: 6 × 6 = 36; 36 ÷ 9 = 4 cm')
 
@@ -254,23 +255,22 @@ s15 = svg(316, 160, *g)
 ekle('Zeynep, 40 cm’lik şeridi küçük defterinin dikdörtgen kapağının çevresine bir tur yapıştırıyor.', s15,
      'Kaç santimetre şerit artar?', sayi(10, 14, 25, 30), 40 - Cv(9, 6), '40 − (9 + 6 + 9 + 6) = 40 − 30 = 10 cm', senaryo=True)
 
-# ===== 16 duvar dibindeki bahçe (senaryo) =====
-g = [dik(10, 8, 290, 26, '#e59a6b', '#8a4a2b', 1.6)]
-for r in range(2):
-    for i in range(12):
-        xx = 10 + i * 26 + r * 13
-        if xx < 298:
-            g.append(cz(xx, 8 + r * 13, xx, 21 + r * 13, '#8a4a2b', 1.2))
-g += [cz(10, 21, 300, 21, '#8a4a2b', 1.2), dik(55, 34, 200, 110, CIM, 'none', 0),
-      '<path d="M55 34V144H255V34" fill="none" stroke="#8a5a2b" stroke-width="4"/>']
-for px, py in [(55, 70), (55, 107), (55, 144), (105, 144), (155, 144), (205, 144), (255, 144), (255, 107), (255, 70)]:
-    g.append(daire(px, py, 5.5, '#8a5a2b', '#8a5a2b', 1))
-g += [agac(105, 80), agac(205, 100), dik(122, 12, 66, 19, '#fff', '#8a4a2b', 1.4, 4), yazi(155, 26, 'DUVAR', 13, '#8a4a2b'), yazi(155, 170, '10 m', 15),
-      yazi(265, 96, '6 m', 15, KK, 'start')]
-s16 = svg(310, 176, *g)
-duvarsiz = cevre_say(kareler(10, 6)) - sum((i, -1) not in kareler(10, 6) for i in range(10))
-ekle('Dikdörtgen bahçenin bir uzun kenarı duvardır. Öteki üç kenarına çit yapılacaktır.', s16,
-     'Kaç metre çit gerekir?', sayi(22, 26, 32, 60), duvarsiz, '6 + 10 + 6 = 22 m', senaryo=True)
+# ===== 16 bahçeye eşit aralıklı direk (senaryo) =====
+def direk(x, y):
+    return daire(x, y, 7, '#8a5a2b', '#5f3d1c', 1.6)
+
+
+x, y, u = 10, 12, 27
+g = [dik(x, y, 10 * u, 6 * u, CIM, '#8a5a2b', 3), agac(x + 70, y + 50), agac(x + 200, y + 70),
+     direk(x, y + 6 * u), direk(x + 2 * u, y + 6 * u),
+     olcu(x, y + 6 * u - 18, x + 2 * u, y + 6 * u - 18), yazi(x + u, y + 6 * u - 28, '2 m', 14),
+     yazi(x + 5 * u, y + 6 * u + 28, '10 m', 15), yazi(x + 10 * u + 6, y + 3 * u + 5, '6 m', 15, KK, 'start')]
+s16 = svg(322, 208, *g)
+# 2 m'lik adımlarla 5 × 3 aralık: çevredeki noktaları say
+direkler = {(i, j) for i in range(10 // 2 + 1) for j in range(6 // 2 + 1) if i in (0, 10 // 2) or j in (0, 6 // 2)}
+ekle('Dikdörtgen bahçenin kenarlarına 2 m arayla direk dikilecektir. Her köşede de bir direk olacaktır.', s16,
+     'Toplam kaç direk gerekir?', sayi(16, 20, 32, 60), len(direkler),
+     'Çevre 32 m; 32 ÷ 2 = 16 direk', senaryo=True)
 
 # ===== 17 odadaki halı (senaryo) =====
 u = 28
@@ -327,7 +327,8 @@ assert not any(anahtar[i] == anahtar[i + 1] == anahtar[i + 2] for i in range(18)
 # ---------- sayfa ----------
 def soru(n, z):
     k = 2 if n in (8, 12) else 4
-    return (f'<div class="soru"><span class="no">{n}</span><p>{z["metin"]}</p>{z["sekil"]}<p>{z["sor"]}</p>'
+    genis = ' genis' if n in (8, 16) else ''
+    return (f'<div class="soru{genis}"><span class="no">{n}</span><p>{z["metin"]}</p>{z["sekil"]}<p>{z["sor"]}</p>'
             f'<div class="siklar" style="grid-template-columns:repeat({k},1fr)">'
             + ''.join(f'<div class="sik"><b>{h})</b> {o}</div>' for h, o in zip('ABCD', z['sik'])) + '</div></div>')
 
@@ -344,6 +345,7 @@ CSS = TEMALAR['lgs'] + '''
 .sorular{column-rule-color:#c4e3e8;font-size:13.5px;line-height:1.45;height:auto}
 .soru{margin:0;padding-bottom:22px}.soru:nth-child(-n+17){padding-bottom:30px}.soru p{margin:0 0 6px}
 .soru svg{display:block;margin:6px auto 9px}
+.soru.genis{padding-bottom:80px}
 .siklar{margin-top:8px;gap:8px 6px;font-size:14.5px}
 .sik{white-space:nowrap}
 .us{white-space:nowrap}
@@ -363,7 +365,7 @@ H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
      '<div class="bilgi"><span class="a">Adı Soyadı:</span><span class="b">Sınıf:</span><span class="c">No:</span><span class="d">Süre: 40 dk</span></div>'
      '<div class="serit">Bu test <b>20 sorudan</b> oluşmaktadır. Her sorunun yalnızca bir doğru cevabı vardır. '
      'Önce <b>Çevre ve Alan Konu Özetini</b> gözden geçirmen önerilir.</div>'
-     f'<div class="bolum">DİKDÖRTGENİN ÇEVRESİ VE ALANI <span class="t">(Sorular 1–20)</span></div><div class="sorular">{sorular}</div>'
+     f'<div class="bolum">ÇEVRE VE ALAN <span class="t">(Sorular 1–20)</span></div><div class="sorular">{sorular}</div>'
      f'<div style="break-before:page"></div><div class="bolum">CEVAP ANAHTARI</div>{tablo}'
      f'<div class="bolum">KISA ÇÖZÜMLER</div><div class="cozumler">{cozumler}</div></body></html>')
 with open(os.path.join(D, 'test.html'), 'w', encoding='utf-8') as f:

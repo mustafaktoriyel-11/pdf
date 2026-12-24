@@ -52,7 +52,7 @@ def cetele(x, y, n):
 
 # 1 araştırma sorusu
 g = ''
-for i, (renk, ad, s1, s2, alt) in enumerate((('#fff3d6', '✓ Araştırma sorusu', 'Kursumuzda en çok', 'hangi oyun oynanır?', 'Cevaplar kişiden kişiye değişir.'),
+for i, (renk, ad, s1, s2, alt) in enumerate((('#fff3d6', '✓ Araştırma sorusu', 'Mahallemizdeki çocuklar', 'hangi kuruyemişi sever?', 'Cevaplar kişiden kişiye değişir.'),
                                              ('#fff', '✗ Araştırma sorusu değil', 'Satranç tahtasında', 'kaç kare vardır?', 'Tek bir doğru cevabı vardır.'))):
     y = 6 + i * 106
     g += kut(14, y, 332, 96, renk) + tx(180, y + 22, ad, 14, '#12894f' if i == 0 else '#c0392b') + tx(180, y + 45, s1, 17) + tx(180, y + 66, s2, 17) + tx(180, y + 86, alt, 12.5, '#4b6a72')
@@ -153,13 +153,13 @@ def ex(n, soru, coz, son):
 
 zd = {a: n for a, n, _ in zoo}
 cd = {a: n for a, n, _ in cicek}
-assert zd['Penguen'] - zd['Aslan'] == 4 and sum(zd.values()) == 20 and sum(cd.values()) == 45 and cd['Papatya'] == 2 * cd['Gül']
-assert 24 // 4 == 6 and 6 * 5 == 30 and 3 * 5 + 2 == 17 and 17 + 9 + 6 == 32
-Y_ = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf istatistiksel araştırma süreci konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+assert sum(zd.values()) == 20 and sum(cd.values()) == 45
+assert (3 * 5 + 2) - (2 * 5 + 4) == 3 and cd['Lale'] // 3 == 4 and 10 // 2 == 5
+Y_ = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf istatistiksel araştırma konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
 <p>Merak ettiğin bir şeyi öğrenmek için soru sorar, cevapları toplar, sayar ve grafikle gösterirsin. Buna istatistiksel araştırma denir. Aşağıda adımları sırayla anlatıyorum; sonunda üç çözümlü örnek var. Velin de seninle okuyabilir.</p>
 
-<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">İstatistiksel Araştırma Süreci – Konu Özeti (PDF)</a></div>
-<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">İstatistiksel Araştırma Süreci – Yeni Nesil Test (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">İstatistiksel Araştırma – Konu Özeti (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">İstatistiksel Araştırma – Yeni Nesil Test (PDF)</a></div>
 
 <h2>Araştırma sorusu nasıl olur?</h2>
 <p><strong>Araştırma sorusunu cevaplamak için veri toplarsın.</strong> Veri, topladığın cevaplardır. Cevaplar kişiden kişiye ya da durumdan duruma değişir.</p>
@@ -202,9 +202,9 @@ Y_ = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel
 
 <h2>Çözümlü örnekler</h2>
 
-{ex(1, "Sınıf kitaplığına ad seçilirken “Pusula” için 3 beşlik ve 2 tek çizgi çekilmiştir. Diğer iki adın sıklık değerleri 9 ve 6’dır. Kaç cevap toplanmıştır?", "Çetele 3 × 5 + 2 = 17 eder. Toplam 17 + 9 + 6 olur.", "32")}
-{ex(2, "Çiçek grafiğinde papatya sayısı gül sayısının kaç katıdır?", "Papatya 18, gül 9 tanedir. 18 ÷ 9 = 2 olur.", "2 katı")}
-{ex(3, "Bir daire grafiğinde çeyrek dilim bisikleti seçen 6 çocuğu gösteriyor. Grupta kaç çocuk vardır?", "Bütünde 4 tane çeyrek vardır. 4 × 6 = 24 olur.", "24 çocuk")}
+{ex(1, "Sınıf kitaplığına ad seçiliyor. “Pusula” için 3 beşlik ve 2 tek çizgi, “Yelken” için 2 beşlik ve 4 tek çizgi çekilmiştir. Hangi ad kaç oy öndedir?", "Pusula 3 × 5 + 2 = 17, Yelken 2 × 5 + 4 = 14 oy almıştır. 17 − 14 = 3 olur.", "Pusula, 3 oy öndedir")}
+{ex(2, "Çiçek grafiğindeki laleler, her saksıya 3 tane olacak biçimde dikilecektir. Kaç saksı gerekir?", "Grafikte 12 lale vardır. 12 ÷ 3 = 4 olur.", "4 saksı")}
+{ex(3, "Bir daire grafiğinde dairenin yarısı kayağı seçen 10 çocuğu gösteriyor. Kalan yarı, paten ve kızak için iki eş dilime ayrılmıştır. Pateni kaç çocuk seçmiştir?", "Paten ve kızağı seçenler birlikte 10 çocuktur. 10 ÷ 2 = 5 olur.", "5 çocuk")}
 <h2>Nasıl çalışmalısın?</h2>
 <ol>
 <li>Konu özetindeki kutuları oku, “Sen dene” sorularını çöz.</li>

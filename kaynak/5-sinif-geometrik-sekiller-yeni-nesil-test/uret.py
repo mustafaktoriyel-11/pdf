@@ -115,14 +115,21 @@ def der(*v):
     return [(f'{x}°', x) for x in v]
 
 
-# ===== 1 ışın gösterimi =====
-bas_h, yon_h = 'K', 'L'          # ışın K'den başlar, L'den geçer
-xk, xl = 66, 188
-s = svg(320, 62, cz(xk, 36, 282, 36, K, 3.4), ok(292, 36, 0, K, 15), daire(xk, 36, 6), daire(xl, 36, 6),
-        yazi(xk, 20, bas_h, 17), yazi(xl, 20, yon_h, 17))
-ekle('Aşağıda bir ucu olan, öbür yönde sürekli uzayan bir şekil çizilmiştir.', s, 'Bu şeklin gösterimi hangisidir?',
-     [('[KL', ('ışın', 'K')), ('[LK', ('ışın', 'L')), ('[KL]', ('parça', 'K')), (dg('KL'), ('doğru', 'K'))],
-     ('ışın', bas_h), 'Şekil K’den başlayıp L yönünde uzayan ışındır: [KL', sirali=False)
+# ===== 1 aynı ışının iki adı =====
+nk = {'M': 46, 'N': 138, 'P': 236}
+s = svg(320, 62, cz(nk['M'], 36, 282, 36, K, 3.4), ok(292, 36, 0, K, 15),
+        *[daire(x, 36, 6) + yazi(x, 20, h, 17) for h, x in nk.items()])
+
+
+def isin_kume(u, v):
+    """[uv ışını: (başlangıç, yön)."""
+    return nk[u], 1 if nk[v] > nk[u] else -1
+
+
+ekle('Aşağıda M noktasından başlayan ve N ile P noktalarından geçen ışın çizilmiştir.', s,
+     '[MN ışını ile aynı ışın hangisidir?',
+     [(f'[{u}{v}', isin_kume(u, v)) for u, v in ('MP', 'NM', 'NP', 'PM')], isin_kume('M', 'N'),
+     '[MN ve [MP aynı noktadan başlar, aynı yöne uzar.', sirali=False)
 
 # ===== 2 saatlerde dik açı =====
 saatler = {'K': 2, 'L': 5, 'M': 6, 'N': 9}
@@ -170,17 +177,21 @@ ekle('Bir mahallenin krokisinde sokaklar düz çizgilerle gösterilmiştir.', s,
      'Menekşe Sokağı ile Lale Sokağı arasındaki uzaklık hep aynıdır; bu iki sokak kesişmez.', senaryo=True, sirali=False)
 
 # ===== 4 dönme dolap (senaryo) =====
-yari = 9
-cx, cy, r = 160, 100, 76
-g = [cz(cx, cy, cx - 50, 204, KK, 5), cz(cx, cy, cx + 50, 204, KK, 5), cz(70, 204, 250, 204, KK, 3), daire(cx, cy, r, 'none', K, 4)]
+yari, alt = 9, 2
+cx, cy, r = 150, 100, 76
+zemin = cy + r + 26
+g = [cz(cx, cy, cx - 50, zemin, KK, 5), cz(cx, cy, cx + 50, zemin, KK, 5), cz(50, zemin, 280, zemin, KK, 3), daire(cx, cy, r, 'none', K, 4)]
 for i in range(8):
-    p = yon(cx, cy, r, i * 45 + 22.5)
+    p = yon(cx, cy, r, i * 45)
     g.append(cz(cx, cy, *p, '#7fb3bd', 1.6) + dik(p[0] - 9, p[1] - 6, 18, 15, AA, A, 1.8, 4))
-g.append(cz(cx, cy, *yon(cx, cy, r, 22.5), A, 3.4) + daire(cx, cy, 6) + yazi(cx + 42, cy - 25, f'{yari} m', 15, A))
-s = svg(320, 210, *g, gen=284)
-ekle(f'Çember biçimindeki bir dönme dolapta her kabin, merkeze {yari} m uzunluğunda bir kolla bağlıdır.', s,
-     'Tam karşılıklı duran iki kabinin bağlantı noktaları arası kaç metredir?', say(9, 18, 27, 36), 2 * yari,
-     f'Aradaki uzaklık çaptır: 2 × {yari} = {2 * yari} m', senaryo=True)
+g.append(cz(cx, cy, *yon(cx, cy, r, 45), A, 3.4) + daire(cx, cy, 6) + yazi(cx + 48, cy - 13, f'{yari} m', 15, A))
+# yerden en alttaki kabinin bağlantı noktasına uzaklık
+g.append(cz(cx, cy + r, 262, cy + r, A, 1.4, True) + cz(254, cy + r, 254, zemin, A, 2)
+         + yazi(262, cy + r + 18, f'{alt} m', 15, A, 'start'))
+s = svg(320, zemin + 6, *g, gen=300)
+ekle(f'Bir dönme dolapta kabinler merkeze {yari} m’lik kollarla bağlıdır. En alttaki kabinin bağlantı noktası yerden {alt} m yüksektedir.', s,
+     'En üstteki kabinin bağlantı noktası yerden kaç metre yüksektedir?', say(11, 20, 22, 38), alt + 2 * yari,
+     f'En alttan en üste uzaklık çaptır: 2 × {yari} = {2 * yari}; {2 * yari} + {alt} = {alt + 2 * yari} m', senaryo=True)
 
 # ===== 5 makas (senaryo) =====
 ag = 35
@@ -229,13 +240,23 @@ ekle('Yarıçapları eşit üç yuvarlak düğme, birbirine değecek biçimde ya
      'Dizinin bir ucundan öbür ucuna uzaklık kaç santimetredir?', say(9, 12, 18, 36), adet * 2 * r_cm,
      f'Bir düğmenin çapı 2 × {r_cm} = 6 cm; {adet} × 6 = 18 cm')
 
-# ===== 8 doğru parçası sayısı =====
+# ===== 8 iki ışının ortak kısmı =====
 noktalar = {'A': 30, 'B': 100, 'C': 200, 'D': 290}
 s = svg(320, 56, cz(6, 32, 314, 32, K, 3), ok(320, 32, 0, K), ok(0, 32, 180, K),
         *[daire(x, 32, 5.5) + yazi(x, 18, ad, 16) for ad, x in noktalar.items()])
+
+
+def aralik(u, v):
+    a, b = noktalar[u], noktalar[v]
+    return (a, math.inf) if b > a else (-math.inf, a)
+
+
+x, y = aralik('A', 'B'), aralik('D', 'C')
+ortak = (max(x[0], y[0]), min(x[1], y[1]))
 ekle('Bir doğru üzerinde A, B, C ve D noktaları işaretlenmiştir.', s,
-     'İki ucu da bu noktalardan olan kaç farklı doğru parçası vardır?', say(3, 4, 5, 6), len(list(combinations(noktalar, 2))),
-     '[AB], [AC], [AD], [BC], [BD], [CD]: 6 tane')
+     '[AB ışını ile [DC ışınının ortak kısmı hangisidir?',
+     [(f'[{u}{v}]', (noktalar[u], noktalar[v])) for u, v in ('AB', 'BC', 'CD', 'AD')], ortak,
+     '[AB, A’dan sağa; [DC, D’den sola uzar. İkisinde birden olan kısım [AD]’dir.', sirali=False)
 
 # ===== 9 marangoz (senaryo) =====
 parca = 28
@@ -250,20 +271,33 @@ ekle(f'Bir marangoz, tahtanın dik köşesinden bir kesim çizgisi çiziyor. Çi
      'Çizginin öbür kenarla yaptığı açı kaç derecedir?', der(52, 62, 72, 152), 90 - parca,
      f'İki açı tümlerdir: 90 − {parca} = {90 - parca}°', senaryo=True)
 
-# ===== 10 altıgen: köşe + köşegen =====
+# ===== 10 altıgen: köşegen olmayan parça =====
 ps = [(110, 26), (218, 34), (278, 100), (228, 168), (106, 174), (46, 96)]
 ad6 = 'ABCDEF'
+nok = dict(zip(ad6, ps))
+nok['M'] = ((ps[2][0] + ps[3][0]) / 2, (ps[2][1] + ps[3][1]) / 2)     # [CD] kenarının üstünde
 g = [cok(ps)]
-for h, p in zip(ad6, ps):
+parcalar = ('AC', 'AM', 'BE', 'DF')
+for u, v in parcalar:
+    g.append(cz(*nok[u], *nok[v], A, 2.4))
+for h, p in nok.items():
     dx = -15 if p[0] < 110 else 15 if p[0] > 200 else 0
     dy = -8 if p[1] < 50 else 18 if p[1] > 150 else 5
+    if h == 'M':
+        dx, dy = 15, 9
     g.append(daire(*p, 5) + yazi(p[0] + dx, p[1] + dy, h, 16))
 s = svg(320, 196, *g)
-n = len(ps)
-kosegen_A = [j for j in range(n) if j != 0 and (j - 0) % n not in (1, n - 1)]
-ekle('Şekilde ABCDEF çokgeni verilmiştir.', s,
-     'Bu çokgenin köşe sayısı ile A köşesinden çizilebilen köşegen sayısının toplamı kaçtır?', say(8, 9, 10, 12), n + len(kosegen_A),
-     f'6 köşe; A’dan [AC], [AD], [AE] köşegenleri çizilir: 6 + 3 = 9')
+
+
+def kosegen_mi(u, v):
+    if u not in ad6 or v not in ad6:
+        return False
+    return (ad6.index(v) - ad6.index(u)) % len(ad6) not in (1, len(ad6) - 1)
+
+
+ekle('ABCDEF altıgeninin içine dört doğru parçası çizilmiştir. M noktası [CD] kenarının üstündedir.', s,
+     'Bu doğru parçalarından hangisi köşegen <b>değildir</b>?', [(f'[{u}{v}]', kosegen_mi(u, v)) for u, v in parcalar], False,
+     'Köşegen iki köşeyi birleştirir. M köşe olmadığı için [AM] köşegen değildir.', sirali=False)
 
 # ===== 11 komşu açılar =====
 isin = {'A': 0, 'B': 40, 'C': 100, 'D': 150}
@@ -316,12 +350,13 @@ def acioler(cx, cy, r, kollar, iki=True):
     return ''.join(g)
 
 
-# ===== 12 açıölçer, sol sıfırdan =====
-ka, kb = 180, 55
-s = svg(322, 196, acioler(166, 166, 132, [(ka, 'K'), (kb, 'L')]))
-ekle('KOL açısı açıölçerle ölçülüyor. Açıölçerin merkezi O köşesindedir.', s, 'KOL açısı kaç derecedir?',
-     der(55, 65, 125, 135), ka - kb,
-     '[OK soldaki 0’dadır; o ölçekte [OL 125’i gösterir.')
+# ===== 12 açıölçer: ölçüsü verilen açının ışını =====
+ka, hedef = 180, 125
+isinlar = {'P': 125, 'R': 100, 'S': 55, 'T': 35}      # açıölçer üzerindeki yönler
+s = svg(322, 196, acioler(166, 166, 132, [(ka, 'K')] + [(a, h) for h, a in isinlar.items()]))
+ekle(f'Açıölçerin merkezi O’dadır, [OK ışını soldaki 0 çizgisindedir. Ece {hedef}°’lik KO▢ açısı göstermek istiyor.', s,
+     '▢ yerine hangi harf gelmelidir?', [(h, ka - a) for h, a in isinlar.items()], hedef,
+     f'Soldaki 0’dan başlayan sayılar okunur: {hedef} çizgisinden [OS geçer.', sirali=False)
 
 # ===== 13 doğru üzerinde üç açı =====
 a1, a3 = 40, 65
@@ -376,8 +411,9 @@ br = 24
 a, b = (84, 112), (84 + ab * br, 112)
 x = (ra ** 2 - rb ** 2 + ab ** 2) / (2 * ab)
 C = (a[0] + x * br, a[1] - math.sqrt(ra ** 2 - x ** 2) * br)
-g = [daire(*a, ra * br, 'none', K, 1.8).replace('fill="none"', 'fill="none"'), daire(*b, rb * br, 'none', A, 1.8), cok([a, b, C], DOLGU)]
-for p, h, dx, dy in ((a, 'A', -12, 5), (b, 'B', 12, 5), (C, 'C', 0, -11)):
+g = [cok([a, b, C], DOLGU), daire(*a, ra * br, 'none', K, 1.8), daire(*b, rb * br, 'none', A, 1.8),
+     cz(*a, *b, KK), cz(*a, *C, KK), cz(*b, *C, KK)]
+for p, h, dx, dy in ((a, 'A', -17, 5), (b, 'B', 17, 5), (C, 'C', 0, -12)):
     g.append(daire(*p, 5) + yazi(p[0] + dx, p[1] + dy, h, 16).replace('<text ', '<text stroke="#fff" stroke-width="5" paint-order="stroke" '))
 # görünüm: iki tam çember
 xmin, xmax = a[0] - ra * br, b[0] + rb * br
@@ -405,15 +441,20 @@ ekle(f'Bir evin çatısı ikizkenar üçgen biçimindedir. İşaretli kenarlar e
      'Çatının tepesindeki açı kaç derecedir?', der(35, 70, 110, 145), 180 - 2 * taban,
      f'Taban açıları eşittir: 180 − {taban} − {taban} = {180 - 2 * taban}°', senaryo=True)
 
-# ===== 19 yarıçap seçimi (eşkenar) =====
+# ===== 19 birbirinin merkezinden geçen iki çember =====
 ab = 6
-yc = [(4, 4), (4, 6), (6, 6), (8, 8)]
-s = svg(300, 62, cz(60, 30, 240, 30, K, 3.4), daire(60, 30, 6), daire(240, 30, 6), yazi(44, 36, 'A', 16),
-        yazi(256, 36, 'B', 16), yazi(150, 54, f'{ab} cm', 15, KOYU))
-ekle(f'{ab} cm’lik [AB] çiziliyor. A ve B merkezli iki çemberin kesiştiği C noktalarından biriyle <b>eşkenar</b> üçgen oluşturulacak.', s,
-     'A ve B merkezli çemberlerin yarıçapları sırasıyla kaç cm olmalıdır?',
-     [(f'{p} ve {q}', (p, q)) for p, q in yc], next((p, q) for p, q in yc if p == q == ab),
-     f'Eşkenar üçgende üç kenar da {ab} cm’dir; iki yarıçap da {ab} cm olmalı.')
+br = 17
+a, b = (110, 118), (110 + ab * br, 118)
+C = (a[0] + ab * br / 2, a[1] - ab * br * math.sqrt(3) / 2)
+g = [cok([a, b, C], DOLGU), daire(*a, ab * br, 'none', K, 1.8), daire(*b, ab * br, 'none', A, 1.8),
+     cz(*a, *b, KK), cz(*a, *C, KK), cz(*b, *C, KK)]
+for p, h, dx, dy in ((a, 'A', -13, 5), (b, 'B', 13, 5), (C, 'C', 0, -11)):
+    g.append(daire(*p, 5) + yazi(p[0] + dx, p[1] + dy, h, 16))
+g.append(aci_yazi(*a, 30, 0, aci(C, a, b), '?', KOYU, 17))
+s = svg(322, 224, *g)
+ekle('A ve B merkezli iki eş çemberin her biri öbürünün merkezinden geçiyor. Çemberlerin kesiştiği noktalardan biri C’dir.', s,
+     'ABC üçgeninde A köşesindeki açı kaç derecedir?', der(30, 45, 60, 90), round(aci(C, a, b)),
+     '|AB|, |AC| ve |BC| yarıçapa eşittir; üçgen eşkenardır: 60°')
 
 # ===== 20 ters açı + üçgen =====
 ters, acA = 70, 60
@@ -460,8 +501,15 @@ def soru(n, z):
             + ''.join(f'<div class="sik"><b>{h})</b> {o}</div>' for h, o in zip('ABCD', z['sik'])) + '</div></div>')
 
 
-KIR = (4, 6, 9, 11, 14, 17, 19)
-sorular = ''.join(('<div style="break-after:column"></div>' if i in KIR else '') + soru(i, z) for i, z in enumerate(SORU, 1))
+# sayfa sayfa iki sütun; sütundaki sorular boyu paylaşır. "is" sütunlarında boş kalan yer işlem alanı olur.
+SUTUN = [[(1, 2, 3), (4, 5)], [(6, 7, 8), (9, 10)], [(11, 12, 13), (14, 15, 16)], [(17, 18), (19, 20)]]
+ISLEM = {(1, 1), (3, 0), (3, 1)}
+assert [n for sf in SUTUN for st in sf for n in st] == list(range(1, 21))
+sorular = ''.join(
+    f'<div class="sorular s{i}">' + ''.join(
+        f'<div class="sutun{" is" if (i, j) in ISLEM else ""}">' + ''.join(soru(n, SORU[n - 1]) for n in st) + '</div>'
+        for j, st in enumerate(sf)) + '</div>'
+    for i, sf in enumerate(SUTUN))
 tablo = ('<table class="anahtar">' + ''.join(
     '<tr>' + ''.join(f'<th>{i + j + 1}</th>' for j in range(10)) + '</tr><tr>'
     + ''.join(f'<td>{SORU[i + j]["harf"]}</td>' for j in range(10)) + '</tr>' for i in (0, 10)) + '</table>')
@@ -469,8 +517,12 @@ cozumler = ''.join(f'<div class="cozum"><b>{i}.</b> {z["cozum"]}</div>' for i, z
 
 CSS = TEMALAR['lgs'] + '''
 .serit{background:var(--mz1);border-left-color:var(--mavi)}
-.sorular{column-rule-color:#c4e3e8;font-size:13.5px;line-height:1.45;height:auto}
-.soru{margin:0;padding-bottom:22px}.soru p{margin:0 0 6px}
+.sorular{column-count:auto;display:grid;grid-template-columns:1fr 1fr;column-gap:34px;font-size:13.5px;line-height:1.45;height:972px;break-before:page}
+.sorular.s0{height:720px;break-before:auto}
+.sutun{display:flex;flex-direction:column;min-width:0}.sutun+.sutun{border-left:1px solid #c4e3e8;padding-left:17px;margin-left:-17px}
+.soru{margin:0;flex:1 0 auto;padding-bottom:8px}
+.is .soru{display:flex;flex-direction:column;padding-bottom:14px}.is .soru svg{flex:none;margin-left:auto;margin-right:auto}.is .no{align-self:flex-start}
+.is .soru::after{content:"İşlem alanın";flex:1;min-height:40px;margin-top:10px;border:1px dashed #9fc9d1;border-radius:10px;padding:3px 9px;font-size:12px;color:#5f7378;background:radial-gradient(#b4d3d9 1px,transparent 1.2px) 0 0/18px 18px}.soru p{margin:0 0 6px}
 .soru svg{display:block;margin:6px auto 9px}
 .siklar{margin-top:8px;gap:8px 6px;font-size:14.5px}
 .sik{white-space:nowrap}
@@ -489,7 +541,7 @@ H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
      '<div class="bilgi"><span class="a">Adı Soyadı:</span><span class="b">Sınıf:</span><span class="c">No:</span><span class="d">Süre: 40 dk</span></div>'
      '<div class="serit">Bu test <b>20 sorudan</b> oluşmaktadır. Her sorunun yalnızca bir doğru cevabı vardır. '
      'Önce <b>Geometrik Şekiller Konu Özetini</b> gözden geçirmen önerilir.</div>'
-     f'<div class="bolum">GEOMETRİK ŞEKİLLER <span class="t">(Sorular 1–20)</span></div><div class="sorular">{sorular}</div>'
+     f'<div class="bolum">GEOMETRİK ŞEKİLLER <span class="t">(Sorular 1–20)</span></div>{sorular}'
      f'<div style="break-before:page"></div><div class="bolum">CEVAP ANAHTARI</div>{tablo}'
      f'<div class="bolum">KISA ÇÖZÜMLER</div><div class="cozumler">{cozumler}</div></body></html>')
 with open(os.path.join(D, 'test.html'), 'w', encoding='utf-8') as f:

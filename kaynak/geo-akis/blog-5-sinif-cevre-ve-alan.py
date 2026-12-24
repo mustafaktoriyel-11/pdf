@@ -15,7 +15,7 @@ def cevre(a,b):return 2*(a+b)
 def alan(a,b):return len({(i,j) for i in range(a) for j in range(b)})
 
 # ---------- sayısal ifadelerin denetimi ----------
-assert cevre(7,3)==20 and cevre(4,4)==16==4*4
+assert cevre(11,5)==32 and cevre(4,4)==16==4*4
 assert [(12-k,k) for k in range(1,7)]==[(11,1),(10,2),(9,3),(8,4),(7,5),(6,6)] and all(cevre(12-k,k)==24 for k in range(1,7))
 assert alan(9,3)==27 and cevre(10,1)==cevre(6,5)==22 and (alan(10,1),alan(6,5))==(10,30)
 assert alan(15,2)==alan(10,3)==alan(6,5)==30 and [cevre(15,2),cevre(10,3),cevre(6,5)]==[34,26,22]
@@ -40,8 +40,8 @@ def iz(x,y,a,b,u,f=A,s='#6fa9b3',d=KK,w=2.4):
 # 1 çevre
 g=f'<rect x="75" y="32" width="210" height="90" fill="{CIM}"/>'
 g+=ln(75,32,285,32,K,6)+ln(285,32,285,122,AMB,6)+ln(285,122,75,122,K,6)+ln(75,122,75,32,AMB,6)
-g+=tx(180,22,'7 m',17,K)+tx(180,146,'7 m',17,K)+tx(62,83,'3 m',17,AMB,'end')+tx(298,83,'3 m',17,AMB,'start')+tx(180,83,'bostan',16,'#3f7a3a')
-g+=tx(180,176,'7 + 3 + 7 + 3 = 20 m',18)
+g+=tx(180,22,'11 m',17,K)+tx(180,146,'11 m',17,K)+tx(62,83,'5 m',17,AMB,'end')+tx(298,83,'5 m',17,AMB,'start')+tx(180,83,'bostan',16,'#3f7a3a')
+g+=tx(180,176,'11 + 5 + 11 + 5 = 32 m',18)
 f1=sv(188,g)
 # 2 çevrenin yarısı
 g=tx(180,20,'Çevre 24 cm → iki kenarın toplamı 12 cm',13)
@@ -76,7 +76,7 @@ g+=tx(92,142,'8 × 3',15)+tx(92,162,'alan 24, çevre 22',13,'#4b6a72')
 g+=tx(290,162,'4 × 6',15)+tx(290,182,'alan 24, çevre 20',13,'#4b6a72')
 f6=sv(192,g)
 
-SEK=[('1',f1,'7 metreye 3 metrelik bostanın etrafı: kenarların toplamı 20 metre'),
+SEK=[('1',f1,'11 metreye 5 metrelik bostanın etrafı: kenarların toplamı 32 metre'),
 ('2',f2,'Çevresi 24 santimetre olan dikdörtgenlerde iki kenarın toplamı 12 santimetre'),
 ('3',f3,'Her sırada 9 birim kare bulunan 3 sıralı dikdörtgen'),
 ('4',f4,'Çevreleri aynı, alanları farklı iki dikdörtgen'),
@@ -97,7 +97,7 @@ def sek(a):
 S='https://pdf.mustafaktoriyel.com'
 OZ,TS=f'{AD}-konu-ozeti',f'{AD}-yeni-nesil-test'
 def ex(n,soru,coz,son):return f'<h3>Örnek {n}</h3>\n<p><strong>Soru:</strong> {soru}</p>\n<p><strong>Çözüm:</strong> {coz}</p>\n<p><strong>Sonuç:</strong> {son}</p>\n'
-Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf dikdörtgenin çevresi ve alanı konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf Çevre ve Alan konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
 <p>Bir resme çerçeve yaptırmakla bir odaya halı almak aynı şey değildir. Çerçeve resmin etrafını dolaşır. Halı ise odanın içini kaplar. İlkine <strong>çevre</strong>, ikincisine <strong>alan</strong> deriz. Aşağıda ikisini de şekillerle anlatıyorum. İstersen önce konu özetini aç, sonra 20 soruluk testle kendini dene.</p>
 
 <div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Çevre ve Alan – Konu Özeti (PDF)</a></div>

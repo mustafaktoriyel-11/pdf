@@ -196,10 +196,15 @@ ekle(f'{toplam} öğrencinin her biri bir kulüp seçmiştir.',
      tablo_h(['Kulüp', 'Sıklık değeri'], [[a, '▢' if n is None else n] for a, n in kulup.items()]),
      '▢ yerine hangi sayı yazılmalıdır?', sayilar(6, 7, 8, 9), toplam - sum(n for n in kulup.values() if n), '30 − (8 + 7 + 9) = 6')
 
-# ===== 8 kuş gözlemi (senaryo) =====
-kus = [('Serçe', 9), ('Güvercin', 4), ('Karga', 3), ('Martı', 2)]
-ekle('Ege, balkonundan gördüğü kuşları nokta grafiğinde göstermiştir.', nokta_grafigi(kus, '#b98a62', 'Görülen kuşlar (1 nokta = 1 kuş)'),
-     'Ege, güvercinden kaç tane fazla serçe görmüştür?', sayilar(2, 3, 4, 5), dict(kus)['Serçe'] - dict(kus)['Güvercin'], '9 − 4 = 5', senaryo=True)
+# ===== 8 kuş gözlemi: yanlış çizilen sütun (senaryo) =====
+notlar = {'Serçe': 7, 'Güvercin': 4, 'Karga': 3, 'Martı': 2}
+cizilen = [('Serçe', 7), ('Güvercin', 4), ('Karga', 3), ('Martı', 3)]
+(yanlis,) = [(a, n - notlar[a]) for a, n in cizilen if n != notlar[a]]
+ekle('Ege’nin notu: ' + ', '.join(f'{n} {a.lower()}' for a, n in notlar.items()) + '. Grafiği çizerken bir sütunu yanlış yapmıştır.',
+     nokta_grafigi(cizilen, '#b98a62', 'Görülen kuşlar (1 nokta = 1 kuş)'), 'Grafiği düzeltmek için ne yapmalıdır?',
+     [('Serçeden bir nokta silmeli.', ('Serçe', 1)), ('Güvercine bir nokta eklemeli.', ('Güvercin', -1)),
+      ('Kargaya bir nokta eklemeli.', ('Karga', -1)), ('Martıdan bir nokta silmeli.', ('Martı', 1))], yanlis,
+     'Notta 2 martı var, grafikte 3 nokta çizilmiş.', senaryo=True, sirali=False, sutun=1)
 
 # ===== 9 grafiğe uyan tablo =====
 calgi = [('Flüt', 4), ('Gitar', 6), ('Keman', 2), ('Davul', 3)]
@@ -222,8 +227,11 @@ ekle('Bir sınıfta en sevilen renkler gösterilmiştir.', nokta_grafigi(renkler
 
 # ===== 11 geri dönüşüm (senaryo) =====
 atik = [('Kâğıt', 14), ('Plastik', 10), ('Cam', 6), ('Metal', 4)]
-ekle('Bir okulda geri dönüşüm kutularındaki atıklar sayılmıştır.', sutun_grafigi(atik, 2, 16, 'Atık sayısı', YES, px=15),
-     'Kâğıt ve cam atıklar toplam kaç tanedir?', sayilar(20, 22, 24, 28), dict(atik)['Kâğıt'] + dict(atik)['Cam'], '14 + 6 = 20', senaryo=True)
+sec = [('Plastik ve metal', ['Plastik', 'Metal']), ('Plastik ve cam', ['Plastik', 'Cam']),
+       ('Cam ve metal', ['Cam', 'Metal']), ('Cam, plastik, metal', ['Cam', 'Plastik', 'Metal'])]
+ekle('Bir okulda geri dönüşüm kutularındaki atıklar sayılmıştır.', sutun_grafigi(atik, 2, 16, 'Atık sayısı', YES, px=14),
+     'Kâğıt atık sayısı, hangi atıkların toplamına eşittir?', [(m, sum(dict(atik)[a] for a in ads)) for m, ads in sec],
+     dict(atik)['Kâğıt'], 'Kâğıt 14; plastik + metal = 10 + 4 = 14', senaryo=True, sirali=False, sutun=2)
 
 # ===== 12 sekiz eş dilim =====
 spor = [('Yüzme', 3, MAVI2), ('Okçuluk', 2, SARI), ('Tenis', 2, YES), ('Judo', 1, KIRM)]
@@ -240,20 +248,20 @@ ifade = [('En az öğrenci perşembe günü gelmiştir.', min(gun, key=gun.get) 
          ('Cuma günü, çarşambadan 5 kişi fazla gelmiştir.', gun['Cuma'] - gun['Çar.'] == 5),
          ('Salı günü gelenler, perşembenin 3 katıdır.', gun['Salı'] == 3 * gun['Per.']),
          ('Pazartesi ve cuma toplam 50 kişi gelmiştir.', gun['Pzt.'] + gun['Cuma'] == 50)]
-ekle('Grafik, kütüphaneye gelen öğrenci sayılarını gösteriyor.', sutun_grafigi(list(gun.items()), 5, 40, 'Öğrenci sayısı', MAVI2, px=15),
+ekle('Grafik, kütüphaneye gelen öğrenci sayılarını gösteriyor.', sutun_grafigi(list(gun.items()), 5, 40, 'Öğrenci sayısı', MAVI2, px=19),
      'Aşağıdakilerden hangisi <u>yanlıştır</u>?', ifade, False,
      'Salı 35, perşembe 10; 10’un 3 katı 30 eder, 35 etmez.', sirali=False, sutun=1)
 
 # ===== 14 eksik sütun (senaryo) =====
 fidan = [('Çam', 15), ('Meşe', 10), ('Ladin', None), ('Kavak', 5)]
-ekle('Bir köyde toplam 40 fidan dikilmiştir. Ladin sütunu henüz çizilmemiştir.', sutun_grafigi(fidan, 5, 20, 'Fidan sayısı', '#7cbf5a', px=22),
+ekle('Bir köyde toplam 40 fidan dikilmiştir. Ladin sütunu henüz çizilmemiştir.', sutun_grafigi(fidan, 5, 20, 'Fidan sayısı', '#7cbf5a', px=26),
      'Kaç ladin fidanı dikilmiştir?', sayilar(5, 10, 15, 30), 40 - sum(n for _, n in fidan if n), '40 − (15 + 10 + 5) = 10', senaryo=True)
 
 # ===== 15 çeyrekten bütüne (senaryo) =====
-g = [dilimler(100, 80, 74, [(.5, '#f3c7a0'), (.25, '#b9d98c'), (.25, '#e9a3b0')]),
-     yazi(137, 85, 'Poğaça', 13), yazi(70, 118, 'Simit', 13), yazi(70, 50, 'Börek', 13),
-     dik(200, 56, 106, 48, '#fff', KK, 1.6, 8), yazi(253, 76, 'Simit:', 14), yazi(253, 96, '7 tane', 14)]
-ekle('Bir kermeste satılan yiyecekler daire grafiğinde gösterilmiştir. Simit dilimi dairenin çeyreğidir.', svg(310, 160, *g),
+g = [dilimler(100, 66, 60, [(.5, '#f3c7a0'), (.25, '#b9d98c'), (.25, '#e9a3b0')]),
+     yazi(130, 71, 'Poğaça', 13), yazi(73, 97, 'Simit', 13), yazi(73, 43, 'Börek', 13),
+     dik(200, 42, 106, 48, '#fff', KK, 1.6, 8), yazi(253, 62, 'Simit:', 14), yazi(253, 82, '7 tane', 14)]
+ekle('Bir kermeste satılan yiyecekler daire grafiğinde gösterilmiştir. Simit dilimi dairenin çeyreğidir.', svg(310, 132, *g),
      'Toplam kaç yiyecek satılmıştır?', sayilar(14, 21, 28, 35), 7 * int(1 / .25), 'Çeyrek 7 ise bütün 4 × 7 = 28', senaryo=True)
 
 # ===== 16 tabloya uyan daire =====
@@ -267,13 +275,18 @@ ekle('Bir kutudaki boncukların renkleri tabloda verilmiştir.',
      [(svg(48, 48, dilimler(24, 24, 23, list(zip(p, [r for *_, r in boncuk])))), p) for p in paylar],
      tuple(n / top for _, n, _ in boncuk), '16 boncuğun 8’i kırmızı (yarısı), 4’ü mavi ve 4’ü sarı (çeyrek).', sirali=False, sutun=4)
 
-# ===== 17 grafik seçme =====
-s = [('4 sınıfın topladığı pil sayılarını yan yana karşılaştırmak', 'karsilastir'),
-     ('10 kişinin cevabını tek tek noktayla göstermek', 'tek'),
-     ('5 günde satılan gazete sayılarını yan yana karşılaştırmak', 'karsilastir2'),
-     ('Bir günün uyku, okul ve oyuna ayrılan parçalarını bütün içinde göstermek', 'butun')]
-ekle('Daire grafiği, bir bütünün parçalarını gösterir.', '', 'Daire grafiği en çok hangisi için uygundur?',
-     [(m, d) for m, d in s], 'butun', 'Bir gün bütündür; uyku, okul, oyun ve kalan zaman parçalarıdır.', sirali=False, sutun=1)
+# ===== 17 daire grafiğini yorumlama =====
+yer = [('Park', 5, TUR), ('Sinema', 2, MOR), ('Müze', 1, YES)]
+pay = {a: n / 8 for a, n, _ in yer}
+g = [dilimler(95, 52, 48, [(pay[a], r) for a, _, r in yer])]
+for i, (ad, _, r) in enumerate(yer):
+    g.append(dik(196, 18 + i * 28, 18, 18, r, KK, 1.2, 4) + yazi(222, 32 + i * 28, ad, 14, KK, 'start'))
+s = [('Park, diğer ikisinin toplamından azdır.', pay['Park'] < pay['Sinema'] + pay['Müze']),
+     ('Kaç kişiye sorulduğu okunabilir.', False),
+     ('Sinema ile müze eşit seçilmiştir.', pay['Sinema'] == pay['Müze']),
+     ('Yarıdan fazlası parkı seçmiştir.', pay['Park'] > .5)]
+ekle('Öğrencilere hafta sonu nereye gitmek istedikleri sorulmuştur.', svg(310, 104, *g), 'Daire grafiğine göre hangisi doğrudur?',
+     s, True, 'Park dilimi yarım daireden büyüktür.', sirali=False, sutun=1)
 
 # ===== 18 iki sınıf, farklı bütün (senaryo, iki grup) =====
 mevcut = {'5/A': (12, .5), '5/B': (32, .25)}
@@ -296,8 +309,8 @@ def kisi_c(x, y, r):
 g = [kisi_c(20 + i * 30, 12, [MAVI2, KIRM, YES, SARI, MOR][i % 5]) for i in range(10)]
 s = [('Her sınıftan rastgele seçilen 5 öğrenciye', True, True), ('Yalnız kendi sıra arkadaşına', False, False),
      ('Yalnız aşçılık kulübü üyelerine', False, True), ('Yalnız öğretmenlere', False, True)]
-ekle('Okul yemekhanesine öğrencilerin istediği yeni bir yemek eklenecektir.', svg(310, 44, *g),
-     'Anket kimlere yapılırsa sonuç okulu en iyi temsil eder?', [(m, her and kalabalik) for m, her, kalabalik in s], True,
+ekle('Yemekhaneye yeni bir yemek eklenecektir.', svg(310, 44, *g),
+     'Kimlere sorulursa okul en iyi temsil edilir?', [(m, her and kalabalik) for m, her, kalabalik in s], True,
      'Her sınıftan öğrenci sorulursa bütün okul temsil edilir.', senaryo=True, sirali=False, sutun=1)
 
 # ===== 20 grafikten söylenemeyen =====
@@ -306,8 +319,8 @@ bilgi = {'adet'}  # grafikte yalnız kişi sayıları var
 ifade = [('En çok yumurta seçilmiştir.', {'adet'}), ('Toplam 30 kişi cevap vermiştir.', {'adet'}),
          ('Yumurtayı en çok kızlar seçmiştir.', {'adet', 'kız-erkek'}), ('Bal, en az seçilen kahvaltılıktır.', {'adet'})]
 assert max(kahv, key=kahv.get) == 'Yumurta' and sum(kahv.values()) == 30 and min(kahv, key=kahv.get) == 'Bal'
-ekle('Bir grup öğrenciye en sevdiği kahvaltılık sorulmuştur.', sutun_grafigi(list(kahv.items()), 2, 12, 'Öğrenci sayısı', TUR, px=13),
-     'Hangisi yalnız bu grafiğe bakılarak <u>söylenemez</u>?', [(m, g_ <= bilgi) for m, g_ in ifade], False,
+ekle('Öğrencilerin en sevdiği kahvaltılıklar:', sutun_grafigi(list(kahv.items()), 2, 12, 'Öğrenci sayısı', TUR, px=13),
+     'Bu grafikten hangisi <u>söylenemez</u>?', [(m, g_ <= bilgi) for m, g_ in ifade], False,
      'Grafikte kız ve erkek sayıları verilmemiştir.', sirali=False, sutun=1)
 
 # ---------- denetim ----------
@@ -353,13 +366,13 @@ body>.serit,body>.bolum,.baslik-kutusu{margin-right:2px}
 H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
      '<meta name="ust-yazi" content="5. Sınıf Matematik • İstatistiksel Araştırma"><meta name="tema" content="lgs">'
      f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/">'
-     f'<link rel="stylesheet" href="../sablon.css"><title>İstatistiksel Araştırma Süreci – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
+     f'<link rel="stylesheet" href="../sablon.css"><title>İstatistiksel Araştırma – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
      '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>5. Sınıf Matematik<br>'
-     'İstatistiksel Araştırma Süreci</h1><div class="alt">Yeni nesil test&nbsp;• Anket&nbsp;• Sıklık tablosu&nbsp;• '
+     'İstatistiksel Araştırma – Yeni Nesil Test</h1><div class="alt">Anket&nbsp;• Sıklık tablosu&nbsp;• '
      'Grafikler&nbsp;• Yorumlama</div></div></div>'
      '<div class="bilgi"><span class="a">Adı Soyadı:</span><span class="b">Sınıf:</span><span class="c">No:</span><span class="d">Süre: 40 dk</span></div>'
      '<div class="serit">Bu test <b>20 sorudan</b> oluşmaktadır. Her sorunun yalnızca bir doğru cevabı vardır. '
-     'Önce <b>konu özetini</b> gözden geçirmen önerilir.</div>'
+     'Önce <b>İstatistiksel Araştırma</b> konu özetini gözden geçirmen önerilir.</div>'
      f'<div class="bolum">İSTATİSTİKSEL ARAŞTIRMA SÜRECİ <span class="t">(Sorular 1–20)</span></div><div class="sorular">{sorular}</div>'
      f'<div style="break-before:page"></div><div class="bolum">CEVAP ANAHTARI</div>{tablo}'
      f'<div class="bolum">KISA ÇÖZÜMLER</div><div class="cozumler">{cozumler}</div></body></html>')

@@ -181,7 +181,7 @@ ekle('Eş karelerle kurulan şekil örüntüsünün ilk üç adımı verilmişti
      sayi(17, 20, 21, 25), sayilar[2] + 2 * (sayilar[1] - sayilar[0]), 'Her adımda 4 kare artar: 5, 9, 13, 17, 21')
 
 # ===== 9 iki yanda kutu olan terazi (senaryo) =====
-SOL, SAG = (3, 2), (1, 10)          # (kutu sayısı, kg)
+SOL, SAG = (3, 0), (1, 8)          # (kutu sayısı, kg)
 
 
 def kutular(x, n):
@@ -189,17 +189,18 @@ def kutular(x, n):
 
 
 def agirlik(x, kg):
-    return (cok([(x, 82), (x + 8, 52), (x + 34, 52), (x + 42, 82)], '#c3ced3', '#4b5a61')
-            + daire(x + 21, 47, 6, 'none', '#4b5a61', 2) + yazi(x + 21, 74, f'{kg} kg', 12, KOYU))
+    return (cok([(x, 82), (x + 8, 52), (x + 44, 52), (x + 52, 82)], '#c3ced3', '#4b5a61')
+            + daire(x + 26, 47, 6, 'none', '#4b5a61', 2) + yazi(x + 26, 73, f'{kg} kg', 13, KOYU))
 
 
 g = [cz(78, 100, 242, 100, KK, 5), cok([(160, 102), (142, 124), (178, 124)]), cz(78, 100, 78, 89, KK, 4), cz(242, 100, 242, 89, KK, 4),
      dik(8, 83, 140, 6, KK, KK, 1, 3), dik(172, 83, 140, 6, KK, KK, 1, 3),
-     kutular(12, SOL[0]), agirlik(104, SOL[1]), kutular(196, SAG[0]), agirlik(234, SAG[1])]
+     kutular(34, SOL[0]), kutular(194, SAG[0]), agirlik(234, SAG[1])]
 cevap = [k for k in range(1, 30) if SOL[0] * k + SOL[1] == SAG[0] * k + SAG[1]]
 assert len(cevap) == 1
-ekle('Manavdaki terazi dengededir. Kutuların ağırlıkları birbirine eşittir.', svg(320, 126, *g), 'Bir kutu kaç kilogramdır?',
-     sayi(4, 5, 6, 8), cevap[0], 'İki yandan 1 kutu ve 2 kg al: 2 kutu = 8 kg, 1 kutu = 4 kg', senaryo=True)
+ekle('Manavdaki terazi dengededir. Kutuların ağırlıkları birbirine eşittir.',
+     svg(320, 88, '<g transform="translate(0 -38)">', *g, '</g>'), 'Bir kutu kaç kilogramdır?',
+     sayi(4, 5, 6, 8), cevap[0], 'İki yandan 1 kutu al: 2 kutu = 8 kg, 1 kutu = 4 kg', senaryo=True)
 
 # ===== 10 sonucu 20 olan =====
 sec = [('(12 − 2) × 3', (12 - 2) * 3), ('12 − 2 × 3', 12 - 2 * 3), ('30 − 20 ÷ 2', 30 - 20 // 2), ('(30 − 20) ÷ 2', (30 - 20) // 2)]
@@ -207,8 +208,8 @@ ekle('Dört işlemden yalnız birinin sonucu 20’dir.', '', 'Bu işlem hangisid
      '30 − 20 ÷ 2 = 30 − 10 = 20', sirali=False)
 
 # ===== 11 küp − kare =====
-ekle('4 sayısının küpü ve karesi hesaplanıyor.', ifade(f'{p(4, 3)} &nbsp;ve&nbsp; {p(4, 2)}'),
-     '4’ün küpü, karesinden kaç fazladır?', sayi(4, 12, 16, 48), 4 * 4 * 4 - 4 * 4, '64 − 16 = 48')
+ekle('8 sayısının küpü ve karesi hesaplanıyor.', ifade(f'{p(8, 3)} &nbsp;ve&nbsp; {p(8, 2)}'),
+     '8’in küpü, karesinden kaç fazladır?', sayi(8, 56, 64, 448), 8 * 8 * 8 - 8 * 8, '512 − 64 = 448')
 
 # ===== 12 kâğıt katlama (senaryo) =====
 kat = [2 ** 1, 2 * 2, 2 * 2 * 2]
@@ -299,12 +300,12 @@ ekle('Bir lokantada masalar şekildeki gibi yan yana ekleniyor. Her daire bir sa
 
 # ===== 17 hesabı paylaşma (senaryo) =====
 g = ''
-for x in (50, 122):
-    g += daire(x, 38, 31, '#f3c46b', A, 3) + ''.join(daire(x + dx, 38 + dy, 5, '#d9534f', '#a33', 1) for dx, dy in ((-12, -10), (12, -6), (-4, 12), (14, 14)))
-    g += yazi(x, 90, '90 TL', 14)
-for x in (182, 228, 274):
+for x in (38, 104):
+    g += daire(x, 38, 29, '#f3c46b', A, 3) + ''.join(daire(x + dx, 38 + dy, 5, '#d9534f', '#a33', 1) for dx, dy in ((-12, -10), (12, -6), (-4, 12), (14, 14)))
+    g += yazi(x, 90, '90 TL', 13)
+for x in (158, 213, 268):
     g += cok([(x, 14), (x + 30, 14), (x + 25, 66), (x + 5, 66)], '#fff') + cok([(x + 3, 30), (x + 27, 30), (x + 25, 66), (x + 5, 66)], '#dff1f4')
-    g += yazi(x + 15, 90, '10 TL', 14)
+    g += yazi(x + 15, 90, '10 TL', 13)
 pay = (2 * 90 + 3 * 10) // 3
 assert (2 * 90 + 3 * 10) % 3 == 0
 ekle('Üç arkadaş 2 pizza ve 3 ayran alıyor. Hesabı eşit paylaşıyorlar.', svg(320, 96, g), 'Her biri kaç TL öder?',
@@ -349,7 +350,7 @@ def soru(n, z):
             + ''.join(f'<div class="sik"><b>{h})</b> {o}</div>' for h, o in zip('ABCD', z['sik'])) + '</div></div>')
 
 
-KIR = ()
+KIR = (10, 14)
 sorular = ''.join(('<div style="break-after:column"></div>' if i in KIR else '') + soru(i, z) for i, z in enumerate(SORU, 1))
 tablo = ('<table class="anahtar">' + ''.join(
     '<tr>' + ''.join(f'<th>{i + j + 1}</th>' for j in range(10)) + '</tr><tr>'
@@ -366,13 +367,13 @@ CSS = TEMALAR['lgs'] + '''
 .us{white-space:nowrap}
 sup{font-size:.74em}
 .ok{font-size:15px;letter-spacing:1px}
-.ifade{text-align:center;font-size:19px;font-weight:700;color:var(--lacivert);background:var(--mz1);border:1px solid var(--kenar);border-radius:9px;padding:13px 6px;margin:6px 0 9px}
+.ifade{text-align:center;font-size:19px;font-weight:700;color:var(--lacivert);background:var(--mz1);border:1px solid var(--kenar);border-radius:9px;padding:13px 6px;margin:6px 2px 9px 0}
 .anahtar{width:calc(100% - 2px)!important}.anahtar th,.anahtar td{border-color:#8fc6cf}
 .cozumler{font-size:12.8px;line-height:19px}.cozum{margin-bottom:9px}
 body>.serit,body>.bolum,.baslik-kutusu{margin-right:2px}
 '''
 H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
-     '<meta name="ust-yazi" content="5. Sınıf Matematik • İşlemlerle Cebirsel Düşünme"><meta name="tema" content="lgs">'
+     '<meta name="ust-yazi" content="5. Sınıf Matematik • Cebirsel Düşünme"><meta name="tema" content="lgs">'
      f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/">'
      f'<link rel="stylesheet" href="../sablon.css"><title>Cebirsel Düşünme – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
      '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>5. Sınıf Matematik<br>'

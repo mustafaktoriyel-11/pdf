@@ -166,14 +166,14 @@ def ok(x1, x2, y, ust, renk):
             f'<path d="M{x2} {y}l{-11*s} -2l{6*s} -9z" fill="{renk}"/>' + yazi((x1 + x2) / 2, y - 18, ust, renk, 14))
 
 
-S3 = svg(640, 210, kesik(20, 1), kesik(245, 2), kesik(470, 3),
-         ok(150, 265, 30, '2 ile genişlet', K), ok(375, 490, 30, 'bir kez daha böl', K),
+S3 = svg(640, 210, kesik(20, 1), kesik(245, 2), kesik(470, 4),
+         ok(150, 265, 30, '2 ile genişlet', K), ok(375, 490, 30, 'yine 2 ile genişlet', K),
          yazi(207, 191, '=', KK, 26), yazi(432, 191, '=', KK, 26))
-assert Q(2, 3) == Q(4, 6) == Q(6, 9) and Q(3 * 4, 5 * 4) == Q(12, 20) and Q(18, 24) == Q(3, 4) and math.gcd(3, 4) == 1
+assert Q(2, 3) == Q(4, 6) == Q(8, 12) and Q(3 * 4, 5 * 4) == Q(12, 20) and Q(18, 24) == Q(3, 4) and math.gcd(3, 4) == 1
 assert Q(15, 24) == Q(5, 8) and Q(20, 30) == Q(2, 3) and Q(20, 35) == Q(4, 7)
 B3 = kutu(3, 'Denk Kesirler', 'Pay ve payda, 0’dan farklı aynı doğal sayıyla çarpılır ya da bölünürse kesrin değeri değişmez.',
     S3 + not_('Boyalı yer hep aynı: yalnız parça sayısı değişiyor. Aynı çokluğu gösteren kesirlere <b>denk kesirler</b> denir.')
-    + ff(f'Genişletme: {k(2, 3)} = {k("2 × 2", "3 × 2")} = {k(4, 6)}', f'Sadeleştirme: {k(6, 9)} = {k("6 ÷ 3", "9 ÷ 3")} = {k(2, 3)}'),
+    + ff(f'Genişletme: {k(2, 3)} = {k("2 × 2", "3 × 2")} = {k(4, 6)}', f'Sadeleştirme: {k(8, 12)} = {k("8 ÷ 4", "12 ÷ 4")} = {k(2, 3)}'),
     ornek(1, f'{k(3, 5)} kesrini 4 ile genişlet.', [k("3 × 4", "5 × 4")], k(12, 20)),
     ornek(2, f'{k(18, 24)} kesrini en sade hâle getir.', ['Pay ve paydayı 6’ya böl: ' + k("18 ÷ 6", "24 ÷ 6")], k(3, 4)),
     dene(f'{k(5, 8)} = {k("▢", 24)} ise ▢ kaçtır?', '15')
@@ -237,7 +237,7 @@ g = [serit(120, 8, 500, 36, 5, 3)]
 satirlar = [('kesir', 80), ('ondalık', 128), ('yüzde', 162)]
 for ad, y in satirlar:
     g.append(yazi(20, y + 5, ad, K, 15, 'start') + cz(120, y - 22 if ad != 'kesir' else y - 28, 620, y - 22 if ad != 'kesir' else y - 28, '#a9d6de'))
-g.append(dik(402, 50, 76, 126, 'none', A, 2.6, 10))
+g.append(dik(120 + 3 * 100 - 38, 50, 76, 126, 'none', A, 2.6, 10))
 for i in range(6):
     x = 120 + i * 100
     g.append(cz(x, 44, x, 54, KK, 1.6))
@@ -337,6 +337,6 @@ B9 = kutu(9, 'Farklı Gösterimleri Sıralama', 'Hepsini aynı biçime, örneği
 
 import ayt_ozet
 ayt_ozet.CSS += '.tk{white-space:nowrap}.tk .frac{margin-left:.15em}.formul{font-size:16px}'
-yaz(D, PID, 'Kesirler', 'Kesirler ve Yüzde – Konu Özeti',
+yaz(D, PID, 'Kesirler ve Yüzde', 'Kesirler ve Yüzde – Konu Özeti',
     ['Birim kesir', 'Denk kesirler', 'Ondalık gösterim', 'Yüzde', 'Karşılaştırma'],
-    '', 'KESİRLER, ONDALIK GÖSTERİM VE YÜZDE', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8], [B9]], ders='5. Sınıf Matematik', tema='lgs')
+    '', 'KESİRLER VE YÜZDE', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8], [B9]], ders='5. Sınıf Matematik', tema='lgs')

@@ -162,7 +162,7 @@ g += [yazi(x0 + 88, 146, 'kalan: 4 × 8', K, 15), yazi(x0 + 198, 146, 'silinen',
 S3 = svg(660, 202, *g)
 assert 4 * (10 + 3) == 40 + 12 == 52 and 4 * (10 - 2) == 40 - 8 == 32
 assert 6 * 104 == 624 and 7 * 99 == 693 and 8 * 52 == 416 and 5 * 98 == 490 and 9 * 14 + 9 * 6 == 180 and 5 * (20 + 3) == 115
-B3 = kutu(3, 'Dağılma Özelliği', 'Parantezin dışındaki sayıyı, içindeki iki sayıyla ayrı ayrı çarp.',
+B3 = kutu(3, 'Dağılma Özelliği', 'Parantezde toplama ya da çıkarma varsa dışarıdaki sayıyı içerideki iki sayıyla ayrı ayrı çarp.',
     S3 + ff('4 × (10 + 3) = 4 × 10 + 4 × 3', '4 × (10 − 2) = 4 × 10 − 4 × 2'),
     ornek(1, '6 × 104 işlemini zihinden yap.', ['6 × (100 + 4) = 600 + 24'], '624'),
     ornek(2, '7 × 99 işlemini zihinden yap.', ['7 × (100 − 1) = 700 − 7'], '693'),
@@ -248,7 +248,7 @@ B6 = kutu(6, 'Sayı Örüntüleri', 'Bir kurala göre dizilen sayılar örüntü
     ornek(2, 'Kural: adım sayısının 5 katının 2 fazlası. 10. terim kaçtır?', ['5 × 10 + 2'], '52'),
     dene('6, 11, 16, 21, ▢ örüntüsünde ▢ kaçtır?', '26') + dene('3, 6, 12, 24, ▢ örüntüsünde ▢ kaçtır?', '48')
     + dene('Kural: adım sayısının karesi. 8. terim kaçtır?', '64')
-    + hata('1, 4, 16, ▢ örüntüsünde ▢ kaçtır?', '19', '64', '4 + 3, 16 etmez. Kural × 4’tür; her adımda sına.'))
+    + hata('1, 4, 16, ▢ örüntüsünde ▢ kaçtır?', '19', '64', 'Kural + 3 olsaydı 4’ten sonra 7 gelirdi. Kural × 4’tür.'))
 
 
 # ================= 7. Şekil örüntüleri: kibrit çubukları =================
@@ -297,7 +297,7 @@ def asagi(x, y1, y2):
 g = [kut(100, 4, 180, 'Başla: sayı 3', '#fff', 18), asagi(190, 40, 62), kut(100, 62, 180, 'Sayıyı 2 ile çarp'),
      asagi(190, 98, 122), cok([(190, 122), (300, 152), (190, 182), (80, 152)], AA, A, 1.8), yazi(190, 157, '50’den büyük mü?', KK, 13),
      cz(80, 152, 36, 152, KK, 2), cz(36, 152, 36, 80, KK, 2), cz(36, 80, 92, 80, KK, 2), okuc(100, 80, 'sag', KK),
-     yazi(52, 144, 'Hayır', '#b03030', 13), asagi(190, 182, 208), yazi(216, 200, 'Evet', '#12894f', 13),
+     yazi(65, 144, 'Hayır', '#b03030', 13), asagi(190, 182, 208), yazi(216, 200, 'Evet', '#12894f', 13),
      kut(100, 208, 180, 'Sayıyı yaz', '#fff', 18)]
 g.append(yazi(500, 18, 'Adım adım izle', KK, 16))
 izler = [(3, 6, 'Hayır'), (6, 12, 'Hayır'), (12, 24, 'Hayır'), (24, 48, 'Hayır'), (48, 96, 'Evet')]
@@ -321,6 +321,6 @@ B8 = kutu(8, 'Algoritmalar', 'Algoritma, bir işi bitirmek için sırayla uygula
     + dene('1’den başla, sayı 50’yi geçene kadar 3 ile çarp. Son sayı kaçtır?', '81')
     + hata('5’i al, 2 ekle, sonra 3 ile çarp.', '11', '21', 'Komutlar yazıldığı sırayla yapılır: (5 + 2) × 3.'))
 
-yaz(D, PID, 'İşlemlerle Cebirsel Düşünme', 'Cebirsel Düşünme – Konu Özeti',
+yaz(D, PID, 'Cebirsel Düşünme', 'Cebirsel Düşünme – Konu Özeti',
     ['Eşitlik', 'İşlem özellikleri', 'Kare ve küp', 'İşlem önceliği', 'Örüntüler', 'Algoritmalar'],
     '', 'İŞLEMLERLE CEBİRSEL DÜŞÜNME', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], ders='5. Sınıf Matematik', tema='lgs')

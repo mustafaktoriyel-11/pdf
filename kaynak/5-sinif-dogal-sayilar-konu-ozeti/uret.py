@@ -374,6 +374,6 @@ B8 = kutu(8, 'Çok Adımlı Problem, Tahmin ve Kontrol',
     + dene('500 lirayla 85 liralık 3 kitap alan kişiye kaç lira kalır?', '245')
     + hata(f'298 × 40 işleminde hangi sonuç doğrudur?', N(1192), N(11920), f'Tahmin: 300 × 40 = {N(12000)}. {N(1192)} bundan çok uzak; bir sıfır unutulmuş.'))
 
-yaz(D, PID, 'Doğal Sayılar ve İşlemler', 'Doğal Sayılar ve İşlemler – Konu Özeti',
+yaz(D, PID, 'Doğal Sayılar', 'Doğal Sayılar – Konu Özeti',
     ['Büyük sayıları okuma ve yazma', 'Basamak değeri', 'Problem çözme', 'Toplama ve çıkarma', 'Çarpma', 'Bölme', 'Tahmin'],
     '', 'DOĞAL SAYILAR VE İŞLEMLER', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], sinav='', ders='5. Sınıf Matematik', tema='lgs')

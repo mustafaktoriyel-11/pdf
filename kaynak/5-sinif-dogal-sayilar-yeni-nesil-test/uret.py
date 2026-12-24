@@ -119,7 +119,8 @@ ekle('Bir kartta aşağıdaki sayı sözle yazılmıştır.', f'<div class="ifad
 
 # ===== 3 bölük =====
 s3n = 507340218006
-s3 = svg(300, 58, dik(6, 6, 288, 46, '#fff', KK, 2, 10), yazi(150, 38, N(s3n), 26))
+s3 = svg(300, 146, dik(6, 4, 288, 112, DOLGU, KK, 3, 12), dik(18, 16, 264, 88, '#fff', KK, 1.5, 6), yazi(150, 70, N(s3n), 26),
+         cok([(132, 116), (168, 116), (178, 135), (122, 135)], DOLGU, KK, 2), dik(92, 135, 116, 8, KK, KK, 1, 4))
 ekle('Ekranda on iki basamaklı bir sayı görünüyor.', s3, 'Bu sayının milyonlar bölüğünde hangi rakamlar vardır?',
      [('006', 6), ('218', 218), ('340', 340), ('507', 507)], s3n // 10 ** 6 % 1000,
      '507 | 340 | 218 | 006: sağdan üçüncü bölük milyonlardır.')
@@ -133,31 +134,32 @@ g += [cz(160, 96, 100, 62, '#a86400', 4), daire(160, 96, 7, KK)]
 for i, h in enumerate(str(km)):
     g.append(dik(70 + i * 30, 108, 27, 34, '#fff', KK, 1.5, 4) + yazi(83.5 + i * 30, 133, h, 22))
 g.append(yazi(276, 133, 'km', 14))
-ekle('Bir arabanın göstergesinde gidilen toplam yol aşağıdaki gibidir.', svg(320, 154, *g), 'Bu sayıdaki 8 rakamının basamak değeri kaçtır?',
-     [S(8), S(800), S(8000), S(80000)], int(str(km)[1]) * 10 ** (len(str(km)) - 2), '8, on binler basamağındadır: 80 000.')
+ekle('Bir arabanın göstergesinde gidilen toplam yol aşağıdaki gibidir.', svg(320, 154, *g), 'Araba 10 000 km daha yol giderse göstergede hangi sayı görünür?',
+     [S(184739), S(184829), S(185729), S(194729)], km + 10000, 'On binler basamağı 1 artar: 8 yerine 9 gelir, 194 729.')
 
-# ===== 5 iki 7 =====
-s5n = '57274'
+# ===== 5 iki kart yer değiştirir =====
+s5n = '46395'
 g = []
 for i, h in enumerate(s5n):
-    yedi = h == '7'
-    g.append(dik(20 + i * 56 + (16 if i >= 2 else 0), 6, 50, 60, AA if yedi else '#fff', A if yedi else KK, 2, 9)
-             + yazi(45 + i * 56 + (16 if i >= 2 else 0), 47, h, 30, A if yedi else KK))
-ekle('Aşağıdaki sayıda iki tane 7 rakamı boyanmıştır.', svg(320, 72, *g), 'Boyalı rakamların basamak değerleri arasındaki fark kaçtır?',
-     [S(0), S(6300), S(6930), S(7070)],
-     (lambda v: v[0] - v[1])([int(h) * 10 ** (4 - i) for i, h in enumerate(s5n) if h == '7']), '7 000 − 70 = 6 930')
+    boyali = i in (1, 3)
+    g.append(dik(20 + i * 56 + (16 if i >= 2 else 0), 6, 50, 60, AA if boyali else '#fff', A if boyali else KK, 2, 9)
+             + yazi(45 + i * 56 + (16 if i >= 2 else 0), 47, h, 30, A if boyali else KK))
+s5y = s5n[0] + s5n[3] + s5n[2] + s5n[1] + s5n[4]
+ekle('Aşağıdaki sayıda boyalı iki kartın yerleri değiştiriliyor.', svg(320, 72, *g), 'Yeni sayı, ilk sayıdan kaç fazla olur?',
+     [S(3), S(30), S(2970), S(3030)], int(s5y) - int(s5n), f'{N(int(s5y))} − {N(int(s5n))} = 2 970')
 
 # ===== 6 oyun jetonları (senaryo) =====
-jeton = [(1000000, 3, K), (10000, 5, A), (100, 7, KK)]
+renk6 = {1000000: (DOLGU, K), 10000: (AA, A), 100: ('#fff', KK)}
+M_, O_, Y_ = 1000000, 10000, 100
+kart6 = [O_, Y_, M_, Y_, O_, Y_, O_, Y_, M_, O_, M_, Y_, O_, Y_, Y_]
 g = []
-for j, (deger, adet, renk) in enumerate(jeton):
-    x = 56 + j * 105
-    for i in range(adet):
-        g.append(f'<ellipse cx="{x}" cy="{112 - i * 14}" rx="34" ry="11" fill="{renk}" stroke="#fff" stroke-width="2"/>')
-    g.append(yazi(x, 144, N(deger), 14, renk) + yazi(x, 162, f'{adet} jeton', 13, SOLUK))
-ekle('Bir oyunda jetonların üzerindeki sayılar puanı gösterir. Ece’nin topladığı jetonlar aşağıdadır.', svg(320, 168, *g),
+for i, v in enumerate(kart6):
+    x, y = 4 + (i % 3) * 108, 4 + (i // 3) * 36
+    d, r = renk6[v]
+    g.append(dik(x, y, 96, 29, d, r, 2, 8) + yazi(x + 48, y + 20, N(v), 13, r))
+ekle('Bir oyunda kartların üzerindeki sayılar puanı gösterir. Ece’nin topladığı kartlar aşağıdadır.', svg(320, 182, *g),
      'Ece toplam kaç puan toplamıştır?', [S(350700), S(3005700), S(3050700), S(3500700)],
-     sum(d * a for d, a, _ in jeton), '3 000 000 + 50 000 + 700 = 3 050 700', senaryo=True)
+     sum(kart6), f'{kart6.count(M_)} milyonluk, {kart6.count(O_)} on binlik, {kart6.count(Y_)} yüzlük: 3 000 000 + 50 000 + 700 = 3 050 700', senaryo=True)
 
 # ===== 7 çözümlemede eksik =====
 s7n, bilinen = 6080450, [6000000, 400, 50]
@@ -260,7 +262,7 @@ g = [f'<path d="M70 126C20 92 12 62 24 42C38 20 62 24 70 44C78 24 102 20 116 42C
      yazi(70, 150, f'1 dakikada {atis} atış', 13), daire(236, 66, 52, '#fff', KK, 3)]
 g += [cz(236 + 43 * math.sin(t / 12 * 2 * math.pi), 66 - 43 * math.cos(t / 12 * 2 * math.pi),
          236 + 49 * math.sin(t / 12 * 2 * math.pi), 66 - 49 * math.cos(t / 12 * 2 * math.pi), KK, 2) for t in range(12)]
-g += [cz(236, 66, 236, 30, KK, 3), cz(236, 66, 262, 66, KK, 4), daire(236, 66, 4, KK), yazi(236, 150, f'süre: {saat} saat', 13)]
+g += [cz(236, 66, 236, 30, KK, 3), cz(236, 66, 258.5, 53, KK, 4), daire(236, 66, 4, KK), yazi(236, 150, f'süre: {saat} saat', 13)]
 ekle(f'Dinlenen bir çocuğun kalbi dakikada {atis} kez atıyor.', svg(320, 156, *g),
      f'Kalbi {saat} saatte kaç kez atar?', [S(170), S(5100), S(10200), S(17000)], atis * saat * 60,
      f'{saat} saat = 120 dakika; 85 × 120 = 10 200', senaryo=True)
@@ -328,10 +330,10 @@ for i in range(3):
     x = 34 + i * 58
     g.append(dik(x - 6, 74, 12, 46, '#b98a4a', '#8a5a1a', 1) + daire(x, 52, 30, DOLGU, KK, 2))
     g += [daire(x + dx, 52 + dy, 6, '#e0a63a', A, 1) for dx, dy in ((-12, -8), (10, -12), (0, 8), (14, 10), (-16, 12))]
-g += [yazi(100, 140, f'{agac} ağaç, her birinde {kg} kg', 13),
+g += [yazi(92, 138, f'{agac} ağaç', 13), yazi(92, 156, f'her birinde {kg} kg', 13),
       dik(204, 66, 104, 54, '#e8c48a', '#8a5a1a', 2, 4), cz(204, 84, 308, 84, '#8a5a1a', 2), cz(204, 102, 308, 102, '#8a5a1a', 2),
-      yazi(256, 58, f'1 kasa: {kasa} kg', 13), yazi(256, 140, f'kasası {para} lira', 13, A)]
-ekle(f'Bir bahçedeki {agac} ağacın her birinden {kg} kg elma toplanıyor. Elmaların tamamı {kasa} kg’lık kasalara konuyor.', svg(320, 148, *g),
+      yazi(256, 58, f'1 kasa: {kasa} kg', 13), yazi(256, 138, 'kasası', 13, A), yazi(256, 156, f'{para} lira', 13, A)]
+ekle(f'Bir bahçedeki {agac} ağacın her birinden {kg} kg elma toplanıyor. Elmaların tamamı {kasa} kg’lık kasalara konuyor.', svg(320, 162, *g),
      f'Her kasa {para} liraya satılırsa toplam kaç lira kazanılır?', [S(12960), S(14400), S(19440), S(194400)],
      agac * kg // kasa * para, '18 × 45 = 810 kg; 810 ÷ 15 = 54 kasa; 54 × 240 = 12 960 lira', senaryo=True)
 assert agac * kg % kasa == 0
@@ -347,7 +349,7 @@ assert not any(anahtar[i] == anahtar[i + 1] == anahtar[i + 2] for i in range(18)
 
 # ---------- sayfa ----------
 def soru(n, z):
-    k = 1 if n == 1 else 2 if n in (2, 6, 7, 20) else 4
+    k = 1 if n == 1 else 2 if n in (2, 4, 6, 7, 20) else 4
     return (f'<div class="soru"><span class="no">{n}</span><p>{z["metin"]}</p>{buyut(z["sekil"])}<p>{z["sor"]}</p>'
             f'<div class="siklar{" uzun" if k == 1 else ""}" style="grid-template-columns:repeat({k},1fr)">'
             + ''.join(f'<div class="sik"><b>{h})</b> {o}</div>' for h, o in zip('ABCD', z['sik'])) + '</div></div>')
@@ -397,14 +399,14 @@ sup{font-size:.74em}
 body>.serit,body>.bolum,.baslik-kutusu{margin-right:2px}
 '''
 H = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
-     '<meta name="ust-yazi" content="5. Sınıf Matematik • Doğal Sayılar ve İşlemler"><meta name="tema" content="lgs">'
+     '<meta name="ust-yazi" content="5. Sınıf Matematik • Doğal Sayılar"><meta name="tema" content="lgs">'
      f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/">'
-     f'<link rel="stylesheet" href="../sablon.css"><title>Doğal Sayılar ve İşlemler – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
+     f'<link rel="stylesheet" href="../sablon.css"><title>Doğal Sayılar – Yeni Nesil Test</title><style>{CSS}</style></head><body>'
      '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>5. Sınıf Matematik<br>'
      'Doğal Sayılar – Yeni Nesil Test</h1><div class="alt">Büyük sayılar&nbsp;• Basamak değeri&nbsp;• Dört işlem&nbsp;• Tahmin</div></div></div>'
      '<div class="bilgi"><span class="a">Adı Soyadı:</span><span class="b">Sınıf:</span><span class="c">No:</span><span class="d">Süre: 40 dk</span></div>'
      '<div class="serit">Bu test <b>20 sorudan</b> oluşmaktadır. Her sorunun yalnızca bir doğru cevabı vardır. '
-     'Önce <b>Doğal Sayılar ve İşlemler Konu Özetini</b> gözden geçirmen önerilir.</div>'
+     'Önce <b>Doğal Sayılar Konu Özetini</b> gözden geçirmen önerilir.</div>'
      f'<div class="bolum">DOĞAL SAYILAR VE İŞLEMLER <span class="t">(Sorular 1–20)</span></div>{sorular}'
      f'<div style="break-before:page"></div><div class="bolum">CEVAP ANAHTARI</div>{tablo}'
      f'<div class="bolum">KISA ÇÖZÜMLER</div><div class="cozumler">{cozumler}</div></body></html>')

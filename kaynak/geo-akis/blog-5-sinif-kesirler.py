@@ -7,7 +7,7 @@ KOK=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'
 AD='5-sinif-kesirler'
 ONIZ='/home/claude/is/yazi/5-sinif-kesirler/'
 os.makedirs(ONIZ,exist_ok=True)
-BASLIK='5. Sınıf Kesirler, Ondalık Gösterim ve Yüzde: Adım Adım'
+BASLIK='5. Sınıf Kesirler ve Yüzde: Ondalık Gösterimle Adım Adım'
 assert len(BASLIK)<=65 and BASLIK.startswith('5. Sınıf')
 K,KK,A,KOY='#007A91','#00525F','#d4eef2','#1d2b30'
 AM,AMA,BOYA='#a86400','#ffe6a8','#6cc6d4'
@@ -50,15 +50,18 @@ for j,n in enumerate((2,4,8)):
     g+=bar(12,y,288,40,n,n//2)+kes(332,y+20,n//2,n,15)
 g+=ln(156,4,156,152,AM,3)
 f3=sv(156,g)
-# 4 dört tane 25 kuruş = 1 lira
-g=''
-for i in range(4):
-    cx=48+i*88
-    g+=f'<circle cx="{cx}" cy="48" r="39" fill="{AMA if i==0 else "#fff"}" stroke="{AM if i==0 else "#9fb6bb"}" stroke-width="4"/>'
-    g+=tx(cx,50,'25',24,AM if i==0 else '#6b858b')+tx(cx,70,'kuruş',12,AM if i==0 else '#6b858b')
-g+=ln(9,98,351,98,KK,2)+ln(9,92,9,104,KK,2)+ln(351,92,351,104,KK,2)+tx(180,118,'4 eş para = 1 lira = 100 kuruş',14)
-g+=kes(48,154,1,4,19)+tx(92,160,'=',20)+kes(134,154,25,100,19)+tx(180,160,'=',20)+tx(232,161,'0,25',21)+tx(278,160,'=',20)+tx(322,161,'%25',21)
-f4=sv(184,g)
+# 4 dört eş karo: biri, ikincide 25 küçük parçaya bölünmüş
+def karo(x,ince):
+    g=''.join(kut(x+(i%2)*65,10+(i//2)*65,65,65,BOYA if i==0 else '#fff',KK) for i in range(4))
+    if ince:
+        for i in range(4):
+            x0,y0=x+(i%2)*65,10+(i//2)*65
+            g+=''.join(ln(x0+13*j,y0,x0+13*j,y0+65,KK,.6)+ln(x0,y0+13*j,x0+65,y0+13*j,KK,.6) for j in range(1,5))
+    return g
+g=karo(18,False)+karo(212,True)+tx(180,82,'→',24,AM)
+g+=tx(83,160,'4 eş karo',13,K)+tx(277,160,'100 küçük kare',13,K)
+g+=kes(48,190,1,4,19)+tx(92,196,'=',20)+kes(134,190,25,100,19)+tx(180,196,'=',20)+tx(232,197,'0,25',21)+tx(278,196,'=',20)+tx(322,197,'%25',21)
+f4=sv(220,g)
 # 5 yarıma ve 1'e göre yer
 X=lambda v:24+float(v)*250
 g=ln(10,62,346,62,KOY,1.8)+f'<path d="M356 62l-10 -5v10z" fill="{KOY}"/>'
@@ -72,7 +75,7 @@ f5=sv(128,g)
 SEK=[('1',f1,'Altı eş şeritli iki kilim: birinde 1 şerit, ötekinde 4 şerit boyalı'),
 ('2',f2,'Üçer eş parçalı kalıplardan 7 parça: 2 bütün ve 1 parça'),
 ('3',f3,'Kesir duvarı: yarım, iki çeyrek ve dört sekizde bir aynı uzunlukta'),
-('4',f4,'Dört tane 25 kuruş 1 lira eder; çeyrek, 0,25 ve yüzde 25 aynı sayıdır'),
+('4',f4,'Dört eş karodan biri boyalı; her karo 25 küçük kareye bölününce 100 küçük karenin 25’i boyalı olur'),
 ('5',f5,'Sayı doğrusunda 5/12 yarımdan küçük, 4/7 yarımdan büyük, 11/10 ise 1’den büyük')]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path="/usr/bin/google-chrome");pg=b.new_page(device_scale_factor=3)
@@ -90,11 +93,11 @@ S='https://pdf.mustafaktoriyel.com'
 OZ,TS=f'{AD}-konu-ozeti',f'{AD}-yeni-nesil-test'
 def k(a,b):return f'<span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;font-size:.9em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">{a}</span><span style="display:block">{b}</span></span>'
 def ex(n,soru,coz,son):return f'<h3>Örnek {n}</h3>\n<p><strong>Soru:</strong> {soru}</p>\n<p><strong>Çözüm:</strong> {coz}</p>\n<p><strong>Sonuç:</strong> {son}</p>\n'
-Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf kesirler, ondalık gösterim ve yüzde konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf Kesirler ve Yüzde konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
 <p>Kesir, ondalık gösterim ve yüzde ayrı üç konu gibi görünür. Aslında üçü de bir bütünün ne kadarından söz ettiğimizi anlatır. Bu yazıda bunu adım adım göreceksin. Sonunda üç çözümlü örnek ve velilere kısa bir not var.</p>
 
-<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Kesirler – Konu Özeti (PDF)</a></div>
-<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">Kesirler – Yeni Nesil Test (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Kesirler ve Yüzde – Konu Özeti (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">Kesirler ve Yüzde – Yeni Nesil Test (PDF)</a></div>
 
 <h2>Birim kesir nedir?</h2>
 <p>Bir bütünü eş parçalara ayır. Parçalardan <strong>bir tanesi birim kesirdir</strong>. Aşağıdaki kilim 6 eş şeride ayrılmış. Bir şerit kilimin {k(1,6)}’sıdır. Dört şerit ise 4 tane {k(1,6)}, yani {k(4,6)} eder.</p>
@@ -117,7 +120,7 @@ Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{A
 
 <h2>Ondalık gösterim ve yüzde</h2>
 <p>Paydası 10 ya da 100 olan kesri virgülle de yazabilirsin: {k(9,10)} = 0,9 ve {k(2,100)} = 0,02 olur. <strong>Yüzde</strong> ise bütün 100 eş parçaya ayrılınca kaç parça alındığını söyler.</p>
-<p>Paraları düşün. 1 lira 100 kuruştur. 25 kuruş, liranın {k(25,100)} kadarıdır. Aynı para liranın çeyreğidir.</p>
+<p>Bir zemin 4 eş karodan oluşsun ve 1 karo boyalı olsun. Her karoyu 25 küçük eş kareye bölersen 100 küçük kare elde edersin. Boyalı yer değişmez: {k(1,4)} yerine {k(25,100)} yazarsın.</p>
 {sek('4')}
 <p>Payda 10 ya da 100 değilse önce genişletmeyi veya sadeleştirmeyi dene.</p>
 

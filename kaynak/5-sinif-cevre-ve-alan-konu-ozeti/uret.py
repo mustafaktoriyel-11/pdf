@@ -159,10 +159,10 @@ B2 = kutu(2, 'Çevresi Belli Dikdörtgen', 'Çevrenin yarısı, yan yana duran i
           + S2 + ff('Uzun kenar + kısa kenar = Çevre ÷ 2')
           + not_('Kenarları doğal sayı olan bütün ikilileri küçükten başlayarak yaz; hiçbirini atlama.'),
           ornek(1, 'Çevresi 18 cm olan dikdörtgenin bir kenarı 6 cm. Öteki kenarı kaç cm’dir?', ['18 ÷ 2 = 9', '9 − 6 = 3'], '3 cm'),
-          ornek(2, 'Çevresi 12 cm olan kaç farklı dikdörtgen çizilir? (Kare de sayılır.)', ['12 ÷ 2 = 6', '1 ile 5, 2 ile 4, 3 ile 3'], '3 tane'),
+          ornek(2, 'Çevresi 12 cm olan kaç farklı dikdörtgen çizilir? (Kenarlar doğal sayı; kare de sayılır.)', ['12 ÷ 2 = 6', '1 ile 5, 2 ile 4, 3 ile 3'], '3 tane'),
           dene('Çevresi 20 cm olan dikdörtgenin bir kenarı 7 cm. Öteki kaç cm?', '3 cm')
           + dene('Çevresi 36 m olan karenin bir kenarı kaç metredir?', '9 m')
-          + dene('Çevresi 10 cm olan kaç farklı dikdörtgen vardır?', '2 tane')
+          + dene('Çevresi 10 cm olan kaç farklı dikdörtgen vardır? (Kenarlar doğal sayı.)', '2 tane')
           + hata('Çevresi 16 cm, bir kenarı 5 cm. Öteki kenar?', '11 cm', '3 cm', 'Önce çevrenin yarısını al: 16 ÷ 2 = 8, sonra 8 − 5 = 3.'))
 
 
@@ -243,8 +243,8 @@ B4 = kutu(4, 'Alan: Kenarları Çarp', 'Dikdörtgenin alanı, yan yana duran iki
 
 # ================= 5. Aynı çevre, farklı alan: ipten ağıllar =================
 def b5():
-    u = 28
-    g, x = [], 4
+    u = 26
+    g, x = [], 12
     for a, b in ((1, 7), (2, 6), (3, 5), (4, 4)):
         assert cevre(a, b) == 16
         w, h = b * u, a * u
@@ -253,9 +253,10 @@ def b5():
         g += [daire(px, py, 4, '#8a5a2b', '#8a5a2b', 1) for px in (x, x + w) for py in (y, y + h)]
         g.append(yazi(x + w / 2, 166, f'{b} m × {a} m', KK, 14))
         g.append(yazi(x + w / 2, 188, f'{alan(a, b)} m²', K, 18))
-        x += w + 20
+        x += w + 18
     g.append(yazi(330, 16, 'Her birinin etrafında 16 m ip var', A, 15))
-    return svg(int(x), 196, *g)
+    assert x - 18 == 650 - 12
+    return svg(650, 196, *g)
 
 
 assert cevre(1, 5) == cevre(3, 3) == 12 and max(a * b for a, b in dikdortgenler(c=20)) == 25
@@ -299,7 +300,7 @@ B6 = kutu(6, 'Aynı Alan, Farklı Çevre', 'Alanları aynı olan dikdörtgenleri
           ornek(2, 'Alanı 16 cm² olan dikdörtgenin çevresi en az kaç cm’dir?', ['16×1, 8×2, 4×4', 'Çevreler: 34, 20, 16'], '16 cm'),
           dene('Alanı 18 cm², bir kenarı 2 cm olan dikdörtgenin çevresi?', '22 cm')
           + dene('Alanı 20 birim kare olan kaç farklı dikdörtgen vardır?', '3 tane')
-          + dene('Alanı 36 birim kare olan dikdörtgenin çevresi en az kaç birimdir?', '24')
+          + dene('Alanı 36 birim kare olan dikdörtgenin çevresi en az kaç birimdir?', '24 birim')
           + hata('Alanı 9 cm² olan karenin çevresi?', '9 cm', '12 cm', 'Alan ile çevre aynı şey değil. Kenar 3 cm’dir: 4 × 3 = 12.'))
 
 
@@ -368,4 +369,4 @@ B8 = kutu(8, 'Çevre ve Alan Problemleri', 'Önce karar ver: soru şeklin etraf�
 
 yaz(D, PID, 'Çevre ve Alan', 'Çevre ve Alan – Konu Özeti',
     ['Dikdörtgen ve kare', 'Birim kare', 'Alan', 'Kes–birleştir', 'Problemler'],
-    '', 'DİKDÖRTGENİN ÇEVRESİ VE ALANI', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], sinav='5', ders='5. Sınıf Matematik', tema='lgs')
+    '', 'ÇEVRE VE ALAN', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], sinav='5', ders='5. Sınıf Matematik', tema='lgs')

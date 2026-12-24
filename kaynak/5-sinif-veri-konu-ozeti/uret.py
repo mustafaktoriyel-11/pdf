@@ -99,9 +99,9 @@ B1 = kutu(1, 'Kategorik Veri ve Araştırma Sorusu',
     '<style>.baslik-kutusu h1{font-size:19px}</style>' + S1 + '<div class="kural" style="font-size:13px">Veri: topladığın cevaplar. Kategorik veri: gruplara ayrılan cevaplar.</div>',
     ornek(1, '“Arkadaşlarımın en sevdiği renk hangisi?” sorusunun verisi ne tür veridir?', ['Cevaplar renk adlarıdır: mavi, mor…'], 'Kategorik veri'),
     ornek(2, '“Ben bu sabah kaçta kalktım?” bir araştırma sorusu mudur?', ['Tek kişinin tek cevabı var.'], 'Hayır'),
-    dene('Göz rengi mi, boy uzunluğu mu kategorik veridir?', 'göz rengi')
-    + dene('“Bir yılda kaç mevsim vardır?” araştırma sorusu mudur?', 'hayır')
-    + dene('“Sınıfımızda en sevilen oyun hangisi?” araştırma sorusu mudur?', 'evet')
+    dene('Kedi, kuş, kedi, balık, kuş: Bu cevaplar kaç gruba ayrılır?', '3')
+    + dene('“Ayakkabım ne renk?” sorusunu sınıfın için araştırma sorusu yap.', 'örnek: En çok hangi renk giyiliyor?')
+    + dene('“En sevdiğin mevsim hangisi?” sorusunun cevapları en çok kaç gruba ayrılır?', '4')
     + hata_('Cevaplar “kırmızı, mavi, mavi”. Bunlar veri midir?', 'Hayır', 'Evet', 'Veri yalnız sayı değildir; renk adı da veridir.'))
 
 
@@ -128,7 +128,7 @@ B2 = kutu(2, 'Veri Toplama ve Anket Sorusu',
     ornek(2, '“En sevdiğin renk?” sorusunda yalnız Mavi ve Kırmızı var. Ne eklemelisin?', ['Yeşil seven işaretleyemez.'], '“Diğer” seçeneği'),
     dene('Arkadaşlarının en sevdiği dersi öğrenmek için anket mi, gözlem mi yaparsın?', 'anket')
     + dene('“Sence de en iyi ders resim, değil mi?” tarafsız bir soru mudur?', 'hayır')
-    + dene('Okulun önünden geçen arabaların rengi için hangi yol uygundur?', 'gözlem')
+    + dene('28 kişilik sınıfta herkese bir soruyu bir kez sorarsan kaç cevap toplarsın?', '28')
     + hata_('Bir öğrenci ankete iki kez cevap verdi.', 'İkisi de sayılır', 'Biri sayılır', 'Her kişi bir kez sayılmalı; yoksa sonuç değişir.'))
 
 
@@ -206,7 +206,7 @@ B4 = kutu(4, 'Nokta Grafiği',
     ornek(2, 'Bu grafik için kaç öğrenciye soru soruldu?', ['5 + 8 + 2 + 4'], '19'),
     dene('İlkbaharı seçenler, sonbaharı seçenlerden kaç fazladır?', '3')
     + dene('En az seçilen mevsim hangisidir?', 'sonbahar')
-    + dene('3 öğrenci daha kışı seçerse kışın sıklık değeri kaç olur?', '7')
+    + dene('Sıklık değeri sonbaharınkinin 4 katı olan mevsim hangisidir?', 'yaz')
     + hata_('Grafikteki bir nokta neyi gösterir?', 'Bir mevsimi', 'Bir öğrenciyi', 'Mevsim alttaki addır; her nokta bir kişinin cevabıdır.'))
 
 
@@ -233,7 +233,7 @@ B5 = kutu(5, 'Sütun Grafiği',
     ornek(2, 'Ankete toplam kaç öğrenci katıldı?', ['12 + 14 + 8 + 6'], '40'),
     dene('En çok seçilen spor dalı hangisidir?', 'futbol')
     + dene('Voleybol ve basketbolu seçenler toplam kaç kişidir?', '14')
-    + dene('Futbolu seçenler voleybolu seçenlerden kaç fazladır?', '6')
+    + dene('Sütunu 10 çizgisini geçen spor dalları hangileridir?', 'yüzme ve futbol')
     + hata_('Basketbol sütunu 0’ın üstündeki 3. çizgide bitiyor.', '3 kişi', '6 kişi', 'Her aralık 2 kişidir: 2, 4, 6 diye say.'))
 
 
@@ -272,9 +272,9 @@ B6 = kutu(6, 'Daire Grafiği',
     'Dairenin tamamı grubun tamamıdır. Her dilim bir parçadır; dilim büyüdükçe sıklık değeri artar.', S6,
     ornek(1, 'Servisle gelenler bütünün ne kadarıdır?', ['24’ün 6’sı: dört eş parçadan biri'], 'Çeyreği (' + 'dörtte biri)'),
     ornek(2, 'Başka bir grafikte 32 kişinin yarısı yürüyor. Yürüyen kaç kişidir?', ['32 ÷ 2'], '16'),
-    dene('Yukarıda yürüyenler bütünün ne kadarıdır?', 'yarısı')
+    dene('Yukarıda yürüyenler, servisle gelenlerin kaç katıdır?', '2')
     + dene('Otobüs ve bisiklet birlikte bütünün ne kadarıdır?', 'çeyreği')
-    + dene('18 kişilik grubun yarısı mavi dilimde. Mavi dilim kaç kişidir?', '9')
+    + dene('Üç dilimli bir grafikte bir dilim yarım, biri çeyrek daire. Üçüncü dilim ne kadardır?', 'çeyrek')
     + hata_('Çeyrek dilim her zaman kaç kişidir?', '6 kişi', 'Grubun dörtte biri', 'Kişi sayısı grubun tamamına göre değişir.'))
 
 
@@ -308,7 +308,7 @@ B7 = kutu(7, 'Yorumlama ve Grafik Seçme',
     ornek(1, 'Harçlığının hangi parçasını nereye ayırdığını göstereceksin. Hangi grafik?', ['Bir bütün parçalara ayrılıyor.'], 'Daire grafiği'),
     ornek(2, 'Dondurma verisini bir cümleyle yorumla.', ['Çikolata 6, vanilya 3, limon 3'], 'Yarısı çikolata seçti.'),
     dene('4 kulübün üye sayılarını boylarına bakarak karşılaştırmak için hangi grafik?', 'sütun grafiği')
-    + dene('Her cevabı ayrı bir işaretle göstermek için hangi grafik?', 'nokta grafiği')
+    + dene('Dondurma verisinin daire grafiğinde vanilya dilimi bütünün ne kadarıdır?', 'çeyreği')
     + dene('Dondurma verisinde sıklık değeri eşit olan iki grup hangisidir?', 'vanilya ve limon')
     + hata_('En çok çikolata seçildi. Ne söyleyebilirsin?', 'Herkes çikolatacı', 'En çok çikolata', '12 kişiden 6’sı başka dondurma seçti.'))
 
@@ -334,10 +334,10 @@ B8 = kutu(8, 'Yanıltan Grafik ve Yorumlar',
     ornek(1, 'Yalnız basketbol takımına “En güzel spor hangisi?” diye sorulup okul için karar veriliyor. Doğru mu?', ['Takım, basketbolu seven kişilerden oluşur.'], 'Hayır, grup taraflı.'),
     ornek(2, '600 kişilik okulda 2 kişiye sorup “Okul bunu istiyor” denebilir mi?', ['2 kişi çok azdır.'], 'Hayır, grup küçük.'),
     dene('Sağdaki grafikte iki yatay çizgi arası kaç bardaktır?', '10')
-    + dene('“O harika çilekli sütü sever misin?” sorusu tarafsız mı?', 'hayır')
-    + dene('Okulda en sevilen renk için yalnız kendi 2 arkadaşına sormak yeterli mi?', 'hayır')
+    + dene('Soldaki grafikte ayran sütunu kaç bardağı gösteriyor?', '42')
+    + dene('5 kişiye soruldu, 3’ü “evet” dedi. “Herkes evet diyor” doğru bir yorum mu?', 'hayır')
     + hata_('Soldaki grafikte limonata sütunu 3 kat uzun.', '3 kat satılmış', '4 bardak fazla', 'Eksen 0’dan başlamayınca boylar yanıltır.'))
 
-yaz(D, PID, 'İstatistiksel Araştırma', 'İstatistiksel Araştırma Süreci',
-    ['Konu özeti', 'Anket', 'Sıklık tablosu', 'Grafikler', 'Yorumlama'],
+yaz(D, PID, 'İstatistiksel Araştırma', 'İstatistiksel Araştırma – Konu Özeti',
+    ['Anket', 'Sıklık tablosu', 'Grafikler', 'Yorumlama'],
     '', 'İSTATİSTİKSEL ARAŞTIRMA SÜRECİ', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], ders='5. Sınıf Matematik', tema='lgs')

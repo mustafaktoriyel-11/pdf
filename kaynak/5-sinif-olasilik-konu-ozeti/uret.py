@@ -270,13 +270,17 @@ def terazi(x0, sol, sag, baslik, karar, renk):
     g = [yazi(x0 + 150, 18, baslik, KK, 14)]
     xs, ys, xr, yr = x0 + 70, 128 - egim, x0 + 230, 128 + egim
     g.append(f'<path d="M{x0 + 150} 132l-30 62h60z" fill="#b9dfe6" stroke="{KK}" stroke-width="2"/>')
-    g.append(cz(xs, ys, xr, yr, KK, 6) + daire(x0 + 150, 128, 7, AA, KK, 2.5))
+    e = egim / 80
+    g.append(cz(x0 + 30, 128 - 120 * e, x0 + 270, 128 + 120 * e, KK, 6) + daire(x0 + 150, 128, 7, AA, KK, 2.5))
+    aci = math.degrees(math.atan(e))
     for x, y, yuz, ad in ((xs, ys, sol, 'Ela'), (xr, yr, sag, 'Can')):
+        g.append(f'<g transform="rotate({aci:.2f} {x} {y})">')
         for i, n in enumerate(yuz):
             sat = i // 2
             tek = len(yuz) - sat * 2 == 1
-            g.append(zar(x - (15 if tek else 32) + (0 if tek else (i % 2) * 34), y - 36 - sat * 34, 30, n))
-        g.append(yazi(x, y + 24, ad, KK, 15))
+            g.append(zar(x - (15 if tek else 32) + (0 if tek else (i % 2) * 34), y - 34 - sat * 34, 30, n))
+        g.append('</g>')
+        g.append(yazi(x, y + 30, ad, KK, 15))
     g.append(yazi(x0 + 150, 218, karar, renk, 17))
     return ''.join(g)
 
@@ -312,7 +316,7 @@ sonra = {'S': once['S'], 'R': once['R'] + eklenen['R']}
 assert once['S'] > once['R'] and sonra['S'] < sonra['R']
 g = [panel(8, '1. Kutu kapalı', dik(58, 56, 100, 84, '#b9dfe6', KK, 2.4, 8) + yazi(108, 116, '?', KK, 46), 'sarı ve mor toplar var', None, 'henüz bilemem'),
      panel(225, '2. İçine baktım', dik(247, 44, 156, 104, '#f4fcfd', KK, 2, 10) + bilyeler(265, 132, 'S' * 8 + 'R' * 2, 5, 14, 2), '8 sarı, 2 mor', Q(8, 10), 'sarı: çok olasılıklı'),
-     panel(442, '3. 10 mor eklendi', dik(464, 40, 156, 112, '#f4fcfd', KK, 2, 10) + bilyeler(482, 137, 'S' * 8 + 'R' * 12, 5, 12, 2), '8 sarı, 12 mor', Q(8, 20), 'sarı: yarımdan az')]
+     panel(442, '3. 10 mor eklendi', dik(464, 40, 156, 106, '#f4fcfd', KK, 2, 10) + bilyeler(496, 131, 'S' * 8 + 'R' * 12, 5, 10.5, 2), '8 sarı, 12 mor', Q(8, 20), 'sarı: yarımdan az')]
 S8 = svg(650, 256, *g)
 assert 5 + 3 > 5 and 2 + 6 > 6
 B8 = kutu(8, 'Yeni Bilgi, Yeni Tahmin',
@@ -320,13 +324,12 @@ B8 = kutu(8, 'Yeni Bilgi, Yeni Tahmin',
           kosul('Soru: Bakmadan çekilen top sarı olur mu?') + S8,
           ornek(1, 'Sabah yağmur olasılığı %10 idi, öğlen %85 oldu. Tahmin nasıl değişir?', ['%85, %100’e yakın.'], 'Yağmur artık çok olası'),
           ornek(2, 'Kutuda 2 yeşil, 6 gri fiş var. 6 yeşil fiş ekleniyor. Şimdi hangi renk daha olası?', ['8 yeşil, 6 gri oldu.'], 'Yeşil'),
-          dene('5 pembe, 5 beyaz balona 3 beyaz eklendi. Hangi renk daha olası?', 'beyaz')
+          dene('Torbada 5 pembe, 5 beyaz eş balon var. 3 beyaz eklendi. Hangi renk daha olası?', 'beyaz')
           + dene('Hepsi kırmızı bilyeli torbaya 1 beyaz eklendi. Kırmızı çekmek hâlâ kesin mi?', 'hayır')
           + dene('Torbadaki mavilerin hepsi alındı. Mavi çekme olasılığı kaç oldu?', '0')
           + hata('Dün yağmur yağdı. Bugün de kesin yağar mı?', 'Kesin yağar', 'Kesin değil',
                  'Tahmin için bugünün hava bilgisine de bak.'))
 
 yaz(D, PID, 'Veriden Olasılığa', 'Veriden Olasılığa – Konu Özeti',
-    ['Olay ve olası durumlar', 'İmkânsız ve kesin', 'Spektrum', 'Kesir, ondalık, yüzde', 'Az ve çok olasılık', 'Çark ve hedef',
-     'Adil oyun', 'Yeni bilgi'],
+    ['Olası durumlar', 'İmkânsız ve kesin', 'Spektrum', 'Kesir ve yüzde', 'Az ve çok', 'Çark', 'Adil oyun', 'Yeni bilgi'],
     '', 'VERİDEN OLASILIĞA', [[B1], [B2], [B3], [B4], [B5], [B6], [B7], [B8]], ders='5. Sınıf Matematik', tema='lgs')

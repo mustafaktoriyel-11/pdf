@@ -55,21 +55,29 @@ for i, m in enumerate(MEVSIM):
 g += tx(180, 154, 'Olay: adında “bahar” geçen mevsim', 14, '#6b4a00')
 f1 = sv(166, g)
 
-# 2 dikey spektrum: 10 düğmeli kutu
-g = ln(70, 30, 70, 350, K, 10)
+# 2 dikey spektrum: 10 koltuklu sıra (dolu koltuk sayısı artar)
+def koltuk(x, y, dolu):
+    f = '#8a5cc2' if dolu else '#fff'
+    g = kut(x + 3, y, 16, 17, f, '#444', 4) + kut(x, y + 17, 22, 8, f, '#444', 3)
+    g += ln(x + 4, y + 25, x + 4, y + 31, '#444', 2) + ln(x + 18, y + 25, x + 18, y + 31, '#444', 2)
+    return g + (daire(x + 11, y - 1, 7, '#f6d2b0', '#8a5a34', 1.4) if dolu else '')
+
+
+g = ln(70, 44, 70, 404, K, 10)
 SATIR = [(F(1), 'kesin', 10), (F(9, 10), 'çok olasılıklı', 9), (F(1, 2), 'yarı yarıya', 5), (F(1, 10), 'az olasılıklı', 1), (F(0), 'imkânsız', 0)]
-ys = [30, 110, 190, 270, 350]
+ys = [44, 134, 224, 314, 404]
 for (t, ad, n), y in zip(SATIR, ys):
     g += daire(70, y, 10, '#fff', KK, 3) + tx(90, y + 5, ad, 14, KK, 'start')
-    g += ''.join(daire(226 + (i % 5) * 27, y - 12 + (i // 5) * 26, 11, '#e4574c' if i < n else '#fff', '#444', 1.4) for i in range(10))
-g += tx(44, 35, '1', 17, '#a86400') + tx(44, 195, '½', 19, '#a86400') + tx(44, 355, '0', 17, '#a86400')
-g += tx(280, 390, 'kırmızı düğme çekme', 12.5, '#4b6a72')
-f2 = sv(398, g)
+    assert F(n, 10) == t
+    g += ''.join(koltuk(208 + (i % 5) * 28, y - 35 + (i // 5) * 41, i < n) for i in range(10))
+g += tx(44, 49, '1', 17, '#a86400') + tx(44, 229, '½', 19, '#a86400') + tx(44, 409, '0', 17, '#a86400')
+g += tx(274, 456, 'seçilen koltuk dolu', 12.5, '#4b6a72')
+f2 = sv(466, g)
 
 # 3 aynı yerin üç adı: onluk şerit
-assert F(7, 10) == F(70, 100) == F('0.7')
-g = ''.join(kut(10 + i * 34, 10, 34, 46, K if i < 7 else '#fff', KK, 0) for i in range(10))
-for i, m in enumerate(['7/10', '0,7', '%70']):
+assert F(4, 10) == F(40, 100) == F('0.4')
+g = ''.join(kut(10 + i * 34, 10, 34, 46, K if i < 4 else '#fff', KK, 0) for i in range(10))
+for i, m in enumerate(['4/10', '0,4', '%40']):
     g += kut(20 + i * 115, 74, 90, 42) + tx(65 + i * 115, 102, m, 20)
 g += tx(122, 102, '=', 18) + tx(237, 102, '=', 18)
 f3 = sv(126, g)
@@ -97,8 +105,8 @@ g += daire(180, 68, 16, '#9aa7ab', '#4a555a') + tx(180, 104, 'taş', 13, '#4b6a7
 f5 = sv(146, g)
 
 SEK = [('1', f1, 'Dört mevsim kartı; adında bahar geçen ilkbahar ve sonbahar kartları renkli'),
-       ('2', f2, 'Dikey olasılık spektrumu: 10 düğmeli kutularda kırmızı sayısı arttıkça olay imkânsızdan kesine yükseliyor'),
-       ('3', f3, 'On eş parçalı şeritte 7 parça boyalı: 7/10, 0,7 ve %70'),
+       ('2', f2, 'Dikey olasılık spektrumu: 10 koltuklu sıralarda dolu koltuk sayısı arttıkça olay imkânsızdan kesine yükseliyor'),
+       ('3', f3, 'On eş parçalı şeritte 4 parça boyalı: 4/10, 0,4 ve %40'),
        ('4', f4, 'Sekiz eş boncuklu bileklik: dört turuncu, üç mavi, bir yeşil boncuk'),
        ('5', f5, 'Bir taşın iki avuçtan birine saklandığı oyun')]
 with sync_playwright() as p:
@@ -130,7 +138,7 @@ def ex(n, soru, coz, son):
     return f'<h3>Örnek {n}</h3>\n<p><strong>Soru:</strong> {soru}</p>\n<p><strong>Çözüm:</strong> {coz}</p>\n<p><strong>Sonuç:</strong> {son}</p>\n'
 
 
-Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf veriden olasılığa konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. Sınıf Veriden Olasılığa konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
 <p>“Yarın yağmur yağabilir.” “Bu kutudan kesin kırmızı çıkar.” Her gün böyle tahminler yaparız. Olasılık, bir olayın ne kadar beklendiğini anlatır. Bu yazıda konuyu kısa adımlarla öğreneceksin. Sonunda üç çözümlü örnek var.</p>
 
 <div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Veriden Olasılığa – Konu Özeti (PDF)</a></div>
@@ -142,13 +150,13 @@ Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/
 {sek('1')}
 
 <h2>İmkânsızdan kesine: olasılık spektrumu</h2>
-<p>Bir kutuda 10 eş düğme olsun. Bakmadan bir düğme çekiyorsun. Kırmızı düğme yoksa kırmızı çekmek <strong>imkânsızdır</strong>. Hepsi kırmızıysa <strong>kesindir</strong>. Diğer durumlar bu ikisinin arasındadır.</p>
+<p>Bir sırada 10 koltuk olsun. Bilgisayar bu koltuklardan birini rastgele seçiyor. Koltukların hepsi boşsa seçilenin dolu olması <strong>imkânsızdır</strong>. Hepsi doluysa <strong>kesindir</strong>. Diğer durumlar bu ikisinin arasındadır.</p>
 <p>Bu sıralamayı gösteren çizgiye <strong>olasılık spektrumu</strong> denir. İmkânsız olay 0’da, kesin olay 1’de durur.</p>
 {sek('2')}
-<p>Az olasılıklı olay ile imkânsız olay aynı değildir. 10 düğmeden yalnız 1’i kırmızıysa onu çekmen zordur ama mümkündür.</p>
+<p>Az olasılıklı olay ile imkânsız olay aynı değildir. 10 koltuktan yalnız 1’i doluysa onun seçilmesi az olasıdır ama mümkündür.</p>
 
 <h2>Aynı yerin üç adı</h2>
-<p>Spektrumdaki bir yeri kesirle, ondalık gösterimle ya da yüzdeyle söyleyebilirsin. 0 = %0, yarım = 0,5 = %50 ve 1 = %100 olur. Hava durumunda gördüğün “%70 yağmur” sözü, yağmurun çok olasılıklı olduğunu anlatır.</p>
+<p>Spektrumdaki bir yeri kesirle, ondalık gösterimle ya da yüzdeyle söyleyebilirsin. 0 = %0, yarım = 0,5 = %50 ve 1 = %100 olur. Hava durumunda gördüğün “%80 yağmur” sözü, yağmurun çok olasılıklı olduğunu anlatır.</p>
 {sek('3')}
 
 <h2>Hangisi daha olası?</h2>
@@ -167,7 +175,7 @@ Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/
 <li>“Daha olası” sözünü “kesin” sanmak.</li>
 <li>“Az olasılıklı” olayı imkânsız saymak.</li>
 <li>Çarkta alanlara bakmadan yalnız dilimleri saymak.</li>
-<li>0,7 olasılığını %7 diye yazmak. Doğrusu %70’tir.</li>
+<li>0,4 olasılığını %4 diye yazmak. Doğrusu %40’tır.</li>
 </ul>
 
 <h2>Çözümlü örnekler</h2>

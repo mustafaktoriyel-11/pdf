@@ -214,20 +214,20 @@ def cember():
     g.append(daire(cx, cy, r, 'none', K, 5))
     a = yon(cx, cy, r, 200); b = yon(cx, cy, r, 20); c = yon(cx, cy, r, 105)
     g.append(cz(*a, *b, A, 3.4) + cz(cx, cy, *c, KOYU, 3.4) + daire(cx, cy, 6) + daire(*a, 5) + daire(*b, 5) + daire(*c, 5))
-    g.append(yazi(cx + 6, cy + 24, 'O (merkez)', KK, 14))
+    g.append(yazi(cx + 36, cy + 27, 'O (merkez)', KK, 14))
     g.append(yazi(cx + 4, cy - 46, 'yarıçap', KOYU, 14, 'start'))
     g.append(yazi(cx - 40, cy + 54, 'çap', A, 16))
     g.append(yazi(cx, 252, 'Çember: yalnız kenar', K, 15))
     g.append(daire(360, cy, r, KA, K, 5) + daire(360, cy, 6) + yazi(360, cy + 24, 'O', KK, 15) + yazi(360, 252, 'Daire: kenar + içi', K, 15))
     # pergel
-    mx, ty = 555, cy + 60
+    mx, ty = 555, cy + 34
     g.append(daire(mx - 30, ty, 62, 'none', '#9fc9d1', 2))
     ux, ic = mx - 30, ty
     kx = ux + 62
     tepe = (ux + 31, ty - 118)
     g.append(cz(*tepe, ux, ty, KK, 6) + cz(*tepe, kx, ty, KK, 6) + daire(*tepe, 11, AA, KK, 2.4) + cz(tepe[0], tepe[1] - 11, tepe[0], tepe[1] - 34, KK, 7))
-    g.append(cz(ux, ty, kx, ty, A, 2.4, True) + daire(ux, ty, 5) + daire(kx, ty, 5, A) + yazi(ux + 31, ty + 20, 'açıklık = yarıçap', A, 13))
-    g.append(yazi(555, 262, 'Pergelle çizim', K, 15))
+    g.append(cz(ux, ty, kx, ty, A, 2.4, True) + daire(ux, ty, 5) + daire(kx, ty, 5, A) + yazi(ux + 31, ty + 82, 'açıklık = yarıçap', A, 13))
+    g.append(yazi(525, 267, 'Pergelle çizim', K, 15))
     return ''.join(g)
 
 
@@ -458,9 +458,9 @@ S8 = svg(660, 218, cokgenler())
 S8b = svg(660, 142, duzgunler())
 B8 = kutu(8, 'Çokgenler', 'Çokgen, doğru parçalarıyla çizilen kapalı şekildir; kenar, köşe ve iç açı sayıları eşittir.',
     S8 + S8b,
-    ornek(1, 'Bir dörtgenin kaç köşegeni vardır?', ['Karşılıklı köşeleri birleştir.'], '2'),
+    ornek(1, 'KLMN dörtgeninde [KM] kenar mı, köşegen mi?', ['K ile M komşu köşe değildir.'], 'Köşegen'),
     ornek(2, 'Kenarları eşit, açıları 60° ve 120° olan baklava şekli düzgün müdür?', ['Açılar eşit değil.'], 'Hayır'),
-    dene('Altıgenin kaç köşesi vardır?', '6') + dene('Beşgenin bir köşesinden kaç köşegen çizilir?', '2')
+    dene('Altıgenin kaç köşesi vardır?', '6') + dene('PRSTU beşgeninde [TU] kenar mı, köşegen mi?', 'kenar')
     + dene('Düzgün beşgenin bir kenarı 4 cm ise öbür kenarları kaçar cm’dir?', '4 cm')
     + hata('Dikdörtgen (kare değil) düzgün çokgen midir?', 'Evet', 'Hayır', 'Açıları eşittir ama bütün kenarları eşit değildir.'))
 

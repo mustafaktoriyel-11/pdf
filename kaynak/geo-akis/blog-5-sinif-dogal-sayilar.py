@@ -108,11 +108,11 @@ S='https://pdf.mustafaktoriyel.com'
 OZ,TS=f'{AD}-konu-ozeti',f'{AD}-yeni-nesil-test'
 def ex(n,soru,coz,son):return f'<h3>Örnek {n}</h3>\n<p><strong>Soru:</strong> {soru}</p>\n<p><strong>Çözüm:</strong> {coz}</p>\n<p><strong>Sonuç:</strong> {son}</p>\n'
 assert 235*8+128*6==2648 and 36*25-148==752 and 612+1389+2004==4005 and 600+1400+2000==4000
-Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf doğal sayılar ve işlemler konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{AD}.jpg" alt="5. sınıf doğal sayılar konu özeti ve yeni nesil test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
 <p>Doğal sayılar 0, 1, 2, 3 diye sayarken kullandığın sayılardır ve sonu yoktur. Bu yazıda büyük sayıları okumayı, yazmayı ve dört işlemle problem çözmeyi öğreneceksin. Her başlıkta bir şekil var. Önce şekle bak, sonra açıklamayı oku.</p>
 
-<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Doğal Sayılar ve İşlemler – Konu Özeti (PDF)</a></div>
-<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">Doğal Sayılar ve İşlemler – Yeni Nesil Test (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{OZ}"><a href="{S}/k/{OZ}/">Doğal Sayılar – Konu Özeti (PDF)</a></div>
+<div class="mf-pdf" data-pdf="{TS}"><a href="{S}/k/{TS}/">Doğal Sayılar – Yeni Nesil Test (PDF)</a></div>
 
 <h2>Büyük sayılar nasıl okunur?</h2>
 <p>Sayının rakamlarını <strong>sağdan başlayarak üçer üçer</strong> ayır. Her üçlü gruba <strong>bölük</strong> denir. Sırasıyla birler, binler, milyonlar ve milyarlar bölüğü vardır.</p>
@@ -177,7 +177,7 @@ Y=f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/{A
 <p>Böyle bir sayı yoktur. Hangi sayıyı söylersen söyle, 1 ekleyip daha büyüğünü bulursun.</p>
 <h3>Baştaki sıfır yazılır mı?</h3>
 <p>Sayının en soluna 0 yazılmaz. Aradaki ve sondaki sıfırlar ise yer tutar; silinirse sayı değişir.</p>
-<h3>Kalan bölenden büyük çıkarsa ne demektir?</h3>
+<h3>Kalan bölenden büyük ya da ona eşit çıkarsa ne demektir?</h3>
 <p>Bölüm küçük seçilmiştir. Bir grup daha yapabilirsin; bölümü artırıp işlemi düzelt.</p>
 
 <!-- mf-ilgili -->
@@ -198,13 +198,18 @@ for i,(m,c) in enumerate([('+',K),('−',AM),('×',KK),('÷','#2f96a8')]):
     o+=f'<circle cx="{x}" cy="188" r="34" fill="{c}"/>'+tx(x,203,m,44,'#fff')
 open(f'{KOK}kaynak/gorsel/cizim/{AD}.svg','w',encoding='utf-8').write(f'<svg viewBox="0 0 350 248" width="420" height="298" font-family="R">{o}</svg>')
 j=KOK+'kaynak/gorsel/konular.json'
-kayit={"ad":AD,"etiket":"5. Sınıf · Matematik","baslik":"Doğal Sayılar ve İşlemler","alt":"<b>Konu Özeti</b> + 20 Yeni Nesil Soru","formul":"134 = 30 × 4 + 14","tema":"lgs"}
+kayit={"ad":AD,"etiket":"5. Sınıf · Matematik","baslik":"Doğal Sayılar","alt":"<b>Konu Özeti</b> + 20 Yeni Nesil Soru","formul":"134 = 30 × 4 + 14","tema":"lgs"}
 with open('/home/claude/is/konular.lock','a') as kilit:
     fcntl.flock(kilit,fcntl.LOCK_EX)
     L=json.load(open(j,encoding='utf-8'))
-    if not any(k['ad']==AD for k in L):
-        t=open(j,encoding='utf-8').read().rstrip();assert t.endswith(']')
-        open(j,'w',encoding='utf-8').write(t[:-1].rstrip()+',\n'+'\n'.join(' '+l for l in json.dumps(kayit,ensure_ascii=False,indent=1).split('\n'))+'\n]\n')
+    t=open(j,encoding='utf-8').read().rstrip();assert t.endswith(']')
+    blok=lambda k:'\n'.join(' '+l for l in json.dumps(k,ensure_ascii=False,indent=1).split('\n'))
+    eski=[k for k in L if k['ad']==AD]
+    if not eski:
+        open(j,'w',encoding='utf-8').write(t[:-1].rstrip()+',\n'+blok(kayit)+'\n]\n')
+    elif eski[0]!=kayit:  # yalnız kendi kaydını günceller
+        assert t.count(blok(eski[0]))==1
+        open(j,'w',encoding='utf-8').write(t.replace(blok(eski[0]),blok(kayit))+'\n')
     json.load(open(j,encoding='utf-8'))
 print(len(re.sub('<[^>]+>',' ',Y).split()),'sözcük',olc)
 

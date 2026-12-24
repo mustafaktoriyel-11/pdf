@@ -67,8 +67,11 @@ f1 = sv(166, g)
 g = ''
 for i, (a, ad) in enumerate(((40, 'dar'), (90, 'dik'), (140, 'geniş'))):
     x = 60 + i * 120
-    cx = x - (22 if a < 90 else 8 if a == 90 else -12)
-    g += dilim(cx, 100, 30, 0, a, AA, A)
+    cx = x - (22 if a < 90 else 8 if a == 90 else 8)
+    if a == 90:
+        g += f'<path d="M{cx + 18} 100V82H{cx}V100Z" fill="{AA}" stroke="{A}" stroke-width="1.8"/>'
+    else:
+        g += dilim(cx, 100, 30, 0, a, AA, A)
     for t in (0, a):
         g += ln(cx, 100, *yon(cx, 100, 56, t)) + ok(*yon(cx, 100, 62, t), t)
     g += nk(cx, 100) + tx(x, 128, f'{a}°: {ad} açı', 14)
@@ -92,7 +95,7 @@ ps = [yon(95, 92, 72, 90 + i * 72) for i in range(5)]
 g = cok(ps)
 for j in (2, 3):
     g += f'<line x1="{ps[0][0]:.1f}" y1="{ps[0][1]:.1f}" x2="{ps[j][0]:.1f}" y2="{ps[j][1]:.1f}" stroke="{A}" stroke-width="2.6" stroke-dasharray="6 5"/>'
-g += ''.join(nk(*p) for p in ps) + tx(95, 178, 'beşgen: 2 köşegen', 13)
+g += ''.join(nk(*p) for p in ps) + tx(95, 178, 'beşgende köşegenler', 13)
 qs = [(212, 40), (338, 24), (316, 148), (232, 122)]
 g += cok(qs, AA, A) + ln(*qs[0], *qs[2], K, 2.6) + ''.join(nk(*p) for p in qs) + tx(272, 178, 'dörtgende bir köşegen', 13)
 f5 = sv(188, g)
@@ -103,21 +106,21 @@ def ucg(al, be, x0=50, w=260, y0=150):
     return (x0, y0), (x0 + w, y0), (x0 + x, y0 - x * t1)
 
 
-a, b, c = ucg(45, 80, 60, 210)
+a, b, c = ucg(30, 60, 40, 280)
 ymin = c[1]
 a, b, c = [(x, y - ymin + 30) for x, y in (a, b, c)]
-g = cok([a, b, c], '#ecf9fb') + dilim(*a, 30, 0, 45, AA, A) + dilim(*b, 30, 100, 180, AA, A)
-g += tx(a[0] + 50, a[1] - 9, '45°', 16) + tx(b[0] - 40, b[1] - 16, '80°', 16) + tx(c[0] - 6, c[1] + 58, '?', 22, A) + tx(c[0], c[1] - 10, 'P', 16)
+g = cok([a, b, c], '#ecf9fb') + dilim(*a, 34, 0, 30, AA, A) + dilim(*b, 30, 120, 180, AA, A)
+g += tx(a[0] + 58, a[1] - 10, '30°', 16) + tx(b[0] - 36, b[1] - 22, '?', 22, A) + tx(c[0], c[1] + 40, '?', 22, A) + tx(c[0], c[1] - 10, 'P', 16)
 g += tx(a[0] - 14, a[1] + 5, 'R', 16) + tx(b[0] + 14, b[1] + 5, 'S', 16)
-assert abs(180 - 45 - 80 - 55) < 1e-9
+assert 2 * 30 == 60 and 180 - 30 - 60 == 90 and 360 / 8 == 45
 f6 = sv(int(a[1] + 20), g)
 
 SEK = [('1', f1, 'E ve F noktalarıyla çizilmiş doğru, ışın ve doğru parçası'),
        ('2', f2, '40 derecelik dar açı, 90 derecelik dik açı ve 140 derecelik geniş açı'),
        ('3', f3, '25 ile 65 derecelik tümler açılar ve 125 ile 55 derecelik bütünler açılar'),
        ('4', f4, 'Kesişen iki doğrunun oluşturduğu 72 ve 108 derecelik açılar'),
-       ('5', f5, 'Beşgende bir köşeden çıkan iki köşegen ve dörtgende bir köşegen'),
-       ('6', f6, 'İki açısı 45 ve 80 derece olan PRS üçgeni')]
+       ('5', f5, 'Beşgende kesikli çizilmiş köşegenler ve dörtgende bir köşegen'),
+       ('6', f6, 'R açısı 30 derece olan PRS üçgeni')]
 with sync_playwright() as p:
     br = p.chromium.launch(executable_path="/usr/bin/google-chrome")
     pg = br.new_page(device_scale_factor=3)
@@ -161,7 +164,7 @@ Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/
 <p>Hiç kesişmeyen ve aralarındaki uzaklık değişmeyen iki doğru <strong>paraleldir</strong>. Ortak tek noktası olan doğrular <strong>kesişir</strong>. Üst üste duran doğrular <strong>çakışıktır</strong>. Kesiştikleri yerde 90° oluşuyorsa doğrular <strong>diktir</strong>. Bir doğrunun dışındaki noktadan o doğruya yalnız bir dikme çizilir. Bunun için gönye kullanılır.</p>
 
 <h2>Çember ve daire</h2>
-<p><strong>Çember</strong> yalnız yuvarlak çizgidir. <strong>Daire</strong> bu çizgi ile içinin tamamıdır. Merkezden çembere giden doğru parçasına <strong>yarıçap</strong> denir. Merkezden geçip çemberin iki noktasını birleştiren doğru parçası <strong>çaptır</strong>. Yarıçapı 11 cm olan çemberin çapı 22 cm’dir.</p>
+<p><strong>Çember</strong> yalnız yuvarlak çizgidir. <strong>Daire</strong> bu çizgi ile içinin tamamıdır. Merkezden çembere giden doğru parçasına <strong>yarıçap</strong> denir. Merkezden geçip çemberin iki noktasını birleştiren doğru parçası <strong>çaptır</strong>. Çapın uzunluğu, yarıçapın iki katıdır.</p>
 
 <h2>Açı ve açı türleri</h2>
 <p>Aynı noktadan çıkan iki ışın bir <strong>açı</strong> oluşturur. Ortak nokta köşe, ışınlar ise kollardır. Açıyı <strong>açıölçerle</strong> ölçeriz. Merkezi köşeye koy, bir kolu 0 çizgisine getir ve o 0’dan başlayan sayıları oku.</p>
@@ -184,7 +187,7 @@ Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/
 <h2>Üçgende açılar ve üçgen çizimi</h2>
 <p>Her üçgenin iç açıları toplamı <strong>180°</strong>’dir. Üçgenin köşelerini koparıp yan yana koyarsan düz bir çizgi oluştuğunu görürsün.</p>
 {sek('6')}
-<p>Yukarıdaki PRS üçgeninde üçüncü açı 180 − 45 − 80 = <strong>55°</strong> olur. Açıları 90°’den küçükse üçgen dar açılıdır. Bir açısı 90° ise dik açılı, 90°’den büyükse geniş açılıdır.</p>
+<p>Yukarıdaki PRS üçgeninde R açısı 30°’dir. S açısı bunun 2 katı, yani 60°’dir. P açısı 180 − 30 − 60 = <strong>90°</strong> olur. Açıların üçü de 90°’den küçükse üçgen dar açılıdır. Bir açısı 90° ise dik açılı, 90°’den büyükse geniş açılıdır.</p>
 <p>Pergel de üçgen çizer: Bir doğru parçasının iki ucundan yay çizip kesiştikleri noktayı uçlarla birleştirirsin. Üç kenar eşitse <strong>eşkenar</strong>, iki kenar eşitse <strong>ikizkenar</strong>, üç kenar farklıysa <strong>çeşitkenar</strong> üçgen olur. İkizkenar üçgende eşit kenarların karşısındaki açılar eşittir. Eşkenar üçgenin her açısı 60°’dir.</p>
 
 <h2>Sık yapılan hatalar</h2>
@@ -199,8 +202,8 @@ Y = f"""<p style="text-align:center"><a href="{S}/k/{OZ}/"><img src="{S}/gorsel/
 <h2>Çözümlü örnekler</h2>
 
 {ex(1, "Tümler iki açıdan biri öbüründen 20° büyüktür. Açılar kaç derecedir?", "Toplam 90°’dir. Fazlalık olan 20°’yi ayır: 90 − 20 = 70. Kalanı iki eşit parçaya böl: 70 ÷ 2 = 35. Büyük açı 35 + 20 = 55 olur.", "35° ve 55°")}
-{ex(2, "O merkezli çemberin üstünde A ve B noktaları var. [OA] ile [OB] arasındaki açı 100°. OAB üçgeninin öbür açıları kaçar derecedir?", "[OA] ve [OB] yarıçaptır, yani eşittir. Üçgen ikizkenardır. 180 − 100 = 80 ve 80 ÷ 2 = 40.", "40° ve 40°")}
-{ex(3, "Kare biçimindeki bir tost, bir köşeden karşı köşeye düz kesiliyor. Oluşan üçgenin açıları kaçtır?", "Karenin köşesi 90°’dir. Üçgenin iki kenarı karenin kenarıdır, bunlar eşittir. Öbür iki açı da eşit olur: (180 − 90) ÷ 2 = 45.", "90°, 45° ve 45°")}
+{ex(2, "O merkezli çemberin yarıçapı 6 cm’dir. Çemberin üstündeki A ve B noktaları için |AB| = 6 cm’dir. OAB üçgeninin açıları kaçar derecedir?", "[OA] ve [OB] yarıçaptır, ikisi de 6 cm’dir. [AB] de 6 cm’dir. Üç kenar eşit olduğu için üçgen eşkenardır.", "60°, 60° ve 60°")}
+{ex(3, "Yuvarlak bir pasta, merkezinden kesilerek 8 eş dilime ayrılıyor. Bir dilimin merkezdeki açısı kaç derecedir, türü nedir?", "Merkezin çevresi bir tam açıdır: 360°. Bunu 8 eş parçaya böl: 360 ÷ 8 = 45.", "45°, dar açı")}
 <h2>Nasıl çalışmalısın?</h2>
 <ol>
 <li>Konu özetinde her sayfayı oku, “Sen dene” sorularını çöz.</li>

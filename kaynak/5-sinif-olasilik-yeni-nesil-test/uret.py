@@ -183,12 +183,19 @@ ekle('Sepetteki meyvelerden biri bakmadan alınıyor.', s4, 'Armut alma olayı s
      [(h, h) for h in YER], min(YER, key=lambda h: abs(YER[h] - pay)),
      'Armut çok az: olay imkânsız değil ama 0’a yakın (L).')
 
-# ===== 5 çeyrek çark =====
+# ===== 5 uçurtma: dört eş üçgen =====
 c5 = ['sarı'] + ['mavi'] * 3
-s5 = svg(240, 150, cark(120, 75, 70, c5, ['sarı', 'mavi', 'mavi', 'mavi'], .63))
-ekle('Çark dört eş dilime ayrılmıştır. Ok çevriliyor ve rastgele duruyor.', s5, 'Okun sarıda durma olasılığı hangisidir?',
+O, UC = (120, 80), [(120, 6), (194, 80), (120, 154), (46, 80)]
+g = []
+for i, c in enumerate(c5):
+    a_, b_ = UC[i], UC[(i + 1) % 4]
+    g.append(cok([O, a_, b_], RENK[c], KK, 2.2))
+    g.append(yazi((O[0] + a_[0] + b_[0]) / 3, (O[1] + a_[1] + b_[1]) / 3 + 5, c, 13, KOYU if c == 'sarı' else '#fff'))
+g.append(f'<path d="M120 154q22 10 8 22t10 20" fill="none" stroke="{KK}" stroke-width="2"/>')
+s5 = svg(240, 200, *g)
+ekle('Uçurtma dört eş üçgene ayrılmıştır. Uçurtmaya rastgele bir yağmur damlası düşüyor.', s5, 'Damlanın sarı parçaya düşme olasılığı hangisidir?',
      [('0', Q(0)), (kesir(1, 4), Q(1, 4)), (kesir(1, 2), Q(1, 2)), (kesir(3, 4), Q(3, 4))], Q(c5.count('sarı'), len(c5)),
-     '4 eş dilimin 1’i sarıdır: çeyrek, yani ¼.')
+     '4 eş parçanın 1’i sarıdır: çeyrek, yani ¼.')
 
 # ===== 6 gofret (senaryo) =====
 odul = Q(3, 20)
@@ -338,7 +345,7 @@ s15 = svg(240, 180, cark(120, 94, 82, ['boş', 'gri'] * 4, [str(n) for n in SAYI
           cok([(120, 24), (111, 4), (129, 4)], '#e4574c', KOYU, 1.2))
 KURAL = [('Arda: 1, 2, 3 · Buse: 4, 5, 6, 7, 8', {1, 2, 3}, {4, 5, 6, 7, 8}), ('Arda: tek sayılar · Buse: çift sayılar', {1, 3, 5, 7}, {2, 4, 6, 8}),
          ('Arda: 1, 2 · Buse: 6, 7, 8', {1, 2}, {6, 7, 8}), ('Arda: 6’dan küçükler · Buse: diğerleri', {n for n in SAYI if n < 6}, {n for n in SAYI if n >= 6})]
-s15 = kucuk(s15, 0.95)
+s15 = kucuk(s15, 1.15)
 ekle('Eş dilimli çark çevriliyor. Ok kimin sayısında durursa o kazanıyor; kimsenin olmayan sayıda yeniden çevriliyor.', s15,
      'Hangi kuralla oyun <u>adil</u> olur?', [(t, len(a_) == len(b_)) for t, a_, b_ in KURAL], True,
      'Tek sayılar 4, çift sayılar 4 dilimdir.', sirali=False, sutun=1)
@@ -353,10 +360,10 @@ def kutucuk(x, y, c, h):
 
 g = [dik(58, 4, 196, 112, '#f4fcfd', KK, 2.2, 10), cz(58, 60, 254, 60, KK, 2)]
 g += [kutucuk(66 + i * 30, 16, '#c96a10', 'P') for i in range(ONCE['portakallı'])] + [kutucuk(66 + i * 30, 70, '#8a2f5c', 'V') for i in range(ONCE['vişneli'])]
-s16 = svg(312, 120, *g)
+s16 = kucuk(svg(204, 120, f'<g transform="translate(-54 0)">', *g, '</g>'), 1.45)
 EKLE = [('2 portakallı', 2, 0), ('1 vişneli', 0, 1), ('2 vişneli', 0, 2), ('3 vişneli', 0, 3)]
 assert ONCE['portakallı'] > ONCE['vişneli']
-ekle('Ece dolaptan bakmadan bir meyve suyu alacaktır (P: portakallı, V: vişneli). Kutular eştir. Dolaba kutu eklenince Ece, “Artık vişneli almam daha olası.” diyor.', s16,
+ekle('Ece dolaptan bakmadan bir meyve suyu alacaktır (P: portakallı, V: vişneli). Kutular eştir. Dolaba kutu eklenince Ece, “Artık vişneli almam, portakallı almamdan daha olası.” diyor.', s16,
      'Dolaba hangisi eklenmiş olabilir?', [(t, ONCE['vişneli'] + v > ONCE['portakallı'] + p) for t, p, v in EKLE], True,
      '3 vişneli eklenirse 7 vişneli, 6 portakallı olur. 2 vişneli eklenirse 6’ya 6 eşit kalır.', senaryo=True, sirali=False, sutun=2)
 
@@ -364,13 +371,13 @@ ekle('Ece dolaptan bakmadan bir meyve suyu alacaktır (P: portakallı, V: vişne
 ARAC = {'beyaz': 22, 'siyah': 10, 'kırmızı': 6, 'mavi': 2}
 g = []
 for v in range(0, 25, 2):
-    y = 188 - v * 6.8
+    y = 244 - v * 9
     g.append(cz(40, y, 306, y, '#c4e3e8', 1) + yazi(32, y + 4, str(v), 10.5, KOYU, 'end'))
 for i, ((ad, n), c) in enumerate(zip(ARAC.items(), ('#fff', '#555', '#e4574c', '#3d7fd6'))):
     x = 56 + i * 64
-    g.append(dik(x, 188 - n * 6.8, 40, n * 6.8, c, '#333', 1.4) + yazi(x + 20, 207, ad, 12, KOYU))
-g.append(cz(40, 22, 40, 188, KOYU, 1.4) + cz(40, 188, 306, 188, KOYU, 1.4) + yazi(8, 12, 'Araç sayısı', 11, KOYU, 'start'))
-s17 = svg(312, 214, *g)
+    g.append(dik(x, 244 - n * 9, 40, n * 9, c, '#333', 1.4) + yazi(x + 20, 263, ad, 12, KOYU))
+g.append(cz(40, 22, 40, 244, KOYU, 1.4) + cz(40, 244, 306, 244, KOYU, 1.4) + yazi(8, 12, 'Araç sayısı', 11, KOYU, 'start'))
+s17 = svg(312, 270, *g)
 YARGI = [('En olası renk beyazdır.', max(ARAC, key=ARAC.get) == 'beyaz'),
          ('Mavi, kırmızıdan az olasıdır.', ARAC['mavi'] < ARAC['kırmızı']),
          ('Sıradaki aracın beyaz olması kesindir.', ARAC['beyaz'] == sum(ARAC.values())),
@@ -385,7 +392,7 @@ c18 = ['mavi', 'mavi', 'kırmızı'] + ['boş'] * 5
 s18 = svg(240, 172, cark(120, 86, 82, c18, ['M', 'M', 'K', '', '', '', '', ''], None, 18))
 bos = c18.count('boş')
 en_az = min(k for k in range(bos + 1) if c18.count('kırmızı') + k > c18.count('mavi') + bos - k)
-s18 = kucuk(s18, 0.95)
+s18 = kucuk(s18, 1.2)
 ekle('Eş dilimli çarktaki boş dilimlerin her biri kırmızıya (K) ya da maviye (M) boyanacaktır. Kırmızı gelme olasılığının maviden fazla olması isteniyor.', s18,
      'Boş dilimlerin <u>en az</u> kaçı kırmızıya boyanmalıdır?', [(str(n), n) for n in (2, 3, 4, 5)], en_az,
      '4 tanesi boyanırsa 5 kırmızı, 3 mavi olur. 3 tanesi yetmez: 4’e 4 eşit kalır.')
@@ -397,13 +404,13 @@ BOLGE = {'Ç': ('çim', '#bfe3a1'), 'K': ('kum', '#ffe6a8'), 'H': ('havuz', '#9f
 g = []
 for j, sat in enumerate(PLAN):
     for i, h in enumerate(sat):
-        x, y = 30 + i * 36, 6 + j * 36
-        g.append(dik(x, y, 36, 36, BOLGE[h][1], '#6d8f97', 1) + yazi(x + 18, y + 23, h, 13, KOYU))
-g.append(dik(30, 6, 252, 180, 'none', KK, 2.4))
+        x, y = 30 + i * 36, 6 + j * 44
+        g.append(dik(x, y, 36, 44, BOLGE[h][1], '#6d8f97', 1) + yazi(x + 18, y + 27, h, 13, KOYU))
+g.append(dik(30, 6, 252, 220, 'none', KK, 2.4))
 for i, (h, (ad, c)) in enumerate(BOLGE.items()):
-    x = 14 + i * 76
-    g.append(dik(x, 198, 16, 16, c, '#6d8f97', 1) + yazi(x + 21, 211, f'{h}: {ad}', 11, KOYU, 'start'))
-s19 = svg(312, 220, *g)
+    x = (6, 80, 154, 246)[i]
+    g.append(dik(x, 238, 16, 16, c, '#6d8f97', 1) + yazi(x + 21, 251, f'{h}: {ad}', 11, KOYU, 'start'))
+s19 = svg(312, 260, *g)
 ciftler = [('K', 'H'), ('Ç', 'K'), ('H', 'T'), ('K', 'T')]
 s19 = kucuk(s19, 1)
 ekle('Eş karelere bölünmüş park planında bir yaprak rastgele bir yere düşecektir.', s19,
@@ -425,7 +432,7 @@ for i, (ad, sayilar) in enumerate(TORBA.items()):
 s20 = svg(312, 272, *g)
 esit = [a for a, s in TORBA.items() if len(set(s)) == 1]
 assert len(esit) == 1
-s20 = kucuk(s20, 0.95)
+s20 = kucuk(s20, 1)
 ekle('Asya (A), Bora (B) ve Can (C) sınıf sözcüsü olmak istiyor. Adlarının yazılı olduğu eş kâğıtlardan biri bakmadan çekilecektir.', s20,
      'Hangi torbayla yapılan çekiliş <u>adildir</u>?', [(a, a) for a in TORBA], esit[0],
      'N torbasında herkesin 2 kâğıdı var: olasılıklar eşit.', senaryo=True)
