@@ -1,0 +1,334 @@
+{
+ "id": "ayt-matematik-deneme-1",
+ "baslik": "AYT Matematik Denemesi 1",
+ "sinav": "AYT",
+ "ders": "Matematik",
+ "pdf": "ayt-matematik-deneme-1.pdf",
+ "sayfa": 16,
+ "soru_sayisi": 40,
+ "cevap_anahtari": "ECDADBAECBEDDBEACBCEADDBABCEABCDDACEBEAD",
+ "sorular": [
+  {
+   "no": 1,
+   "konu": "Mutlak Değer",
+   "konu_yazi": "tyt-mutlak-deger",
+   "zorluk": 1,
+   "cevap": "E",
+   "cozum": "$\\sqrt{x^2-10x+25}=|x-5|$ olduğundan denklem $|x-5|+|x+3|=8$ biçimindedir. Bu toplam, $x$'in $5$ ve $-3$ sayılarına uzaklıkları toplamıdır. İki sayı arasındaki uzaklık $5-(-3)=8$ olduğundan eşitlik $-3\\le x\\le 5$ aralığındaki her sayı için sağlanır. Bu aralıkta $5-(-3)+1=9$ tam sayı vardır."
+  },
+  {
+   "no": 2,
+   "konu": "Temel Kavramlar",
+   "konu_yazi": "tyt-temel-kavramlar",
+   "zorluk": 3,
+   "cevap": "C",
+   "cozum": "$n!+(n+1)!=n!\\cdot(n+2)$ olur. Sondaki sıfır sayısını $5$ çarpanlarının sayısı belirler; sayıda tam $7$ tane $5$ çarpanı olmalıdır. $25\\le n\\le 29$ için $n!$ içinde $6$ tane $5$ vardır; yedincisi yalnızca $n+2=30$ olduğunda gelir: $n=28$. $30\\le n\\le 34$ için $n!$ içinde $7$ tane $5$ vardır; $n=33$ için $n+2=35$ fazladan bir $5$ getirdiğinden bu değer elenir. Diğer aralıklarda $7$ elde edilmez. Toplam: $28+30+31+32+34=155$."
+  },
+  {
+   "no": 3,
+   "konu": "EBOB – EKOK",
+   "konu_yazi": "tyt-ebob-ekok",
+   "zorluk": 3,
+   "cevap": "D",
+   "cozum": "$AB=10A+B$, $BA=10B+A$ yazılır. $A+B$, $10A+B$ sayısını böldüğünden $9A$'yı, benzer şekilde $9B$'yi de böler. $A=ka$, $B=kb$ ($a,b$ aralarında asal) alınırsa $a+b$, $9$'u bölmelidir: $a+b=3$ veya $a+b=9$. $a+b=3$ için $21, 42, 63, 84$; $a+b=9$ için $54, 72, 81$ bulunur. Bu sayıların hepsinde EBOB gerçekten $A+B$'ye eşittir. Toplam $7$ sayı yazılabilir."
+  },
+  {
+   "no": 4,
+   "konu": "Kümeler",
+   "konu_yazi": "tyt-kumeler",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "En küçük eleman $k$ ise küme $k$ elemanlıdır; kalan $k-1$ eleman, $k$'den büyük $8-k$ sayı arasından seçilir. $k=1$: $\\binom{7}{0}=1$, $k=2$: $\\binom{6}{1}=6$, $k=3$: $\\binom{5}{2}=10$, $k=4$: $\\binom{4}{3}=4$. $k\\ge 5$ için yeterli eleman yoktur. Toplam $1+6+10+4=21$."
+  },
+  {
+   "no": 5,
+   "konu": "Mantık",
+   "konu_yazi": "tyt-mantik",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Koşullu önerme yalnızca $1\\Rightarrow 0$ durumunda yanlıştır. Buna göre $p\\equiv 1$, $q\\equiv 0$ ve $r\\equiv 0$ olur. $a\\cdot b$ çift ve $a+b$ çift olduğundan $a$ ve $b$ çift sayılardır. I. $a^2+b+1$: çift + çift + 1, tektir. II. $a=b=2$ için $\\dfrac{a+b}{2}=2$ olduğundan her zaman tek değildir. III. $a+1$ tek olduğundan $(a+1)^b$ tektir. Doğru olanlar I ve III'tür."
+  },
+  {
+   "no": 6,
+   "konu": "Fonksiyonlar",
+   "konu_yazi": "tyt-fonksiyonlar",
+   "zorluk": 3,
+   "cevap": "B",
+   "cozum": "$f(f(x))=0$ için $f(x)$, $f$'nin bir sıfırı olmalıdır. Grafikten sıfırlar $-4$, $0$ ve $3$'tür. $f(x)=-4$ eşitliğini yalnızca $x=2$ sağlar: $1$ kök. $f(x)=0$ için $3$ kök vardır. $y=3$ doğrusu grafiğin üç doğru parçasını da birer noktada keser: $3$ kök. Toplam $1+3+3=7$ kök."
+  },
+  {
+   "no": 7,
+   "konu": "Fonksiyonlar",
+   "konu_yazi": "tyt-fonksiyonlar",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$f(2)=2f(1)+2$ ve $f(3)=f(2)+f(1)+4=3f(1)+6=15$ olduğundan $f(1)=3$. $x=y=0$ için $f(0)=0$. $f(0)=f(1)+f(-1)-2$ eşitliğinden $f(-1)=-1$. $f(-2)=2f(-1)+2=0$ ve $f(-4)=2f(-2)+2\\cdot(-2)\\cdot(-2)=8$."
+  },
+  {
+   "no": 8,
+   "konu": "İkinci Dereceden Denklemler",
+   "konu_yazi": "ayt-ikinci-dereceden-denklemler",
+   "zorluk": 1,
+   "cevap": "E",
+   "cozum": "$\\dfrac{3+i}{1-i}=\\dfrac{(3+i)(1+i)}{2}=\\dfrac{2+4i}{2}=1+2i$. Katsayılar gerçel olduğundan diğer kök $1-2i$'dir. Kökler toplamı $2=-a$, yani $a=-2$; kökler çarpımı $1+4=5=b$. $a\\cdot b=-10$."
+  },
+  {
+   "no": 9,
+   "konu": "Polinomlar",
+   "konu_yazi": "ayt-polinomlar",
+   "zorluk": 3,
+   "cevap": "C",
+   "cozum": "$P(x)+2$, $(x-1)^2$ ile bölündüğünden $P(1)=-2$ ve $P'(1)=0$; $P(x)-2$, $(x+1)^2$ ile bölündüğünden $P(-1)=2$ ve $P'(-1)=0$ olur. $P'(x)=3k(x^2-1)$ alınırsa $P(x)=k(x^3-3x)+c$. $-2k+c=-2$ ve $2k+c=2$ eşitliklerinden $c=0$, $k=1$. $P(3)=27-9=18$."
+  },
+  {
+   "no": 10,
+   "konu": "İkinci Dereceden Denklemler",
+   "konu_yazi": "ayt-ikinci-dereceden-denklemler",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Denklem $(x-2)(x-m)=0$ biçiminde çarpanlara ayrılır; üçgenin kenarları $2$, $m$ ve $5$'tir. Üçgen eşitsizliğinden $5-2<m<5+2$, yani $m\\in\\{4,5,6\\}$. $m=5$ için üçgen ikizkenar olur, çeşitkenar olma koşulu bozulur. Toplam $4+6=10$."
+  },
+  {
+   "no": 11,
+   "konu": "Parabol",
+   "konu_yazi": "ayt-parabol",
+   "zorluk": 1,
+   "cevap": "E",
+   "cozum": "Simetri ekseni $y$ ekseni, zemin $x$ ekseni seçilirse kemer $y=k(36-x^2)$ olur. $8$ metrelik kirişin bir ucu $(4,5)$ noktasıdır: $20k=5$, $k=\\dfrac14$. $4$ metrelik kirişin ucunda $x=2$ olduğundan $y=\\dfrac{36-4}{4}=8$ metredir."
+  },
+  {
+   "no": 12,
+   "konu": "Eşitsizlikler",
+   "konu_yazi": "ayt-esitsizlikler",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$(x-9)^2$ ve $(x-2)^2$ negatif olamaz. $x^2-4x-12=(x-6)(x+2)\\le 0$ için $-2\\le x\\le 6$ olur; burada $9$ tam sayı vardır. $x=2$ paydayı sıfır yaptığından çıkarılır, $8$ sayı kalır. $x=9$ ise payı sıfır yaptığından çözüme katılır. Toplam $9$."
+  },
+  {
+   "no": 13,
+   "konu": "Permütasyon ve Kombinasyon",
+   "konu_yazi": "tyt-permutasyon-kombinasyon",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Ayşe ile Burak kısıtlama olmadan $6\\cdot 5=30$ farklı biçimde oturur. Yan yana $4$, tam karşı karşıya $3$ sandalye ikilisi vardır; bunlar $7\\cdot 2=14$ oturuş demektir. Uygun oturuş sayısı $30-14=16$'dır. Diğer $4$ kişi $4!=24$ biçimde oturur. $16\\cdot 24=384$."
+  },
+  {
+   "no": 14,
+   "konu": "Sayma ve Olasılık",
+   "konu_yazi": "ayt-sayma-ve-olasilik",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "$(2x-1)^5$ açılımında $x^3$'lü terimin katsayısı $\\binom{5}{2}\\cdot 2^3=80$, $x^4$'lü terimin katsayısı $-\\binom{5}{1}\\cdot 2^4=-80$'dir. $(x+a)$ ile çarpımda $x^4$'lü terimin katsayısı $80-80a$ olur. $80-80a=240$ eşitliğinden $a=-2$."
+  },
+  {
+   "no": 15,
+   "konu": "Sayma ve Olasılık",
+   "konu_yazi": "ayt-sayma-ve-olasilik",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "A'dan kırmızı, B'den kırmızı gelme olasılığı $\\dfrac35\\cdot\\dfrac37=\\dfrac{9}{35}$; A'dan beyaz, B'den kırmızı gelme olasılığı $\\dfrac25\\cdot\\dfrac27=\\dfrac{4}{35}$'tir. B'den kırmızı gelme olasılığı $\\dfrac{13}{35}$ olur. İstenen koşullu olasılık $\\dfrac{9/35}{13/35}=\\dfrac{9}{13}$."
+  },
+  {
+   "no": 16,
+   "konu": "Diziler",
+   "konu_yazi": "ayt-diziler",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$S_{14}-S_{10}=a_{11}+a_{12}+a_{13}+a_{14}=0$ olduğundan $a_{12}+a_{13}=0$. $2a_1+23d=0$ ve $a_1=23$ ise $d=-2$. $a_{12}=23-22=1>0$ ve $a_{13}=-1<0$ olduğundan en büyük toplam $S_{12}=\\dfrac{12\\cdot(23+1)}{2}=144$'tür."
+  },
+  {
+   "no": 17,
+   "konu": "Diziler",
+   "konu_yazi": "ayt-diziler",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "Terimler ardışık olarak yazılıp sadeleştirilirse $a_n=\\dfrac{2}{n(n+1)}=2\\left(\\dfrac1n-\\dfrac{1}{n+1}\\right)$ bulunur. İlk $9$ terim toplanınca ara terimler birbirini götürür: $2\\left(1-\\dfrac{1}{10}\\right)=\\dfrac95$."
+  },
+  {
+   "no": 18,
+   "konu": "Logaritma",
+   "konu_yazi": "ayt-logaritma",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Kesim noktaları $A(2^k,k)$ ve $B(4^k,k)$'dir. $|AB|=4^k-2^k=56$ eşitliğinden $(2^k-8)(2^k+7)=0$, yani $2^k=8$ ve $k=3$. OAB üçgeninde $[AB]$ kenarına ait yükseklik $k=3$ olduğundan alan $\\dfrac{56\\cdot 3}{2}=84$."
+  },
+  {
+   "no": 19,
+   "konu": "Logaritma",
+   "konu_yazi": "ayt-logaritma",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "$\\log_a b=t$ denirse $t+\\dfrac1t=\\dfrac{10}{3}$, yani $3t^2-10t+3=0$ ve $t=3$ veya $t=\\dfrac13$. $1<a<b$ olduğundan $t>1$, yani $t=3$ ve $b=a^3$. $a\\cdot a^3=256$ eşitliğinden $a=4$, $b=64$. $b-a=60$."
+  },
+  {
+   "no": 20,
+   "konu": "Limit ve Süreklilik",
+   "konu_yazi": "ayt-limit-ve-sureklilik",
+   "zorluk": 1,
+   "cevap": "E",
+   "cozum": "$x=2$ için payda $0$ olduğundan limitin gerçel sayı olması için pay da $0$ olmalıdır: $b=\\sqrt{2+a}$. Eşlenikle çarpılırsa limit $\\dfrac{1}{(2+2)\\cdot 2b}=\\dfrac{1}{8b}=\\dfrac{1}{24}$ olur; $b=3$ ve $a=7$. $a+b=10$."
+  },
+  {
+   "no": 21,
+   "konu": "Limit ve Süreklilik",
+   "konu_yazi": "ayt-limit-ve-sureklilik",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$x=1$ noktasında soldan limit $3+a$; sağdan limit ve fonksiyon değeri $b-1$'dir. $f$ süreksiz, $|f|$ sürekli olduğundan bu değerler farklı, mutlak değerleri eşittir: $3+a=-(b-1)$. Buradan $a+b=-2$."
+  },
+  {
+   "no": 22,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Teğet denklemlerinden $f(1)=3$, $f'(1)=2$ ve $f'(4)=5$ bulunur. Zincir kuralıyla $g'(x)=f'\\big(x^2+f(x)\\big)\\cdot\\big(2x+f'(x)\\big)$. $g'(1)=f'(1+3)\\cdot(2+2)=5\\cdot 4=20$."
+  },
+  {
+   "no": 23,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "I. $x=1$ noktasının iki yanında da $f'(x)<0$'dır; işaret değişmediğinden yerel ekstremum yoktur, yanlış. II. $(-3,4)$ aralığında $f'(x)\\le 0$ ve yalnız $x=1$'de sıfır olduğundan $f$ azalandır; $f(0)>f(2)$, doğru. III. $f'$ grafiğinin $x=1$ noktasındaki teğeti $x$ ekseni olduğundan $f''(1)=0$, doğru. Doğru olanlar II ve III'tür."
+  },
+  {
+   "no": 24,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Duvara paralel kenar $x$, dik kenar $y$ olsun: $xy=108$. Gereken çit $L=x+3y=x+\\dfrac{324}{x}$ metredir. $L'(x)=1-\\dfrac{324}{x^2}=0$ eşitliğinden $x=18$, $y=6$. $L=18+3\\cdot 6=36$ metre."
+  },
+  {
+   "no": 25,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "Teğetin eğimi $f'(x)=3x^2-12x+a$'dır ve en küçük değerini $x=2$'de alır: $12-24+a=-3$, $a=9$. Teğet noktası $y=-3\\cdot 2+10=4$ olduğundan $(2,4)$'tür: $8-24+18+b=4$, $b=2$. $a+b=11$."
+  },
+  {
+   "no": 26,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "$x^2=u$ dönüşümünde $2x\\,dx=du$ olur: $\\displaystyle\\int_0^3 x\\,f(x^2)\\,dx=\\frac12\\int_0^9 f(u)\\,du=\\frac12(10-4)=3$. Ayrıca $\\displaystyle\\int_0^3 2x\\,dx=9$. Toplam $3+9=12$."
+  },
+  {
+   "no": 27,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 3,
+   "cevap": "C",
+   "cozum": "$K=\\displaystyle\\int_0^2 f(t)\\,dt$ ve $c=f(1)$ sabit sayılardır: $f(x)=6x^2-Kx+c$. $x=1$ için $c=6-K+c$, yani $K=6$. $K=\\displaystyle\\int_0^2(6x^2-6x+c)\\,dx=16-12+2c=6$ eşitliğinden $c=1$. $f(3)=54-18+1=37$."
+  },
+  {
+   "no": 28,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "Parabol ile $x$ ekseni arasındaki alan $\\displaystyle\\int_0^4(4x-x^2)\\,dx=32-\\frac{64}{3}=\\frac{32}{3}$ birimkaredir. Sarı bölgenin alanı $\\dfrac{32}{3}-\\dfrac92=\\dfrac{64-27}{6}=\\dfrac{37}{6}$ birimkaredir."
+  },
+  {
+   "no": 29,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "E noktasından $[AB]$'ye inilen dikmenin ayağı $H$ olsun. $|AH|=2$, $|HB|=4$, $|EH|=4$ olduğundan $\\tan(\\widehat{AEH})=\\dfrac24=\\dfrac12$ ve $\\tan(\\widehat{HEB})=\\dfrac44=1$. $\\tan\\alpha=\\dfrac{\\frac12+1}{1-\\frac12\\cdot 1}=3$.",
+   "cozum_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DejaVu Sans, Arial, sans-serif\" width=\"420\" height=\"225\" viewBox=\"0 0 420 225\"><defs><marker id=\"ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" markerUnits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#343a40\"/></marker></defs><polygon points=\"80,190 320,190 320,30 80,30\" fill=\"#f1f3f5\" stroke=\"#495057\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><polygon points=\"80,190 320,190 160,30\" fill=\"#d0ebff\" stroke=\"#2340cf\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"190\" stroke=\"#d6336c\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><polyline points=\"160.0,176.0 174.0,176.0 174.0,190.0\" fill=\"none\" stroke=\"#495057\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><text x=\"68\" y=\"203.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"332\" y=\"203.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"332\" y=\"29.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"68\" y=\"29.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"160\" y=\"22.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">E</text><text x=\"160\" y=\"209.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">H</text><text x=\"120\" y=\"208.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">2</text><text x=\"240\" y=\"208.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">4</text><text x=\"150\" y=\"123.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">4</text></svg>"
+  },
+  {
+   "no": 30,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Eşitliğin karesi alınırsa $1-\\sin 2x=\\dfrac14$, yani $\\sin 2x=\\dfrac34$. $(\\sin x+\\cos x)^2=1+\\dfrac34=\\dfrac74$ ve $x$ dar açı olduğundan $\\sin x+\\cos x=\\dfrac{\\sqrt7}{2}$. $\\cos 2x=(\\cos x-\\sin x)(\\cos x+\\sin x)=-\\dfrac12\\cdot\\dfrac{\\sqrt7}{2}=-\\dfrac{\\sqrt7}{4}$."
+  },
+  {
+   "no": 31,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "$2\\sin x\\cos x+2\\cos^2x=0$ eşitliği $2\\cos x(\\sin x+\\cos x)=0$ olarak yazılır. $\\cos x=0$ ise $x=\\dfrac{\\pi}{2}$ veya $x=\\dfrac{3\\pi}{2}$. $\\sin x=-\\cos x$ ise $\\tan x=-1$, $x=\\dfrac{3\\pi}{4}$ veya $x=\\dfrac{7\\pi}{4}$. Toplam $2\\pi+\\dfrac{5\\pi}{2}=\\dfrac{9\\pi}{2}$."
+  },
+  {
+   "no": 32,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Akrebin uzunluğu $a$ olsun. Saat 04.00'te kollar arasındaki açı $120^\\circ$'dir: $7^2=a^2+5^2-2\\cdot a\\cdot 5\\cdot\\cos 120^\\circ=a^2+25+5a$. $a^2+5a-24=0$ denkleminden $a=3$. Saat 10.00'da açı $60^\\circ$'dir: $d^2=9+25-2\\cdot 3\\cdot 5\\cdot\\dfrac12=19$, $d=\\sqrt{19}$."
+  },
+  {
+   "no": 33,
+   "konu": "Dik Üçgen ve Pisagor",
+   "konu_yazi": "tyt-dik-ucgen-ve-pisagor",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Katlamada $|AF|=|AB|=15$ olur. ADF dik üçgeninde $|DF|=\\sqrt{15^2-9^2}=12$, buradan $|FC|=3$. $|BE|=|EF|=x$ ise $|EC|=9-x$ ve $x^2=3^2+(9-x)^2$, $x=5$. AFE açısı $90^\\circ$ olduğundan alan $\\dfrac{15\\cdot 5}{2}=\\dfrac{75}{2}$."
+  },
+  {
+   "no": 34,
+   "konu": "Açıortay",
+   "konu_yazi": "tyt-aciortay",
+   "zorluk": 3,
+   "cevap": "A",
+   "cozum": "Açıortay teoreminden $\\dfrac{|BD|}{|DC|}=\\dfrac{10}{20}=\\dfrac12$ olduğundan $A(ADC)=96\\cdot\\dfrac23=64$. $[BE]$ kenarortay olduğundan $A(ABE)=48$ ve $|AE|=10=|AB|$. ABE ikizkenar üçgeninde açıortay tabanı ortalar: $A(AFE)=24$. $A(FDCE)=64-24=40$."
+  },
+  {
+   "no": 35,
+   "konu": "Çember ve Daire",
+   "konu_yazi": "tyt-cember-ve-daire",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "Çemberin merkezi $M$, yarıçapı $r$ olsun. $[OM]$ açıortay olduğundan $\\sin 30^\\circ=\\dfrac{r}{|OM|}$, $|OM|=2r$. Çember yaya içten teğet olduğundan $|OM|+r=12$, $r=4$. Dilimin alanı $\\dfrac{60}{360}\\cdot\\pi\\cdot 12^2=24\\pi$, dairenin alanı $16\\pi$'dir. Fark $8\\pi$."
+  },
+  {
+   "no": 36,
+   "konu": "Dörtgenler",
+   "konu_yazi": "tyt-dortgenler",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "C noktasından $[BD]$'ye çizilen paralel, AB doğrusunu $K$ noktasında kessin. DBKC paralelkenar olduğundan $|CK|=|BD|=9$ ve $[AC]\\perp[CK]$'dir. ACK dik üçgeninde $|AK|=\\sqrt{12^2+9^2}=15$. Yamuğun yüksekliği bu üçgenin hipotenüse ait yüksekliğidir: $h=\\dfrac{12\\cdot 9}{15}=\\dfrac{36}{5}$.",
+   "cozum_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DejaVu Sans, Arial, sans-serif\" width=\"500\" height=\"235\" viewBox=\"0 0 500 235\"><defs><marker id=\"ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" markerUnits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#343a40\"/></marker></defs><polygon points=\"60,200 405,200 280.8,34.4\" fill=\"#fff4e0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><polygon points=\"60,200 290,200 280.8,34.4 165.8,34.4\" fill=\"none\" stroke=\"#495057\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><line x1=\"60\" y1=\"200\" x2=\"280.8\" y2=\"34.4\" stroke=\"#2340cf\" stroke-width=\"2.4\" stroke-dasharray=\"\"/><line x1=\"290\" y1=\"200\" x2=\"165.8\" y2=\"34.4\" stroke=\"#d6336c\" stroke-width=\"2\" stroke-dasharray=\"\"/><line x1=\"280.8\" y1=\"34.4\" x2=\"405\" y2=\"200\" stroke=\"#d6336c\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><line x1=\"290\" y1=\"200\" x2=\"405\" y2=\"200\" stroke=\"#495057\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"280.8\" y1=\"34.4\" x2=\"280.8\" y2=\"200\" stroke=\"#2b8a3e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"269.76,42.68 278.04,53.72 289.08,45.44\" fill=\"none\" stroke=\"#495057\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-dasharray=\"\" fill-opacity=\"1\"/><text x=\"48\" y=\"211.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"294\" y=\"219.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"288.8\" y=\"26.439999999999998\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"155.8\" y=\"31.439999999999998\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"418\" y=\"211.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">K</text><text x=\"152.2\" y=\"117.14\" fill=\"#2340cf\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">12</text><text x=\"356.9\" y=\"119.24000000000001\" fill=\"#d6336c\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">9</text><text x=\"271.8\" y=\"145.23999999999998\" fill=\"#2b8a3e\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">h</text></svg>"
+  },
+  {
+   "no": 37,
+   "konu": "Katı Cisimler",
+   "konu_yazi": "tyt-kati-cisimler",
+   "zorluk": 3,
+   "cevap": "B",
+   "cozum": "Kap eğildiğinde su yüzeyi yatay kalır ve yan yüzle $45^\\circ$'lik açı yapar. Boşalan kısım, tabanı dik kenarları $6$ olan ikizkenar dik üçgen, yüksekliği $6$ olan bir prizmadır: $\\dfrac{6\\cdot 6}{2}\\cdot 6=108$. İlk hacim $6\\cdot 6\\cdot 10=360$ olduğundan $252$ birimküp su kalır. Yükseklik $\\dfrac{252}{36}=7$."
+  },
+  {
+   "no": 38,
+   "konu": "Analitik Geometri",
+   "konu_yazi": "ayt-analitik-geometri",
+   "zorluk": 3,
+   "cevap": "E",
+   "cozum": "$A(8,0)$, $B(0,6)$ ve $|AB|=10$'dur. C noktası OAB açısının açıortayı üzerinde olduğundan $|CD|=|CO|$ ve $|AD|=|AO|=8$, buradan $|BD|=2$. Açıortay teoreminden $\\dfrac{|OC|}{|CB|}=\\dfrac{8}{10}$ ve $|OB|=6$ olduğundan $|OC|=\\dfrac83=|CD|$. Alan $\\dfrac12\\cdot 2\\cdot\\dfrac83=\\dfrac83$."
+  },
+  {
+   "no": 39,
+   "konu": "Dönüşüm Geometrisi",
+   "konu_yazi": "ayt-donusum-geometrisi",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "Bu dönmede $(x,y)\\to(-y,x)$ olur. Doğru üzerindeki $(-2,0)$ noktası $(0,-2)$'ye, $(0,4)$ noktası $(-4,0)$'a gider; $d: x+2y+4=0$. İki doğru $\\left(-\\dfrac{12}{5},-\\dfrac45\\right)$ noktasında kesişir. $x$ eksenini $-2$ ve $-4$'te kestiklerinden alan $\\dfrac12\\cdot 2\\cdot\\dfrac45=\\dfrac45$."
+  },
+  {
+   "no": 40,
+   "konu": "Çemberin Analitiği",
+   "konu_yazi": "ayt-cemberin-analitigi",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Birinci bölgede eksenlere teğet çemberin merkezi $(r,r)$, yarıçapı $r$'dir. $(2-r)^2+(1-r)^2=r^2$ eşitliğinden $r^2-6r+5=0$, $r=1$ veya $r=5$. Merkezler $(1,1)$ ve $(5,5)$ olduğundan uzaklık $\\sqrt{4^2+4^2}=4\\sqrt2$."
+  }
+ ]
+}
