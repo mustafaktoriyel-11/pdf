@@ -1,0 +1,26 @@
+from cizim import grafik as G
+KONU='9.2.1'; SINIF=9; TARIH='2026/12'
+BASLIK='9. Sınıf Doğrusal Fonksiyon Soruları ve Çözümleri'
+ADRES='9 Sinif Dogrusal Fonksiyon Sorulari'
+ETIKET=['9. Sınıf', 'Fonksiyonlar', 'Soru Bankası']
+KART=('Doğrusal fonksiyonlar: 46 soru','5 test, kolaydan zora, çözümlü')
+KONU_ADI='doğrusal fonksiyonlar'
+YAZILI='Bu konu <a href="https://www.mustafaktoriyel.com/2026/12/9-sinif-matematik-1-donem-2-yazili-konu-ozeti-pdf.html">1. dönem 2. yazılının</a> da kapsamında.'
+ANLATIM=('https://www.mustafaktoriyel.com/2026/11/fonksiyonlar-konu-ozeti-60-yeni-nesil.html', 'fonksiyonlar konu anlatımına')
+TESTLER=[('Kolay', '9-0031 9-0218 9-0221 9-0220 9-0111 9-0219 9-0034 9-0222 9-0479 9-0363'),
+ ('Orta', '9-0117 9-0749 9-0032 9-0009 9-0033 9-0116 9-0112 9-0228 9-0107'),
+ ('Orta', '9-0109 9-0223 9-0113 9-0226 9-0110 9-0035 9-0115 9-0224 9-0592'),
+ ('Orta', '9-0230 9-0227 9-0212 9-0374 9-0229 9-0486 9-0225 9-0375 9-0490'),
+ ('Zor', '9-0108 9-0232 9-0114 9-0217 9-0234 9-0233 9-0381 9-0231 9-0719')]
+CIKAR={'9-0604': 'algoritma ve döngü bilgisi istiyor, 2. yazılı kapsamı dışında', '9-0036': 'f(f(x)) bileşke fonksiyon ister, 11. sınıf konusu'}
+EK=[]
+DUZELT={'9-0111': {'s': '$f(x)=-x+5$ fonksiyonunun pozitif değer aldığı en geniş aralık aşağıdakilerden hangisidir?'}}
+SEKIL={'9-0219':'<svg viewBox="0 0 290 50"><rect x="5" y="5" width="280" height="20" fill="#9AA3C7" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="45" stroke="#141B3F" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">x</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">2</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">5</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="#141B3F">f(x)</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="#141B3F">11</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="#141B3F">2</text></svg>',
+'9-0228':'<svg viewBox="0 0 290 50"><rect x="5" y="5" width="280" height="20" fill="#9AA3C7" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="75" y1="5" x2="75" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="215" y1="5" x2="215" y2="45" stroke="#141B3F" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="45" stroke="#141B3F" stroke-width="1"/><text x="40" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">x</text><text x="110" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">1</text><text x="180" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">3</text><text x="250" y="19" font-size="11" text-anchor="middle" fill="#141B3F" font-weight="bold">m</text><text x="40" y="39" font-size="11" text-anchor="middle" fill="#141B3F">f(x)</text><text x="110" y="39" font-size="11" text-anchor="middle" fill="#141B3F">5</text><text x="180" y="39" font-size="11" text-anchor="middle" fill="#141B3F">11</text><text x="250" y="39" font-size="11" text-anchor="middle" fill="#141B3F">26</text></svg>',
+'9-0232':G((-1,5),(-2,10),[('f1',[(-1,10),(4,0)]),('f2',[(-1,-2),(5,4)])],ux=36,uy=19,alt='f(x)=−2x+8 ve g(x)=x−1 doğrularının grafikleri'),
+'9-0220':G((-1,5),(-6,6),[('f1',[(-1,-6),(5,6)])],ux=36,uy=19,alt='(2, 0) ve (0, −4) noktalarından geçen artan doğru'),
+'9-0223':G((-3,3),(-5,7),[('f1',[(-3,-5),(3,7)])],ux=36,uy=19,alt='g fonksiyonunun grafiği: (0, 1) ve (1, 3) noktalarından geçen doğru'),
+'9-0035':G((-2,6),(-3,8),[('f1',[(-1,8),(4.5,-3)])],[(0,6,'(0, 6)',10,4,'start'),(3,0,'(3, 0)',9,-8,'start')],izgara=False,tikx=[],tiky=[],ux=28,alt='(0, 6) ve (3, 0) noktalarından geçen azalan doğru'),
+'9-0116':G((-5,3),(-3,7),[('f1',[(-3.5,-3),(1.5,7)])],[(0,4,'(0, 4)',10,6,'start'),(-2,0,'(-2, 0)',-9,-8,'end')],izgara=False,tikx=[],tiky=[],ux=28,alt='(−2, 0) ve (0, 4) noktalarından geçen artan doğru')}
+HATIRLATMA_SEKIL=G((-3,5),(-2,5),[('f1',[(-2.5,-1.5),(4,5)])],[(-1,0,'sıfırı',-8,-9,'end'),(0,1,'(0, b)',10,8,'start')],izgara=False,tikx=[],tiky=[],alt='f(x)=ax+b grafiği: y eksenini (0, b) noktasında, x eksenini fonksiyonun sıfırında keser')
+HATIRLATMA=['$f(x)=ax+b$ doğrusal fonksiyonunda $a$ değişim hızı (eğim), $b$ grafiğin $y$ eksenini kestiği değerdir.', '$a>0$ ise fonksiyon artan, $a<0$ ise azalan, $a=0$ ise sabittir.', 'Değişim hızı $\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$ ile bulunur.', 'Fonksiyonun sıfırı, $f(x)=0$ yapan $x$ değeridir.']

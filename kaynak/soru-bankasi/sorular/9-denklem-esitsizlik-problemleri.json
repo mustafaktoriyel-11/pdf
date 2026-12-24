@@ -1,0 +1,672 @@
+[
+{
+"id": "9-0046",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Bir taksi açılışta $15$ TL alıyor ve her kilometre için $6$ TL ücret istiyor. $12$ km'lik yolculuğun ücreti kaç TL'dir?",
+"o": [
+"$87$",
+"$72$",
+"$78$",
+"$81$",
+"$90$"
+],
+"c": 0,
+"a": "Ücret $f(x)=6x+15$ olur. $f(12)=72+15=87$ TL bulunur."
+},
+{
+"id": "9-0048",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Sabit ücreti $120$ TL, kilogram başına ücreti $8$ TL olan bir kargo için en fazla $400$ TL ödenebiliyorsa en çok kaç kg gönderilebilir?",
+"o": [
+"$34$",
+"$35$",
+"$36$",
+"$40$",
+"$50$"
+],
+"c": 1,
+"a": "$120+8x\\le 400$ ise $8x\\le 280$ ve $x\\le 35$ olur. En çok $35$ kg gönderilebilir."
+},
+{
+"id": "9-0130",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Fahrenheit ($F$) ile Celsius ($C$) arasındaki ilişki $F=1{,}8\\,C+32$ ile verilmiştir. Bir şehirde sıcaklık $86^\\circ$F ise kaç $^\\circ$C\\'dir?",
+"o": [
+"$54$",
+"$48$",
+"$36$",
+"$30$",
+"$66$"
+],
+"c": 3,
+"a": "$86=1{,}8C+32$ ise $1{,}8C=54$ ve $C=30$ bulunur."
+},
+{
+"id": "9-0131",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "$f$ doğrusal bir fonksiyondur. $x=1,2,3$ için $f(x)$ değerleri sırasıyla $17,\\ 23,\\ 29$ olarak ölçülmüştür. $f(10)$ kaçtır?",
+"o": [
+"$65$",
+"$77$",
+"$59$",
+"$69$",
+"$71$"
+],
+"c": 4,
+"a": "Değerler her adımda $6$ artıyor; eğim $6$\\'dır. $f(x)=6x+11$ olur ($f(1)=17$). $f(10)=60+11=71$."
+},
+{
+"id": "9-0132",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Şekilde bir kargo firmasının ücreti ($y$, TL) ile gönderi ağırlığı ($x$, kg) arasındaki doğrusal ilişki gösterilmiştir. Ücreti $95$ TL olan gönderi kaç kg\\'dır?",
+"o": [
+"$15$",
+"$16$",
+"$19$",
+"$12$",
+"$13$"
+],
+"c": 0,
+"a": "Doğru $(0,20)$ ve $(5,45)$ noktalarından geçer; eğim $\\dfrac{45-20}{5}=5$. $y=5x+20$ olduğundan $5x+20=95$ ise $x=15$ kg.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"20\" y1=\"110\" x2=\"236\" y2=\"110\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"45\" y1=\"126\" x2=\"45\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"192\" y=\"124\" font-size=\"11\" fill=\"#141B3F\">x (kg)</text><text x=\"51\" y=\"12\" font-size=\"11\" fill=\"#141B3F\">y (TL)</text><text x=\"33\" y=\"123\" font-size=\"10\" fill=\"#141B3F\">O</text><line x1=\"45\" y1=\"70\" x2=\"177\" y2=\"10\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"70\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"155\" cy=\"20\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"53\" y=\"73\" font-size=\"11\" fill=\"#141B3F\">(0, 20)</text><text x=\"125\" y=\"12\" font-size=\"11\" fill=\"#141B3F\">(5, 45)</text></svg>"
+},
+{
+"id": "9-0245",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Şekilde $f$ ve $g$ doğrusal fonksiyonlarının grafikleri $K$ noktasında kesişmektedir. $f(x)>g(x)$ eşitsizliğinin çözüm kümesi hangisidir?",
+"o": [
+"$x>3$",
+"$x>-1$",
+"$x<3$",
+"$x<5$",
+"$x>5$"
+],
+"c": 0,
+"a": "$K$ noktasının apsisi $3$'tür. $x>3$ için $f$ grafiği $g$ grafiğinin üstündedir; bu nedenle $f(x)>g(x)$ olur. Çözüm kümesi $x>3$'tür.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><line x1=\"75\" y1=\"216\" x2=\"75\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"75\" y1=\"193.5\" x2=\"75\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"95\" y1=\"216\" x2=\"95\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"115\" y1=\"216\" x2=\"115\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"115\" y1=\"193.5\" x2=\"115\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"135\" y1=\"216\" x2=\"135\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"135\" y1=\"193.5\" x2=\"135\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"155\" y1=\"216\" x2=\"155\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"155\" y1=\"193.5\" x2=\"155\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"155\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"175\" y1=\"216\" x2=\"175\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"175\" y1=\"193.5\" x2=\"175\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"175\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"195\" y1=\"216\" x2=\"195\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"195\" y1=\"193.5\" x2=\"195\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"195\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"215\" y1=\"216\" x2=\"215\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"215\" y1=\"193.5\" x2=\"215\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215\" y=\"208\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"75\" y1=\"216\" x2=\"215\" y2=\"216\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"216\" x2=\"97.5\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"75\" y1=\"196\" x2=\"215\" y2=\"196\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"75\" y1=\"176\" x2=\"215\" y2=\"176\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"176\" x2=\"97.5\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"179\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"75\" y1=\"156\" x2=\"215\" y2=\"156\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"156\" x2=\"97.5\" y2=\"156\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"159\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"75\" y1=\"136\" x2=\"215\" y2=\"136\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"136\" x2=\"97.5\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"139\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"75\" y1=\"116\" x2=\"215\" y2=\"116\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"116\" x2=\"97.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"75\" y1=\"96\" x2=\"215\" y2=\"96\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"96\" x2=\"97.5\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"99\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"75\" y1=\"76\" x2=\"215\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"76\" x2=\"97.5\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"79\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"75\" y1=\"56\" x2=\"215\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"56\" x2=\"97.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"59\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"75\" y1=\"36\" x2=\"215\" y2=\"36\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"36\" x2=\"97.5\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"39\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"75\" y1=\"16\" x2=\"215\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"92.5\" y1=\"16\" x2=\"97.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"71\" y1=\"196\" x2=\"225\" y2=\"196\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"95\" y1=\"220\" x2=\"95\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"90\" y=\"207\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"229,196 222,193 222,199\" fill=\"#141B3F\"/><polygon points=\"95,2 92,9 98,9\" fill=\"#141B3F\"/><text x=\"227\" y=\"190\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"101\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"95,216 195,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"75,16 215,156\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"16\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"200\" y=\"11\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">f</text><circle cx=\"75\" cy=\"16\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"80\" y=\"11\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">g</text><circle cx=\"155\" cy=\"96\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"160\" y=\"91\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "9-0246",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "$2x-5<4x+3$ eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+"o": [
+"$-5$",
+"$5$",
+"$-4$",
+"$2$",
+"$-3$"
+],
+"c": 4,
+"a": "$2x-4x<3+5$ olur, $-2x<8$ bulunur. Negatif sayıya bölünce yön değişir: $x>-4$. Bu aralıktaki en küçük tam sayı $-3$'tür."
+},
+{
+"id": "9-0247",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Bir asansör en fazla $600$ kg taşıyabilir. Asansörde $72$ kg olan bir görevli vardır ve her biri $54$ kg olan yolcular binecektir. Asansöre en çok kaç yolcu binebilir?",
+"o": [
+"$7$",
+"$11$",
+"$9$",
+"$8$",
+"$10$"
+],
+"c": 2,
+"a": "Yolcu sayısı $n$ olsun: $72+54n\\le600$. Buradan $54n\\le528$ ve $n\\le9{,}7\\ldots$ bulunur. Yolcu sayısı tam sayı olduğundan en çok $9$ yolcu binebilir."
+},
+{
+"id": "9-0248",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "Tabloda doğrusal $f$ fonksiyonunun bazı değerleri verilmiştir. $f(x)<-4$ eşitsizliğini sağlayan en küçük tam sayı $x$ değeri kaçtır?",
+"o": [
+"$3$",
+"$2$",
+"$6$",
+"$5$",
+"$-2$"
+],
+"c": 2,
+"a": "Değerler $1$ artarken $f$ değeri $3$ azalır; $f(x)=-3x+11$. $-3x+11<-4$ ise $-3x<-15$ ve $x>5$ olur. En küçük tam sayı $6$'dır.",
+"sekil": "<svg viewBox=\"0 0 290 50\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f(x)</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "9-0350",
+"konu": "9.2.3",
+"zorluk": 1,
+"s": "$|x-7|=-2$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\{9\\}$",
+"$\\{5,\\,9\\}$",
+"$\\{5\\}$",
+"$\\{-9,\\,-5\\}$",
+"$\\emptyset$"
+],
+"c": 4,
+"a": "Mutlak değer negatif olamaz. Bu yüzden denklemi sağlayan hiçbir gerçek sayı yoktur; çözüm kümesi $\\emptyset$ olur."
+},
+{
+"id": "9-0047",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir internet firmasında A tarifesi sabit $40$ TL ve her GB için $2$ TL, B tarifesi sabit $10$ TL ve her GB için $5$ TL'dir. Kaç GB kullanımda iki tarifenin ücreti eşit olur?",
+"o": [
+"$10$",
+"$6$",
+"$8$",
+"$12$",
+"$15$"
+],
+"c": 0,
+"a": "$40+2x=10+5x$ denkleminden $3x=30$ ve $x=10$ bulunur."
+},
+{
+"id": "9-0049",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Başlangıçta $90$ litre su bulunan bir depodan dakikada $4$ litre su boşaltılıyor. Depoda $30$ litre su kalması kaç dakika sürer?",
+"o": [
+"$12$",
+"$18$",
+"$22$",
+"$15$",
+"$30$"
+],
+"c": 3,
+"a": "$90-4t=30$ ise $4t=60$ ve $t=15$ dakikadır."
+},
+{
+"id": "9-0051",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir suyun sıcaklığı başlangıçta $20^\\circ$C iken dakikada $3^\\circ$C artmaktadır. Sıcaklığın $95^\\circ$C olması için kaç dakika geçmelidir?",
+"o": [
+"$20$",
+"$24$",
+"$28$",
+"$25$",
+"$30$"
+],
+"c": 3,
+"a": "$20+3t=95$ ise $3t=75$ ve $t=25$ dakikadır."
+},
+{
+"id": "9-0052",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Şekilde bir kargo firmasının ücreti ($y$, TL) ile paket ağırlığı ($x$, kg) arasındaki doğrusal ilişki gösterilmiştir. $7$ kg'lık paketin ücreti kaç TL'dir?",
+"o": [
+"$54$",
+"$56$",
+"$62$",
+"$60$",
+"$64$"
+],
+"c": 2,
+"a": "Grafik $(0,20)$ ve $(2,32)$ noktalarından geçer; eğim $\\dfrac{32-20}{2}=6$. $y=6x+20$ olduğundan $x=7$ için $y=62$ TL.",
+"sekil": "<svg viewBox=\"0 0 220 190\"><line x1=\"20\" y1=\"170\" x2=\"212\" y2=\"170\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"186\" x2=\"50\" y2=\"8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"204\" y=\"184\" font-size=\"11\" fill=\"#141B3F\">x (kg)</text><text x=\"56\" y=\"14\" font-size=\"11\" fill=\"#141B3F\">y (TL)</text><text x=\"38\" y=\"184\" font-size=\"10\" fill=\"#141B3F\">O</text><line x1=\"50\" y1=\"120\" x2=\"200\" y2=\"45\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"120\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"110\" cy=\"90\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"58\" y=\"136\" font-size=\"11\" fill=\"#141B3F\">(0, 20)</text><text x=\"116\" y=\"104\" font-size=\"11\" fill=\"#141B3F\">(2, 32)</text></svg>"
+},
+{
+"id": "9-0054",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir fotokopi merkezinde $x$ sayfa için ücret $0{,}4x+5$ TL'dir. Toplam $33$ TL ödeyen bir kişi kaç sayfa fotokopi çektirmiştir?",
+"o": [
+"$60$",
+"$65$",
+"$75$",
+"$70$",
+"$82$"
+],
+"c": 3,
+"a": "$0{,}4x+5=33$ ise $0{,}4x=28$ ve $x=70$ sayfadır."
+},
+{
+"id": "9-0119",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir atölyede $x$ adet ürünün üretim maliyeti $8x+150$ TL, satıştan elde edilen gelir $20x$ TL'dir. Atölyenin kâr etmesi için en az kaç adet ürün satılmalıdır?",
+"o": [
+"$8$",
+"$12$",
+"$13$",
+"$14$",
+"$15$"
+],
+"c": 2,
+"a": "Kâr için gelir maliyetten büyük olmalıdır: $20x>8x+150$ ise $12x>150$ ve $x>12{,}5$. En az $13$ adet satılmalıdır."
+},
+{
+"id": "9-0133",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Şekilde iki spor salonunun üyelik ücretleri ($y$, TL) ile üyelik süresi ($x$, ay) arasındaki doğrusal ilişkiler gösterilmiştir. $A$ salonunun toplam ücreti $B$ salonunun ücretinden daha az olacaksa en az kaç ay üye olunmalıdır?",
+"o": [
+"$3$",
+"$5$",
+"$4$",
+"$6$",
+"$7$"
+],
+"c": 1,
+"a": "Grafikler $x=4$ ayda kesişir ve bu noktada ücretler eşittir ($200$ TL). $x>4$ için $A$ doğrusu $B$\\'nin altında kaldığından en az $5$ ay gerekir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"15\" y1=\"115\" x2=\"236\" y2=\"115\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"126\" x2=\"40\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"192\" y=\"129\" font-size=\"11\" fill=\"#141B3F\">x (ay)</text><text x=\"46\" y=\"12\" font-size=\"11\" fill=\"#141B3F\">y (TL)</text><text x=\"28\" y=\"128\" font-size=\"10\" fill=\"#141B3F\">O</text><line x1=\"40\" y1=\"85\" x2=\"215\" y2=\"32.5\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"103\" x2=\"215\" y2=\"19\" stroke=\"#FF8A1F\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"55\" r=\"3.5\" fill=\"#1FA463\"/><text x=\"126\" y=\"47\" font-size=\"11\" fill=\"#141B3F\">(4, 200)</text><text x=\"18\" y=\"89\" font-size=\"11\" fill=\"#141B3F\">100</text><text x=\"24\" y=\"107\" font-size=\"11\" fill=\"#141B3F\">40</text><text x=\"209\" y=\"46.5\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E3BD6\">A</text><text x=\"197\" y=\"23\" font-size=\"13\" font-weight=\"bold\" fill=\"#FF8A1F\">B</text></svg>"
+},
+{
+"id": "9-0134",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir otobüs, bir şehrin merkezinden $40$ km uzaktaki bir noktadan hareket edip merkezden uzaklaşarak sabit $60$ km/sa hızla gitmektedir. Otobüs merkeze $250$ km uzaklıkta olduğunda kaç saat yol gitmiş olur?",
+"o": [
+"$3$",
+"$4$",
+"$3{,}5$",
+"$4{,}2$",
+"$5{,}5$"
+],
+"c": 2,
+"a": "Merkeze uzaklık $d(t)=40+60t$ olur. $40+60t=250$ ise $60t=210$ ve $t=3{,}5$ saattir."
+},
+{
+"id": "9-0135",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$f(x)=3x-5$ ve $g(x)=-x+11$ doğrusal fonksiyonlarının grafikleri $K$ noktasında kesişiyor. $K$ noktasının koordinatları toplamı kaçtır?",
+"o": [
+"$4$",
+"$7$",
+"$9$",
+"$11$",
+"$15$"
+],
+"c": 3,
+"a": "$3x-5=-x+11$ ise $4x=16$ ve $x=4$ olur. $y=f(4)=7$ olup $K(4,7)$; koordinatlar toplamı $11$."
+},
+{
+"id": "9-0213",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir üçgenin kenar uzunlukları $5$ cm, $8$ cm ve $|x-4|$ cm'dir. Buna göre $x$ kaç farklı tam sayı değeri alabilir?",
+"o": [
+"$18$",
+"$9$",
+"$22$",
+"$24$",
+"$20$"
+],
+"c": 0,
+"a": "Üçgen eşitsizliğinden $8-5<|x-4|<8+5$, yani $|x-4|$ sayısı $4,5,\\ldots,12$ değerlerinden biridir ($9$ değer). Her değer için $x-4$ pozitif ya da negatif olabilir; $2\\cdot9=18$ farklı $x$ vardır."
+},
+{
+"id": "9-0249",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Şekilde $A$ ve $B$ araçlarının hareketlerinin başladığı andan itibaren $t$ saat sonra, bir $O$ noktasına olan uzaklıkları ($y$, km) gösterilmiştir. $0\\le t\\le4$ için iki aracın birbirine uzaklığının en çok $30$ km olduğu zaman aralığı kaç saat uzunluğundadır?",
+"o": [
+"$3$",
+"$1{,}5$",
+"$4$",
+"$3{,}5$",
+"$2$"
+],
+"c": 0,
+"a": "$A$: $y=20t+60$, $B$: $y=40t+20$. Uzaklık $|40-20t|\\le30$ olur. Buradan $-30\\le40-20t\\le30$, yani $0{,}5\\le t\\le3{,}5$ bulunur. Aralığın uzunluğu $3$ saattir.",
+"sekil": "<svg viewBox=\"0 0 292 216\"><line x1=\"26\" y1=\"186\" x2=\"26\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"74\" y1=\"186\" x2=\"74\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"74\" y1=\"183.5\" x2=\"74\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"122\" y1=\"186\" x2=\"122\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"183.5\" x2=\"122\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"170\" y1=\"186\" x2=\"170\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"170\" y1=\"183.5\" x2=\"170\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"218\" y1=\"186\" x2=\"218\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"218\" y1=\"183.5\" x2=\"218\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"218\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"266\" y1=\"186\" x2=\"266\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"26\" y1=\"186\" x2=\"266\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"167.1\" x2=\"266\" y2=\"167.1\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"167.1\" x2=\"28.5\" y2=\"167.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"170.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"26\" y1=\"148.2\" x2=\"266\" y2=\"148.2\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"148.2\" x2=\"28.5\" y2=\"148.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"151.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"26\" y1=\"129.3\" x2=\"266\" y2=\"129.3\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"129.3\" x2=\"28.5\" y2=\"129.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"132.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">60</text><line x1=\"26\" y1=\"110.4\" x2=\"266\" y2=\"110.4\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"110.4\" x2=\"28.5\" y2=\"110.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"113.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">80</text><line x1=\"26\" y1=\"91.6\" x2=\"266\" y2=\"91.6\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"91.6\" x2=\"28.5\" y2=\"91.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"94.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">100</text><line x1=\"26\" y1=\"72.7\" x2=\"266\" y2=\"72.7\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"72.7\" x2=\"28.5\" y2=\"72.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"75.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">120</text><line x1=\"26\" y1=\"53.8\" x2=\"266\" y2=\"53.8\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"53.8\" x2=\"28.5\" y2=\"53.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"56.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">140</text><line x1=\"26\" y1=\"34.9\" x2=\"266\" y2=\"34.9\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"34.9\" x2=\"28.5\" y2=\"34.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"37.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">160</text><line x1=\"26\" y1=\"16\" x2=\"266\" y2=\"16\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">180</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"210\" font-size=\"11\" text-anchor=\"end\" fill=\"#141B3F\">Süre (sa)</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Uzaklık (km)</text><polyline points=\"26,129.3 218,53.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"26,167.1 218,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"218\" cy=\"53.8\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"223\" y=\"48.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"218\" cy=\"16\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"223\" y=\"11\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "9-0250",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir cıvatanın çapı $14{,}2$ mm olmalıdır. Çapı bu değerden en fazla $0{,}15$ mm sapan (sapması $0{,}15$ mm olanlar dahil) cıvatalar kabul edilmektedir. Kabul edilen bir cıvatanın çapı $x$ mm ise $x$ için hangi bağıntı doğrudur?",
+"o": [
+"$|x-14{,}2|<0{,}15$",
+"$|x-14{,}2|\\le0{,}15$",
+"$|x|-14{,}2\\le0{,}15$",
+"$|x-0{,}15|\\le14{,}2$",
+"$|x+14{,}2|\\le0{,}15$"
+],
+"c": 1,
+"a": "Çap ile hedef değer arasındaki fark en çok $0{,}15$ olmalıdır. Sapma sınırı dahil olduğundan $|x-14{,}2|\\le0{,}15$ yazılır; bu, $14{,}05\\le x\\le14{,}35$ demektir."
+},
+{
+"id": "9-0251",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$|x-6|=3x+2$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?",
+"o": [
+"$-2$",
+"$5$",
+"$-4$",
+"$1$",
+"$-3$"
+],
+"c": 3,
+"a": "$x-6=3x+2$ ise $x=-4$; bu değerde sağ taraf $-10$ olur, mutlak değere eşit olamaz. $x-6=-(3x+2)$ ise $x=1$; $|1-6|=5=3\\cdot1+2$ sağlanır. Çözüm kümesi $\\{1\\}$, toplam $1$'dir."
+},
+{
+"id": "9-0252",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$k$ bir tam sayı olmak üzere $|2x-5|<k$ eşitsizliğini sağlayan tam $4$ farklı $x$ tam sayısı vardır. $k$ en çok kaç olabilir?",
+"o": [
+"$2$",
+"$4$",
+"$3$",
+"$5$",
+"$9$"
+],
+"c": 3,
+"a": "$|2x-5|$, $x=2$ ve $x=3$ için $1$; $x=1$ ve $x=4$ için $3$; $x=0$ ve $x=5$ için $5$'tir. Tam $4$ çözüm olması için $3<k$ olmalı, $5<k$ olmamalıdır: $3<k\\le5$. En büyük $k$ değeri $5$'tir."
+},
+{
+"id": "9-0253",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Tabloda doğrusal $f$ fonksiyonunun bazı değerleri verilmiştir. $|f(x)|=3$ denklemini sağlayan $x$ değerlerinin toplamı kaçtır?",
+"o": [
+"$13$",
+"$8$",
+"$0$",
+"$16$",
+"$5$"
+],
+"c": 0,
+"a": "Değerler $1$ artarken $f$ değeri $2$ azalır; $f(x)=-2x+13$. $f(x)=3$ ise $x=5$; $f(x)=-3$ ise $x=8$. Toplam $5+8=13$'tür.",
+"sekil": "<svg viewBox=\"0 0 290 50\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f(x)</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "9-0254",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$f(x)=-4x+5$ ve $-2<x\\le3$ olduğuna göre $f(x)$ hangi aralıktadır?",
+"o": [
+"$[-7,-3)$",
+"$(-7,13]$",
+"$[-7,13]$",
+"$(-7,13)$",
+"$[-7,13)$"
+],
+"c": 4,
+"a": "$-4$ ile çarpınca eşitsizlik yön değiştirir: $-12\\le-4x<8$. Her tarafa $5$ eklenirse $-7\\le f(x)<13$ bulunur; $x=3$ için $-7$ alınır, $x=-2$ için $13$ alınmaz."
+},
+{
+"id": "9-0255",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir öğrenci $|2x-1|>5$ eşitsizliğini adım adım çözmüştür: 1. adım: $2x-1>5$; 2. adım: $2x>6$; 3. adım: $x>3$; 4. adım: Çözüm kümesi $(3,\\infty)$. Bu çözümde yapılan ilk hata hangi adımdadır?",
+"o": [
+"1. adım",
+"2. adım",
+"3. adım",
+"4. adım",
+"Hata yoktur"
+],
+"c": 0,
+"a": "$|2x-1|>5$ eşitsizliği $2x-1>5$ ya da $2x-1<-5$ anlamına gelir. 1. adımda ikinci durum yazılmamıştır; sonraki adımlar kendi içinde doğru olsa da çözüm eksik kalır. İlk hata 1. adımdadır."
+},
+{
+"id": "9-0256",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir ısıtıcının ayar sıcaklığı $22^\\circ$C'dir. Ölçülen sıcaklık $x^\\circ$C, ayardan $3^\\circ$C'den daha fazla sapınca alarm çalmaktadır. Alarmın çaldığı $x$ değerleri hangisidir?",
+"o": [
+"$x<19$ veya $x>25$",
+"$x\\le19$ veya $x\\ge25$",
+"$x>25$",
+"$x<-3$ veya $x>3$",
+"$19<x<25$"
+],
+"c": 0,
+"a": "Alarm için $|x-22|>3$ olmalıdır. Bu, $x-22>3$ ya da $x-22<-3$ demektir: $x>25$ veya $x<19$."
+},
+{
+"id": "9-0351",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir bisiklet kiralama ücreti, sabit bir açılış ücreti ile saat başına eklenen sabit tutardan oluşuyor. Tabloda bazı ücretler verilmiştir. $400$ TL'si olan biri bisikleti en çok kaç tam saat kiralayabilir?",
+"o": [
+"$15$",
+"$6$",
+"$13$",
+"$11$",
+"$9$"
+],
+"c": 3,
+"a": "$2$ saatte ücret $60$ TL arttığından saat başı $30$ TL, açılış ücreti $130-60=70$ TL'dir. $70+30t\\le400$ ise $t\\le11$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre (sa)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ücret (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">190</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">250</text></svg>"
+},
+{
+"id": "9-0352",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Bir dolum makinesinde, kütlesi $495$ g ile $507$ g arasında (bu değerler dahil) olan paketler kabul ediliyor. Kabul edilen bir paketin kütlesi $x$ gram ise aşağıdakilerden hangisi bu durumu ifade eder?",
+"o": [
+"$|x-501|\\le6$",
+"$|x-495|\\le12$",
+"$|x-501|\\le12$",
+"$|x-501|\\ge6$",
+"$|x-6|\\le501$"
+],
+"c": 0,
+"a": "Aralığın orta noktası $501$, yarı uzunluğu $6$'dır. $495\\le x\\le507$ ifadesi $|x-501|\\le6$ ile aynıdır."
+},
+{
+"id": "9-0377",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Şekildeki $ABC$ üçgeninde $m(\\widehat{A})=(2x+10)^\\circ$ ve $|BC|>|AC|$'dir. Buna göre $x$ kaç farklı tam sayı değeri alabilir?",
+"o": [
+"$20$",
+"$19$",
+"$21$",
+"$49$",
+"$29$"
+],
+"c": 1,
+"a": "$|BC|>|AC|$ ise $2x+10>70$, yani $x>30$. $m(\\widehat{C})=100-2x>0$ ise $x<50$. $31$'den $49$'a $19$ değer vardır.",
+"sekil": "<svg viewBox=\"-1 0 260 126.5\"><line x1=\"53.3\" y1=\"22\" x2=\"24\" y2=\"102.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"102.5\" x2=\"234\" y2=\"102.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"102.5\" x2=\"53.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 102.5 A 13 13 0 0 0 28.4 90.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"45.3\" y=\"91.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><circle cx=\"53.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"43.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"102.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"116.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"102.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"116.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "9-0487",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$20$'den büyük olmayan doğal sayılardan kaç tanesi $|x-7|\\ge 4$ eşitsizliğini sağlar?",
+"o": [
+"$12$",
+"$10$",
+"$9$",
+"$14$",
+"$13$"
+],
+"c": 3,
+"a": "$x-7\\ge4$ ya da $x-7\\le-4$ olmalı: $x\\ge11$ veya $x\\le3$. $0$–$3$ arası $4$, $11$–$20$ arası $10$ sayı vardır; toplam $14$."
+},
+{
+"id": "9-0491",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "Boyları $30$ cm ve $20$ cm olan iki mum aynı anda yakılıyor. Uzun mum dakikada $3$ cm, kısa mum dakikada $1$ cm kısalıyor. Kaç dakika sonra kısa mumun boyu öbürünün boyunun $2$ katı olur?",
+"o": [
+"$10$",
+"$20$",
+"$8$",
+"$5$",
+"$\\dfrac{20}{3}$"
+],
+"c": 2,
+"a": "$t$ dakika sonra boylar $30-3t$ ve $20-t$ olur. $20-t=2(30-3t)$ eşitliğinden $5t=40$, $t=8$ bulunur."
+},
+{
+"id": "9-0751",
+"konu": "9.2.3",
+"zorluk": 2,
+"s": "$|x-\\sqrt7|<2$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+"o": [
+"$15$",
+"$6$",
+"$10$",
+"$9$",
+"$4$"
+],
+"c": 2,
+"a": "$\\sqrt7-2<x<\\sqrt7+2$ olup $2{,}6<\\sqrt7<2{,}7$'dir. Tam sayılar $1,2,3,4$; toplam $10$."
+},
+{
+"id": "9-0050",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Bir kuryenin kazancı $f(x)=12x+k$ TL'dir ($x$: teslimat sayısı). $5$ teslimatta kazancı $100$ TL ise kazancının en az $200$ TL olması için en az kaç teslimat yapmalıdır?",
+"o": [
+"$12$",
+"$13$",
+"$15$",
+"$17$",
+"$14$"
+],
+"c": 4,
+"a": "$f(5)=60+k=100$ ise $k=40$. $12x+40\\ge 200$ ise $x\\ge 13{,}33\\ldots$ olur. $x$ tam sayı olduğundan en az $14$ teslimat gerekir."
+},
+{
+"id": "9-0053",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Ali'nin birikimi $150$ TL olup her hafta $25$ TL ekliyor. Bora'nın birikimi $400$ TL olup her hafta $10$ TL ekliyor. Ali'nin birikimi, Bora'nınkini ilk kez kaç hafta sonra geçer?",
+"o": [
+"$17$",
+"$16$",
+"$18$",
+"$20$",
+"$25$"
+],
+"c": 0,
+"a": "$150+25t>400+10t$ ise $15t>250$ ve $t>16{,}67\\ldots$ olur. Tam hafta sayısı olarak ilk değer $17$'dir."
+},
+{
+"id": "9-0136",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "$f(x)=mx+n$ doğrusal fonksiyonu için $f(1)+f(3)=18$ ve $f(5)-f(2)=9$ olduğuna göre $f(10)$ kaçtır?",
+"o": [
+"$30$",
+"$36$",
+"$27$",
+"$39$",
+"$33$"
+],
+"c": 4,
+"a": "$f(5)-f(2)=3m=9$ ise $m=3$. $f(1)+f(3)=4m+2n=18$ ise $12+2n=18$ ve $n=3$. $f(10)=30+3=33$."
+},
+{
+"id": "9-0137",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Boyları $36$ cm olan $A$ mumu saatte $3$ cm, $28$ cm olan $B$ mumu saatte $2$ cm kısalmaktadır. İki mum aynı anda yakılıyor. $A$ mumunun boyu hem $B$ mumundan kısa hem de hâlâ sıfırdan büyük olacak kaç farklı tam saat değeri vardır?",
+"o": [
+"$3$",
+"$4$",
+"$2$",
+"$5$",
+"$6$"
+],
+"c": 0,
+"a": "$A(t)=36-3t$, $B(t)=28-2t$. $36-3t<28-2t$ ise $t>8$. $A(t)>0$ için $t<12$. Bu aralıktaki tam saatler $9,10,11$ olup $3$ tanedir."
+},
+{
+"id": "9-0257",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Bir otoparkta $A$ tarifesinde ilk $3$ saat için toplam $30$ TL alınır, sonraki her saat için $5$ TL eklenir. $B$ tarifesinde her saat için $8$ TL alınır. Park süresi tam saat olarak hesaplanıyor. $A$ tarifesinin $B$ tarifesinden daha ucuz olması için en az kaç saat park edilmelidir?",
+"o": [
+"$10$",
+"$4$",
+"$6$",
+"$5$",
+"$11$"
+],
+"c": 2,
+"a": "$t>3$ için $A$ ücreti $30+5(t-3)=5t+15$ TL'dir. $5t+15<8t$ ise $t>5$ olur. $t\\le3$ için $A=30$ TL, $B=8t\\le24$ olduğundan $A$ ucuz değildir. $t=5$ iken ücretler eşittir; en az $6$ saat gerekir."
+},
+{
+"id": "9-0258",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "$|2x-a|\\le10$ eşitsizliğinin çözüm kümesi $[-1,9]$ olduğuna göre $a$ kaçtır?",
+"o": [
+"$8$",
+"$-1$",
+"$16$",
+"$4$",
+"$9$"
+],
+"c": 0,
+"a": "$-10\\le2x-a\\le10$ ise $\\dfrac{a-10}{2}\\le x\\le\\dfrac{a+10}{2}$. Alt uç $-1$ ise $a-10=-2$, $a=8$. Üst uç için $\\dfrac{8+10}{2}=9$ doğrulanır."
+},
+{
+"id": "9-0259",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Üç internet paketinden $A$ paketi $20$ TL sabit ve GB başına $4$ TL, $B$ paketi $50$ TL sabit ve GB başına $2$ TL, $C$ paketi sınırsız kullanım için $90$ TL'dir. Aylık kullanımı $x$ GB (pozitif tam sayı) olan biri için $B$ paketi üç paket içinde tek başına en ucuz ise $x$ kaç farklı değer alabilir?",
+"o": [
+"$19$",
+"$6$",
+"$4$",
+"$5$",
+"$14$"
+],
+"c": 2,
+"a": "$B<A$ için $50+2x<20+4x$, yani $x>15$. $B<C$ için $50+2x<90$, yani $x<20$. Her ikisi birlikte $15<x<20$; $x=16,17,18,19$ olmak üzere $4$ değer vardır."
+},
+{
+"id": "9-0353",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "$|2x-8|<x$ eşitsizliğini sağlayan kaç farklı $x$ tam sayısı vardır?",
+"o": [
+"$4$",
+"$1$",
+"$5$",
+"$8$",
+"$6$"
+],
+"c": 2,
+"a": "$x\\ge4$ için $2x-8<x$, yani $4\\le x<8$. $x<4$ için $8-2x<x$, yani $\\dfrac83<x<4$. Tam sayılar $3,4,5,6,7$ olup $5$ tanedir."
+},
+{
+"id": "9-0382",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "Şekildeki doğrular, $A$ ve $B$ firmalarının $x$ saatlik hizmet ücretlerini (TL) gösteriyor: $A(x)=50+6x$, $B(x)=110+2x$. İki ücret arasındaki farkın en fazla $20$ TL olduğu kaç farklı $x$ tam sayısı vardır?",
+"o": [
+"$21$",
+"$10$",
+"$9$",
+"$11$",
+"$15$"
+],
+"c": 3,
+"a": "$|A(x)-B(x)|=|4x-60|\\le20$ ise $40\\le4x\\le80$, yani $10\\le x\\le20$. $11$ tam sayı vardır.",
+"sekil": "<svg viewBox=\"0 0 292 216\"><path d=\"M26 186V16M66 186V16M106 186V16M146 186V16M186 186V16M226 186V16M266 186V16M26 186H266M26 169H266M26 152H266M26 135H266M26 118H266M26 101H266M26 84H266M26 67H266M26 50H266M26 33H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"183.5\" x2=\"66\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"106\" y1=\"183.5\" x2=\"106\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"146\" y1=\"183.5\" x2=\"146\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"186\" y1=\"183.5\" x2=\"186\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><line x1=\"226\" y1=\"183.5\" x2=\"226\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><line x1=\"23.5\" y1=\"169\" x2=\"28.5\" y2=\"169\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"172\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"23.5\" y1=\"152\" x2=\"28.5\" y2=\"152\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"155\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"23.5\" y1=\"135\" x2=\"28.5\" y2=\"135\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"138\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">60</text><line x1=\"23.5\" y1=\"118\" x2=\"28.5\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"121\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">80</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">100</text><line x1=\"23.5\" y1=\"84\" x2=\"28.5\" y2=\"84\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"87\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">120</text><line x1=\"23.5\" y1=\"67\" x2=\"28.5\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"70\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">140</text><line x1=\"23.5\" y1=\"50\" x2=\"28.5\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"53\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">160</text><line x1=\"23.5\" y1=\"33\" x2=\"28.5\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"36\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">180</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">200</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"210\" font-size=\"11\" text-anchor=\"end\" fill=\"#141B3F\">Süre (sa)</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Ücret (TL)</text><polyline points=\"26,143.5 266,21.1\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"26,92.5 266,51.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"143.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"31\" y=\"138.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"26\" cy=\"92.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"31\" y=\"87.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "9-0594",
+"konu": "9.2.3",
+"zorluk": 3,
+"s": "$f(x)=|x-1|$ fonksiyonunun grafiği $k$ birim sağa ve $2$ birim aşağı ötelenerek $g$ fonksiyonu elde ediliyor ($k$ pozitif tam sayı). $g(x)\\le3$ eşitsizliğini sağlayan bütün tam sayıların toplamı $99$ olduğuna göre $k$ kaçtır?",
+"o": [
+"$98$",
+"$10$",
+"$8$",
+"$9$",
+"$32$"
+],
+"c": 2,
+"a": "$g(x)=|x-(1+k)|-2$'dir. $g(x)\\le3$ ise $|x-(1+k)|\\le5$ olur; bu, $1+k$ çevresinde simetrik $11$ tam sayı demektir. Toplamları $11(1+k)=99$ olduğundan $1+k=9$ ve $k=8$'dir."
+}
+]

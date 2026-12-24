@@ -1,0 +1,500 @@
+[
+{
+"id": "9-0019",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi bir irrasyonel sayıdır?",
+"o": [
+"$\\sqrt{2}\\cdot\\sqrt{8}$",
+"$\\sqrt{2}+\\sqrt{8}$",
+"$\\sqrt{\\dfrac{9}{4}}$",
+"$\\sqrt[3]{-8}$",
+"$(\\sqrt{3})^{2}$"
+],
+"c": 1,
+"a": "$\\sqrt{2}+\\sqrt{8}=3\\sqrt{2}$ irrasyoneldir. Diğerleri sırasıyla $4$, $\\dfrac{3}{2}$, $-2$ ve $3$ olup rasyoneldir."
+},
+{
+"id": "9-0020",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Aşağıdaki ifadelerden hangisi doğrudur?",
+"o": [
+"$\\mathbb{Z}\\subset\\mathbb{N}$",
+"$\\mathbb{Q}'\\subset\\mathbb{R}$",
+"$\\mathbb{Q}\\cap\\mathbb{Q}'=\\mathbb{R}$",
+"$\\mathbb{Q}'\\subset\\mathbb{Q}$",
+"$\\mathbb{N}\\cup\\mathbb{Z}^{-}=\\mathbb{Q}$"
+],
+"c": 1,
+"a": "İrrasyonel sayılar gerçek sayıların bir alt kümesidir. Diğer ifadelerde $\\mathbb{N}\\subset\\mathbb{Z}$, $\\mathbb{Q}\\cap\\mathbb{Q}'=\\emptyset$ ve $\\mathbb{N}\\cup\\mathbb{Z}^{-}=\\mathbb{Z}$ olduğundan yanlıştırlar."
+},
+{
+"id": "9-0086",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "$\\sqrt{10}$ ile $\\sqrt{40}$ sayıları arasında kaç tane tam sayı vardır?",
+"o": [
+"$2$",
+"$3$",
+"$4$",
+"$5$",
+"$6$"
+],
+"c": 1,
+"a": "$3<\\sqrt{10}<4$ ve $6<\\sqrt{40}<7$ olduğundan aradaki tam sayılar $4,5,6$ olup $3$ tanedir."
+},
+{
+"id": "9-0093",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi tam sayıdır fakat doğal sayı DEĞİLDİR?",
+"o": [
+"$\\sqrt{16}$",
+"$\\dfrac{18}{3}$",
+"$2^{0}$",
+"$\\sqrt{25}-8$",
+"$\\dfrac{0}{5}$"
+],
+"c": 3,
+"a": "$\\sqrt{25}-8=5-8=-3$ negatif bir tam sayıdır. Diğerleri $4$, $6$, $1$ ve $0$ olup doğal sayıdır."
+},
+{
+"id": "9-0094",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "$\\sqrt{16}$, $-\\dfrac{3}{4}$, $0{,}\\overline{2}$, $\\pi$, $-5$ ve $\\sqrt{7}$ sayılarından kaç tanesi rasyonel sayıdır?",
+"o": [
+"$4$",
+"$2$",
+"$3$",
+"$5$",
+"$6$"
+],
+"c": 0,
+"a": "$\\sqrt{16}=4$, $-\\dfrac{3}{4}$, $0{,}\\overline{2}=\\dfrac{2}{9}$ ve $-5$ rasyoneldir. $\\pi$ ve $\\sqrt{7}$ irrasyoneldir. Toplam $4$ tanedir."
+},
+{
+"id": "9-0173",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Sayı doğrusunda $K$ ve $L$ noktaları gösterilmiştir. $K$ ile $L$ arasında kaç tane tam sayı vardır?",
+"o": [
+"$2$",
+"$4$",
+"$12$",
+"$3$",
+"$5$"
+],
+"c": 3,
+"a": "$K=-1{,}75$ ve $L=1{,}25$'tir. Aralarındaki tam sayılar $-1$, $0$ ve $1$'dir; $3$ tanedir.",
+"sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"85\" y1=\"35\" x2=\"85\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"85\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"150\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"215\" y1=\"35\" x2=\"215\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"36.2\" y1=\"37\" x2=\"36.2\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"52.5\" y1=\"37\" x2=\"52.5\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"68.8\" y1=\"37\" x2=\"68.8\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"101.2\" y1=\"37\" x2=\"101.2\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"117.5\" y1=\"37\" x2=\"117.5\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"133.8\" y1=\"37\" x2=\"133.8\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"166.2\" y1=\"37\" x2=\"166.2\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"182.5\" y1=\"37\" x2=\"182.5\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"198.8\" y1=\"37\" x2=\"198.8\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"231.2\" y1=\"37\" x2=\"231.2\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"247.5\" y1=\"37\" x2=\"247.5\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"263.8\" y1=\"37\" x2=\"263.8\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"36.2\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"36.2\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"231.2\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"231.2\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "9-0174",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Aşağıdaki kümelerden hangisi toplama işlemine göre kapalıdır?",
+"o": [
+"$\\{-1,\\,0,\\,1\\}$ kümesi",
+"Tek tam sayılar kümesi",
+"Asal sayılar kümesi",
+"İrrasyonel sayılar kümesi",
+"Çift tam sayılar kümesi"
+],
+"c": 4,
+"a": "İki çift tam sayının toplamı $2m+2n=2(m+n)$ biçiminde çifttir. Diğerlerinde karşıt örnek vardır: tek sayılarda $3+5=8$, $\\{-1,0,1\\}$ kümesinde $1+1=2$, irrasyonellerde $\\sqrt{2}+(-\\sqrt{2})=0$, asallarda $3+5=8$."
+},
+{
+"id": "9-0175",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Tabloda beş öğrencinin söylediği sayılar verilmiştir. Hangi öğrencinin söylediği sayı $2$ ile $3$ arasındadır?",
+"o": [
+"Ece",
+"Bora",
+"Cem",
+"Dilek",
+"Ali"
+],
+"c": 2,
+"a": "$\\dfrac{11}{4}=2{,}75$ sayısı $2$ ile $3$ arasındadır. $\\dfrac{4}{3}<2$, $\\sqrt{10}>\\sqrt{9}=3$ ve $\\dfrac{13}{4}=3{,}25>3$'tür. $2$ ise aralığın ucudur, arada değildir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Söylediği sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ali</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4/3</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Bora</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">√10</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Cem</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11/4</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Dilek</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ece</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13/4</text></svg>"
+},
+{
+"id": "9-0360",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "$f(x)=\\sqrt3\\,x$ fonksiyonunda aşağıdaki $x$ değerlerinden hangisi için $f(x)$ bir rasyonel sayı olur?",
+"o": [
+"$2$",
+"$\\dfrac13$",
+"$\\sqrt6$",
+"$\\sqrt3+1$",
+"$\\sqrt{12}$"
+],
+"c": 4,
+"a": "$f(\\sqrt{12})=\\sqrt3\\cdot\\sqrt{12}=\\sqrt{36}=6$ olup rasyoneldir. Öteki değerlerde sonuç irrasyoneldir."
+},
+{
+"id": "9-0747",
+"konu": "9.1.3",
+"zorluk": 1,
+"s": "Dik açısı $A$'da olan üçgende $|AB|=|AC|=4$ cm ve $|BC|=a$ cm'dir. $a$ sayısı için hangisi doğrudur?",
+"o": [
+"İrrasyoneldir ve $5$ ile $6$ arasındadır.",
+"İrrasyoneldir ve $16$ ile $17$ arasındadır.",
+"Rasyoneldir; çünkü dik kenarlar doğal sayıdır.",
+"Rasyoneldir ve $8$'e eşittir.",
+"Doğal sayıdır ve $32$'ye eşittir."
+],
+"c": 0,
+"a": "$|BC|=\\sqrt{4^2+4^2}=\\sqrt{32}=4\\sqrt2$. Bu sayı irrasyoneldir; $25<32<36$ olduğundan $5$ ile $6$ arasındadır.",
+"sekil": "<svg viewBox=\"-8 0 260 242\"><line x1=\"24\" y1=\"218\" x2=\"220\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"218\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"32,218 32,210 24,210\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "9-0008",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$\\dfrac{\\sqrt{12}}{\\sqrt{3}}-\\dfrac{1}{2}$ sayısını içeren en küçük küme aşağıdakilerden hangisidir?",
+"o": [
+"$\\mathbb{Z}$",
+"$\\mathbb{Q}$",
+"$\\mathbb{R}$",
+"$\\mathbb{N}$",
+"$\\mathbb{Q}'$"
+],
+"c": 1,
+"a": "$\\dfrac{\\sqrt{12}}{\\sqrt{3}}=2$ olduğundan sayı $2-\\dfrac{1}{2}=\\dfrac{3}{2}$ olur. Tam sayı değil, rasyonel sayıdır."
+},
+{
+"id": "9-0021",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$0{,}\\overline{3}+0{,}1\\overline{6}$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{4}{9}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{7}{15}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 3,
+"a": "$0{,}\\overline{3}=\\dfrac{3}{9}=\\dfrac{1}{3}$ ve $0{,}1\\overline{6}=\\dfrac{16-1}{90}=\\dfrac{1}{6}$ olur. Toplam $\\dfrac{1}{3}+\\dfrac{1}{6}=\\dfrac{1}{2}$."
+},
+{
+"id": "9-0022",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$\\sqrt{4}$, $\\sqrt{5}$, $\\pi$, $0{,}\\overline{7}$, $\\sqrt[3]{9}$ ve $\\sqrt{\\dfrac{1}{4}}$ sayılarından kaç tanesi irrasyoneldir?",
+"o": [
+"$1$",
+"$2$",
+"$4$",
+"$3$",
+"$5$"
+],
+"c": 3,
+"a": "$\\sqrt{4}=2$, $0{,}\\overline{7}=\\dfrac{7}{9}$ ve $\\sqrt{\\dfrac{1}{4}}=\\dfrac{1}{2}$ rasyoneldir. $\\sqrt{5}$, $\\pi$ ve $\\sqrt[3]{9}$ irrasyonel olduğundan $3$ tanedir."
+},
+{
+"id": "9-0024",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$-\\sqrt{9}$, $\\dfrac{12}{4}$, $\\dfrac{7}{2}$, $\\sqrt{8}$, $\\sqrt[3]{-1}$ ve $0$ sayılarından kaç tanesi negatif tam sayıdır?",
+"o": [
+"$1$",
+"$3$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 4,
+"a": "Sayılar sırasıyla $-3$, $3$, $\\dfrac{7}{2}$, $2\\sqrt{2}$, $-1$ ve $0$'dır. Negatif tam sayılar $-3$ ve $-1$ olduğundan cevap $2$'dir."
+},
+{
+"id": "9-0087",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$\\dfrac{2}{5}$ ile $\\dfrac{3}{5}$ arasında, $\\dfrac{m}{20}$ biçiminde yazılabilen ($m$ tam sayı) kaç tane sayı vardır?",
+"o": [
+"$3$",
+"$2$",
+"$4$",
+"$5$",
+"$6$"
+],
+"c": 0,
+"a": "$\\dfrac{2}{5}=\\dfrac{8}{20}$ ve $\\dfrac{3}{5}=\\dfrac{12}{20}$ olduğundan $8<m<12$ olmalıdır. $m=9,10,11$ olup $3$ sayı vardır."
+},
+{
+"id": "9-0088",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$a$ rasyonel, $b$ irrasyonel ve $a\\neq 0$ olmak üzere aşağıdakilerden hangisi her zaman irrasyonel bir sayıdır?",
+"o": [
+"$b\\cdot(-b)$",
+"$b^{2}$",
+"$\\dfrac{b}{b}$",
+"$a+b$",
+"$a\\cdot a$"
+],
+"c": 3,
+"a": "Rasyonel ile irrasyonel sayının toplamı her zaman irrasyoneldir. $b^{2}$ ve $b\\cdot(-b)$ için $b=\\sqrt{2}$ alınırsa rasyonel sonuç çıkar; $\\dfrac{b}{b}=1$ ve $a\\cdot a$ rasyoneldir."
+},
+{
+"id": "9-0089",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$a=\\dfrac{3}{7}$, $b=0{,}43$, $c=\\dfrac{2}{5}$ ve $d=0{,}\\overline{4}$ sayılarının küçükten büyüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+"o": [
+"$a<c<b<d$",
+"$c<b<a<d$",
+"$c<a<d<b$",
+"$d<c<a<b$",
+"$c<a<b<d$"
+],
+"c": 4,
+"a": "Ondalık değerler: $a\\approx 0{,}4286$, $b=0{,}43$, $c=0{,}4$, $d=0{,}444\\ldots$. Sıralama $0{,}4<0{,}4286<0{,}43<0{,}444$, yani $c<a<b<d$."
+},
+{
+"id": "9-0090",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$\\sqrt{12n}$ sayısının rasyonel olması için $n$ pozitif tam sayısı en az kaç olabilir?",
+"o": [
+"$2$",
+"$4$",
+"$3$",
+"$6$",
+"$12$"
+],
+"c": 2,
+"a": "$12n=2^{2}\\cdot 3\\cdot n$ tam kare olmalıdır. $3$'ün üssü tek olduğundan $n$ en az $3$ olmalıdır; $12\\cdot 3=36$ ve $\\sqrt{36}=6$."
+},
+{
+"id": "9-0091",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "Aşağıdaki sayı kümelerinden hangisi çarpma işlemine göre kapalı DEĞİLDİR?",
+"o": [
+"$\\mathbb{N}$",
+"$\\mathbb{Z}$",
+"$\\mathbb{Q}$",
+"$\\mathbb{R}$",
+"$\\mathbb{Q}'$ (irrasyonel sayılar)"
+],
+"c": 4,
+"a": "$\\sqrt{2}\\cdot\\sqrt{2}=2$ olup $2$ irrasyonel değildir. Bu nedenle irrasyonel sayılar çarpmaya göre kapalı değildir."
+},
+{
+"id": "9-0092",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$\\dfrac{1}{3}$ ile $\\dfrac{1}{2}$ arasında bulunan rasyonel sayı aşağıdakilerden hangisidir?",
+"o": [
+"$\\dfrac{1}{6}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{7}{12}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 1,
+"a": "$\\dfrac{1}{3}\\approx 0{,}33$ ve $\\dfrac{1}{2}=0{,}5$ olup $\\dfrac{2}{5}=0{,}4$ bu iki sayının arasındadır. Diğerleri aralığın dışındadır."
+},
+{
+"id": "9-0095",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$0{,}\\overline{45}$ sayısı sadeleşmiş $\\dfrac{a}{b}$ kesri olarak yazılırsa $a+b$ kaçtır?",
+"o": [
+"$14$",
+"$18$",
+"$16$",
+"$45$",
+"$144$"
+],
+"c": 2,
+"a": "$0{,}\\overline{45}=\\dfrac{45}{99}=\\dfrac{5}{11}$ olur. $a+b=5+11=16$."
+},
+{
+"id": "9-0176",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "“İki irrasyonel sayının toplamı her zaman irrasyoneldir.” önermesinin yanlış olduğunu göstermek için aşağıdaki sayı çiftlerinden hangisi karşıt örnek olarak kullanılabilir?",
+"o": [
+"$\\sqrt{2}$ ve $\\sqrt{3}$",
+"$2+\\sqrt{3}$ ve $5-\\sqrt{2}$",
+"$2+\\sqrt{3}$ ve $5-\\sqrt{3}$",
+"$3+\\sqrt{2}$ ve $\\sqrt{2}$",
+"$\\sqrt{5}$ ve $\\pi$"
+],
+"c": 2,
+"a": "$(2+\\sqrt{3})+(5-\\sqrt{3})=7$ rasyoneldir; iki sayı da irrasyonel olduğundan bu çift önermeyi çürütür. Diğer çiftlerin toplamı irrasyoneldir."
+},
+{
+"id": "9-0177",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "“$n$ tek tam sayı ise $n^{2}$ de tek sayıdır.” önermesinin ispatında $n=2k+1$ ($k$ tam sayı) yazılıyor: I. $n^{2}=(2k+1)^{2}=4k^{2}+1$ II. $4k^{2}+1=2\\cdot(2k^{2})+1$ III. $2k^{2}$ bir tam sayı olduğundan $n^{2}$ tek sayıdır. Bu ispatta hata hangi adımdadır?",
+"o": [
+"Yalnız I",
+"Yalnız II",
+"Yalnız III",
+"I ve II",
+"Hata yoktur"
+],
+"c": 0,
+"a": "$(2k+1)^{2}=4k^{2}+4k+1$ olmalıdır; I. adımda $4k$ terimi unutulmuştur. Doğru ispat: $4k^{2}+4k+1=2(2k^{2}+2k)+1$."
+},
+{
+"id": "9-0178",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$x$ pozitif bir rasyonel sayı olmak üzere aşağıdaki sayılardan hangisi her zaman rasyoneldir?",
+"o": [
+"$\\dfrac{x}{\\sqrt{2}}$",
+"$x^{2}-\\dfrac{1}{x}$",
+"$x+\\sqrt{3}$",
+"$\\sqrt{x}$",
+"$x\\cdot\\sqrt{2}$"
+],
+"c": 1,
+"a": "$x$ rasyonel olduğundan $x^{2}$ ve $\\dfrac{1}{x}$ rasyoneldir; farkları da rasyoneldir. $x=2$ için $\\sqrt{x}$ irrasyoneldir. Diğer üç ifade, $x\\neq0$ rasyonel sayısı ile bir irrasyonelin çarpımı, toplamı ya da oranı olduğundan irrasyoneldir."
+},
+{
+"id": "9-0179",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$a<b$ olan iki rasyonel sayı için aşağıdakilerden hangisi her zaman $a$ ile $b$ arasında bulunur?",
+"o": [
+"$b-a$",
+"$a+b$",
+"$a\\cdot b$",
+"$\\dfrac{a}{2}+b$",
+"$\\dfrac{a+b}{2}$"
+],
+"c": 4,
+"a": "$a<b$ ise $a=\\dfrac{a+a}{2}<\\dfrac{a+b}{2}<\\dfrac{b+b}{2}=b$ olur. Diğerleri $a=1$, $b=2$ için çürür: $a+b=3$, $a\\cdot b=2$, $b-a=1$, $\\dfrac{a}{2}+b=2{,}5$."
+},
+{
+"id": "9-0371",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "“$a$ ve $b$ irrasyonel sayılar ise $(a+b)^2$ de irrasyoneldir.” önermesinin YANLIŞ olduğunu gösteren örnek aşağıdakilerden hangisidir?",
+"o": [
+"$a=\\sqrt5,\\ b=-\\sqrt5$",
+"$a=1+\\sqrt2,\\ b=\\sqrt2$",
+"$a=\\sqrt2,\\ b=\\sqrt3$",
+"$a=2,\\ b=-2$",
+"$a=\\sqrt2,\\ b=\\sqrt6$"
+],
+"c": 0,
+"a": "$\\sqrt5$ ve $-\\sqrt5$ irrasyoneldir; toplamları $0$, karesi $0$ olup rasyoneldir. Bu, önermeye karşıt örnektir."
+},
+{
+"id": "9-0372",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$A$, $|2x-3|\\le5$ eşitsizliğinin gerçek sayılardaki çözüm kümesidir. I. $A$'da $6$ tam sayı vardır. II. $A$'da $4$'ten küçük olanların en büyüğü olan bir rasyonel sayı vardır. III. $A$'da sonsuz çoklukta irrasyonel sayı vardır. Hangileri doğrudur?",
+"o": [
+"II ve III",
+"Yalnız I",
+"I ve III",
+"I, II ve III",
+"I ve II"
+],
+"c": 2,
+"a": "$A=[-1,4]$ olup $-1,0,1,2,3,4$ altı tam sayıdır. Rasyonel sayılar yoğun olduğundan II yanlıştır. III doğrudur."
+},
+{
+"id": "9-0484",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "Aşağıdakilerden hangisi $\\sqrt3$ ile $\\sqrt5$ arasında bulunan bir irrasyonel sayıdır?",
+"o": [
+"$\\sqrt{15}$",
+"$\\sqrt4$",
+"$\\dfrac{\\sqrt3+\\sqrt5}{2}$",
+"$\\sqrt2$",
+"$\\sqrt8$"
+],
+"c": 2,
+"a": "İki sayının ortalaması aralarındadır: $\\dfrac{\\sqrt3+\\sqrt5}{2}\\approx1{,}98$ olup irrasyoneldir. $\\sqrt4=2$ aralıktadır ama rasyoneldir."
+},
+{
+"id": "9-0489",
+"konu": "9.1.3",
+"zorluk": 2,
+"s": "$a=\\sqrt7-2$ olduğuna göre aşağıdaki ifadelerden hangisi bir rasyonel sayıdır?",
+"o": [
+"$a+\\sqrt7$",
+"$a\\cdot(a+4)$",
+"$a^2$",
+"$a\\cdot(a-4)$",
+"$a+2$"
+],
+"c": 1,
+"a": "$a+4=\\sqrt7+2$'dir. $(\\sqrt7-2)(\\sqrt7+2)=7-4=3$ olup rasyoneldir."
+},
+{
+"id": "9-0023",
+"konu": "9.1.3",
+"zorluk": 3,
+"s": "$n$ bir doğal sayı olmak üzere $\\sqrt{n}$ irrasyonel ve $5<\\sqrt{n}<6$ ise $n$ kaç farklı değer alır?",
+"o": [
+"$8$",
+"$9$",
+"$11$",
+"$12$",
+"$10$"
+],
+"c": 4,
+"a": "$25<n<36$ olduğundan $n\\in\\{26,27,\\dots,35\\}$ olup $10$ sayıdır. Aralıkta tam kare yoktur, hepsi uygundur."
+},
+{
+"id": "9-0085",
+"konu": "9.1.3",
+"zorluk": 3,
+"s": "$a$ ve $b$ rasyonel sayılar olmak üzere $(2+\\sqrt{3})^{2}=a+b\\sqrt{3}$ ise $a\\cdot b$ kaçtır?",
+"o": [
+"$7$",
+"$11$",
+"$14$",
+"$28$",
+"$21$"
+],
+"c": 3,
+"a": "$(2+\\sqrt{3})^{2}=4+4\\sqrt{3}+3=7+4\\sqrt{3}$ olur. $a=7$ ve $b=4$ olduğundan $a\\cdot b=28$."
+},
+{
+"id": "9-0180",
+"konu": "9.1.3",
+"zorluk": 3,
+"s": "$a$ ve $b$ rasyonel sayılar olmak üzere $(2a-3)+(b+4)\\sqrt{7}=0$ eşitliği sağlanıyorsa $a\\cdot b$ kaçtır?",
+"o": [
+"$-12$",
+"$6$",
+"$12$",
+"$-\\dfrac{5}{2}$",
+"$-6$"
+],
+"c": 4,
+"a": "$b+4\\neq0$ olsaydı $\\sqrt{7}=-\\dfrac{2a-3}{b+4}$ rasyonel olurdu; bu mümkün değildir. Bu yüzden $b+4=0$ ve $2a-3=0$: $b=-4$, $a=\\dfrac{3}{2}$. Buradan $a\\cdot b=-6$ bulunur."
+},
+{
+"id": "9-0181",
+"konu": "9.1.3",
+"zorluk": 3,
+"s": "$n$ bir tam sayı olmak üzere ardışık dört tek sayının toplamı $(2n+1)+(2n+3)+(2n+5)+(2n+7)$ ile yazılır. Bu toplam her $n$ tam sayısı için hangi en büyük pozitif tam sayıya tam bölünür?",
+"o": [
+"$4$",
+"$2$",
+"$24$",
+"$16$",
+"$8$"
+],
+"c": 4,
+"a": "Toplam $8n+16=8(n+2)$'dir. $n+2$ her tam sayı değerini alabildiğinden toplam her zaman $8$'e bölünür. $n=0$ için $16$ ve $n=1$ için $24$ olduğundan ortak bölenlerin en büyüğü $8$'dir."
+}
+]

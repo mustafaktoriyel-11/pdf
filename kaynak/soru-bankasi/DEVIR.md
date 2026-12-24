@@ -31,7 +31,14 @@ Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriy
 6. Partinin hepsi birden: `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, hiçbir şey yazmaz), onaydan sonra aynı komut `--yayinla` ile. Yazıları açar, sınıf sayfasındaki "Soru bankası" kartlarını ekler, main'i eşitler. Her satır `TAMAM` olmalı.
 7. WebFetch ile bir yazıya ve sınıf sayfasına bak. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console'da dizine ekleyecek).
 
+## Modülde de düzeltilecekler (odak deposu, bu işten ayrı)
+- 9-0127, 9-0111, 9-0074, 9-0585: "hangi aralıkta" kökünde birden çok doğru şık var; yeni kökler konu dosyalarındaki `DUZELT`'te.
+
+## İş bölümü (Mustafa, 24 Aralık: kota az gitsin)
+- Haiku soruları cevap anahtarını görmeden çözer; Sonnet konu dosyasını doldurur, şekilleri denetler; ana model yalnız uyuşmayanlara ve son görüntülere bakar.
+
 ## Dikkat
+- "Hangi aralıkta" sorularında alt aralık olan şık da doğru sayılır; kökü "en geniş aralık" yap.
 - `latex.py` tanımadığı komutta hata verir; komutu tabloya ekle, elle HTML yazma.
 - `ADRES` Türkçe harfsiz ve en çok 39 harf (Blogger ı'yı siler, uzunu keser).
 - `9-mutlak-deger` için `uret.py`'yi `--cikti`'siz çalıştırma: yayındaki sürüm eski üreticiyle çıktı, kaynak dosyası canlıyla aynı kalmalı.
@@ -45,8 +52,8 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | Parti | Konular (no, ad, soru) | Durum |
 |---|---|---|
 | 0 | 9.2.2 mutlak değer 40 | yayında, 23 Aralık |
-| 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | sırada (6 Ocak yazılısı) |
-| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | 6 Ocak yazılısı |
+| 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | hazır, Mustafa’nın yayın onayını bekliyor (24 Aralık) |
+| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | hazır, yayın onayını bekliyor (24 Aralık) |
 | 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | 2. yazılı |
 | 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | 2. yazılı |
 | 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | 2. yazılı |

@@ -1,0 +1,615 @@
+[
+{
+"id": "9-0004",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$A=(-3,5]$ ve $B=[1,8)$ kümeleri için $A\\cap B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[1,5]$",
+"$(1,5]$",
+"$[1,5)$",
+"$(-3,8)$",
+"$[-3,8]$"
+],
+"c": 0,
+"a": "Ortak elemanlar $1\\le x\\le 5$ aralığındadır. $1$ sayısı $B$'ye, $5$ sayısı $A$'ya dahildir; sonuç $[1,5]$."
+},
+{
+"id": "9-0016",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$A=(-\\infty,3)$ ve $B=[1,6]$ için $A\\cup B$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(-\\infty,6)$",
+"$(-\\infty,6]$",
+"$[1,3)$",
+"$(-\\infty,1)$",
+"$[3,6]$"
+],
+"c": 1,
+"a": "$A$ kümesi $3$'ten küçük tüm sayıları, $B$ kümesi $1$ ile $6$ arasındaki sayıları ($6$ dahil) içerir. Birleşim $(-\\infty,6]$ olur."
+},
+{
+"id": "9-0076",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$-3\\le x<6$ koşulunu sağlayan gerçek sayıların kümesinin aralık gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$(-3,6)$",
+"$(-3,6]$",
+"$[-3,6]$",
+"$[6,-3)$",
+"$[-3,6)$"
+],
+"c": 4,
+"a": "$-3$ dahil olduğundan sol uç köşeli, $6$ dahil olmadığından sağ uç yuvarlak parantezdir: $[-3,6)$."
+},
+{
+"id": "9-0079",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$A=(-\\infty,4]$ ve $B=(1,\\infty)$ kümeleri için $A\\cap B$ aşağıdakilerden hangisidir?",
+"o": [
+"$(1,4]$",
+"$[1,4]$",
+"$[1,4)$",
+"$(1,4)$",
+"$(-\\infty,\\infty)$"
+],
+"c": 0,
+"a": "Ortak elemanlar hem $x\\le 4$ hem $x>1$ koşulunu sağlar: $1<x\\le 4$, yani $(1,4]$."
+},
+{
+"id": "9-0084",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$A=[2,7)$ ve $B=(4,9]$ kümeleri için $A\\cup B$ aşağıdakilerden hangisidir?",
+"o": [
+"$(4,7)$",
+"$[2,9)$",
+"$[2,9]$",
+"$(2,9]$",
+"$(2,9)$"
+],
+"c": 2,
+"a": "$A$ kümesi $2$ ile $7$ arasını ($2$ dahil), $B$ kümesi $4$ ile $9$ arasını ($9$ dahil) kapsar. Birleşim $2$'den $9$'a kadar kesintisizdir ve her iki uç da dahildir: $[2,9]$."
+},
+{
+"id": "9-0162",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Şekilde gösterilen aralığa ait olmayan sayı aşağıdakilerden hangisidir?",
+"o": [
+"$3$",
+"$-\\dfrac{3}{2}$",
+"$0$",
+"$\\sqrt{8}$",
+"$-2$"
+],
+"c": 4,
+"a": "Aralık $(-2,3]$'tür. Sol uç açık olduğundan $-2$ aralığa ait değildir. $3$ kapalı uçtur. $-\\dfrac{3}{2}$, $0$ ve $\\sqrt{8}\\approx2{,}83$ sayıları $-2$ ile $3$ arasındadır.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"79.3\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87.3\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"56.7\" y1=\"32\" x2=\"56.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><text x=\"83.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"110\" y1=\"32\" x2=\"110\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"110\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"136.7\" y1=\"32\" x2=\"136.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"136.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"163.3\" y1=\"32\" x2=\"163.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"190\" y1=\"32\" x2=\"190\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"216.7\" y1=\"32\" x2=\"216.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"216.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"243.3\" y1=\"32\" x2=\"243.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"243.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"87.3\" y1=\"36\" x2=\"216.7\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"83.3\" cy=\"36\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"216.7\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0163",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Bir soğuk hava deposunun sıcaklığı $-18^\\circ$C'ye eşit ya da daha yüksek, $-4^\\circ$C'den ise daha düşük tutulmaktadır. Sıcaklığın alabileceği değerler aşağıdaki aralıklardan hangisiyle gösterilir?",
+"o": [
+"$(-18,-4]$",
+"$[-18,\\infty)$",
+"$(-18,-4)$",
+"$[-18,-4]$",
+"$[-18,-4)$"
+],
+"c": 4,
+"a": "Alt sınır dahildir (kapalı uç), $-4$ ise dahil değildir (açık uç): $[-18,-4)$."
+},
+{
+"id": "9-0164",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Şekilde gösterilen aralığa ait her $x$ gerçek sayısı için aşağıdakilerden hangisi her zaman doğrudur?",
+"o": [
+"$x\\ge0$",
+"$x>-2$",
+"$x\\ge-1$",
+"$x\\le4$",
+"$x<5$"
+],
+"c": 4,
+"a": "Aralık $[-2,5)$'tir. Her $x$ için $x<5$ doğrudur. $4{,}5$ için $x\\le4$, $-2$ için $x>-2$, $-1$ için $x\\ge0$ ve $-2$ için $x\\ge-1$ yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"222.4\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"230.4\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"51.8\" y1=\"32\" x2=\"51.8\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.8\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"73.6\" y1=\"32\" x2=\"73.6\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"73.6\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"95.5\" y1=\"32\" x2=\"95.5\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95.5\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"117.3\" y1=\"32\" x2=\"117.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"117.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"139.1\" y1=\"32\" x2=\"139.1\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"139.1\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"160.9\" y1=\"32\" x2=\"160.9\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160.9\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"182.7\" y1=\"32\" x2=\"182.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"204.5\" y1=\"32\" x2=\"204.5\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"204.5\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"226.4\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"248.2\" y1=\"32\" x2=\"248.2\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"248.2\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"73.6\" y1=\"36\" x2=\"222.4\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"73.6\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"226.4\" cy=\"36\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0209",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$f(x)=x+2$ fonksiyonunun tanım kümesi $A=[-1,3)$, görüntü kümesi $B$ olduğuna göre $A\\cap B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-1,5)$",
+"$[1,3)$",
+"$[-1,1)$",
+"$(1,3)$",
+"$[1,5)$"
+],
+"c": 1,
+"a": "$f$ artandır; $f(-1)=1$ (dahil) ve $x=3$ için $5$ (dahil değil) olduğundan $B=[1,5)$'tir. $[-1,3)\\cap[1,5)=[1,3)$ bulunur."
+},
+{
+"id": "9-0359",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Şekildeki üçgende uzunluklar cm cinsindendir. $x$'in alabileceği gerçek sayı değerlerinin kümesi $B$ ve $A=[5,\\,14)$ olduğuna göre $A\\cap B$ kümesinde kaç tam sayı vardır?",
+"o": [
+"$6$",
+"$9$",
+"$10$",
+"$5$",
+"$7$"
+],
+"c": 0,
+"a": "Üçgen eşitsizliğinden $3<x<11$, yani $B=(3,11)$. $A\\cap B=[5,11)$ olup tam sayılar $5$'ten $10$'a $6$ tanedir.",
+"sekil": "<svg viewBox=\"-1 0 260 150.4\"><line x1=\"74.8\" y1=\"22\" x2=\"24\" y2=\"113.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"113.8\" x2=\"234\" y2=\"113.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"113.8\" x2=\"74.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"74.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"64.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"113.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"127.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"113.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"127.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"38.4\" y=\"61.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"160.6\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"129\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text></svg>"
+},
+{
+"id": "9-0477",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "$\\left[-\\sqrt5,\\ \\sqrt{17}\\right]$ kapalı aralığında kaç tane tam sayı vardır?",
+"o": [
+"$6$",
+"$8$",
+"$9$",
+"$7$",
+"$5$"
+],
+"c": 3,
+"a": "$-3<-\\sqrt5<-2$ ve $4<\\sqrt{17}<5$'tir. Aralıktaki tam sayılar $-2$'den $4$'e kadar $7$ tanedir."
+},
+{
+"id": "9-0585",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Şekildeki ikizkenar üçgende $|AB|=|AC|$'dir. $|BC|<|AB|$ olduğuna göre $A$ açısının derece ölçüsü $x$ hangi aralıktadır?",
+"o": [
+"$(0,\\,60]$",
+"$(0,\\,90)$",
+"$(0,\\,60)$",
+"$(0,\\,180)$",
+"$(60,\\,180)$"
+],
+"c": 2,
+"a": "$|BC|<|AB|$ ise karşı açılar için $x<\\dfrac{180-x}{2}$ olur. Buradan $3x<180$, yani $0<x<60$ bulunur.",
+"sekil": "<svg viewBox=\"-43 0 260 200\"><line x1=\"87\" y1=\"22\" x2=\"24\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"176\" x2=\"150\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"176\" x2=\"87\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50.9\" y1=\"97.1\" x2=\"60.1\" y2=\"100.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"113.9\" y1=\"100.9\" x2=\"123.1\" y2=\"97.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"87\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"97\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "9-0746",
+"konu": "9.1.2",
+"zorluk": 1,
+"s": "Şekildeki $A$ aralığı $x$ ekseni üzerinde düşünülüyor. $A$'nın $y$ eksenine göre yansıması $B$ aralığı olduğuna göre $A\\cap B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-5,\\,5]$",
+"$[-5,\\,2]$",
+"$[-2,\\,2]$",
+"$[2,\\,5]$",
+"$[-5,\\,-2]$"
+],
+"c": 2,
+"a": "$B=[-5,\\,2]$ olur. $A=[-2,\\,5]$ ile ortak kısım $[-2,\\,2]$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−6</text><line x1=\"50\" y1=\"32\" x2=\"50\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"50\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"70\" y1=\"32\" x2=\"70\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"70\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"90\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"110\" y1=\"32\" x2=\"110\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"110\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"130\" y1=\"32\" x2=\"130\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"130\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"150\" y1=\"32\" x2=\"150\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"170\" y1=\"32\" x2=\"170\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"190\" y1=\"32\" x2=\"190\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"210\" y1=\"32\" x2=\"210\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"210\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"230\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"250\" y1=\"32\" x2=\"250\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"110\" y1=\"36\" x2=\"250\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"110\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"250\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"6\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "9-0005",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Sayı doğrusunda gösterilen aralık aşağıdakilerden hangisidir?",
+"o": [
+"$[-2,4]$",
+"$(-2,4)$",
+"$(-2,4]$",
+"$[-2,4)$",
+"$(-\\infty,4]$"
+],
+"c": 2,
+"a": "$-2$ noktası içi boş (dahil değil), $4$ noktası içi dolu (dahil) olduğundan aralık $(-2,4]$ olur.",
+"sekil": "<svg viewBox=\"0 0 220 64\"><line x1=\"10\" y1=\"35\" x2=\"210\" y2=\"35\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"50\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"70\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"90\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"110\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"130\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"210\" y1=\"30\" x2=\"210\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"210\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"70\" y1=\"35\" x2=\"190\" y2=\"35\" stroke=\"#1E3BD6\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"35\" r=\"4.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"35\" r=\"4.5\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "9-0017",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=[-2,5)$ ve $B=(1,9]$ için $A\\setminus B$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[-2,1)$",
+"$[-2,1]$",
+"$(-2,1]$",
+"$(1,5)$",
+"$[5,9]$"
+],
+"c": 1,
+"a": "$A$'nın $B$'de bulunmayan elemanları $-2\\le x\\le 1$ olanlardır. $1\\notin B$ olduğundan $1$ dahildir; sonuç $[-2,1]$."
+},
+{
+"id": "9-0073",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=[1,a)$ ve $B=(3,9]$ olmak üzere $A\\cap B=(3,7)$ ise $a$ kaçtır?",
+"o": [
+"$7$",
+"$3$",
+"$6$",
+"$8$",
+"$9$"
+],
+"c": 0,
+"a": "$A\\cap B$ kümesinin sağ ucu $7$ ve dahil değil; bu uç $A$'dan gelir. $B$ kümesi $9$'a kadar uzandığından $A$'nın üst sınırı $a=7$ olmalıdır."
+},
+{
+"id": "9-0074",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$(2k-1,\\,k+6]$ aralığının boş küme olmaması için $k$ hangi aralıkta olmalıdır?",
+"o": [
+"$(-\\infty,7]$",
+"$(-\\infty,7)$",
+"$(7,\\infty)$",
+"$[7,\\infty)$",
+"$(-\\infty,5)$"
+],
+"c": 1,
+"a": "Aralığın boş olmaması için sol uç sağ uçtan küçük olmalıdır: $2k-1<k+6$ ise $k<7$. Aralık $(-\\infty,7)$."
+},
+{
+"id": "9-0077",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Sayı doğrusunda taralı gösterilen kümenin aralık gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$(-3,0]\\cup[2,5)$",
+"$[-3,0]\\cup[2,5]$",
+"$(-3,0)\\cup(2,5)$",
+"$[-3,0)\\cup(2,5]$",
+"$[-3,5]$"
+],
+"c": 3,
+"a": "$-3$ ve $5$ noktaları dolu (dahil), $0$ ve $2$ noktaları boş (dahil değil) olduğundan küme $[-3,0)\\cup(2,5]$ olur.",
+"sekil": "<svg viewBox=\"0 0 240 70\"><line x1=\"10\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"35\" x2=\"20.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-4</text><line x1=\"40.0\" y1=\"35\" x2=\"40.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><line x1=\"60.0\" y1=\"35\" x2=\"60.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"60.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"80.0\" y1=\"35\" x2=\"80.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"80.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"100.0\" y1=\"35\" x2=\"100.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"120.0\" y1=\"35\" x2=\"120.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"140.0\" y1=\"35\" x2=\"140.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"160.0\" y1=\"35\" x2=\"160.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"180.0\" y1=\"35\" x2=\"180.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"200.0\" y1=\"35\" x2=\"200.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"200.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"220.0\" y1=\"35\" x2=\"220.0\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"220.0\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"40.0\" y1=\"40\" x2=\"100.0\" y2=\"40\" stroke=\"#1E3BD6\" stroke-width=\"4\"/><circle cx=\"40.0\" cy=\"40\" r=\"4.5\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"100.0\" cy=\"40\" r=\"4.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"40\" x2=\"200.0\" y2=\"40\" stroke=\"#1E3BD6\" stroke-width=\"4\"/><circle cx=\"140.0\" cy=\"40\" r=\"4.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"200.0\" cy=\"40\" r=\"4.5\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "9-0078",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$x$ bir tam sayı olmak üzere $[-2,5)\\cap(0,9]$ aralığında kaç farklı $x$ değeri vardır?",
+"o": [
+"$3$",
+"$4$",
+"$5$",
+"$6$",
+"$7$"
+],
+"c": 1,
+"a": "Kesişim $(0,5)$ aralığıdır. Tam sayılar $1,2,3,4$ olup $4$ tanedir."
+},
+{
+"id": "9-0080",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=[-3,4)$ ve $B=(-1,6]$ kümeleri için $A\\cap B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-3,6]$",
+"$(-1,4]$",
+"$(-1,4)$",
+"$[-1,4)$",
+"$(-3,6)$"
+],
+"c": 2,
+"a": "$A$ kümesinde $-3\\le x<4$, $B$ kümesinde $-1<x\\le 6$ vardır. Ortak kısım $-1<x<4$ olup $(-1,4)$ bulunur."
+},
+{
+"id": "9-0081",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$\\mathbb{R}\\setminus(-2,5]$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(-\\infty,-2)\\cup[5,\\infty)$",
+"$(-\\infty,-2)\\cup(5,\\infty)$",
+"$[-2,5)$",
+"$(-\\infty,-2]\\cup[5,\\infty)$",
+"$(-\\infty,-2]\\cup(5,\\infty)$"
+],
+"c": 4,
+"a": "$-2$ aralığa dahil değildir, bu yüzden tümleyende yer alır: $(-\\infty,-2]$. $5$ aralığa dahildir, tümleyende yoktur: $(5,\\infty)$."
+},
+{
+"id": "9-0083",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=(-4,4)$ ve $B=[2,10)$ kümeleri için $A\\setminus B$ kümesindeki tam sayıların toplamı kaçtır?",
+"o": [
+"$-6$",
+"$-5$",
+"$-4$",
+"$-3$",
+"$0$"
+],
+"c": 1,
+"a": "$A\\setminus B=(-4,2)$ olur. Tam sayılar $-3,-2,-1,0,1$ olup toplamları $-5$'tir."
+},
+{
+"id": "9-0165",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Şekilde $A$ ve $B$ aralıkları gösterilmiştir. $(A\\cup B)\\setminus(A\\cap B)$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$(-4,3)$",
+"$[-1,1]$",
+"$(-4,-1]\\cup[1,3)$",
+"$(-4,-1)\\cup(1,3)$",
+"$(-4,-1]\\cup(1,3)$"
+],
+"c": 3,
+"a": "$A\\cup B=(-4,3)$ ve $A\\cap B=[-1,1]$'dir. Birleşimden kesişim çıkarılırken kesişimin uç noktaları da çıkar: $(-4,-1)\\cup(1,3)$.",
+"sekil": "<svg viewBox=\"0 0 300 82\"><line x1=\"8\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"54\" x2=\"30\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"56.7\" y1=\"54\" x2=\"56.7\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56.7\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"83.3\" y1=\"54\" x2=\"83.3\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83.3\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"110\" y1=\"54\" x2=\"110\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"110\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"136.7\" y1=\"54\" x2=\"136.7\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"136.7\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"163.3\" y1=\"54\" x2=\"163.3\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.3\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"190\" y1=\"54\" x2=\"190\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"216.7\" y1=\"54\" x2=\"216.7\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"216.7\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"243.3\" y1=\"54\" x2=\"243.3\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"243.3\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"270\" y1=\"54\" x2=\"270\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"60.7\" y1=\"42\" x2=\"190\" y2=\"42\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"56.7\" cy=\"42\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"190\" cy=\"42\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"6\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"136.7\" y1=\"20\" x2=\"239.3\" y2=\"20\" stroke=\"#FF8A1F\" stroke-width=\"3.2\"/><circle cx=\"136.7\" cy=\"20\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"243.3\" cy=\"20\" r=\"4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><text x=\"6\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "9-0166",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=\\{x\\in\\mathbb{R}: |x-2|<5\\}$ ve $B=[4,\\infty)$ olduğuna göre $A\\cap B$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[4,7]$",
+"$(4,7)$",
+"$[4,\\infty)$",
+"$(-3,7)$",
+"$[4,7)$"
+],
+"c": 4,
+"a": "$2$'ye uzaklığı $5$'ten küçük sayılar $A=(-3,7)$ aralığındadır. $(-3,7)$ ile $[4,\\infty)$ kümelerinin kesişimi $[4,7)$'dir."
+},
+{
+"id": "9-0167",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A$ kümesinin $\\mathbb{R}$'deki tümleyeni $(-\\infty,-1)\\cup[4,\\infty)$ ve $B=(0,9]$ olduğuna göre $A\\cap B$ kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[-1,9]$",
+"$(0,4]$",
+"$[4,9]$",
+"$(0,9]$",
+"$(0,4)$"
+],
+"c": 4,
+"a": "Tümleyenin tümleyeni kümenin kendisidir: $A=[-1,4)$. $[-1,4)\\cap(0,9]=(0,4)$ bulunur."
+},
+{
+"id": "9-0168",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Şekilde $A$ ve $B$ aralıkları gösterilmiştir. $B'$, $B$ kümesinin $\\mathbb{R}$'deki tümleyeni olmak üzere $A\\cup B'$ kümesinin $\\mathbb{R}$'deki tümleyeni aşağıdakilerden hangisidir?",
+"o": [
+"$(-\\infty,-3)\\cup(6,\\infty)$",
+"$(-\\infty,2]\\cup[6,\\infty)$",
+"$(1,2]$",
+"$(2,6)$",
+"$(2,6]$"
+],
+"c": 3,
+"a": "$B'=(-\\infty,1]\\cup[6,\\infty)$ ve $A\\cup B'=(-\\infty,2]\\cup[6,\\infty)$ olur. Bunun tümleyeni $(2,6)$'dır.",
+"sekil": "<svg viewBox=\"0 0 300 82\"><line x1=\"8\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"54\" x2=\"30\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"51.8\" y1=\"54\" x2=\"51.8\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.8\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"73.6\" y1=\"54\" x2=\"73.6\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"73.6\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"95.5\" y1=\"54\" x2=\"95.5\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"95.5\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"117.3\" y1=\"54\" x2=\"117.3\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"117.3\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"139.1\" y1=\"54\" x2=\"139.1\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"139.1\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"160.9\" y1=\"54\" x2=\"160.9\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160.9\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"182.7\" y1=\"54\" x2=\"182.7\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.7\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"204.5\" y1=\"54\" x2=\"204.5\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"204.5\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"226.4\" y1=\"54\" x2=\"226.4\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226.4\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"248.2\" y1=\"54\" x2=\"248.2\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"248.2\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"270\" y1=\"54\" x2=\"270\" y2=\"62\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"51.8\" y1=\"42\" x2=\"160.9\" y2=\"42\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"51.8\" cy=\"42\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"160.9\" cy=\"42\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"6\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"143.1\" y1=\"20\" x2=\"244.2\" y2=\"20\" stroke=\"#FF8A1F\" stroke-width=\"3.2\"/><circle cx=\"139.1\" cy=\"20\" r=\"4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"248.2\" cy=\"20\" r=\"4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><text x=\"6\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "9-0169",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Şekilde gösterilen aralığa ait $x$ sayıları aşağıdakilerden hangisiyle ifade edilir?",
+"o": [
+"$|x-4|\\le10$",
+"$|x-5|\\le4$",
+"$|x+4|\\le5$",
+"$|x-4|<5$",
+"$|x-4|\\le5$"
+],
+"c": 4,
+"a": "Aralığın orta noktası $\\dfrac{-1+9}{2}=4$, uzunluğunun yarısı $5$'tir. Uç noktalar dahil olduğundan $4$'e uzaklığı $5$'ten büyük olmayan sayılar: $|x-4|\\le5$.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"50\" y1=\"32\" x2=\"50\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"50\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"70\" y1=\"32\" x2=\"70\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"70\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"90\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"110\" y1=\"32\" x2=\"110\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"110\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"130\" y1=\"32\" x2=\"130\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"130\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"150\" y1=\"32\" x2=\"150\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"170\" y1=\"32\" x2=\"170\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"190\" y1=\"32\" x2=\"190\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"210\" y1=\"32\" x2=\"210\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"210\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"230\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"250\" y1=\"32\" x2=\"250\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"50\" y1=\"36\" x2=\"250\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"50\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"250\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0170",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A=[2,k+1)$ ve $B=(0,6]$ kümeleri veriliyor. $A\\neq\\varnothing$ ve $A\\subseteq B$ olduğuna göre $k$ kaç farklı tam sayı değeri alabilir?",
+"o": [
+"$1$",
+"$6$",
+"$3$",
+"$5$",
+"$4$"
+],
+"c": 4,
+"a": "$A$ boş olmayacağı için $k+1>2$, yani $k>1$ olmalıdır. $A\\subseteq B$ için $A$'nın sağ ucu $6$'yı geçmemelidir: $k+1\\le6$, $k\\le5$. Buna göre $k\\in\\{2,3,4,5\\}$ olup $4$ değer vardır."
+},
+{
+"id": "9-0211",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$-2<3x+1\\le10$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+"o": [
+"$45$",
+"$6$",
+"$42$",
+"$3$",
+"$5$"
+],
+"c": 1,
+"a": "Üç kısımda $1$ çıkarılır: $-3<3x\\le9$. $3$'e bölünür: $-1<x\\le3$. Tam sayılar $0,1,2,3$ olup toplam $6$'dır."
+},
+{
+"id": "9-0369",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$A$ kümesi $|x-1|\\le4$ eşitsizliğinin çözüm kümesi, $B$ kümesi ise şekilde gösterilen aralıktır. $A\\setminus B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-3,\\,2]$",
+"$(2,\\,5]$",
+"$(5,\\,\\infty)$",
+"$[-3,\\,2)$",
+"$[-5,\\,2]$"
+],
+"c": 0,
+"a": "$|x-1|\\le4$ ise $A=[-3,5]$. Şekilde $B=(2,\\infty)$. $A$'da olup $B$'de olmayanlar $[-3,2]$ kümesidir.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"163.1\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171.1\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−6</text><line x1=\"47.1\" y1=\"32\" x2=\"47.1\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47.1\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"64.3\" y1=\"32\" x2=\"64.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"64.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"81.4\" y1=\"32\" x2=\"81.4\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"81.4\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"98.6\" y1=\"32\" x2=\"98.6\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98.6\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"115.7\" y1=\"32\" x2=\"115.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"132.9\" y1=\"32\" x2=\"132.9\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.9\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"32\" x2=\"150\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"167.1\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"184.3\" y1=\"32\" x2=\"184.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"201.4\" y1=\"32\" x2=\"201.4\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201.4\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"218.6\" y1=\"32\" x2=\"218.6\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"218.6\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"235.7\" y1=\"32\" x2=\"235.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"235.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"252.9\" y1=\"32\" x2=\"252.9\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252.9\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"171.1\" y1=\"36\" x2=\"290\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"167.1\" cy=\"36\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0370",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "$f(x)=5-2x$ fonksiyonunun tanım kümesi şekildeki $A$ aralığıdır. Görüntü kümesindeki pozitif tam sayıların toplamı kaçtır?",
+"o": [
+"$7$",
+"$25$",
+"$28$",
+"$21$",
+"$6$"
+],
+"c": 2,
+"a": "$f$ azalandır: $f(-1)=7$ dahil, $f(4)=-3$ dahil değil. Görüntü $(-3,7]$; pozitif tam sayıların toplamı $1+2+\\dots+7=28$.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"218\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"54\" y1=\"32\" x2=\"54\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"78\" y1=\"32\" x2=\"78\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"78\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"102\" y1=\"32\" x2=\"102\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"126\" y1=\"32\" x2=\"126\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"32\" x2=\"150\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"174\" y1=\"32\" x2=\"174\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"198\" y1=\"32\" x2=\"198\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"198\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"222\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"246\" y1=\"32\" x2=\"246\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"246\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"102\" y1=\"36\" x2=\"218\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"102\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"222\" cy=\"36\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0483",
+"konu": "9.1.2",
+"zorluk": 2,
+"s": "Şekilde $A$ aralığı verilmiştir. $B$ kümesi $5-2x<1$ eşitsizliğinin gerçek sayılardaki çözüm kümesi olduğuna göre $A\\cup B$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-3,\\,\\infty)$",
+"$(-\\infty,\\,4)$",
+"$(2,\\,4)$",
+"$(-3,\\,\\infty)$",
+"$[-3,\\,2]$"
+],
+"c": 0,
+"a": "$5-2x<1$ ise $x>2$'dir. $A=[-3,4)$ ile $(2,\\infty)$ birleşimi $[-3,\\infty)$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 60\"><line x1=\"8\" y1=\"36\" x2=\"210.6\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"218.6\" y1=\"36\" x2=\"292\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"32\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"30\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−6</text><line x1=\"48.5\" y1=\"32\" x2=\"48.5\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.5\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−5</text><line x1=\"66.9\" y1=\"32\" x2=\"66.9\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66.9\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−4</text><line x1=\"85.4\" y1=\"32\" x2=\"85.4\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85.4\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"103.8\" y1=\"32\" x2=\"103.8\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"103.8\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"122.3\" y1=\"32\" x2=\"122.3\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122.3\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"140.8\" y1=\"32\" x2=\"140.8\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140.8\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"159.2\" y1=\"32\" x2=\"159.2\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"159.2\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"177.7\" y1=\"32\" x2=\"177.7\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"177.7\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"196.2\" y1=\"32\" x2=\"196.2\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"196.2\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"214.6\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"233.1\" y1=\"32\" x2=\"233.1\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"233.1\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"251.5\" y1=\"32\" x2=\"251.5\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.5\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"270\" y1=\"32\" x2=\"270\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"85.4\" y1=\"36\" x2=\"210.6\" y2=\"36\" stroke=\"#1E3BD6\" stroke-width=\"3.2\"/><circle cx=\"85.4\" cy=\"36\" r=\"4\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"214.6\" cy=\"36\" r=\"4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/></svg>"
+},
+{
+"id": "9-0006",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$x$ bir tam sayı olmak üzere $A=\\{x : -4<x\\le 3\\}$ kümesinin eleman sayısı kaçtır?",
+"o": [
+"$4$",
+"$5$",
+"$6$",
+"$7$",
+"$8$"
+],
+"c": 3,
+"a": "$A=\\{-3,-2,-1,0,1,2,3\\}$ olup eleman sayısı $7$'dir."
+},
+{
+"id": "9-0018",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$A=(-5,3]$ ve $B=[-1,6)$ kümeleri için $A\\setminus B$ kümesindeki tam sayıların toplamı kaçtır?",
+"o": [
+"$-14$",
+"$-10$",
+"$-6$",
+"$-5$",
+"$-9$"
+],
+"c": 4,
+"a": "$A\\setminus B=(-5,-1)$ olur. Tam sayılar $-4,-3,-2$ olup toplamları $-9$'dur."
+},
+{
+"id": "9-0075",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$A=[-6,2)$, $B=(-3,5]$ ve $C=[0,8)$ kümeleri için $(A\\setminus B)\\cup C$ aşağıdakilerden hangisidir?",
+"o": [
+"$[-6,-3)\\cup[0,8)$",
+"$[-6,8)$",
+"$[-6,-3]\\cup(0,8)$",
+"$(-3,0)\\cup[0,8)$",
+"$[-6,-3]\\cup[0,8)$"
+],
+"c": 4,
+"a": "$A\\setminus B$: $A$'da olup $B$'de olmayanlar $[-6,-3]$ ($-3$, $B$'ye dahil olmadığı için kalır). Bunu $C=[0,8)$ ile birleştirirsek $[-6,-3]\\cup[0,8)$ olur."
+},
+{
+"id": "9-0082",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$A=(-\\infty,6]$, $B=[-5,\\infty)$ ve $C=(2,9)$ kümeleri için $(A\\cap B)\\setminus C$ kümesinde kaç tam sayı vardır?",
+"o": [
+"$8$",
+"$7$",
+"$9$",
+"$10$",
+"$11$"
+],
+"c": 0,
+"a": "$A\\cap B=[-5,6]$ olur. $C=(2,9)$ çıkarılınca $[-5,2]$ kalır. Tam sayılar $-5,-4,\\dots,2$ olup $8$ tanedir."
+},
+{
+"id": "9-0171",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$A=[1,a+2]$ ve $B=[2a-1,9]$ kümeleri için $A\\cap B$ tek elemanlıdır. $a$'nın alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$7$",
+"$4$",
+"$3$",
+"$-1$",
+"$2$"
+],
+"c": 4,
+"a": "Ya $A$'nın sağ ucu $B$'nin sol ucuna eşittir: $a+2=2a-1$, $a=3$ ($A=[1,5]$, $B=[5,9]$). Ya da $A$ tek elemanlıdır: $a+2=1$, $a=-1$ ($A=\\{1\\}$, $B=[-3,9]$). Toplam $3+(-1)=2$ olur."
+},
+{
+"id": "9-0172",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$A=(a-2,\\,a+3]$ ve $B=[-1,7)$ kümeleri veriliyor. $A\\subseteq B$ olacak biçimdeki tüm $a$ tam sayılarının toplamı kaçtır?",
+"o": [
+"$10$",
+"$6$",
+"$5$",
+"$9$",
+"$3$"
+],
+"c": 1,
+"a": "$A\\subseteq B$ için $a-2\\ge-1$ ve $a+3<7$ olmalıdır; yani $1\\le a<4$. Buna göre $a\\in\\{1,2,3\\}$ olup toplam $6$'dır."
+},
+{
+"id": "9-0379",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$a$ bir tam sayı, $A=\\{x\\in\\mathbb{R}: |x-a|<5\\}$ ve $B=[4,\\,\\infty)$'dur. $A\\cap B$ kümesinde tam olarak $2$ tam sayı bulunduğuna göre $a$ kaçtır?",
+"o": [
+"$2$",
+"$7$",
+"$1$",
+"$0$",
+"$9$"
+],
+"c": 2,
+"a": "$A=(a-5,\\,a+5)$ olup en büyük tam sayısı $a+4$'tür. $B$ ile ortak tam sayılar $4$ ve $5$ olmalıdır: $a+4=5$, $a=1$."
+},
+{
+"id": "9-0494",
+"konu": "9.1.2",
+"zorluk": 3,
+"s": "$m$ bir tam sayı, $A=(-\\infty,\\,2m-1]$ ve $B=[m+3,\\,\\infty)$'dur. $A\\cap B$ kümesinde tam olarak $3$ tam sayı bulunduğuna göre $m$ kaçtır?",
+"o": [
+"$8$",
+"$7$",
+"$5$",
+"$6$",
+"$4$"
+],
+"c": 3,
+"a": "$A\\cap B=[m+3,\\,2m-1]$'dir. Uçlar tam sayı olduğundan adet $(2m-1)-(m+3)+1=m-3$ olur. $m-3=3$ ise $m=6$'dır."
+}
+]

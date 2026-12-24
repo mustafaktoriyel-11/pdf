@@ -1,0 +1,622 @@
+[
+{
+"id": "9-0025",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$\\mathbb{R}$ üzerinde $a\\oplus b=a+2b$ işlemi tanımlanıyor. $(2\\oplus 3)\\oplus 4$ kaçtır?",
+"o": [
+"$12$",
+"$18$",
+"$16$",
+"$20$",
+"$24$"
+],
+"c": 2,
+"a": "$2\\oplus 3=2+6=8$ olur. $8\\oplus 4=8+8=16$ bulunur."
+},
+{
+"id": "9-0030",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$A=\\{-1,0,1\\}$ kümesi aşağıdaki işlemlerden hangisine göre kapalıdır?",
+"o": [
+"Toplama işlemi",
+"Çarpma işlemi",
+"Çıkarma işlemi",
+"$a*b=a^{2}+b$",
+"$a*b=a+b+ab$"
+],
+"c": 1,
+"a": "Çarpmada $\\{-1,0,1\\}$ elemanlarının çarpımı yine bu kümededir. Toplamada $1+1=2$, çıkarmada $1-(-1)=2$, $a^{2}+b$ için $1*1=2$, $a+b+ab$ için $1*1=3$ kümenin dışındadır."
+},
+{
+"id": "9-0100",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$\\mathbb{R}$ üzerinde $a\\oplus b=ab+a$ işlemi tanımlanıyor. $(1\\oplus 2)\\oplus 3$ kaçtır?",
+"o": [
+"$6$",
+"$9$",
+"$12$",
+"$15$",
+"$18$"
+],
+"c": 2,
+"a": "$1\\oplus 2=1\\cdot 2+1=3$ olur. $3\\oplus 3=3\\cdot 3+3=12$ bulunur."
+},
+{
+"id": "9-0104",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "Dağılma özelliğinden yararlanarak $37\\cdot 98+37\\cdot 2$ işleminin sonucu kaçtır?",
+"o": [
+"$3700$",
+"$370$",
+"$3626$",
+"$3774$",
+"$7400$"
+],
+"c": 0,
+"a": "$37\\cdot 98+37\\cdot 2=37\\cdot(98+2)=37\\cdot 100=3700$ bulunur."
+},
+{
+"id": "9-0105",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$\\mathbb{Z}$ kümesinde çıkarma işleminin birleşme özelliği yoktur. Bunu görmek için $(12-7)-3$ ve $12-(7-3)$ işlemlerinin sonuçları toplanırsa kaç bulunur?",
+"o": [
+"$4$",
+"$10$",
+"$6$",
+"$8$",
+"$12$"
+],
+"c": 1,
+"a": "$(12-7)-3=2$ ve $12-(7-3)=8$ olur. Sonuçlar farklıdır; toplamları $10$'dur."
+},
+{
+"id": "9-0106",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "Tek tam sayılar kümesi aşağıdaki işlemlerden hangisine göre kapalıdır?",
+"o": [
+"Toplama işlemi",
+"Çıkarma işlemi",
+"Çarpma işlemi",
+"$a*b=a+b+2$",
+"$a*b=a^{2}+b^{2}$"
+],
+"c": 2,
+"a": "İki tek sayının çarpımı her zaman tektir. Toplama, çıkarma, $a+b+2$ ve $a^{2}+b^{2}$ ise çift sayı verir."
+},
+{
+"id": "9-0182",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$(x-4)^2$ ifadesi açıldığında $x$'li terimin katsayısı kaçtır?",
+"o": [
+"$8$",
+"$-4$",
+"$0$",
+"$16$",
+"$-8$"
+],
+"c": 4,
+"a": "$(x-4)^2=x^2-2\\cdot x\\cdot4+4^2=x^2-8x+16$ olur. $x$'li terimin katsayısı $-8$'dir."
+},
+{
+"id": "9-0183",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "Aşağıdaki eşitliklerden hangisi, çarpma işleminin toplama işlemi üzerine dağılma özelliğine örnektir?",
+"o": [
+"$3\\cdot4=4\\cdot3$",
+"$3+(4+5)=(3+4)+5$",
+"$3\\cdot(4+5)=3\\cdot4+3\\cdot5$",
+"$3\\cdot(4\\cdot5)=(3\\cdot4)\\cdot5$",
+"$3\\cdot1=3$"
+],
+"c": 2,
+"a": "Dağılma özelliğinde bir çarpan, toplamdaki her terimle ayrı ayrı çarpılır: $a\\cdot(b+c)=a\\cdot b+a\\cdot c$. Bu yapı yalnızca $3\\cdot(4+5)=3\\cdot4+3\\cdot5$ eşitliğindedir; diğerleri birleşme, değişme ve birim eleman özelliklerini gösterir."
+},
+{
+"id": "9-0184",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$(x-3)(2x+8)=0$ denklemini sağlayan $x$ değerlerinin toplamı kaçtır?",
+"o": [
+"$1$",
+"$-12$",
+"$-5$",
+"$-1$",
+"$7$"
+],
+"c": 3,
+"a": "Çarpım sıfırsa çarpanlardan biri sıfırdır. $x-3=0$ ise $x=3$; $2x+8=0$ ise $x=-4$. Toplam $3+(-4)=-1$ olur."
+},
+{
+"id": "9-0185",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$103^2$ işleminin sonucu, $103=100+3$ yazılarak $(a+b)^2$ özdeşliğiyle bulunacaktır. Sonuç kaçtır?",
+"o": [
+"$10600$",
+"$10009$",
+"$10309$",
+"$9409$",
+"$10609$"
+],
+"c": 4,
+"a": "$(100+3)^2=100^2+2\\cdot100\\cdot3+3^2=10\\,000+600+9=10\\,609$ olur."
+},
+{
+"id": "9-0361",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$(x-4)\\cdot(|x+1|-6)=0$ denklemini sağlayan farklı $x$ değerlerinin toplamı kaçtır?",
+"o": [
+"$4$",
+"$9$",
+"$2$",
+"$-6$",
+"$-2$"
+],
+"c": 2,
+"a": "$x-4=0$ ise $x=4$. $|x+1|=6$ ise $x=5$ veya $x=-7$. Toplam $4+5-7=2$."
+},
+{
+"id": "9-0362",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$f(x)=(x+3)^2-(x-3)^2$ fonksiyonunun en sade biçimi aşağıdakilerden hangisidir?",
+"o": [
+"$12x$",
+"$2x^2+18$",
+"$6x$",
+"$0$",
+"$18$"
+],
+"c": 0,
+"a": "$(x^2+6x+9)-(x^2-6x+9)=12x$ olur. $f$ doğrusal bir fonksiyondur."
+},
+{
+"id": "9-0478",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$\\sqrt{85^2-84^2}$ ifadesinin değeri kaçtır?",
+"o": [
+"$13$",
+"$13\\sqrt{2}$",
+"$169$",
+"$\\sqrt{2}$",
+"$1$"
+],
+"c": 0,
+"a": "$85^2-84^2=(85-84)(85+84)=169$'dur. $\\sqrt{169}=13$ olur."
+},
+{
+"id": "9-0586",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$a$ sayısı $(a-4)(a+2)=0$ eşitliğini sağlıyor. $P(a,\\,a+1)$ noktasının $y$ eksenine göre yansıması olan $P'$ noktası II. bölgede olduğuna göre $P'$ aşağıdakilerden hangisidir?",
+"o": [
+"$(-4,\\,5)$",
+"$(-2,\\,3)$",
+"$(2,\\,-1)$",
+"$(4,\\,5)$",
+"$(4,\\,-5)$"
+],
+"c": 0,
+"a": "$a=4$ ya da $a=-2$'dir. Yansıma $(-a,\\,a+1)$ olur. $a=4$ için $(-4,\\,5)$ II. bölgededir; $a=-2$ için $(2,\\,-1)$ IV. bölgededir."
+},
+{
+"id": "9-0748",
+"konu": "9.1.4",
+"zorluk": 1,
+"s": "$(x+4)^2-x^2>40$ eşitsizliğini sağlayan en küçük $x$ tam sayısı kaçtır?",
+"o": [
+"$6$",
+"$7$",
+"$8$",
+"$3$",
+"$4$"
+],
+"c": 4,
+"a": "$(x+4)^2-x^2=8x+16$. $8x+16>40$ ise $x>3$; en küçük tam sayı $4$'tür."
+},
+{
+"id": "9-0007",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=2a+b$ işlemi tanımlanıyor. $(2*3)*1-2*(3*1)$ farkı kaçtır?",
+"o": [
+"$0$",
+"$1$",
+"$2$",
+"$3$",
+"$4$"
+],
+"c": 4,
+"a": "$2*3=7$ ve $7*1=15$. $3*1=7$ ve $2*7=11$. Fark $15-11=4$ olur."
+},
+{
+"id": "9-0026",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=a+b-3$ işleminin birim elemanı kaçtır?",
+"o": [
+"$3$",
+"$-3$",
+"$0$",
+"$1$",
+"$6$"
+],
+"c": 0,
+"a": "Her $a$ için $a*e=a$ olmalıdır: $a+e-3=a$ ise $e=3$ bulunur."
+},
+{
+"id": "9-0027",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a\\triangle b=a+b+ab$ işleminde $3$ elemanının tersi kaçtır?",
+"o": [
+"$- \\dfrac{3}{4}$",
+"$-3$",
+"$- \\dfrac{1}{3}$",
+"$- \\dfrac{1}{4}$",
+"$\\dfrac{3}{4}$"
+],
+"c": 0,
+"a": "Birim eleman: $a+e+ae=a$ ise $e=0$. $3\\triangle y=3+y+3y=0$ ise $y=-\\dfrac{3}{4}$ olur."
+},
+{
+"id": "9-0028",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Aşağıdaki işlemlerden hangisi $\\mathbb{Z}$ üzerinde değişme özelliğine sahiptir?",
+"o": [
+"$a*b=a-b$",
+"$a*b=2a+3b$",
+"$a*b=ab+2(a+b)$",
+"$a*b=a^{2}b$",
+"$a*b=a+b^{2}$"
+],
+"c": 2,
+"a": "$ab+2(a+b)$ ifadesinde $a$ ile $b$ yer değiştirince sonuç değişmez. Diğerlerinde örneğin $a=1,\\ b=2$ için $a*b\\ne b*a$ olur."
+},
+{
+"id": "9-0097",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=a+b+2$ işlemi tanımlanıyor. $5$ elemanının tersi kaçtır?",
+"o": [
+"$-9$",
+"$-7$",
+"$-5$",
+"$7$",
+"$9$"
+],
+"c": 0,
+"a": "Birim eleman: $a+e+2=a$ ise $e=-2$. $5*y=5+y+2=-2$ ise $y=-9$ bulunur."
+},
+{
+"id": "9-0098",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Aşağıdaki işlemlerden hangisi $\\mathbb{R}$ üzerinde birleşme özelliğine sahiptir?",
+"o": [
+"$a*b=a-2b$",
+"$a*b=2a-b$",
+"$a*b=a^{2}+b$",
+"$a*b=ab^{2}$",
+"$a*b=a+b+1$"
+],
+"c": 4,
+"a": "$(a*b)*c=a+b+c+2$ ve $a*(b*c)=a+b+c+2$ olduğundan birleşme özelliği vardır. Diğerlerinde iki yönlü hesaplama farklı sonuç verir (örneğin $a-2b$ için $(3-2)-2=-1$, $3-2(2-2)=3$)."
+},
+{
+"id": "9-0099",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=a+b-4$ işlemi tanımlanıyor. $x*(x*2)=10$ ise $x$ kaçtır?",
+"o": [
+"$4$",
+"$8$",
+"$6$",
+"$7$",
+"$10$"
+],
+"c": 1,
+"a": "$x*2=x+2-4=x-2$ olur. $x*(x-2)=x+(x-2)-4=2x-6=10$ ise $x=8$ bulunur."
+},
+{
+"id": "9-0101",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=\\dfrac{ab}{2}$ işleminin birim elemanı $e$, $4$ elemanının tersi $y$ ise $e+y$ kaçtır?",
+"o": [
+"$2$",
+"$4$",
+"$3$",
+"$5$",
+"$6$"
+],
+"c": 2,
+"a": "$a*e=\\dfrac{ae}{2}=a$ ise $e=2$ olur. $4*y=\\dfrac{4y}{2}=2$ ise $y=1$ bulunur. $e+y=3$."
+},
+{
+"id": "9-0102",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$\\mathbb{R}$ üzerinde $a*b=2a+kb$ işlemi değişme özelliğine sahip ise $k$ kaçtır?",
+"o": [
+"$-2$",
+"$0$",
+"$1$",
+"$4$",
+"$2$"
+],
+"c": 4,
+"a": "$a*b=b*a$ olmalıdır: $2a+kb=2b+ka$ ise $(2-k)(a-b)=0$ olur. Bu her $a,b$ için ancak $k=2$ iken sağlanır."
+},
+{
+"id": "9-0186",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Şekilde kenar uzunluğu $x+5$ cm olan bir kare, kenarları $x$ cm ve $5$ cm olan iki kare ile iki eş dikdörtgene ayrılmıştır. Büyük karenin alanı $144$ cm$^2$ ise iki dikdörtgenin alanları toplamı kaç cm$^2$'dir?",
+"o": [
+"$119$",
+"$95$",
+"$70$",
+"$74$",
+"$35$"
+],
+"c": 2,
+"a": "$(x+5)^2=144$ olduğundan $x+5=12$ ve $x=7$ bulunur. Dikdörtgenlerin alanları toplamı $2\\cdot5\\cdot7=70$ cm$^2$'dir. Aynı sonuç $144-7^2-5^2=70$ ile de bulunur.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"63\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">x</text><rect x=\"60\" y=\"24\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"95\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x²</text><text x=\"95\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"130\" y=\"24\" width=\"50\" height=\"70\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"155\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5x</text><text x=\"155\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"52\" y=\"123\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">5</text><rect x=\"60\" y=\"94\" width=\"70\" height=\"50\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"95\" y=\"123\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5x</text><rect x=\"130\" y=\"94\" width=\"50\" height=\"50\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"155\" y=\"123\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">25</text></svg>"
+},
+{
+"id": "9-0187",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$a+b=9$ ve $a\\cdot b=14$ ise $a^2+b^2$ kaçtır?",
+"o": [
+"$25$",
+"$53$",
+"$81$",
+"$67$",
+"$109$"
+],
+"c": 1,
+"a": "$(a+b)^2=a^2+2ab+b^2$ olduğundan $a^2+b^2=(a+b)^2-2ab=81-28=53$ olur."
+},
+{
+"id": "9-0188",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$1{,}01^2-0{,}99^2$ işleminin sonucu kaçtır?",
+"o": [
+"$0{,}04$",
+"$0{,}0002$",
+"$2{,}0002$",
+"$0{,}02$",
+"$0{,}0004$"
+],
+"c": 0,
+"a": "$a^2-b^2=(a-b)(a+b)$ özdeşliğiyle $1{,}01^2-0{,}99^2=(1{,}01-0{,}99)(1{,}01+0{,}99)=0{,}02\\cdot2=0{,}04$ bulunur."
+},
+{
+"id": "9-0189",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$x\\neq4$ olmak üzere $\\dfrac{x^2-16}{x^2-8x+16}$ ifadesi sadeleştirilirse aşağıdakilerden hangisi elde edilir?",
+"o": [
+"$x+4$",
+"$\\dfrac{2}{x-2}$",
+"$\\dfrac{x-4}{x+4}$",
+"$\\dfrac{x+4}{x-4}$",
+"$1$"
+],
+"c": 3,
+"a": "Pay: $x^2-16=(x-4)(x+4)$. Payda: $x^2-8x+16=(x-4)^2$. $x-4$ ile sadeleştirince $\\dfrac{x+4}{x-4}$ kalır."
+},
+{
+"id": "9-0190",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Bir öğrenci $(x-3)^2-(x+3)(x-3)$ ifadesini şöyle sadeleştiriyor: 1. adım: $(x-3)\\left[(x-3)-(x+3)\\right]$; 2. adım: $(x-3)(x-3-x+3)$; 3. adım: $(x-3)\\cdot0=0$. Bu çözümde hata hangi adımda yapılmıştır?",
+"o": [
+"Yalnız 1. adımda",
+"Yalnız 2. adımda",
+"Yalnız 3. adımda",
+"1. ve 2. adımda",
+"Çözümde hata yoktur"
+],
+"c": 1,
+"a": "1. adım doğrudur. 2. adımda $-(x+3)$ parantezi açılırken işaretler değişmeli: $(x-3)-(x+3)=x-3-x-3=-6$ olur, böylece sonuç $-6(x-3)$'tür. Yani hata yalnız 2. adımdadır."
+},
+{
+"id": "9-0191",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Kenar uzunluğu $x$ m olan kare biçimindeki bir bahçenin her kenarı $3$ m uzatılarak yeni bir kare bahçe elde ediliyor; şekil bu durumu göstermektedir. Alan $45$ m$^2$ arttığına göre ilk bahçenin bir kenarı kaç m'dir?",
+"o": [
+"$15$",
+"$36$",
+"$12$",
+"$\\dfrac{15}{2}$",
+"$6$"
+],
+"c": 4,
+"a": "Yeni alan $(x+3)^2=x^2+6x+9$ olduğundan artış $6x+9$'dur. $6x+9=45$ ise $6x=36$ ve $x=6$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"68\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">x</text><rect x=\"60\" y=\"24\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"100\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x²</text><text x=\"100\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"140\" y=\"24\" width=\"40\" height=\"80\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3x</text><text x=\"160\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"52\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">3</text><rect x=\"60\" y=\"104\" width=\"80\" height=\"40\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"100\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3x</text><rect x=\"140\" y=\"104\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"160\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "9-0373",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Şekildeki üçgende $x$, $(x-6)(x-9)=0$ denklemini sağlamaktadır. Uzunluklar cm cinsinden olduğuna göre üçgenin çevresi kaç cm'dir?",
+"o": [
+"$31$",
+"$25$",
+"$22$",
+"$16$",
+"$22$ ya da $25$"
+],
+"c": 1,
+"a": "$x=6$ veya $x=9$. $5+6=11$ olduğundan $x=6$ üçgen oluşturmaz. Çevre $5+11+9=25$ cm.",
+"sekil": "<svg viewBox=\"-1 0 260 130.7\"><line x1=\"86.6\" y1=\"22\" x2=\"24\" y2=\"94.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"94.1\" x2=\"234\" y2=\"94.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"94.1\" x2=\"86.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"86.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"76.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"94.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"108.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"94.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"108.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"45.8\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"129\" y=\"106.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"165.8\" y=\"46.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text></svg>"
+},
+{
+"id": "9-0485",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "$(2x-1)^2=(x+4)^2$ denklemini sağlayan $x$ gerçek sayılarının toplamı kaçtır?",
+"o": [
+"$-1$",
+"$4$",
+"$5$",
+"$-5$",
+"$\\dfrac{20}{3}$"
+],
+"c": 1,
+"a": "Kareler farkından $\\left[(2x-1)-(x+4)\\right]\\left[(2x-1)+(x+4)\\right]=(x-5)(3x+3)=0$ olur. $x=5$ ya da $x=-1$; toplam $4$'tür."
+},
+{
+"id": "9-0603",
+"konu": "9.1.4",
+"zorluk": 2,
+"s": "Şekildeki algoritma sonunda hangi $T$ değerini yazar? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$18$",
+"$15$",
+"$20$",
+"$21$",
+"$1$"
+],
+"c": 2,
+"a": "Çarpım, $x=1$ ya da $x=-2$ iken sıfırdır. $6$'dan inerken önce $x=1$'e varılır: $T=6+5+4+3+2=20$.",
+"sekil": "<svg viewBox=\"0 0 300 105\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"97\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← 6, T ← 0</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">(x − 1)(x + 2) ≠ 0 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T ← T + x</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"40\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← x − 1</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">T değerini yaz</text></svg>"
+},
+{
+"id": "9-0029",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$\\mathbb{R}$ üzerinde $a*b=ab-a-b+2$ işlemi tanımlanıyor. $(x*3)*2=7$ ise $x$ kaçtır?",
+"o": [
+"$2$",
+"$3$",
+"$4$",
+"$5$",
+"$7$"
+],
+"c": 2,
+"a": "$a*b=(a-1)(b-1)+1$ biçiminde yazılır. $x*3=2(x-1)+1=2x-1$ olur. $(2x-1)*2=(2x-2)\\cdot 1+1=2x-1=7$ ise $x=4$."
+},
+{
+"id": "9-0096",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$\\mathbb{R}$ üzerinde $a*b=a+b-3$ işlemi tanımlanıyor. $1*2*3*\\cdots*10$ işleminin sonucu kaçtır?",
+"o": [
+"$25$",
+"$30$",
+"$52$",
+"$28$",
+"$55$"
+],
+"c": 3,
+"a": "Her $*$ işleminde toplama $-3$ eklenir. Sayıların toplamı $55$ ve $9$ işlem yapıldığından sonuç $55-9\\cdot 3=28$ olur."
+},
+{
+"id": "9-0103",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$\\mathbb{R}$ üzerinde $a*b=a+b-2$ işlemi tanımlanıyor. $x^{-1}$, $x$ elemanının tersi olmak üzere $3^{-1}*5^{-1}$ kaçtır?",
+"o": [
+"$-4$",
+"$1$",
+"$2$",
+"$-2$",
+"$4$"
+],
+"c": 3,
+"a": "Birim eleman $e=2$ olur. $x+y-2=2$ ise $x^{-1}=4-x$. Dolayısıyla $3^{-1}=1$ ve $5^{-1}=-1$ olur. $1*(-1)=1-1-2=-2$."
+},
+{
+"id": "9-0192",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "Şekildeki dikdörtgenin kenar uzunlukları $x+4$ cm ve $x-4$ cm'dir. Bu dikdörtgenin çevresi ile kenarı $x$ cm olan karenin çevresinin toplamı $80$ cm ise dikdörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$36$",
+"$84$",
+"$100$",
+"$92$",
+"$116$"
+],
+"c": 1,
+"a": "Dikdörtgenin çevresi $2(x+4+x-4)=4x$, karenin çevresi $4x$'tir. $8x=80$ ise $x=10$. Alan $(x+4)(x-4)=x^2-16=100-16=84$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 280 132\"><text x=\"52\" y=\"78\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">x−4</text><rect x=\"60\" y=\"24\" width=\"120\" height=\"100\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"120\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x(x−4)</text><text x=\"120\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"180\" y=\"24\" width=\"80\" height=\"100\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"220\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4(x−4)</text><text x=\"220\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "9-0193",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$x\\neq0$ bir gerçek sayı olmak üzere $x+\\dfrac1x=3$ ise $x^4+\\dfrac1{x^4}$ kaçtır?",
+"o": [
+"$47$",
+"$79$",
+"$14$",
+"$49$",
+"$119$"
+],
+"c": 0,
+"a": "$x^2+\\dfrac1{x^2}=\\left(x+\\dfrac1x\\right)^2-2=9-2=7$ olur. Aynı özdeşlik $x^2$ için tekrar kullanılırsa $x^4+\\dfrac1{x^4}=7^2-2=47$ bulunur."
+},
+{
+"id": "9-0216",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$x=\\sqrt5+\\sqrt3$ ve $y=\\sqrt5-\\sqrt3$ olmak üzere $x^2y^2+x^2+y^2$ ifadesinin değeri kaçtır?",
+"o": [
+"$24$",
+"$20$",
+"$18$",
+"$22$",
+"$16$"
+],
+"c": 1,
+"a": "$xy=5-3=2$ olduğundan $x^2y^2=4$. $x+y=2\\sqrt5$ olduğundan $x^2+y^2=(x+y)^2-2xy=20-4=16$. İfade $4+16=20$ bulunur."
+},
+{
+"id": "9-0380",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$a$ ve $b$ pozitif gerçek sayılar, $a-b=2\\sqrt7$ ve $ab=18$'dir. Buna göre $a^2-b^2$ kaçtır?",
+"o": [
+"$28$",
+"$64$",
+"$16\\sqrt7$",
+"$2\\sqrt{322}$",
+"$20\\sqrt7$"
+],
+"c": 4,
+"a": "$(a+b)^2=(a-b)^2+4ab=28+72=100$, $a+b=10$. $a^2-b^2=(a-b)(a+b)=20\\sqrt7$."
+},
+{
+"id": "9-0495",
+"konu": "9.1.4",
+"zorluk": 3,
+"s": "$x$ pozitif bir gerçek sayı ve $x-\\dfrac1x=3$ olduğuna göre $x^2-\\dfrac{1}{x^2}$ ifadesinin değeri kaçtır?",
+"o": [
+"$11$",
+"$3\\sqrt{11}$",
+"$3\\sqrt{5}$",
+"$9$",
+"$3\\sqrt{13}$"
+],
+"c": 4,
+"a": "$\\left(x+\\dfrac1x\\right)^2=9+4=13$ ve $x>0$ olduğundan $x+\\dfrac1x=\\sqrt{13}$'tür. $x^2-\\dfrac1{x^2}=\\left(x-\\dfrac1x\\right)\\left(x+\\dfrac1x\\right)=3\\sqrt{13}$ olur."
+}
+]
