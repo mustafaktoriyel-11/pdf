@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
 (async()=>{const [inp,out]=process.argv.slice(2);
 const html=fs.readFileSync(inp,'utf8');const m=html.match(/<meta name="ust-yazi" content="([^"]*)"/);
-const ust=m?m[1]:'';const ustRenk=/<meta name="tema" content="turuncu"/.test(html)?'#b85a1c':'#1e3fd8';const logo='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'logo-ikon.png')).toString('base64');const logoTam='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'logo-tam.png')).toString('base64');
+const ust=m?m[1]:'';const ustRenk=/<meta name="tema" content="turuncu"/.test(html)?'#b85a1c':/<meta name="tema" content="lgs"/.test(html)?'#007A91':'#1e3fd8';const logo='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'logo-ikon.png')).toString('base64');const logoTam='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'logo-tam.png')).toString('base64');
 const f='font-family:DejaVu Sans,sans-serif;-webkit-print-color-adjust:exact;';
 const k=1.333;const px=v=>(v*k).toFixed(2)+'px';
 const head=`<div style='${f}width:210mm;padding:0 12.2mm;display:flex;justify-content:space-between;align-items:flex-start;padding-top:0.4mm'><img src='${logoTam}' style='display:block;width:${px(65.24)};height:${px(20.0)};margin-left:${px(-0.83)};margin-top:${px(-1.5)}'><div style='font-size:${px(6.5)};color:${ustRenk};margin-top:7px'>${ust}</div></div>`;

@@ -182,16 +182,35 @@ svg.graf{display:block;flex:none}
 '''
 
 
-def yaz(klasor, pid, konu, baslik_satiri, altlar, serit, bolum, sayfalar, sinav='AYT'):
-    """sayfalar: her biri kutu HTML'lerinden oluşan liste; ilk sayfanın üstüne başlık gelir."""
+# Renk temaları: yalnız yaz(..., tema=...) verilince eklenir; verilmezse çıktı değişmez. Üst yazı rengi bas.js'te.
+TEMALAR = {
+    # Ortaokul · LGS: turkuaz; "Sık hata" kutusu sarı-amber zemin. Logo aynı kalır.
+    'lgs': '''
+:root{--lacivert:#00525F;--mavi:#007A91;--zemin:#fbfeff;--kenar:#d3eef1;--mz1:#ecf9fb;--mz2:#daf3f6;--sol:#2f6b75}
+.baslik-kutusu{background:linear-gradient(135deg,#fbfeff,#ecf9fb)}
+.bolum .t{color:#ffd58a}
+.formul{border-color:#b4dde4}
+.tb td,.tb th{border-color:#a9d6de}
+.hata{background:#fff3cf;border-top-color:#f0d488}
+.hata .et{color:#8a5a00}
+''',
+}
+
+
+def yaz(klasor, pid, konu, baslik_satiri, altlar, serit, bolum, sayfalar, sinav='AYT', ders=None, tema=None):
+    """sayfalar: her biri kutu HTML'lerinden oluşan liste; ilk sayfanın üstüne başlık gelir.
+    ders: başlıkta/bölümde/üst yazıda '{sinav} Matematik' yerine yazılacak ad; tema: TEMALAR anahtarı."""
+    ders = ders or f'{sinav} Matematik'
+    renk = TEMALAR[tema] if tema else ''
+    meta_tema = f'<meta name="tema" content="{tema}">' if tema else ''
     bas = ('<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel">'
-           f'<div><h1>{sinav} Matematik<br>{baslik_satiri}</h1><div class="alt">{"&nbsp;• ".join(altlar)}</div></div></div>'
-           + (f'<div class="serit">{serit}</div>' if serit else '') + f'<div class="bolum">{bolum} <span class="t">({sinav} Matematik)</span></div>')
+           f'<div><h1>{ders}<br>{baslik_satiri}</h1><div class="alt">{"&nbsp;• ".join(altlar)}</div></div></div>'
+           + (f'<div class="serit">{serit}</div>' if serit else '') + f'<div class="bolum">{bolum} <span class="t">({ders})</span></div>')
     govde = ''.join(f'<div class="sayfa">{bas if i == 0 else ""}{"".join(k)}</div>' for i, k in enumerate(sayfalar))
     h = ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
-         f'<meta name="ust-yazi" content="{sinav} Matematik • {konu}">'
+         f'<meta name="ust-yazi" content="{ders} • {konu}">{meta_tema}'
          f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{pid}/">'
-         f'<link rel="stylesheet" href="../sablon.css"><title>{konu} – Konu Özeti</title><style>{CSS}</style></head>'
+         f'<link rel="stylesheet" href="../sablon.css"><title>{konu} – Konu Özeti</title><style>{CSS}{renk}</style></head>'
          f'<body>{govde}</body></html>')
     with open(os.path.join(klasor, 'konu-ozeti.html'), 'w', encoding='utf-8') as f:
         f.write(h)
