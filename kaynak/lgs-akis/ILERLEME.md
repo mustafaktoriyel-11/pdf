@@ -6,3 +6,4 @@
 - Doğrusal Denklemler: paket bitti, denetim geçti. Kusur: S3 şekli ölçekli değil; S18-19 özet örneklerine uzaktan benziyor.
 - Olasılık: paket bitti, denetim geçti.
 - Geometrik Cisimler: paket bitti, denetim geçti (r/a=α/360 program dışı bulunup çıkarıldı).
+- Eşlik ve Benzerlik: paket bitti, denetim geçti. Kusur: S11/S18 şekilleri ölçekli; sütunlarda yer yer boşluk.
