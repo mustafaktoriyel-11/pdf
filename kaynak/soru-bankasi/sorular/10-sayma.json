@@ -1,0 +1,903 @@
+[
+{
+"id": "10-0573",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir öğrenci tablodaki menüden bir ana yemek alacak, yanında da ya bir içecek ya da bir tatlı seçecektir. Bu seçim kaç farklı biçimde yapılabilir?",
+"o": [
+"$9$",
+"$14$",
+"$10$",
+"$20$",
+"$24$"
+],
+"c": 3,
+"a": "Yanındaki seçim için $3+2=5$ seçenek vardır. Her ana yemekle bu seçeneklerden biri alınır: $4\\cdot5=20$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tür</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çeşit sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ana yemek</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">İçecek</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Tatlı</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "10-0574",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Tabloda şehirler arasındaki farklı yol sayıları verilmiştir. A'dan yola çıkan bir sürücü, B ya da D şehirlerinden yalnız birine uğrayarak C'ye kaç farklı güzergâhla gidebilir?",
+"o": [
+"$14$",
+"$22$",
+"$45$",
+"$120$",
+"$49$"
+],
+"c": 1,
+"a": "B üzerinden $3\\cdot4=12$, D üzerinden $2\\cdot5=10$ güzergâh vardır. Toplam $12+10=22$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yol</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Farklı yol sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A – B</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B – C</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A – D</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D – C</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "10-0575",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir okulda her öğrenci, tablodaki kulüplerin tümü arasından yalnız BİR kulübe üye olacaktır. Kulüplerin hepsi birbirinden farklı olduğuna göre bir öğrenci kaç farklı seçim yapabilir?",
+"o": [
+"$33$",
+"$11$",
+"$21$",
+"$90$",
+"$14$"
+],
+"c": 4,
+"a": "Seçilen tek kulüp ya sanat ya spor ya da bilim kulübüdür. Seçim sayıları toplanır: $6+5+3=14$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kulüp türü</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kulüp sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sanat</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Spor</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Bilim</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "10-0576",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Tabloda bir büfedeki sandviç ve içecek fiyatları verilmiştir. Bir sandviç ve bir içecek alacak olan Deniz en çok $95$ TL ödemek istiyor. Kaç farklı seçim yapabilir?",
+"o": [
+"$3$",
+"$4$",
+"$8$",
+"$9$",
+"$6$"
+],
+"c": 4,
+"a": "Peynirli sandviçle $3$, tavuklu sandviçle $2$, köfteli sandviçle $1$ içecek seçeneği sınırı aşmaz: $3+2+1=6$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sandviç</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İçecek</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Peynirli</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Su</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Tavuklu</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ayran</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Köfteli</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">85</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Meyve suyu</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text></svg>"
+},
+{
+"id": "10-0577",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir müzik listesindeki $5$ farklı şarkının her biri birer kez çalınacaktır. Şarkılar kaç farklı sırayla çalınabilir?",
+"o": [
+"$3125$",
+"$20$",
+"$15$",
+"$25$",
+"$120$"
+],
+"c": 4,
+"a": "İlk sıraya $5$, sonrakine $4$, sonra $3$, $2$ ve $1$ şarkı gelebilir: $5\\cdot4\\cdot3\\cdot2\\cdot1=120$."
+},
+{
+"id": "10-0578",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "$7$ sporcunun katıldığı bir yarışta altın, gümüş ve bronz madalyalar birer sporcuya verilecektir. Beraberlik olmadığına göre madalyalar kaç farklı biçimde dağıtılabilir?",
+"o": [
+"$210$",
+"$18$",
+"$21$",
+"$343$",
+"$35$"
+],
+"c": 0,
+"a": "Altın için $7$, gümüş için $6$, bronz için $5$ seçenek vardır: $7\\cdot6\\cdot5=210$."
+},
+{
+"id": "10-0579",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "$\\dfrac{6!}{4!}$ sayısı aşağıdaki sorulardan hangisinin cevabıdır?",
+"o": [
+"$2$ kişi yan yana kaç biçimde sıralanır?",
+"$6$ kişiden $2$ temsilci kaç biçimde seçilir?",
+"$6$ kişiden biri başkan, biri sekreter kaç biçimde seçilir?",
+"$6$ kişinin her birine $4$ renkten biri kaç biçimde verilir?",
+"$6$ kişiden $4$'ü yan yana kaç biçimde sıralanır?"
+],
+"c": 2,
+"a": "$\\dfrac{6!}{4!}=6\\cdot5=30$'dur. Başkan için $6$, ardından sekreter için $5$ seçenek vardır."
+},
+{
+"id": "10-0580",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "$9$ takımın katıldığı bir turnuvada her takım, diğer takımların her biriyle yalnız bir maç yapacaktır. Turnuvada toplam kaç maç oynanır?",
+"o": [
+"$72$",
+"$81$",
+"$36$",
+"$18$",
+"$8$"
+],
+"c": 2,
+"a": "Her takım $8$ maç yapar. $9\\cdot8$ çarpımında her maç iki kez sayıldığından maç sayısı $\\dfrac{9\\cdot8}{2}=36$'dır."
+},
+{
+"id": "10-0581",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir aşçı, $6$ farklı sebzenin $3$'ünü seçip karıştırarak salata yapacaktır. Sebzelerin eklenme sırası önemli olmadığına göre kaç farklı salata yapılabilir?",
+"o": [
+"$216$",
+"$20$",
+"$9$",
+"$18$",
+"$120$"
+],
+"c": 1,
+"a": "Sıralı seçim sayısı $6\\cdot5\\cdot4=120$'dir. Her üçlü $6$ kez sayıldığından $120:6=20$ salata vardır."
+},
+{
+"id": "10-0582",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Aşağıdaki seçim ya da dizilişlerin hangisinde sıra ÖNEMLİ DEĞİLDİR?",
+"o": [
+"$10$ kişiden $3$ kişilik temizlik ekibi kurmak",
+"$4$ farklı rakamla kapı şifresi oluşturmak",
+"Yarışta ilk üç sırayı alanları belirlemek",
+"$10$ kişiden bir başkan ve bir yardımcı seçmek",
+"$5$ farklı kitabı bir rafa yan yana dizmek"
+],
+"c": 0,
+"a": "Temizlik ekibinde görev ayrımı yoktur; aynı üç kişi hangi sırayla seçilirse seçilsin ekip aynıdır. Diğerlerinde sıra sonucu değiştirir."
+},
+{
+"id": "10-0583",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Pascal üçgeninde ikinci sayısı $7$ olan satırdaki en büyük sayı kaçtır?",
+"o": [
+"$21$",
+"$35$",
+"$20$",
+"$70$",
+"$128$"
+],
+"c": 1,
+"a": "İstenen satırda sırasıyla $1$, $7$, $21$, $35$, $35$, $21$, $7$ ve $1$ sayıları bulunur. En büyüğü $35$'tir."
+},
+{
+"id": "10-0584",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir apartmanda $14$ posta kutusu vardır. Kutulara gelen mektuplar nasıl dağıtılırsa dağıtılsın, bir kutuda en az iki mektup bulunmasını kesinleştirmek için en az kaç mektup gerekir?",
+"o": [
+"$15$",
+"$28$",
+"$2$",
+"$27$",
+"$14$"
+],
+"c": 0,
+"a": "$14$ mektup her kutuya birer tane dağıtılabilir. $15.$ mektup dolu bir kutuya gideceğinden en az $15$ mektup gerekir."
+},
+{
+"id": "10-0609",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "$n$ kişilik ve $n+1$ kişilik iki ayrı grupta, her grubun içinde herkes birbiriyle birer kez tokalaşıyor. İki grupta toplam $144$ tokalaşma olduğuna göre $n$ kaçtır?",
+"o": [
+"$13$",
+"$11$",
+"$25$",
+"$72$",
+"$12$"
+],
+"c": 4,
+"a": "Tokalaşma sayıları $\\dfrac{n(n-1)}{2}$ ve $\\dfrac{(n+1)n}{2}$'dir. Toplamları $n^2$ olur. $n^2=144$ ve $n>0$ olduğundan $n=12$'dir."
+},
+{
+"id": "10-0659",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir vitrindeki mankene bir gömlek ve bir pantolon giydirilecektir. Tabloda birbiriyle uyumlu çiftler ✓ ile gösterilmiştir. Yalnız uyumlu çiftler kullanılırsa kaç farklı giydirme yapılabilir?",
+"o": [
+"12",
+"7",
+"4",
+"16",
+"8"
+],
+"c": 4,
+"a": "Gömleklerin uyumlu pantolon sayıları sırasıyla $2$, $2$, $3$ ve $1$'dir. Toplam $2+2+3+1=8$ farklı çift vardır.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Gömlek</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kot</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Keten</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kadife</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. gömlek</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">—</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. gömlek</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">—</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. gömlek</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"40\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4. gömlek</text><text x=\"110\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">—</text><text x=\"180\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">✓</text><text x=\"250\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">—</text></svg>"
+},
+{
+"id": "10-0660",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir izci kampında birbirinden farklı $4$ bayrak vardır. Bir işaret, direğe bir bayrak çekilerek ya da iki bayrak alt alta çekilerek veriliyor. Bayrakların sırası işareti değiştirdiğine göre kaç farklı işaret verilebilir?",
+"o": [
+"48",
+"10",
+"12",
+"20",
+"16"
+],
+"c": 4,
+"a": "Tek bayrakla $4$, iki farklı bayrakla $4\\cdot3=12$ işaret verilir. Toplam $4+12=16$."
+},
+{
+"id": "10-0661",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "Bir depo kodu, önce A, B, C harflerinden biri, ardından ●, ■, ▲, ★ simgelerinden oluşan iki simgelik bir dizi ile yazılıyor. Simgeler tekrar edebildiğine göre kaç farklı kod vardır?",
+"o": [
+"18",
+"36",
+"11",
+"48",
+"144"
+],
+"c": 3,
+"a": "Harf için $3$, her simge için $4$ seçenek vardır: $3\\cdot4\\cdot4=48$."
+},
+{
+"id": "10-0662",
+"konu": "10.5.1",
+"zorluk": 1,
+"s": "$7$ kişilik bir kuruldan önce bir başkan ile bir başkan yardımcısı seçmenin yol sayısı $x$, görevleri aynı olan iki temsilci seçmenin yol sayısı $y$'dir. Buna göre $x-y$ kaçtır?",
+"o": [
+"28",
+"63",
+"21",
+"42",
+"0"
+],
+"c": 2,
+"a": "$x=7\\cdot6=42$ olur. Temsilcilerde sıra önemsizdir: $y=\\dfrac{7\\cdot6}{2}=21$. Buradan $x-y=21$."
+},
+{
+"id": "10-0585",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$0$, $2$, $3$, $5$, $7$ ve $8$ rakamları kullanılarak rakamları birbirinden farklı, $500$'den büyük, üç basamaklı kaç doğal sayı yazılabilir?",
+"o": [
+"$75$",
+"$120$",
+"$108$",
+"$60$",
+"$12$"
+],
+"c": 3,
+"a": "Yüzler basamağına $5$, $7$ ya da $8$ gelir. Kalan basamaklar için $5$ ve $4$ seçenek vardır: $3\\cdot5\\cdot4=60$."
+},
+{
+"id": "10-0586",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$\\{0,1,2,3,4\\}$ kümesinin elemanlarıyla rakamları birbirinden farklı, dört basamaklı kaç tek doğal sayı yazılabilir?",
+"o": [
+"$96$",
+"$60$",
+"$200$",
+"$36$",
+"$48$"
+],
+"c": 3,
+"a": "Birler basamağına $1$ ya da $3$ gelir. Binler için $0$ dışında $3$, yüzler için $3$, onlar için $2$ seçenek kalır: $2\\cdot3\\cdot3\\cdot2=36$."
+},
+{
+"id": "10-0587",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir bisiklet kilidinin şifresi üç haneden oluşuyor; her haneye $0$'dan $5$'e kadar ($0$ ve $5$ dahil) bir rakam gelebiliyor. En az iki hanesi aynı olan kaç farklı şifre vardır?",
+"o": [
+"$90$",
+"$30$",
+"$96$",
+"$120$",
+"$216$"
+],
+"c": 2,
+"a": "Bütün şifreler $6\\cdot6\\cdot6=216$, rakamları farklı olanlar $6\\cdot5\\cdot4=120$ tanedir. Fark $216-120=96$ olur."
+},
+{
+"id": "10-0588",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$\\{0,1,4,6,9\\}$ kümesindeki rakamlarla, rakam tekrarı serbest olmak üzere, üç basamaklı kaç çift doğal sayı yazılabilir?",
+"o": [
+"$75$",
+"$30$",
+"$12$",
+"$60$",
+"$40$"
+],
+"c": 3,
+"a": "Yüzler basamağı için $4$, onlar için $5$, birler için ($0$, $4$, $6$) $3$ seçenek vardır: $4\\cdot5\\cdot3=60$."
+},
+{
+"id": "10-0589",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$1$'den $6$'ya kadar ($1$ ve $6$ dahil) rakamlarla, tekrar serbest olarak iki basamaklı sayılar yazılıyor. Bunların kaçında onlar basamağındaki rakam, birler basamağındakinden büyüktür?",
+"o": [
+"$21$",
+"$18$",
+"$36$",
+"$15$",
+"$30$"
+],
+"c": 3,
+"a": "$36$ sayının $6$'sında rakamlar aynıdır. Kalan $30$ sayının yarısında onlar basamağı büyüktür: $15$."
+},
+{
+"id": "10-0590",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$4$ farklı roman ile $3$ farklı şiir kitabı bir rafa yan yana dizilecektir. Şiir kitaplarının üçü de yan yana olacağına göre kaç farklı diziliş yapılabilir?",
+"o": [
+"$120$",
+"$720$",
+"$126$",
+"$144$",
+"$5040$"
+],
+"c": 1,
+"a": "Şiir kitapları tek blok sayılınca $5$ nesne $5!=120$ biçimde dizilir. Blok içinde $3!=6$ sıralama vardır: $120\\cdot6=720$."
+},
+{
+"id": "10-0591",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$2$ öğretmen ve $4$ öğrenci fotoğraf için yan yana dizilecektir. Öğretmenler sıranın iki ucunda duracağına göre kaç farklı diziliş vardır?",
+"o": [
+"$720$",
+"$48$",
+"$26$",
+"$240$",
+"$24$"
+],
+"c": 1,
+"a": "Öğretmenler uçlara $2$ biçimde, öğrenciler aradaki dört yere $4!=24$ biçimde yerleşir: $2\\cdot24=48$."
+},
+{
+"id": "10-0592",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Ayşe ve Bora'nın da bulunduğu $6$ kişi yan yana sıralanacaktır. Ayşe ile Bora arasında tam olarak bir kişi olacağına göre kaç farklı sıralama yapılabilir?",
+"o": [
+"$240$",
+"$96$",
+"$8$",
+"$192$",
+"$720$"
+],
+"c": 3,
+"a": "Ayşe ve Bora için yer çiftleri $4$ tanedir; ikisi yer değiştirebilir. Kalan $4$ kişi $4!$ biçimde dizilir: $4\\cdot2\\cdot24=192$."
+},
+{
+"id": "10-0593",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Kaptanın da içinde bulunduğu $9$ oyuncudan $4$ kişilik bir takım seçilecektir. Kaptanın takımda mutlaka yer alması istendiğine göre kaç farklı takım kurulabilir?",
+"o": [
+"$56$",
+"$336$",
+"$70$",
+"$84$",
+"$126$"
+],
+"c": 0,
+"a": "Kaptan seçildikten sonra kalan $8$ kişiden $3$ kişi alınır: $\\dfrac{8\\cdot7\\cdot6}{3\\cdot2\\cdot1}=56$."
+},
+{
+"id": "10-0594",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Tablodaki öğrenciler arasından $3$ kişilik bir ekip kurulacaktır. Ekipte en az bir erkek öğrenci bulunacağına göre kaç farklı ekip kurulabilir?",
+"o": [
+"$10$",
+"$112$",
+"$74$",
+"$40$",
+"$84$"
+],
+"c": 2,
+"a": "Bütün ekipler $\\dfrac{9\\cdot8\\cdot7}{6}=84$, yalnız kızlardan oluşanlar $10$ tanedir. $84-10=74$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "10-0595",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$8$ gönüllü arasından $3$ kişilik bir ekip seçilecek, ardından ekipteki kişilerden biri sözcü yapılacaktır. Bu iş kaç farklı biçimde sonuçlanabilir?",
+"o": [
+"$56$",
+"$59$",
+"$168$",
+"$24$",
+"$336$"
+],
+"c": 2,
+"a": "Ekip $\\dfrac{8\\cdot7\\cdot6}{6}=56$ biçimde seçilir. Her ekipte sözcü için $3$ seçenek vardır: $56\\cdot3=168$."
+},
+{
+"id": "10-0596",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Ece ile Kaan'ın da aralarında bulunduğu $10$ kişiden $4$ kişilik bir grup seçilecektir. Ece ile Kaan ya birlikte grupta olacak ya da ikisi de grupta olmayacaktır. Kaç farklı grup oluşturulabilir?",
+"o": [
+"$70$",
+"$210$",
+"$1960$",
+"$98$",
+"$28$"
+],
+"c": 3,
+"a": "İkisi de grupta ise kalan $8$ kişiden $2$ kişi: $28$. İkisi de yoksa $8$ kişiden $4$ kişi: $70$. Toplam $98$'dir."
+},
+{
+"id": "10-0597",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Tablodaki bayrakların hepsi bir direğe alt alta asılacaktır. Aynı renkli bayraklar özdeş olduğuna göre kaç farklı görünüm elde edilebilir?",
+"o": [
+"$60$",
+"$360$",
+"$6$",
+"$120$",
+"$720$"
+],
+"c": 0,
+"a": "$6$ bayrak farklı olsaydı $6!=720$ diziliş olurdu. Özdeşlerin yer değiştirmeleri aynı görünümü verir: $\\dfrac{720}{3!\\cdot2!}=60$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bayrak sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kırmızı</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Beyaz</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yeşil</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text></svg>"
+},
+{
+"id": "10-0598",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Şekildeki kareli yolda bir karınca A noktasından B noktasına, çizgiler üzerinde yalnız sağa ve yukarı birer birim ilerleyerek gidecektir. Kaç farklı yol izleyebilir?",
+"o": [
+"$20$",
+"$35$",
+"$7$",
+"$144$",
+"$12$"
+],
+"c": 1,
+"a": "Her yol $4$ sağ ve $3$ yukarı olmak üzere $7$ adımdır. Yukarı adımların yeri seçilir: $\\dfrac{7\\cdot6\\cdot5}{3\\cdot2\\cdot1}=35$.",
+"sekil": "<svg viewBox=\"-22 0 260 172\"><line x1=\"24\" y1=\"148\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"148\" x2=\"66\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"148\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"148\" x2=\"150\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"148\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"192\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"192\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"64\" x2=\"192\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "10-0599",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir torbada tablodaki sayılarda bilye vardır. Torbaya bakmadan en az kaç bilye çekilirse aynı renkten en az $3$ bilye çekilmiş olması kesinleşir?",
+"o": [
+"$3$",
+"$6$",
+"$17$",
+"$7$",
+"$4$"
+],
+"c": 1,
+"a": "En kötü durumda $2$ kırmızı, $2$ mavi ve $1$ sarı bilye çekilir. Sonraki, yani $6.$ bilye bir rengi $3$'e tamamlar.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilye sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kırmızı</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mavi</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sarı</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text></svg>"
+},
+{
+"id": "10-0600",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir robotun $64$ farklı komutunun her biri, aynı uzunlukta bir $0$–$1$ dizisiyle kodlanacaktır. Yalnız $0$'lardan oluşan dizi kullanılmayacağına göre her dizi en az kaç bit olmalıdır?",
+"o": [
+"$6$",
+"$8$",
+"$32$",
+"$64$",
+"$7$"
+],
+"c": 4,
+"a": "$6$ bitle $64$ dizi yazılır; biri kullanılmayınca $63$ kalır ve yetmez. $7$ bitle $127$ dizi kullanılabilir."
+},
+{
+"id": "10-0601",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "“$8$ kişiden $3$ kişilik bir ekip kaç farklı biçimde seçilir?” sorusuyla cevabı aynı olan soru hangisidir?",
+"o": [
+"$8$ oyuncu ikişer ikişer birer maç yaparsa kaç maç olur?",
+"$3$ tane $1$ ve $5$ tane $0$ ile kaç farklı dizi yazılır?",
+"Her hanesi $0$, $1$ ya da $2$ olan $8$ haneli kaç dizi vardır?",
+"$8$ kişiden başkan, yardımcı ve sayman kaç biçimde seçilir?",
+"$3$ farklı ödül $8$ kişiye, tekrar serbest, kaç biçimde verilir?"
+],
+"c": 1,
+"a": "$8$ haneden $1$ yazılacak $3$ tanesini seçmek, $8$ kişiden $3$ kişi seçmekle aynı saymadır."
+},
+{
+"id": "10-0602",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$10$ kişiden $4$ kişi seçme sayısı ile $10$ kişiden $5$ kişi seçme sayısı, Pascal üçgeninde yan yana duran iki sayıdır. Bu iki sayının toplamı aşağıdakilerden hangisine eşittir?",
+"o": [
+"$10$ kişiden $9$ kişi seçme sayısı",
+"$11$ kişiden $4$ kişi seçme sayısı",
+"$11$ kişiden $9$ kişi seçme sayısı",
+"$11$ kişiden $5$ kişi seçme sayısı",
+"$20$ kişiden $9$ kişi seçme sayısı"
+],
+"c": 3,
+"a": "$11$. kişi Ali olsun. $5$ kişilik seçimde Ali varsa $10$ kişiden $4$, yoksa $10$ kişiden $5$ kişi seçilir. Toplam, $11$ kişiden $5$ seçimidir."
+},
+{
+"id": "10-0610",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$1$'den $6$'ya kadar ($1$ ve $6$ dahil) rakamlarla, rakamları birbirinden farklı üç basamaklı sayılar yazılıyor. Bunların kaç tanesi $4$ ile tam bölünür?",
+"o": [
+"$40$",
+"$32$",
+"$60$",
+"$54$",
+"$8$"
+],
+"c": 1,
+"a": "Son iki basamak $12$, $16$, $24$, $32$, $36$, $52$, $56$ ya da $64$ olabilir. Her birinde yüzler için $4$ rakam kalır: $8\\cdot4=32$."
+},
+{
+"id": "10-0611",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$1$'den $5$'e kadar ($1$ ve $5$ dahil) rakamlar kullanılarak rakamları birbirinden farklı kaç tane üç basamaklı ve $3$ ile tam bölünebilen sayı yazılabilir?",
+"o": [
+"$41$",
+"$24$",
+"$12$",
+"$60$",
+"$4$"
+],
+"c": 1,
+"a": "Toplamı $3$'ün katı olan üçlüler $\\{1,2,3\\}$, $\\{1,3,5\\}$, $\\{2,3,4\\}$ ve $\\{3,4,5\\}$'tir. Her biri $6$ sayı verir: $4\\cdot6=24$."
+},
+{
+"id": "10-0612",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$a$ ve $b$ aralarında asal pozitif tam sayılardır. $a\\cdot b=2^3\\cdot3^2\\cdot5$ eşitliğini sağlayan kaç farklı $(a,b)$ sıralı ikilisi vardır?",
+"o": [
+"$24$",
+"$8$",
+"$6$",
+"$4$",
+"$9$"
+],
+"c": 1,
+"a": "Aralarında asal olduklarından $2^3$, $3^2$ ve $5$ çarpanlarının her biri bütünüyle ya $a$'da ya da $b$'dedir. Her çarpan için $2$ seçenek vardır: $2\\cdot2\\cdot2=8$."
+},
+{
+"id": "10-0613",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$3$ elemanlı bir $A$ kümesinden $5$ elemanlı bir $B$ kümesine tanımlanan fonksiyonlardan kaç tanesi bire bir DEĞİLDİR?",
+"o": [
+"$183$",
+"$65$",
+"$5$",
+"$125$",
+"$60$"
+],
+"c": 1,
+"a": "Bütün fonksiyonlar $5^3=125$, bire bir olanlar $5\\cdot4\\cdot3=60$ tanedir. Bire bir olmayanlar $125-60=65$'tir."
+},
+{
+"id": "10-0614",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Tabloda her öğrencinin yalnız bir kulüpte olduğu bir sınıfın dağılımı verilmiştir. Farklı kulüplerden, aynı cinsiyetten iki öğrenci kaç farklı biçimde seçilebilir?",
+"o": [
+"$360$",
+"$18$",
+"$77$",
+"$153$",
+"$38$"
+],
+"c": 4,
+"a": "İki kız: $4\\cdot5=20$, iki erkek: $3\\cdot6=18$ biçimde seçilir. Toplam $38$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Cinsiyet</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satranç</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tiyatro</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "10-0663",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir sağlık ekibindeki $4$ doktor ve $3$ hemşire fotoğraf için yan yana dizilecektir. Aynı meslekten iki kişi yan yana durmayacağına göre kaç farklı diziliş vardır?",
+"o": [
+"5040",
+"1440",
+"30",
+"288",
+"144"
+],
+"c": 4,
+"a": "Sıra doktorla başlayıp doktorla bitmelidir: D H D H D H D. Doktorlar $4!$, hemşireler $3!$ biçimde yerleşir: $24\\cdot6=144$."
+},
+{
+"id": "10-0664",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir sinema sırasında yan yana $6$ boş koltuk vardır. Cem ve Duru, aralarında en az bir boş koltuk kalacak biçimde iki koltuğa oturacaktır. Kaç farklı oturuş mümkündür?",
+"o": [
+"24",
+"10",
+"30",
+"25",
+"20"
+],
+"c": 4,
+"a": "Tüm oturuşlar $6\\cdot5=30$ tanedir. Yan yana $5$ koltuk çifti vardır; her birine $2$ biçimde oturulur. $30-10=20$."
+},
+{
+"id": "10-0665",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Bir dışbükey çokgenin köşegen sayısı, kenar sayısının $4$ katıdır. Bu çokgenin kaç kenarı vardır?",
+"o": [
+"10",
+"9",
+"7",
+"8",
+"11"
+],
+"c": 4,
+"a": "$n$ kenarlı çokgende $\\dfrac{n(n-3)}{2}$ köşegen vardır. $\\dfrac{n(n-3)}{2}=4n$ ise $n-3=8$, $n=11$ olur."
+},
+{
+"id": "10-0666",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "PATATES sözcüğünün harflerinin yerleri değiştirilerek, ünlü harflerin üçü de yan yana olacak biçimde anlamlı ya da anlamsız kaç farklı $7$ harfli dizilim yazılabilir?",
+"o": [
+"180",
+"360",
+"1260",
+"60",
+"720"
+],
+"c": 0,
+"a": "Ünlüler tek blok olur: blok, P, T, T, S için $\\dfrac{5!}{2!}=60$ diziliş vardır. Blok içinde A, A, E $3$ biçimde dizilir: $60\\cdot3=180$."
+},
+{
+"id": "10-0667",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$9$ sporcudan $4$'ü Kartal takımına, kalanlardan $3$'ü de Doğan takımına seçilecek, diğer sporcular yedek kalacaktır. Takım içinde görev ayrımı olmadığına göre kaç farklı seçim yapılabilir?",
+"o": [
+"10 584",
+"136",
+"1260",
+"630",
+"210"
+],
+"c": 2,
+"a": "Kartal için $\\dfrac{9\\cdot8\\cdot7\\cdot6}{4\\cdot3\\cdot2\\cdot1}=126$, kalan $5$ kişiden Doğan için $10$ seçim vardır: $126\\cdot10=1260$."
+},
+{
+"id": "10-0668",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "Biri kırmızı, biri beyaz iki zar birlikte atılıyor. Üst yüzlere gelen sayıların çarpımı $4$ ile tam bölünen kaç farklı sonuç vardır?",
+"o": [
+"15",
+"21",
+"9",
+"20",
+"11"
+],
+"c": 0,
+"a": "İki sayı da çiftse $3\\cdot3=9$ sonuç vardır. Biri $4$, öbürü tek ise $2\\cdot3=6$ sonuç vardır. Toplam $15$."
+},
+{
+"id": "10-0669",
+"konu": "10.5.1",
+"zorluk": 2,
+"s": "$1$'den $30$'a kadar ($1$ ve $30$ dahil) numaralı kartlardan rastgele çekiliyor. $6$'ya bölümünden aynı kalanı veren en az üç kartın çekilmiş olmasını kesinleştirmek için en az kaç kart çekilmelidir?",
+"o": [
+"13",
+"19",
+"7",
+"12",
+"11"
+],
+"c": 0,
+"a": "Kalanlar $0$'dan $5$'e kadar $6$ çeşittir. En kötü durumda her kalandan $2$ kart, yani $12$ kart gelir; $13.$ kart üçlüyü kesinleştirir."
+},
+{
+"id": "10-0603",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Tablodaki kişiler arasından $4$ kişilik bir kurul oluşturulacaktır. Kuruldaki kadın sayısı erkek sayısından fazla olacağına göre kaç farklı kurul oluşturulabilir?",
+"o": [
+"$45$",
+"$21$",
+"$126$",
+"$81$",
+"$20$"
+],
+"c": 1,
+"a": "$3$ kadın $1$ erkek için $4\\cdot5=20$, $4$ kadın için $1$ kurul vardır. Toplam $21$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kişi</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kadın</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "10-0604",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Şekildeki kareli yolda A'dan B'ye, çizgiler üzerinde yalnız sağa ve yukarı birer birim ilerleyerek gidilecektir. C noktasından geçmeyen kaç farklı yol vardır?",
+"o": [
+"$66$",
+"$126$",
+"$60$",
+"$110$",
+"$120$"
+],
+"c": 0,
+"a": "Bütün yollar $\\dfrac{9\\cdot8\\cdot7\\cdot6}{4\\cdot3\\cdot2\\cdot1}=126$'dır. C'den geçenler $6\\cdot10=60$ tanedir. Fark $66$ olur.",
+"sekil": "<svg viewBox=\"-1 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"190\" x2=\"66\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"190\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"190\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"234\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"234\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"234\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"64\" x2=\"234\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"4.9\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"120.6\" y=\"93.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text></svg>"
+},
+{
+"id": "10-0605",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Şekildeki $K_1$, $K_2$, $K_3$ ve $K_4$ karelerinin her biri $4$ renkten biriyle boyanacaktır. Ortak kenarı olan kareler farklı renkte olacak, renklerin hepsini kullanmak gerekmeyecektir. Kaç farklı boyama yapılabilir?",
+"o": [
+"$84$",
+"$256$",
+"$24$",
+"$72$",
+"$108$"
+],
+"c": 0,
+"a": "$K_2$ ile $K_3$ aynı renkse: $4\\cdot3\\cdot3=36$. Farklıysa: $4\\cdot3\\cdot2\\cdot2=48$. Toplam $84$ boyama vardır.",
+"sekil": "<svg viewBox=\"-50 0 260 158\"><line x1=\"24\" y1=\"134\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"134\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"134\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"136\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"136\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"52\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K₁</text><text x=\"108\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K₂</text><text x=\"52\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K₃</text><text x=\"108\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K₄</text></svg>"
+},
+{
+"id": "10-0606",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Şekildeki paralel iki doğrudan birinin üzerinde $4$, diğerinin üzerinde $5$ nokta işaretlenmiştir. Köşeleri bu noktalardan olan ve bir köşesi A noktası olan kaç farklı üçgen çizilebilir?",
+"o": [
+"$15$",
+"$70$",
+"$18$",
+"$25$",
+"$28$"
+],
+"c": 3,
+"a": "A dışındaki $8$ noktadan $2$ nokta $28$ biçimde seçilir. İkisi de A'nın doğrusunda olan $3$ seçim üçgen vermez: $28-3=25$.",
+"sekil": "<svg viewBox=\"0 0 272 130\"><line x1=\"24\" y1=\"22\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"248\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"52\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"94\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"136\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"178\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"220\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "10-0607",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Yüzler basamağı en az $4$ olan ve rakamları soldan sağa doğru artan (her rakam solundakinden büyük) üç basamaklı kaç doğal sayı vardır?",
+"o": [
+"$20$",
+"$15$",
+"$84$",
+"$216$",
+"$120$"
+],
+"c": 0,
+"a": "Bütün rakamlar $4$ ile $9$ arasındadır. Bu $6$ rakamdan seçilen her üçlü, artan sırada tek bir sayı verir: $\\dfrac{6\\cdot5\\cdot4}{6}=20$."
+},
+{
+"id": "10-0608",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "A, B, C, D, E ve F adlı altı kişi yan yana dizilecektir. A en solda, B ise en sağda durmak istemiyor. İki isteğin İKİSİNE DE uyan kaç farklı diziliş vardır?",
+"o": [
+"$696$",
+"$600$",
+"$504$",
+"$216$",
+"$480$"
+],
+"c": 2,
+"a": "Bütün dizilişler $720$'dir. A solda $120$, B sağda $120$, ikisi birden $24$ diziliş vardır: $720-(120+120-24)=504$."
+},
+{
+"id": "10-0615",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "$A=\\{1,2,3,4\\}$ ve $B$ kümesi $1$'den $9$'a kadar olan doğal sayılardır. $f:A\\to B$ artan fonksiyonlarından kaç tanesinin görüntü kümesinde en az bir çift sayı bulunur?",
+"o": [
+"$2904$",
+"$125$",
+"$5$",
+"$126$",
+"$121$"
+],
+"c": 4,
+"a": "Artan fonksiyon, $4$ elemanlı görüntü kümesi seçilerek belirlenir: $126$ tane. Yalnız tek sayılar içeren $5$ küme çıkarılır: $121$."
+},
+{
+"id": "10-0616",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "$200$'den küçük, hem $6$ hem $8$ ile tam bölünen pozitif tam sayılardan iki farklı sayı seçilecektir. Toplamları $48$'in katı olan kaç farklı seçim yapılabilir?",
+"o": [
+"$16$",
+"$24$",
+"$28$",
+"$12$",
+"$6$"
+],
+"c": 3,
+"a": "Sayılar $k=1,\\ldots,8$ için $24k$'dir. Toplamın $48$'e bölünmesi için iki $k$ da tek ya da ikisi de çift olmalıdır: $6+6=12$."
+},
+{
+"id": "10-0670",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Bir müzik kulübünde $5$ üye yalnız gitar, $4$ üye yalnız piyano, $2$ üye ise hem gitar hem piyano çalabiliyor. Bir gitarist ve bir piyanist olmak üzere iki farklı üye kaç farklı biçimde görevlendirilebilir?",
+"o": [
+"38",
+"55",
+"20",
+"42",
+"40"
+],
+"c": 4,
+"a": "Gitar çalabilen $7$, piyano çalabilen $6$ üye vardır. $7\\cdot6=42$ seçimden aynı üyenin iki görevi aldığı $2$ durum çıkar: $40$."
+},
+{
+"id": "10-0671",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "$1$, $2$ ve $3$ rakamlarıyla beş haneli şifreler oluşturuluyor. Her rakamın en az bir kez kullanıldığı kaç farklı şifre vardır?",
+"o": [
+"243",
+"150",
+"147",
+"540",
+"211"
+],
+"c": 1,
+"a": "Tüm şifreler $3^5=243$. Bir rakamı eksik olanlar $3\\cdot2^5=96$ sayılır; tek rakamlı $3$ şifre iki kez çıktığından geri eklenir: $243-96+3=150$."
+},
+{
+"id": "10-0672",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Şekildeki çember üzerinde verilen sekiz noktanın her ikisi bir kirişle birleştiriliyor. Hiçbir üç kiriş çemberin içinde aynı noktada kesişmediğine göre çemberin içinde kaç kesişim noktası oluşur?",
+"o": [
+"70",
+"210",
+"56",
+"378",
+"28"
+],
+"c": 0,
+"a": "Her kesişim, uçları farklı iki kirişten, yani $4$ noktadan oluşur; her $4$ noktada da içeride tek kesişim vardır: $\\dfrac{8\\cdot7\\cdot6\\cdot5}{4\\cdot3\\cdot2\\cdot1}=70$.",
+"sekil": "<svg viewBox=\"-8 0 260 242\"><circle cx=\"122\" cy=\"120\" r=\"98\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"187.5\" cy=\"47.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"197.5\" y=\"42.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"219.6\" cy=\"111.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"229.6\" y=\"106.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"197\" cy=\"183\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"207\" y=\"197\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"130.5\" cy=\"217.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"140.5\" y=\"231.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"49.2\" cy=\"185.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39.2\" y=\"199.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"24\" cy=\"116.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"57.7\" cy=\"46.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"47.7\" y=\"41.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "10-0816",
+"konu": "10.5.1",
+"zorluk": 3,
+"s": "Şekildeki $12$ noktanın koordinatları tam sayıdır. Orta noktasının da iki koordinatı tam sayı olacak biçimde farklı iki nokta kaç değişik şekilde seçilebilir? (Seçimde sıra önemsizdir.)",
+"o": [
+"$30$",
+"$66$",
+"$52$",
+"$14$",
+"$28$"
+],
+"c": 3,
+"a": "Apsislerin ve ordinatların tek-çiftliği aynı olmalı. Dört sınıfta $4,2,4,2$ nokta vardır. Seçim sayısı $6+1+6+1=14$ olur.",
+"sekil": "<svg viewBox=\"0 0 302 232\"><path d=\"M26 216V16M76 216V16M126 216V16M176 216V16M226 216V16M276 216V16M26 216H276M26 166H276M26 116H276M26 66H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"213.5\" x2=\"76\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"76\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"126\" y1=\"213.5\" x2=\"126\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"176\" y1=\"213.5\" x2=\"176\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"226\" y1=\"213.5\" x2=\"226\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"276\" y1=\"213.5\" x2=\"276\" y2=\"218.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"228\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"23.5\" y1=\"166\" x2=\"28.5\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"169\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"116\" x2=\"28.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"23.5\" y1=\"66\" x2=\"28.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"22\" y1=\"216\" x2=\"286\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"220\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"227\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,216 283,213 283,219\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"210\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><circle cx=\"76\" cy=\"166\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"76\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"76\" cy=\"66\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"126\" cy=\"166\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"126\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"126\" cy=\"66\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"176\" cy=\"166\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"176\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"176\" cy=\"66\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"226\" cy=\"166\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"226\" cy=\"116\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"226\" cy=\"66\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+}
+]

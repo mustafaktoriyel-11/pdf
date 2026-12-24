@@ -1,0 +1,836 @@
+[
+{
+"id": "10-0025",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Bir sınıftaki $40$ öğrenciden kızların $9$'u gözlüklü, $11$'i gözlüksüzdür; erkeklerin $6$'sı gözlüklü, $14$'ü gözlüksüzdür. Gözlüklü öğrenciler arasında kızların oranı yüzde kaçtır?",
+"o": [
+"%22,5",
+"%40",
+"%45",
+"%60",
+"%75"
+],
+"c": 3,
+"a": "Gözlüklü öğrenci sayısı $9+6=15$'tir. Bunların $9$'u kızdır: $\\dfrac{9}{15}=\\dfrac{3}{5}$, yani %60."
+},
+{
+"id": "10-0031",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Bir yorumcu, 'Kitap okuyan öğrencilerin notları yüksek çıkıyor; demek ki kitap okumak notu yükseltir.' diyor. Bu yorum için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Her ilişki aynı zamanda neden-sonuç bağı gösterir.",
+"Yüzde kullanıldığı için yorum kesinlikle doğrudur.",
+"Kategorik değişkenler arasında ilişki aranamaz.",
+"İki değişken arasındaki ilişki tek başına neden-sonuç bağını kanıtlamaz.",
+"Notlar sayısal olduğu için yorum yapılamaz."
+],
+"c": 3,
+"a": "Gözlenen ilişki, üçüncü bir etkenden (ilgi, çalışma süresi vb.) de kaynaklanabilir. İlişki tek başına neden-sonuç kanıtı değildir."
+},
+{
+"id": "10-0035",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Bir yorumcu, yalnızca spor salonu çıkışında yaptığı ankete dayanarak 'Şehirdeki herkes düzenli spor yapıyor.' demiştir. Bu yorumun temel sorunu nedir?",
+"o": [
+"Anket sorusu sayısal olmalıdır.",
+"Örneklem şehri temsil etmediği için yanlıdır.",
+"Yüzde hesaplanmamıştır.",
+"Veriler grafikle gösterilmemiştir.",
+"Spor yapmak ölçülemez bir özelliktir."
+],
+"c": 1,
+"a": "Örneklem yalnızca spor salonundan seçilmiştir; bu kişiler şehir halkını temsil etmez. Sonuç genellenemez."
+},
+{
+"id": "10-0115",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Aşağıdaki değişken çiftlerinden hangisi iki kategorik değişkendir?",
+"o": [
+"Boy uzunluğu ve kilo",
+"Medeni durum ve kullanılan telefon markası",
+"Yaş (yıl) ve aylık harcama (TL)",
+"Günlük ders çalışma süresi ve sınav puanı",
+"Hava sıcaklığı ve satılan dondurma sayısı"
+],
+"c": 1,
+"a": "Medeni durum ve telefon markası kategorilere ayrılan niteliklerdir. Diğer çiftlerde değişkenler sayısal (nicel) ölçümlerdir."
+},
+{
+"id": "10-0116",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "$30$ kişilik bir sınıfta $18$ kız vardır. Kızlardan $12$'si, erkeklerden $3$'ü basketbol oynuyor. Basketbol oynayanlar arasında kızların oranı yüzde kaçtır?",
+"o": [
+"%40",
+"%80",
+"%60",
+"%67",
+"%90"
+],
+"c": 1,
+"a": "Basketbol oynayan sayısı $12+3=15$ olup $12$'si kızdır: $\\dfrac{12}{15}=\\%80$."
+},
+{
+"id": "10-0117",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Bir sınıfta gözlüklü kız $12$, gözlüksüz kız $18$, gözlüklü erkek $8$, gözlüksüz erkek $22$ kişidir. Kızlar arasında gözlüklü olanların oranı yüzde kaçtır?",
+"o": [
+"%20",
+"%30",
+"%60",
+"%40",
+"%75"
+],
+"c": 3,
+"a": "Kız sayısı $12+18=30$ olup $12$'si gözlüklüdür: $\\dfrac{12}{30}=\\%40$."
+},
+{
+"id": "10-0123",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Yaz aylarında dondurma satışı arttıkça deniz kazalarında boğulma sayısı da artmaktadır. Bir yorumcu \\\"Dondurma yemek boğulmalara yol açıyor.\\\" demiştir. Hangi değerlendirme daha uygundur?",
+"o": [
+"Dondurma boğulmaya yol açtığı için yorum doğrudur",
+"İlişki olduğu için yorum kesinlikle doğrudur",
+"Dondurma satış verisi kategorik olmadığı için ilişki aranamaz",
+"Sıcak hava, hem dondurma tüketimini hem yüzen sayısını artırır; ilişki neden-sonuç bağı göstermez",
+"Boğulma sayısı arttığı için dondurma satışı da artmıştır"
+],
+"c": 3,
+"a": "İki değişkenin birlikte artması, birinin diğerine neden olduğunu göstermez. Üçüncü bir etken (sıcak hava ve yüzme sayısı) ikisini birden etkileyebilir."
+},
+{
+"id": "10-0194",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Tabloda $9$-A ve $9$-B sınıflarındaki öğrencilerin okula geliş biçimi verilmiştir. Servisle gelen öğrencilerin yüzde kaçı $9$-A sınıfındadır?",
+"o": [
+"$\\%60$",
+"$\\%75$",
+"$\\%30$",
+"$\\%40$",
+"$\\%20$"
+],
+"c": 0,
+"a": "Koşul 'servisle gelenler'dir; servisle gelen $30+20=50$ öğrenci vardır. Bunların $30$'u $9$-A'dadır: $\\dfrac{30}{50}=\\dfrac{60}{100}$, yani $\\%60$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yürüyerek</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Servis</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "10-0195",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Tabloda bir okuldaki kız ve erkek öğrencilerin spor yapıp yapmadığı verilmiştir. Kız öğrencilerin yüzde kaçı spor yapmaktadır?",
+"o": [
+"$\\%60$",
+"$\\%50$",
+"$\\%24$",
+"$\\%40$",
+"$\\%36$"
+],
+"c": 3,
+"a": "Koşul 'kız öğrenciler'dir; kız öğrenci sayısı $24+36=60$'tır. Spor yapan $24$ kız vardır: $\\dfrac{24}{60}=\\dfrac{40}{100}$, yani $\\%40$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Spor yapan</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yapmayan</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "10-0196",
+"konu": "10.2.1",
+"zorluk": 1,
+"s": "Grafikte üç sınıfın okula geliş biçimi verilmiştir. $9$-C sınıfındaki öğrencilerin yüzde kaçı servisle gelmektedir?",
+"o": [
+"$\\%18$",
+"$\\%60$",
+"$\\%36$",
+"$\\%40$",
+"$\\%50$"
+],
+"c": 1,
+"a": "$9$-C'de $12$ öğrenci yürüyerek, $18$ öğrenci servisle gelmektedir; mevcut $30$'dur. Servisle gelenlerin oranı $\\dfrac{18}{30}=\\dfrac{60}{100}$, yani $\\%60$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okula geliş biçimi (kişi)</text><rect x=\"34.7\" y=\"56.4\" width=\"26\" height=\"93.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"47.7\" y=\"53.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><rect x=\"60.7\" y=\"87.6\" width=\"26\" height=\"62.4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"73.7\" y=\"84.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"128\" y=\"46\" width=\"26\" height=\"104\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"141\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"154\" y=\"46\" width=\"26\" height=\"104\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"167\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"221.3\" y=\"87.6\" width=\"26\" height=\"62.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"234.3\" y=\"84.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"247.3\" y=\"56.4\" width=\"26\" height=\"93.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"260.3\" y=\"53.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60.7\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text><text x=\"247.3\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-C</text><rect x=\"81\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"93\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Yürüyerek</text><rect x=\"159\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"171\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Servis</text></svg>"
+},
+{
+"id": "10-0205",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Tablo, kütüphaneye sık gidenler ve gitmeyenler için yüksek not alma durumunu gösteriyor. Bir yorumcu 'Kütüphaneye gitmek notları yükseltir.' diyor. Bu yorum için hangisi doğrudur?",
+"o": [
+"Yüksek not alan sayısı gitmeyenlerde daha çoktur, bu nedenle yorum tamamen tersine döner.",
+"Gitmeyenlerin sayısı daha az olduğundan tablo hiçbir ilişki hakkında bilgi vermez.",
+"Sık gidenlerde yüksek not oranı daha fazla olduğundan kütüphane notu kesin olarak yükseltir.",
+"İki kategorik değişken bulunduğundan bu tabloyla ilişki sorusu hiçbir biçimde sorulamaz.",
+"Oranlar farklıdır ama çalışkanlık gibi başka etkenler olabileceğinden neden-sonuç kurulamaz."
+],
+"c": 4,
+"a": "Sık gidenlerde yüksek not oranı $\\dfrac{36}{60}=\\%60$, gitmeyenlerde $\\dfrac{20}{50}=\\%40$'tır. İlişki vardır; fakat bu veriden 'yükseltir' sonucu çıkmaz, çünkü çalışkanlık gibi başka etkenler olabilir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yüksek not</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Düşük not</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sık giden</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Gitmeyen</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text></svg>"
+},
+{
+"id": "10-0206",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Bir yorumcu 'Servisle gelen öğrencilerin %90'ı derse zamanında yetişiyor; demek ki servis zamanında yetişmeyi sağlıyor.' diyor. Bu yorumdaki temel eksik nedir?",
+"o": [
+"Servisle gelmeyenlerin zamanında yetişme oranıyla bir karşılaştırma yapılmamıştır.",
+"Zamanında yetişmek kategorik bir değişken olmadığından bu durum incelenemez.",
+"Servisle gelenler kız ya da erkek olduğundan bu konuda yorum yapmak mümkün değildir.",
+"Yüzde yerine sayı kullanıldığından bu yorumun hiçbir geçerliliği yoktur.",
+"Servisle gelenlerin sayısı küçük olduğundan bu grup için yüzde hesaplanamaz."
+],
+"c": 0,
+"a": "Yorum yalnız servis kullananları içerir. Servis kullanmayanların zamanında yetişme oranı bilinmeden iki grup karşılaştırılamaz; örneğin onların oranı da $\\%90$ ise servis ile zamanında yetişme arasında ilişki yoktur."
+},
+{
+"id": "10-0545",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Tabloyu inceleyen Ece, “Spor yapan sayısı $10.$ sınıflarda daha fazla olduğundan spor yapma eğilimi $10.$ sınıflarda daha yüksektir.” diyor. Bu yorumdaki hata aşağıdakilerden hangisidir?",
+"o": [
+"Sayıları değil, her sınıfın kendi içindeki spor yapan oranını karşılaştırmalıydı.",
+"Spor yapan sayıları yerine, sınıfların spor yapmayan sayılarını karşılaştırmalıydı.",
+"Her sınıfın spor yapan sayısını spor yapanların toplamına bölüp karşılaştırmalıydı.",
+"Her sınıfın spor yapan sayısını tüm öğrenci sayısına bölüp karşılaştırmalıydı.",
+"Yorumda hata yoktur; $10.$ sınıflardaki $40$ sayısı $9.$ sınıflardaki $30$'dan büyüktür."
+],
+"c": 0,
+"a": "$9.$ sınıflarda oran $\\dfrac{30}{50}=0{,}6$, $10.$ sınıflarda $\\dfrac{40}{100}=0{,}4$'tür. Sayı büyük olsa da eğilim $10.$ sınıflarda daha düşüktür.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Spor yapan</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yapmayan</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text></svg>"
+},
+{
+"id": "10-0708",
+"konu": "10.2.2",
+"zorluk": 1,
+"s": "Tabloya bakan Deniz, “Gözlüklülerin $\\%60$'ı 10. sınıfta, demek ki 10. sınıfların $\\%60$'ı gözlüklü.” diyor. Deniz'in yorumu için hangisi doğrudur?",
+"o": [
+"Yorum doğrudur; $12$ sayısı $8$'in $1{,}5$ katı olduğundan oran da $\\%60$'tır.",
+"10. sınıflarda gözlüklü oranı yaklaşık $\\%67$'dir; yorum bunu eksik söyler.",
+"10. sınıflarda gözlüklü oranı yaklaşık $\\%17$'dir; bütün öğrenciler alınmalı.",
+"10. sınıflar içindeki gözlüklü oranı $\\%40$'tır; iki oranın bütünü farklıdır.",
+"İlk oran yanlıştır; gözlüklülerin $\\%40$'ı 10. sınıftadır."
+],
+"c": 3,
+"a": "Gözlüklü $20$ öğrencinin $12$'si ($\\%60$) 10. sınıftadır. 10. sınıfta $30$ öğrenci vardır ve $12$'si gözlüklüdür; bu oran $\\%40$'tır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Gözlüklü</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Gözlüksüz</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">32</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text></svg>"
+},
+{
+"id": "10-0026",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Spor yapan $60$ öğrencinin $45$'i, spor yapmayan $40$ öğrencinin $20$'si başarılıdır. Başarılı olma oranları arasındaki fark kaç yüzde puandır?",
+"o": [
+"15 puan",
+"20 puan",
+"30 puan",
+"35 puan",
+"25 puan"
+],
+"c": 4,
+"a": "Spor yapanlarda oran $\\dfrac{45}{60}=\\%75$, yapmayanlarda $\\dfrac{20}{40}=\\%50$'dir. Fark $25$ yüzde puandır."
+},
+{
+"id": "10-0027",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir ankete katılan $120$ kişiden $70$'i kadındır. Kadınlardan $28$'i, erkeklerden $20$'si çay tercih etmiştir. Rastgele seçilen bir katılımcının erkek olup çay tercih etmemiş olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{7}{12}$",
+"$\\dfrac{5}{12}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{4}$"
+],
+"c": 4,
+"a": "Erkek sayısı $120-70=50$'dir. Çay tercih etmeyen erkek sayısı $50-20=30$ olur. Oran $\\dfrac{30}{120}=\\dfrac{1}{4}$."
+},
+{
+"id": "10-0028",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir okulda $200$ öğrencinin $120$'si kızdır. Bilgisayar kulübüne kızlardan $45$, erkeklerden $55$ öğrenci üyedir. Kulübe üye olmayan kız sayısının, üye olmayan erkek sayısına oranı kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{4}{3}$",
+"$5$",
+"$3$"
+],
+"c": 4,
+"a": "Üye olmayan kız sayısı $120-45=75$, üye olmayan erkek sayısı $80-55=25$'tir. Oran $\\dfrac{75}{25}=3$."
+},
+{
+"id": "10-0030",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "$300$ kişilik bir grupta $180$ kişi kadındır. Kadınların %40'ı, erkeklerin %50'si düzenli spor yapmaktadır. Düzenli spor yapanlar arasında kadınların oranı kaçtır?",
+"o": [
+"$\\dfrac{6}{11}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{5}{11}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{6}{13}$"
+],
+"c": 0,
+"a": "Spor yapan kadın sayısı $180\\cdot 0{,}4=72$, spor yapan erkek sayısı $120\\cdot 0{,}5=60$'tır. Kadınların oranı $\\dfrac{72}{132}=\\dfrac{6}{11}$."
+},
+{
+"id": "10-0032",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "A okulunda $90$ öğrencinin $36$'sı, B okulunda $50$ öğrencinin $25$'i yüzme biliyor. Bir yorumcu 'A'da yüzme bilen daha çok, demek ki A'da yüzme daha yaygın.' diyor. Hangisi doğrudur?",
+"o": [
+"Sayılar karşılaştırıldığı için yorum doğrudur.",
+"İki okuldaki oranlar eşittir.",
+"Oranlar karşılaştırılmalı; B'de oran (%50), A'dakinden (%40) yüksektir.",
+"A'daki oran %50, B'deki oran %40'tır.",
+"Okul büyüklükleri farklı olduğu için karşılaştırma yapılamaz."
+],
+"c": 2,
+"a": "Grup büyüklükleri farklı olduğunda oranlar karşılaştırılır: A'da $\\dfrac{36}{90}=\\%40$, B'de $\\dfrac{25}{50}=\\%50$. Yorum yanlıştır."
+},
+{
+"id": "10-0033",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Tiyatroya giden $100$ kişinin %70'inin kadın olduğu görülmüştür. Yorumcu 'Kadınların %70'i tiyatroya gider.' diyor. Bu yorum için hangisi doğrudur?",
+"o": [
+"Doğrudur; iki oran her zaman aynıdır.",
+"Doğrudur; çünkü %70 çoğunluğu gösterir.",
+"Yanlıştır; çünkü erkeklerin oranı %70 olmalıdır.",
+"Yanlıştır; çünkü oran hiçbir zaman yorumlanamaz.",
+"Yanlıştır; kadınların kaçının gittiği, toplam kadın sayısına bağlıdır."
+],
+"c": 4,
+"a": "%70, tiyatroya gidenler içindeki kadın oranıdır (sütun oranı). Kadınlar içinde gidenlerin oranı (satır oranı) için toplam kadın sayısı gerekir."
+},
+{
+"id": "10-0036",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Aşılı $200$ kişiden $4$'ü, aşısız $100$ kişiden $10$'u hastalanmıştır. Hangi yorum bu verilerle uyumludur?",
+"o": [
+"Aşısızlarda hastalanma oranı, aşılılarınkinin $5$ katıdır.",
+"Hastalananların sayısı aşılılarda daha fazladır.",
+"Aşılılarda hastalanma oranı %4'tür.",
+"Her iki grupta da hastalanma oranı aynıdır.",
+"Aşısızlarda hastalanma oranı %1'dir."
+],
+"c": 0,
+"a": "Aşılılarda oran $\\dfrac{4}{200}=\\%2$, aşısızlarda $\\dfrac{10}{100}=\\%10$'dur. $\\dfrac{10}{2}=5$ olduğundan aşısızlarda oran $5$ kat yüksektir."
+},
+{
+"id": "10-0037",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Bir ürünü tercih edenlerin oranı %20'den %30'a çıkmıştır. Yorumcu 'Tercih oranı %10 artmıştır.' diyor. Hangisi doğrudur?",
+"o": [
+"Artış %10'dur; başka bir ölçüyle ifade edilemez.",
+"Artış 10 yüzde puandır; göreli artış %30'dur.",
+"Artış 30 yüzde puandır; göreli artış %10'dur.",
+"Artış 10 yüzde puandır; göreli artış %200'dür.",
+"Artış 10 yüzde puandır; göreli artış %50'dir."
+],
+"c": 4,
+"a": "Fark $30-20=10$ yüzde puandır. Göreli artış $\\dfrac{30-20}{20}=\\%50$'dir. 'Yüzde' ile 'yüzde puan' karıştırılmamalıdır."
+},
+{
+"id": "10-0111",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Telefon kullanan $50$ kişiden $35$'i, telefon kullanmayan $80$ kişiden $16$'sı uykusuzluk sorunu yaşıyor. Telefon kullananlardaki uykusuzluk oranı, kullanmayanlardaki oranın kaç katıdır?",
+"o": [
+"$2$",
+"$\\dfrac{5}{2}$",
+"$3$",
+"$4$",
+"$\\dfrac{7}{2}$"
+],
+"c": 4,
+"a": "Telefon kullananlarda oran $\\dfrac{35}{50}=\\%70$, kullanmayanlarda $\\dfrac{16}{80}=\\%20$'dir. $\\dfrac{70}{20}=3{,}5$ kat."
+},
+{
+"id": "10-0112",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "X tablosunda A grubundan $50$ kişinin $30$'u, B grubundan $50$ kişinin $20$'si; Y tablosunda A grubundan $80$ kişinin $44$'ü, B grubundan $60$ kişinin $27$'si bir ürünü tercih etmiştir. Hangi tabloda grup ile tercih arasındaki ilişki daha belirgindir?",
+"o": [
+"Y tablosunda; oran farkı $20$ puandır (X'te $10$ puan)",
+"İkisinde de aynıdır; çünkü iki grup da yarıdan fazla tercih etmiştir",
+"X tablosunda; çünkü toplam kişi sayısı daha azdır",
+"X tablosunda; oran farkı $20$ puandır (Y'de $10$ puan)",
+"Y tablosunda; çünkü tercih edenlerin sayısı daha fazladır"
+],
+"c": 3,
+"a": "X'te oranlar $\\%60$ ve $\\%40$ olup fark $20$ puandır. Y'de oranlar $\\%55$ ve $\\%45$ olup fark $10$ puandır. Fark büyük olan tabloda ilişki daha belirgindir."
+},
+{
+"id": "10-0114",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir okulda $100$ kız ve $100$ erkek öğrenci vardır. Kızların %45'i, erkeklerin %30'u bir kulübe üyedir. Kulüp üyeleri arasında kızların oranı yüzde kaçtır?",
+"o": [
+"%60",
+"%45",
+"%50",
+"%55",
+"%75"
+],
+"c": 0,
+"a": "Üye kız sayısı $45$, üye erkek sayısı $30$ olur. Toplam üye $75$ ve oran $\\dfrac{45}{75}=\\%60$."
+},
+{
+"id": "10-0118",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "E-posta kampanyası alan $200$ müşteriden $50$'si, kampanya almayan $300$ müşteriden $45$'i alışveriş yapmıştır. Bu verilere göre hangisi söylenebilir?",
+"o": [
+"Alışveriş yapan sayıları yakın olduğundan ilişki yoktur",
+"Kampanya almayanlarda alışveriş oranı daha yüksektir",
+"Kampanya alanlarda alışveriş oranı daha yüksektir; değişkenler ilişkili görünür",
+"İki grupta da alışveriş oranı aynıdır",
+"Kampanya almayan sayısı fazla olduğundan karar verilemez"
+],
+"c": 2,
+"a": "Kampanya alanlarda oran $\\dfrac{50}{200}=\\%25$, almayanlarda $\\dfrac{45}{300}=\\%15$'tir. Oranlar farklı olduğundan değişkenler ilişkili görünür."
+},
+{
+"id": "10-0119",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Üç ayrı mahallede spor yapanlar: A mahallesinde $40$ kişiden $10$'u, B mahallesinde $50$ kişiden $20$'si, C mahallesinde $60$ kişiden $30$'u. En yüksek ve en düşük spor yapma oranları arasındaki fark kaç yüzde puandır?",
+"o": [
+"$10$",
+"$15$",
+"$20$",
+"$30$",
+"$25$"
+],
+"c": 4,
+"a": "Oranlar: A için $\\dfrac{10}{40}=\\%25$, B için $\\dfrac{20}{50}=\\%40$, C için $\\dfrac{30}{60}=\\%50$. Fark $50-25=25$ yüzde puan."
+},
+{
+"id": "10-0120",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir ankete katılan kadınların $36$'sı çay içiyor, $24$'ü içmiyor; erkeklerin $24$'ü çay içiyor, $16$'sı içmiyor. Bu verilere göre cinsiyet ile çay içme arasındaki ilişki için hangisi söylenebilir?",
+"o": [
+"Yoktur; iki grupta da çay içme oranı %60'tır",
+"Vardır; kadınlarda çay içme oranı daha yüksektir",
+"Vardır; erkeklerde çay içme oranı daha yüksektir",
+"Vardır; çünkü kadın sayısı erkek sayısından fazladır",
+"Karar verilemez; çünkü gruplar eşit büyüklükte değildir"
+],
+"c": 0,
+"a": "Kadınlarda oran $\\dfrac{36}{60}=\\%60$, erkeklerde $\\dfrac{24}{40}=\\%60$ olur. Oranlar eşit olduğundan iki değişken arasında ilişki yoktur."
+},
+{
+"id": "10-0121",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Bir üründe tercih oranı A grubunda %52, B grubunda %48'dir. Bir yorumcu \\\"Grup ile ürün tercihi arasında güçlü bir ilişki vardır.\\\" demiştir. Bu yorum için hangisi doğrudur?",
+"o": [
+"Fark %52'nin üzerinde olduğundan güçlü ilişki vardır",
+"Oranlar toplamı %100 olduğundan ilişki kesindir",
+"Oran farkı yalnızca $4$ yüzde puandır; güçlü ilişki söylenemez",
+"Gruplar farklı olduğu için ilişki her zaman güçlüdür",
+"Yüzdeler yorumlanamaz; yalnızca sayılar yorumlanabilir"
+],
+"c": 2,
+"a": "İlişkinin gücü, gruplardaki oranların birbirinden ne kadar farklı olduğuyla anlaşılır. $52-48=4$ yüzde puanlık fark küçüktür; güçlü bir ilişki iddiası verilerle desteklenmez."
+},
+{
+"id": "10-0122",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Trafik kazası yapan $100$ sürücünün $90$'ının sürücü belgesi vardır. Bir yorumcu \\\"Sürücü belgesi olanlar daha tehlikeli araç kullanıyor.\\\" demiştir. Bu yorum için hangisi doğrudur?",
+"o": [
+"Yorum yetersizdir; belgeli ve belgesiz sürücülerin kendi içindeki kaza oranları karşılaştırılmalıdır",
+"Yorum doğrudur; çünkü kazaların çoğunluğu belgeli sürücülerdendir",
+"Yorum doğrudur; çünkü %90 yüksek bir orandır",
+"Yorum yanlıştır; çünkü kaza verisi kategorik olamaz",
+"Yorum yanlıştır; çünkü belgesiz sürücülerin tamamı kaza yapmıştır"
+],
+"c": 0,
+"a": "Kazaya karışanlar içindeki belgeli oranı, belgeli sürücü sayısının fazla olmasından da kaynaklanabilir. Her grubun kendi içindeki kaza oranı karşılaştırılmadan sonuç çıkarılamaz."
+},
+{
+"id": "10-0197",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir okul yemekhanesinde öğrencilerin tercihi tabloda verilmiştir; bazı hücreler boştur. $10$. sınıf öğrencilerinin yüzde kaçı çorba tercih etmiştir?",
+"o": [
+"$\\%22$",
+"$\\%20$",
+"$\\%50$",
+"$\\%40$",
+"$\\%60$"
+],
+"c": 2,
+"a": "$10$. sınıf toplamı $90-50=40$'tır. Çorba sütun toplamı $50$ olduğundan $10$. sınıfta çorba tercih eden $50-30=20$ kişidir. Oran $\\dfrac{20}{40}=\\dfrac{50}{100}$, yani $\\%50$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çorba</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Salata</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Toplam</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9. sınıf</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10. sınıf</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Toplam</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text></svg>"
+},
+{
+"id": "10-0198",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Grafikte kız ve erkek öğrencilerin kulübe üye olma yüzdeleri verilmiştir. Kız öğrenci sayısı $50$, erkek öğrenci sayısı $40$ ise kulübe üye olan öğrenci sayısı toplam kaçtır?",
+"o": [
+"$45$",
+"$42$",
+"$90$",
+"$30$",
+"$39$"
+],
+"c": 1,
+"a": "Kızlardan $50\\cdot\\dfrac{60}{100}=30$, erkeklerden $40\\cdot\\dfrac{30}{100}=12$ öğrenci üyedir. Toplam $30+12=42$ öğrenci.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kulübe üye olanların oranı (%)</text><rect x=\"71\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"84\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><rect x=\"211\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"224\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"84\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"224\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text></svg>"
+},
+{
+"id": "10-0199",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tabloda üç sınıfın kitap okuma durumu verilmiştir. Sınıf ile kitap okuma arasında ilişki olmaması için $9$-C'de kitap okuyan sayısı $x$ kaç olmalıdır?",
+"o": [
+"$18$",
+"$45$",
+"$50$",
+"$20$",
+"$12$"
+],
+"c": 3,
+"a": "$9$-A'da okuma oranı $\\dfrac{16}{40}=\\dfrac{2}{5}$, $9$-B'de $\\dfrac{12}{30}=\\dfrac{2}{5}$'tir. İlişki olmaması için $9$-C'de de oran $\\dfrac{2}{5}$ olmalıdır: $\\dfrac{x}{x+30}=\\dfrac{2}{5}$ ise $5x=2x+60$ ve $x=20$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okuyan</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okumayan</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-C</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text></svg>"
+},
+{
+"id": "10-0200",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Grafikte kız ve erkek öğrencilerin tercih ettiği spor dalları verilmiştir. Basketbolu tercih etme oranı hangi grupta daha yüksektir ve fark kaç yüzde puandır?",
+"o": [
+"Erkeklerde, $60$ puan",
+"Kızlarda, $30$ puan",
+"Kızlarda, $6$ puan",
+"Erkeklerde, $30$ puan",
+"Erkeklerde, $6$ puan"
+],
+"c": 3,
+"a": "Kızlarda $\\dfrac{30}{100}=\\%30$, erkeklerde $\\dfrac{24}{40}=\\%60$ kişi basketbol tercih etmiştir. Oran erkeklerde daha yüksektir ve fark $60-30=30$ yüzde puandır.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Spor tercihi (kişi)</text><rect x=\"58\" y=\"105.4\" width=\"26\" height=\"44.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"71\" y=\"102.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><rect x=\"84\" y=\"46\" width=\"26\" height=\"104\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"97\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><rect x=\"198\" y=\"114.3\" width=\"26\" height=\"35.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"211\" y=\"111.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><rect x=\"224\" y=\"126.2\" width=\"26\" height=\"23.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"237\" y=\"123.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"84\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"224\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><rect x=\"75\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"87\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Basketbol</text><rect x=\"153\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"165\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Voleybol</text></svg>"
+},
+{
+"id": "10-0201",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir okulda cinsiyet ile kütüphane üyeliği arasında ilişki olup olmadığı araştırılacaktır. Aşağıdaki araştırma sorularından hangisi bu amaca en uygundur?",
+"o": [
+"En çok okunan kitap türü hangisidir?",
+"Kütüphanedeki kitap sayısı yıllara göre nasıl değişmiştir?",
+"Kız ve erkek öğrencilerde kütüphane üyesi olanların oranları farklı mıdır?",
+"Öğrencilerin kütüphaneye ortalama kaç dakikada gittiği nedir?",
+"Kütüphane üyesi olan öğrencilerin ortalama yaşı kaçtır?"
+],
+"c": 2,
+"a": "İki kategorik değişken (cinsiyet ve üyelik durumu) arasındaki ilişkiyi araştırmak için gruplardaki üyelik oranları karşılaştırılır. Yalnız ilk soru iki kategorik değişkeni birlikte inceler."
+},
+{
+"id": "10-0202",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tabloda iki sınıfın mevcudu ve yüzme bilenlerin yüzdesi verilmiştir. Yüzme bilen öğrencilerin yüzde kaçı $9$-A sınıfındadır?",
+"o": [
+"$\\%75$",
+"$\\%43$",
+"$\\%25$",
+"$\\%60$",
+"$\\%55$"
+],
+"c": 0,
+"a": "$9$-A'da yüzme bilen $50\\cdot\\dfrac{60}{100}=30$, $9$-B'de $20\\cdot\\dfrac{50}{100}=10$ öğrenci vardır. Yüzme bilenler $40$ kişidir; $\\dfrac{30}{40}=\\%75$ $9$-A'dadır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Mevcut</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yüzme bilen (%)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text></svg>"
+},
+{
+"id": "10-0207",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Grafikte iki sınıfta bir kulübe üye olanların yüzdesi verilmiştir. Bir yorumcu 'Üye sayısı $9$-A'da daha fazladır.' diyor. Bu yorum için hangisi doğrudur?",
+"o": [
+"Yorum doğrudur; $9$-A'da $40$, $9$-B'de $25$ üye vardır ve aradaki fark $15$ kişidir.",
+"Yorum her durumda doğrudur; yüzdesi büyük olan sınıfta üye sayısı da büyük olur.",
+"Mevcutlar bilinmeden söylenemez; $9$-A $20$, $9$-B $40$ kişiyse $9$-B'de üye daha çoktur.",
+"Yorum yapılamaz; iki yüzdenin toplamı $\\%100$ olmadığı için grafik hatalıdır.",
+"Yorum yanlıştır; yüzdesi küçük olan sınıfın mevcudu her zaman daha büyük olur."
+],
+"c": 2,
+"a": "Üye sayısı, mevcut ile oranın çarpımıdır ve mevcutlar verilmemiştir. Örneğin $9$-A $20$ kişiyse $8$, $9$-B $40$ kişiyse $10$ üye vardır; bu durumda yorum yanlış olur.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kulübe üye olanların oranı (%)</text><rect x=\"71\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"84\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><rect x=\"211\" y=\"78.8\" width=\"26\" height=\"71.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"224\" y=\"75.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"84\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"224\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text></svg>"
+},
+{
+"id": "10-0208",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Bir okulda $300$ dokuzuncu, $300$ onuncu sınıf öğrencisi vardır. Tabloda bir ankete katılan $100$ öğrencinin cevapları verilmiştir. Bir yorumcu 'Okuldaki öğrencilerin yaklaşık $\\%70$'i evet der.' diyor. Bu yorum için hangisi doğrudur?",
+"o": [
+"$10$. sınıfların $\\%70$'i hayır dediğinden okuldaki öğrencilerin de $\\%70$'i hayır der.",
+"Ankette $70$ kişi evet dediğinden okulun tamamında da yalnız $70$ kişi evet der.",
+"Yorum uygundur; $100$ kişinin $70$'i evet dediğinden sınıfların ankete katılım payı önemsizdir.",
+"İki sınıfta evet oranı eşit olduğundan $\\%70$ değeri her iki sınıf için de geçerlidir.",
+"$9$. sınıflar ankette fazla temsil edilmiştir; iki sınıf eşit ağırlıkla alınırsa oran $\\%55$ olur."
+],
+"c": 4,
+"a": "Evet oranı $9$. sınıfta $\\dfrac{64}{80}=\\%80$, $10$. sınıfta $\\dfrac{6}{20}=\\%30$'dur. Okulda sınıflar eşit sayıda, ankette ise $80$'e $20$'dir. Eşit ağırlıkla oran $\\dfrac{80+30}{2}=55$, yani $\\%55$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9. sınıf</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">64</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10. sınıf</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text></svg>"
+},
+{
+"id": "10-0209",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Grafikte üç sınıfta kitap okuyan ve okumayan öğrenci sayıları verilmiştir. Bir yorumcu 'En çok okuyan $9$-A'dadır; demek ki okuma en çok $9$-A'da yaygındır.' diyor. Hangisi bu yorumu çürütür?",
+"o": [
+"Okuyanların toplamı $45$'tir; bu toplam, okuma oranları hakkında yorum yapmayı sağlar.",
+"$9$-B'de okuyan sayısı en az olduğundan okuma oranı da en düşük olan sınıftır.",
+"Okuma oranı $9$-A'da $\\%30$, $9$-B'de $\\%60$, $9$-C'de $\\%40$'tır; en yüksek oran $9$-B'dedir.",
+"$9$-C'de okuyan ve okumayan sayıları farklı olduğundan oran hesaplanması mümkün değildir.",
+"$9$-A'da okumayan sayısı $42$ olduğundan okuma oranı bu sınıfta $\\%42$'dir."
+],
+"c": 2,
+"a": "Okuma oranı $9$-A'da $\\dfrac{18}{60}=\\%30$, $9$-B'de $\\dfrac{15}{25}=\\%60$, $9$-C'de $\\dfrac{12}{30}=\\%40$'tır. En yüksek oran $9$-B'dedir; $9$-A'da okuyan sayısı fazla olsa da sınıf mevcudu büyüktür.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kitap okuma durumu (kişi)</text><rect x=\"34.7\" y=\"105.4\" width=\"26\" height=\"44.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"47.7\" y=\"102.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><rect x=\"60.7\" y=\"46\" width=\"26\" height=\"104\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"73.7\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">42</text><rect x=\"128\" y=\"112.9\" width=\"26\" height=\"37.1\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"141\" y=\"109.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><rect x=\"154\" y=\"125.2\" width=\"26\" height=\"24.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"167\" y=\"122.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"221.3\" y=\"120.3\" width=\"26\" height=\"29.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"234.3\" y=\"117.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"247.3\" y=\"105.4\" width=\"26\" height=\"44.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"260.3\" y=\"102.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60.7\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-A</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-B</text><text x=\"247.3\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9-C</text><rect x=\"84\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"96\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Okuyan</text><rect x=\"144\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"156\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Okumayan</text></svg>"
+},
+{
+"id": "10-0210",
+"konu": "10.2.2",
+"zorluk": 2,
+"s": "Tabloda kız ve erkek öğrencilerin bir etkinliğe katılım durumu verilmiştir. Bir yorumcu 'Erkekler daha çok katılıyor; çünkü katılan erkek sayısı kızlardan fazladır.' diyor. Hangisi bu yorumu çürütür?",
+"o": [
+"Erkeklerin toplamı $70$ olduğundan erkeklerin katılım oranı kızlardan daha yüksektir.",
+"Katılan erkek sayısı $42$ olduğundan yorum doğrudur ve ek bir hesap gerektirmemektedir.",
+"Katılmayan kız sayısı $20$ olduğundan kızların daha çok katıldığı sonucuna varılabilir.",
+"Kızların toplamı $50$ olduğundan kızların katılım oranı erkeklerden kesinlikle daha düşüktür.",
+"İki grupta da katılım oranı $\\%60$'tır; sayı farkı grupların büyüklük farkından kaynaklanır."
+],
+"c": 4,
+"a": "Kızlarda katılım oranı $\\dfrac{30}{50}=\\%60$, erkeklerde $\\dfrac{42}{70}=\\%60$'tır. Oranlar eşit olduğundan cinsiyet ile katılım arasında ilişki yoktur; erkeklerde sayı fazladır, çünkü grup büyüktür.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Katılan</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Katılmayan</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">42</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">28</text></svg>"
+},
+{
+"id": "10-0327",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tabloda öğrencilerin kulüp üyeliği verilmiştir. Cinsiyet ile üyelik arasında ilişki olmadığına göre $x$ sayısının kaç pozitif böleni vardır?",
+"o": [
+"$8$",
+"$5$",
+"$6$",
+"$4$",
+"$10$"
+],
+"c": 4,
+"a": "İlişki yoksa üyelik oranları eşittir: kızlarda $\\dfrac{27}{45}=\\dfrac{3}{5}$, o hâlde $x=80\\cdot\\dfrac{3}{5}=48=2^4\\cdot3$. Bölen sayısı $5\\cdot2=10$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Cinsiyet</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Üye</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Üye değil</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Toplam</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">27</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80</text></svg>"
+},
+{
+"id": "10-0328",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tablodaki yüzme bilen öğrenciler, her grupta yalnız kız ya da yalnız erkek olacak ve bütün gruplarda eşit sayıda öğrenci bulunacak biçimde gruplanacaktır. En az kaç grup oluşur?",
+"o": [
+"$378$",
+"$7$",
+"$6$",
+"$19$",
+"$16$"
+],
+"c": 4,
+"a": "Yüzme bilen kız $120\\cdot\\dfrac{35}{100}=42$, erkek $90\\cdot\\dfrac{60}{100}=54$'tür. EBOB$(42,54)=6$; grup sayısı $7+9=16$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilgi</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kız</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Erkek</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Öğrenci sayısı</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yüzme bilen (%)</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text></svg>"
+},
+{
+"id": "10-0435",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Bir anketin sonucu tabloda verilmiştir. “Evet” diyenlerin $\\%60$'ı kızdır. Diğer sayılar değişmeden bu oranın $\\%80$ olması için “Evet” diyen kız sayısı kaç artmalıdır?",
+"o": [
+"$96$",
+"$20$",
+"$36$",
+"$12$",
+"$60$"
+],
+"c": 4,
+"a": "Erkekler “Evet” diyenlerin önce $\\%40$'ıdır: toplam $60$, kız $36$. Sonra $24$ erkek $\\%20$ olur: toplam $120$, kız $96$. Artış $60$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Evet</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hayır</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text></svg>"
+},
+{
+"id": "10-0544",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tabloda bir okul anketinin sonucu verilmiştir. Kızlar içinde kitap kulübüne üye olanların göreli sıklığı, erkekler içindeki aynı göreli sıklığın $1{,}5$ katıdır. Buna göre $x$ kaçtır?",
+"o": [
+"$30$",
+"$24$",
+"$12$",
+"$180$",
+"$40$"
+],
+"c": 0,
+"a": "Erkeklerde göreli sıklık $\\dfrac{16}{40}=0{,}4$'tür. Kızlarda $\\dfrac{x}{x+20}=0{,}6$ olmalıdır. $x=0{,}6x+12$, $x=30$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Üye</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Üye değil</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text></svg>"
+},
+{
+"id": "10-0718",
+"konu": "10.2.1",
+"zorluk": 2,
+"s": "Tabloda öğrencilerin okula geliş biçimi verilmiştir. Kızlar içinde bisikletlilerin göreli sıklığı erkekler içindekinden büyükse $x$ en az kaçtır?",
+"o": [
+"$9$",
+"$28$",
+"$19$",
+"$22$",
+"$21$"
+],
+"c": 3,
+"a": "Erkeklerde oran $\\dfrac{18}{30}=\\dfrac35$. $\\dfrac{x}{x+14}>\\dfrac35$ ise $5x>3x+42$, yani $x>21$. En küçük değer $22$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Grup</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bisikletli</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yürüyen</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "10-0029",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "A grubundaki $50$ kişinin $20$'si, B grubundaki $80$ kişinin $x$'i bir ürünü tercih ediyor. Gruplar ile ürünü tercih etme arasında ilişki olmaması için $x$ kaç olmalıdır?",
+"o": [
+"$25$",
+"$32$",
+"$30$",
+"$36$",
+"$40$"
+],
+"c": 1,
+"a": "İlişki olmaması için iki gruptaki tercih oranları eşit olmalıdır: $\\dfrac{20}{50}=\\dfrac{x}{80}$. Buradan $x=32$ bulunur."
+},
+{
+"id": "10-0034",
+"konu": "10.2.2",
+"zorluk": 3,
+"s": "Ayşe ve Berk iki denemeye (X ve Y) girmiştir. X'te Ayşe $10$ sorunun $8$'ini, Berk $100$ sorunun $70$'ini; Y'de Ayşe $100$ sorunun $30$'unu, Berk $10$ sorunun $2$'sini doğru yapmıştır. Hangisi doğrudur?",
+"o": [
+"Ayşe hem her denemede hem toplamda daha yüksek oranlıdır.",
+"Berk her denemede daha yüksek oranlıdır.",
+"İkisinin toplam oranı eşittir.",
+"Ayşe her denemede, Berk ise toplamda daha yüksek oranlıdır.",
+"Toplam oran, iki oranın aritmetik ortalamasıdır."
+],
+"c": 3,
+"a": "X'te $\\%80>\\%70$, Y'de $\\%30>\\%20$ ile Ayşe öndedir. Toplamda Ayşe $\\dfrac{38}{110}\\approx\\%34{,}5$, Berk $\\dfrac{72}{110}\\approx\\%65{,}5$'tir. Gruplar farklı büyüklükte olduğundan sonuç tersine döner."
+},
+{
+"id": "10-0109",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "Bir tabloda kadınlardan $a$ kişi evet, $30$ kişi hayır; erkeklerden $20$ kişi evet, $40$ kişi hayır cevabını vermiştir. Cinsiyet ile cevap arasında ilişki olmaması için $a$ kaç olmalıdır?",
+"o": [
+"$10$",
+"$15$",
+"$12$",
+"$20$",
+"$25$"
+],
+"c": 1,
+"a": "İlişki olmaması için evet oranları eşit olmalıdır. Erkeklerde $\\dfrac{20}{60}=\\dfrac{1}{3}$ olduğundan $\\dfrac{a}{a+30}=\\dfrac{1}{3}$ ise $3a=a+30$ ve $a=15$."
+},
+{
+"id": "10-0110",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "$200$ öğrencinin $120$'si kızdır. İngilizce kursuna kızların %25'i, erkeklerin %50'si gitmektedir. Kursa giden öğrenciler arasında kızların oranı kaçtır?",
+"o": [
+"$\\dfrac{3}{7}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{4}{7}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 0,
+"a": "Kursa giden kız sayısı $120\\cdot 0{,}25=30$, erkek sayısı $80\\cdot 0{,}5=40$'tır. Kursa giden $70$ öğrencinin $30$'u kız olduğundan oran $\\dfrac{30}{70}=\\dfrac{3}{7}$ olur."
+},
+{
+"id": "10-0113",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "$200$ kişilik bir ankette katılımcıların %60'ı erkektir ve toplamda %50'si \\\"evet\\\" demiştir. Erkeklerin %70'i \\\"evet\\\" dediğine göre kadınlar arasında \\\"evet\\\" diyenlerin oranı yüzde kaçtır?",
+"o": [
+"%10",
+"%30",
+"%20",
+"%25",
+"%40"
+],
+"c": 2,
+"a": "Erkek sayısı $120$ ve evet diyen erkek $84$'tür. Toplam evet $100$ olduğundan evet diyen kadın $16$'dır. Kadın sayısı $80$ olduğundan oran $\\dfrac{16}{80}=\\%20$."
+},
+{
+"id": "10-0203",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "Tabloda her sütundaki yüzdeler o sütundaki öğrenci sayısına göre verilmiştir. Servisle gelen $80$, yürüyerek gelen $100$ öğrenci vardır. Kız öğrencilerin yüzde kaçı servisle gelmektedir?",
+"o": [
+"$\\%40$",
+"$\\%60$",
+"$\\%33$",
+"$\\%57{,}5$",
+"$\\%75$"
+],
+"c": 1,
+"a": "Servisle gelen kız $80\\cdot\\dfrac{75}{100}=60$, yürüyerek gelen kız $100\\cdot\\dfrac{40}{100}=40$ kişidir. Kız öğrenciler $100$ kişidir; servisle gelenler $\\dfrac{60}{100}=\\%60$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Servis</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yürüyerek</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kız</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%75</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%40</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Erkek</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%25</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%60</text></svg>"
+},
+{
+"id": "10-0204",
+"konu": "10.2.1",
+"zorluk": 3,
+"s": "Tabloda üç grubun bir etkinliğe katılım durumu verilmiştir. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"A ve B arasında ilişki yoktur; C eklenince grup ile katılım arasında ilişki oluşur.",
+"C'de katılan sayısı en azdır; bu yüzden katılım oranı en yüksek olan grup C'dir.",
+"Üç grupta da katılım oranı eşittir; grup ile katılım arasında hiçbir ilişki yoktur.",
+"C eklenince ilişki ortadan kalkar, çünkü toplam katılan sayısı daha çok artmıştır.",
+"A ve B'nin katılan sayıları farklı olduğundan bu iki grup arasında da ilişki vardır."
+],
+"c": 0,
+"a": "A'da $\\dfrac{30}{60}=\\%50$, B'de $\\dfrac{20}{40}=\\%50$ katılım vardır; ikisi arasında ilişki yoktur. C'de $\\dfrac{10}{40}=\\%25$ olduğundan üç grup birlikte alınınca katılım oranları farklıdır ve ilişki vardır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Grup</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Katılan</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Katılmayan</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text></svg>"
+},
+{
+"id": "10-0211",
+"konu": "10.2.2",
+"zorluk": 3,
+"s": "Tabloda iki sınıfın iki grupta başarı durumu verilmiştir. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Toplamda A'nın oranı daha yüksektir; ama her iki grupta da B'nin oranı daha yüksektir.",
+"Toplamda iki sınıfın oranı eşittir ve bu eşitlik her iki grupta da aynen korunmaktadır.",
+"Toplamda A'nın oranı $\\%45$, B'nin oranı $\\%75$ olup A'nın oranı daha düşüktür.",
+"Toplamda B'nin oranı daha yüksektir; her iki grupta da B daha başarılı görünmektedir.",
+"Toplamda A'nın oranı daha yüksek olduğundan her iki grupta da A daha başarılı olmalıdır."
+],
+"c": 0,
+"a": "Toplamda A $\\dfrac{72+3}{100}=\\%75$, B $\\dfrac{9+36}{100}=\\%45$'tir. I. grupta A $\\dfrac{72}{90}=\\%80$, B $\\dfrac{9}{10}=\\%90$; II. grupta A $\\dfrac{3}{10}=\\%30$, B $\\dfrac{36}{90}=\\%40$'tır. Gruplarda B, toplamda A öndedir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınıf</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Grup</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Başarılı</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kişi</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">II</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"40\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">II</text><text x=\"180\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36</text><text x=\"250\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text></svg>"
+},
+{
+"id": "10-0212",
+"konu": "10.2.2",
+"zorluk": 3,
+"s": "Tabloda $9$. ve $10$. sınıfların okula geliş biçimi verilmiştir. I. 'Servisle gelenlerin çoğu $9$. sınıftır.' II. '$9$. sınıfların çoğu servisle gelir.' Hangisi doğrudur?",
+"o": [
+"I doğru: servisle gelenlerin $\\%75$'i $9$. sınıftır. II yanlış: $9$. sınıfın $\\%25$'i servisle gelir.",
+"I ve II yanlıştır: servis kullananların sayısı $9$. sınıfta $10$. sınıftan daha azdır.",
+"I yanlış: servisle gelenlerin $\\%25$'i $9$. sınıftır. II doğru: $9$. sınıfın çoğu servisle gelir.",
+"II doğru: $9$. sınıfın $\\%75$'i servisle gelir. I yanlış: servis kullananların yarısından azı $9$'dadır.",
+"I ve II doğrudur: iki cümle aynı koşulu kullandığından aynı bilgiyi vermektedir."
+],
+"c": 0,
+"a": "Servisle gelen $30+10=40$ kişidir; $9$. sınıfın payı $\\dfrac{30}{40}=\\%75$ olduğundan I doğrudur. $9$. sınıf $120$ kişidir ve $\\dfrac{30}{120}=\\%25$'i servisle gelir; II yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\"></text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Servis</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yürüyerek</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9. sınıf</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10. sınıf</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text></svg>"
+}
+]

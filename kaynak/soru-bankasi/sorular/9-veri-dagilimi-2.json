@@ -1,0 +1,897 @@
+[
+{
+"id": "9-0609",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Belediye, otobüs duraklarında bir anket yapacaktır. Aşağıdaki sorulardan hangisine verilecek cevaplar nicel veri olur?",
+"o": [
+"Durakta otobüsü ortalama kaç dakika bekliyorsunuz?",
+"Duraktaki oturma yerlerinden memnun musunuz?",
+"Hangi mahallede oturuyorsunuz?",
+"En sık hangi hattı kullanıyorsunuz?",
+"Yolculuk ücretini hangi yöntemle ödüyorsunuz?"
+],
+"c": 0,
+"a": "Nicel veri, sayma ya da ölçme ile elde edilen sayısal veridir. Bekleme süresi dakika ile ölçülür. Öbür sorulara bir ad, bir görüş ya da bir yöntem söylenerek cevap verilir."
+},
+{
+"id": "9-0614",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Verilerdeki değişebilirlik doğal (bireyler arası farklar), ölçümden, müdahaleden ya da örneklemden kaynaklanabilir. Beş öğrenci aynı sıranın uzunluğunu aynı şerit metreyle ayrı ayrı ölçüp farklı sonuçlar buluyor. Bu farkın kaynağı hangisidir?",
+"o": [
+"Ölçüm",
+"Doğal farklar",
+"Müdahale",
+"Sıranın boyunun her ölçümde değişmesi",
+"Örneklem"
+],
+"c": 0,
+"a": "Ölçülen nesne ve araç aynıdır; sıranın uzunluğu değişmez. Farklar, şerit metrenin yerleştirilmesi ve okunmasından, yani ölçümden kaynaklanır."
+},
+{
+"id": "9-0621",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir sağlık merkezinde bazı hastaların bekleme süreleri dakika olarak nokta grafiğinde gösterilmiştir. Bekleme sürelerinin açıklığı kaç dakikadır?",
+"o": [
+"$10$",
+"$6$",
+"$19$",
+"$3$",
+"$7$"
+],
+"c": 4,
+"a": "En uzun bekleme $19$, en kısa bekleme $12$ dakikadır. Açıklık $19-12=7$ dakikadır.",
+"sekil": "<svg viewBox=\"0 0 300 86\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bekleme süresi (dk)</text><line x1=\"8\" y1=\"64\" x2=\"292\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"61\" x2=\"20\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"46\" y1=\"61\" x2=\"46\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"72\" y1=\"61\" x2=\"72\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"72\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><circle cx=\"72\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"98\" y1=\"61\" x2=\"98\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><circle cx=\"98\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"124\" y1=\"61\" x2=\"124\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><circle cx=\"124\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"124\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"124\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"124\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"61\" x2=\"150\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><line x1=\"176\" y1=\"61\" x2=\"176\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><circle cx=\"176\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"176\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"202\" y1=\"61\" x2=\"202\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"202\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><circle cx=\"202\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"228\" y1=\"61\" x2=\"228\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"254\" y1=\"61\" x2=\"254\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text><circle cx=\"254\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"61\" x2=\"280\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "9-0625",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir fidanlıktaki fidanların boyları histogramda gruplanmıştır. Her grup sol ucunu içerir, sağ ucunu içermez. Boyu en az $150$ cm olan kaç fidan vardır?",
+"o": [
+"$20$",
+"$23$",
+"$12$",
+"$4$",
+"$8$"
+],
+"c": 2,
+"a": "Boyu en az $150$ cm olanlar son iki gruptadır: $8+4=12$ fidan.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"121\" x2=\"288\" y2=\"121\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"124\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"102\" x2=\"288\" y2=\"102\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"105\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"83\" x2=\"288\" y2=\"83\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"86\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"64\" x2=\"288\" y2=\"64\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"67\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"45\" x2=\"288\" y2=\"45\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"48\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">12</text><rect x=\"38\" y=\"111.5\" width=\"50\" height=\"28.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63\" y=\"108.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"88\" y=\"83\" width=\"50\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"113\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"138\" y=\"35.5\" width=\"50\" height=\"104.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"32.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><rect x=\"188\" y=\"64\" width=\"50\" height=\"76\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><rect x=\"238\" y=\"102\" width=\"50\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"263\" y=\"99\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"88\" y1=\"140\" x2=\"88\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"138\" y1=\"140\" x2=\"138\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"138\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"188\" y1=\"140\" x2=\"188\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"188\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"238\" y1=\"140\" x2=\"238\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Boy (cm)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Fidan sayısı</text></svg>"
+},
+{
+"id": "9-0631",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir mahalledeki evlerin bahçesinde bulunan ağaç sayıları histogramda gruplanmıştır. Gruplar sol ucu içerir, sağ ucu içermez. Ortanca hangi gruptadır?",
+"o": [
+"$12-16$",
+"$8-12$",
+"$0-4$",
+"$4-8$",
+"$16-20$"
+],
+"c": 3,
+"a": "Toplam $25$ ev vardır; ortanca sıralı verinin $13$. değeridir. İlk grupta $9$, ilk iki grupta $16$ veri olduğundan $13$. veri $4-8$ grubundadır.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"117.2\" x2=\"288\" y2=\"117.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"120.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"94.4\" x2=\"288\" y2=\"94.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"97.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"71.6\" x2=\"288\" y2=\"71.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"74.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"48.8\" x2=\"288\" y2=\"48.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"51.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><rect x=\"38\" y=\"37.4\" width=\"50\" height=\"102.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63\" y=\"34.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"88\" y=\"60.2\" width=\"50\" height=\"79.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"113\" y=\"57.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><rect x=\"138\" y=\"83\" width=\"50\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><rect x=\"188\" y=\"105.8\" width=\"50\" height=\"34.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213\" y=\"102.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"238\" y=\"128.6\" width=\"50\" height=\"11.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"263\" y=\"125.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"88\" y1=\"140\" x2=\"88\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"138\" y1=\"140\" x2=\"138\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"138\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"188\" y1=\"140\" x2=\"188\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"188\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"238\" y1=\"140\" x2=\"238\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Ağaç sayısı</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Ev sayısı</text></svg>"
+},
+{
+"id": "9-0638",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Nokta grafiğindeki veriler üzerinde yapılacak değişikliklerden hangisi ortancayı değiştirmez?",
+"o": [
+"$5$ olan verilerden birini $2$ yapmak",
+"$9$ olan veriyi $1$ yapmak",
+"Veriye iki tane $1$ eklemek",
+"$9$ olan veriyi $20$ yapmak",
+"$6$ ve $9$ olan verileri çıkarmak"
+],
+"c": 3,
+"a": "Ortanca $5$'tir. Ortancadan büyük olan $9$, yine ortancadan büyük bir sayıya dönüşürse sıralamadaki orta veri değişmez. Öbür değişiklikler ortancayı $3$ yapar.",
+"sekil": "<svg viewBox=\"0 0 300 64\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Veriler</text><line x1=\"8\" y1=\"42\" x2=\"292\" y2=\"42\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"39\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"48.9\" y1=\"39\" x2=\"48.9\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.9\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"48.9\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"77.8\" y1=\"39\" x2=\"77.8\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.8\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"77.8\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"77.8\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"39\" x2=\"106.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"135.6\" y1=\"39\" x2=\"135.6\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"135.6\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"135.6\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"164.4\" y1=\"39\" x2=\"164.4\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"164.4\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"164.4\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"39\" x2=\"193.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"222.2\" y1=\"39\" x2=\"222.2\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"222.2\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"251.1\" y1=\"39\" x2=\"251.1\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.1\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"251.1\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"39\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "9-0645",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Tablo, bir servisin yolculuk sürelerinin özetidir. Her yolculuk $5$ dakika uzarsa yeni ortalama, ortanca ve açıklık sırasıyla kaç dakika olur?",
+"o": [
+"$24$; $27$; $15$",
+"$29$; $27$; $20$",
+"$29$; $22$; $15$",
+"$29$; $27$; $15$",
+"$29$; $27$; $10$"
+],
+"c": 3,
+"a": "Her veriye $5$ eklenince ortalama ve ortanca $5$ artar. En büyük ve en küçük değer birlikte $5$ arttığından açıklık değişmez: $29$; $27$; $15$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Özet</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre (dk)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ortalama</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ortanca</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Açıklık</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text></svg>"
+},
+{
+"id": "9-0649",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir çiftlikte on kümesten bir günde toplanan kırık yumurta sayıları tabloda görülüyor. Verilerin çeyrekler açıklığı kaçtır?",
+"o": [
+"$15$",
+"$9$",
+"$2$",
+"$17$",
+"$10$"
+],
+"c": 1,
+"a": "Sıralı alt yarı $3$, $5$, $6$, $8$, $9$; üst yarı $11$, $12$, $15$, $16$, $20$'dir. Alt çeyrek $6$, üst çeyrek $15$, çeyrekler açıklığı $15-6=9$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kümes</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kümes</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">F</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">G</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">H</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"40\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"110\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"180\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"250\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"40\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"110\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"180\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">J</text><text x=\"250\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>"
+},
+{
+"id": "9-0652",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir kentte belli günlerde ölçülen öğle sıcaklıklarının kutu grafiği verilmiştir. Sıcaklıkların açıklığı kaç derecedir?",
+"o": [
+"$18$",
+"$22$",
+"$24$",
+"$14$",
+"$8$"
+],
+"c": 0,
+"a": "Grafikte en küçük değer $4$, en büyük değer $22$ derecedir. Açıklık $22-4=18$ derecedir.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"77.3\" y1=\"4\" x2=\"77.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"77.3\" y1=\"44\" x2=\"77.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"96.7\" y1=\"4\" x2=\"96.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"96.7\" y1=\"44\" x2=\"96.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"44\" x2=\"116\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"135.3\" y1=\"4\" x2=\"135.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"135.3\" y1=\"44\" x2=\"135.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"154.7\" y1=\"4\" x2=\"154.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"154.7\" y1=\"44\" x2=\"154.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"154.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"44\" x2=\"174\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"193.3\" y1=\"4\" x2=\"193.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"193.3\" y1=\"44\" x2=\"193.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><line x1=\"212.7\" y1=\"4\" x2=\"212.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"212.7\" y1=\"44\" x2=\"212.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"44\" x2=\"232\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"251.3\" y1=\"4\" x2=\"251.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"251.3\" y1=\"44\" x2=\"251.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"270.7\" y1=\"4\" x2=\"270.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"270.7\" y1=\"44\" x2=\"270.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><line x1=\"96.7\" y1=\"19\" x2=\"135.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"19\" x2=\"270.7\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.7\" y1=\"14\" x2=\"96.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"270.7\" y1=\"14\" x2=\"270.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"135.3\" y=\"10\" width=\"77.3\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.3\" y1=\"10\" x2=\"193.3\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Öğle</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sıcaklık (°C)</text></svg>"
+},
+{
+"id": "9-0664",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Aşağıdaki veri gruplarından hangisinin standart sapması $0$'dır?",
+"o": [
+"$3$, $5$, $3$, $5$, $3$",
+"$7$, $7$, $7$, $7$, $7$",
+"$0$, $0$, $0$, $0$, $5$",
+"$-2$, $-1$, $0$, $1$, $2$",
+"$1$, $3$, $5$, $7$, $9$"
+],
+"c": 1,
+"a": "Standart sapma, değerlerin ortalamadan uzaklaşmasını ölçer. Bütün değerler $7$ ise ortalama $7$ olur ve her değerin ortalamaya uzaklığı $0$'dır."
+},
+{
+"id": "9-0667",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "İki arkadaşın bir hafta boyunca gecelik uyku süreleri (saat) grafikte verilmiştir. İki veri grubu için hangisi doğrudur?",
+"o": [
+"B'nin ortalaması ve standart sapması daha büyüktür.",
+"A'nın ortalaması ve standart sapması daha büyüktür.",
+"Ortalamalar eşit, A'nın standart sapması daha büyüktür.",
+"Ortalamalar eşit, B'nin standart sapması daha büyüktür.",
+"Ortalamalar ve standart sapmalar eşittir."
+],
+"c": 3,
+"a": "İki grubun toplamı da $49$, ortalaması $7$ saattir. A'nın değerleri $7$ çevresinde toplanmış, B'ninkiler daha uzağa dağılmıştır; bu yüzden B'nin standart sapması büyüktür.",
+"sekil": "<svg viewBox=\"0 0 304 150\"><circle cx=\"135.3\" cy=\"61\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"61\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"41\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"31\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"21\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"212.7\" cy=\"61\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"68\" x2=\"298\" y2=\"68\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"64\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"58\" y1=\"66\" x2=\"58\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"96.7\" y1=\"66\" x2=\"96.7\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"135.3\" y1=\"66\" x2=\"135.3\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"174\" y1=\"66\" x2=\"174\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"212.7\" y1=\"66\" x2=\"212.7\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"251.3\" y1=\"66\" x2=\"251.3\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"290\" y1=\"66\" x2=\"290\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><circle cx=\"96.7\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"96.7\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"135.3\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"212.7\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"251.3\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"251.3\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"118\" x2=\"298\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"114\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><line x1=\"58\" y1=\"116\" x2=\"58\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"96.7\" y1=\"116\" x2=\"96.7\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"135.3\" y1=\"116\" x2=\"135.3\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"174\" y1=\"116\" x2=\"174\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"212.7\" y1=\"116\" x2=\"212.7\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"251.3\" y1=\"116\" x2=\"251.3\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"290\" y1=\"116\" x2=\"290\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"174\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Uyku süresi (saat)</text></svg>"
+},
+{
+"id": "9-0676",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "K ve L kuryelerinin teslimat süreleri kutu grafikleriyle gösterilmiştir. Grafiklere göre hangisi kesinlikle doğrudur?",
+"o": [
+"L'nin ortanca süresi K'nınkinden büyüktür.",
+"K, L'den daha çok teslimat yapmıştır.",
+"K'nın orta yarısı L'ninkinden geniş yayılmıştır.",
+"L'nin ortalama süresi K'nınkinden büyüktür.",
+"K'nın açıklığı L'ninkinden küçüktür."
+],
+"c": 0,
+"a": "Ortancalar K için $25$, L için $35$ dakikadır. Kutu grafiğinden ortalama ve veri sayısı okunamaz. K'nın açıklığı daha büyük, kutusu ise daha dardır.",
+"sekil": "<svg viewBox=\"0 0 304 108\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"76\" x2=\"58\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"77.3\" y1=\"4\" x2=\"77.3\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"77.3\" y1=\"76\" x2=\"77.3\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.3\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"96.7\" y1=\"4\" x2=\"96.7\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"96.7\" y1=\"76\" x2=\"96.7\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"76\" x2=\"116\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><line x1=\"135.3\" y1=\"4\" x2=\"135.3\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"135.3\" y1=\"76\" x2=\"135.3\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"154.7\" y1=\"4\" x2=\"154.7\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"154.7\" y1=\"76\" x2=\"154.7\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"154.7\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"76\" x2=\"174\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"193.3\" y1=\"4\" x2=\"193.3\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"193.3\" y1=\"76\" x2=\"193.3\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><line x1=\"212.7\" y1=\"4\" x2=\"212.7\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"212.7\" y1=\"76\" x2=\"212.7\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"76\" x2=\"232\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><line x1=\"251.3\" y1=\"4\" x2=\"251.3\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"251.3\" y1=\"76\" x2=\"251.3\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"270.7\" y1=\"4\" x2=\"270.7\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"270.7\" y1=\"76\" x2=\"270.7\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270.7\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">55</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"76\" x2=\"290\" y2=\"80\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"96.7\" y1=\"19\" x2=\"135.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"19\" x2=\"251.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.7\" y1=\"14\" x2=\"96.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"251.3\" y1=\"14\" x2=\"251.3\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"135.3\" y=\"10\" width=\"38.7\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.7\" y1=\"10\" x2=\"154.7\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><line x1=\"116\" y1=\"51\" x2=\"154.7\" y2=\"51\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"51\" x2=\"232\" y2=\"51\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"46\" x2=\"116\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"46\" x2=\"232\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"154.7\" y=\"42\" width=\"58\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.3\" y1=\"42\" x2=\"193.3\" y2=\"60\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"55\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><line x1=\"50\" y1=\"76\" x2=\"298\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"103\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text></svg>"
+},
+{
+"id": "9-0682",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "\"İlçemizde hanelerin günlük su tüketimi nasıl dağılıyor?\" sorusu için $200$ haneden litre cinsinden veri toplanmıştır. Dağılımı görmek için en uygun gösterim hangisidir?",
+"o": [
+"Her hane için ayrı sütun içeren sütun grafiği",
+"Haneleri numara sırasıyla birleştiren çizgi grafiği",
+"Yalnız ortalama tüketimi yazan bir tablo",
+"Tüketimleri eşit genişlikte gruplayan histogram",
+"Yalnız en az ve en çok tüketimi gösteren tablo"
+],
+"c": 3,
+"a": "Çok sayıda sayısal verinin hangi aralıklarda yoğunlaştığı, eşit genişlikte gruplarla çizilen histogramda görülür. Diğer gösterimler dağılımı özetlemez."
+},
+{
+"id": "9-0703",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir şehrin günlük en yüksek sıcaklıkları kutu grafiğindedir. Veriler $F(C)=1{,}8C+32$ ile fahrenhayta çevrilirse çeyrekler açıklığı kaç $^\\circ$F olur?",
+"o": [
+"$32{,}4$",
+"$42$",
+"$50$",
+"$10$",
+"$18$"
+],
+"c": 4,
+"a": "Alt çeyrek $16$, üst çeyrek $26$'dır. Dönüşümde iki değere de $32$ eklendiği için farkta $32$ sadeleşir. Çeyrekler açıklığı $1{,}8\\cdot10=18$ olur.",
+"sekil": "<svg viewBox=\"0 0 304 88\"><line x1=\"58\" y1=\"53\" x2=\"58\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"56\" x2=\"58\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"79.1\" y1=\"53\" x2=\"79.1\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"79.1\" y1=\"56\" x2=\"79.1\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"79.1\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"100.2\" y1=\"53\" x2=\"100.2\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"100.2\" y1=\"56\" x2=\"100.2\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.2\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><line x1=\"121.3\" y1=\"53\" x2=\"121.3\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"121.3\" y1=\"56\" x2=\"121.3\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121.3\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><line x1=\"142.4\" y1=\"53\" x2=\"142.4\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"142.4\" y1=\"56\" x2=\"142.4\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"142.4\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"163.5\" y1=\"53\" x2=\"163.5\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"163.5\" y1=\"56\" x2=\"163.5\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.5\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"184.5\" y1=\"53\" x2=\"184.5\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"184.5\" y1=\"56\" x2=\"184.5\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.5\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><line x1=\"205.6\" y1=\"53\" x2=\"205.6\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"205.6\" y1=\"56\" x2=\"205.6\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"205.6\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><line x1=\"226.7\" y1=\"53\" x2=\"226.7\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"226.7\" y1=\"56\" x2=\"226.7\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226.7\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">26</text><line x1=\"247.8\" y1=\"53\" x2=\"247.8\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"247.8\" y1=\"56\" x2=\"247.8\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"247.8\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">28</text><line x1=\"268.9\" y1=\"53\" x2=\"268.9\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"268.9\" y1=\"56\" x2=\"268.9\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"268.9\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"290\" y1=\"53\" x2=\"290\" y2=\"56\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"56\" x2=\"290\" y2=\"60\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"70\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">32</text><line x1=\"79.1\" y1=\"31\" x2=\"121.3\" y2=\"31\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"226.7\" y1=\"31\" x2=\"268.9\" y2=\"31\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"79.1\" y1=\"26\" x2=\"79.1\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"268.9\" y1=\"26\" x2=\"268.9\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"121.3\" y=\"22\" width=\"105.5\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"22\" x2=\"174\" y2=\"40\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"35\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"79.1\" y=\"19\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"121.3\" y=\"19\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"174\" y=\"19\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">21</text><text x=\"226.7\" y=\"19\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">26</text><text x=\"268.9\" y=\"19\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"50\" y1=\"56\" x2=\"298\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sıcaklık (°C)</text></svg>"
+},
+{
+"id": "9-0721",
+"konu": "9.6.2",
+"zorluk": 1,
+"s": "Bir restoranın paket siparişlerinin teslim süreleri kutu grafiğiyle özetlenmiştir. Aşağıdaki yorumlardan hangisi grafikle UYUŞMAZ?",
+"o": [
+"Siparişlerin yaklaşık yarısı $20$ dakikadan kısa sürede ulaştı.",
+"Siparişlerin yaklaşık dörtte üçü $35$ dakikayı aşmadı.",
+"Siparişlerin yaklaşık yarısı $30$ dakikadan uzun sürede ulaştı.",
+"En kısa ve en uzun teslimat arasında $45$ dakika fark var.",
+"En uzun teslimat $55$ dakika sürdü."
+],
+"c": 0,
+"a": "$20$ dakika alt çeyrektir; bundan kısa süren siparişler yaklaşık dörtte birdir, yarısı değildir.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"77.3\" y1=\"4\" x2=\"77.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"77.3\" y1=\"44\" x2=\"77.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"96.7\" y1=\"4\" x2=\"96.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"96.7\" y1=\"44\" x2=\"96.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"44\" x2=\"116\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><line x1=\"135.3\" y1=\"4\" x2=\"135.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"135.3\" y1=\"44\" x2=\"135.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"154.7\" y1=\"4\" x2=\"154.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"154.7\" y1=\"44\" x2=\"154.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"154.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"44\" x2=\"174\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"193.3\" y1=\"4\" x2=\"193.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"193.3\" y1=\"44\" x2=\"193.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><line x1=\"212.7\" y1=\"4\" x2=\"212.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"212.7\" y1=\"44\" x2=\"212.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"44\" x2=\"232\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><line x1=\"251.3\" y1=\"4\" x2=\"251.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"251.3\" y1=\"44\" x2=\"251.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"270.7\" y1=\"4\" x2=\"270.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"270.7\" y1=\"44\" x2=\"270.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">55</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"96.7\" y1=\"19\" x2=\"135.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.3\" y1=\"19\" x2=\"270.7\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.7\" y1=\"14\" x2=\"96.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"270.7\" y1=\"14\" x2=\"270.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"135.3\" y=\"10\" width=\"58\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"10\" x2=\"174\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Sipariş</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text></svg>"
+},
+{
+"id": "9-0727",
+"konu": "9.6.2",
+"zorluk": 1,
+"s": "Bir belediye, yalnız bisiklet kulübü üyelerine yeni bisiklet yolu isteyip istemediklerini soruyor ve “İlçe halkının $\\%92$'si bisiklet yolu istiyor.” açıklamasını yapıyor. Bu açıklamadaki temel sorun nedir?",
+"o": [
+"Sorun yoktur; kulübün tamamına sorulduysa ilçe de temsil edilir.",
+"Oran çok yüksek çıktığı için hesap kesinlikle yanlıştır.",
+"Sorun yoktur; oran $\\%50$'yi geçtiği için genellenebilir.",
+"Sorulanlar ilçe halkını temsil etmediği için sonuç genellenemez.",
+"Sonuç yüzdeyle değil, kişi sayısıyla açıklanmalıydı."
+],
+"c": 3,
+"a": "Bisiklet kulübü üyeleri bisiklet yolunu istemeye daha yatkındır. Evren ilçe halkı iken veri yalnız bu gruptan toplanmıştır."
+},
+{
+"id": "9-0734",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bitki boylarındaki haftalık uzama (cm) nokta grafiğindedir. Veriler $0-5$, $5-10$, $10-15$ gruplarıyla histograma dönüştürülecek (sol uç dâhil, sağ uç dâhil değil). $5-10$ sütununun yüksekliği kaç olur?",
+"o": [
+"$9$",
+"$6$",
+"$3$",
+"$5$",
+"$8$"
+],
+"c": 1,
+"a": "$5\\le x<10$ olan veriler: üç tane $5$, iki tane $7$, bir tane $9$; toplam $6$.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzama (cm)</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"38.6\" y1=\"50\" x2=\"38.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"57.1\" y1=\"50\" x2=\"57.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"57.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"57.1\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"75.7\" y1=\"50\" x2=\"75.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"94.3\" y1=\"50\" x2=\"94.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"94.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"94.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"112.9\" y1=\"50\" x2=\"112.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"112.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"112.9\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"112.9\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"112.9\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"131.4\" y1=\"50\" x2=\"131.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"131.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"168.6\" y1=\"50\" x2=\"168.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"168.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"187.1\" y1=\"50\" x2=\"187.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"187.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"187.1\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"205.7\" y1=\"50\" x2=\"205.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"205.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><circle cx=\"205.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"205.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"224.3\" y1=\"50\" x2=\"224.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"224.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"242.9\" y1=\"50\" x2=\"242.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"242.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><circle cx=\"242.9\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"261.4\" y1=\"50\" x2=\"261.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"261.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text></svg>"
+},
+{
+"id": "9-0737",
+"konu": "9.6.1",
+"zorluk": 1,
+"s": "Bir gölde ölçülen balık boylarının kutu grafiğinde en küçük değer $12$ cm, açıklık $30$ cm'dir. Üst çeyrek, en büyük değerden $8$ cm küçüktür. Üst çeyrek kaç santimetredir?",
+"o": [
+"$4$",
+"$50$",
+"$42$",
+"$34$",
+"$22$"
+],
+"c": 3,
+"a": "En büyük değer $12+30=42$, üst çeyrek $42-8=34$ santimetredir."
+},
+{
+"id": "9-0610",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Ulaşım süreleriyle ilgili araştırma soruları hazırlanıyor. Aşağıdakilerden hangisi iki grubu karşılaştırmayı gerektiren istatistiksel bir araştırma sorusudur?",
+"o": [
+"9. sınıf öğrencilerinin okula ulaşma süreleri nasıl dağılıyor?",
+"Öğrencilere göre servis mi, yürümek mi daha keyiflidir?",
+"Bugün 1 numaralı servis mi, 2 numaralı servis mi okula önce geldi?",
+"Servisle gelenlerle yürüyerek gelenlerin okula ulaşma süreleri nasıl farklılaşıyor?",
+"Servis kullanan öğrenciler okula kaç dakikada ulaşıyor?"
+],
+"c": 3,
+"a": "Karşılaştırma sorusu en az iki grup belirtir ve her gruptan değişen nicel veriler ister. Burada servisle gelenler ile yürüyerek gelenlerin süreleri karşılaştırılır."
+},
+{
+"id": "9-0613",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir lisede $240$ tane 9. sınıf öğrencisi vardır. Araştırmacı bunların listesinden kurayla $40$ öğrenci seçip boylarını ölçüyor. Bulunan sonuç en geniş olarak hangi gruba güvenle genellenebilir?",
+"o": [
+"Bu lisedeki $240$ tane 9. sınıf öğrencisine",
+"Ülkedeki bütün 9. sınıf yaşındaki gençlere",
+"Yalnız boyu ölçülen $40$ öğrenciye",
+"Bu lisedeki bütün sınıf düzeylerinin öğrencilerine",
+"İldeki bütün 9. sınıf öğrencilerine"
+],
+"c": 0,
+"a": "Örneklem yalnız bu lisenin 9. sınıf listesinden rastgele seçildiği için sonuç o $240$ öğrenciye genellenebilir. Listede olmayan gruplar örneklemde temsil edilmez."
+},
+{
+"id": "9-0617",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Tabloda beş öğrencinin dakika olarak istenen yürüme süreleri görülüyor. B, süresini saniye olarak yazdığını söylüyor; D ise kutuyu boş bırakmış. Veriler analize nasıl hazırlanmalıdır?",
+"o": [
+"B'nin süresi $15$ yapılmalı, D'ye diğerlerinden birinin süresi yazılmalı",
+"B'nin süresi $900$ bırakılmalı, D için $0$ yazılmalı",
+"B'nin süresi $15$ yapılmalı, D'ye sorulmalı; ulaşılamazsa eksik sayılmalı",
+"B'nin süresi $9$ yapılmalı, D'ye sorulmalı",
+"Bütün süreler $60$'a bölünmeli, boş kayıt $0$ sayılmalı"
+],
+"c": 2,
+"a": "$900$ saniye $900:60=15$ dakikadır; yalnız bu kayıt çevrilir. Boş kayıt sıfır demek değildir; öğrenciye sorulur, bilgi alınamazsa eksik veri olarak bırakılır.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">900</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">boş</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "9-0622",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Grafikte, bir atölyede farklı günlerde üretilen hatalı parça sayıları verilmiştir. Gün başına ortalama hatalı parça sayısı kaçtır?",
+"o": [
+"$5{,}4$",
+"$3$",
+"$4{,}5$",
+"$6$",
+"$10{,}8$"
+],
+"c": 2,
+"a": "Toplam $2\\cdot4+3\\cdot3+5\\cdot2+7+10\\cdot2=54$ parçadır. Grafikte $12$ gün vardır; ortalama $54:12=4{,}5$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 86\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hatalı parça sayısı</text><line x1=\"8\" y1=\"64\" x2=\"292\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"61\" x2=\"20\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"46\" y1=\"61\" x2=\"46\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"72\" y1=\"61\" x2=\"72\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"72\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"72\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"72\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"72\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"72\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"98\" y1=\"61\" x2=\"98\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"98\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"124\" y1=\"61\" x2=\"124\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"150\" y1=\"61\" x2=\"150\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"150\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"176\" y1=\"61\" x2=\"176\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"202\" y1=\"61\" x2=\"202\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"202\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"202\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"228\" y1=\"61\" x2=\"228\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"254\" y1=\"61\" x2=\"254\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"280\" y1=\"61\" x2=\"280\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><circle cx=\"280\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"280\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/></svg>"
+},
+{
+"id": "9-0626",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir kütüphanede üyelerin günlük okuma süreleri histogramda verilmiştir. Gruplar sol ucu içerir, sağ ucu içermez. Üyelerin yüzde kaçı günde $30$ dakika veya daha uzun okumaktadır?",
+"o": [
+"$\\%17{,}5$",
+"$\\%25$",
+"$\\%10$",
+"$\\%75$",
+"$\\%60$"
+],
+"c": 1,
+"a": "Toplam $40$ üye vardır. $30$ dakika ve üzeri okuyanlar $7+3=10$ kişidir; $10$ kişi $40$ kişinin $\\%25$'idir.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"123.7\" x2=\"288\" y2=\"123.7\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"126.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"107.4\" x2=\"288\" y2=\"107.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"110.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"91.1\" x2=\"288\" y2=\"91.1\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"94.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"74.9\" x2=\"288\" y2=\"74.9\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"77.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"58.6\" x2=\"288\" y2=\"58.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"61.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"34\" y1=\"42.3\" x2=\"288\" y2=\"42.3\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"45.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">12</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">14</text><rect x=\"38\" y=\"91.1\" width=\"50\" height=\"48.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63\" y=\"88.1\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"88\" y=\"58.6\" width=\"50\" height=\"81.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"113\" y=\"55.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"138\" y=\"26\" width=\"50\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><rect x=\"188\" y=\"83\" width=\"50\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><rect x=\"238\" y=\"115.6\" width=\"50\" height=\"24.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"263\" y=\"112.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"88\" y1=\"140\" x2=\"88\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"138\" y1=\"140\" x2=\"138\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"138\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"188\" y1=\"140\" x2=\"188\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"188\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"238\" y1=\"140\" x2=\"238\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Üye sayısı</text></svg>"
+},
+{
+"id": "9-0629",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir parkurdaki koşucuların süreleri histogramda verilmiştir; gruplar sol ucu içerir, sağ ucu içermez. $40$ dakikadan kısa sürede bitirenlerin sayısı, diğerlerinin sayısının $3$ katıdır. “?” yerine hangi sayı gelmelidir?",
+"o": [
+"$20$",
+"$4$",
+"$24$",
+"$3$",
+"$12$"
+],
+"c": 4,
+"a": "$40$ dakika ve üzeri koşanlar $5+3=8$ kişidir; daha kısa koşanlar $3\\cdot8=24$ kişi olur. İlk iki grupta $12$ kişi olduğundan üçüncü grupta $24-12=12$ kişi vardır.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"125.8\" x2=\"288\" y2=\"125.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"128.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"34\" y1=\"111.5\" x2=\"288\" y2=\"111.5\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"114.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"97.2\" x2=\"288\" y2=\"97.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"100.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"34\" y1=\"83\" x2=\"288\" y2=\"83\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"86\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"68.8\" x2=\"288\" y2=\"68.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"71.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"34\" y1=\"54.5\" x2=\"288\" y2=\"54.5\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"57.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"40.2\" x2=\"288\" y2=\"40.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"43.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><rect x=\"38\" y=\"83\" width=\"50\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"88\" y=\"26\" width=\"50\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"113\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"163\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">?</text><rect x=\"188\" y=\"68.8\" width=\"50\" height=\"71.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213\" y=\"65.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><rect x=\"238\" y=\"97.2\" width=\"50\" height=\"42.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"263\" y=\"94.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"88\" y1=\"140\" x2=\"88\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"138\" y1=\"140\" x2=\"138\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"138\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"188\" y1=\"140\" x2=\"188\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"188\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"238\" y1=\"140\" x2=\"238\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Koşucu sayısı</text></svg>"
+},
+{
+"id": "9-0632",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Histogramdaki veriler, bir çağrı merkezinde tam sayı olarak kaydedilen görüşme süreleridir; gruplar sol ucu içerir, sağ ucu içermez. Bu verilerin açıklığı en çok kaç olabilir?",
+"o": [
+"$40$",
+"$7$",
+"$21$",
+"$39$",
+"$30$"
+],
+"c": 3,
+"a": "En küçük değer en az $20$, en büyük değer en çok $59$ olabilir. Açıklık en çok $59-20=39$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"117.2\" x2=\"288\" y2=\"117.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"120.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"94.4\" x2=\"288\" y2=\"94.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"97.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"71.6\" x2=\"288\" y2=\"71.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"74.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"48.8\" x2=\"288\" y2=\"48.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"51.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><rect x=\"38\" y=\"71.6\" width=\"62.5\" height=\"68.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.2\" y=\"68.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"100.5\" y=\"37.4\" width=\"62.5\" height=\"102.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"131.8\" y=\"34.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"163\" y=\"60.2\" width=\"62.5\" height=\"79.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"194.2\" y=\"57.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><rect x=\"225.5\" y=\"117.2\" width=\"62.5\" height=\"22.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.8\" y=\"114.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"100.5\" y1=\"140\" x2=\"100.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"163\" y1=\"140\" x2=\"163\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.5\" y1=\"140\" x2=\"225.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Görüşme sayısı</text></svg>"
+},
+{
+"id": "9-0636",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Altı voleybolcunun boy ortalaması $178$ cm'dir. İçlerinden biri takımdan ayrılınca kalan oyuncuların boy ortalaması $180$ cm oluyor. Ayrılan oyuncunun boyu kaç santimetredir?",
+"o": [
+"$182$",
+"$190$",
+"$168$",
+"$176$",
+"$166$"
+],
+"c": 2,
+"a": "Önceki toplam $6\\cdot178=1068$, sonraki toplam $5\\cdot180=900$ cm'dir. Ayrılan oyuncunun boyu $1068-900=168$ cm'dir."
+},
+{
+"id": "9-0640",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Ortancası $6$ ve tek tepe değeri $4$ olan veri grubu aşağıdakilerden hangisidir?",
+"o": [
+"$4$, $6$, $6$, $8$, $9$",
+"$4$, $9$, $6$, $4$, $5$",
+"$4$, $4$, $6$, $8$, $9$",
+"$3$, $4$, $6$, $9$, $9$",
+"$4$, $4$, $5$, $8$, $9$"
+],
+"c": 2,
+"a": "Doğru grup sıralıdır, ortasındaki veri $6$'dır ve en çok yinelenen değer $4$'tür. Öbür gruplarda iki şarttan en az biri sağlanmaz."
+},
+{
+"id": "9-0644",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir ayakkabı mağazası, en çok satılan tek numaradan ek sipariş verecektir. Tablodaki satışlara göre bu kararda hangi özet ve değer kullanılmalıdır?",
+"o": [
+"Ortalama: $39$",
+"Tepe değer: $41$",
+"Açıklık: $4$",
+"Tepe değer: $16$",
+"Ortanca: $40$"
+],
+"c": 1,
+"a": "En çok satılan numarayı tepe değer gösterir. En yüksek satış $16$ çifttir ve $41$ numaraya aittir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Numara</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satış (çift)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">37</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">39</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">41</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text></svg>"
+},
+{
+"id": "9-0650",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Nokta grafiği, on iki öğrencinin bir ayda okuduğu kitap sayılarını gösteriyor. Bu verilerin çeyrekler açıklığı kaçtır?",
+"o": [
+"$5$",
+"$4$",
+"$3{,}5$",
+"$6{,}5$",
+"$8$"
+],
+"c": 1,
+"a": "Alt yarıdaki $6$ verinin ortancası $(2+3):2=2{,}5$, üst yarıdakilerin ortancası $(6+7):2=6{,}5$'tir. Fark $4$'tür.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kitap sayısı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"46\" y1=\"50\" x2=\"46\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"46\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"46\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"72\" y1=\"50\" x2=\"72\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"72\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"72\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"98\" y1=\"50\" x2=\"98\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"98\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"98\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"124\" y1=\"50\" x2=\"124\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"124\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"124\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"176\" y1=\"50\" x2=\"176\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"176\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"202\" y1=\"50\" x2=\"202\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"202\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"202\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"202\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"228\" y1=\"50\" x2=\"228\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"254\" y1=\"50\" x2=\"254\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"254\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "9-0655",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Verilen kutu grafiği aşağıdaki veri gruplarından hangisine ait olabilir?",
+"o": [
+"$2$, $4$, $5$, $6$, $8$, $8$, $9$, $12$",
+"$2$, $3$, $5$, $6$, $8$, $9$, $9$, $12$",
+"$2$, $3$, $5$, $6$, $8$, $10$, $11$, $12$",
+"$2$, $3$, $5$, $6$, $7$, $8$, $10$, $12$",
+"$2$, $3$, $5$, $6$, $8$, $9$, $9$, $11$"
+],
+"c": 1,
+"a": "Doğru grupta en küçük değer $2$, alt çeyrek $(3+5):2=4$, ortanca $(6+8):2=7$, üst çeyrek $(9+9):2=9$ ve en büyük değer $12$'dir.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"77.3\" y1=\"4\" x2=\"77.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"77.3\" y1=\"44\" x2=\"77.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"96.7\" y1=\"4\" x2=\"96.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"96.7\" y1=\"44\" x2=\"96.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"44\" x2=\"116\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"135.3\" y1=\"4\" x2=\"135.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"135.3\" y1=\"44\" x2=\"135.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"154.7\" y1=\"4\" x2=\"154.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"154.7\" y1=\"44\" x2=\"154.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"154.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"44\" x2=\"174\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"193.3\" y1=\"4\" x2=\"193.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"193.3\" y1=\"44\" x2=\"193.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"212.7\" y1=\"4\" x2=\"212.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"212.7\" y1=\"44\" x2=\"212.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"44\" x2=\"232\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"251.3\" y1=\"4\" x2=\"251.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"251.3\" y1=\"44\" x2=\"251.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"270.7\" y1=\"4\" x2=\"270.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"270.7\" y1=\"44\" x2=\"270.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"96.7\" y1=\"19\" x2=\"135.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"19\" x2=\"290\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.7\" y1=\"14\" x2=\"96.7\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"290\" y1=\"14\" x2=\"290\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"135.3\" y=\"10\" width=\"96.7\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.3\" y1=\"10\" x2=\"193.3\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Veri</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Değer</text></svg>"
+},
+{
+"id": "9-0657",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir marketin müşterilerinin kasada harcadığı süreler kutu grafiğiyle özetlenmiştir. Aşağıdakilerden hangisi bu grafikten söylenebilir?",
+"o": [
+"$10-30$ arasındaki süre sayısı, $40-70$ arasındakinden azdır.",
+"En çok yinelenen süre $35$ saniyedir.",
+"Sürelerin aritmetik ortalaması $35$ saniyedir.",
+"Sürelerin yaklaşık yarısı $30$ ile $40$ saniye arasındadır.",
+"$40-70$ arasındaki süre sayısı, $30-35$ arasındakinden fazladır."
+],
+"c": 3,
+"a": "Kutu, alt çeyrek $30$ ile üst çeyrek $40$ arasındadır ve verilerin yaklaşık yarısını içerir. Ortalama ve tepe değer okunamaz; bölüm uzunluğu veri sayısını göstermez.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"87\" y1=\"4\" x2=\"87\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"87\" y1=\"44\" x2=\"87\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"87\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"44\" x2=\"116\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"145\" y1=\"4\" x2=\"145\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"145\" y1=\"44\" x2=\"145\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"44\" x2=\"174\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"203\" y1=\"4\" x2=\"203\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"203\" y1=\"44\" x2=\"203\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"203\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"44\" x2=\"232\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"261\" y1=\"4\" x2=\"261\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"261\" y1=\"44\" x2=\"261\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"261\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"87\" y1=\"19\" x2=\"145\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"19\" x2=\"261\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"14\" x2=\"87\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"261\" y1=\"14\" x2=\"261\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"29\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"159.5\" y1=\"10\" x2=\"159.5\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Kasa</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (sn)</text></svg>"
+},
+{
+"id": "9-0660",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Sekiz teslimat süresinden oluşan tablodaki veriye $5$ ve $50$ dakikalık iki süre daha ekleniyor. Ortanca ve çeyrekler açıklığı nasıl değişir?",
+"o": [
+"Ortanca $2$ azalır; çeyrekler açıklığı $2{,}5$ artar.",
+"Ortanca da çeyrekler açıklığı da değişmez.",
+"Ortanca değişmez; çeyrekler açıklığı $2{,}5$ artar.",
+"Ortanca değişmez; çeyrekler açıklığı $2{,}5$ azalır.",
+"Ortanca değişmez; çeyrekler açıklığı $22$ artar."
+],
+"c": 2,
+"a": "Ortanca iki durumda da $22$'dir. Alt çeyrek $16{,}5$'ten $15$'e iner, üst çeyrek $29$'dan $30$'a çıkar. Çeyrekler açıklığı $12{,}5$'ten $15$'e yükselir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sipariş</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sipariş</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">F</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">28</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">G</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"40\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"110\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"180\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">H</text><text x=\"250\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text></svg>"
+},
+{
+"id": "9-0666",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir kargo görevlisi $5$ paketin kütlelerinin ortalamasını $12$ kg, standart sapmasını $0$ kg bulmuştur. Bu gruba $18$ kg'lık bir paket daha katılırsa altı paket için hangisi doğru olur?",
+"o": [
+"Ortalama $15$ kg olur, standart sapma $0$'dan büyük olur.",
+"Ortalama $13$ kg olur, standart sapma $0$'dan büyük olur.",
+"Ortalama $13$ kg olur, standart sapma $0$ kalır.",
+"Ortalama $13$ kg olur, standart sapma $6$ kg olur.",
+"Ortalama $12$ kg kalır, standart sapma $0$'dan büyük olur."
+],
+"c": 1,
+"a": "Standart sapma $0$ ise ilk beş paketin her biri $12$ kg'dır. Yeni ortalama $(5\\cdot12+18)\\div6=13$ kg olur. Değerler artık eşit olmadığından standart sapma $0$'dan büyüktür."
+},
+{
+"id": "9-0669",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "İki makineden alınan $12$'şer vidanın boyları (mm) sütun grafiğinde verilmiştir. Standart sapmalarla ilgili hangi açıklama doğrudur?",
+"o": [
+"A'nınki küçüktür; boyları ortalamaya daha yakındır.",
+"Eşittir; iki makineden de $12$ vida alınmıştır.",
+"B'ninki küçüktür; sütunlarının en uzunu daha kısadır.",
+"A'nınki büyüktür; en uzun sütun A'dadır.",
+"Eşittir; en kısa ve en uzun boylar aynıdır."
+],
+"c": 0,
+"a": "İki makinede de ortalama boy $20$ mm'dir. A'da vidaların yarısı tam $20$ mm iken B'de çoğu $18$ ve $22$ mm'dir. A'nın boyları ortalamaya daha yakın olduğundan standart sapması küçüktür.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Vida boyu (mm) ve vida sayısı</text><rect x=\"19.6\" y=\"132.7\" width=\"22.4\" height=\"17.3\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"30.8\" y=\"129.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"42\" y=\"80.7\" width=\"22.4\" height=\"69.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"53.2\" y=\"77.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"75.6\" y=\"115.3\" width=\"22.4\" height=\"34.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"86.8\" y=\"112.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"98\" y=\"132.7\" width=\"22.4\" height=\"17.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"109.2\" y=\"129.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"131.6\" y=\"46\" width=\"22.4\" height=\"104\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"142.8\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"154\" y=\"115.3\" width=\"22.4\" height=\"34.7\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"165.2\" y=\"112.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"187.6\" y=\"115.3\" width=\"22.4\" height=\"34.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"198.8\" y=\"112.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"210\" y=\"132.7\" width=\"22.4\" height=\"17.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"221.2\" y=\"129.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"243.6\" y=\"132.7\" width=\"22.4\" height=\"17.3\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"254.8\" y=\"129.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"266\" y=\"80.7\" width=\"22.4\" height=\"69.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"277.2\" y=\"77.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">19</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">21</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><rect x=\"120\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"132\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">A</text><rect x=\"150\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"162\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">B</text></svg>"
+},
+{
+"id": "9-0673",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Beş dolum makinesinin şişelere koyduğu süt miktarları tabloda özetlenmiştir. Ortalaması $500$ mL'den en çok $2$ mL uzak olan makineler arasından en tutarlı çalışanı seçilecektir. Hangisi seçilmelidir?",
+"o": [
+"L",
+"P",
+"N",
+"K",
+"M"
+],
+"c": 0,
+"a": "Ortalama koşulunu K, L ve N sağlar. Standart sapmaları sırasıyla $6$, $3$ ve $4$ mL'dir. Değerleri en az dağılan, yani en tutarlı makine L'dir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Makine</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama (mL)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">St. sapma (mL)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">501</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">499</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">505</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">500</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"51.7\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">P</text><text x=\"145\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">494</text><text x=\"238.3\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "9-0677",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Üç üretim hattının günlük üretim adetleri kutu grafiklerinde verilmiştir. Çeyrekler açıklığı en küçük olan hattın açıklığı, çeyrekler açıklığı en büyük olan hattın açıklığından kaç fazladır?",
+"o": [
+"$20$",
+"$40$",
+"$60$",
+"$10$",
+"$15$"
+],
+"c": 0,
+"a": "Çeyrekler açıklıkları A'da $20$, B'de $10$, C'de $25$'tir. B'nin açıklığı $70-10=60$, C'ninki $70-30=40$ olduğundan fark $20$'dir.",
+"sekil": "<svg viewBox=\"0 0 304 140\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"108\" x2=\"58\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"87\" y1=\"4\" x2=\"87\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"87\" y1=\"108\" x2=\"87\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"87\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"108\" x2=\"116\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"145\" y1=\"4\" x2=\"145\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"145\" y1=\"108\" x2=\"145\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"108\" x2=\"174\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"203\" y1=\"4\" x2=\"203\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"203\" y1=\"108\" x2=\"203\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"203\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"108\" x2=\"232\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"261\" y1=\"4\" x2=\"261\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"261\" y1=\"108\" x2=\"261\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"261\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"108\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"108\" x2=\"290\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"116\" y1=\"19\" x2=\"145\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203\" y1=\"19\" x2=\"232\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"14\" x2=\"116\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"14\" x2=\"232\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"58\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.5\" y1=\"10\" x2=\"188.5\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"87\" y1=\"51\" x2=\"159.5\" y2=\"51\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.5\" y1=\"51\" x2=\"261\" y2=\"51\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"46\" x2=\"87\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"261\" y1=\"46\" x2=\"261\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"159.5\" y=\"42\" width=\"29\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"42\" x2=\"174\" y2=\"60\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"55\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><line x1=\"145\" y1=\"83\" x2=\"159.5\" y2=\"83\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"83\" x2=\"261\" y2=\"83\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"78\" x2=\"145\" y2=\"88\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"261\" y1=\"78\" x2=\"261\" y2=\"88\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"159.5\" y=\"74\" width=\"72.5\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203\" y1=\"74\" x2=\"203\" y2=\"92\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"87\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><line x1=\"50\" y1=\"108\" x2=\"298\" y2=\"108\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"135\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Adet</text></svg>"
+},
+{
+"id": "9-0680",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Tabloda iki hattaki ürünlerin paketlenme süreleri gruplanmıştır; her grupta sol uç dâhil, sağ uç dâhil edilmez. Süresi $20$ dakikadan az olan ürünlerin yüzdesi, X hattında Y hattından kaç puan fazladır?",
+"o": [
+"$5$",
+"$15$",
+"$8$",
+"$10$",
+"$20$"
+],
+"c": 1,
+"a": "X'te $40$ ürünün $20$'si, yani $\\%50$'si; Y'de $80$ ürünün $28$'i, yani $\\%35$'i $20$ dakikadan kısa sürer. Fark $15$ puandır.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre (dk)</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">X hattı</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y hattı</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0-10</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10-20</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20-30</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30-40</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text></svg>"
+},
+{
+"id": "9-0684",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "İki basketbolcunun aynı $20$ maçta attığı sayıların özeti tabloda verilmiştir. Yalnız bu bilgilere göre hangisi söylenebilir?",
+"o": [
+"P, sonraki maçta da R'den çok sayı atacaktır.",
+"P, her maçta en az $14$ sayı atmıştır.",
+"R, maçların en az yarısında $11$ ya da daha az sayı atmıştır.",
+"R, maçların yarıdan çoğunda $14$'ten çok sayı atmıştır.",
+"P, $20$ maçta toplamda R'den çok sayı atmıştır."
+],
+"c": 2,
+"a": "R'nin ortancası $11$'dir; sıralı verinin en az yarısı ortancadan büyük değildir. Ortalamalar eşit olduğundan toplamlar da eşittir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Oyuncu</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortanca</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Açıklık</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">P</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">R</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text></svg>"
+},
+{
+"id": "9-0705",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir koşucunun altı antrenman süresinden biri tabloda silinmiştir ($x$ dakika, pozitif gerçek sayı). Altı sürenin ortancasının alabileceği değerlerin kümesi hangisidir?",
+"o": [
+"$[16,\\ 19]$",
+"$(16,\\ 19)$",
+"$[12,\\ 24]$",
+"$[15,\\ 21]$",
+"$\\{16,\\ 19\\}$"
+],
+"c": 0,
+"a": "$x\\le15$ ise ortanca $16$, $x\\ge21$ ise $19$ olur. $15<x<21$ ise ortanca $\\dfrac{x+17}{2}$ olur ve $16$ ile $19$ arasındaki her değeri alır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Antrenman</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Antrenman</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">21</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text></svg>"
+},
+{
+"id": "9-0707",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Algoritma $14$, $9$, $21$, $11$, $30$, $16$, $18$ ve $13$ sayılarından oluşan listeye uygulanırsa hangi $M$ değeri yazılır? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$15$",
+"$20{,}5$",
+"$16{,}5$",
+"$19{,}5$",
+"$14$"
+],
+"c": 0,
+"a": "Sıralı liste $9$, $11$, $13$, $14$, $16$, $18$, $21$, $30$ olur. Uçlar ikişer ikişer silinince $14$ ve $16$ kalır; $M=15$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 300 122\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"114\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Listeyi küçükten büyüğe sırala</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Listede 2'den çok sayı olduğu sürece:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">En küçük ve en büyük sayıyı sil</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">a, b ← kalan iki sayı</text><text x=\"22\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">5.</text><text x=\"28\" y=\"90\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">M ← (a + b) ÷ 2</text><text x=\"22\" y=\"107\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">6.</text><text x=\"28\" y=\"107\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">M değerini yaz</text></svg>"
+},
+{
+"id": "9-0709",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Bir sınavda öğrencilerin çözüm süreleri kutu grafiğiyle özetlenmiştir. Grafiğe göre aşağıdaki cümlelerden hangisi kesinlikle doğrudur?",
+"o": [
+"Bazı öğrencilerin süresi $70$ dakikadan çoktur.",
+"Bazı öğrencilerin süresi $40$ dakikadan azdır.",
+"Her öğrencinin süresi $70$ dakikadan azdır.",
+"Her öğrencinin süresi $40$ dakikadan çoktur.",
+"Her öğrencinin süresi $35$ ile $55$ dakika arasındadır."
+],
+"c": 1,
+"a": "Grafikte en küçük süre $20$ dakikadır; demek ki $40$ dakikadan kısa süreli en az bir öğrenci vardır. En büyük süre $70$ olduğundan öteki cümleler kesin değildir ya da yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"91.1\" y1=\"4\" x2=\"91.1\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"91.1\" y1=\"44\" x2=\"91.1\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91.1\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"124.3\" y1=\"4\" x2=\"124.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"124.3\" y1=\"44\" x2=\"124.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"157.4\" y1=\"4\" x2=\"157.4\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"157.4\" y1=\"44\" x2=\"157.4\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"157.4\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"190.6\" y1=\"4\" x2=\"190.6\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"190.6\" y1=\"44\" x2=\"190.6\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190.6\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"223.7\" y1=\"4\" x2=\"223.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"223.7\" y1=\"44\" x2=\"223.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"223.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"256.9\" y1=\"4\" x2=\"256.9\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"256.9\" y1=\"44\" x2=\"256.9\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.9\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"91.1\" y1=\"19\" x2=\"140.9\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.1\" y1=\"19\" x2=\"256.9\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.1\" y1=\"14\" x2=\"91.1\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"256.9\" y1=\"14\" x2=\"256.9\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"140.9\" y=\"10\" width=\"66.3\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157.4\" y1=\"10\" x2=\"157.4\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text></svg>"
+},
+{
+"id": "9-0723",
+"konu": "9.6.2",
+"zorluk": 2,
+"s": "Grafik, bir kargo firmasının iki şubesine $10$'ar gün boyunca gelen günlük şikâyet sayılarını gösteriyor. Aşağıdaki yorumlardan hangisi grafikle UYUŞMAZ?",
+"o": [
+"Güney'in ortalaması küçük olduğundan her günü Kuzey'in en kötü gününden iyidir.",
+"Kuzey'in ortancası Güney'in ortancasından büyüktür.",
+"Güney'in günlük sayılarının açıklığı Kuzey'inkinden büyüktür.",
+"Güney'de günlerin yarısında en çok $1$ şikâyet gelmiştir.",
+"Kuzey'de şikâyet gelmeyen gün olmamıştır."
+],
+"c": 0,
+"a": "Güney'in ortalaması $2{,}4$, Kuzey'inki $2{,}7$'dir; ama Güney'de $7$ şikâyetli günler vardır ve Kuzey'de en çok $4$'tür. Ortalama her günü anlatmaz.",
+"sekil": "<svg viewBox=\"0 0 304 150\"><circle cx=\"91.1\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"124.3\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"124.3\" cy=\"41\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"124.3\" cy=\"31\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"157.4\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"157.4\" cy=\"41\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"157.4\" cy=\"31\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"157.4\" cy=\"21\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"190.6\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"190.6\" cy=\"41\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"58\" x2=\"298\" y2=\"58\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"54\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Kuzey</text><line x1=\"58\" y1=\"56\" x2=\"58\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"91.1\" y1=\"56\" x2=\"91.1\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91.1\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"124.3\" y1=\"56\" x2=\"124.3\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"157.4\" y1=\"56\" x2=\"157.4\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"157.4\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"190.6\" y1=\"56\" x2=\"190.6\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190.6\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"223.7\" y1=\"56\" x2=\"223.7\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"223.7\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"256.9\" y1=\"56\" x2=\"256.9\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.9\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"290\" y1=\"56\" x2=\"290\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"58\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"58\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"91.1\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"91.1\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"91.1\" cy=\"91\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"124.3\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"124.3\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"157.4\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"290\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"290\" cy=\"101\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"118\" x2=\"298\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"114\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Güney</text><line x1=\"58\" y1=\"116\" x2=\"58\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"91.1\" y1=\"116\" x2=\"91.1\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"91.1\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"124.3\" y1=\"116\" x2=\"124.3\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.3\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"157.4\" y1=\"116\" x2=\"157.4\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"157.4\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"190.6\" y1=\"116\" x2=\"190.6\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"190.6\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"223.7\" y1=\"116\" x2=\"223.7\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"223.7\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"256.9\" y1=\"116\" x2=\"256.9\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.9\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"290\" y1=\"116\" x2=\"290\" y2=\"121\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"131\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"174\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Günlük şikâyet sayısı</text></svg>"
+},
+{
+"id": "9-0726",
+"konu": "9.6.2",
+"zorluk": 2,
+"s": "Hastaların bekleme süreleri histogramdaki gibidir (sol uç dâhil, sağ uç dâhil değil). Raporda ise yalnız $0-30$ ve $30-60$ grupları gösterilip “Süreler dengeli dağılıyor.” deniyor. Hangi bilgi gizlenmiştir?",
+"o": [
+"En uzun bekleme süresinin tam $60$ dakika olduğu",
+"$30$ dakikadan uzun bekleyenlerin sayısının bulunamadığı",
+"Toplam hasta sayısının gruplar birleşince azaldığı",
+"Sürelerin iki ayrı bölgede yığıldığı, ortada ise seyrek olduğu",
+"Sürelerin çoğunun $20$ ile $40$ dakika arasında toplandığı"
+],
+"c": 3,
+"a": "Raporda $14$ ve $16$ görünür. Oysa $10-20$ ve $40-60$ aralıklarında yığılma var; $20-40$ arasında yalnız $5$ hasta bulunur.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"117.2\" x2=\"288\" y2=\"117.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"120.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"94.4\" x2=\"288\" y2=\"94.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"97.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"71.6\" x2=\"288\" y2=\"71.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"74.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"48.8\" x2=\"288\" y2=\"48.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"51.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><rect x=\"38\" y=\"117.2\" width=\"41.7\" height=\"22.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58.8\" y=\"114.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"79.7\" y=\"37.4\" width=\"41.7\" height=\"102.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.5\" y=\"34.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"121.3\" y=\"105.8\" width=\"41.7\" height=\"34.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"142.2\" y=\"102.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"163\" y=\"117.2\" width=\"41.7\" height=\"22.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"183.8\" y=\"114.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"204.7\" y=\"48.8\" width=\"41.7\" height=\"91.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225.5\" y=\"45.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><rect x=\"246.3\" y=\"71.6\" width=\"41.7\" height=\"68.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"267.2\" y=\"68.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"79.7\" y1=\"140\" x2=\"79.7\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"79.7\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"121.3\" y1=\"140\" x2=\"121.3\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121.3\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"163\" y1=\"140\" x2=\"163\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"204.7\" y1=\"140\" x2=\"204.7\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"204.7\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"246.3\" y1=\"140\" x2=\"246.3\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"246.3\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Hasta sayısı</text></svg>"
+},
+{
+"id": "9-0729",
+"konu": "9.6.2",
+"zorluk": 2,
+"s": "Bir okulun raporunda, kütüphaneden ödünç alınan kitap sayısı geçen yıl $120$, bu yıl $150$ olduğu için “Öğrencilerimiz artık daha çok ödünç alıyor.” deniyor. Bu sonucu sınamak için en gerekli ek bilgi hangisidir?",
+"o": [
+"İki yılın sayıları arasındaki fark",
+"Ödünç alınan kitapların basım yılları",
+"İki yıldaki öğrenci sayıları",
+"Kütüphanedeki rafların sayısı",
+"Bu yıl en çok ödünç alınan kitabın adı"
+],
+"c": 2,
+"a": "Öğrenci sayısı arttıysa toplam ödünç artarken öğrenci başına ödünç aynı kalmış, hatta azalmış olabilir."
+},
+{
+"id": "9-0736",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Histogram, bir durakta ölçülen tam sayı bekleme sürelerini (dk) gösteriyor; gruplarda sol uç dâhil, sağ uç dâhil değil. Bu verilerin ortancası en çok kaç olabilir?",
+"o": [
+"$22$",
+"$24$",
+"$19{,}5$",
+"$22{,}5$",
+"$21{,}5$"
+],
+"c": 4,
+"a": "$14$ veride ortanca $7.$ ve $8.$ verinin ortalamasıdır. $7.$ veri en çok $19$, $8.$ veri en çok $24$: $\\dfrac{19+24}{2}=21{,}5$.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"117.2\" x2=\"288\" y2=\"117.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"120.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"34\" y1=\"94.4\" x2=\"288\" y2=\"94.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"97.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"71.6\" x2=\"288\" y2=\"71.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"74.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"34\" y1=\"48.8\" x2=\"288\" y2=\"48.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"51.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><rect x=\"38\" y=\"71.6\" width=\"62.5\" height=\"68.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.2\" y=\"68.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"100.5\" y=\"48.8\" width=\"62.5\" height=\"91.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"131.8\" y=\"45.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"163\" y=\"26\" width=\"62.5\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"194.2\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><rect x=\"225.5\" y=\"94.4\" width=\"62.5\" height=\"45.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.8\" y=\"91.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"100.5\" y1=\"140\" x2=\"100.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><line x1=\"163\" y1=\"140\" x2=\"163\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"225.5\" y1=\"140\" x2=\"225.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Kişi sayısı</text></svg>"
+},
+{
+"id": "9-0741",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "İki oyuncunun $8$'er atış turunda yaptığı isabet sayıları grafiktedir. Standart sapmaları için hangisi doğrudur?",
+"o": [
+"Eşittir; iki grubun ortalaması da $5$'tir.",
+"B'ninki büyüktür; B'nin her verisi ortalamadan $4$ birim uzaktadır.",
+"A'nınki büyüktür; A'da daha çok farklı değer vardır.",
+"Eşittir; iki grubun açıklığı da $8$'dir.",
+"A'nınki büyüktür; A'nın en yüksek sütunu daha uzundur."
+],
+"c": 1,
+"a": "Ortalama ikisinde de $5$'tir. A'da $6$ veri tam ortalamadadır; B'de bütün veriler ortalamadan $4$ uzaktadır. B daha çok yayılmıştır.",
+"sekil": "<svg viewBox=\"0 0 304 180\"><circle cx=\"81.2\" cy=\"71\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"71\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"61\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"51\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"41\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"31\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"174\" cy=\"21\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"266.8\" cy=\"71\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"78\" x2=\"298\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"74\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"58\" y1=\"76\" x2=\"58\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"81.2\" y1=\"76\" x2=\"81.2\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"81.2\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"104.4\" y1=\"76\" x2=\"104.4\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"104.4\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"127.6\" y1=\"76\" x2=\"127.6\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"127.6\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"150.8\" y1=\"76\" x2=\"150.8\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150.8\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"174\" y1=\"76\" x2=\"174\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"197.2\" y1=\"76\" x2=\"197.2\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"197.2\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"220.4\" y1=\"76\" x2=\"220.4\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"220.4\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"243.6\" y1=\"76\" x2=\"243.6\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"243.6\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"266.8\" y1=\"76\" x2=\"266.8\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266.8\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"290\" y1=\"76\" x2=\"290\" y2=\"81\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"91\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><circle cx=\"81.2\" cy=\"141\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"81.2\" cy=\"131\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"81.2\" cy=\"121\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"81.2\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"266.8\" cy=\"141\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"266.8\" cy=\"131\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"266.8\" cy=\"121\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><circle cx=\"266.8\" cy=\"111\" r=\"3.8\" fill=\"#1E3BD6\" stroke=\"none\"/><line x1=\"50\" y1=\"148\" x2=\"298\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"4\" y=\"144\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><line x1=\"58\" y1=\"146\" x2=\"58\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"81.2\" y1=\"146\" x2=\"81.2\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"81.2\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"104.4\" y1=\"146\" x2=\"104.4\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"104.4\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"127.6\" y1=\"146\" x2=\"127.6\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"127.6\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"150.8\" y1=\"146\" x2=\"150.8\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150.8\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"174\" y1=\"146\" x2=\"174\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"197.2\" y1=\"146\" x2=\"197.2\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"197.2\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"220.4\" y1=\"146\" x2=\"220.4\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"220.4\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"243.6\" y1=\"146\" x2=\"243.6\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"243.6\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"266.8\" y1=\"146\" x2=\"266.8\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266.8\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"290\" y1=\"146\" x2=\"290\" y2=\"151\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"161\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"174\" y=\"174\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">İsabet sayısı</text></svg>"
+},
+{
+"id": "9-0743",
+"konu": "9.6.1",
+"zorluk": 2,
+"s": "Beş kişinin bir bulmacayı çözme süreleri (dk) $7$, $12$, $9$, $a$ ve $b$'dir. Sürelerin ortalaması $11$, tek tepe değeri $12$'dir. Bu verilerin açıklığı kaçtır?",
+"o": [
+"$8$",
+"$20$",
+"$6{,}5$",
+"$15$",
+"$5$"
+],
+"c": 0,
+"a": "$a+b=55-28=27$. Tek tepe değer $12$ olduğundan biri $12$, diğeri $15$'tir. Açıklık $15-7=8$."
+},
+{
+"id": "9-0616",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Verilerdeki değişebilirlik doğal (bireyler arası farklar), ölçümden, müdahaleden ya da örneklemden kaynaklanabilir.\nI. Aynı üretimden kurayla seçilen iki ayrı pil grubunun ortalama ömürleri farklı çıkıyor.\nII. Bir kişinin nabzını aynı anda iki cihaz farklı gösteriyor.\nIII. Aynı yaştaki çocukların boyları farklıdır.\nKaynaklar sırasıyla hangileridir?",
+"o": [
+"Örneklem, doğal, ölçüm",
+"Örneklem, ölçüm, doğal",
+"Örneklem, müdahale, doğal",
+"Müdahale, ölçüm, doğal",
+"Doğal, ölçüm, örneklem"
+],
+"c": 1,
+"a": "I'de fark hangi pillerin örnekleme girdiğinden, II'de aynı büyüklüğü ölçen cihazlardan doğar. III'te bireylerin kendileri birbirinden farklıdır."
+},
+{
+"id": "9-0633",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Bir oyunda oyuncuların topladığı tam sayı puanlar histogramda verilmiştir; gruplar sol ucu içerir, sağ ucu içermez. Puanların aritmetik ortalaması en az kaç olabilir?",
+"o": [
+"$10$",
+"$18$",
+"$13$",
+"$23$",
+"$22$"
+],
+"c": 2,
+"a": "Ortalama, her veri grubunun en küçük değerini alınca en küçük olur: $4\\cdot0+6\\cdot10+10\\cdot20=260$ ve $260:20=13$.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"117.2\" x2=\"288\" y2=\"117.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"120.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"94.4\" x2=\"288\" y2=\"94.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"97.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"71.6\" x2=\"288\" y2=\"71.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"74.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"48.8\" x2=\"288\" y2=\"48.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"51.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><rect x=\"38\" y=\"94.4\" width=\"83.3\" height=\"45.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"79.7\" y=\"91.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"121.3\" y=\"71.6\" width=\"83.3\" height=\"68.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"68.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"204.7\" y=\"26\" width=\"83.3\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"246.3\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"121.3\" y1=\"140\" x2=\"121.3\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"121.3\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"204.7\" y1=\"140\" x2=\"204.7\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"204.7\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Puan</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Oyuncu sayısı</text></svg>"
+},
+{
+"id": "9-0641",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Yalnız $8$ değerinde yeni veriler eklenerek grafikteki dağılım değiştirilecektir. Tek tepe değerin $8$ ve ortancanın en az $5$ olması için en az kaç tane $8$ eklenmelidir?",
+"o": [
+"$5$",
+"$9$",
+"$4$",
+"$8$",
+"$3$"
+],
+"c": 0,
+"a": "Tek tepe değer için $8$ en az $5$ kez bulunmalı, yani en az $4$ tane eklenmelidir. $4$ eklenince ortanca $4$ olur; $5$ eklenince $15$ verinin $8$. değeri $5$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 86\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Veriler</text><line x1=\"8\" y1=\"64\" x2=\"292\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"61\" x2=\"20\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"52.5\" y1=\"61\" x2=\"52.5\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"52.5\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"52.5\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"52.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"52.5\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"52.5\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"85\" y1=\"61\" x2=\"85\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"85\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"85\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"85\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"117.5\" y1=\"61\" x2=\"117.5\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"117.5\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"150\" y1=\"61\" x2=\"150\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"150\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"182.5\" y1=\"61\" x2=\"182.5\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.5\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"215\" y1=\"61\" x2=\"215\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"247.5\" y1=\"61\" x2=\"247.5\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"247.5\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><circle cx=\"247.5\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"61\" x2=\"280\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "9-0659",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Kutu grafiği, birbirinden farklı ve sayısı $4$'ün katı olan masa bekleme sürelerine aittir.\nI. Sürelerin yarısı $40$ ile $50$ dakika arasındadır.\nII. $15-25$ arasında, $45-50$ arasındakinin $2$ katı kadar süre vardır.\nIII. Sürelerden biri tam $40$ dakikadır.\nHangileri kesinlikle doğrudur?",
+"o": [
+"I ve II",
+"I ve III",
+"Yalnız II",
+"Yalnız I",
+"Yalnız III"
+],
+"c": 3,
+"a": "$40$ ortanca, $50$ en büyük değerdir; arada verilerin yarısı vardır. Uç bölümlerin her biri verilerin dörtte biridir. Veri sayısı çift olduğundan ortanca iki verinin ortalamasıdır; $40$ verilerde olamaz.",
+"sekil": "<svg viewBox=\"0 0 304 76\"><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"58\" y1=\"44\" x2=\"58\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"58\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"77.3\" y1=\"4\" x2=\"77.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"77.3\" y1=\"44\" x2=\"77.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"96.7\" y1=\"4\" x2=\"96.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"96.7\" y1=\"44\" x2=\"96.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"96.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"116\" y1=\"44\" x2=\"116\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><line x1=\"135.3\" y1=\"4\" x2=\"135.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"135.3\" y1=\"44\" x2=\"135.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"154.7\" y1=\"4\" x2=\"154.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"154.7\" y1=\"44\" x2=\"154.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"154.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"174\" y1=\"44\" x2=\"174\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"174\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"193.3\" y1=\"4\" x2=\"193.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"193.3\" y1=\"44\" x2=\"193.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><line x1=\"212.7\" y1=\"4\" x2=\"212.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"212.7\" y1=\"44\" x2=\"212.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"44\" x2=\"232\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><line x1=\"251.3\" y1=\"4\" x2=\"251.3\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"251.3\" y1=\"44\" x2=\"251.3\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.3\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"270.7\" y1=\"4\" x2=\"270.7\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"270.7\" y1=\"44\" x2=\"270.7\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"270.7\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">55</text><line x1=\"290\" y1=\"4\" x2=\"290\" y2=\"44\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"48\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"290\" y=\"58\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"116\" y1=\"19\" x2=\"154.7\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"19\" x2=\"251.3\" y2=\"19\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"14\" x2=\"116\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"251.3\" y1=\"14\" x2=\"251.3\" y2=\"24\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"154.7\" y=\"10\" width=\"77.3\" height=\"18\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"10\" x2=\"212.7\" y2=\"28\" stroke=\"#1E3BD6\" stroke-width=\"3\"/><text x=\"4\" y=\"23\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">Masa</text><line x1=\"50\" y1=\"44\" x2=\"298\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"174\" y=\"71\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süre (dk)</text></svg>"
+},
+{
+"id": "9-0663",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Şekildeki histogramda gruplar sol ucu içerir, sağ ucu içermez. Bu verilerin en küçük değeri, alt çeyreği, ortancası, üst çeyreği ve en büyük değeri sırasıyla hangisi olabilir?",
+"o": [
+"$3$; $7$; $20$; $34$; $39$",
+"$3$; $7$; $12$; $34$; $39$",
+"$10$; $15$; $20$; $30$; $40$",
+"$3$; $7$; $20$; $25$; $39$",
+"$3$; $12$; $20$; $28$; $39$"
+],
+"c": 0,
+"a": "$16$ veride $4$. ve $5$. değerler $0-10$, $12$. ve $13$. değerler $30-40$ grubundadır. $8$. değer $10-20$, $9$. değer $20-30$ grubunda olduğundan ortanca $15$ ile $25$ arasındadır.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><text x=\"31\" y=\"143\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"34\" y1=\"121\" x2=\"288\" y2=\"121\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"124\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"34\" y1=\"102\" x2=\"288\" y2=\"102\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"105\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"34\" y1=\"83\" x2=\"288\" y2=\"83\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"86\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"34\" y1=\"64\" x2=\"288\" y2=\"64\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"67\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"34\" y1=\"45\" x2=\"288\" y2=\"45\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"48\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"34\" y1=\"26\" x2=\"288\" y2=\"26\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"31\" y=\"29\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><rect x=\"38\" y=\"26\" width=\"62.5\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.2\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"100.5\" y=\"102\" width=\"62.5\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"131.8\" y=\"99\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"163\" y=\"102\" width=\"62.5\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"194.2\" y=\"99\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"225.5\" y=\"26\" width=\"62.5\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"256.8\" y=\"23\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"34\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"140\" x2=\"34\" y2=\"20\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"38\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"100.5\" y1=\"140\" x2=\"100.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"100.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"163\" y1=\"140\" x2=\"163\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"225.5\" y1=\"140\" x2=\"225.5\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"225.5\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"288\" y1=\"140\" x2=\"288\" y2=\"144\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"288\" y=\"154\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"163\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Değer</text><text x=\"4\" y=\"11\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Veri sayısı</text></svg>"
+},
+{
+"id": "9-0675",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Bir okul, pil ömrü özetleri tablodaki markalardan \"ortalama $-$ standart sapma\" değeri en büyük olanı alacaktır. T markasının tek başına seçildiği bilindiğine göre T'nin standart sapması (saat) en çok hangi tam sayı olabilir?",
+"o": [
+"$6$",
+"$3$",
+"$1$",
+"$5$",
+"$4$"
+],
+"c": 3,
+"a": "Diğer markalarda farklar $34$, $35$, $33$ ve $34$'tür. T'nin tek başına seçilmesi için $41-x>35$, yani $x<6$ olmalıdır. En büyük tam sayı $5$'tir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Marka</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama (sa)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">St. sapma (sa)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">42</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">T</text><text x=\"145\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">41</text><text x=\"238.3\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "9-0685",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Bir atölyede iki vardiyanın $30$ gün boyunca günlük kusurlu parça sayıları tabloda özetlenmiştir. Aşağıdakilerden hangisi bu verilerden ÇIKARILAMAZ?",
+"o": [
+"1. vardiyada hiçbir gün $12$'den çok kusurlu parça yoktur.",
+"2. vardiyada en az bir gün $12$'den çok kusurlu parça vardır.",
+"2. vardiyada toplam $120$ kusurlu parça fazladır.",
+"2. vardiyadaki kusurların nedeni çalışanların dikkatsizliğidir.",
+"2. vardiyada günlerin en az yarısında sayı en çok $9$'dur."
+],
+"c": 3,
+"a": "Toplamlar $240$ ve $360$'tır. 1. vardiyada en büyük değer $8+4=12$'yi aşamaz. Ortanca ve ortalama öteki iki sonucu verir. Veriler kusurların nedeni hakkında bilgi taşımaz.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Vardiya</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortanca</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Açıklık</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "9-0711",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Kenar uzunlukları $7$, $12$ ve $x$ cm olan üçgende $x$ tam sayıdır. Üç kenar uzunluğunun aritmetik ortalaması, ortancasından büyük olduğuna göre $x$ kaç farklı değer alabilir?",
+"o": [
+"$13$",
+"$3$",
+"$6$",
+"$5$",
+"$4$"
+],
+"c": 3,
+"a": "Üçgen için $5<x<19$'dur. $x<7$ iken yalnız $6$ uyar; $7\\le x\\le12$ iken $19+x>3x$'ten $7,8,9$; $x>12$ iken $19+x>36$'dan $18$ uyar. Toplam $5$ değer vardır."
+},
+{
+"id": "9-0733",
+"konu": "9.6.2",
+"zorluk": 3,
+"s": "Bir işyerinde işe geliş sürelerinin ortalaması $34$ dakikadır. Müdür “Demek çalışanların yarıdan fazlasının yolu $30$ dakikadan uzun.” diyor. Hangi ek bilgi bu yorumu kesin olarak doğrular?",
+"o": [
+"Sürelerin tepe değeri $40$ dakikadır.",
+"Sürelerin alt çeyreği $31$ dakikadır.",
+"Sürelerin açıklığı $20$ dakikadır.",
+"En uzun süre $75$ dakikadır.",
+"Sürelerin üst çeyreği $45$ dakikadır."
+],
+"c": 1,
+"a": "Alt çeyrek $31$ ise sürelerin yaklaşık dörtte üçü $31$ dakika ve üstündedir; bu yarıdan fazladır. Öbür bilgiler bunu garanti etmez."
+},
+{
+"id": "9-0745",
+"konu": "9.6.1",
+"zorluk": 3,
+"s": "Altı sporcunun şınav sayıları $5$, $9$, $9$, $14$, $16$ ve $x$'tir. Bu verilerin aritmetik ortalaması ortancasına eşit olduğuna göre $x$'in alabileceği pozitif tam sayı değerlerinin toplamı kaçtır?",
+"o": [
+"$17$",
+"$13$",
+"$29$",
+"$14$",
+"$30$"
+],
+"c": 4,
+"a": "$x\\le9$: ortanca $9$, $x=1$. $9<x<14$: $\\dfrac{9+x}{2}=\\dfrac{53+x}{6}$, $x=13$. $x\\ge14$: ortanca $11{,}5$, $x=16$. Toplam $30$."
+}
+]
