@@ -1,0 +1,949 @@
+[
+{
+"id": "12-0032",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\sin 75^\\circ$ değeri aşağıdakilerden hangisidir?",
+"o": [
+"$\\dfrac{\\sqrt{2}}{2} + \\dfrac{\\sqrt{6}}{2}$",
+"$\\dfrac{\\sqrt{3}}{2}$",
+"$\\dfrac{1}{2} + \\dfrac{\\sqrt{3}}{2}$",
+"$- \\dfrac{\\sqrt{2}}{4} + \\dfrac{\\sqrt{6}}{4}$",
+"$\\dfrac{\\sqrt{2}}{4} + \\dfrac{\\sqrt{6}}{4}$"
+],
+"c": 4,
+"a": "$\\sin 75^\\circ=\\sin(45^\\circ+30^\\circ)=\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$."
+},
+{
+"id": "12-0033",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$x$ dar açı ve $\\sin x=\\dfrac{3}{5}$ olduğuna göre $\\sin 2x$ kaçtır?",
+"o": [
+"$\\dfrac{12}{25}$",
+"$\\dfrac{6}{5}$",
+"$\\dfrac{24}{25}$",
+"$\\dfrac{7}{25}$",
+"$\\dfrac{4}{5}$"
+],
+"c": 2,
+"a": "$\\cos x=\\dfrac{4}{5}$ olur. $\\sin 2x=2\\sin x\\cos x=2\\cdot\\dfrac{3}{5}\\cdot\\dfrac{4}{5}=\\dfrac{24}{25}$ bulunur."
+},
+{
+"id": "12-0034",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\sin x=\\dfrac{1}{3}$ olduğuna göre $\\cos 2x$ kaçtır?",
+"o": [
+"$\\dfrac{2}{9}$",
+"$\\dfrac{1}{9}$",
+"$- \\dfrac{7}{9}$",
+"$\\dfrac{7}{9}$",
+"$\\dfrac{8}{9}$"
+],
+"c": 3,
+"a": "$\\cos 2x=1-2\\sin^{2}x=1-2\\cdot\\dfrac{1}{9}=\\dfrac{7}{9}$ bulunur."
+},
+{
+"id": "12-0036",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\sin 40^\\circ\\cos 20^\\circ+\\cos 40^\\circ\\sin 20^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$1$",
+"$\\dfrac{\\sqrt{3}}{2}$",
+"$\\dfrac{\\sqrt{2}}{2}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 1,
+"a": "İfade $\\sin(40^\\circ+20^\\circ)=\\sin 60^\\circ=\\dfrac{\\sqrt{3}}{2}$ değerine eşittir."
+},
+{
+"id": "12-0120",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "Aşağıdaki eşitliklerden hangisi her $a$ ve $b$ gerçek sayısı için doğrudur?",
+"o": [
+"$\\sin(a+b)=\\sin a+\\sin b$",
+"$\\cos(a+b)=\\cos a\\cos b+\\sin a\\sin b$",
+"$\\sin(a-b)=\\sin a\\cos b+\\cos a\\sin b$",
+"$\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$",
+"$\\sin 2a=2\\sin a$"
+],
+"c": 3,
+"a": "Kosinüsün fark formülü $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$'dir. Toplam için işaret $-$, sinüs farkında ise ikinci terimin işareti $-$ olmalıdır; $\\sin(a+b)$ ve $\\sin 2a$ ifadeleri de toplam şeklinde açılmaz."
+},
+{
+"id": "12-0121",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\cos 105^\\circ$ değeri aşağıdakilerden hangisidir?",
+"o": [
+"$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$",
+"$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$",
+"$-\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$",
+"$\\dfrac{\\sqrt{3}-1}{2}$",
+"$\\dfrac{\\sqrt{2}-\\sqrt{6}}{4}$"
+],
+"c": 4,
+"a": "$\\cos105^\\circ=\\cos(60^\\circ+45^\\circ)=\\cos60^\\circ\\cos45^\\circ-\\sin60^\\circ\\sin45^\\circ=\\dfrac{\\sqrt{2}}{4}-\\dfrac{\\sqrt{6}}{4}$ bulunur."
+},
+{
+"id": "12-0122",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\dfrac{2\\tan15^\\circ}{1-\\tan^{2}15^\\circ}$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt{3}}{3}$",
+"$\\sqrt{3}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{2\\sqrt{3}}{3}$",
+"$1$"
+],
+"c": 0,
+"a": "İfade iki kat açı formülüne göre $\\tan(2\\cdot15^\\circ)=\\tan30^\\circ=\\dfrac{\\sqrt{3}}{3}$ değerine eşittir."
+},
+{
+"id": "12-0123",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "Şekildeki birim çemberde $P\\left(-\\dfrac{4}{5},\\dfrac{3}{5}\\right)$ noktası verilmiştir. $\\theta$, $Ox$ ekseninin pozitif yönü ile $OP$ ışını arasındaki yönlü açı olduğuna göre $\\sin2\\theta$ kaçtır?",
+"o": [
+"$\\dfrac{24}{25}$",
+"$-\\dfrac{12}{25}$",
+"$\\dfrac{7}{25}$",
+"$-\\dfrac{24}{25}$",
+"$-\\dfrac{7}{25}$"
+],
+"c": 3,
+"a": "Birim çemberde $\\cos\\theta=-\\dfrac{4}{5}$ ve $\\sin\\theta=\\dfrac{3}{5}$'tir. $\\sin2\\theta=2\\sin\\theta\\cos\\theta=2\\cdot\\dfrac{3}{5}\\cdot\\left(-\\dfrac{4}{5}\\right)=-\\dfrac{24}{25}$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"40\" y1=\"66\" x2=\"215\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"120\" y1=\"8\" x2=\"120\" y2=\"124\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"120\" cy=\"66\" r=\"52\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><line x1=\"120\" y1=\"66\" x2=\"78.4\" y2=\"34.8\" stroke=\"#1E3BD6\" stroke-width=\"1.6\"/><line x1=\"78.4\" y1=\"34.8\" x2=\"78.4\" y2=\"66\" stroke=\"#FF8A1F\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><circle cx=\"78.4\" cy=\"34.8\" r=\"3\" fill=\"#1E3BD6\" stroke=\"#1E3BD6\" stroke-width=\"1\"/><path d=\"M 134 66 A 14 14 0 0 0 108.8 57.6\" fill=\"none\" stroke=\"#1FA463\" stroke-width=\"1.4\"/><text x=\"136\" y=\"52\" font-size=\"10\" fill=\"#1FA463\">θ</text><text x=\"72.4\" y=\"29.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">P(-4/5, 3/5)</text><text x=\"124\" y=\"77\" font-size=\"8\" fill=\"#141B3F\">O</text><text x=\"213\" y=\"77\" font-size=\"8\" fill=\"#141B3F\">x</text><text x=\"125\" y=\"14\" font-size=\"8\" fill=\"#141B3F\">y</text></svg>"
+},
+{
+"id": "12-0207",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\sin105^\\circ$ değeri $105^\\circ=60^\\circ+45^\\circ$ yazılarak hesaplanırken aşağıdaki adımlardan hangisi YANLIŞTIR?",
+"o": [
+"$\\sin105^\\circ=\\cos15^\\circ$",
+"$\\cos60^\\circ\\sin45^\\circ=\\dfrac{\\sqrt2}{4}$",
+"$\\sin60^\\circ\\cos45^\\circ=\\dfrac{\\sqrt6}{4}$",
+"$\\sin105^\\circ=\\dfrac{\\sqrt6+\\sqrt2}{4}$",
+"$\\sin105^\\circ=\\sin60^\\circ\\cos45^\\circ-\\cos60^\\circ\\sin45^\\circ$"
+],
+"c": 4,
+"a": "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$ olduğundan ilk adımdaki eksi işareti yanlıştır. Doğrusu $\\dfrac{\\sqrt6}{4}+\\dfrac{\\sqrt2}{4}=\\dfrac{\\sqrt6+\\sqrt2}{4}$ olup diğer adımlar doğrudur; ayrıca $\\sin105^\\circ=\\sin75^\\circ=\\cos15^\\circ$."
+},
+{
+"id": "12-0208",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\dfrac{\\tan25^\\circ+\\tan35^\\circ}{1-\\tan25^\\circ\\cdot\\tan35^\\circ}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$\\tan60^\\circ$",
+"$\\tan875^\\circ$",
+"$\\tan30^\\circ$",
+"$\\tan120^\\circ$",
+"$\\tan10^\\circ$"
+],
+"c": 0,
+"a": "$\\tan(a+b)=\\dfrac{\\tan a+\\tan b}{1-\\tan a\\tan b}$ olduğundan ifade $\\tan(25^\\circ+35^\\circ)=\\tan60^\\circ$'dir."
+},
+{
+"id": "12-0209",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "Her $a$ açısı için $\\dfrac{1-\\cos2a}{2}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$\\sin^2a$",
+"$\\dfrac{\\sin2a}{2}$",
+"$2\\sin^2a$",
+"$\\cos^2a$",
+"$\\sin a$"
+],
+"c": 0,
+"a": "$\\cos2a=1-2\\sin^2a$ olduğundan $1-\\cos2a=2\\sin^2a$ olur. $2$'ye bölünce $\\sin^2a$ bulunur."
+},
+{
+"id": "12-0210",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\cos^215^\\circ-\\sin^215^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt3}{4}$",
+"$\\dfrac12$",
+"$0$",
+"$\\dfrac{\\sqrt3}{2}$",
+"$1$"
+],
+"c": 3,
+"a": "$\\cos^2a-\\sin^2a=\\cos2a$ olduğundan sonuç $\\cos30^\\circ=\\dfrac{\\sqrt3}{2}$'dir."
+},
+{
+"id": "12-0211",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "Aşağıdaki eşitliklerden hangisi bazı $a$ açıları için YANLIŞTIR?",
+"o": [
+"$\\cos2a=2\\cos^2a-1$",
+"$\\cos2a=\\cos^2a-(1-\\cos^2a)$",
+"$\\cos2a=1-2\\sin^2a$",
+"$\\cos2a=\\cos^2a-\\sin^2a$",
+"$\\cos2a=2\\cos a-1$"
+],
+"c": 4,
+"a": "$a=60^\\circ$ için $\\cos120^\\circ=-\\dfrac12$ iken $2\\cos60^\\circ-1=0$ olur; ilk eşitlik yanlıştır. Doğrusu $\\cos2a=2\\cos^2a-1$'dir (kare unutulmuş). Diğerleri $\\cos2a$'nın bilinen biçimleridir."
+},
+{
+"id": "12-0212",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\sin x\\neq0$ olmak üzere $\\dfrac{\\sin2x}{\\sin x}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$2\\cos x$",
+"$2\\cos^2x$",
+"$2\\sin x$",
+"$2$",
+"$\\cos x$"
+],
+"c": 0,
+"a": "$\\sin2x=2\\sin x\\cos x$ olduğundan $\\dfrac{2\\sin x\\cos x}{\\sin x}=2\\cos x$ bulunur."
+},
+{
+"id": "12-0213",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$a+b=210^\\circ$ olduğuna göre $\\sin a\\cos b+\\cos a\\sin b$ ifadesinin değeri kaçtır?",
+"o": [
+"$\\dfrac12$",
+"$-1$",
+"$\\dfrac{\\sqrt3}{2}$",
+"$-\\dfrac{\\sqrt3}{2}$",
+"$-\\dfrac12$"
+],
+"c": 4,
+"a": "İfade $\\sin(a+b)=\\sin210^\\circ$'dir. $210^\\circ$ üçüncü bölgededir; $\\sin210^\\circ=-\\sin30^\\circ=-\\dfrac12$."
+},
+{
+"id": "12-0265",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\log_2\\left(\\sin15^\\circ\\cos15^\\circ\\right)$ işleminin sonucu kaçtır?",
+"o": [
+"$-2$",
+"$\\dfrac14$",
+"$2$",
+"$-1$",
+"$-\\dfrac12$"
+],
+"c": 0,
+"a": "$\\sin15^\\circ\\cos15^\\circ=\\dfrac12\\sin30^\\circ=\\dfrac14$. $\\log_2\\dfrac14=-2$."
+},
+{
+"id": "12-0356",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "İlk terimi $\\sin15^\\circ$, ortak çarpanı $2\\cos15^\\circ$ olan geometrik dizinin ikinci terimi kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt3}{2}$",
+"$\\dfrac{\\sqrt6+\\sqrt2}{4}$",
+"$1$",
+"$\\dfrac12$",
+"$\\dfrac14$"
+],
+"c": 3,
+"a": "$a_2=\\sin15^\\circ\\cdot2\\cos15^\\circ=\\sin30^\\circ=\\dfrac12$."
+},
+{
+"id": "12-0357",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\log_2\\left(\\sin70^\\circ\\cos25^\\circ-\\cos70^\\circ\\sin25^\\circ\\right)$ ifadesinin değeri kaçtır?",
+"o": [
+"$-\\dfrac12$",
+"$-1$",
+"$-2$",
+"$\\dfrac{\\sqrt2}{2}$",
+"$\\dfrac12$"
+],
+"c": 0,
+"a": "Parantez içi $\\sin(70^\\circ-25^\\circ)=\\sin45^\\circ=2^{-\\dfrac12}$ olur. Logaritması $-\\dfrac12$'dir."
+},
+{
+"id": "12-0358",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$f(x)=4^x$ olduğuna göre $f\\left(\\cos^2 22{,}5^\\circ-\\sin^2 22{,}5^\\circ\\right)$ değeri kaçtır?",
+"o": [
+"$4$",
+"$1$",
+"$2^{\\sqrt2}$",
+"$2^{\\dfrac{\\sqrt2}{2}}$",
+"$2$"
+],
+"c": 2,
+"a": "İçerisi $\\cos45^\\circ=\\dfrac{\\sqrt2}{2}$ olur. $f=4^{\\dfrac{\\sqrt2}{2}}=2^{\\sqrt2}$."
+},
+{
+"id": "12-0429",
+"konu": "12.3.1",
+"zorluk": 1,
+"s": "$\\lim\\limits_{x\\to0}\\dfrac{1-\\cos2x}{3\\sin^2x}$ limitinin değeri kaçtır?",
+"o": [
+"$0$",
+"$\\dfrac23$",
+"$\\dfrac13$",
+"$2$",
+"$\\dfrac32$"
+],
+"c": 1,
+"a": "$1-\\cos2x=2\\sin^2x$ olduğundan $x\\ne0$ yakınında kesir $\\dfrac23$'e eşittir."
+},
+{
+"id": "12-0035",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\tan a=2$ ve $\\tan b=3$ olduğuna göre $\\tan(a+b)$ kaçtır?",
+"o": [
+"$5$",
+"$-7$",
+"$-5$",
+"$-1$",
+"$1$"
+],
+"c": 3,
+"a": "$\\tan(a+b)=\\dfrac{\\tan a+\\tan b}{1-\\tan a\\tan b}=\\dfrac{5}{1-6}=-1$ bulunur."
+},
+{
+"id": "12-0037",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\sin x+\\cos x=\\dfrac{1}{2}$ olduğuna göre $\\sin 2x$ kaçtır?",
+"o": [
+"$- \\dfrac{3}{4}$",
+"$\\dfrac{1}{4}$",
+"$- \\dfrac{1}{4}$",
+"$\\dfrac{3}{4}$",
+"$- \\dfrac{1}{2}$"
+],
+"c": 0,
+"a": "Eşitliğin karesi: $1+2\\sin x\\cos x=\\dfrac{1}{4}$ ise $\\sin 2x=\\dfrac{1}{4}-1=-\\dfrac{3}{4}$ bulunur."
+},
+{
+"id": "12-0038",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\tan x=3$ olduğuna göre $\\sin 2x$ kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{6}{5}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{3}{10}$"
+],
+"c": 0,
+"a": "$\\sin 2x=\\dfrac{2\\tan x}{1+\\tan^{2}x}=\\dfrac{6}{10}=\\dfrac{3}{5}$ bulunur."
+},
+{
+"id": "12-0118",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\tan15^\\circ$ değeri aşağıdakilerden hangisidir?",
+"o": [
+"$-3 + 2 \\sqrt{3}$",
+"$2 - \\sqrt{3}$",
+"$-1 + \\sqrt{3}$",
+"$\\sqrt{3} + 2$",
+"$\\dfrac{1}{2}$"
+],
+"c": 1,
+"a": "$\\tan(45^\\circ-30^\\circ)=\\dfrac{1-\\frac{\\sqrt{3}}{3}}{1+\\frac{\\sqrt{3}}{3}}=\\dfrac{3-\\sqrt{3}}{3+\\sqrt{3}}=2-\\sqrt{3}$ bulunur."
+},
+{
+"id": "12-0124",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABC dik üçgeninde $m(\\widehat{ABC})=90^\\circ$, $D\\in[BC]$, $|AB|=6$ birim, $|BD|=2$ birim ve $|DC|=7$ birimdir. $\\tan(\\widehat{DAC})$ değeri kaçtır?",
+"o": [
+"$\\dfrac{7}{6}$",
+"$\\dfrac{7}{3}$",
+"$\\dfrac{7}{9}$",
+"$\\dfrac{9}{7}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 2,
+"a": "$\\tan(\\widehat{BAC})=\\dfrac{9}{6}=\\dfrac{3}{2}$ ve $\\tan(\\widehat{BAD})=\\dfrac{2}{6}=\\dfrac{1}{3}$ olur. $\\tan(\\widehat{DAC})=\\tan(\\widehat{BAC}-\\widehat{BAD})=\\dfrac{\\frac{3}{2}-\\frac{1}{3}}{1+\\frac{3}{2}\\cdot\\frac{1}{3}}=\\dfrac{7}{9}$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"50.0,30.0 50.0,108.0 167.0,108.0\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"30.0\" x2=\"76.0\" y2=\"108.0\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><polyline points=\"50.0,100.0 58.0,100.0 58.0,108.0\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"44.0\" y=\"34.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">A</text><text x=\"44.0\" y=\"112.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">B</text><text x=\"172.0\" y=\"112.0\" font-size=\"10\" fill=\"#141B3F\">C</text><text x=\"76.0\" y=\"121.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"44.0\" y=\"69.0\" font-size=\"9\" text-anchor=\"end\" fill=\"#1E3BD6\">6</text><text x=\"63.0\" y=\"121.0\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">2</text><text x=\"121.5\" y=\"121.0\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">7</text></svg>"
+},
+{
+"id": "12-0125",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\tan(45^\\circ+x)=3$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$2$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{2}{3}$"
+],
+"c": 3,
+"a": "$\\tan(45^\\circ+x)=\\dfrac{1+\\tan x}{1-\\tan x}=3$ olduğundan $1+\\tan x=3-3\\tan x$ ve $\\tan x=\\dfrac{1}{2}$ bulunur."
+},
+{
+"id": "12-0126",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\dfrac{\\pi}{2}<x<\\pi$ ve $\\sin x=\\dfrac{3}{5}$ olduğuna göre $\\cos\\left(x+60^\\circ\\right)$ kaçtır?",
+"o": [
+"$-\\dfrac{4+3\\sqrt{3}}{10}$",
+"$\\dfrac{4+3\\sqrt{3}}{10}$",
+"$\\dfrac{3\\sqrt{3}-4}{10}$",
+"$\\dfrac{4-3\\sqrt{3}}{10}$",
+"$\\dfrac{3-4\\sqrt{3}}{10}$"
+],
+"c": 0,
+"a": "$x$ ikinci bölgede olduğundan $\\cos x=-\\dfrac{4}{5}$'tir. $\\cos(x+60^\\circ)=\\cos x\\cos60^\\circ-\\sin x\\sin60^\\circ=-\\dfrac{4}{10}-\\dfrac{3\\sqrt{3}}{10}=-\\dfrac{4+3\\sqrt{3}}{10}$ bulunur."
+},
+{
+"id": "12-0127",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Yerden $v=20$ m/sn hızla ve yatayla $\\theta$ dar açısı yapacak şekilde atılan bir topun menzili $R=\\dfrac{v^{2}\\sin2\\theta}{g}$ bağıntısıyla bulunur. $g=10$ m/sn$^{2}$ ve $\\tan\\theta=\\dfrac{3}{4}$ olduğuna göre top kaç metre uzağa düşer?",
+"o": [
+"$24$",
+"$38{,}4$",
+"$30$",
+"$32$",
+"$60$"
+],
+"c": 1,
+"a": "$\\tan\\theta=\\dfrac{3}{4}$ ise $\\sin\\theta=\\dfrac{3}{5}$ ve $\\cos\\theta=\\dfrac{4}{5}$ olur; $\\sin2\\theta=\\dfrac{24}{25}$'tir. $R=\\dfrac{400\\cdot\\frac{24}{25}}{10}=38{,}4$ metre bulunur."
+},
+{
+"id": "12-0128",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$x$ dar açı ve $\\cos2x=\\dfrac{7}{25}$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$\\dfrac{4}{3}$",
+"$\\dfrac{24}{7}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{3}{4}$"
+],
+"c": 4,
+"a": "$2\\cos^{2}x-1=\\dfrac{7}{25}$ ise $\\cos^{2}x=\\dfrac{16}{25}$ ve $x$ dar açı olduğundan $\\cos x=\\dfrac{4}{5}$, $\\sin x=\\dfrac{3}{5}$'tir. Buradan $\\tan x=\\dfrac{3}{4}$ bulunur."
+},
+{
+"id": "12-0214",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABCD karesinin bir kenarı $6$ cm'dir. $E\\in[BC]$, $F\\in[CD]$ ve $|BE|=|DF|=2$ cm'dir. $m(\\widehat{EAF})=x$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$\\dfrac{10}{3}$",
+"$\\dfrac43$",
+"$\\dfrac{8}{13}$",
+"$\\dfrac83$",
+"$\\dfrac34$"
+],
+"c": 1,
+"a": "$\\tan(\\widehat{BAE})=\\dfrac{2}{6}=\\dfrac13$, $\\tan(\\widehat{DAF})=\\dfrac13$ olduğundan $\\tan(\\widehat{BAF})=3$. $x=\\widehat{BAF}-\\widehat{BAE}$ için $\\tan x=\\dfrac{3-\\dfrac13}{1+3\\cdot\\dfrac13}=\\dfrac{8/3}{2}=\\dfrac43$.",
+"sekil": "<svg viewBox=\"0 0 216 214\"><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"184,190 184,182 192,182\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"192\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "12-0215",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABCD dikdörtgeninde $|AD|=6$ cm, $E,F\\in[AB]$, $|AE|=3$ cm ve $|AF|=6$ cm'dir. $m(\\widehat{EDF})=x$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$1$",
+"$\\dfrac15$",
+"$3$",
+"$\\dfrac12$",
+"$\\dfrac13$"
+],
+"c": 4,
+"a": "$\\tan(\\widehat{ADE})=\\dfrac36=\\dfrac12$, $\\tan(\\widehat{ADF})=\\dfrac66=1$. $\\tan x=\\dfrac{1-\\dfrac12}{1+1\\cdot\\dfrac12}=\\dfrac{1/2}{3/2}=\\dfrac13$.",
+"sekil": "<svg viewBox=\"0 0 258 172\"><line x1=\"24\" y1=\"148\" x2=\"234\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"148\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"87\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"150\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"32,148 32,140 24,140\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"87\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"150\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "12-0216",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekilde $m(\\widehat{ABC})=m(\\widehat{ACD})=90^\\circ$, $|AB|=4$ cm, $|BC|=3$ cm ve $|CD|=12$ cm'dir. $m(\\widehat{BAD})=x$ olduğuna göre $\\sin x$ kaçtır?",
+"o": [
+"$\\dfrac{56}{65}$",
+"$\\dfrac{63}{65}$",
+"$-\\dfrac{16}{65}$",
+"$\\dfrac{36}{65}$",
+"$-\\dfrac{33}{65}$"
+],
+"c": 1,
+"a": "$|AC|=5$, $|AD|=13$. $\\sin(\\widehat{BAC})=\\dfrac35$, $\\cos(\\widehat{BAC})=\\dfrac45$, $\\sin(\\widehat{CAD})=\\dfrac{12}{13}$, $\\cos(\\widehat{CAD})=\\dfrac5{13}$. $x$ bu iki açının toplamı: $\\sin x=\\dfrac35\\cdot\\dfrac5{13}+\\dfrac45\\cdot\\dfrac{12}{13}=\\dfrac{63}{65}$.",
+"sekil": "<svg viewBox=\"0 0 158.9 240\"><line x1=\"73.3\" y1=\"216\" x2=\"134.9\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"134.9\" y1=\"216\" x2=\"134.9\" y2=\"169.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"216\" x2=\"134.9\" y2=\"169.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"134.9\" y1=\"169.8\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"216\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"126.9,216 126.9,208 134.9,208\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"128.5,174.6 123.7,168.2 130.1,163.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"73.3\" cy=\"216\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"63.3\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"134.9\" cy=\"216\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"144.9\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"134.9\" cy=\"169.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"144.9\" y=\"183.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "12-0217",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde $m(\\widehat{ABC})=90^\\circ$, $[AD]$ açıortay, $D\\in[BC]$, $|AB|=6$ cm ve $|BD|=2$ cm'dir. Buna göre $|BC|$ kaç cm'dir?",
+"o": [
+"$4{,}5$",
+"$8$",
+"$4$",
+"$3$",
+"$3{,}6$"
+],
+"c": 0,
+"a": "$\\tan(\\widehat{BAD})=\\dfrac26=\\dfrac13$. $[AD]$ açıortay olduğundan $\\tan(\\widehat{BAC})=\\dfrac{2\\cdot\\dfrac13}{1-\\dfrac19}=\\dfrac34$. $|BC|=|AB|\\cdot\\dfrac34=4{,}5$ cm.",
+"sekil": "<svg viewBox=\"0 0 174 214\"><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"150\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"150\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"80\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"24,182 32,182 32,190\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"80\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"90\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "12-0218",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\sin2x\\neq0$ ve $1+\\cos2x\\neq0$ olmak üzere $\\dfrac{\\sin2x}{1+\\cos2x}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$\\cot x$",
+"$\\tan2x$",
+"$\\tan x$",
+"$2\\tan x$",
+"$\\sin x$"
+],
+"c": 2,
+"a": "$\\sin2x=2\\sin x\\cos x$ ve $1+\\cos2x=2\\cos^2x$ olduğundan oran $\\dfrac{2\\sin x\\cos x}{2\\cos^2x}=\\tan x$ olur."
+},
+{
+"id": "12-0219",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\dfrac{3\\pi}{2}<a<2\\pi$, $\\tan a=-\\dfrac34$, $\\dfrac\\pi2<b<\\pi$ ve $\\sin b=\\dfrac8{17}$ olduğuna göre $\\sin(a+b)$ kaçtır?",
+"o": [
+"$\\dfrac{77}{85}$",
+"$\\dfrac{13}{85}$",
+"$-\\dfrac{13}{85}$",
+"$-\\dfrac{11}{85}$",
+"$-\\dfrac{36}{85}$"
+],
+"c": 0,
+"a": "IV. bölgede $\\sin a=-\\dfrac35$, $\\cos a=\\dfrac45$; II. bölgede $\\cos b=-\\dfrac{15}{17}$. $\\sin(a+b)=\\left(-\\dfrac35\\right)\\left(-\\dfrac{15}{17}\\right)+\\dfrac45\\cdot\\dfrac8{17}=\\dfrac{45+32}{85}=\\dfrac{77}{85}$."
+},
+{
+"id": "12-0220",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde $|AB|=|AC|$ ve $\\cos B=\\dfrac13$ olduğuna göre $\\cos A$ kaçtır?",
+"o": [
+"$-\\dfrac79$",
+"$\\dfrac89$",
+"$\\dfrac19$",
+"$-\\dfrac13$",
+"$\\dfrac79$"
+],
+"c": 4,
+"a": "$B=C$ olduğundan $A=180^\\circ-2B$ ve $\\cos A=-\\cos2B=-\\left(2\\cdot\\dfrac19-1\\right)=\\dfrac79$.",
+"sekil": "<svg viewBox=\"0 0 188 243.4\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"219.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"219.4\" x2=\"164\" y2=\"219.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"164\" y2=\"219.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"219.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"233.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"164\" cy=\"219.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"233.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "12-0221",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$d_1:\\ y=4x-7$ ve $d_2:\\ y=\\dfrac x2+1$ doğruları arasındaki dar açı $\\theta$ olduğuna göre $\\tan\\theta$ kaçtır?",
+"o": [
+"$\\dfrac67$",
+"$\\dfrac72$",
+"$\\dfrac76$",
+"$\\dfrac7{11}$",
+"$\\dfrac74$"
+],
+"c": 2,
+"a": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{4-\\dfrac12}{1+4\\cdot\\dfrac12}=\\dfrac{7/2}{3}=\\dfrac76$."
+},
+{
+"id": "12-0222",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki çemberde $O$ merkez ve $\\cos(\\widehat{ACB})=\\dfrac45$ olduğuna göre $\\cos(\\widehat{AOB})$ kaçtır?",
+"o": [
+"$\\dfrac45$",
+"$\\dfrac7{25}$",
+"$\\dfrac{24}{25}$",
+"$-\\dfrac7{25}$",
+"$\\dfrac35$"
+],
+"c": 1,
+"a": "Merkez açı çevre açının iki katıdır: $\\widehat{AOB}=2\\widehat{ACB}$. $\\cos2C=2\\cos^2C-1=2\\cdot\\dfrac{16}{25}-1=\\dfrac7{25}$.",
+"sekil": "<svg viewBox=\"0 0 216 214\"><line x1=\"108\" y1=\"106\" x2=\"172.3\" y2=\"52\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"106\" x2=\"74.2\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"79.3\" y1=\"184.9\" x2=\"172.3\" y2=\"52\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"79.3\" y1=\"184.9\" x2=\"74.2\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"84\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"172.3\" cy=\"52\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"182.3\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"74.2\" cy=\"29.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"64.2\" y=\"24.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"79.3\" cy=\"184.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"69.3\" y=\"198.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "12-0223",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki ABCD dikdörtgeninde $|AB|=8$ cm ve $|BC|=6$ cm'dir. Köşegenler $O$ noktasında kesişmektedir. $m(\\widehat{AOB})=x$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$\\dfrac7{24}$",
+"$\\dfrac{24}7$",
+"$\\dfrac32$",
+"$-\\dfrac32$",
+"$-\\dfrac{24}7$"
+],
+"c": 4,
+"a": "$\\theta=m(\\widehat{BAC})$ için $\\tan\\theta=\\dfrac68=\\dfrac34$. $|OA|=|OB|$ olduğundan $x=180^\\circ-2\\theta$ ve $\\tan x=-\\tan2\\theta=-\\dfrac{3/2}{1-9/16}=-\\dfrac{24}7$.",
+"sekil": "<svg viewBox=\"0 0 249.6 197.2\"><line x1=\"24\" y1=\"173.2\" x2=\"225.6\" y2=\"173.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"225.6\" y1=\"173.2\" x2=\"225.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"225.6\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"173.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"173.2\" x2=\"225.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"225.6\" y1=\"173.2\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"32,173.2 32,165.2 24,165.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"173.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"187.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"225.6\" cy=\"173.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"235.6\" y=\"187.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"225.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"235.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"124.8\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"134.8\" y=\"92.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "12-0224",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgen, kenarı $4$ cm olan eş üç kareden oluşmaktadır. $E$ birinci karenin, $F$ üçüncü karenin $A$'ya uzak üst köşesidir. $m(\\widehat{EAF})=x$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$\\dfrac23$",
+"$\\dfrac43$",
+"$\\dfrac12$",
+"$2$",
+"$\\dfrac27$"
+],
+"c": 2,
+"a": "$\\tan(\\widehat{BAE})=\\dfrac44=1$, $\\tan(\\widehat{BAF})=\\dfrac4{12}=\\dfrac13$. $\\tan x=\\dfrac{1-\\dfrac13}{1+1\\cdot\\dfrac13}=\\dfrac{2/3}{4/3}=\\dfrac12$.",
+"sekil": "<svg viewBox=\"0 0 266.4 118.8\"><line x1=\"24\" y1=\"94.8\" x2=\"242.4\" y2=\"94.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"242.4\" y1=\"94.8\" x2=\"242.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"242.4\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"94.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"94.8\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.6\" y1=\"94.8\" x2=\"169.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"94.8\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"94.8\" x2=\"242.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"32,94.8 32,86.8 24,86.8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"94.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"108.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"96.8\" cy=\"94.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.8\" y=\"108.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"169.6\" cy=\"94.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"179.6\" y=\"108.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"242.4\" cy=\"94.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"252.4\" y=\"108.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"96.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"242.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"252.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"169.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"179.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "12-0266",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Bir aritmetik dizinin ilk terimi $a_1=\\cos50^\\circ\\cos5^\\circ+\\sin50^\\circ\\sin5^\\circ$, ortak farkı $d=\\sin50^\\circ\\cos20^\\circ-\\cos50^\\circ\\sin20^\\circ$ olduğuna göre $a_7$ kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt2}2+\\dfrac72$",
+"$\\dfrac12+3\\sqrt2$",
+"$\\dfrac{\\sqrt2}2+3$",
+"$\\dfrac{\\sqrt2}2+3\\sqrt3$",
+"$\\dfrac{\\sqrt2}{128}$"
+],
+"c": 2,
+"a": "$a_1=\\cos(50^\\circ-5^\\circ)=\\cos45^\\circ=\\dfrac{\\sqrt2}2$, $d=\\sin(50^\\circ-20^\\circ)=\\sin30^\\circ=\\dfrac12$. $a_7=a_1+6d=\\dfrac{\\sqrt2}2+3$."
+},
+{
+"id": "12-0359",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$x$ dar açı olmak üzere, bir geometrik dizinin ilk iki terimi sırasıyla $\\sin x$ ve $\\sin2x$'tir. Dizinin ortak çarpanı $\\dfrac65$ olduğuna göre üçüncü terimi kaçtır?",
+"o": [
+"$\\dfrac{24}{25}$",
+"$\\dfrac{144}{125}$",
+"$\\dfrac{36}{25}$",
+"$\\dfrac{108}{125}$",
+"$\\dfrac{72}{125}$"
+],
+"c": 1,
+"a": "$r=\\dfrac{\\sin2x}{\\sin x}=2\\cos x=\\dfrac65$, $\\cos x=\\dfrac35$, $\\sin x=\\dfrac45$. $\\sin2x=\\dfrac{24}{25}$, üçüncü terim $\\dfrac{24}{25}\\cdot\\dfrac65=\\dfrac{144}{125}$."
+},
+{
+"id": "12-0360",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekildeki $A(4,3)$ noktası orijin etrafında pozitif yönde (saat yönünün tersine) $45^\\circ$ döndürülüyor. Elde edilen noktanın ordinatı kaçtır?",
+"o": [
+"$\\dfrac{7\\sqrt2}{2}$",
+"$\\dfrac{\\sqrt2}{2}$",
+"$\\dfrac{7\\sqrt2}{10}$",
+"$\\dfrac72$",
+"$\\dfrac{5\\sqrt2}{2}$"
+],
+"c": 0,
+"a": "$|OA|=5$, $\\cos a=\\dfrac45$, $\\sin a=\\dfrac35$. Ordinat $5\\sin(a+45^\\circ)=5\\cdot\\dfrac{\\sqrt2}{2}\\cdot\\dfrac75=\\dfrac{7\\sqrt2}{2}$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M45 216V16M73.6 216V16M102.1 216V16M130.7 216V16M159.3 216V16M187.9 216V16M216.4 216V16M245 216V16M45 216H245M45 187.4H245M45 158.9H245M45 130.3H245M45 101.7H245M45 73.1H245M45 44.6H245M45 16H245\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"184.9\" x2=\"45\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"45\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"102.1\" y1=\"184.9\" x2=\"102.1\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102.1\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"130.7\" y1=\"184.9\" x2=\"130.7\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"130.7\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"159.3\" y1=\"184.9\" x2=\"159.3\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"159.3\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"187.9\" y1=\"184.9\" x2=\"187.9\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"187.9\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"216.4\" y1=\"184.9\" x2=\"216.4\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"216.4\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"245\" y1=\"184.9\" x2=\"245\" y2=\"189.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245\" y=\"199.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"71.1\" y1=\"216\" x2=\"76.1\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"71.1\" y1=\"158.9\" x2=\"76.1\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"161.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"71.1\" y1=\"130.3\" x2=\"76.1\" y2=\"130.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"133.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"71.1\" y1=\"101.7\" x2=\"76.1\" y2=\"101.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"104.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"71.1\" y1=\"73.1\" x2=\"76.1\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"76.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"71.1\" y1=\"44.6\" x2=\"76.1\" y2=\"44.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"47.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"71.1\" y1=\"16\" x2=\"76.1\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69.6\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"41\" y1=\"187.4\" x2=\"255\" y2=\"187.4\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"73.6\" y1=\"220\" x2=\"73.6\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"68.6\" y=\"198.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"259,187.4 252,184.4 252,190.4\" fill=\"#141B3F\"/><polygon points=\"73.6,2 70.6,9 76.6,9\" fill=\"#141B3F\"/><text x=\"257\" y=\"181.4\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"79.6\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"73.6,187.4 187.9,101.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"187.9\" cy=\"101.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"192.9\" y=\"96.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"73.6\" cy=\"187.4\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"78.6\" y=\"182.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "12-0361",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Genel terimi $a_n=\\sin(15n^\\circ)\\cdot\\cos(15n^\\circ)$ olan dizinin ilk $6$ teriminin toplamı kaçtır?",
+"o": [
+"$\\dfrac{3+\\sqrt3}{2}$",
+"$2+\\sqrt3$",
+"$-\\dfrac12$",
+"$\\dfrac{1+\\sqrt3}{2}$",
+"$\\dfrac{2+\\sqrt3}{2}$"
+],
+"c": 4,
+"a": "$a_n=\\dfrac12\\sin(30n^\\circ)$. Toplam $\\dfrac12\\left(\\dfrac12+\\dfrac{\\sqrt3}{2}+1+\\dfrac{\\sqrt3}{2}+\\dfrac12+0\\right)=\\dfrac{2+\\sqrt3}{2}$."
+},
+{
+"id": "12-0362",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$a$ ve $b$ dar açılar, $a+b=45^\\circ$, $\\tan a=2^x$ ve $\\tan b=\\dfrac35$ olduğuna göre $x$ kaçtır?",
+"o": [
+"$-1$",
+"$\\log_2\\dfrac25$",
+"$2$",
+"$\\dfrac14$",
+"$-2$"
+],
+"c": 4,
+"a": "$\\dfrac{\\tan a+\\dfrac35}{1-\\dfrac35\\tan a}=1$ ise $\\tan a=\\dfrac14$. $2^x=2^{-2}$ olduğundan $x=-2$."
+},
+{
+"id": "12-0434",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$\\alpha$ ve $\\beta$ dar açılardır. Tabloda pozitif terimli bir geometrik dizinin ilk üç terimi verilmiştir. $\\tan\\alpha=a_2$ ve $\\tan\\beta=a_3$ olduğuna göre $\\tan(\\alpha+\\beta)$ kaçtır?",
+"o": [
+"$\\dfrac67$",
+"$\\dfrac34$",
+"$\\dfrac{26}{27}$",
+"$\\dfrac23$",
+"$-\\dfrac29$"
+],
+"c": 0,
+"a": "$a_2^2=a_1a_3=\\dfrac1{16}$, $a_2=\\dfrac14$. $\\tan(\\alpha+\\beta)=\\dfrac{\\dfrac14+\\dfrac12}{1-\\dfrac18}=\\dfrac67$.",
+"sekil": "<svg viewBox=\"0 0 290 50\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">aₙ</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1/8</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1/2</text></svg>"
+},
+{
+"id": "12-0539",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\dfrac{x^2}{2}$ eğrisine apsisleri $2$ ve $3$ olan noktalarda çizilen teğetler verilmiştir. Teğetlerin $x$ ekseniyle pozitif yönde yaptığı açılar $\\alpha$ ve $\\beta$ olduğuna göre $\\tan(\\alpha+\\beta)$ kaçtır?",
+"o": [
+"$-\\dfrac{1}{7}$",
+"$1$",
+"$-1$",
+"$5$",
+"$\\dfrac{5}{7}$"
+],
+"c": 2,
+"a": "Eğimler $y'=x$ olduğundan $\\tan\\alpha=2$, $\\tan\\beta=3$. $\\tan(\\alpha+\\beta)=\\dfrac{2+3}{1-6}=-1$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><path d=\"M26 186V16M66 186V16M106 186V16M146 186V16M186 186V16M226 186V16M266 186V16M26 186H266M26 172.9H266M26 159.8H266M26 146.8H266M26 133.7H266M26 120.6H266M26 107.5H266M26 94.5H266M26 81.4H266M26 68.3H266M26 55.2H266M26 42.2H266M26 29.1H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"118.1\" x2=\"26\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"106\" y1=\"118.1\" x2=\"106\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"146\" y1=\"118.1\" x2=\"146\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"186\" y1=\"118.1\" x2=\"186\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"226\" y1=\"118.1\" x2=\"226\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"266\" y1=\"118.1\" x2=\"266\" y2=\"123.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"132.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"63.5\" y1=\"186\" x2=\"68.5\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"189\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−5</text><line x1=\"63.5\" y1=\"172.9\" x2=\"68.5\" y2=\"172.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"175.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−4</text><line x1=\"63.5\" y1=\"159.8\" x2=\"68.5\" y2=\"159.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"162.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"63.5\" y1=\"146.8\" x2=\"68.5\" y2=\"146.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"149.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"63.5\" y1=\"133.7\" x2=\"68.5\" y2=\"133.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"136.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"63.5\" y1=\"107.5\" x2=\"68.5\" y2=\"107.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"110.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"63.5\" y1=\"94.5\" x2=\"68.5\" y2=\"94.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"97.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"63.5\" y1=\"81.4\" x2=\"68.5\" y2=\"81.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"84.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"63.5\" y1=\"68.3\" x2=\"68.5\" y2=\"68.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"71.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"63.5\" y1=\"55.2\" x2=\"68.5\" y2=\"55.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"58.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"63.5\" y1=\"42.2\" x2=\"68.5\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"45.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"63.5\" y1=\"29.1\" x2=\"68.5\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"32.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"63.5\" y1=\"16\" x2=\"68.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"62\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"22\" y1=\"120.6\" x2=\"276\" y2=\"120.6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"66\" y1=\"190\" x2=\"66\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"61\" y=\"131.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,120.6 273,117.6 273,123.6\" fill=\"#141B3F\"/><polygon points=\"66,2 63,9 69,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"114.6\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"72\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"46,159.8 246,29.1\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"66,179.5 226,22.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><polyline points=\"26,114.1 31,115.6 36,116.9 41,118.1 46,119 51,119.7 56,120.2 61,120.5 66,120.6 71,120.5 76,120.2 81,119.7 86,119 91,118.1 96,116.9 101,115.6 106,114.1 111,112.3 116,110.4 121,108.3 126,105.9 131,103.4 136,100.6 141,97.6 146,94.5 151,91.1 156,87.5 161,83.7 166,79.8 171,75.6 176,71.2 181,66.6 186,61.8 191,56.8 196,51.6 201,46.1 206,40.5 211,34.7 216,28.7 221,22.4 226,16\" fill=\"none\" stroke=\"#1FA463\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"94.5\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"186\" cy=\"61.8\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "12-0657",
+"konu": "12.3.1",
+"zorluk": 2,
+"s": "$0<x<\\dfrac{\\pi}{2}$ ve $x\\ne\\dfrac{\\pi}{4}$ için $f(x)=\\dfrac{\\cos2x}{\\cos x-\\sin x}$, $f\\left(\\dfrac{\\pi}{4}\\right)=k$ olarak tanımlanıyor. $f$ sürekli olduğuna göre $k$ kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt2}{2}$",
+"$0$",
+"$2$",
+"$1$",
+"$\\sqrt2$"
+],
+"c": 4,
+"a": "$\\cos2x=(\\cos x-\\sin x)(\\cos x+\\sin x)$. Sadeleşince limit $\\cos\\dfrac\\pi4+\\sin\\dfrac\\pi4=\\sqrt2$ olur."
+},
+{
+"id": "12-0039",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\cos 75^\\circ\\cdot\\cos 15^\\circ$ çarpımı kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt{3}}{4}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{1}{8}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 3,
+"a": "$\\cos 75^\\circ=\\sin 15^\\circ$ olduğundan çarpım $\\sin 15^\\circ\\cos 15^\\circ=\\dfrac{1}{2}\\sin 30^\\circ=\\dfrac{1}{4}$ olur."
+},
+{
+"id": "12-0040",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\dfrac{\\pi}{2}<a<\\pi$, $\\dfrac{3\\pi}{2}<b<2\\pi$, $\\sin a=\\dfrac{4}{5}$ ve $\\cos b=\\dfrac{5}{13}$ olduğuna göre $\\cos(a-b)$ kaçtır?",
+"o": [
+"$- \\dfrac{3}{13}$",
+"$\\dfrac{63}{65}$",
+"$- \\dfrac{33}{65}$",
+"$- \\dfrac{63}{65}$",
+"$\\dfrac{33}{65}$"
+],
+"c": 3,
+"a": "$\\cos a=-\\dfrac{3}{5}$ ve $\\sin b=-\\dfrac{12}{13}$ olur. $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b=-\\dfrac{15}{65}-\\dfrac{48}{65}=-\\dfrac{63}{65}$ bulunur."
+},
+{
+"id": "12-0129",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\tan20^\\circ+\\tan25^\\circ+\\tan20^\\circ\\cdot\\tan25^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$0$",
+"$2$",
+"$1$",
+"$\\dfrac{\\sqrt{3}}{3}$",
+"$\\sqrt{3}$"
+],
+"c": 2,
+"a": "$\\tan45^\\circ=\\dfrac{\\tan20^\\circ+\\tan25^\\circ}{1-\\tan20^\\circ\\tan25^\\circ}=1$ olduğundan $\\tan20^\\circ+\\tan25^\\circ=1-\\tan20^\\circ\\tan25^\\circ$ olur. Verilen ifade $1$'e eşittir."
+},
+{
+"id": "12-0130",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\cos36^\\circ\\cdot\\cos72^\\circ$ çarpımı kaçtır?",
+"o": [
+"$\\dfrac{1}{2}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{8}$",
+"$\\dfrac{\\sqrt{5}}{8}$",
+"$\\dfrac{\\sqrt{3}}{4}$"
+],
+"c": 1,
+"a": "Çarpımı $\\sin36^\\circ$ ile çarpıp bölelim: $\\sin36^\\circ\\cos36^\\circ\\cos72^\\circ=\\dfrac{1}{2}\\sin72^\\circ\\cos72^\\circ=\\dfrac{1}{4}\\sin144^\\circ=\\dfrac{1}{4}\\sin36^\\circ$ olur. Buradan çarpım $\\dfrac{1}{4}$ bulunur."
+},
+{
+"id": "12-0131",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "ABC üçgeninde $\\tan A=2$ ve $\\tan B=3$ olduğuna göre $m(\\widehat{C})$ kaç derecedir?",
+"o": [
+"$135^\\circ$",
+"$30^\\circ$",
+"$45^\\circ$",
+"$60^\\circ$",
+"$75^\\circ$"
+],
+"c": 2,
+"a": "$A+B+C=180^\\circ$ olduğundan $\\tan C=-\\tan(A+B)=-\\dfrac{2+3}{1-6}=1$ bulunur. $0^\\circ<C<180^\\circ$ olduğundan $C=45^\\circ$'dir."
+},
+{
+"id": "12-0225",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\sin a+\\sin b=\\dfrac12$ ve $\\cos a+\\cos b=1$ olduğuna göre $\\cos(a-b)$ kaçtır?",
+"o": [
+"$\\dfrac38$",
+"$\\dfrac18$",
+"$-\\dfrac34$",
+"$\\dfrac58$",
+"$-\\dfrac38$"
+],
+"c": 4,
+"a": "İki eşitliğin karesini alıp toplayalım: $(\\sin^2a+\\cos^2a)+(\\sin^2b+\\cos^2b)+2(\\sin a\\sin b+\\cos a\\cos b)=\\dfrac14+1$. Buradan $2+2\\cos(a-b)=\\dfrac54$ ve $\\cos(a-b)=-\\dfrac38$."
+},
+{
+"id": "12-0226",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$\\tan a$ ve $\\tan b$, $2x^2-6x+1=0$ denkleminin kökleridir. Buna göre $\\tan(a+b)$ kaçtır?",
+"o": [
+"$6$",
+"$3$",
+"$-6$",
+"$2$",
+"$12$"
+],
+"c": 0,
+"a": "Kökler toplamı $\\tan a+\\tan b=\\dfrac62=3$, çarpımı $\\tan a\\tan b=\\dfrac12$. $\\tan(a+b)=\\dfrac{3}{1-\\dfrac12}=6$."
+},
+{
+"id": "12-0227",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "ABC üçgeninde $\\cos A=\\dfrac35$ ve $\\cos B=\\dfrac5{13}$ olduğuna göre $\\cos C$ kaçtır?",
+"o": [
+"$\\dfrac{56}{65}$",
+"$-\\dfrac{63}{65}$",
+"$\\dfrac{63}{65}$",
+"$\\dfrac{33}{65}$",
+"$-\\dfrac{33}{65}$"
+],
+"c": 3,
+"a": "$\\sin A=\\dfrac45$, $\\sin B=\\dfrac{12}{13}$. $C=180^\\circ-(A+B)$ olduğundan $\\cos C=-\\cos(A+B)=-\\left(\\dfrac35\\cdot\\dfrac5{13}-\\dfrac45\\cdot\\dfrac{12}{13}\\right)=-\\dfrac{15-48}{65}=\\dfrac{33}{65}$."
+},
+{
+"id": "12-0228",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "Şekildeki ABC üçgeninde $|AB|=|AC|=10$ cm ve $\\tan B=\\dfrac12$ olduğuna göre üçgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$80$",
+"$25$",
+"$30$",
+"$40$",
+"$50$"
+],
+"c": 3,
+"a": "$B=C=x$ ise $A=180^\\circ-2x$ ve $\\sin A=\\sin2x=\\dfrac{2\\tan x}{1+\\tan^2x}=\\dfrac{1}{5/4}=\\dfrac45$. Alan $=\\dfrac12\\cdot10\\cdot10\\cdot\\dfrac45=40$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 272 102\"><line x1=\"136\" y1=\"22\" x2=\"24\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"248\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"22\" x2=\"248\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "12-0269",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "$0<x<\\dfrac\\pi2$ olmak üzere $\\dfrac14,\\ \\sin x,\\ \\cos^2x$ sayıları bu sırayla bir geometrik dizinin ardışık üç terimidir. Buna göre $\\sin2x$ kaçtır?",
+"o": [
+"$\\dfrac45$",
+"$\\dfrac35$",
+"$\\dfrac43$",
+"$1$",
+"$\\dfrac23$"
+],
+"c": 0,
+"a": "Ortanca terimin karesi çarpıma eşittir: $\\sin^2x=\\dfrac14\\cos^2x$, yani $\\tan x=\\dfrac12$ ($x$ dar açı). $\\sin2x=\\dfrac{2\\tan x}{1+\\tan^2x}=\\dfrac{1}{5/4}=\\dfrac45$."
+},
+{
+"id": "12-0363",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "Orijin etrafında yapılan bir dönme, şekildeki $A(7,1)$ noktasını $A'(5,5)$ noktasına taşıyor. Aynı dönme $B(10,0)$ noktasını hangi noktaya taşır?",
+"o": [
+"$(8,6)$",
+"$(8,4)$",
+"$(8,-6)$",
+"$\\left(\\dfrac45,\\dfrac35\\right)$",
+"$(6,8)$"
+],
+"c": 0,
+"a": "Dönme açısı $\\theta=a'-a$. $\\cos\\theta=\\dfrac{7\\cdot5+1\\cdot5}{50}=\\dfrac45$, $\\sin\\theta=\\dfrac{7\\cdot5-1\\cdot5}{50}=\\dfrac35$. $B'=(10\\cos\\theta,10\\sin\\theta)=(8,6)$.",
+"sekil": "<svg viewBox=\"0 0 302 219.5\"><path d=\"M26 203.5V16M46.8 203.5V16M67.7 203.5V16M88.5 203.5V16M109.3 203.5V16M130.2 203.5V16M151 203.5V16M171.8 203.5V16M192.7 203.5V16M213.5 203.5V16M234.3 203.5V16M255.2 203.5V16M276 203.5V16M26 203.5H276M26 182.7H276M26 161.8H276M26 141H276M26 120.2H276M26 99.3H276M26 78.5H276M26 57.7H276M26 36.8H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"180.2\" x2=\"26\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"67.7\" y1=\"180.2\" x2=\"67.7\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"67.7\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"88.5\" y1=\"180.2\" x2=\"88.5\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88.5\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"109.3\" y1=\"180.2\" x2=\"109.3\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"109.3\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"130.2\" y1=\"180.2\" x2=\"130.2\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"130.2\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"151\" y1=\"180.2\" x2=\"151\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"151\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"171.8\" y1=\"180.2\" x2=\"171.8\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"171.8\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"192.7\" y1=\"180.2\" x2=\"192.7\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"192.7\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"213.5\" y1=\"180.2\" x2=\"213.5\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213.5\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"234.3\" y1=\"180.2\" x2=\"234.3\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"234.3\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"255.2\" y1=\"180.2\" x2=\"255.2\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"255.2\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"276\" y1=\"180.2\" x2=\"276\" y2=\"185.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"194.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"44.3\" y1=\"203.5\" x2=\"49.3\" y2=\"203.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"206.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"44.3\" y1=\"161.8\" x2=\"49.3\" y2=\"161.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"164.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"44.3\" y1=\"141\" x2=\"49.3\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"144\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"44.3\" y1=\"120.2\" x2=\"49.3\" y2=\"120.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"123.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"44.3\" y1=\"99.3\" x2=\"49.3\" y2=\"99.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"102.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"44.3\" y1=\"78.5\" x2=\"49.3\" y2=\"78.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"81.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"44.3\" y1=\"57.7\" x2=\"49.3\" y2=\"57.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"60.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"44.3\" y1=\"36.8\" x2=\"49.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"39.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"44.3\" y1=\"16\" x2=\"49.3\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"42.8\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"22\" y1=\"182.7\" x2=\"286\" y2=\"182.7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"46.8\" y1=\"207.5\" x2=\"46.8\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"41.8\" y=\"193.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,182.7 283,179.7 283,185.7\" fill=\"#141B3F\"/><polygon points=\"46.8,2 43.8,9 49.8,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"176.7\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"52.8\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"46.8,182.7 192.7,161.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"46.8,182.7 151,78.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"192.7\" cy=\"161.8\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"197.7\" y=\"156.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"151\" cy=\"78.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"156\" y=\"73.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"255.2\" cy=\"182.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"260.2\" y=\"177.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"46.8\" cy=\"182.7\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"51.8\" y=\"177.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "12-0364",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "Bir $ABC$ üçgeninde $m(\\widehat A)<m(\\widehat B)<m(\\widehat C)$ olup açı ölçüleri bu sırayla bir aritmetik dizi oluşturuyor. $\\cos(C-A)=\\dfrac14$ olduğuna göre $\\tan A\\cdot\\tan C$ kaçtır?",
+"o": [
+"$3$",
+"$-3$",
+"$-\\dfrac13$",
+"$\\dfrac38$",
+"$-\\dfrac18$"
+],
+"c": 1,
+"a": "$B=60^\\circ$, $A+C=120^\\circ$. $\\cos(C-A)$ ve $\\cos(A+C)$ açılımlarından $\\cos A\\cos C=-\\dfrac18$, $\\sin A\\sin C=\\dfrac38$. Oran $-3$."
+},
+{
+"id": "12-0546",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "Şekilde $y=\\dfrac{x^2}{4}$ eğrisine $A\\left(1,\\,\\dfrac{1}{4}\\right)$ noktasında çizilen teğet, $x$ ekseniyle $\\alpha$ açısı yapıyor. Aynı eğrinin $x$ ekseniyle $2\\alpha$ açısı yapan teğetinin değme noktasının apsisi kaçtır?",
+"o": [
+"$\\dfrac{8}{3}$",
+"$2$",
+"$4$",
+"$\\dfrac{8}{5}$",
+"$\\dfrac{4}{3}$"
+],
+"c": 0,
+"a": "$y'=\\dfrac{x}{2}$, $\\tan\\alpha=\\dfrac{1}{2}$. $\\tan2\\alpha=\\dfrac{1}{1-\\dfrac14}=\\dfrac{4}{3}$. $\\dfrac{x}{2}=\\dfrac{4}{3}$ ise $x=\\dfrac{8}{3}$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><path d=\"M26 186V16M60.3 186V16M94.6 186V16M128.9 186V16M163.1 186V16M197.4 186V16M231.7 186V16M266 186V16M26 186H266M26 152H266M26 118H266M26 84H266M26 50H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"149.5\" x2=\"26\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−3</text><line x1=\"60.3\" y1=\"149.5\" x2=\"60.3\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"60.3\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"94.6\" y1=\"149.5\" x2=\"94.6\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.6\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"163.1\" y1=\"149.5\" x2=\"163.1\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"163.1\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"197.4\" y1=\"149.5\" x2=\"197.4\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"197.4\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"231.7\" y1=\"149.5\" x2=\"231.7\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"231.7\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"266\" y1=\"149.5\" x2=\"266\" y2=\"154.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"164\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"126.4\" y1=\"186\" x2=\"131.4\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"189\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"126.4\" y1=\"118\" x2=\"131.4\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"121\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"126.4\" y1=\"84\" x2=\"131.4\" y2=\"84\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"87\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"126.4\" y1=\"50\" x2=\"131.4\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"53\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"126.4\" y1=\"16\" x2=\"131.4\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124.9\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"22\" y1=\"152\" x2=\"276\" y2=\"152\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"128.9\" y1=\"190\" x2=\"128.9\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"123.9\" y=\"163\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,152 273,149 273,155\" fill=\"#141B3F\"/><polygon points=\"128.9,2 125.9,9 131.9,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"146\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"134.9\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"94.6,177.5 266,92.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"26,75.5 32,84.2 38,92.3 44,99.9 50,107.1 56,113.6 62,119.7 68,125.2 74,130.2 80,134.7 86,138.7 92,142.2 98,145.1 104,147.5 110,149.4 116,150.8 122,151.7 128,152 128.9,152 134,151.8 140,151.1 146,149.9 152,148.1 158,145.8 164,143.1 170,139.8 176,135.9 182,131.6 188,126.7 194,121.3 200,115.4 206,109 212,102 218,94.5 224,86.6 230,78 236,69 242,59.5 248,49.4 254,38.7 260,27.6 266,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><circle cx=\"163.1\" cy=\"143.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"168.1\" y=\"138.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "12-0659",
+"konu": "12.3.1",
+"zorluk": 3,
+"s": "Şekilde $y=x^2$ parabolü, $OA$ doğrusu ve parabole $A$ noktasında çizilen teğet verilmiştir. Bu iki doğru arasındaki dar açı $\\theta$ olduğuna göre $\\sin2\\theta$ kaçtır?",
+"o": [
+"$\\dfrac34$",
+"$\\dfrac{\\sqrt{10}}{10}$",
+"$\\dfrac45$",
+"$\\dfrac35$",
+"$\\dfrac23$"
+],
+"c": 3,
+"a": "$OA$'nın eğimi $1$, teğetin eğimi $2$'dir. $\\tan\\theta=\\dfrac{2-1}{1+2\\cdot1}=\\dfrac13$ ve $\\sin2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}=\\dfrac35$.",
+"sekil": "<svg viewBox=\"0 0 290 232\"><path d=\"M73.6 216V16M102.1 216V16M130.7 216V16M159.3 216V16M187.9 216V16M216.4 216V16M73.6 216H216.4M73.6 187.4H216.4M73.6 158.9H216.4M73.6 130.3H216.4M73.6 101.7H216.4M73.6 73.1H216.4M73.6 44.6H216.4M73.6 16H216.4\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"73.6\" y1=\"156.4\" x2=\"73.6\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"73.6\" y=\"170.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−2</text><line x1=\"102.1\" y1=\"156.4\" x2=\"102.1\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102.1\" y=\"170.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"159.3\" y1=\"156.4\" x2=\"159.3\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"159.3\" y=\"170.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"187.9\" y1=\"156.4\" x2=\"187.9\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"187.9\" y=\"170.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"216.4\" y1=\"156.4\" x2=\"216.4\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"216.4\" y=\"170.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"128.2\" y1=\"216\" x2=\"133.2\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"219\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"128.2\" y1=\"187.4\" x2=\"133.2\" y2=\"187.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"190.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"128.2\" y1=\"130.3\" x2=\"133.2\" y2=\"130.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"133.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"128.2\" y1=\"101.7\" x2=\"133.2\" y2=\"101.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"104.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"128.2\" y1=\"73.1\" x2=\"133.2\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"76.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"128.2\" y1=\"44.6\" x2=\"133.2\" y2=\"44.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"47.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"128.2\" y1=\"16\" x2=\"133.2\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126.7\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"69.6\" y1=\"158.9\" x2=\"226.4\" y2=\"158.9\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"130.7\" y1=\"220\" x2=\"130.7\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"125.7\" y=\"169.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"230.4,158.9 223.4,155.9 223.4,161.9\" fill=\"#141B3F\"/><polygon points=\"130.7,2 127.7,9 133.7,9\" fill=\"#141B3F\"/><text x=\"228.4\" y=\"152.9\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"136.7\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"102.1,187.4 216.4,73.1\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"116.4,216 216.4,16\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\"/><polyline points=\"73.6,44.6 76.6,56.3 79.6,67.5 82.7,78 85.7,87.9 88.7,97.1 91.7,105.7 94.7,113.6 97.8,120.9 100.8,127.5 103.8,133.6 106.9,138.9 109.9,143.7 112.9,147.8 115.9,151.2 119,154 122,156.2 125,157.7 128,158.6 130.7,158.9 131.1,158.9 134.1,158.5 137.1,157.4 140.1,155.7 143.2,153.4 146.2,150.5 149.2,146.9 152.2,142.6 155.3,137.8 158.3,132.2 161.3,126.1 164.3,119.3 167.4,111.8 170.4,103.7 173.4,95 176.5,85.7 179.5,75.7 182.5,65 185.5,53.7 188.5,41.8 191.6,29.2 194.6,16\" fill=\"none\" stroke=\"#1FA463\" stroke-width=\"2\"/><circle cx=\"130.7\" cy=\"158.9\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"125.7\" y=\"153.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"159.3\" cy=\"130.3\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"154.3\" y=\"125.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+}
+]
