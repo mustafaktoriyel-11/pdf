@@ -1,54 +1,84 @@
-# Devir notu – Ortaokul · LGS bölümü
+# Devir notu – 8. Sınıf LGS: kalan 11 konu, tek oturumda
 
-Yazıldı: 24 Aralık 2026 gece. Yeni sohbet bu dosyayı main'den okur. Yalnız Mustafa isteyince güncellenir.
+Yazıldı: 25 Aralık 2026, Mustafa'nın isteğiyle. **Yalnız bu dosyayı oku** (main dalından; deponun varsayılan dalı eskidir).
+Başlama sözü: "kaynak/lgs-akis/DEVIR.md'yi oku ve başla".
 
-## Durum
-Yalnız strateji konuşuldu. LGS için hiçbir PDF, sayfa, tema ya da kod değişikliği yapılmadı.
-Aynı gün 21 TYT konu özeti yeni konsepte taşındı ve yayında. "Problem" konularına (8 tane) dokunulmadı.
+## İş
+Mustafa'nın sözü: özet çok güzel oldu, bu kalite korunacak; 20 soruluk testte de aynısı. 8. sınıf LGS konularının
+hepsi tek oturumda yazılacak. **Ona hiçbir şey sorulmadan hepsi bitirilecek.**
+- Kapsam kararı, brif, düzeltme: sen ver, sorma. Aldığın varsayımları sondaki rapora yaz.
+- Her konu paketi: konu özeti + 20 soruluk test + blog yazısı + kapak.
+- **Yayın yok.** "Sormadan bitir" sözü hazırlık içindir. Hepsi bitince dosyaları gönder, yayın için TEK onay iste.
+- Ara onay, ara soru, taslak seçenekleri yok. Kusurları sondaki raporda kendin söyle.
 
-## Mustafa'nın onayladıkları
-- Sitede ayrı bir LGS bölümü (ayrı site ya da alan adı değil), lise konseptiyle aynı düzen, farklı renk.
-- LGS bölümünün üstünde çipler: LGS · Denemeler · 5. · 6. · 7. · 8. Sınıf. ("Tam olarak böyle")
-- LGS ana sayfasında sınava kalan süre; sınıf notları, denemeler, sınav hazırlık yazıları.
-- Her konu paketi: özet + test + açıklama yazısı + görseller. Test özetle birlikte çıkar.
-- Test 20 soru, 4 şık.
+## Konular (sırayla)
+1 Çarpanlar ve Katlar · (2 Üslü İfadeler: YAYINDA, dokunma) · 3 Kareköklü İfadeler · 4 Veri Analizi · 5 Olasılık ·
+6 Cebirsel İfadeler ve Özdeşlikler · 7 Doğrusal Denklemler · 8 Eşitsizlikler · 9 Üçgenler · 10 Eşlik ve Benzerlik ·
+11 Dönüşüm Geometrisi · 12 Geometrik Cisimler.
+Her konunun sınırlarını brifi yazmadan önce resmî MEB 8. sınıf programından (2026–2027) doğrula; hafızadan yazma.
+Resmî kaynağa erişemezsen kullandığın kaynağı rapora yaz.
 
-## Önerildi, ayrıca onay sözü yok (uygulamadan önce göster)
-- Renk: koyu kırmızı, #A3122E civarı. "Sık hata" kutusu LGS'de sarı-amber zemin.
-- Bölüm adı "Ortaokul · LGS". Çipler yalnız LGS bölümünün üstünde. İçeriği olmayan çip görünmez.
-- Testin yaklaşık üçte biri senaryolu.
-- Sıra: (1) Üslü İfadeler pilot paketi, (2) LGS ana sayfası + 8. sınıf sayfası, (3) 8. sınıfın kalanı gruplar hâlinde, (4) 7, 6, 5. sınıf. Denemeler ayrıca planlanacak.
+## Kaybolmaması için
+- Çalışma dalı `claude/lgs-8-uretim` (main'den aç; depo `add_repo`, `access: push`). **main'e hiçbir şey gönderme.**
+- Her konu bitince commit + bu dala push; `kaynak/lgs-akis/ILERLEME.md`ye tek satır yaz (konu, ne bitti, bilinen kusur).
+- Oturum kesilir ya da özetlenirse önce ILERLEME.md'yi oku, kaldığın yerden sürdür.
+- Kota yetmeyecekse konuyu yarım bırakma: bitenleri teslim et, kalanları adıyla söyle.
+- PDF'ler depo köküne konmaz, `liste.json`/`k/`/sitemap değişmez (bunlar yayın işidir).
 
-## Başlama komutu
-Mustafa "Üslü İfadeler'e başla" diyince: özet → göster → onay; test → göster → onay; yazı + kapak → göster → onay; yayın.
-Onaysız yayın yok. Söylemeden taslak ya da alternatif üretme. Kusurları o sormadan söyle.
+## Örnek alınacak onaylı iş
+- Özet: `kaynak/lgs-uslu-ifadeler-konu-ozeti/uret.py` (yardımcılar: `hata`, `dene`, SVG çizimleri). Brif: `brif-uslu-ifadeler.md`
+  (renk satırı eski; turkuaz geçerli).
+- Test: `kaynak/lgs-uslu-ifadeler-yeni-nesil-test/uret.py` (`ekle(...)` her soruyu assert ile denetler).
+- Yazı + kapak: `kaynak/geo-akis/blog-lgs-uslu-ifadeler.py`, `kaynak/gorsel/cizim/lgs-uslu-ifadeler.svg`, `.k.lgs` renk sınıfı.
+- Önce bu üçünün PDF'ine/çıktısına bak; kalite ölçüsü odur.
 
-## Bilinmesi gerekenler
-- LGS merkezî sınavı: 13 Haziran 2027 Pazar (MEB sınav takvimi haberleri). Matematik 20 soru.
-- 8. sınıf 2026–2027 konuları (12): Çarpanlar ve Katlar, Üslü İfadeler, Kareköklü İfadeler, Veri Analizi, Olasılık,
-  Cebirsel İfadeler ve Özdeşlikler, Doğrusal Denklemler, Eşitsizlikler, Üçgenler, Eşlik ve Benzerlik,
-  Dönüşüm Geometrisi, Geometrik Cisimler. Her konuya başlamadan resmî programdan doğrula.
-- Maarif modeli kademeli: 8. sınıfın 2027–2028'de yeni programa geçmesi bekleniyor (resmî kaynaktan doğrulanmadı).
-  5–7 için güncel tema listeleri henüz çıkarılmadı.
-- `araclar/ekle.py` yalnız TYT, AYT ve "N. Sınıf ... Yazılı" PDF'lerini tanıyor; sınıf konu özeti/testi için
-  değişiklik gerekir (yazılı numarası yoksa durur). `araclar/sayfalar.py` ve site `js/` tarafında da LGS bölümü gerekir.
-  Yayındaki TYT/AYT/yazılı kayıtlarını bozma.
-- Blogger teması depoda yok. Yalnız LGS sayfasının içi boyanacaksa stil sayfaya yazılabilir; üst menü ve LGS
-  yazıları da boyanacaksa Mustafa'dan tema yedeği istenir (Tema → Özelleştir yanındaki ok → Yedekle, .xml).
-  Temayı canlıya Mustafa yükler.
+## Özet standardı
+- 8 kutu, **sayfada 1 kutu (8 sayfa)**. Turkuaz `#00525F` / `#007A91`, "Sık hata" şeridi amber. Logo ve başlık düzeni aynı.
+- Kutu sırası: kısa kural (koşuluyla: "n pozitif tam sayı" gibi) → **neden öyle olduğunu gösteren büyük şekil/model** →
+  Örnek 1 | Örnek 2 → 3 "Sen dene" (noktalı "İşlem alanın", cevap ters yazılı) → "Sık hata" (✗ / ✓ + bir cümle neden).
+- Her kutunun modeli farklı ve konuya özgü (pilotta: eşleştirme, birim kare, üs doğrusu, kareli model, basamak tablosu, merdiven, cetvel).
+- 8. sınıf dili, sade, "sen"; emoji yok. TYT/AYT'deki örnek, sayı ve şekil kurgusu tekrarlanmaz.
+- Sığmayan içerik için yazı ve şekil küçültülmez; yer açılır. 5–6 punto yazı kabul edilmez.
 
-## Şablon ve araçlar
-- Ortak şablon: `kaynak/ortak/ayt_ozet.py` (`yaz(..., sinav='TYT')`). LGS için renk ve "8. Sınıf" başlığı
-  seçeneği eklenecek; AYT/TYT çıktısı değişmemeli. Örnek: `kaynak/tyt-uslu-ifadeler-konu-ozeti/uret.py`.
-- Özet: sayfada 2 kutu, 6–8 kutu/konu, sade dil, büyük şekil. Üslü İfadeler pilotunda TYT'dekiyle aynı örnek olmasın.
-- Test ve blog kalıbı, hata listesi, yayın adımları: `kaynak/geo-akis/DEVIR.md`.
-  (Oradaki turuncu tema ve 30 soru LGS için geçerli değil.)
-- `arac/`: bugünkü yazım brifi, denetim brifi, taşma/çakışma denetimi ve toplu yayın betiği. Yollar
-  `/home/claude/is` ve TYT'ye göre yazılı; kullanmadan önce uyarla.
+## Test standardı
+- 20 soru, 4 şık, **Süre 30 dk**, 6–7 senaryolu soru aralara serpili. Anahtar A=B=C=D=5, aynı harf üst üste üç kez yok.
+- Nesnenin kendisi çizilir, metin 2–3 satır, ölçü şekilde. Kolaydan zora. Sayısal şıklar sıralı, tek doğru.
+- **Özetteki kurgu testte tekrarlanmaz** (aynı şekil + başka sayı da tekrardır). Aynı kuralı soran sorular birbirinden farklı kurguda.
+- Şekil yanıltmaz ve cevabı ele vermez (ölçü hangi parçaya ait belli; "hepsi aynı seviyede" gibi yanlış ipucu yok).
+- Özetin anlatmadığı ve program dışı yöntem istenmez.
+- Sayfalar dengeli; yarısı boş soru sayfası kalmaz (`KIR`). Son sayfa cevap anahtarı + kısa çözümler.
 
-## Model ve kota
-- Ana model Sonnet, işler Sonnet ajanlarına; küçük işler Haiku. Her konu yeni sohbette.
-- Opus yalnız çözülemeyen çizim, matematik ya da tema sorununda.
-- Her özet ve test ikinci bir ajana baştan çözdürülür. Bu adım atlanmaz: TYT denetiminde konuların çoğunda
-  testle/eski özetle aynı kurguda örnek çıktı.
-- Tahmin: konu paketi başına ~600 bin ajan token'ı; 8. sınıf ~7 milyon (ölçülmedi).
+## Yazı ve kapak
+- Başlık en çok 65 karakter, konuya özgü; "Konu Özeti & N Soru" kalıbı yok. Kapakta "8. Sınıf · LGS".
+- `labels`: yalnız `["8. Sınıf","LGS"]` (konu adı etiketi lise sayfalarıyla karışır).
+- Örnekler özet ve testtekilerin tekrarı olmaz. PDF bağlantıları `lgs-<konu>-konu-ozeti` / `lgs-<konu>-yeni-nesil-test`.
+- "Önce bunları bil" düz metin; var olmayan yazıya bağlantı yok.
+
+## Denetim (atlanmaz)
+- Her özet ve test **ikinci bir ajana cevaplar gösterilmeden baştan çözdürülür**; ayrıca özet–test kurgu benzerliği aratılır.
+- Düzeltmede değişen her soru yeniden bağımsız çözdürülür.
+- Sayfaların PNG'sine bir kez bak: taşma, çakışma, kesik yazı, boş sayfa.
+- Komutlar: `python3 uret.py` (klasöründe) → `sh kaynak/lgs-akis/arac/onizle.sh <ID> [konu-ozeti|test]` (kökte).
+- Paket kurulamayabilir; kurulu olanla çalış.
+
+## İş bölümü ve kota
+- Mustafa'nın isteği: işleri Sonnet ve Haiku alt ajanlarına dağıt. Ana oturum brif, son bakış, küçük düzeltme yapar.
+  Opus yalnız çözülemeyen çizim/matematik sorununda. Ajana "bu notu + brifi + şablonu oku" de; rapor en çok 10 satır.
+- Ajanlar commit/push yapmaz, DEVIR.md'ye yazmaz. Ortak dosyaları (`konular.json`, `ortak/`) aynı anda iki ajan değiştirmez.
+- Tahmin (ölçülmedi): konu başına ~600 bin ajan token'ı, 11 konu ~6,5–7 milyon.
+
+## Teslim
+Konu konu özet PDF, test PDF, kapak ve yazı önizlemesi (çoksa tek zip). Kısa rapor: biten/kalan, varsayımlar, kusurlar.
+Sonra tek soru: hepsi yayımlansın mı (PDF'ler siteye, yazılar Blogger'a, 8. sınıf sayfasına bağlantılar)?
+
+## Yayın adımları (yalnız onaydan sonra)
+1. PDF'leri `<ID>.pdf` adıyla (`lgs-` ile başlamalı) köke koy → `python3 araclar/ekle.py`. `liste.json`da `bolumler`, `soru`, `sure_dk` kontrol et.
+2. Commit, güncel main'in üstüne; `main`, `claude/site-devir-14-cc2gkv`, `claude/baslik-guncelleme-1223` dallarına push; "pages build and deployment" success bekle. Force yok.
+3. Her yazı: `blogger/is.json` = `{"kuru": false, "isler": [{"komut": "ekle", "dosya": "blogger/yeni/<ad>.json"}]}` → YALNIZ `claude/site-devir-14-cc2gkv`ye push → günlükten id ve URL. İkinci kez çalıştırma. Önce süren iş var mı bak.
+4. `liste.json`da iki kayda `yazi` = URL yolu → `python3 araclar/sayfalar.py` → push. is.json `karsilastir` (kuru) → "AYNI".
+5. 8. sınıf sayfası: `blogger/sayfalar/8-sinif-matematik.html`de "Yakında" yerine "Konuya git →" (Üslü satırı örnek);
+   `blogger/ekler/sayfa.json` (`eski_sha` = değişiklikten önceki dosyanın strip edilmiş sha256'sı) → `claude/baslik-guncelleme-1223`e push → "TAMAM". Bir push'ta bir sayfa.
+6. Kontrol: yazı açılıyor mu, LGS listesi `pdf.mustafaktoriyel.com/?s=LGS`, lise ana sayfasında LGS görünmüyor mu.
+
+## Lise–ortaokul ayrımı (kuruldu, bozma)
+`gom.js` (tema `mf-oo` sınıfı), `js/katalog.js` (`?s=LGS`), `ekle.py` (`lgs-` dosyaları), `sayfalar.py`. LGS kaydında `sinif` alanı kullanılmaz.
