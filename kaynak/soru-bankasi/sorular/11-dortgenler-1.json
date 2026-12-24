@@ -1,0 +1,565 @@
+[
+{
+"id": "11-0015",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Bir dörtgenin üç iç açısı $85^\\circ$, $100^\\circ$ ve $70^\\circ$'dir. Dördüncü iç açı kaç derecedir?",
+"o": [
+"$100^\\circ$",
+"$105^\\circ$",
+"$110^\\circ$",
+"$115^\\circ$",
+"$95^\\circ$"
+],
+"c": 1,
+"a": "Dörtgenin iç açıları toplamı $360^\\circ$'dir. $360^\\circ-(85^\\circ+100^\\circ+70^\\circ)=105^\\circ$ bulunur."
+},
+{
+"id": "11-0091",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "$ABCD$ paralelkenarında $m(\\widehat{A})=3\\cdot m(\\widehat{B})$ olduğuna göre $m(\\widehat{A})$ kaç derecedir?",
+"o": [
+"$60^\\circ$",
+"$45^\\circ$",
+"$150^\\circ$",
+"$135^\\circ$",
+"$120^\\circ$"
+],
+"c": 3,
+"a": "Komşu açılar bütünlerdir: $A+B=180^\\circ$ ve $A=3B$ ise $4B=180^\\circ$, $B=45^\\circ$, $A=135^\\circ$ bulunur."
+},
+{
+"id": "11-0096",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Tabanları $9$ cm ve $15$ cm, yüksekliği $8$ cm olan bir yamuğun alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$120$",
+"$96$",
+"$108$",
+"$192$",
+"$48$"
+],
+"c": 1,
+"a": "Alan $=\\dfrac{9+15}{2}\\cdot8=96$ olur."
+},
+{
+"id": "11-0190",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "$ABCD$ dışbükey dörtgeninde $m(\\widehat{C})=118^\\circ$ ve $m(\\widehat{D})=64^\\circ$'dir. $A$ ve $B$ iç açılarının açıortayları $P$ noktasında kesiştiğine göre $m(\\widehat{APB})$ kaç derecedir?",
+"o": [
+"$91$",
+"$182$",
+"$178$",
+"$27$",
+"$89$"
+],
+"c": 0,
+"a": "İç açılar toplamı $360^\\circ$ olduğundan $m(\\widehat{A})+m(\\widehat{B})=360-182=178^\\circ$'dir. $APB$ üçgeninde $\\dfrac{A}{2}+\\dfrac{B}{2}=89^\\circ$ olduğundan $m(\\widehat{APB})=180-89=91^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 160\"><line x1=\"79.6\" y1=\"22\" x2=\"220\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"40\" x2=\"169\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169\" y1=\"136\" x2=\"24\" y2=\"136\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"136\" x2=\"79.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"79.6\" y1=\"22\" x2=\"117.8\" y2=\"92.9\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"220\" y1=\"40\" x2=\"117.8\" y2=\"92.9\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"79.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"69.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"40\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"169\" cy=\"136\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"179\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"136\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"117.8\" cy=\"92.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"107.8\" y=\"106.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0192",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "$ABCD$ eşkenar dörtgeninin köşegenleri $O$ noktasında kesişmektedir. $m(\\widehat{OAB})=28^\\circ$ olduğuna göre $m(\\widehat{OBA})$ kaç derecedir?",
+"o": [
+"$62$",
+"$118$",
+"$28$",
+"$152$",
+"$56$"
+],
+"c": 0,
+"a": "Eşkenar dörtgende köşegenler dik kesişir: $m(\\widehat{AOB})=90^\\circ$. $AOB$ üçgeninde $m(\\widehat{OBA})=180-90-28=62^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 150.2\"><line x1=\"24\" y1=\"74.1\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"220\" y2=\"74.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"74.1\" x2=\"122\" y2=\"126.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"126.2\" x2=\"24\" y2=\"74.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"74.1\" x2=\"220\" y2=\"74.1\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"122\" y1=\"22\" x2=\"122\" y2=\"126.2\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"74.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"69.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"74.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"69.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"126.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"140.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"122\" cy=\"74.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"69.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "11-0194",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "$ABCD$ karesinin köşegenleri $O$ noktasında kesişmektedir. $|AC|=10$ cm olduğuna göre $AOB$ üçgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$100$",
+"$6{,}25$",
+"$12{,}5$",
+"$50$",
+"$25$"
+],
+"c": 2,
+"a": "Köşegenleri $d$ olan karenin alanı $\\dfrac{d^2}{2}=50$ cm$^2$'dir. Köşegenler kareyi $4$ eş üçgene ayırır, $A(AOB)=50\\div4=12{,}5$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 242\"><line x1=\"24\" y1=\"218\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"218\" x2=\"24\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"218\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"24\" y1=\"22\" x2=\"220\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"220\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"122\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "11-0196",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "$ABCD$ deltoidinde $|AB|=|AD|$, $|CB|=|CD|$, $m(\\widehat{A})=64^\\circ$ ve $m(\\widehat{B})=112^\\circ$'dir. $m(\\widehat{C})$ kaç derecedir?",
+"o": [
+"$120$",
+"$184$",
+"$64$",
+"$68$",
+"$72$"
+],
+"c": 4,
+"a": "Simetri ekseni $[AC]$ olduğundan $m(\\widehat{D})=m(\\widehat{B})=112^\\circ$'dir. $m(\\widehat{C})=360-64-112-112=72^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 177.7\"><line x1=\"24\" y1=\"87.8\" x2=\"129.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.4\" y1=\"22\" x2=\"220\" y2=\"87.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"87.8\" x2=\"129.4\" y2=\"153.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.4\" y1=\"153.7\" x2=\"24\" y2=\"87.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"87.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"82.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"129.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"87.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"82.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"129.4\" cy=\"153.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139.4\" y=\"167.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0198",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Genel durumdaki dikdörtgen, ikizkenar yamuk ve deltoidin (kare, eşkenar dörtgen olmayan) simetri ekseni sayıları toplamı kaçtır?",
+"o": [
+"$4$",
+"$5$",
+"$7$",
+"$6$",
+"$3$"
+],
+"c": 0,
+"a": "Dikdörtgenin $2$ (karşılıklı kenarların orta dikmeleri), ikizkenar yamuğun $1$, deltoidin $1$ simetri ekseni vardır. Toplam $2+1+1=4$'tür."
+},
+{
+"id": "11-0257",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Şekildeki $ABCD$ paralelkenarında köşegenlerin kesim noktası $O$'dur. $O$'dan geçen bir doğru $[AB]$'yi $E$, $[DC]$'yi $F$ noktasında kesiyor. $|AB|=11$ cm ve $|AE|=4$ cm olduğuna göre $|DF|$ kaç cm'dir?",
+"o": [
+"$4$",
+"$7$",
+"$3$",
+"$11$",
+"$5{,}5$"
+],
+"c": 1,
+"a": "Paralelkenar $O$'ya göre simetriktir; $E$'nin simetriği $F$, $A$'nınki $C$'dir. Buradan $|CF|=|AE|=4$ ve $|DF|=11-4=7$ cm.",
+"sekil": "<svg viewBox=\"0 0 272 142\"><line x1=\"24\" y1=\"118\" x2=\"200\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"118\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"22\" x2=\"72\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"22\" x2=\"24\" y2=\"118\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"118\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"118\" x2=\"72\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"88\" y1=\"118\" x2=\"184\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"118\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"200\" cy=\"118\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"210\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"72\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"62\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"88\" cy=\"118\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"78\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"184\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"194\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"136\" cy=\"70\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "11-0678",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Şekilde $ABCDEF$ düzgün altıgeninin içine, bir kenarı $[AB]$ olan $ABKL$ karesi çizilmiştir. $m(\\widehat{KBC})=x$ kaç derecedir?",
+"o": [
+"$150$",
+"$75$",
+"$30$",
+"$45$",
+"$60$"
+],
+"c": 2,
+"a": "Düzgün altıgenin bir iç açısı $120^\\circ$, karenin açısı $90^\\circ$'dir. Kare içeride olduğundan $x=120^\\circ-90^\\circ=30^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 272 240\"><line x1=\"80\" y1=\"216\" x2=\"192\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"216\" x2=\"248\" y2=\"119\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"119\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"119\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"119\" x2=\"80\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"216\" x2=\"192\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"104\" x2=\"80\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"104\" x2=\"80\" y2=\"216\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 201.5 199.5 A 19 19 0 0 0 192 197\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"201.6\" y=\"184.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><circle cx=\"80\" cy=\"216\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"216\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"119\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"119\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"192\" cy=\"104\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"80\" cy=\"104\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "11-0741",
+"konu": "11.2.1",
+"zorluk": 1,
+"s": "Şekilde $ABCD$ dikdörtgen, $ABEF$ paralelkenardır; $D$, $F$, $C$ ve $E$ noktaları aynı doğru üzerindedir. $|AB|=12$ cm, $|BC|=8$ cm ve $|AF|=10$ cm olduğuna göre $ABEF$ paralelkenarının alanı kaç cm$^2$'dir?",
+"o": [
+"$60$",
+"$96$",
+"$48$",
+"$44$",
+"$120$"
+],
+"c": 1,
+"a": "İki şeklin tabanı $[AB]$'dir ve karşı kenarları aynı doğrudadır; yükseklikleri $8$ cm ile eşittir. Alan $12\\cdot 8=96$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 300 158\"><line x1=\"24\" y1=\"134\" x2=\"192\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"134\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"276\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"276\" y1=\"22\" x2=\"192\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"276\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"286\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "11-0017",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Bir dikdörtgenin köşegen uzunluğu $26$ cm, kısa kenarı $10$ cm'dir. Bu dikdörtgenin alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$120$",
+"$240$",
+"$340$",
+"$260$",
+"$130$"
+],
+"c": 1,
+"a": "Uzun kenar $\\sqrt{26^2-10^2}=\\sqrt{576}=24$ cm'dir. Alan $10\\cdot 24=240$ $\\text{cm}^2$ olur."
+},
+{
+"id": "11-0020",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Tabanları $20$ cm ve $8$ cm, yan kenarları $10$ cm olan ikizkenar yamuğun alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$120$",
+"$112$",
+"$140$",
+"$80$",
+"$96$"
+],
+"c": 1,
+"a": "Yükseklik, $\\dfrac{20-8}{2}=6$ cm taban farkı ve $10$ cm yan kenarla $\\sqrt{10^2-6^2}=8$ cm bulunur. Alan $\\dfrac{(20+8)\\cdot 8}{2}=112$ $\\text{cm}^2$'dir."
+},
+{
+"id": "11-0094",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Çevresi $52$ cm olan bir eşkenar dörtgenin bir köşegeni $24$ cm'dir. Bu eşkenar dörtgenin alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$120$",
+"$312$",
+"$156$",
+"$130$",
+"$144$"
+],
+"c": 0,
+"a": "Kenar $52/4=13$ cm'dir. Köşegenler dik kesişip birbirini ortalar; yarım köşegen $12$ ise diğer yarım köşegen $\\sqrt{13^2-12^2}=5$ cm'dir. Diğer köşegen $10$ ve alan $\\dfrac{24\\cdot10}{2}=120$ olur."
+},
+{
+"id": "11-0097",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Köşegenlerinin uzunlukları $8$ cm ve $10$ cm olan bir dörtgenin köşegenleri arasındaki açı $30^\\circ$'dir. Bu dörtgenin alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$10$",
+"$80$",
+"$20 \\sqrt{3}$",
+"$40$",
+"$20$"
+],
+"c": 4,
+"a": "Alan $=\\dfrac{1}{2}\\cdot8\\cdot10\\cdot\\sin30^\\circ=20$ olur."
+},
+{
+"id": "11-0101",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Köşegen uzunlukları $10$ cm ve $16$ cm olan bir deltoidin köşegenleri birbirine diktir. Bu deltoidin alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$40$",
+"$26$",
+"$100$",
+"$160$",
+"$80$"
+],
+"c": 4,
+"a": "Köşegenleri dik olan dörtgenin alanı köşegenler çarpımının yarısıdır: $\\dfrac{10\\cdot16}{2}=80$."
+},
+{
+"id": "11-0104",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Köşegen uzunluğu $30$ cm olan bir dikdörtgenin kenar uzunlukları $3:4$ oranındadır. Bu dikdörtgenin alanı kaç $\\text{cm}^2$'dir?",
+"o": [
+"$450$",
+"$360$",
+"$288$",
+"$432$",
+"$216$"
+],
+"c": 3,
+"a": "Kenarlar $3k$ ve $4k$ ise köşegen $5k=30$ ve $k=6$ olur. Kenarlar $18$ ve $24$ cm, alan $432$ olur."
+},
+{
+"id": "11-0200",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$[AB]\\parallel[DC]$ olan $ABCD$ yamuğunda $|AB|=9$ cm, $|AD|=6$ cm, $|BC|=8$ cm'dir. $m(\\widehat{D})+m(\\widehat{C})=90^\\circ$ olduğuna göre yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$84$",
+"$112$",
+"$67{,}2$",
+"$134{,}4$",
+"$76{,}8$"
+],
+"c": 2,
+"a": "$B$'den $[AD]$'ye paralel çizilirse $D$ ve $C$ açıları toplamı $90^\\circ$ olduğundan kenarları $6$, $8$ olan dik üçgen oluşur; hipotenüs $10$ cm, $|DC|=9+10=19$ cm'dir. Yükseklik $\\dfrac{6\\cdot8}{10}=4{,}8$ cm. Alan $\\dfrac{(9+19)\\cdot4{,}8}{2}=67{,}2$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 95.5\"><line x1=\"61.1\" y1=\"22\" x2=\"154\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"22\" x2=\"220\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"71.5\" x2=\"24\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"71.5\" x2=\"61.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"61.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"51.1\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"154\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"164\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"71.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"85.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"71.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"85.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0202",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$ABCD$ paralelkenarının alanı $96$ cm$^2$'dir. $E$ noktası $[BC]$ kenarının, $F$ noktası $[CD]$ kenarının orta noktasıdır. $A(AEF)$ kaç cm$^2$'dir?",
+"o": [
+"$48$",
+"$36$",
+"$60$",
+"$24$",
+"$12$"
+],
+"c": 1,
+"a": "$A(ABE)=\\dfrac14\\cdot96=24$, $A(ADF)=24$ ve $A(ECF)=\\dfrac18\\cdot96=12$ cm$^2$'dir. $A(AEF)=96-24-24-12=36$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 136.5\"><line x1=\"24\" y1=\"112.5\" x2=\"69.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"69.2\" y1=\"22\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"174.8\" y2=\"112.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174.8\" y1=\"112.5\" x2=\"24\" y2=\"112.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"112.5\" x2=\"144.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"144.6\" y1=\"22\" x2=\"197.4\" y2=\"67.2\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"197.4\" y1=\"67.2\" x2=\"24\" y2=\"112.5\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"112.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"69.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"59.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"174.8\" cy=\"112.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"184.8\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"144.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"154.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"197.4\" cy=\"67.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"207.4\" y=\"81.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "11-0204",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$ABCD$ dışbükey deltoidinde $|AB|=|AD|=13$ cm, $|CB|=|CD|=15$ cm ve $|BD|=24$ cm'dir. Bu deltoidin alanı kaç cm$^2$'dir?",
+"o": [
+"$48$",
+"$168$",
+"$216$",
+"$336$",
+"$120$"
+],
+"c": 1,
+"a": "Köşegenler dik kesişir ve $[AC]$ simetri eksenidir; $|BO|=12$ cm. $|AO|=\\sqrt{13^2-12^2}=5$ cm, $|OC|=\\sqrt{15^2-12^2}=9$ cm. $|AC|=14$ cm ve alan $\\dfrac{14\\cdot24}{2}=168$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 162.3 242\"><line x1=\"24\" y1=\"120\" x2=\"64.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"64.8\" y1=\"22\" x2=\"138.3\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"138.3\" y1=\"120\" x2=\"64.8\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"64.8\" y1=\"218\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"64.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"54.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"138.3\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"148.3\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"64.8\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"54.8\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0206",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$[AB]\\parallel[DC]$ olan $ABCD$ yamuğunda $A$ ve $B$ iç açılarının açıortayları $[DC]$ üzerindeki bir $E$ noktasında kesişiyor. $|AD|=7$ cm, $|BC|=9$ cm ve yamuğun çevresi $40$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$24$",
+"$17$",
+"$8$",
+"$10$",
+"$16$"
+],
+"c": 2,
+"a": "Açıortay ve paralel kenar ikizkenar üçgen oluşturur: $|DE|=|AD|=7$ cm, $|EC|=|BC|=9$ cm. Böylece $|DC|=16$ cm olur. $|AB|=40-7-9-16=8$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 128.2\"><line x1=\"48.5\" y1=\"22\" x2=\"146.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"146.5\" y1=\"22\" x2=\"220\" y2=\"104.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"104.2\" x2=\"24\" y2=\"104.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"104.2\" x2=\"48.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"48.5\" y1=\"22\" x2=\"109.8\" y2=\"104.2\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"146.5\" y1=\"22\" x2=\"109.8\" y2=\"104.2\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"48.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"38.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"146.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"156.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"104.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"118.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"104.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"118.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"109.8\" cy=\"104.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"119.8\" y=\"118.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "11-0208",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$ABCD$ paralelkenarında $[AC]\\perp[AB]$, $|AB|=6$ cm ve $|AC|=8$ cm'dir. $|BD|$ kaç cm'dir?",
+"o": [
+"$4\\sqrt{13}$",
+"$2\\sqrt{7}$",
+"$2\\sqrt{13}$",
+"$14$",
+"$10$"
+],
+"c": 0,
+"a": "Köşegenler $O$ noktasında kesişsin; $|AO|=4$ cm. $ABO$ dik üçgeninde $|BO|=\\sqrt{6^2+4^2}=\\sqrt{52}=2\\sqrt{13}$ cm. Köşegenler birbirini ortaladığından $|BD|=2|BO|=4\\sqrt{13}$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 176.7\"><line x1=\"122\" y1=\"152.7\" x2=\"220\" y2=\"152.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"152.7\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"122\" y2=\"152.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"152.7\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"220\" y1=\"152.7\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"130,152.7 130,144.7 122,144.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"122\" cy=\"152.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"166.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"152.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"166.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0210",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$ABCD$ deltoidinde $|AB|=|AD|$, $|CB|=|CD|$'dir. $ABD$ üçgeni eşkenar üçgendir ve $m(\\widehat{BCD})=40^\\circ$'dir. $m(\\widehat{ABC})$ kaç derecedir?",
+"o": [
+"$120$",
+"$110$",
+"$100$",
+"$70$",
+"$130$"
+],
+"c": 4,
+"a": "$ABD$ eşkenar olduğundan $m(\\widehat{ABD})=60^\\circ$'dir. $CBD$ ikizkenar üçgeninde $m(\\widehat{CBD})=\\dfrac{180-40}{2}=70^\\circ$. $m(\\widehat{ABC})=60+70=130^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 133.5\"><line x1=\"24\" y1=\"65.8\" x2=\"99.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.8\" y1=\"22\" x2=\"220\" y2=\"65.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"65.8\" x2=\"99.8\" y2=\"109.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.8\" y1=\"109.5\" x2=\"24\" y2=\"65.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.8\" y1=\"22\" x2=\"99.8\" y2=\"109.5\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"65.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"79.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"99.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"65.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"79.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"99.8\" cy=\"109.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.8\" y=\"123.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0212",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "$[AB]\\parallel[DC]$, $|AB|=6$ cm ve $|DC|=9$ cm olan $ABCD$ yamuğunda $[DA]$ ve $[CB]$ doğru parçalarının uzantıları $P$ noktasında kesişiyor. $A(PAB)=36$ cm$^2$ olduğuna göre yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$81$",
+"$18$",
+"$54$",
+"$45$",
+"$36$"
+],
+"c": 3,
+"a": "$PAB\\sim PDC$ ve benzerlik oranı $\\dfrac69=\\dfrac23$ olduğundan alanlar oranı $\\dfrac49$'dur. $A(PDC)=36\\cdot\\dfrac94=81$ cm$^2$. Yamuğun alanı $81-36=45$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 195 242\"><line x1=\"51.2\" y1=\"152.7\" x2=\"149.2\" y2=\"152.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"149.2\" y1=\"152.7\" x2=\"171\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"218\" x2=\"24\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"218\" x2=\"51.2\" y2=\"152.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"51.2\" y1=\"152.7\" x2=\"105.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"149.2\" y1=\"152.7\" x2=\"105.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"51.2\" cy=\"152.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"41.2\" y=\"147.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"149.2\" cy=\"152.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"159.2\" y=\"147.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"171\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"105.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"115.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0259",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ yamuğunda $[AB]\\parallel[DC]$, $|AB|=|AC|$ ve $|AD|=|DC|$'dir. $m(\\widehat{ABC})=72^\\circ$ olduğuna göre $m(\\widehat{ADC})$ kaç derecedir?",
+"o": [
+"$144$",
+"$36$",
+"$126$",
+"$72$",
+"$108$"
+],
+"c": 4,
+"a": "$|AB|=|AC|$ ise $m(\\widehat{BAC})=36^\\circ$. Paralellikten $m(\\widehat{ACD})=36^\\circ$, $|AD|=|DC|$ olduğundan $m(\\widehat{DAC})=36^\\circ$. $m(\\widehat{ADC})=108^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 272 177.7\"><line x1=\"24\" y1=\"153.7\" x2=\"248\" y2=\"153.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"153.7\" x2=\"205.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.2\" y1=\"22\" x2=\"66.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66.8\" y1=\"22\" x2=\"24\" y2=\"153.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"153.7\" x2=\"205.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 244 141.3 A 13 13 0 0 0 235 153.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"227\" y=\"142.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72°</text><line x1=\"50.1\" y1=\"89.4\" x2=\"40.6\" y2=\"86.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"136\" y1=\"27\" x2=\"136\" y2=\"17\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"134\" y1=\"158.7\" x2=\"134\" y2=\"148.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"138\" y1=\"158.7\" x2=\"138\" y2=\"148.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"115.9\" y1=\"93.1\" x2=\"110.1\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"119.2\" y1=\"90.7\" x2=\"113.3\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"153.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"167.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"248\" cy=\"153.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"167.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"205.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"215.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"66.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0261",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ dikdörtgeninde $E$ noktası $[DC]$ üzerindedir ve $|AE|=|AB|=17$ cm, $|AD|=8$ cm'dir. $|BE|$ kaç cm'dir?",
+"o": [
+"$2\\sqrt{15}$",
+"$17$",
+"$2\\sqrt{17}$",
+"$10$",
+"$2$"
+],
+"c": 2,
+"a": "$ADE$ dik üçgeninde $|DE|=\\sqrt{17^2-8^2}=15$, $|EC|=2$. $BCE$ dik üçgeninde $|BE|=\\sqrt{8^2+2^2}=2\\sqrt{17}$ cm.",
+"sekil": "<svg viewBox=\"0 0 272 151.4\"><line x1=\"24\" y1=\"127.4\" x2=\"248\" y2=\"127.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"127.4\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"127.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"127.4\" x2=\"221.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"127.4\" x2=\"221.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"125.2\" y1=\"79.1\" x2=\"120.5\" y2=\"70.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"136\" y1=\"132.4\" x2=\"136\" y2=\"122.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"127.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"141.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"248\" cy=\"127.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"141.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"221.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"231.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "11-0679",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Şekilde bir kenarı $5$ cm olan $ABCDEF$ düzgün altıgeninin dışına $ABKL$ dikdörtgeni çizilmiştir. $[AK]$ köşegeni, altıgenin en uzun köşegenine eşittir. Dikdörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$50$",
+"$25\\sqrt{2}$",
+"$25\\sqrt{3}$",
+"$25$",
+"$25\\sqrt{5}$"
+],
+"c": 2,
+"a": "En uzun köşegen $10$ cm'dir; $|AK|=10$. $|BK|=\\sqrt{100-25}=5\\sqrt{3}$ cm olur. Alan $25\\sqrt{3}$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"-36 0 260 288.5\"><line x1=\"59\" y1=\"143.3\" x2=\"129\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"143.3\" x2=\"164\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"82.6\" x2=\"129\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"22\" x2=\"59\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"22\" x2=\"24\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"82.6\" x2=\"59\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"143.3\" x2=\"129\" y2=\"264.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"264.5\" x2=\"59\" y2=\"264.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"264.5\" x2=\"59\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"143.3\" x2=\"129\" y2=\"264.5\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"59\" cy=\"143.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"157.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"129\" cy=\"143.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139\" y=\"157.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"164\" cy=\"82.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"77.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"129\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"59\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"82.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"77.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"129\" cy=\"264.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139\" y=\"278.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"59\" cy=\"264.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"278.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "11-0742",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ dikdörtgeninde $|AB|=12$ cm, $|BC|=9$ cm'dir. $[AB]$ üzerinde $|AE|=4$ cm olan $E$ noktasından $[AC]$ köşegenine paralel çizilen doğru $[BC]$'yi $F$'de kesiyor. $AEFC$ dörtgeninin çevresi kaç cm'dir?",
+"o": [
+"$17$",
+"$32$",
+"$24$",
+"$35$",
+"$37$"
+],
+"c": 1,
+"a": "$|AC|=15$. $EBF$ ile $ABC$ benzerdir, oran $\\dfrac{8}{12}=\\dfrac23$: $|EF|=10$, $|BF|=6$, $|FC|=3$. Çevre $4+10+3+15=32$ cm.",
+"sekil": "<svg viewBox=\"-22 0 260 172\"><line x1=\"24\" y1=\"148\" x2=\"192\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"148\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"148\" x2=\"192\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"80\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"192\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "11-0744",
+"konu": "11.2.1",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ deltoidinde $|AB|=|AD|$, $|CB|=|CD|$, $m(\\widehat{BAD})=40^\\circ$ ve $m(\\widehat{BCD})=100^\\circ$'dir. $[AC]$ köşegeni üzerinde $|PB|=|BC|$ olacak biçimde $C$'den farklı bir $P$ noktası alınıyor. $m(\\widehat{ABP})$ kaç derecedir?",
+"o": [
+"$80^\\circ$",
+"$10^\\circ$",
+"$50^\\circ$",
+"$110^\\circ$",
+"$30^\\circ$"
+],
+"c": 4,
+"a": "$[AC]$ açıortaydır: $m(\\widehat{BAC})=20^\\circ$, $m(\\widehat{BCA})=50^\\circ$. $|PB|=|BC|$ olduğundan $m(\\widehat{BPC})=50^\\circ$. Dış açıdan $m(\\widehat{ABP})=50^\\circ-20^\\circ=30^\\circ$.",
+"sekil": "<svg viewBox=\"-5.6 0 260 158\"><line x1=\"24\" y1=\"78\" x2=\"177.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.9\" y1=\"22\" x2=\"224.8\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"224.8\" y1=\"78\" x2=\"177.9\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.9\" y1=\"134\" x2=\"24\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"224.8\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.9\" y1=\"22\" x2=\"130.9\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"177.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"187.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"224.8\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"234.8\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"177.9\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"187.9\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"130.9\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"120.9\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0022",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Köşegenleri birbirine dik olan $ABCD$ dörtgeninde $|AB|=6$ cm, $|BC|=7$ cm, $|CD|=8$ cm'dir. $|AD|$ kaç cm'dir?",
+"o": [
+"$5$",
+"$\\sqrt{41}$",
+"$\\sqrt{149}$",
+"$\\sqrt{51}$",
+"$\\sqrt{29}$"
+],
+"c": 3,
+"a": "Köşegenleri dik dörtgende karşılıklı kenarların kareleri toplamı eşittir: $|AB|^2+|CD|^2=|BC|^2+|AD|^2$. $36+64=49+|AD|^2$ ise $|AD|=\\sqrt{51}$ cm olur."
+},
+{
+"id": "11-0103",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Tabanları $18$ cm ve $8$ cm olan bir yamukta orta taban, köşegenleri $P$ ve $Q$ noktalarında kesmektedir. $|PQ|$ kaç cm'dir?",
+"o": [
+"$10$",
+"$5$",
+"$9$",
+"$13$",
+"$4$"
+],
+"c": 1,
+"a": "Orta taban $13$ cm'dir. Köşegenlerle ayrılan dış iki parçanın her biri küçük tabanın yarısı olan $4$ cm'dir. Dolayısıyla $|PQ|=13-4-4=5$ cm bulunur."
+},
+{
+"id": "11-0215",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "$ABCD$ dik yamuğunda $[AD]\\perp[DC]$, $[AB]\\parallel[DC]$ ve $[BD]\\perp[BC]$'dir. $m(\\widehat{BCD})=45^\\circ$ ve $|BC|=8\\sqrt{2}$ cm olduğuna göre yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$96\\sqrt{2}$",
+"$128$",
+"$192$",
+"$64$",
+"$96$"
+],
+"c": 4,
+"a": "$BDC$ ikizkenar dik üçgendir: $|BD|=|BC|=8\\sqrt2$, $|DC|=16$ cm. $B$'den $[DC]$'ye inilen dikmenin ayağı $[DC]$'nin orta noktasıdır; $|AB|=8$ cm ve yükseklik $8$ cm. Alan $\\dfrac{(8+16)\\cdot8}{2}=96$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 144\"><line x1=\"24\" y1=\"22\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"120\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"24,112 32,112 32,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"116.3,27.7 122,33.3 127.7,27.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0217",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Aşağıdaki kanıt “Köşegenleri eş olan paralelkenar dikdörtgendir” iddiasına aittir. (1) Paralelkenarda $|AD|=|BC|$. (2) $|AC|=|BD|$ (verilen). (3) $[AB]$ ortak olduğundan $ABD\\cong BAC$ (KAK). (4) $m(\\widehat{DAB})=m(\\widehat{ABC})$. (5) Bu açılar bütünler olduğundan $90^\\circ$'dir. Hangi adım hatalıdır?",
+"o": [
+"$4$. adım: Eş üçgenlerde karşılıklı açılar eş olmaz",
+"$1$. adım: Paralelkenarda karşılıklı kenarlar eş olmayabilir",
+"$2$. adım: Köşegenler paralelkenarda hiçbir zaman eş olamaz",
+"$3$. adım: Eşlik KAK ile değil, KKK ile gösterilmelidir",
+"$5$. adım: Paralelkenarda ardışık açılar bütünler değildir"
+],
+"c": 3,
+"a": "(1) ve (2) doğrudur. (3)'te yalnız $[AB]$ ortak olup bir açı eşliği verilmemiştir; $|AB|=|AB|$, $|AD|=|BC|$ ve $|BD|=|AC|$ olduğundan eşlik KKK ile bulunur. Diğer adımlar doğrudur."
+},
+{
+"id": "11-0219",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Bir kenarı $12$ cm, alanı $72\\sqrt{3}$ cm$^2$ olan eşkenar dörtgenin uzun köşegeni kaç cm'dir?",
+"o": [
+"$12\\sqrt{3}$",
+"$24$",
+"$12\\sqrt{2}$",
+"$12$",
+"$6\\sqrt{3}$"
+],
+"c": 0,
+"a": "Alan $12\\cdot12\\cdot\\sin\\alpha=72\\sqrt3$ ise $\\sin\\alpha=\\dfrac{\\sqrt3}{2}$'dir; açılar $60^\\circ$ ve $120^\\circ$'dir. $60^\\circ$'lik açıyı gören köşegen kenara eşit ($12$ cm), uzun köşegen $2\\cdot12\\cdot\\sin60^\\circ=12\\sqrt3$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 159.2\"><line x1=\"24\" y1=\"78.6\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"220\" y2=\"78.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"78.6\" x2=\"122\" y2=\"135.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"135.2\" x2=\"24\" y2=\"78.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"78.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"92.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"78.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"92.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"135.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"149.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0264",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Şekildeki $ABCD$ paralelkenarının alanı $90$ cm$^2$'dir. $E$ noktası $[AB]$ üzerinde $|AE|=2|EB|$ olacak biçimdedir ve $[DE]$ ile $[AC]$, $K$ noktasında kesişmektedir. $EBCK$ dörtgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$15$",
+"$33$",
+"$30$",
+"$78$",
+"$25$"
+],
+"c": 1,
+"a": "$|AK|:|KC|=|AE|:|DC|=2:3$. $A(AEC)=\\dfrac23\\cdot45=30$, $A(AEK)=\\dfrac25\\cdot30=12$. $A(EBCK)=45-12=33$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 272 150.5\"><line x1=\"24\" y1=\"126.5\" x2=\"203.2\" y2=\"126.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"126.5\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"22\" x2=\"68.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"68.8\" y1=\"22\" x2=\"24\" y2=\"126.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"126.5\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"68.8\" y1=\"22\" x2=\"143.5\" y2=\"126.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"126.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"140.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"203.2\" cy=\"126.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"213.2\" y=\"140.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"68.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"58.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"143.5\" cy=\"126.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"153.5\" y=\"140.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"113.6\" cy=\"84.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"103.6\" y=\"79.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "11-0745",
+"konu": "11.2.1",
+"zorluk": 3,
+"s": "Şekildeki $ABCD$ paralelkenarında $|AB|=15$ cm, $|BC|=10$ cm'dir. İç bölgedeki $P$ noktasının $AB$ ve $CD$ doğrularına uzaklıkları sırasıyla $2$ cm ve $4$ cm'dir. $P$'nin $AD$ doğrusuna uzaklığı $BC$ doğrusuna uzaklığının $2$ katı olduğuna göre $AD$ doğrusuna uzaklığı kaç cm'dir?",
+"o": [
+"$4$",
+"$4{,}5$",
+"$9$",
+"$6$",
+"$3$"
+],
+"c": 3,
+"a": "$AB$ kenarına ait yükseklik $2+4=6$, alan $15\\cdot6=90$. $BC$ kenarına ait yükseklik $\\dfrac{90}{10}=9$. Bu uzunluk $2:1$ oranında bölünür: istenen $6$ cm.",
+"sekil": "<svg viewBox=\"0 0 289.5 109\"><line x1=\"24\" y1=\"85\" x2=\"181.5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.5\" y1=\"85\" x2=\"265.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"265.5\" y1=\"22\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"24\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"181.5\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.5\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"265.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"275.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"157\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"167\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+}
+]

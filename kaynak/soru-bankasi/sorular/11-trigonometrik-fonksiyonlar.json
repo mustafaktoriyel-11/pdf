@@ -1,0 +1,967 @@
+[
+{
+"id": "11-0302",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Uzunluğu $90$ cm olan bir sarkaç bir uçtan öbür uca giderken $40^\\circ$'lik açı tarıyor. Sarkacın alt ucundaki nokta bu sırada kaç cm yol alır?",
+"o": [
+"$20\\pi$",
+"$3600$",
+"$10\\pi$",
+"$40\\pi$",
+"$20$"
+],
+"c": 0,
+"a": "$40^\\circ=40\\cdot\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{9}$ radyandır. Yay uzunluğu yarıçap ile radyan ölçüsünün çarpımıdır: $90\\cdot\\dfrac{2\\pi}{9}=20\\pi$ cm.",
+"sekil": "<svg viewBox=\"-53.3 0 260 190.7\"><line x1=\"76.7\" y1=\"22\" x2=\"24\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.7\" y1=\"22\" x2=\"129.3\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 24 166.7 A 154 154 0 0 0 129.3 166.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M 70.2 39.9 A 19 19 0 0 0 83.2 39.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"76.7\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40°</text><circle cx=\"76.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"166.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"180.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"129.3\" cy=\"166.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139.3\" y=\"180.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "11-0303",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Yarıçapı $35$ cm olan bir tekerlek düz yolda kaymadan $2{,}1$ m ilerliyor. Bu sırada tekerlek merkezi etrafında toplam kaç radyan dönmüştür?",
+"o": [
+"$0{,}06$",
+"$\\dfrac{1}{6}$",
+"$6\\pi$",
+"$6$",
+"$3$"
+],
+"c": 3,
+"a": "Tekerleğin aldığı yol, dönen yayın uzunluğuna eşittir. $2{,}1$ m $=210$ cm ve radyan ölçüsü $\\dfrac{210}{35}=6$ olur.",
+"sekil": "<svg viewBox=\"0 0 272 186\"><line x1=\"24\" y1=\"162\" x2=\"248\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"92\" x2=\"182.6\" y2=\"57\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"92\" r=\"70\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "11-0304",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Ölçüsü $-1000^\\circ$ olan yönlü açının esas ölçüsü kaç derecedir?",
+"o": [
+"$80^\\circ$",
+"$-80^\\circ$",
+"$280^\\circ$",
+"$-280^\\circ$",
+"$440^\\circ$"
+],
+"c": 0,
+"a": "Esas ölçü $[0^\\circ,360^\\circ)$ aralığındadır. $-1000^\\circ+3\\cdot360^\\circ=80^\\circ$."
+},
+{
+"id": "11-0307",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekildeki birim çember üzerinde, $\\alpha$ açısının bitim kolundaki $P$ noktası verilmiştir. $\\cos\\alpha$ kaçtır?",
+"o": [
+"$-0{,}36$",
+"$0{,}8$",
+"$0{,}6$",
+"$-0{,}2$",
+"$-0{,}6$"
+],
+"c": 4,
+"a": "$a^2+0{,}8^2=1$ olduğundan $a^2=0{,}36$. $P$ ikinci bölgede olduğu için $\\cos\\alpha=a=-0{,}6$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 118 96\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"114.8,98.4 121.9,96.8 118.3,92\" fill=\"#FF8A1F\"/><text x=\"143.9\" y=\"88.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"83.2\" y2=\"49.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"83.2\" y1=\"49.6\" x2=\"83.2\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"83.2\" y1=\"49.6\" x2=\"130\" y2=\"49.6\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"83.2\" cy=\"49.6\" r=\"3\" fill=\"#141B3F\"/><text x=\"77.8\" y=\"46.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">P(a; 0,8)</text></svg>"
+},
+{
+"id": "11-0308",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde $\\alpha$ açısının bitim kolu birim çemberi $P\\left(-\\dfrac{12}{13},-\\dfrac{5}{13}\\right)$ noktasında kesiyor. Buna göre $\\cot\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{5}{12}$",
+"$-\\dfrac{12}{5}$",
+"$-\\dfrac{12}{13}$",
+"$-\\dfrac{5}{13}$",
+"$\\dfrac{12}{5}$"
+],
+"c": 4,
+"a": "$\\cos\\alpha=-\\dfrac{12}{13}$ ve $\\sin\\alpha=-\\dfrac{5}{13}$ olur. $\\cot\\alpha=\\dfrac{\\cos\\alpha}{\\sin\\alpha}=\\dfrac{12}{5}$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 1 0 111.5 119.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"113.1,123.4 113.3,116.1 107.8,118.4\" fill=\"#FF8A1F\"/><text x=\"123.9\" y=\"85.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"58\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"142\" x2=\"58\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"58\" y1=\"142\" x2=\"130\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"58\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"49.7\" y=\"149.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0310",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$x=4$ (radyan) için $\\sin x$, $\\cos x$ ve $\\tan x$ değerlerinin işaretleri, bu sırayla, aşağıdakilerden hangisidir?",
+"o": [
+"$(-,\\,-,\\,+)$",
+"$(-,\\,+,\\,-)$",
+"$(-,\\,-,\\,-)$",
+"$(+,\\,+,\\,+)$",
+"$(+,\\,-,\\,-)$"
+],
+"c": 0,
+"a": "$\\pi<4<\\dfrac{3\\pi}{2}$ olduğundan açı üçüncü bölgededir. Burada sinüs ve kosinüs negatif, tanjant pozitiftir."
+},
+{
+"id": "11-0318",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde $f(x)=\\cos x$ fonksiyonunun $[-\\pi,2\\pi]$ aralığındaki grafiği verilmiştir. $f$'nin bu aralıktaki sıfırlarının toplamı kaçtır?",
+"o": [
+"$2\\pi$",
+"$3$",
+"$\\dfrac{3\\pi}{2}$",
+"$\\dfrac{5\\pi}{2}$",
+"$0$"
+],
+"c": 2,
+"a": "Grafik $x$ eksenini $-\\dfrac{\\pi}{2}$, $\\dfrac{\\pi}{2}$ ve $\\dfrac{3\\pi}{2}$'de keser. Toplam $\\dfrac{3\\pi}{2}$'dir.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"106\" y1=\"190\" x2=\"106\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"101\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"106,2 103,9 109,9\" fill=\"#141B3F\"/><line x1=\"26\" y1=\"98.5\" x2=\"26\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">−π</text><line x1=\"66\" y1=\"98.5\" x2=\"66\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"69\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π/2</text><line x1=\"186\" y1=\"98.5\" x2=\"186\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"226\" y1=\"98.5\" x2=\"226\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"229\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><line x1=\"103.5\" y1=\"157.7\" x2=\"108.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"101\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"103.5\" y1=\"44.3\" x2=\"108.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"101\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"112\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,157.7 28.8,157.3 31.2,156.5 33.6,155.2 35.2,154 37.2,152.3 38.8,150.7 40.4,148.8 41.6,147.4 42.8,145.8 44,144.1 45.2,142.3 46.4,140.4 47.6,138.5 48.8,136.4 49.6,135 50.8,132.9 51.6,131.4 52.8,129.1 53.6,127.5 54.4,125.9 55.6,123.5 56.4,121.9 57.2,120.2 58,118.5 59.2,116 60,114.2 60.8,112.5 61.6,110.7 62.4,109 63.2,107.2 64,105.4 65.2,102.8 66,101 66.8,99.2 67.6,97.4 68.4,95.7 69.2,93.9 70,92.1 70.8,90.4 72,87.8 72.8,86 73.6,84.3 74.4,82.6 75.2,81 76.4,78.5 77.2,76.9 78,75.3 79.2,72.9 80,71.4 80.8,69.9 82,67.7 82.8,66.3 84,64.2 85.2,62.2 86.4,60.3 87.6,58.5 88.8,56.8 90,55.2 91.2,53.6 92.8,51.8 94.4,50.1 96,48.6 98,47.1 100,45.9 102.4,44.9 105.2,44.4 108,44.5 110.4,45.2 112.8,46.3 114.8,47.7 116.4,49 118.4,50.9 119.6,52.2 121.2,54.1 122.4,55.7 123.6,57.3 124.8,59.1 126,60.9 127.2,62.9 128.4,64.9 129.2,66.3 130.4,68.4 131.2,69.9 132.4,72.2 133.2,73.7 134.4,76.1 135.2,77.7 136,79.3 136.8,81 138,83.5 138.8,85.2 139.6,86.9 140.4,88.6 141.2,90.4 142,92.1 143.2,94.8 144,96.6 144.8,98.3 145.6,100.1 146.4,101.9 147.2,103.7 148,105.4 148.8,107.2 150,109.9 150.8,111.6 151.6,113.4 152.4,115.1 153.2,116.8 154,118.5 155.2,121 156,122.7 156.8,124.3 157.6,125.9 158.8,128.3 159.6,129.8 160.8,132.1 161.6,133.6 162.8,135.7 163.6,137.1 164.8,139.1 166,141.1 167.2,142.9 168.4,144.7 169.6,146.3 170.8,147.9 172.4,149.8 173.6,151.1 175.6,153 177.2,154.3 179.2,155.7 181.6,156.8 184,157.5 186.8,157.6 189.6,157.1 192,156.1 194,154.9 196,153.4 197.6,151.9 199.2,150.2 200.8,148.4 202,146.8 203.2,145.2 204.4,143.5 205.6,141.7 206.8,139.8 208,137.8 209.2,135.7 210,134.3 211.2,132.1 212,130.6 212.8,129.1 214,126.7 214.8,125.1 215.6,123.5 216.8,121 217.6,119.4 218.4,117.7 219.2,116 220,114.2 221.2,111.6 222,109.9 222.8,108.1 223.6,106.3 224.4,104.6 225.2,102.8 226,101 226.8,99.2 228,96.6 228.8,94.8 229.6,93 230.4,91.3 231.2,89.5 232,87.8 232.8,86 234,83.5 234.8,81.8 235.6,80.1 236.4,78.5 237.6,76.1 238.4,74.5 239.2,72.9 240.4,70.6 241.2,69.1 242.4,67 243.2,65.6 244.4,63.5 245.6,61.6 246.8,59.7 248,57.9 249.2,56.2 250.4,54.6 251.6,53.2 253.2,51.3 254.8,49.7 256.8,48 258.4,46.8 260.8,45.5 263.2,44.7 266,44.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0319",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Aşağıdaki kurallarla verilen fonksiyonlardan hangisi tek fonksiyondur?",
+"o": [
+"$f(x)=\\sin x\\cdot\\tan x$",
+"$f(x)=\\cos x+\\tan x$",
+"$f(x)=x\\cdot\\sin x$",
+"$f(x)=\\sin x\\cdot\\cos x$",
+"$f(x)=|\\sin x|$"
+],
+"c": 3,
+"a": "$f(-x)=\\sin(-x)\\cos(-x)=-\\sin x\\cos x=-f(x)$ olduğundan $\\sin x\\cdot\\cos x$ tektir."
+},
+{
+"id": "11-0320",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$f(x)=\\cot x$ fonksiyonunun en geniş tanım kümesi ile görüntü kümesi aşağıdakilerden hangisidir? ($k\\in\\mathbb{Z}$)",
+"o": [
+"Tanım: $\\mathbb{R}-\\{k\\pi\\}$; görüntü: $\\mathbb{R}$",
+"Tanım: $\\mathbb{R}-\\{2k\\pi\\}$; görüntü: $\\mathbb{R}$",
+"Tanım: $\\mathbb{R}-\\left\\{\\dfrac{\\pi}{2}+k\\pi\\right\\}$; görüntü: $\\mathbb{R}$",
+"Tanım: $\\mathbb{R}$; görüntü: $[-1,1]$",
+"Tanım: $\\mathbb{R}-\\{k\\pi\\}$; görüntü: $[-1,1]$"
+],
+"c": 0,
+"a": "$\\cot x=\\dfrac{\\cos x}{\\sin x}$, $\\sin x=0$ yani $x=k\\pi$ iken tanımsızdır. Her gerçek değeri alır."
+},
+{
+"id": "11-0321",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde $f(x)=\\sin x$ fonksiyonunun grafiği verilmiştir. $[0,2\\pi]$ aralığında $f$ aşağıdaki aralıkların hangisinde azalandır?",
+"o": [
+"$(\\pi,2\\pi)$",
+"$(0,\\pi)$",
+"$\\left(0,\\dfrac{\\pi}{2}\\right)$",
+"$\\left(\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right)$",
+"$\\left(\\dfrac{3\\pi}{2},2\\pi\\right)$"
+],
+"c": 3,
+"a": "Grafik $x=\\dfrac{\\pi}{2}$'den $x=\\dfrac{3\\pi}{2}$'ye kadar aşağı iner; $f$ bu aralıkta azalandır.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0332",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde $g(x)=k\\cdot\\cos x$ fonksiyonunun grafiği verilmiştir. $k$ kaçtır?",
+"o": [
+"$-2$",
+"$-\\dfrac12$",
+"$-4$",
+"$4$",
+"$2$"
+],
+"c": 0,
+"a": "$\\cos0=1$ olduğundan $g(0)=k$'dir. Grafikte $g(0)=-2$ olduğundan $k=-2$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"160.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"47.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"89\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"203\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,157.7 28,157.6 30,157.4 32,157 34,156.4 36,155.7 37.6,155.1 39.6,154.1 41.2,153.2 42.8,152.3 44.4,151.2 45.6,150.4 47.2,149.2 48.4,148.2 50,146.8 51.2,145.8 52.4,144.7 53.6,143.5 54.8,142.3 56,141.1 57.2,139.8 58.4,138.5 59.6,137.1 60.4,136.2 61.6,134.8 62.8,133.3 63.6,132.4 64.8,130.9 65.6,129.8 66.8,128.3 67.6,127.3 68.8,125.7 69.6,124.6 70.8,123 71.6,121.9 72.4,120.8 73.6,119.1 74.4,117.9 75.2,116.8 76.4,115.1 77.2,113.9 78,112.8 79.2,111 80,109.9 80.8,108.7 81.6,107.5 82.8,105.7 83.6,104.6 84.4,103.4 85.2,102.2 86.4,100.4 87.2,99.2 88,98 88.8,96.8 90,95.1 90.8,93.9 91.6,92.7 92.4,91.6 93.6,89.8 94.4,88.6 95.2,87.5 96,86.3 97.2,84.6 98,83.5 98.8,82.4 100,80.7 100.8,79.6 102,78 102.8,76.9 103.6,75.8 104.8,74.2 105.6,73.2 106.8,71.6 108,70.1 108.8,69.1 110,67.7 110.8,66.7 112,65.3 113.2,64 114.4,62.6 115.2,61.8 116.4,60.5 117.6,59.3 118.8,58.1 120.4,56.6 121.6,55.5 122.8,54.5 124,53.5 125.6,52.2 127.2,51.1 128.4,50.2 130,49.2 131.6,48.3 133.2,47.5 135.2,46.6 136.8,46 138.8,45.3 140.8,44.9 142.8,44.5 144.8,44.4 147.2,44.4 149.2,44.5 151.2,44.9 153.2,45.3 155.2,46 156.8,46.6 158.8,47.5 160.4,48.3 162,49.2 163.6,50.2 164.8,51.1 166.4,52.2 168,53.5 169.2,54.5 170.4,55.5 171.6,56.6 173.2,58.1 174.4,59.3 175.6,60.5 176.8,61.8 177.6,62.6 178.8,64 180,65.3 181.2,66.7 182,67.7 183.2,69.1 184,70.1 185.2,71.6 186.4,73.2 187.2,74.2 188.4,75.8 189.2,76.9 190,78 191.2,79.6 192,80.7 193.2,82.4 194,83.5 194.8,84.6 196,86.3 196.8,87.5 197.6,88.6 198.4,89.8 199.6,91.6 200.4,92.7 201.2,93.9 202,95.1 203.2,96.8 204,98 204.8,99.2 205.6,100.4 206.8,102.2 207.6,103.4 208.4,104.6 209.2,105.7 210.4,107.5 211.2,108.7 212,109.9 212.8,111 214,112.8 214.8,113.9 215.6,115.1 216.8,116.8 217.6,117.9 218.4,119.1 219.6,120.8 220.4,121.9 221.2,123 222.4,124.6 223.2,125.7 224.4,127.3 225.2,128.3 226.4,129.8 227.2,130.9 228.4,132.4 229.2,133.3 230.4,134.8 231.6,136.2 232.4,137.1 233.6,138.5 234.8,139.8 236,141.1 237.2,142.3 238.4,143.5 239.6,144.7 240.8,145.8 242,146.8 243.6,148.2 244.8,149.2 246.4,150.4 247.6,151.2 249.2,152.3 250.8,153.2 252.4,154.1 254.4,155.1 256,155.7 258,156.4 260,157 262,157.4 264,157.6 266,157.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0333",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$g(x)=\\sin x+s$ fonksiyonunun en küçük değeri $-5$'tir. Buna göre $g$'nin en büyük değeri kaçtır?",
+"o": [
+"$5$",
+"$-3$",
+"$-4$",
+"$3$",
+"$-7$"
+],
+"c": 1,
+"a": "$\\sin x$'in en küçük değeri $-1$ olduğundan $s-1=-5$ ve $s=-4$. En büyük değer $s+1=-3$'tür."
+},
+{
+"id": "11-0334",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde $m>0$ olmak üzere $g(x)=\\cos mx$ fonksiyonunun grafiği verilmiştir. $m$ kaçtır?",
+"o": [
+"$2$",
+"$1$",
+"$\\dfrac12$",
+"$\\pi$",
+"$4$"
+],
+"c": 0,
+"a": "Grafik bir tam devrini $\\pi$ birimde tamamlar. $\\dfrac{2\\pi}{m}=\\pi$ olduğundan $m=2$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,44.3 29.2,45.1 31.6,46.8 33.6,48.8 35.6,51.3 36.8,53.2 38.4,55.9 39.6,58.1 40.8,60.5 42,63.1 42.8,64.9 44,67.7 44.8,69.6 46,72.7 46.8,74.7 47.6,76.9 48.4,79 49.6,82.4 50.4,84.6 51.2,86.9 52,89.2 52.8,91.5 53.6,93.9 54.4,96.3 55.2,98.6 56,101 56.8,103.4 57.6,105.7 58.4,108.1 59.2,110.5 60.4,113.9 61.2,116.2 62,118.5 62.8,120.8 63.6,123 64.4,125.1 65.6,128.3 66.4,130.4 67.2,132.4 68.4,135.3 69.2,137.1 70.4,139.8 71.6,142.3 72.8,144.7 74,146.8 75.6,149.5 76.8,151.2 78.8,153.7 80.8,155.6 83.6,157.2 86.8,157.6 90,156.4 92.4,154.5 94.4,152.3 96,150.1 97.2,148.2 98.8,145.4 100,143.1 101.2,140.6 102,138.9 103.2,136.2 104,134.3 105.2,131.4 106,129.3 107.2,126.2 108,124 108.8,121.9 109.6,119.6 110.4,117.4 111.2,115.1 112,112.8 113.2,109.3 114,106.9 114.8,104.6 115.6,102.2 116.4,99.8 117.2,97.4 118,95.1 118.8,92.7 119.6,90.4 120.4,88.1 121.2,85.8 122,83.5 122.8,81.2 124,78 124.8,75.8 125.6,73.7 126.8,70.6 127.6,68.7 128.4,66.7 129.6,64 130.8,61.4 132,58.9 133.2,56.6 134.4,54.5 135.6,52.5 137.2,50.2 139.2,47.9 141.6,45.8 144.4,44.5 147.6,44.5 150.4,45.8 152.8,47.9 154.8,50.2 156.4,52.5 157.6,54.5 158.8,56.6 160,58.9 161.2,61.4 162.4,64 163.6,66.7 164.4,68.7 165.2,70.6 166.4,73.7 167.2,75.8 168,78 169.2,81.2 170,83.5 170.8,85.8 171.6,88.1 172.4,90.4 173.2,92.7 174,95.1 174.8,97.4 175.6,99.8 176.4,102.2 177.2,104.6 178,106.9 178.8,109.3 180,112.8 180.8,115.1 181.6,117.4 182.4,119.6 183.2,121.9 184,124.1 184.8,126.2 186,129.3 186.8,131.4 188,134.3 188.8,136.2 190,138.9 190.8,140.6 192,143.1 193.2,145.4 194.8,148.2 196,150.1 197.6,152.3 199.6,154.5 202,156.4 205.2,157.6 208.4,157.2 211.2,155.6 213.2,153.7 215.2,151.2 216.4,149.5 218,146.8 219.2,144.7 220.4,142.3 221.6,139.8 222.8,137.1 223.6,135.3 224.8,132.4 225.6,130.4 226.4,128.3 227.6,125.1 228.4,123 229.2,120.7 230,118.5 230.8,116.2 231.6,113.9 232.8,110.4 233.6,108.1 234.4,105.7 235.2,103.4 236,101 236.8,98.6 237.6,96.3 238.4,93.9 239.2,91.5 240,89.2 240.8,86.9 241.6,84.6 242.4,82.4 243.6,79 244.4,76.9 245.2,74.7 246,72.7 247.2,69.6 248,67.7 249.2,64.9 250,63.1 251.2,60.5 252.4,58.1 253.6,55.9 255.2,53.2 256.4,51.3 258.4,48.8 260.4,46.8 262.8,45.1 266,44.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0335",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekilde grafiği verilen fonksiyonun kuralı aşağıdakilerden hangisidir?",
+"o": [
+"$y=\\cos x-2$",
+"$y=\\cos x-1$",
+"$y=\\sin x-1$",
+"$y=-\\cos x-1$",
+"$y=\\cos x+1$"
+],
+"c": 1,
+"a": "Grafik $x=0$'da en büyük değeri olan $0$'ı, $x=\\pi$'de $-2$'yi alır. Bu, $\\cos x$'in $1$ birim aşağı ötelenmişidir.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"143.5\" x2=\"28.5\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"146.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"22\" y1=\"58.5\" x2=\"276\" y2=\"58.5\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"69.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,58.5 273,55.5 273,61.5\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"56\" x2=\"86\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"56\" x2=\"146\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"56\" x2=\"206\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"56\" x2=\"266\" y2=\"61\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"70.5\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><text x=\"278\" y=\"52.5\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,58.5 27.6,58.5 29.6,58.7 31.2,58.9 32.8,59.2 34.8,59.6 36.4,60.1 38,60.6 39.6,61.2 41.2,61.8 42.4,62.4 44,63.1 45.2,63.8 46.8,64.6 48,65.4 49.6,66.4 50.8,67.1 52,68 53.2,68.8 54.4,69.7 55.6,70.6 56.8,71.6 58,72.6 59.2,73.6 60.4,74.6 61.2,75.3 62.4,76.4 63.6,77.5 64.8,78.6 65.6,79.4 66.8,80.5 67.6,81.3 68.8,82.5 69.6,83.3 70.8,84.5 71.6,85.4 72.8,86.6 73.6,87.4 74.8,88.7 75.6,89.6 76.8,90.9 77.6,91.7 78.8,93 79.6,93.9 80.4,94.8 81.6,96.1 82.4,97 83.2,97.9 84.4,99.2 85.2,100.1 86.4,101.4 87.2,102.3 88,103.2 89.2,104.6 90,105.4 90.8,106.3 92,107.6 92.8,108.5 94,109.8 94.8,110.7 95.6,111.6 96.8,112.9 97.6,113.7 98.8,115 99.6,115.8 100.8,117.1 101.6,117.9 102.8,119.1 103.6,119.9 104.8,121.1 106,122.2 106.8,123 108,124.1 108.8,124.9 110,126 111.2,127 112.4,128.1 113.6,129.1 114.4,129.8 115.6,130.7 116.8,131.7 118,132.6 119.2,133.5 120.8,134.6 122,135.4 123.2,136.2 124.4,136.9 126,137.8 127.2,138.5 128.8,139.3 130.4,140 131.6,140.5 133.2,141.1 134.8,141.7 136.4,142.2 138,142.6 140,143 141.6,143.2 143.2,143.4 145.2,143.5 146.8,143.5 148.8,143.4 150.4,143.2 152,143 154,142.6 155.6,142.2 157.2,141.7 158.8,141.1 160.4,140.5 161.6,140 163.2,139.3 164.8,138.5 166,137.8 167.6,136.9 168.8,136.2 170,135.4 171.2,134.6 172.8,133.5 174,132.6 175.2,131.7 176.4,130.7 177.6,129.8 178.4,129.1 179.6,128.1 180.8,127 182,126 183.2,124.9 184,124.1 185.2,123 186,122.2 187.2,121.1 188.4,119.9 189.2,119.1 190.4,117.9 191.2,117.1 192.4,115.8 193.2,115 194.4,113.7 195.2,112.9 196.4,111.6 197.2,110.7 198,109.8 199.2,108.5 200,107.6 201.2,106.3 202,105.4 202.8,104.6 204,103.2 204.8,102.3 205.6,101.4 206.8,100.1 207.6,99.2 208.8,97.9 209.6,97 210.4,96.1 211.6,94.8 212.4,93.9 213.2,93 214.4,91.7 215.2,90.9 216.4,89.6 217.2,88.7 218.4,87.4 219.2,86.6 220.4,85.4 221.2,84.5 222.4,83.3 223.2,82.5 224.4,81.3 225.2,80.5 226.4,79.4 227.2,78.6 228.4,77.5 229.6,76.4 230.8,75.3 231.6,74.6 232.8,73.6 234,72.6 235.2,71.6 236.4,70.6 237.6,69.7 238.8,68.8 240,68 241.2,67.1 242.4,66.4 244,65.4 245.2,64.6 246.8,63.8 248,63.1 249.6,62.4 250.8,61.8 252.4,61.2 254,60.6 255.6,60.1 257.2,59.6 259.2,59.2 260.8,58.9 262.4,58.7 264.4,58.5 266,58.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0346",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$f(x)=2-5\\cos x$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$[-3,7]$",
+"$[-5,5]$",
+"$[-7,3]$",
+"$[1,3]$",
+"$[2,7]$"
+],
+"c": 0,
+"a": "$-1\\le\\cos x\\le1$ olduğundan $-5\\le-5\\cos x\\le5$ ve $-3\\le f(x)\\le7$."
+},
+{
+"id": "11-0347",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$f(x)=3\\sin 2x-4$ fonksiyonunun en büyük değeri ile en küçük değerinin çarpımı kaçtır?",
+"o": [
+"$7$",
+"$-20$",
+"$-9$",
+"$-7$",
+"$6$"
+],
+"c": 0,
+"a": "$\\sin 2x$, $[-1,1]$ değerlerini alır. En büyük değer $-1$, en küçük $-7$; çarpım $7$'dir."
+},
+{
+"id": "11-0348",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$f(x)=\\tan 2x$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir? ($k\\in\\mathbb{Z}$)",
+"o": [
+"$\\mathbb{R}-\\left\\{\\pi+2k\\pi\\right\\}$",
+"$\\mathbb{R}-\\left\\{\\dfrac{\\pi}{4}+k\\pi\\right\\}$",
+"$\\mathbb{R}-\\left\\{\\dfrac{k\\pi}{2}\\right\\}$",
+"$\\mathbb{R}-\\left\\{\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}\\right\\}$",
+"$\\mathbb{R}-\\left\\{\\dfrac{\\pi}{2}+k\\pi\\right\\}$"
+],
+"c": 3,
+"a": "$\\cos 2x=0$ iken tanımsızdır: $2x=\\dfrac{\\pi}{2}+k\\pi$, yani $x=\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}$."
+},
+{
+"id": "11-0621",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "$f(x)=3\\sin\\dfrac{x}{2}$ fonksiyonunun $[0,6\\pi]$ aralığında kaç sıfırı vardır?",
+"o": [
+"$13$",
+"$2$",
+"$4$",
+"$7$",
+"$3$"
+],
+"c": 2,
+"a": "$\\sin\\dfrac{x}{2}=0$ için $\\dfrac{x}{2}=k\\pi$, yani $x=2k\\pi$ olur. Aralıktaki sıfırlar $0$, $2\\pi$, $4\\pi$ ve $6\\pi$'dir."
+},
+{
+"id": "11-0770",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekildeki birim çember üzerinde $K$, $L$, $M$, $N$ ve $R$ noktaları işaretlenmiştir. Bitim kolu bu noktalardan hangisinden geçen $x$ açısı için $\\sin x<0$ ve $\\tan x>0$ olur?",
+"o": [
+"$L$",
+"$R$",
+"$N$",
+"$M$",
+"$K$"
+],
+"c": 3,
+"a": "$\\sin x<0$ için nokta yatay eksenin altında olmalı; $\\tan x>0$ için apsis de negatif olmalıdır. Üçüncü bölgedeki nokta $M$'dir.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><circle cx=\"189.8\" cy=\"61.9\" r=\"3\" fill=\"#141B3F\"/><text x=\"196.6\" y=\"60.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"103.3\" cy=\"38.7\" r=\"3\" fill=\"#141B3F\"/><text x=\"100.2\" y=\"30.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"70.2\" cy=\"162.1\" r=\"3\" fill=\"#141B3F\"/><text x=\"63.4\" y=\"171.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"189.8\" cy=\"162.1\" r=\"3\" fill=\"#141B3F\"/><text x=\"196.6\" y=\"171.9\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text><circle cx=\"56.7\" cy=\"85.3\" r=\"3\" fill=\"#141B3F\"/><text x=\"48.2\" y=\"86.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">R</text></svg>"
+},
+{
+"id": "11-0771",
+"konu": "11.3.1",
+"zorluk": 1,
+"s": "Şekildeki birim çemberde $\\alpha$ açısının bitim kolu $P$ noktasından geçmektedir. $0^\\circ\\le x<360^\\circ$ olmak üzere $\\sin x=-\\sin\\alpha$ ve $\\cos x=\\cos\\alpha$ eşitliklerini sağlayan $x$ kaç derecedir?",
+"o": [
+"$215^\\circ$",
+"$125^\\circ$",
+"$145^\\circ$",
+"$325^\\circ$",
+"$55^\\circ$"
+],
+"c": 3,
+"a": "Sinüs işaret değiştirip kosinüs aynı kaldığından aranan nokta $P$'nin yatay eksene göre simetriğidir: $x=360^\\circ-35^\\circ=325^\\circ$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 146.4 100.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"144.1,97.3 145.5,104.4 150.4,101\" fill=\"#FF8A1F\"/><text x=\"159.6\" y=\"106.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><line x1=\"130\" y1=\"112\" x2=\"193.9\" y2=\"67.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"193.9\" cy=\"67.3\" r=\"3\" fill=\"#141B3F\"/><text x=\"201.3\" y=\"66.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0305",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Ölçüsü $-\\dfrac{47\\pi}{5}$ radyan olan yönlü açının esas ölçüsü kaç radyandır?",
+"o": [
+"$\\dfrac{13\\pi}{5}$",
+"$\\dfrac{3\\pi}{5}$",
+"$\\dfrac{2\\pi}{5}$",
+"$-\\dfrac{7\\pi}{5}$",
+"$\\dfrac{7\\pi}{5}$"
+],
+"c": 1,
+"a": "$[0,2\\pi)$ aralığına gelene dek $2\\pi$'nin katı eklenir: $-\\dfrac{47\\pi}{5}+10\\pi=\\dfrac{3\\pi}{5}$."
+},
+{
+"id": "11-0306",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Bir duvar saati $14.00$'ten aynı gün $19.40$'a kadar çalışıyor. Bu sürede yelkovanın taradığı yönlü açının esas ölçüsü kaç radyandır? (Pozitif yön saat yönünün tersidir.)",
+"o": [
+"$\\dfrac{34\\pi}{3}$",
+"$\\dfrac{\\pi}{3}$",
+"$\\dfrac{2\\pi}{3}$",
+"$-\\dfrac{4\\pi}{3}$",
+"$\\dfrac{4\\pi}{3}$"
+],
+"c": 2,
+"a": "Süre $5$ saat $40$ dakikadır: $5$ tam tur ve $\\dfrac23$ tur. Yelkovan saat yönünde döndüğünden kalan açı $-\\dfrac{4\\pi}{3}$, esas ölçüsü $-\\dfrac{4\\pi}{3}+2\\pi=\\dfrac{2\\pi}{3}$ olur."
+},
+{
+"id": "11-0309",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekildeki birim çember üzerinde bulunan $P$ noktası ikinci bölgededir ve ordinatı, apsisinin $-2$ katıdır. $\\alpha$ açısı için $\\sin\\alpha-\\cos\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{3\\sqrt5}{5}$",
+"$-\\dfrac{3\\sqrt5}{5}$",
+"$\\dfrac{\\sqrt5}{5}$",
+"$\\dfrac{3}{5}$",
+"$3$"
+],
+"c": 0,
+"a": "$P(-k,2k)$, $k>0$ olsun. $k^2+4k^2=1$ ise $k=\\dfrac{1}{\\sqrt5}$. $\\sin\\alpha-\\cos\\alpha=2k-(-k)=3k=\\dfrac{3\\sqrt5}{5}$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 121.1 94.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"117.5,95.9 124.8,95.6 122.1,90.3\" fill=\"#FF8A1F\"/><text x=\"146.3\" y=\"89.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"95.1\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.1\" y1=\"42.2\" x2=\"95.1\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"95.1\" y1=\"42.2\" x2=\"130\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"95.1\" cy=\"42.2\" r=\"3\" fill=\"#141B3F\"/><text x=\"91.1\" y=\"38.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0311",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde bitim kolu dördüncü bölgede olan $\\alpha$ açısı için $\\tan\\alpha=-\\dfrac43$'tür. Buna göre $5\\sin\\alpha+10\\cos\\alpha$ kaçtır?",
+"o": [
+"$-10$",
+"$-2$",
+"$5$",
+"$2$",
+"$10$"
+],
+"c": 3,
+"a": "Dördüncü bölgede $\\sin\\alpha<0$, $\\cos\\alpha>0$ olur. $\\sin\\alpha=-\\dfrac45$, $\\cos\\alpha=\\dfrac35$ ve $5\\sin\\alpha+10\\cos\\alpha=-4+6=2$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 1 0 142 128\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"145.2,125.6 138.1,127.2 141.7,132\" fill=\"#FF8A1F\"/><text x=\"102.3\" y=\"102.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"176.8\" y2=\"174.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"176.8\" y1=\"174.4\" x2=\"176.8\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"176.8\" y1=\"174.4\" x2=\"130\" y2=\"174.4\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"176.8\" cy=\"174.4\" r=\"3\" fill=\"#141B3F\"/><text x=\"182.2\" y=\"185.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0312",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$a=\\sin200^\\circ$, $b=\\cos200^\\circ$ ve $c=\\tan200^\\circ$ olsun. Şekildeki birim çemberden yararlanarak yapılan doğru sıralama hangisidir?",
+"o": [
+"$a<b<c$",
+"$c<a<b$",
+"$b<a<c$",
+"$b<c<a$",
+"$a<c<b$"
+],
+"c": 2,
+"a": "Açı üçüncü bölgededir: $a$ ve $b$ negatif, $c$ pozitiftir. $P$ noktası yatay eksene daha yakın olduğundan $|b|>|a|$, dolayısıyla $b<a<c$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 1 0 111.2 118.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"112.6,122.6 113.1,115.3 107.5,117.4\" fill=\"#FF8A1F\"/><text x=\"124.6\" y=\"85.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">200°</text><line x1=\"130\" y1=\"112\" x2=\"56.7\" y2=\"138.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"56.7\" y1=\"138.7\" x2=\"56.7\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"56.7\" y1=\"138.7\" x2=\"130\" y2=\"138.7\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"56.7\" cy=\"138.7\" r=\"3\" fill=\"#141B3F\"/><text x=\"48.2\" y=\"145.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0313",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekildeki birim çemberde $\\alpha$ açısına karşılık gelen nokta $P(a,b)$'dir. $\\sin(\\pi+\\alpha)+\\cos(-\\alpha)-\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)$ ifadesi neye eşittir?",
+"o": [
+"$-a-2b$",
+"$a$",
+"$-a$",
+"$-b$",
+"$a-2b$"
+],
+"c": 4,
+"a": "Simetriden $\\sin(\\pi+\\alpha)=-b$, $\\cos(-\\alpha)=a$ ve $\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=b$ olur. Toplam: $-b+a-b=a-2b$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 146.4 100.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"144.1,97.3 145.5,104.4 150.4,101\" fill=\"#FF8A1F\"/><text x=\"159.6\" y=\"106.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"130\" y1=\"112\" x2=\"193.9\" y2=\"67.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.9\" y1=\"67.3\" x2=\"193.9\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"193.9\" y1=\"67.3\" x2=\"130\" y2=\"67.3\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"193.9\" cy=\"67.3\" r=\"3\" fill=\"#141B3F\"/><text x=\"201.3\" y=\"66.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P(a, b)</text></svg>"
+},
+{
+"id": "11-0314",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekildeki $P$ noktasının $y$ eksenine göre simetriği $Q$, orijine göre simetriği $R$'dir. $Q$ ve $R$ noktalarına karşılık gelen açılar sırasıyla $\\beta$ ve $\\gamma$ ise $\\sin\\beta+\\cos\\gamma$ kaçtır?",
+"o": [
+"$1{,}24$",
+"$0{,}68$",
+"$0$",
+"$-0{,}56$",
+"$-1{,}24$"
+],
+"c": 1,
+"a": "$Q(-0{,}28;\\,0{,}96)$ ve $R(-0{,}28;\\,-0{,}96)$ olur. $\\sin\\beta=0{,}96$, $\\cos\\gamma=-0{,}28$ ve toplam $0{,}68$'dir.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><line x1=\"130\" y1=\"112\" x2=\"151.8\" y2=\"37.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"151.8\" y1=\"37.1\" x2=\"151.8\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"151.8\" y1=\"37.1\" x2=\"130\" y2=\"37.1\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"151.8\" cy=\"37.1\" r=\"3\" fill=\"#141B3F\"/><text x=\"154.4\" y=\"28.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P(0,28; 0,96)</text></svg>"
+},
+{
+"id": "11-0315",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$[0,2\\pi]$ aralığındaki kaç farklı $x$ değeri için $\\tan x+\\cot x$ ifadesi tanımsızdır?",
+"o": [
+"$5$",
+"$4$",
+"$0$",
+"$2$",
+"$3$"
+],
+"c": 0,
+"a": "$\\tan x$, $\\cos x=0$ iken ($\\dfrac{\\pi}{2}$, $\\dfrac{3\\pi}{2}$); $\\cot x$, $\\sin x=0$ iken ($0$, $\\pi$, $2\\pi$) tanımsızdır. Toplam $5$ değer vardır."
+},
+{
+"id": "11-0322",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$(0,2\\pi)$ aralığının aşağıdaki alt aralıklarından hangisinde $\\sin x$ azalan, $\\cos x$ ise artandır?",
+"o": [
+"$\\left(0,\\dfrac{\\pi}{2}\\right)$",
+"$(\\pi,2\\pi)$",
+"$\\left(\\dfrac{\\pi}{2},\\pi\\right)$",
+"$\\left(\\dfrac{3\\pi}{2},2\\pi\\right)$",
+"$\\left(\\pi,\\dfrac{3\\pi}{2}\\right)$"
+],
+"c": 4,
+"a": "$\\sin x$, $\\left(\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right)$ aralığında azalan; $\\cos x$, $(\\pi,2\\pi)$ aralığında artandır. Ortak kısım $\\left(\\pi,\\dfrac{3\\pi}{2}\\right)$ olur."
+},
+{
+"id": "11-0323",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\sin x$ grafiği verilmiştir. $[0,2\\pi]$ üzerinde $g(x)=|\\sin x|$'in en büyük değerini aldığı $x$'lerin toplamı $p$, en küçük değerini aldığı $x$'lerin toplamı $r$'dir. $p+r$ kaçtır?",
+"o": [
+"$3\\pi$",
+"$2\\pi$",
+"$5\\pi$",
+"$\\pi$",
+"$4\\pi$"
+],
+"c": 2,
+"a": "$g$'nin en büyük değeri $\\dfrac{\\pi}{2}$ ve $\\dfrac{3\\pi}{2}$'de, en küçük değeri $0$, $\\pi$ ve $2\\pi$'dedir. $p=2\\pi$, $r=3\\pi$ ve $p+r=5\\pi$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0324",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Gerçek sayılarda tanımlı $f$ fonksiyonunun esas periyodu (en küçük pozitif $T$) $4$'tür. Şekilde $[0,8]$ aralığındaki grafiği verilmiştir. Buna göre $f(50)+f(-7)$ kaçtır?",
+"o": [
+"$4$",
+"$2$",
+"$5$",
+"$6$",
+"$-2$"
+],
+"c": 3,
+"a": "$50=12\\cdot4+2$ olduğundan $f(50)=f(2)=2$. $-7=-2\\cdot4+1$ olduğundan $f(-7)=f(1)=4$. Toplam $6$'dır.",
+"sekil": "<svg viewBox=\"0 0 302 182\"><path d=\"M26 166V16M51 166V16M76 166V16M101 166V16M126 166V16M151 166V16M176 166V16M201 166V16M226 166V16M251 166V16M276 166V16M26 166H276M26 141H276M26 116H276M26 91H276M26 66H276M26 41H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"138.5\" x2=\"26\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"76\" y1=\"138.5\" x2=\"76\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"76\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"101\" y1=\"138.5\" x2=\"101\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"101\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"126\" y1=\"138.5\" x2=\"126\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"126\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"151\" y1=\"138.5\" x2=\"151\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"151\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"176\" y1=\"138.5\" x2=\"176\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"201\" y1=\"138.5\" x2=\"201\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"226\" y1=\"138.5\" x2=\"226\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"226\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"251\" y1=\"138.5\" x2=\"251\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"276\" y1=\"138.5\" x2=\"276\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"48.5\" y1=\"166\" x2=\"53.5\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"169\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"48.5\" y1=\"116\" x2=\"53.5\" y2=\"116\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"119\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"48.5\" y1=\"91\" x2=\"53.5\" y2=\"91\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"48.5\" y1=\"66\" x2=\"53.5\" y2=\"66\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"69\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"48.5\" y1=\"41\" x2=\"53.5\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"44\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"48.5\" y1=\"16\" x2=\"53.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"22\" y1=\"141\" x2=\"286\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"51\" y1=\"170\" x2=\"51\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"46\" y=\"152\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,141 283,138 283,144\" fill=\"#141B3F\"/><polygon points=\"51,2 48,9 54,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"135\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"57\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"51,116 76,41 101,91 126,141 151,116 176,41 201,91 226,141 251,116\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0325",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\sin x$ grafiği verilmiştir. Bu grafik en az kaç birim sağa ötelenirse $y=\\cos x$ grafiği elde edilir?",
+"o": [
+"$\\dfrac{\\pi}{4}$",
+"$2\\pi$",
+"$\\dfrac{3\\pi}{2}$",
+"$\\pi$",
+"$\\dfrac{\\pi}{2}$"
+],
+"c": 2,
+"a": "$\\cos x$, $\\sin x$ grafiğinin $\\dfrac{\\pi}{2}$ birim sola ötelenmişidir. Periyot $2\\pi$ olduğundan bu, $2\\pi-\\dfrac{\\pi}{2}=\\dfrac{3\\pi}{2}$ birim sağa ötelemeye denktir.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0326",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde bir kısmı verilen basamak fonksiyonu $f$, her $x$ için $f(x+3)=f(x)$ eşitliğini sağlıyor. Buna göre $f(16)-f(-4)$ kaçtır?",
+"o": [
+"$0$",
+"$-4$",
+"$-2$",
+"$4$",
+"$3$"
+],
+"c": 1,
+"a": "$f(16)=f(1)=-1$ ve $f(-4)=f(2)=3$ olur (içi dolu noktalar). Fark $-1-3=-4$'tür.",
+"sekil": "<svg viewBox=\"0 0 302 219.5\"><path d=\"M26 203.5V16M57.2 203.5V16M88.5 203.5V16M119.8 203.5V16M151 203.5V16M182.2 203.5V16M213.5 203.5V16M244.8 203.5V16M276 203.5V16M26 203.5H276M26 172.2H276M26 141H276M26 109.8H276M26 78.5H276M26 47.2H276M26 16H276\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"26\" y1=\"138.5\" x2=\"26\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">−1</text><line x1=\"88.5\" y1=\"138.5\" x2=\"88.5\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"88.5\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"119.8\" y1=\"138.5\" x2=\"119.8\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"119.8\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"151\" y1=\"138.5\" x2=\"151\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"151\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"182.2\" y1=\"138.5\" x2=\"182.2\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.2\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"213.5\" y1=\"138.5\" x2=\"213.5\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"213.5\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"244.8\" y1=\"138.5\" x2=\"244.8\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"244.8\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"276\" y1=\"138.5\" x2=\"276\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"276\" y=\"153\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"54.8\" y1=\"203.5\" x2=\"59.8\" y2=\"203.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"206.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"54.8\" y1=\"172.2\" x2=\"59.8\" y2=\"172.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"175.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"54.8\" y1=\"109.8\" x2=\"59.8\" y2=\"109.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"112.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"54.8\" y1=\"78.5\" x2=\"59.8\" y2=\"78.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"81.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"54.8\" y1=\"47.2\" x2=\"59.8\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"50.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"54.8\" y1=\"16\" x2=\"59.8\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"53.2\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"22\" y1=\"141\" x2=\"286\" y2=\"141\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"57.2\" y1=\"207.5\" x2=\"57.2\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"52.2\" y=\"152\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"290,141 283,138 283,144\" fill=\"#141B3F\"/><polygon points=\"57.2,2 54.2,9 60.2,9\" fill=\"#141B3F\"/><text x=\"288\" y=\"135\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"63.2\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"57.2,78.5 88.5,78.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"88.5,172.2 119.8,172.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"119.8,47.2 151,47.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"151,78.5 182.2,78.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"182.2,172.2 213.5,172.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"213.5,47.2 244.8,47.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"57.2\" cy=\"78.5\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"88.5\" cy=\"172.2\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"119.8\" cy=\"47.2\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"151\" cy=\"78.5\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"182.2\" cy=\"172.2\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"213.5\" cy=\"47.2\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"88.5\" cy=\"78.5\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"119.8\" cy=\"172.2\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"151\" cy=\"47.2\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"182.2\" cy=\"78.5\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"213.5\" cy=\"172.2\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"244.8\" cy=\"47.2\" r=\"3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/></svg>"
+},
+{
+"id": "11-0327",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$f(x)=\\cos x$ fonksiyonu aşağıdaki aralıkların hangisine kısıtlanırsa bire bir olur?",
+"o": [
+"$[-\\pi,\\pi]$",
+"$\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$",
+"$\\left[0,\\dfrac{3\\pi}{2}\\right]$",
+"$\\left[\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right]$",
+"$[\\pi,2\\pi]$"
+],
+"c": 4,
+"a": "$\\cos x$, $[\\pi,2\\pi]$ aralığında $-1$'den $1$'e sürekli artar; her değeri yalnız bir kez alır."
+},
+{
+"id": "11-0328",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$f:\\left[\\dfrac{\\pi}{2},\\dfrac{7\\pi}{6}\\right]\\to B$, $f(x)=\\sin x$ fonksiyonu örtendir. Şekilde $y=\\sin x$ grafiği verildiğine göre $B$ kümesi hangisidir?",
+"o": [
+"$\\left[-\\dfrac12,\\,1\\right]$",
+"$\\left[\\dfrac12,\\,1\\right]$",
+"$[-1,\\,1]$",
+"$\\left[-\\dfrac{\\sqrt3}{2},\\,1\\right]$",
+"$\\left[-\\dfrac12,\\,0\\right]$"
+],
+"c": 0,
+"a": "Bu aralıkta $\\sin x$ azalır: $\\sin\\dfrac{\\pi}{2}=1$, $\\sin\\dfrac{7\\pi}{6}=-\\dfrac12$. Örten olması için $B=\\left[-\\dfrac12,1\\right]$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0336",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekildeki grafik aşağıdaki fonksiyonlardan hangisine aittir?",
+"o": [
+"$y=3\\sin\\dfrac{x}{2}$",
+"$y=3\\cos 2x$",
+"$y=2\\sin 3x$",
+"$y=3\\sin 2x$",
+"$y=6\\sin 2x$"
+],
+"c": 3,
+"a": "Genlik $3$, periyot $\\pi$'dir. Grafik orijinden artarak geçtiği için $y=3\\sin 2x$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"164.8\" x2=\"28.5\" y2=\"164.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"167.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"23.5\" y1=\"37.2\" x2=\"28.5\" y2=\"37.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"40.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"149\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"203\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,98.3 27.6,95.7 28.4,93 29.2,90.4 30,87.7 30.8,85.1 31.6,82.6 32.4,80 33.6,76.3 34.4,73.9 35.2,71.5 36,69.1 37.2,65.7 38,63.5 39.2,60.4 40,58.3 41.2,55.5 42.4,52.7 43.6,50.2 45.2,47.2 46.4,45.1 48.4,42.2 50.4,40 52.8,38.1 56.4,37.3 60,38.6 62.4,40.8 64.4,43.3 66,45.8 67.2,47.9 68.8,51 70,53.6 71.2,56.4 72,58.3 73.2,61.4 74,63.5 75.2,66.8 76,69.1 76.8,71.5 78,75.1 78.8,77.5 79.6,80 80.4,82.6 81.2,85.1 82,87.7 82.8,90.4 83.6,93 84.4,95.7 85.2,98.3 86.4,102.3 87.2,105 88,107.7 88.8,110.3 89.6,112.9 90.4,115.6 91.2,118.1 92,120.7 92.8,123.2 93.6,125.7 94.4,128.1 95.6,131.7 96.4,134 97.2,136.3 98.4,139.5 99.2,141.6 100.4,144.6 101.6,147.5 102.8,150.1 104,152.6 105.2,154.8 106.8,157.5 108.8,160.3 110.8,162.4 113.6,164.2 117.6,164.5 120.4,163.1 122.8,160.8 124.8,158.1 126.4,155.5 127.6,153.3 128.8,151 130,148.4 131.2,145.6 132.4,142.7 133.6,139.5 134.4,137.4 135.2,135.2 136.4,131.7 137.2,129.3 138,126.9 138.8,124.5 140,120.7 140.8,118.1 141.6,115.6 142.4,112.9 143.2,110.3 144,107.7 144.8,105 145.6,102.3 146.4,99.7 147.2,97 148,94.3 148.8,91.7 149.6,89.1 150.4,86.4 151.2,83.9 152,81.3 153.2,77.5 154,75.1 154.8,72.7 155.6,70.3 156.8,66.8 157.6,64.6 158.4,62.5 159.6,59.3 160.8,56.4 162,53.6 163.2,51 164.4,48.7 165.6,46.5 167.2,43.9 169.2,41.2 171.6,38.9 174.4,37.5 178.4,37.8 181.2,39.6 183.2,41.7 185.2,44.5 186.8,47.2 188,49.4 189.2,51.9 190.4,54.5 191.6,57.4 192.8,60.4 193.6,62.5 194.8,65.7 195.6,68 196.4,70.3 197.6,73.9 198.4,76.3 199.2,78.8 200,81.3 200.8,83.9 201.6,86.4 202.4,89.1 203.2,91.7 204,94.3 204.8,97 205.6,99.7 206.8,103.7 207.6,106.3 208.4,109 209.2,111.6 210,114.3 210.8,116.9 211.6,119.4 212.4,122 213.2,124.5 214,126.9 215.2,130.5 216,132.9 216.8,135.2 218,138.5 218.8,140.6 220,143.7 220.8,145.6 222,148.4 223.2,151 224.8,154.1 226,156.2 227.6,158.7 229.6,161.2 232,163.4 235.6,164.7 239.2,163.9 241.6,162 243.6,159.8 245.6,156.9 246.8,154.8 248.4,151.8 249.6,149.3 250.8,146.5 252,143.7 252.8,141.6 254,138.5 254.8,136.3 256,132.9 256.8,130.5 257.6,128.1 258.4,125.7 259.6,122 260.4,119.4 261.2,116.9 262,114.3 262.8,111.6 263.6,109 264.4,106.3 265.2,103.7 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0337",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $b>0$ olmak üzere $f(x)=a\\cos bx+c$ fonksiyonunun grafiği verilmiştir. $a+b+c$ kaçtır?",
+"o": [
+"$1$",
+"$-\\dfrac52$",
+"$-\\dfrac34$",
+"$-\\dfrac12$",
+"$\\dfrac72$"
+],
+"c": 3,
+"a": "Orta değer $c=1$, genlik $2$ ve $f(0)$ en küçük olduğundan $a=-2$. Periyot $4\\pi$: $b=\\dfrac12$. Toplam $-\\dfrac12$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"160.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"47.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"22\" y1=\"129.3\" x2=\"276\" y2=\"129.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"140.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,129.3 273,126.3 273,132.3\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"126.8\" x2=\"86\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"146\" y1=\"126.8\" x2=\"146\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><line x1=\"206\" y1=\"126.8\" x2=\"206\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π</text><line x1=\"266\" y1=\"126.8\" x2=\"266\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4π</text><text x=\"278\" y=\"123.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,157.7 28,157.6 30,157.4 32,157 34,156.4 36,155.7 37.6,155.1 39.6,154.1 41.2,153.2 42.8,152.3 44.4,151.2 45.6,150.4 47.2,149.2 48.4,148.2 50,146.8 51.2,145.8 52.4,144.7 53.6,143.5 54.8,142.3 56,141.1 57.2,139.8 58.4,138.5 59.6,137.1 60.4,136.2 61.6,134.8 62.8,133.3 63.6,132.4 64.8,130.9 65.6,129.8 66.8,128.3 67.6,127.3 68.8,125.7 69.6,124.6 70.8,123 71.6,121.9 72.4,120.8 73.6,119.1 74.4,117.9 75.2,116.8 76.4,115.1 77.2,113.9 78,112.8 79.2,111 80,109.9 80.8,108.7 81.6,107.5 82.8,105.7 83.6,104.6 84.4,103.4 85.2,102.2 86.4,100.4 87.2,99.2 88,98 88.8,96.8 90,95.1 90.8,93.9 91.6,92.7 92.4,91.6 93.6,89.8 94.4,88.6 95.2,87.5 96,86.3 97.2,84.6 98,83.5 98.8,82.4 100,80.7 100.8,79.6 102,78 102.8,76.9 103.6,75.8 104.8,74.2 105.6,73.2 106.8,71.6 108,70.1 108.8,69.1 110,67.7 110.8,66.7 112,65.3 113.2,64 114.4,62.6 115.2,61.8 116.4,60.5 117.6,59.3 118.8,58.1 120.4,56.6 121.6,55.5 122.8,54.5 124,53.5 125.6,52.2 127.2,51.1 128.4,50.2 130,49.2 131.6,48.3 133.2,47.5 135.2,46.6 136.8,46 138.8,45.3 140.8,44.9 142.8,44.5 144.8,44.4 147.2,44.4 149.2,44.5 151.2,44.9 153.2,45.3 155.2,46 156.8,46.6 158.8,47.5 160.4,48.3 162,49.2 163.6,50.2 164.8,51.1 166.4,52.2 168,53.5 169.2,54.5 170.4,55.5 171.6,56.6 173.2,58.1 174.4,59.3 175.6,60.5 176.8,61.8 177.6,62.6 178.8,64 180,65.3 181.2,66.7 182,67.7 183.2,69.1 184,70.1 185.2,71.6 186.4,73.2 187.2,74.2 188.4,75.8 189.2,76.9 190,78 191.2,79.6 192,80.7 193.2,82.4 194,83.5 194.8,84.6 196,86.3 196.8,87.5 197.6,88.6 198.4,89.8 199.6,91.6 200.4,92.7 201.2,93.9 202,95.1 203.2,96.8 204,98 204.8,99.2 205.6,100.4 206.8,102.2 207.6,103.4 208.4,104.6 209.2,105.7 210.4,107.5 211.2,108.7 212,109.9 212.8,111 214,112.8 214.8,113.9 215.6,115.1 216.8,116.8 217.6,117.9 218.4,119.1 219.6,120.8 220.4,121.9 221.2,123 222.4,124.6 223.2,125.7 224.4,127.3 225.2,128.3 226.4,129.8 227.2,130.9 228.4,132.4 229.2,133.3 230.4,134.8 231.6,136.2 232.4,137.1 233.6,138.5 234.8,139.8 236,141.1 237.2,142.3 238.4,143.5 239.6,144.7 240.8,145.8 242,146.8 243.6,148.2 244.8,149.2 246.4,150.4 247.6,151.2 249.2,152.3 250.8,153.2 252.4,154.1 254.4,155.1 256,155.7 258,156.4 260,157 262,157.4 264,157.6 266,157.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0338",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $f$ fonksiyonunun iki düşey asimptot arasındaki grafiği verilmiştir. $\\left(\\dfrac{\\pi}{2},3\\right)$ noktası grafiğin üzerinde olduğuna göre $f(x)$ hangisidir?",
+"o": [
+"$3\\tan 2x$",
+"$3\\tan\\dfrac{x}{2}$",
+"$3\\tan x$",
+"$\\tan\\dfrac{x}{2}$",
+"$3\\cot\\dfrac{x}{2}$"
+],
+"c": 1,
+"a": "Asimptotlar $x=-\\pi$ ve $x=\\pi$ olduğundan periyot $2\\pi$, katsayı $\\dfrac12$'dir. $a\\tan\\dfrac{\\pi}{4}=3$ ise $a=3$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"143.5\" y1=\"58.5\" x2=\"148.5\" y2=\"58.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"142\" y=\"61.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"146\" y1=\"190\" x2=\"146\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"141\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"146,2 143,9 149,9\" fill=\"#141B3F\"/><line x1=\"26\" y1=\"98.5\" x2=\"26\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"29\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"152\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"61.4,186 62.3,183.6 63.1,181.5 63.9,179.5 64.7,177.6 65.5,175.7 66.3,174 67.5,171.4 68.3,169.8 69.5,167.4 70.7,165.2 71.5,163.8 72.7,161.7 73.9,159.7 75.1,157.8 76.7,155.4 77.9,153.7 79.4,151.5 80.6,149.9 82.2,147.9 83.8,146 85.4,144.1 87,142.4 88.6,140.7 90.2,139.1 92.2,137.1 93.8,135.6 95.8,133.8 97.8,132.1 99.8,130.4 101.8,128.8 103.8,127.2 105.7,125.7 108.1,124 110.1,122.6 112.1,121.2 114.5,119.6 116.9,118 118.9,116.7 121.3,115.2 123.7,113.8 125.7,112.6 128.1,111.2 130.5,109.8 132.8,108.4 135.2,107 137.6,105.7 140,104.3 142.4,103 144.8,101.7 147.2,100.3 149.6,99 152,97.7 154.4,96.3 156.8,95 159.2,93.6 161.5,92.2 163.9,90.8 166.3,89.4 168.3,88.2 170.7,86.8 173.1,85.3 175.1,84 177.5,82.4 179.9,80.8 181.9,79.4 183.9,78 186.3,76.3 188.2,74.8 190.2,73.2 192.2,71.6 194.2,69.9 196.2,68.2 198.2,66.4 199.8,64.9 201.8,62.9 203.4,61.3 205,59.6 206.6,57.9 208.2,56 209.8,54.1 211.4,52.1 212.6,50.5 214.1,48.3 215.3,46.6 216.9,44.2 218.1,42.3 219.3,40.3 220.5,38.2 221.3,36.8 222.5,34.6 223.7,32.2 224.5,30.6 225.7,28 226.5,26.3 227.3,24.4 228.1,22.5 228.9,20.5 229.7,18.4 230.6,16\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"26,186 26,16\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"266,186 266,16\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"206\" cy=\"58.5\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "11-0339",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\sin 2x$ grafiği verilmiştir. $y=\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)$ grafiği, bu grafikten nasıl elde edilir?",
+"o": [
+"$\\dfrac{\\pi}{6}$ birim sola ötelenerek",
+"$\\dfrac{\\pi}{3}$ birim sağa ötelenerek",
+"$\\dfrac{2\\pi}{3}$ birim sağa ötelenerek",
+"$\\dfrac{\\pi}{6}$ birim sağa ötelenerek",
+"$\\dfrac{\\pi}{3}$ birim sola ötelenerek"
+],
+"c": 3,
+"a": "$\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)=\\sin 2\\left(x-\\dfrac{\\pi}{6}\\right)$ olduğundan grafik $\\dfrac{\\pi}{6}$ birim sağa ötelenir.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"149\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"203\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,98.6 27.6,96.3 28.4,93.9 29.2,91.5 30,89.2 30.8,86.9 32,83.5 32.8,81.2 33.6,79 34.4,76.9 35.2,74.7 36.4,71.6 37.2,69.6 38.4,66.7 39.2,64.9 40.4,62.2 41.6,59.7 42.4,58.1 44,55.2 45.2,53.2 46.8,50.8 48.4,48.8 50.4,46.8 53.2,44.9 56.4,44.3 59.6,45.3 62,47.1 64,49.2 65.6,51.3 67.2,53.8 68.4,55.9 69.6,58.1 70.8,60.5 72,63.1 73.2,65.8 74,67.7 75.2,70.6 76,72.7 76.8,74.7 77.6,76.9 78.8,80.1 79.6,82.4 80.4,84.6 81.2,86.9 82,89.2 82.8,91.5 83.6,93.9 84.4,96.3 85.2,98.6 86.4,102.2 87.2,104.6 88,106.9 88.8,109.3 89.6,111.6 90.4,113.9 91.2,116.2 92,118.5 92.8,120.8 93.6,123 94.8,126.2 95.6,128.3 96.4,130.4 97.6,133.3 98.4,135.3 99.6,138 100.4,139.8 101.6,142.3 102.8,144.7 104,146.8 105.6,149.5 107.2,151.8 108.8,153.7 111.2,155.9 114,157.4 117.2,157.6 120.4,156.2 122.4,154.5 124.4,152.3 126,150.1 127.6,147.5 128.8,145.4 130,143.1 131.2,140.6 132.4,138 133.2,136.2 134.4,133.3 135.2,131.4 136.4,128.3 137.2,126.2 138,124 138.8,121.9 139.6,119.6 140.8,116.2 141.6,113.9 142.4,111.6 143.2,109.3 144,106.9 144.8,104.6 145.6,102.2 146.4,99.8 147.2,97.4 148,95.1 148.8,92.7 149.6,90.4 150.4,88.1 151.2,85.8 152.4,82.4 153.2,80.1 154,77.9 154.8,75.8 155.6,73.7 156.8,70.6 157.6,68.7 158.8,65.8 159.6,64 160.8,61.4 162,58.9 163.2,56.6 164.4,54.5 166,51.9 167.6,49.7 169.6,47.5 171.6,45.8 174.8,44.4 178,44.6 180.8,46.1 183.2,48.3 184.8,50.2 186.4,52.5 188,55.2 189.2,57.3 190.4,59.7 191.6,62.2 192.4,64 193.6,66.7 194.4,68.7 195.6,71.6 196.4,73.7 197.2,75.8 198.4,79 199.2,81.2 200,83.5 200.8,85.8 201.6,88.1 202.4,90.4 203.2,92.7 204,95.1 204.8,97.4 205.6,99.8 206.8,103.4 207.6,105.7 208.4,108.1 209.2,110.5 210,112.8 210.8,115.1 211.6,117.4 212.4,119.6 213.2,121.9 214.4,125.1 215.2,127.3 216,129.3 216.8,131.4 218,134.3 218.8,136.2 220,138.9 221.2,141.5 222.4,143.9 223.6,146.1 224.8,148.2 226.4,150.7 228,152.8 230,154.9 232.4,156.7 235.6,157.7 238.8,157.1 241.6,155.2 243.6,153.2 245.2,151.2 246.8,148.8 248,146.8 249.6,143.9 250.4,142.3 251.6,139.8 252.8,137.1 253.6,135.3 254.8,132.4 255.6,130.4 256.8,127.3 257.6,125.1 258.4,123 259.2,120.7 260,118.5 261.2,115.1 262,112.8 262.8,110.4 263.6,108.1 264.4,105.7 265.2,103.4 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0340",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde grafiği verilen $f(x)=\\sin x+1$ fonksiyonunun grafiği önce $y$ eksenine, sonra $x$ eksenine göre yansıtılıyor. Elde edilen grafik hangi fonksiyona aittir?",
+"o": [
+"$y=-\\sin x-1$",
+"$y=1-\\sin x$",
+"$y=\\sin x+1$",
+"$y=\\sin x-1$",
+"$y=\\cos x-1$"
+],
+"c": 3,
+"a": "$y$ eksenine göre yansıma $f(-x)=1-\\sin x$ verir. $x$ eksenine göre yansıma işareti değiştirir: $\\sin x-1$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"103.5\" y1=\"101\" x2=\"108.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"103.5\" y1=\"58.5\" x2=\"108.5\" y2=\"58.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"102\" y=\"61.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"22\" y1=\"143.5\" x2=\"276\" y2=\"143.5\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"106\" y1=\"190\" x2=\"106\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"101\" y=\"154.5\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,143.5 273,140.5 273,146.5\" fill=\"#141B3F\"/><polygon points=\"106,2 103,9 109,9\" fill=\"#141B3F\"/><line x1=\"26\" y1=\"141\" x2=\"26\" y2=\"146\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"155.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">−π</text><line x1=\"186\" y1=\"141\" x2=\"186\" y2=\"146\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"186\" y=\"155.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"266\" y1=\"141\" x2=\"266\" y2=\"146\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"155.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><text x=\"278\" y=\"137.5\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"112\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,102.3 27.6,103.7 28.8,105.7 29.6,107 30.4,108.3 31.2,109.6 32.4,111.6 33.2,112.9 34,114.1 34.8,115.4 36,117.3 36.8,118.5 37.6,119.7 38.8,121.5 39.6,122.6 40.8,124.3 41.6,125.4 42.8,127 44,128.6 45.2,130.1 46,131.1 47.2,132.4 48.4,133.7 50,135.4 51.2,136.5 52.8,137.9 54,138.9 55.6,140 57.6,141.2 59.2,142 61.2,142.7 63.2,143.2 65.6,143.5 68,143.4 70,143 72,142.3 74,141.4 75.6,140.5 77.2,139.5 78.8,138.2 80.4,136.9 81.6,135.8 82.8,134.6 84.4,132.9 85.6,131.5 86.4,130.6 87.6,129.1 88.8,127.6 90,126 90.8,124.9 92,123.2 92.8,122.1 94,120.3 94.8,119.1 96,117.3 96.8,116 97.6,114.8 98.4,113.5 99.6,111.6 100.4,110.3 101.2,109 102,107.6 103.2,105.7 104,104.3 104.8,103 105.6,101.7 106.4,100.3 107.6,98.3 108.4,97 109.2,95.7 110,94.4 111.2,92.4 112,91.1 112.8,89.8 113.6,88.5 114.8,86.6 115.6,85.4 116.4,84.1 117.6,82.3 118.4,81.1 119.6,79.4 120.4,78.2 121.6,76.6 122.4,75.5 123.6,73.9 124.8,72.4 125.6,71.4 126.8,70 128,68.7 129.6,67 130.8,65.8 132,64.8 133.6,63.4 135.2,62.3 136.8,61.2 138.8,60.2 140.4,59.5 142.8,58.8 144.8,58.5 147.2,58.5 149.2,58.8 151.6,59.5 153.2,60.2 155.2,61.2 156.8,62.3 158.4,63.4 160,64.8 161.2,65.8 162.4,67 164,68.7 165.2,70 166.4,71.4 167.2,72.4 168.4,73.9 169.6,75.5 170.4,76.6 171.6,78.2 172.4,79.4 173.6,81.1 174.4,82.3 175.6,84.1 176.4,85.4 177.2,86.6 178.4,88.5 179.2,89.8 180,91.1 180.8,92.4 182,94.4 182.8,95.7 183.6,97 184.4,98.3 185.6,100.3 186.4,101.7 187.2,103 188,104.3 188.8,105.7 190,107.6 190.8,109 191.6,110.3 192.4,111.6 193.6,113.5 194.4,114.8 195.2,116 196,117.3 197.2,119.1 198,120.3 199.2,122.1 200,123.2 201.2,124.9 202,126 203.2,127.6 204.4,129.1 205.6,130.6 206.4,131.5 207.6,132.9 209.2,134.6 210.4,135.8 211.6,136.9 213.2,138.2 214.8,139.5 216.4,140.5 218,141.4 220,142.3 222,143 224,143.4 226.4,143.5 228.8,143.2 230.8,142.7 232.8,142 234.4,141.2 236.4,140 238,138.9 239.2,137.9 240.8,136.5 242,135.4 243.6,133.7 244.8,132.4 246,131.1 246.8,130.1 248,128.6 249.2,127 250.4,125.4 251.2,124.3 252.4,122.6 253.2,121.5 254.4,119.7 255.2,118.5 256,117.3 257.2,115.4 258,114.1 258.8,112.9 259.6,111.6 260.8,109.6 261.6,108.3 262.4,107 263.2,105.7 264.4,103.7 265.2,102.3 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0341",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekildeki $y=\\cos x$ grafiği sırayla: $\\dfrac{\\pi}{4}$ birim sağa ötelenir, apsisler yarıya indirilir, ordinatlar $3$ ile çarpılır, $1$ birim aşağı ötelenir. Son grafiğin kuralı hangisidir?",
+"o": [
+"$y=3\\cos\\left(\\dfrac{x}{2}-\\dfrac{\\pi}{4}\\right)-1$",
+"$y=3\\cos\\left(2x-\\dfrac{\\pi}{4}\\right)-1$",
+"$y=3\\cos\\left(2x-\\dfrac{\\pi}{2}\\right)-1$",
+"$y=3\\cos\\left(2x+\\dfrac{\\pi}{4}\\right)-1$",
+"$y=3\\cos\\left(2x-\\dfrac{\\pi}{4}\\right)-3$"
+],
+"c": 1,
+"a": "Öteleme: $\\cos\\left(x-\\dfrac{\\pi}{4}\\right)$. Apsisler yarıya: $\\cos\\left(2x-\\dfrac{\\pi}{4}\\right)$. Sonra $3$ ile çarpıp $1$ çıkarılır.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"83\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"209\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,44.3 28,44.4 30,44.6 32,45 34,45.6 36,46.3 37.6,46.9 39.6,47.9 41.2,48.8 42.8,49.7 44.4,50.8 45.6,51.6 47.2,52.8 48.4,53.8 50,55.2 51.2,56.2 52.4,57.3 53.6,58.5 54.8,59.7 56,60.9 57.2,62.2 58.4,63.5 59.6,64.9 60.4,65.8 61.6,67.2 62.8,68.7 63.6,69.6 64.8,71.1 65.6,72.2 66.8,73.7 67.6,74.7 68.8,76.3 69.6,77.4 70.8,79 71.6,80.1 72.4,81.2 73.6,82.9 74.4,84.1 75.2,85.2 76.4,86.9 77.2,88.1 78,89.2 79.2,91 80,92.1 80.8,93.3 81.6,94.5 82.8,96.3 83.6,97.4 84.4,98.6 85.2,99.8 86.4,101.6 87.2,102.8 88,104 88.8,105.1 90,106.9 90.8,108.1 91.6,109.3 92.4,110.5 93.6,112.2 94.4,113.4 95.2,114.5 96,115.7 97.2,117.4 98,118.5 98.8,119.6 100,121.3 100.8,122.4 102,124 102.8,125.1 103.6,126.2 104.8,127.8 105.6,128.8 106.8,130.4 108,131.9 108.8,132.9 110,134.3 110.8,135.3 112,136.7 113.2,138 114.4,139.4 115.2,140.2 116.4,141.5 117.6,142.7 118.8,143.9 120.4,145.4 121.6,146.5 122.8,147.5 124,148.5 125.6,149.8 127.2,150.9 128.4,151.8 130,152.8 131.6,153.7 133.2,154.5 135.2,155.4 136.8,156 138.8,156.7 140.8,157.1 142.8,157.5 144.8,157.6 147.2,157.6 149.2,157.5 151.2,157.1 153.2,156.7 155.2,156 156.8,155.4 158.8,154.5 160.4,153.7 162,152.8 163.6,151.8 164.8,150.9 166.4,149.8 168,148.5 169.2,147.5 170.4,146.5 171.6,145.4 173.2,143.9 174.4,142.7 175.6,141.5 176.8,140.2 177.6,139.4 178.8,138 180,136.7 181.2,135.3 182,134.3 183.2,132.9 184,131.9 185.2,130.4 186.4,128.8 187.2,127.8 188.4,126.2 189.2,125.1 190,124 191.2,122.4 192,121.3 193.2,119.6 194,118.5 194.8,117.4 196,115.7 196.8,114.5 197.6,113.4 198.4,112.2 199.6,110.5 200.4,109.3 201.2,108.1 202,106.9 203.2,105.1 204,104 204.8,102.8 205.6,101.6 206.8,99.8 207.6,98.6 208.4,97.4 209.2,96.3 210.4,94.5 211.2,93.3 212,92.1 212.8,91 214,89.2 214.8,88.1 215.6,86.9 216.8,85.2 217.6,84.1 218.4,82.9 219.6,81.2 220.4,80.1 221.2,79 222.4,77.4 223.2,76.3 224.4,74.7 225.2,73.7 226.4,72.2 227.2,71.1 228.4,69.6 229.2,68.7 230.4,67.2 231.6,65.8 232.4,64.9 233.6,63.5 234.8,62.2 236,60.9 237.2,59.7 238.4,58.5 239.6,57.3 240.8,56.2 242,55.2 243.6,53.8 244.8,52.8 246.4,51.6 247.6,50.8 249.2,49.7 250.8,48.8 252.4,47.9 254.4,46.9 256,46.3 258,45.6 260,45 262,44.6 264,44.4 266,44.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0342",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$m>0$ olmak üzere $f(x)=\\sin mx$ ile $g(x)=\\tan\\dfrac{x}{3}$ fonksiyonlarının esas periyotları (en küçük pozitif $T$) eşittir. $m$ kaçtır?",
+"o": [
+"$\\dfrac13$",
+"$6$",
+"$\\dfrac23$",
+"$\\dfrac16$",
+"$\\dfrac32$"
+],
+"c": 2,
+"a": "$g$'nin periyodu $\\dfrac{\\pi}{1/3}=3\\pi$'dir. $\\dfrac{2\\pi}{m}=3\\pi$ olduğundan $m=\\dfrac23$."
+},
+{
+"id": "11-0343",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$m>0$ olmak üzere $f(x)=4\\cot mx+1$ fonksiyonunun esas periyodu (en küçük pozitif $T$) $\\dfrac{\\pi}{5}$'tir. Buna göre $h(x)=\\sin\\dfrac{mx}{2}$ fonksiyonunun esas periyodu kaçtır?",
+"o": [
+"$\\dfrac{2\\pi}{5}$",
+"$5\\pi$",
+"$\\dfrac{4\\pi}{5}$",
+"$20\\pi$",
+"$\\dfrac{\\pi}{5}$"
+],
+"c": 2,
+"a": "$\\dfrac{\\pi}{m}=\\dfrac{\\pi}{5}$ ise $m=5$. $h(x)=\\sin\\dfrac{5x}{2}$'nin periyodu $\\dfrac{2\\pi}{5/2}=\\dfrac{4\\pi}{5}$'tir."
+},
+{
+"id": "11-0349",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$f(x)=\\cos 2x$ fonksiyonu aşağıdaki aralıkların hangisinde artandır?",
+"o": [
+"$(\\pi,2\\pi)$",
+"$(2\\pi,4\\pi)$",
+"$\\left(\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\right)$",
+"$\\left(0,\\dfrac{\\pi}{2}\\right)$",
+"$\\left(\\dfrac{\\pi}{2},\\pi\\right)$"
+],
+"c": 4,
+"a": "$\\cos t$, $(\\pi,2\\pi)$ aralığında artandır. $t=2x$ olduğundan $\\dfrac{\\pi}{2}<x<\\pi$."
+},
+{
+"id": "11-0350",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\sin x$ grafiği verilmiştir. $[0,2\\pi]$ aralığında $g(x)=2\\sin\\left(x-\\dfrac{\\pi}{3}\\right)+1$ fonksiyonunun maksimum noktası hangisidir?",
+"o": [
+"$\\left(\\dfrac{5\\pi}{6},\\,3\\right)$",
+"$\\left(\\dfrac{5\\pi}{6},\\,2\\right)$",
+"$\\left(\\dfrac{\\pi}{6},\\,3\\right)$",
+"$\\left(\\dfrac{\\pi}{2},\\,3\\right)$",
+"$\\left(\\dfrac{\\pi}{3},\\,3\\right)$"
+],
+"c": 0,
+"a": "Sinüsün maksimumu $\\dfrac{\\pi}{2}$'dedir: $x-\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}$, $x=\\dfrac{5\\pi}{6}$. Değer $2+1=3$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"143\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"98.5\" x2=\"206\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0351",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Şekilde $y=\\sin 2x$ grafiği verilmiştir. $f(x)=4\\sin 2x-1$ fonksiyonunun $\\left[\\dfrac{\\pi}{6},\\dfrac{\\pi}{3}\\right]$ aralığında aldığı en büyük değer kaçtır?",
+"o": [
+"$3$",
+"$4$",
+"$1$",
+"$2\\sqrt3-1$",
+"$5$"
+],
+"c": 0,
+"a": "$x$ aralığı için $2x\\in\\left[\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\right]$ olur; bu aralık $\\dfrac{\\pi}{2}$'yi içerir. En büyük değer $4\\cdot1-1=3$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"66\" y1=\"98.5\" x2=\"66\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/6</text><line x1=\"106\" y1=\"98.5\" x2=\"106\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/3</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"269\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,99.8 27.6,98.6 28.8,96.9 29.6,95.7 30.4,94.5 31.2,93.3 32.4,91.5 33.2,90.4 34,89.2 35.2,87.5 36,86.3 36.8,85.2 38,83.5 38.8,82.4 39.6,81.2 40.8,79.6 41.6,78.5 42.4,77.4 43.6,75.8 44.4,74.7 45.6,73.2 46.4,72.2 47.6,70.6 48.4,69.6 49.6,68.2 50.8,66.7 51.6,65.8 52.8,64.4 54,63.1 55.2,61.8 56.4,60.5 57.6,59.3 58.8,58.1 60,57 61.2,55.9 62.4,54.8 64,53.5 65.2,52.5 66.8,51.3 68,50.5 69.6,49.5 71.2,48.5 72.8,47.7 74.8,46.8 76.4,46.1 78.4,45.4 80.4,44.9 82.4,44.6 84.4,44.4 86.4,44.3 88.4,44.4 90.8,44.8 92.8,45.2 94.4,45.7 96.4,46.4 98,47.1 100,48.1 101.6,49 103.2,50 104.8,51.1 106,51.9 107.6,53.2 108.8,54.1 110,55.2 111.6,56.6 112.8,57.7 114,58.9 115.2,60.1 116.4,61.4 117.6,62.6 118.4,63.5 119.6,64.9 120.8,66.3 122,67.7 122.8,68.7 124,70.1 124.8,71.1 126,72.7 126.8,73.7 128,75.3 128.8,76.3 130,78 130.8,79 132,80.7 132.8,81.8 133.6,82.9 134.8,84.6 135.6,85.8 136.4,86.9 137.6,88.6 138.4,89.8 139.2,91 140,92.1 141.2,93.9 142,95.1 142.8,96.3 143.6,97.4 144.8,99.2 145.6,100.4 146.4,101.6 147.2,102.8 148.4,104.6 149.2,105.7 150,106.9 150.8,108.1 152,109.9 152.8,111 153.6,112.2 154.4,113.4 155.6,115.1 156.4,116.2 157.2,117.4 158.4,119.1 159.2,120.2 160,121.3 161.2,123 162,124 163.2,125.7 164,126.7 165.2,128.3 166,129.3 167.2,130.9 168,131.9 169.2,133.3 170,134.3 171.2,135.7 172.4,137.1 173.6,138.5 174.4,139.4 175.6,140.6 176.8,141.9 178,143.1 179.2,144.3 180.4,145.4 182,146.8 183.2,147.9 184.4,148.8 186,150.1 187.2,150.9 188.8,152 190.4,153 192,153.9 194,154.9 195.6,155.6 197.6,156.3 199.2,156.8 201.2,157.2 203.6,157.6 205.6,157.7 207.6,157.6 209.6,157.4 211.6,157.1 213.6,156.6 215.6,155.9 217.2,155.2 219.2,154.3 220.8,153.5 222.4,152.5 224,151.5 225.2,150.7 226.8,149.5 228,148.5 229.6,147.2 230.8,146.1 232,145 233.2,143.9 234.4,142.7 235.6,141.5 236.8,140.2 238,138.9 239.2,137.6 240.4,136.2 241.2,135.3 242.4,133.8 243.6,132.4 244.4,131.4 245.6,129.8 246.4,128.8 247.6,127.3 248.4,126.2 249.6,124.6 250.4,123.5 251.2,122.4 252.4,120.8 253.2,119.6 254,118.5 255.2,116.8 256,115.7 256.8,114.5 258,112.8 258.8,111.6 259.6,110.5 260.8,108.7 261.6,107.5 262.4,106.3 263.2,105.1 264.4,103.4 265.2,102.2 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0352",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Bir dönme dolaba binen kişinin yerden yüksekliği, $t$ dakika sonra $h(t)=22-20\\cos\\dfrac{\\pi t}{6}$ metredir. Binişten $8$ dakika sonra bu kişi yerden kaç metre yüksektedir?",
+"o": [
+"$10$",
+"$32$",
+"$22+10\\sqrt3$",
+"$42$",
+"$12$"
+],
+"c": 1,
+"a": "$t=8$ için açı $\\dfrac{4\\pi}{3}$'tür ve $\\cos\\dfrac{4\\pi}{3}=-\\dfrac12$. $h=22-20\\cdot\\left(-\\dfrac12\\right)=32$ m."
+},
+{
+"id": "11-0353",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Bir limanda gece $00.00$'dan $t$ saat sonra su derinliği $d(t)=3\\sin\\dfrac{\\pi t}{6}+8$ metredir. $0\\le t\\le24$ iken su en yüksek düzeye ikinci kez saat kaçta ulaşır ve derinlik kaç metre olur?",
+"o": [
+"Saat $09.00$; $11$ m",
+"Saat $12.00$; $11$ m",
+"Saat $15.00$; $3$ m",
+"Saat $15.00$; $8$ m",
+"Saat $15.00$; $11$ m"
+],
+"c": 4,
+"a": "Periyot $12$ saattir. Sinüs ilk kez $\\dfrac{\\pi t}{6}=\\dfrac{\\pi}{2}$, yani $t=3$'te $1$ olur; ikinci kez $t=15$'te. Derinlik $3+8=11$ m."
+},
+{
+"id": "11-0354",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Bir yayın ucundaki cismin zeminden yüksekliği, $t$ saniye sonra $y(t)=6\\cos(4\\pi t)+20$ santimetredir. Cisim $1$ dakikada kaç tam salınım yapar?",
+"o": [
+"$240$",
+"$60$",
+"$15$",
+"$30$",
+"$120$"
+],
+"c": 4,
+"a": "Periyot $\\dfrac{2\\pi}{4\\pi}=0{,}5$ saniyedir. $60$ saniyede $\\dfrac{60}{0{,}5}=120$ salınım olur."
+},
+{
+"id": "11-0772",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "$b>0$ olmak üzere $f(x)=a+b\\cos x$ fonksiyonunun en büyük değeri $7$ ve $f\\left(\\dfrac{2\\pi}{3}\\right)=1$'dir. $f$'nin en küçük değeri kaçtır?",
+"o": [
+"$-17$",
+"$-4$",
+"$-1$",
+"$-7$",
+"$3$"
+],
+"c": 2,
+"a": "$a+b=7$ ve $a-\\dfrac b2=1$ eşitliklerinden $b=4$, $a=3$. En küçük değer $a-b=-1$."
+},
+{
+"id": "11-0773",
+"konu": "11.3.1",
+"zorluk": 2,
+"s": "Dinlenen bir kişinin kan basıncı, $t$ saniye olmak üzere $P(t)=100+20\\sin\\dfrac{5\\pi t}{2}$ (mmHg) ile modelleniyor. Fonksiyonun her periyodu bir kalp atışına karşılık geldiğine göre bu kişinin kalbi dakikada kaç kez atar?",
+"o": [
+"$120$",
+"$48$",
+"$37{,}5$",
+"$150$",
+"$75$"
+],
+"c": 4,
+"a": "Periyot $\\dfrac{2\\pi}{\\dfrac{5\\pi}{2}}=\\dfrac45$ saniyedir. $60:\\dfrac45=75$ atış."
+},
+{
+"id": "11-0316",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "$\\cos x\\ne0$ iken $\\dfrac{\\cos x}{1-\\sin x}-\\tan x$ sadeleştiriliyor. 1) $\\dfrac{\\cos x}{1-\\sin x}-\\dfrac{\\sin x}{\\cos x}$ 2) $\\dfrac{\\cos^2x-\\sin x(1-\\sin x)}{(1-\\sin x)\\cos x}$ 3) $\\dfrac{\\cos^2x-\\sin x-\\sin^2x}{(1-\\sin x)\\cos x}$ 4) $\\dfrac{1-\\sin x-2\\sin^2x}{(1-\\sin x)\\cos x}$. İlk hata hangi adımdadır?",
+"o": [
+"Hata yoktur",
+"3. adım",
+"4. adım",
+"1. adım",
+"2. adım"
+],
+"c": 1,
+"a": "$-\\sin x(1-\\sin x)=-\\sin x+\\sin^2x$ olmalıdır; 3. adımda $-\\sin^2x$ yazılmıştır. Doğru pay $1-\\sin x$, sonuç $\\dfrac{1}{\\cos x}$ olur."
+},
+{
+"id": "11-0317",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Şekildeki birim çemberde $A(1,0)$, $O$ merkez ve $0<\\alpha<\\dfrac{\\pi}{2}$'dir. $[OP$ ışını $x=1$ doğrusunu $T$'de kesiyor. $OAT$ üçgeninin alanı, $OAP$ üçgeninin alanının $\\dfrac54$ katı olduğuna göre $T$'nin ordinatı kaçtır?",
+"o": [
+"$\\dfrac45$",
+"$\\dfrac34$",
+"$\\dfrac43$",
+"$\\dfrac54$",
+"$\\dfrac35$"
+],
+"c": 1,
+"a": "Tabanlar $[OA]$ olduğundan alan oranı yükseklik oranıdır: $\\dfrac{\\tan\\alpha}{\\sin\\alpha}=\\dfrac{1}{\\cos\\alpha}=\\dfrac54$. $\\cos\\alpha=\\dfrac45$, $\\sin\\alpha=\\dfrac35$ ve $\\tan\\alpha=\\dfrac34$.",
+"sekil": "<svg viewBox=\"-30 0 330 222\"><line x1=\"14\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"212\" x2=\"130\" y2=\"14\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"256,112 248,109 248,115\" fill=\"#141B3F\"/><polygon points=\"130,8 127,16 133,16\" fill=\"#141B3F\"/><text x=\"256\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"139\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><circle cx=\"130\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"212\" y=\"124\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"48\" y=\"124\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><text x=\"135\" y=\"30\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">1</text><text x=\"135\" y=\"202\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">−1</text><text x=\"123\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><path d=\"M 150 112 A 20 20 0 0 0 146 100\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><polygon points=\"143.6,96.8 145.2,103.9 150,100.3\" fill=\"#FF8A1F\"/><text x=\"159.4\" y=\"106.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><line x1=\"208\" y1=\"20\" x2=\"208\" y2=\"205\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"212\" y=\"204\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">x = 1</text><line x1=\"130\" y1=\"112\" x2=\"192.4\" y2=\"65.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192.4\" y1=\"65.2\" x2=\"208\" y2=\"53.5\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"208\" cy=\"53.5\" r=\"2.8\" fill=\"#141B3F\"/><text x=\"214\" y=\"49.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"192.4\" cy=\"65.2\" r=\"3\" fill=\"#141B3F\"/><text x=\"199.6\" y=\"63.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0329",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "$f:\\left[\\dfrac{\\pi}{3},m\\right]\\to\\left[n,\\dfrac12\\right]$, $f(x)=\\cos x$ fonksiyonu bire bir ve örtendir. $m$ alabileceği en büyük değeri aldığında $m\\cdot n$ kaç olur?",
+"o": [
+"$0$",
+"$-\\dfrac{5\\pi}{3}$",
+"$\\pi$",
+"$-\\pi$",
+"$-\\dfrac{3\\pi}{2}$"
+],
+"c": 3,
+"a": "$\\cos x$, $\\dfrac{\\pi}{3}$'ten $\\pi$'ye kadar azalır, sonra artar. Bire birlik için $m\\le\\pi$. $m=\\pi$ iken $n=\\cos\\pi=-1$ ve $m\\cdot n=-\\pi$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"66\" y1=\"98.5\" x2=\"66\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"66\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/3</text><line x1=\"146\" y1=\"98.5\" x2=\"146\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"160.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"21\" y=\"47.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">1</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,44.3 28,44.4 30,44.6 32,45 34,45.6 36,46.3 37.6,46.9 39.6,47.9 41.2,48.8 42.8,49.7 44.4,50.8 45.6,51.6 47.2,52.8 48.4,53.8 50,55.2 51.2,56.2 52.4,57.3 53.6,58.5 54.8,59.7 56,60.9 57.2,62.2 58.4,63.5 59.6,64.9 60.4,65.8 61.6,67.2 62.8,68.7 63.6,69.6 64.8,71.1 65.6,72.2 66.8,73.7 67.6,74.7 68.8,76.3 69.6,77.4 70.8,79 71.6,80.1 72.4,81.2 73.6,82.9 74.4,84.1 75.2,85.2 76.4,86.9 77.2,88.1 78,89.2 79.2,91 80,92.1 80.8,93.3 81.6,94.5 82.8,96.3 83.6,97.4 84.4,98.6 85.2,99.8 86.4,101.6 87.2,102.8 88,104 88.8,105.1 90,106.9 90.8,108.1 91.6,109.3 92.4,110.5 93.6,112.2 94.4,113.4 95.2,114.5 96,115.7 97.2,117.4 98,118.5 98.8,119.6 100,121.3 100.8,122.4 102,124 102.8,125.1 103.6,126.2 104.8,127.8 105.6,128.8 106.8,130.4 108,131.9 108.8,132.9 110,134.3 110.8,135.3 112,136.7 113.2,138 114.4,139.4 115.2,140.2 116.4,141.5 117.6,142.7 118.8,143.9 120.4,145.4 121.6,146.5 122.8,147.5 124,148.5 125.6,149.8 127.2,150.9 128.4,151.8 130,152.8 131.6,153.7 133.2,154.5 135.2,155.4 136.8,156 138.8,156.7 140.8,157.1 142.8,157.5 144.8,157.6 147.2,157.6 149.2,157.5 151.2,157.1 153.2,156.7 155.2,156 156.8,155.4 158.8,154.5 160.4,153.7 162,152.8 163.6,151.8 164.8,150.9 166.4,149.8 168,148.5 169.2,147.5 170.4,146.5 171.6,145.4 173.2,143.9 174.4,142.7 175.6,141.5 176.8,140.2 177.6,139.4 178.8,138 180,136.7 181.2,135.3 182,134.3 183.2,132.9 184,131.9 185.2,130.4 186.4,128.8 187.2,127.8 188.4,126.2 189.2,125.1 190,124 191.2,122.4 192,121.3 193.2,119.6 194,118.5 194.8,117.4 196,115.7 196.8,114.5 197.6,113.4 198.4,112.2 199.6,110.5 200.4,109.3 201.2,108.1 202,106.9 203.2,105.1 204,104 204.8,102.8 205.6,101.6 206.8,99.8 207.6,98.6 208.4,97.4 209.2,96.3 210.4,94.5 211.2,93.3 212,92.1 212.8,91 214,89.2 214.8,88.1 215.6,86.9 216.8,85.2 217.6,84.1 218.4,82.9 219.6,81.2 220.4,80.1 221.2,79 222.4,77.4 223.2,76.3 224.4,74.7 225.2,73.7 226.4,72.2 227.2,71.1 228.4,69.6 229.2,68.7 230.4,67.2 231.6,65.8 232.4,64.9 233.6,63.5 234.8,62.2 236,60.9 237.2,59.7 238.4,58.5 239.6,57.3 240.8,56.2 242,55.2 243.6,53.8 244.8,52.8 246.4,51.6 247.6,50.8 249.2,49.7 250.8,48.8 252.4,47.9 254.4,46.9 256,46.3 258,45.6 260,45 262,44.6 264,44.4 266,44.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0330",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "I. $\\tan x$ fonksiyonu tanım kümesinin tamamında artandır. II. Her $x$ gerçek sayısı için $|\\sin(x+\\pi)|=|\\sin x|$ olur. III. $a<b$ ve $\\cos a<\\cos b$ olan en az bir $a$, $b$ sayı çifti vardır. Yukarıdakilerden hangileri doğrudur?",
+"o": [
+"I ve II",
+"I, II ve III",
+"Yalnız III",
+"II ve III",
+"Yalnız II"
+],
+"c": 3,
+"a": "I yanlış: $\\dfrac{\\pi}{4}<\\dfrac{3\\pi}{4}$ iken $\\tan$ değerleri $1$ ve $-1$'dir. II doğru: $\\sin(x+\\pi)=-\\sin x$. III doğru: $a=\\pi$, $b=2\\pi$."
+},
+{
+"id": "11-0331",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Aşağıdaki önermelerden hangisi YANLIŞTIR?",
+"o": [
+"$0<x<y<\\pi$ olan her $x$, $y$ için $\\sin x<\\sin y$ olur.",
+"$\\tan x$ ile $\\cot x$'in esas periyotları eşittir.",
+"Her $x$ gerçek sayısı için $\\cos(-x)=\\cos x$ olur.",
+"$0<x<y<\\pi$ olan her $x$, $y$ için $\\cos x>\\cos y$ olur.",
+"En az bir $x\\in\\left(\\dfrac{\\pi}{2},\\pi\\right)$ için $\\sin x>|\\cos x|$ olur."
+],
+"c": 0,
+"a": "$\\sin x$, $\\left(\\dfrac{\\pi}{2},\\pi\\right)$ aralığında azalır. Örneğin $x=\\dfrac{\\pi}{2}$, $y=\\dfrac{5\\pi}{6}$ için $\\sin x=1>\\sin y=\\dfrac12$."
+},
+{
+"id": "11-0344",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Şekilde $k>0$, $m>0$ ve $0\\le r\\le\\pi$ olmak üzere $f(x)=k\\cos(mx-r)$ fonksiyonunun grafiği verilmiştir. $k\\cdot m\\cdot r$ kaçtır?",
+"o": [
+"$2\\pi$",
+"$\\pi$",
+"$\\dfrac{\\pi}{4}$",
+"$4\\pi$",
+"$8\\pi$"
+],
+"c": 3,
+"a": "$k=3$. Ardışık tepe ve çukur arası $\\dfrac{\\pi}{2}$ olduğundan periyot $\\pi$, $m=2$. Tepe $x=\\dfrac{\\pi}{3}$'te: $\\dfrac{2\\pi}{3}-r=0$, $r=\\dfrac{2\\pi}{3}$. Çarpım $4\\pi$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"164.8\" x2=\"28.5\" y2=\"164.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"167.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−3</text><line x1=\"23.5\" y1=\"37.2\" x2=\"28.5\" y2=\"37.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"40.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"22\" y1=\"101\" x2=\"276\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"112\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,101 273,98 273,104\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"98.5\" x2=\"86\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"89\" y=\"113\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">π/3</text><line x1=\"176\" y1=\"98.5\" x2=\"176\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"173\" y=\"113\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">5π/6</text><line x1=\"266\" y1=\"98.5\" x2=\"266\" y2=\"103.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"113\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4π/3</text><text x=\"278\" y=\"95\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,132.9 26.8,131.3 28,128.9 28.8,127.3 30,124.9 30.8,123.2 31.6,121.5 32.4,119.9 33.6,117.3 34.4,115.6 35.2,113.8 36,112.1 36.8,110.3 38,107.7 38.8,105.9 39.6,104.1 40.4,102.3 41.2,100.6 42,98.8 43.2,96.1 44,94.3 44.8,92.6 45.6,90.8 46.4,89.1 47.2,87.3 48.4,84.7 49.2,83 50,81.3 50.8,79.6 52,77.1 52.8,75.5 53.6,73.9 54.8,71.5 55.6,69.9 56.8,67.6 57.6,66.1 58.8,63.9 59.6,62.5 60.8,60.4 62,58.3 63.2,56.4 64,55.1 65.2,53.3 66.8,51 68,49.4 69.2,47.9 70.8,46 72.4,44.3 74,42.8 76,41.1 78,39.7 80.4,38.5 82.8,37.6 85.6,37.3 88.4,37.5 91.2,38.3 93.2,39.3 95.6,40.8 97.2,42.1 99.2,43.9 100.8,45.6 102.4,47.4 103.6,48.9 104.8,50.5 106.4,52.7 107.6,54.5 108.8,56.4 110,58.3 110.8,59.7 112,61.8 113.2,63.9 114,65.4 115.2,67.6 116,69.1 117.2,71.5 118,73.1 118.8,74.7 120,77.1 120.8,78.8 121.6,80.5 122.8,83 123.6,84.7 124.4,86.4 125.2,88.2 126,89.9 127.2,92.6 128,94.3 128.8,96.1 129.6,97.9 130.4,99.7 131.2,101.4 132.4,104.1 133.2,105.9 134,107.7 134.8,109.4 135.6,111.2 136.4,112.9 137.6,115.6 138.4,117.3 139.2,119 140,120.7 141.2,123.2 142,124.9 142.8,126.5 143.6,128.1 144.8,130.5 145.6,132.1 146.8,134.4 147.6,135.9 148.8,138.1 149.6,139.5 150.8,141.6 152,143.7 153.2,145.6 154.4,147.5 155.6,149.3 156.8,151 158,152.6 159.6,154.6 160.8,156 162.4,157.7 164.4,159.6 166,160.9 168,162.3 170.4,163.5 173.2,164.4 175.6,164.7 178.8,164.4 181.2,163.7 183.6,162.5 185.6,161.2 187.6,159.6 189.2,158.1 190.8,156.4 192.4,154.6 193.6,153.1 195.2,151 196.4,149.3 197.6,147.5 198.8,145.6 200,143.7 200.8,142.3 202,140.2 203.2,138.1 204,136.6 205.2,134.4 206,132.9 207.2,130.5 208,128.9 209.2,126.5 210,124.9 210.8,123.2 211.6,121.5 212.8,119 213.6,117.3 214.4,115.6 215.2,113.8 216.4,111.2 217.2,109.4 218,107.7 218.8,105.9 219.6,104.1 220.4,102.3 221.6,99.7 222.4,97.9 223.2,96.1 224,94.3 224.8,92.6 225.6,90.8 226.8,88.2 227.6,86.4 228.4,84.7 229.2,83 230,81.3 231.2,78.8 232,77.1 232.8,75.5 234,73.1 234.8,71.5 235.6,69.9 236.8,67.6 237.6,66.1 238.8,63.9 240,61.8 240.8,60.4 242,58.3 243.2,56.4 244.4,54.5 245.6,52.7 246.8,51 248,49.4 249.6,47.4 251.2,45.6 252.8,43.9 254.4,42.4 256.4,40.8 258.4,39.5 260.8,38.3 263.2,37.6 266,37.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"86,101 86,37.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"176,101 176,164.8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg>"
+},
+{
+"id": "11-0345",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Şekildeki grafik $f(x)=k\\cos(mx+r)+s$ fonksiyonuna aittir. $k<0$, $m>0$ ve $0<r<2\\pi$ olduğuna göre $k\\cdot r+m\\cdot s$ kaçtır?",
+"o": [
+"$3-\\pi$",
+"$3-\\dfrac{\\pi}{3}$",
+"$3-3\\pi$",
+"$-3-\\pi$",
+"$3+\\pi$"
+],
+"c": 0,
+"a": "$s=1$, $|k|=2$, periyot $\\dfrac{2\\pi}{3}$ olduğundan $m=3$. $k=-2$ ve $-2\\cos(3x+r)+1$, $x=\\dfrac{\\pi}{6}$'da $3$ olmalı: $r=\\dfrac{\\pi}{2}$. Sonuç $3-\\pi$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"160.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−1</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"47.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"22\" y1=\"129.3\" x2=\"276\" y2=\"129.3\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"140.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,129.3 273,126.3 273,132.3\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"56\" y1=\"126.8\" x2=\"56\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"56\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/6</text><line x1=\"116\" y1=\"126.8\" x2=\"116\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"116\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"176\" y1=\"126.8\" x2=\"176\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5π/6</text><line x1=\"266\" y1=\"126.8\" x2=\"266\" y2=\"131.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"141.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4π/3</text><text x=\"278\" y=\"123.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,101 26.8,98.6 27.6,96.3 28.4,93.9 29.2,91.6 30,89.2 30.8,86.9 32,83.5 32.8,81.2 33.6,79 34.4,76.9 35.2,74.7 36.4,71.6 37.2,69.6 38.4,66.7 39.2,64.9 40.4,62.2 41.6,59.7 42.4,58.1 44,55.2 45.2,53.2 46.8,50.8 48.4,48.8 50.4,46.8 53.2,44.9 56.4,44.3 59.6,45.3 62,47.1 64,49.2 65.6,51.3 67.2,53.8 68.4,55.9 69.6,58.1 70.8,60.5 72,63.1 73.2,65.8 74,67.7 75.2,70.6 76,72.7 76.8,74.7 77.6,76.9 78.8,80.1 79.6,82.4 80.4,84.6 81.2,86.9 82,89.2 82.8,91.6 83.6,93.9 84.4,96.3 85.2,98.6 86.4,102.2 87.2,104.6 88,106.9 88.8,109.3 89.6,111.6 90.4,113.9 91.2,116.2 92,118.5 92.8,120.8 93.6,123 94.8,126.2 95.6,128.3 96.4,130.4 97.6,133.3 98.4,135.3 99.6,138 100.4,139.8 101.6,142.3 102.8,144.7 104,146.8 105.6,149.5 107.2,151.8 108.8,153.7 111.2,155.9 114,157.4 117.2,157.6 120.4,156.2 122.4,154.5 124.4,152.3 126,150.1 127.6,147.5 128.8,145.4 130,143.1 131.2,140.6 132.4,138 133.2,136.2 134.4,133.3 135.2,131.4 136.4,128.3 137.2,126.2 138,124 138.8,121.9 139.6,119.6 140.8,116.2 141.6,113.9 142.4,111.6 143.2,109.3 144,106.9 144.8,104.6 145.6,102.2 146.4,99.8 147.2,97.4 148,95.1 148.8,92.7 149.6,90.4 150.4,88.1 151.2,85.8 152.4,82.4 153.2,80.1 154,78 154.8,75.8 155.6,73.7 156.8,70.6 157.6,68.7 158.8,65.8 159.6,64 160.8,61.4 162,58.9 163.2,56.6 164.4,54.5 166,51.9 167.6,49.7 169.6,47.5 171.6,45.8 174.8,44.4 178,44.6 180.8,46.1 183.2,48.3 184.8,50.2 186.4,52.5 188,55.2 189.2,57.3 190.4,59.7 191.6,62.2 192.4,64 193.6,66.7 194.4,68.7 195.6,71.6 196.4,73.7 197.2,75.8 198.4,79 199.2,81.2 200,83.5 200.8,85.8 201.6,88.1 202.4,90.4 203.2,92.7 204,95.1 204.8,97.4 205.6,99.8 206.8,103.4 207.6,105.7 208.4,108.1 209.2,110.5 210,112.8 210.8,115.1 211.6,117.4 212.4,119.6 213.2,121.9 214.4,125.1 215.2,127.3 216,129.3 216.8,131.4 218,134.3 218.8,136.2 220,138.9 221.2,141.5 222.4,143.9 223.6,146.1 224.8,148.2 226.4,150.7 228,152.8 230,154.9 232.4,156.7 235.6,157.7 238.8,157.1 241.6,155.2 243.6,153.2 245.2,151.2 246.8,148.8 248,146.8 249.6,143.9 250.4,142.3 251.6,139.8 252.8,137.1 253.6,135.3 254.8,132.4 255.6,130.4 256.8,127.3 257.6,125.1 258.4,123 259.2,120.8 260,118.5 261.2,115.1 262,112.8 262.8,110.4 263.6,108.1 264.4,105.7 265.2,103.4 266,101\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0355",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Bir şehirde yılın $t$'inci günündeki gündüz süresi $G(t)$ saat, periyodu $365$ gün olan sinüs biçimli bir modelle veriliyor. Tablodaki bilgilere uyan kural hangisidir?",
+"o": [
+"$12+3\\cos\\dfrac{2\\pi(t+172)}{365}$",
+"$12+3\\cos\\dfrac{2\\pi(t-172)}{365}$",
+"$12+3\\sin\\dfrac{2\\pi(t-172)}{365}$",
+"$12+3\\cos\\dfrac{\\pi(t-172)}{365}$",
+"$12+6\\cos\\dfrac{2\\pi(t-172)}{365}$"
+],
+"c": 1,
+"a": "Orta değer $\\dfrac{15+9}{2}=12$, genlik $\\dfrac{15-9}{2}=3$, katsayı $\\dfrac{2\\pi}{365}$. Kosinüs en büyük değerini sıfırda aldığından $t-172$ yazılır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilgi</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Değer</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">En uzun gündüz</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15 saat</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">En kısa gündüz</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9 saat</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">En uzun gündüzün günü</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">172. gün</text></svg>"
+},
+{
+"id": "11-0356",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "Şekilde $f$ fonksiyonunun grafiği verilmiştir. $g(x)=k-2\\sin mx$ ($m>0$) fonksiyonunun en büyük değeri $f$'ninkine eşit, esas periyodu ise $f$'ninkinin $3$ katıdır. $g\\left(\\dfrac{\\pi}{2}\\right)$ kaçtır?",
+"o": [
+"$2-\\sqrt3$",
+"$2+\\sqrt3$",
+"$2$",
+"$6-\\sqrt3$",
+"$1$"
+],
+"c": 0,
+"a": "Grafikten $f$'nin en büyük değeri $4$, periyodu $\\pi$'dir. $k+2=4$, $k=2$; $\\dfrac{2\\pi}{m}=3\\pi$, $m=\\dfrac23$. $g\\left(\\dfrac{\\pi}{2}\\right)=2-2\\sin\\dfrac{\\pi}{3}=2-\\sqrt3$.",
+"sekil": "<svg viewBox=\"0 0 292 202\"><line x1=\"23.5\" y1=\"164.8\" x2=\"28.5\" y2=\"164.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"167.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">−2</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"37.2\" x2=\"28.5\" y2=\"37.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"40.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"22\" y1=\"122.2\" x2=\"276\" y2=\"122.2\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"133.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,122.2 273,119.2 273,125.2\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><line x1=\"86\" y1=\"119.8\" x2=\"86\" y2=\"124.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"86\" y=\"134.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π/2</text><line x1=\"146\" y1=\"119.8\" x2=\"146\" y2=\"124.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"134.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">π</text><line x1=\"206\" y1=\"119.8\" x2=\"206\" y2=\"124.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"206\" y=\"134.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3π/2</text><line x1=\"266\" y1=\"119.8\" x2=\"266\" y2=\"124.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"134.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2π</text><text x=\"278\" y=\"116.2\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">y</text><polyline points=\"26,37.2 29.6,38.4 32,40.4 34,42.8 35.6,45.1 37.2,47.9 38.4,50.2 39.6,52.7 40.8,55.5 42,58.3 43.2,61.4 44,63.5 45.2,66.8 46,69.1 46.8,71.5 47.6,73.9 48.8,77.5 49.6,80 50.4,82.6 51.2,85.1 52,87.7 52.8,90.4 53.6,93 54.4,95.7 55.2,98.3 56,101 56.8,103.7 57.6,106.3 58.4,109 59.2,111.6 60,114.3 61.2,118.1 62,120.7 62.8,123.2 63.6,125.7 64.4,128.1 65.2,130.5 66.4,134 67.2,136.3 68.4,139.5 69.2,141.6 70.4,144.6 71.2,146.5 72.4,149.3 74,152.6 75.2,154.8 76.8,157.5 78.4,159.8 80.4,162 83.2,164.1 86.8,164.7 90.4,163.1 92.4,161.2 94.4,158.7 96,156.2 97.6,153.3 98.8,151 100,148.4 101.2,145.6 102.4,142.7 103.2,140.6 104.4,137.4 105.2,135.2 106,132.9 107.2,129.3 108,126.9 108.8,124.5 109.6,122 110.4,119.4 111.6,115.6 112.4,112.9 113.2,110.3 114,107.7 114.8,105 115.6,102.3 116.4,99.7 117.2,97 118,94.3 118.8,91.7 119.6,89.1 120.4,86.4 121.2,83.9 122,81.3 122.8,78.8 123.6,76.3 124.8,72.7 125.6,70.3 126.4,68 127.6,64.6 128.4,62.5 129.6,59.3 130.4,57.4 131.6,54.5 132.8,51.9 134,49.4 135.6,46.5 137.2,43.9 138.8,41.7 141.2,39.3 144,37.6 148,37.6 150.8,39.3 153.2,41.7 154.8,43.9 156.4,46.5 158,49.4 159.2,51.9 160.4,54.5 161.6,57.4 162.4,59.3 163.6,62.5 164.4,64.6 165.6,68 166.4,70.3 167.2,72.7 168.4,76.3 169.2,78.8 170,81.3 170.8,83.9 171.6,86.4 172.4,89.1 173.2,91.7 174,94.3 174.8,97 175.6,99.7 176.4,102.3 177.2,105 178,107.7 178.8,110.3 179.6,112.9 180.4,115.6 181.6,119.4 182.4,122 183.2,124.5 184,126.9 184.8,129.3 186,132.9 186.8,135.2 187.6,137.4 188.8,140.6 189.6,142.7 190.8,145.6 192,148.4 193.2,151 194.4,153.3 196,156.2 197.6,158.7 199.6,161.2 201.6,163.1 205.2,164.7 208.8,164.1 211.6,162 213.6,159.8 215.2,157.5 216.8,154.8 218,152.6 219.6,149.3 220.8,146.5 221.6,144.6 222.8,141.6 223.6,139.5 224.8,136.3 225.6,134 226.8,130.5 227.6,128.1 228.4,125.7 229.2,123.2 230,120.7 230.8,118.1 232,114.3 232.8,111.6 233.6,109 234.4,106.3 235.2,103.7 236,101 236.8,98.3 237.6,95.7 238.4,93 239.2,90.4 240,87.7 240.8,85.1 241.6,82.6 242.4,80 243.2,77.5 244.4,73.9 245.2,71.5 246,69.1 246.8,66.8 248,63.5 248.8,61.4 250,58.3 251.2,55.5 252.4,52.7 253.6,50.2 254.8,47.9 256.4,45.1 258,42.8 260,40.4 262.4,38.4 266,37.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "11-0357",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "$f(x)=\\cos^2x-\\sin x+1$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?",
+"o": [
+"$\\left(-\\infty,\\dfrac94\\right]$",
+"$\\left[\\dfrac74,4\\right]$",
+"$\\left[0,\\dfrac94\\right]$",
+"$\\left[-1,\\dfrac54\\right]$",
+"$[0,2]$"
+],
+"c": 2,
+"a": "$u=\\sin x\\in[-1,1]$ olsun: $f=2-u-u^2=\\dfrac94-\\left(u+\\dfrac12\\right)^2$. En büyük $\\dfrac94$ ($u=-\\dfrac12$), en küçük $0$ ($u=1$)."
+},
+{
+"id": "11-0774",
+"konu": "11.3.1",
+"zorluk": 3,
+"s": "$K$ ve $L$ noktaları birim çember üzerinde $(1,0)$'dan aynı anda harekete başlıyor. $K$ pozitif yönde saniyede $5^\\circ$, $L$ negatif yönde saniyede $4^\\circ$ dönüyor. $K$ ile $L$ ilk kez kaçıncı saniyede $y$ eksenine göre birbirinin simetriği olur?",
+"o": [
+"$36$",
+"$20$",
+"$40$",
+"$180$",
+"$360$"
+],
+"c": 3,
+"a": "$y$ eksenine göre simetride iki konum açısının toplamı $180^\\circ$ artı tam turlardır: $5t+(-4t)=180+360k$. Buradan en küçük $t=180$ olur."
+}
+]
