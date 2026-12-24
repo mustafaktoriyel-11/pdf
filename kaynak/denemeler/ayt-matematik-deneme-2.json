@@ -1,0 +1,333 @@
+{
+ "id": "ayt-matematik-deneme-2",
+ "baslik": "AYT Matematik Denemesi 2",
+ "sinav": "AYT",
+ "ders": "Matematik",
+ "pdf": "ayt-matematik-deneme-2.pdf",
+ "sayfa": 15,
+ "soru_sayisi": 40,
+ "cevap_anahtari": "DBCDEBCAAEBADBCEADCEACEBADBCDCEADCBDAEBE",
+ "sorular": [
+  {
+   "no": 1,
+   "konu": "Köklü İfadeler",
+   "konu_yazi": "tyt-koklu-ifadeler",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$(2+\\sqrt3)^2=7+4\\sqrt3$ ve $(2-\\sqrt3)^2=7-4\\sqrt3$ olduğundan $a=2+\\sqrt3$, $b=2-\\sqrt3$. $a+b=4$ ve $a\\cdot b=1$. $a^3+b^3=(a+b)^3-3ab(a+b)=64-12=52$. Oran $\\dfrac{52}{1}=52$."
+  },
+  {
+   "no": 2,
+   "konu": "EBOB – EKOK",
+   "konu_yazi": "tyt-ebob-ekok",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Pul sayısı $N$ olsun. Kalanların hepsi bölenden $2$ eksik olduğundan $N+2$ sayısı $5$, $6$ ve $8$ ile bölünür: $N+2=120k$. $100\\le 120k-2\\le 999$ koşulunu $k=1,2,\\dots,8$ sağlar. $8$ farklı değer vardır."
+  },
+  {
+   "no": 3,
+   "konu": "Kümeler",
+   "konu_yazi": "tyt-kumeler",
+   "zorluk": 1,
+   "cevap": "C",
+   "cozum": "$2^{s(A)}=8\\cdot 2^{s(B)}$ olduğundan $s(A)=s(B)+3$. $s(A\\cup B)=s(A)+s(B)-3=12$ eşitliğinden $s(A)=9$, $s(B)=6$. $s(A\\setminus B)=s(A)-s(A\\cap B)=9-3=6$."
+  },
+  {
+   "no": 4,
+   "konu": "Mantık",
+   "konu_yazi": "tyt-mantik",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Her gerçel sayı için $x^2+1>0$ olduğundan $p\\equiv 1$. $2x+1=4$ denkleminin kökü $\\dfrac32$ tam sayı olmadığından $q\\equiv 0$. Her doğal sayı için $x^2\\ge x$ olduğundan $r\\equiv 1$. I. $1\\Rightarrow 0\\equiv 0$. II. $(0\\vee 1)\\wedge 1\\equiv 1$. III. $1\\Leftrightarrow 1\\equiv 1$. Doğru olanlar II ve III'tür."
+  },
+  {
+   "no": 5,
+   "konu": "Temel Kavramlar",
+   "konu_yazi": "tyt-temel-kavramlar",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "$12^k=2^{2k}\\cdot 3^k$ olduğundan pozitif bölen sayısı $(2k+1)(k+1)=45$, $k=4$. Tek bölenler $3^4$ sayısının bölenleridir: $5$ tane. Çift bölenlerin sayısı $45-5=40$."
+  },
+  {
+   "no": 6,
+   "konu": "Fonksiyonlarda Uygulamalar",
+   "konu_yazi": "ayt-fonksiyonlarda-uygulamalar",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Grafikten $f(5)=-2$ ve $f(2)=4$. $f$ tek fonksiyon olduğundan $f(-2)=-f(2)=-4$ ve $f(-5)=-f(5)=2$. $(f\\circ f)(5)+f(-5)=f(-2)+2=-4+2=-2$."
+  },
+  {
+   "no": 7,
+   "konu": "Fonksiyonlar",
+   "konu_yazi": "tyt-fonksiyonlar",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "$\\dfrac{2x+1}{x-1}=5$ eşitliğinden $x=2$, buradan $f(5)=3\\cdot 2-2=4$. $3x-2=7$ eşitliğinden $x=3$ ve $f\\left(\\dfrac72\\right)=7$, yani $f^{-1}(7)=\\dfrac72$. Toplam $4+\\dfrac72=\\dfrac{15}{2}$."
+  },
+  {
+   "no": 8,
+   "konu": "İkinci Dereceden Denklemler",
+   "konu_yazi": "ayt-ikinci-dereceden-denklemler",
+   "zorluk": 1,
+   "cevap": "A",
+   "cozum": "Katsayılar gerçel olduğundan diğer kök $2-3i$'dir. Kökler toplamı $4$, çarpımı $4+9=13$ olduğundan $P(x)=x^2-4x+13$. $P(1)=1-4+13=10$."
+  },
+  {
+   "no": 9,
+   "konu": "Polinomlar",
+   "konu_yazi": "ayt-polinomlar",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$P(x)=ax^2+bx+c$ alınırsa $P(x-1)+P(x+1)=2ax^2+2bx+2a+2c$ olur. $2a=2$, $2b=6$, $2a+2c=12$ eşitliklerinden $a=1$, $b=3$, $c=5$. $P(2)=4+6+5=15$."
+  },
+  {
+   "no": 10,
+   "konu": "Polinomlar",
+   "konu_yazi": "ayt-polinomlar",
+   "zorluk": 3,
+   "cevap": "E",
+   "cozum": "$x^2-x-6=(x-3)(x+2)$ olduğundan kalan $K(x)=mx+n$ biçimindedir. $K(3)=3\\cdot P(3)=15$ ve $K(-2)=-2\\cdot P(-2)=10$. $3m+n=15$ ve $-2m+n=10$ eşitliklerinden $m=1$, $n=12$. Kalan $x+12$'dir."
+  },
+  {
+   "no": 11,
+   "konu": "İkinci Dereceden Denklemler",
+   "konu_yazi": "ayt-ikinci-dereceden-denklemler",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "$x_1+x_2=5$ ve $x_1x_2=3$. Yeni köklerin toplamı $x_1+x_2+\\dfrac{x_1+x_2}{x_1x_2}=5+\\dfrac53=\\dfrac{20}{3}$, çarpımı $x_1x_2+2+\\dfrac{1}{x_1x_2}=3+2+\\dfrac13=\\dfrac{16}{3}$. Denklem $x^2-\\dfrac{20}{3}x+\\dfrac{16}{3}=0$, yani $3x^2-20x+16=0$."
+  },
+  {
+   "no": 12,
+   "konu": "Parabol",
+   "konu_yazi": "ayt-parabol",
+   "zorluk": 3,
+   "cevap": "A",
+   "cozum": "$y=(x-3)^2+c-9$ olduğundan tepe noktası $T(3,c-9)$'dur. $h=9-c$ denirse kökler $3\\pm\\sqrt h$ ve $|AB|=2\\sqrt h$. Alan $\\dfrac12\\cdot 2\\sqrt h\\cdot h=h\\sqrt h=8$ eşitliğinden $h=4$, $c=5$."
+  },
+  {
+   "no": 13,
+   "konu": "Eşitsizlikler",
+   "konu_yazi": "ayt-esitsizlikler",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "Eşitsizliğin her $x$ için sağlanması için $m>0$ ve $\\Delta<0$ olmalıdır. $16-4m(m-3)<0$ eşitsizliği $m^2-3m-4>0$, yani $(m-4)(m+1)>0$ olur. $m>0$ ile birlikte $m>4$. En küçük tam sayı değeri $5$."
+  },
+  {
+   "no": 14,
+   "konu": "Permütasyon ve Kombinasyon",
+   "konu_yazi": "tyt-permutasyon-kombinasyon",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "En kısa yol $4$ sağa ve $3$ yukarı adımdan oluşur: $\\binom{7}{3}=35$ yol vardır. $C$'den geçen yolların sayısı $\\binom{3}{1}\\cdot\\binom{4}{2}=3\\cdot 6=18$. $C$'den geçmeyen yollar $35-18=17$ tanedir."
+  },
+  {
+   "no": 15,
+   "konu": "Sayma ve Olasılık",
+   "konu_yazi": "ayt-sayma-ve-olasilik",
+   "zorluk": 3,
+   "cevap": "C",
+   "cozum": "$a=1$ için logaritma tanımsızdır. $\\log_a b$ tam sayı olacak durumlar: $a=2$ için $b=1,2,4$; $a=3$ için $b=1,3$; $a=4$ için $b=1,4$; $a=5$ için $b=1,5$; $a=6$ için $b=1,6$. Toplam $11$ durum vardır. Olasılık $\\dfrac{11}{36}$."
+  },
+  {
+   "no": 16,
+   "konu": "Permütasyon ve Kombinasyon",
+   "konu_yazi": "tyt-permutasyon-kombinasyon",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "$\\binom{n}{2}+\\binom{n+1}{2}=\\dfrac{n(n-1)}{2}+\\dfrac{n(n+1)}{2}=n^2=100$ olduğundan $n=10$. Kulüpte $n+(n+1)=21$ öğrenci vardır."
+  },
+  {
+   "no": 17,
+   "konu": "Diziler",
+   "konu_yazi": "ayt-diziler",
+   "zorluk": 1,
+   "cevap": "A",
+   "cozum": "İlk sırada $a$ koltuk varsa son sırada $3a$ koltuk vardır: $\\dfrac{16(a+3a)}{2}=32a=480$, $a=15$. $a_{16}=45=15+15d$ eşitliğinden $d=2$. $a_9=15+8\\cdot 2=31$."
+  },
+  {
+   "no": 18,
+   "konu": "Diziler",
+   "konu_yazi": "ayt-diziler",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$a_4+a_5+a_6=r^3(a_1+a_2+a_3)$ olduğundan $r^3=\\dfrac{702}{26}=27$, $r=3$. $a_1(1+3+9)=26$ eşitliğinden $a_1=2$. $a_5=2\\cdot 3^4=162$."
+  },
+  {
+   "no": 19,
+   "konu": "Logaritma",
+   "konu_yazi": "ayt-logaritma",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "Grafikten $f(-2)=0$ olduğundan $-2+b=1$, $b=3$. $f(0)=\\log_a 3=\\dfrac12$ olduğundan $a=9$. $f(24)=\\log_9 27=\\dfrac32$."
+  },
+  {
+   "no": 20,
+   "konu": "Logaritma",
+   "konu_yazi": "ayt-logaritma",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "İçteki logaritma pozitif olmalı ve $\\log_2(x-1)<3$ sağlanmalıdır: $0<\\log_2(x-1)<3$. Buradan $1<x-1<8$, yani $2<x<9$. $x=3,4,5,6,7,8$ olmak üzere $6$ tam sayı vardır."
+  },
+  {
+   "no": 21,
+   "konu": "Limit ve Süreklilik",
+   "konu_yazi": "ayt-limit-ve-sureklilik",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$x=3$ için payda $0$ olduğundan pay da $0$ olmalıdır: pay $(x-3)(x+c)$ biçimindedir. Limit $\\dfrac{3+c}{6}=\\dfrac43$ eşitliğinden $c=5$. $(x-3)(x+5)=x^2+2x-15$ olduğundan $a=2$, $b=-15$ ve $a+b=-13$."
+  },
+  {
+   "no": 22,
+   "konu": "Limit ve Süreklilik",
+   "konu_yazi": "ayt-limit-ve-sureklilik",
+   "zorluk": 3,
+   "cevap": "C",
+   "cozum": "$x\\to 0^-$ iken $f(x)$, $1$'e $1$'den küçük değerlerle yaklaşır; bu yüzden $f(f(x))\\to 2$. $x\\to 1^+$ iken $f(x)\\to -1$. Toplam $2+(-1)=1$."
+  },
+  {
+   "no": 23,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "$\\displaystyle\\lim_{h\\to0}\\frac{f(2+3h)-f(2)}{h}=3f'(2)$ ve $\\displaystyle\\lim_{h\\to0}\\frac{f(2)-f(2-h)}{h}=f'(2)$ olduğundan limit $4f'(2)$'dir. $f'(x)=3x^2-2$, $f'(2)=10$. Sonuç $4\\cdot 10=40$."
+  },
+  {
+   "no": 24,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 1,
+   "cevap": "B",
+   "cozum": "$x=2$ için $3\\cdot g(2)=9$, $g(2)=3$. İki tarafın türevi alınırsa $f'(x)g(x)+f(x)g'(x)=3x^2$. $x=2$ için $1\\cdot 3+3\\cdot g'(2)=12$ olduğundan $g'(2)=3$."
+  },
+  {
+   "no": 25,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 3,
+   "cevap": "A",
+   "cozum": "Değme noktası $(t,\\,t^2-3t+4)$ olsun. Teğet orijinden geçtiğinden $\\dfrac{t^2-3t+4}{t}=2t-3$, buradan $t^2=4$ ve $t=\\pm2$. Eğimler $2\\cdot 2-3=1$ ve $2\\cdot(-2)-3=-7$. Toplam $-6$."
+  },
+  {
+   "no": 26,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$f'(x)=3x^2-6x-9=3(x-3)(x+1)$. Yerel maksimum değeri $f(-1)=5+k$, yerel minimum değeri $f(3)=-27+k$'dir. $5+k-27+k=0$ eşitliğinden $k=11$."
+  },
+  {
+   "no": 27,
+   "konu": "Türev",
+   "konu_yazi": "ayt-turev",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Taban ayrıtı $x$, yükseklik $h$ olsun: $x^2h=32$. Üstü açık deponun yüzey alanı $A(x)=x^2+4xh=x^2+\\dfrac{128}{x}$. $A'(x)=2x-\\dfrac{128}{x^2}=0$ eşitliğinden $x=4$. $A(4)=16+32=48$ metrekare."
+  },
+  {
+   "no": 28,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "$u=f(x)$ dönüşümünde $du=f'(x)\\,dx$ olur: $\\displaystyle\\int_4^{25}\\frac{du}{\\sqrt u}=2\\sqrt{25}-2\\sqrt4=10-4=6$."
+  },
+  {
+   "no": 29,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$x^2-2x$, $[0,2]$ aralığında pozitif değildir, $[2,4]$ aralığında negatif değildir. $\\displaystyle\\int_0^2(2x-x^2)\\,dx=\\frac43$ ve $\\displaystyle\\int_2^4(x^2-2x)\\,dx=\\frac{56}{3}-12=\\frac{20}{3}$. Toplam $\\dfrac{24}{3}=8$."
+  },
+  {
+   "no": 30,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "C",
+   "cozum": "$\\sqrt x=x-2$ eşitliğinden kesim noktası $(4,2)$'dir. $\\displaystyle\\int_0^4\\sqrt x\\,dx=\\frac{16}{3}$ alanından, $x=2$ ile $x=4$ arasında doğrunun altında kalan dik üçgenin alanı $\\dfrac{2\\cdot 2}{2}=2$ çıkarılır: $\\dfrac{16}{3}-2=\\dfrac{10}{3}$."
+  },
+  {
+   "no": 31,
+   "konu": "İntegral",
+   "konu_yazi": "ayt-integral",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "$f'$, $(0,4)$ aralığında pozitif, $(4,6)$ aralığında negatif olduğundan en büyük değer $f(4)$'tür. $f(4)=f(0)+\\displaystyle\\int_0^4 f'(x)\\,dx=2+\\frac{(1+4)\\cdot 2}{2}+\\frac{2\\cdot 4}{2}=2+5+4=11$."
+  },
+  {
+   "no": 32,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "A",
+   "cozum": "$2\\alpha$, ABD üçgeninin bir dış açısıdır; buradan $m(\\widehat{ADB})=\\alpha$ ve $|DB|=|AB|=10$. DBC dik üçgeninde $|CD|=\\sqrt{10^2-6^2}=8$ metre."
+  },
+  {
+   "no": 33,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "$\\tan x+\\cot x=\\dfrac{1}{\\sin x\\cos x}=4$ olduğundan $\\sin x\\cos x=\\dfrac14$. $\\sin^4x+\\cos^4x=(\\sin^2x+\\cos^2x)^2-2\\sin^2x\\cos^2x=1-\\dfrac{2}{16}=\\dfrac78$."
+  },
+  {
+   "no": 34,
+   "konu": "Trigonometri",
+   "konu_yazi": "ayt-trigonometri",
+   "zorluk": 1,
+   "cevap": "C",
+   "cozum": "$\\cos(bx)$ en çok $1$, en az $-1$ olduğundan $a+c=5$ ve $-a+c=-1$; $a=3$, $c=2$. Grafik bir periyodunu $[0,\\pi]$ aralığında tamamladığından $\\dfrac{2\\pi}{b}=\\pi$, $b=2$. $a\\cdot b+c=6+2=8$."
+  },
+  {
+   "no": 35,
+   "konu": "Üçgende Benzerlik",
+   "konu_yazi": "tyt-ucgende-benzerlik",
+   "zorluk": 2,
+   "cevap": "B",
+   "cozum": "Karenin bir kenarı $x$ olsun. $[NM]\\parallel[BC]$ olduğundan ANM ve ABC üçgenleri benzerdir: $\\dfrac{x}{12}=\\dfrac{6-x}{6}$, $x=4$. Üçgenin alanı $\\dfrac{12\\cdot 6}{2}=36$, karenin alanı $16$'dır. Fark $36-16=20$."
+  },
+  {
+   "no": 36,
+   "konu": "Çember ve Daire",
+   "konu_yazi": "tyt-cember-ve-daire",
+   "zorluk": 2,
+   "cevap": "D",
+   "cozum": "PAO üçgeninde A açısı dik olduğundan $|PO|=\\sqrt{12^2+5^2}=13$. $[PO]\\perp[AB]$ ve $[PO]$, $[AB]$'yi ortalar; $\\dfrac{|AB|}{2}$, bu dik üçgenin hipotenüse ait yüksekliğidir: $\\dfrac{5\\cdot 12}{13}=\\dfrac{60}{13}$. $|AB|=\\dfrac{120}{13}$."
+  },
+  {
+   "no": 37,
+   "konu": "Çemberin Analitiği",
+   "konu_yazi": "ayt-cemberin-analitigi",
+   "zorluk": 3,
+   "cevap": "A",
+   "cozum": "Çemberin merkezi $M(6,8)$, yarıçapı $\\sqrt{36+64-75}=5$ ve $|OM|=10$'dur. $|OP|$ en az $10-5=5$, en çok $10+5=15$ olur ve aradaki bütün değerleri alır. $5$ ile $15$ arasında (uçlar dâhil) $11$ tam sayı vardır."
+  },
+  {
+   "no": 38,
+   "konu": "Dörtgenler",
+   "konu_yazi": "tyt-dortgenler",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "$[BE]\\parallel[AD]$ ve $|BE|=\\dfrac{|AD|}{2}$ olduğundan BEF ve DAF üçgenleri $\\dfrac12$ oranında benzerdir: $|BF|=\\dfrac13|BD|$ ve $|FE|=\\dfrac12|AF|$. $A(ABD)=36$ olduğundan $A(ABF)=12$ ve $A(BEF)=6$. $A(DFEC)=A(BCD)-A(BEF)=36-6=30$."
+  },
+  {
+   "no": 39,
+   "konu": "Katı Cisimler",
+   "konu_yazi": "tyt-kati-cisimler",
+   "zorluk": 1,
+   "cevap": "B",
+   "cozum": "Koninin hacmi $\\dfrac{\\pi\\cdot 6^2\\cdot 9}{3}=108\\pi$'dir. Silindirin taban alanı $36\\pi$ olduğundan her boşaltmada su $3$ birim yükselir. $\\dfrac{20}{3}\\approx 6{,}7$ olduğundan işlem en az $7$ kez yapılmalıdır."
+  },
+  {
+   "no": 40,
+   "konu": "Analitik Geometri",
+   "konu_yazi": "ayt-analitik-geometri",
+   "zorluk": 2,
+   "cevap": "E",
+   "cozum": "A noktasının $x$ eksenine göre simetriği $A'(1,-2)$ olsun. $|AP|=|A'P|$ olduğundan yol $|A'P|+|PB|\\ge|A'B|$ olur ve en küçük değer $A'$, $P$, $B$ doğrusal iken alınır. $|A'B|=\\sqrt{(7-1)^2+(6+2)^2}=10$.",
+   "cozum_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DejaVu Sans, Arial, sans-serif\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\"><defs><marker id=\"ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" markerUnits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#343a40\"/></marker></defs><line x1=\"41\" y1=\"160\" x2=\"391.2\" y2=\"160\" stroke=\"#343a40\" stroke-width=\"1.6\" stroke-dasharray=\"\" marker-end=\"url(#ok)\"/><line x1=\"75\" y1=\"219.5\" x2=\"75\" y2=\"24\" stroke=\"#343a40\" stroke-width=\"1.6\" stroke-dasharray=\"\" marker-end=\"url(#ok)\"/><text x=\"403.2\" y=\"165.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">x</text><text x=\"87\" y=\"29.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">y</text><line x1=\"109\" y1=\"126\" x2=\"160.0\" y2=\"160\" stroke=\"#2b8a3e\" stroke-width=\"2.2\" stroke-dasharray=\"\"/><line x1=\"160.0\" y1=\"160\" x2=\"313\" y2=\"58\" stroke=\"#2b8a3e\" stroke-width=\"2.4\" stroke-dasharray=\"\"/><line x1=\"109\" y1=\"194\" x2=\"160.0\" y2=\"160\" stroke=\"#d6336c\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><line x1=\"109\" y1=\"126\" x2=\"109\" y2=\"194\" stroke=\"#495057\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><circle cx=\"109\" cy=\"126\" r=\"4.5\" fill=\"#d6336c\"/><circle cx=\"109\" cy=\"194\" r=\"4.5\" fill=\"#d6336c\"/><circle cx=\"313\" cy=\"58\" r=\"4.5\" fill=\"#d6336c\"/><circle cx=\"160.0\" cy=\"160\" r=\"4.5\" fill=\"#0d1b7a\"/><text x=\"117\" y=\"117.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">A(1, 2)</text><text x=\"121\" y=\"214.04\" fill=\"#d6336c\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">A′(1, −2)</text><text x=\"321\" y=\"49.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">B(7, 6)</text><text x=\"169.0\" y=\"152.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">P</text><text x=\"65\" y=\"155.04\" fill=\"#212529\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">O</text></svg>"
+  }
+ ]
+}
