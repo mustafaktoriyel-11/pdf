@@ -44,6 +44,7 @@ Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
 
 ## Dikkat
 - "Hangi aralıkta" sorularında alt aralık olan şık da doğru sayılır; kökü "en geniş aralık" yap.
+- Yan yana şıklar (`kisa`) sığmazsa konu dosyasına `UZUN={'<id>'}` yaz.
 - `latex.py` tanımadığı komutta hata verir; komutu tabloya ekle, elle HTML yazma.
 - `ADRES` Türkçe harfsiz ve en çok 39 harf (Blogger ı'yı siler, uzunu keser).
 - `9-mutlak-deger` için `uret.py`'yi `--cikti`'siz çalıştırma: yayındaki sürüm eski üreticiyle çıktı, kaynak dosyası canlıyla aynı kalmalı.
@@ -59,8 +60,8 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 0 | 9.2.2 mutlak değer 40 | yayında, 23 Aralık |
 | 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | yayında, 24 Aralık |
 | 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | yayında, 24 Aralık |
-| 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | **sırada** (2. yazılı) |
-| 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | 2. yazılı |
+| 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | yayında, 24 Aralık |
+| 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | **sırada** (2. yazılı) |
 | 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | 2. yazılı |
 | 6 | 11.2.1 dortgenler 71 (iki sayfa) · 11.2.5 cokgen-problemleri 41 · 11.3.1 trigonometrik-fonksiyonlar 62 | 2. yazılı |
 | 7 | 12.1.2 logaritma 47 · 12.1.3 ustel-logaritmik-denklemler 47 · 12.2.1 diziler 49 | 2. yazılı |
