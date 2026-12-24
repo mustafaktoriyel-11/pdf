@@ -41,6 +41,16 @@ hafızadan ve sayfadaki tek satırlık açıklamadan yazma. kaynak/7-sinif-akis/
   Geometride şekilden ölçerek cevap bulunmasın (şematik çiz, "Şekiller ölçekli değildir" notu).
   Testte sorular arasında geniş boşluk kalmasın (8. sınıfın en sık kusuru).
 
+## 6. sınıf oturumuyla aynı anda çalışılıyor
+Mustafa 6. sınıfı (kaynak/6-sinif-akis) ayrı bir oturumda yürütüyor olabilir. Yalnız 7. sınıf dosyalarına dokun.
+Ortak olanlar: araclar/ekle.py, araclar/sayfalar.py, js/katalog.js, kaynak/gorsel/konular.json, liste.json, k/,
+sitemap.xml, blogger/is.json, blogger/ekler/sayfa.json; main, cc2gkv ve baslik dalları; Blogger kotası.
+- Her ortak dala push'tan hemen önce `git fetch origin +refs/heads/<dal>:refs/remotes/origin/<dal>` yap ve birleştir;
+  öteki sınıfın satırlarını (SIRA, GRUP, konular.json kaydı) silme, ikisini de tut. Force yok.
+- liste.json, k/ ve sitemap çakışırsa: main'deki liste.json'ı al, kendi kayıtlarını yeniden ekle, `python3 araclar/sayfalar.py`.
+- is.json ve sayfa.json'ı push etmeden önce o dalda süren iş akışı olmadığını kontrol et.
+- Kota 429 öteki oturumun gönderiminden de gelebilir: bekle, yalnız yayımlanmamış olanı yeniden gönder.
+
 ## Yayın
 Önce `git fetch origin main`: başka oturumlar aynı depoya yayın yapıyor olabilir; force yok, birleştir.
 1. Kod: araclar/ekle.py SIRA'ya '7. Sınıf' (ünite adları PDF üst yazısıyla birebir); sayfalar.py GRUP ve
