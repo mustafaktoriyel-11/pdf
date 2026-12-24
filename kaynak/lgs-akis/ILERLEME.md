@@ -8,3 +8,4 @@
 - Geometrik Cisimler: paket bitti, denetim geçti (r/a=α/360 program dışı bulunup çıkarıldı).
 - Eşlik ve Benzerlik: paket bitti, denetim geçti. Kusur: S11/S18 şekilleri ölçekli; sütunlarda yer yer boşluk.
 - Dönüşüm Geometrisi: paket bitti, denetim geçti. Kusur: testte yer yer boş alan; S19 (dokuma deseni) 'en fazla iki ardışık' sınırında.
+- Üçgenler: paket bitti, denetim geçti (şekiller şematik yapıldı, teste 'ölçekli değildir' notu).
