@@ -62,8 +62,8 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | yayında, 24 Aralık |
 | 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | yayında, 24 Aralık |
 | 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | yayında, 24 Aralık |
-| 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | **sırada** (2. yazılı) |
-| 6 | 11.2.1 dortgenler 71 (iki sayfa) · 11.2.5 cokgen-problemleri 41 · 11.3.1 trigonometrik-fonksiyonlar 62 | 2. yazılı |
+| 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | yayında, 24 Aralık |
+| 6 | 11.2.1 dortgenler 71 (iki sayfa) · 11.2.5 cokgen-problemleri 41 · 11.3.1 trigonometrik-fonksiyonlar 62 | **sırada** (2. yazılı) |
 | 7 | 12.1.2 logaritma 47 · 12.1.3 ustel-logaritmik-denklemler 47 · 12.2.1 diziler 49 | 2. yazılı |
 | 8 | 12.3.1 toplam-fark-formulleri 62 · 12.3.2 trigonometrik-denklemler 58 · 12.1.1 ustel-fonksiyon 38 | 2. yazılı |
 | 9 | 9.1.1 uslu-koklu 45 · 9.4.1 geometrik-donusumler 30 · 9.4.2 eslik-benzerlik 44 | |
