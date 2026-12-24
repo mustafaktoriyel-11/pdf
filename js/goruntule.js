@@ -71,7 +71,7 @@ async function basla(){
   if(!m){hataGoster('PDF bulunamadı','Aradığın PDF listede yok ya da bağlantı hatalı.',[{ad:'PDF kataloğuna dön',href:katalogHref()}]);document.title='PDF bulunamadı | MustaFaktoriyel';return;}
   const url=new URL('../'+m.dosya,location.href).href;
   document.title=m.baslik+' | MustaFaktoriyel';
-  if(m.sinav==='LGS'){document.documentElement.classList.add('mf-lgs');const g=$('geri');if(g)g.href='../?s=LGS';}
+  if(m.sinav==='LGS'||/^[5-8]\. Sınıf$/.test(m.sinav)){document.documentElement.classList.add('mf-lgs');const g=$('geri');if(g)g.href='../?s='+encodeURIComponent(m.sinav);}
   $('baslik').textContent=m.baslik;
   const ind=$('indir');ind.href=url;ind.setAttribute('download',m.id+'.pdf');
   /* Yazdır: yalnız fare/dokunmatik olmayan cihazlarda (telefon tarayıcıları sayfa içinden PDF yazdıramıyor). */

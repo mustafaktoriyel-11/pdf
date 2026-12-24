@@ -1,0 +1,11 @@
+- Çarpanlar ve Katlar: özet(8s)+test+yazı+kapak bitti, bağımsız denetim geçti. Kusur: testte bazı sorular arası geniş boşluk (özellikle 3. sayfa).
+- Veri Analizi: paket bitti, denetim geçti. Kusur: testte sütun altlarında yer yer boşluk; soru 9 özet kutu 8'e yakın (ters yönden).
+- Kareköklü İfadeler: paket bitti, denetim + değişen 6 soruya kör çözüm geçti. Kusur: sütun altlarında boşluk; yazıdaki köklerde çizgi ayrık; S17 şekli ölçekli.
+- Cebirsel İfadeler: paket bitti, denetim geçti. Kusur: test s.4 şekilleri küçük; soru 14 şekli bilerek ölçeksiz.
+- Eşitsizlikler: paket bitti, denetim geçti. Kusur: soru 5 ve 11 aynı aileden.
+- Doğrusal Denklemler: paket bitti, denetim geçti. Kusur: S3 şekli ölçekli değil; S18-19 özet örneklerine uzaktan benziyor.
+- Olasılık: paket bitti, denetim geçti.
+- Geometrik Cisimler: paket bitti, denetim geçti (r/a=α/360 program dışı bulunup çıkarıldı).
+- Eşlik ve Benzerlik: paket bitti, denetim geçti. Kusur: S11/S18 şekilleri ölçekli; sütunlarda yer yer boşluk.
+- Dönüşüm Geometrisi: paket bitti, denetim geçti. Kusur: testte yer yer boş alan; S19 (dokuma deseni) 'en fazla iki ardışık' sınırında.
+- Üçgenler: paket bitti, denetim geçti (şekiller şematik yapıldı, teste 'ölçekli değildir' notu).
