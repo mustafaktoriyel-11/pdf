@@ -1,7 +1,7 @@
 name: Blogger yeni
 on:
   push:
-    branches: [claude/baslik-guncelleme-1223]
+    branches: [claude/lgs-sayfalar]
     paths: [blogger/ekler/yeni.json]
 permissions:
   contents: read
