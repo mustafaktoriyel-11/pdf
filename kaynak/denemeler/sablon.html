@@ -1,0 +1,125 @@
+<!-- mf-deneme -->
+<style>
+.mfd{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin)}
+html.mf-gece .mfd{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F}
+.mfd *{box-sizing:border-box}.mfd [hidden]{display:none!important}
+.mfd button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;letter-spacing:0;text-transform:none}
+.mfd button:focus-visible,.mfd summary:focus-visible,.mfd a:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+.mfd .mfd-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge);margin:0 0 20px}
+.mfd .mfd-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--mavi-z);padding:8px;gap:6px}
+.mfd .mfd-g button{min-height:52px;padding:6px 2px;border:0;border-radius:12px;background:none;color:var(--metin);font-size:15px;font-weight:700;line-height:1.25}
+.mfd .mfd-g button small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfd .mfd-g button:hover{background:var(--kart)}
+.mfd .mfd-g button[aria-pressed=true]{background:#1E3BD6;color:#fff}.mfd .mfd-g button[aria-pressed=true] small{color:#E2E8FF}
+.mfd .mfd-o{padding:8px 14px}
+.mfd .mfd-s{display:grid;grid-template-columns:34px repeat(5,minmax(0,1fr));align-items:center;border-bottom:1px solid var(--kenar)}
+.mfd .mfd-s:last-child{border:0}
+.mfd .mfd-s>b{font-size:17px;color:var(--baslik)}
+.mfd .mfd-s button{display:grid;place-items:center;min-height:48px;padding:0;border:0;background:none;color:var(--metin)}
+.mfd .mfd-s button:hover{background:none}
+.mfd .mfd-s span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gr);background:var(--kart);font-size:15px;font-weight:700;line-height:1}
+.mfd .mfd-s button[aria-pressed=true] span{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
+.mfd.bitti .mfd-s button{cursor:default}
+.mfd.bitti .mfd-s button.d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfd.bitti .mfd-s button.y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfd.bitti .mfd-s button.k span{border:2.5px solid var(--dg);color:var(--dg)}
+.mfd .mfd-alt{padding:4px 14px 18px}
+.mfd .mfd-b{display:block;width:100%;min-height:52px;padding:10px 16px;border-radius:14px;border:1.5px solid #1E3BD6;background:#1E3BD6;color:#fff;font-size:17px;font-weight:700;line-height:1.25}
+.mfd .mfd-b:hover{background:#1A33BD}
+.mfd .mfd-b.iki{margin-top:10px;background:var(--kart);border-color:var(--gr);color:var(--metin)}.mfd .mfd-b.iki:hover{border-color:var(--link)}
+.mfd .mfd-u{margin:0 0 10px;font-size:16px;color:var(--metin2)}
+.mfd .mfd-r{padding:22px 18px 18px;border-bottom:1px solid var(--kenar)}
+.mfd .mfd-r:focus{outline:0}
+.mfd .mfd-net{margin:0;text-align:center;font-size:56px;font-weight:900;line-height:1.05;color:var(--baslik)}
+.mfd .mfd-net small{font-size:22px;font-weight:700;color:var(--metin2)}
+.mfd .mfd-ay{margin:6px 0 18px;text-align:center}
+.mfd .mfd-r h3{margin:0 0 6px;font-size:19px;color:var(--baslik)}
+.mfd .mfd-r ul{margin:0;padding:0;list-style:none}
+.mfd .mfd-r li{list-style:none;margin:0;padding:8px 0;border-top:1px solid var(--kenar);line-height:1.4;font-size:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mfd .mfd-r li a:first-child{font-weight:700}
+.mfd .mfd-r li>span{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.mfd .mfd-r li>span a{display:grid;place-items:center;min-width:44px;min-height:40px;padding:0 8px;border-radius:12px;background:var(--mavi-z);color:var(--link);font-size:15px;font-weight:700;text-decoration:none}
+.mfd .mfd-r li>span a.y{background:var(--yz);color:var(--yn)}
+.mfd .mfd-k{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.mfd .mfd-k li{list-style:none;margin:0;padding:0}
+.mfd .mfd-k a{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 8px 6px 14px;border:1.5px solid var(--kenar);border-radius:22px;background:var(--kart);color:var(--link);font-size:15px;font-weight:700;line-height:1.3;text-decoration:none}
+.mfd .mfd-k b{display:grid;place-items:center;min-width:26px;height:26px;border-radius:13px;background:var(--mavi-z);color:var(--metin);font-size:14px}
+.mfd details.mfd-a{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 12px;padding:0 16px;background:var(--kart)}
+.mfd details.mfd-a>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfd summary::-webkit-details-marker{display:none}
+.mfd details.mfd-a>summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfd details.mfd-a[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.mfd .mfd-an{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.mfd .mfd-an li{list-style:none;margin:0;padding:6px 0;border-radius:10px;background:var(--mavi-z);text-align:center;line-height:1.3}
+.mfd .mfd-an small{display:block;font-size:13px;color:var(--metin2)}
+.mfd .mfd-c{border-top:1px solid var(--kenar);padding:14px 0;scroll-margin-top:12px}
+.mfd .mfd-c h4{margin:0 0 6px;font-size:17px;line-height:1.4;color:var(--baslik)}.mfd .mfd-c h4 a{font-weight:400}
+.mfd .mfd-c div{font-size:16px;line-height:1.8;overflow-x:auto;overflow-y:hidden}
+.mfd .mfd-c:target{background:linear-gradient(90deg,var(--mavi-z),transparent)}
+.mf-govde ul.mfd-n{margin:0 0 20px;padding:0 0 0 22px;list-style:disc}.mf-govde ul.mfd-n li{list-style:disc;margin:0 0 8px;font-size:17px;line-height:1.6;color:var(--metin)}
+.mfd i{font-style:italic}.mfd .m{white-space:nowrap}
+.mfd .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfd .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+@@MAT@@
+@media(min-width:721px){.mfd .mfd-o{padding:10px 40px}.mfd .mfd-alt{padding:4px 40px 24px}.mfd .mfd-r{padding:28px 40px 22px}}
+@media(max-width:350px){.mfd .mfd-o{padding:8px 8px}.mfd .mfd-s{grid-template-columns:28px repeat(5,minmax(0,1fr))}}
+</style>
+<h2 id="optik">Optik form: netini gör</h2>
+<div class="mfd" id="mfd" data-ad="@@AD@@" data-c="@@ANAHTAR@@">
+<div class="mfd-js" hidden>
+<p>Denemeyi bitirince cevaplarını işaretle. Netini ve hangi konuya dönmen gerektiğini hemen görürsün.</p>
+<div class="mfd-kart">
+<div class="mfd-r" tabindex="-1" hidden></div>
+<div class="mfd-g" role="group" aria-label="Soru aralığı"></div>
+<div class="mfd-o"></div>
+<div class="mfd-alt"><p class="mfd-u" role="status"></p><button type="button" class="mfd-b"></button><button type="button" class="mfd-b iki" hidden>Baştan işaretle</button></div>
+</div>
+</div>
+<h2 id="konular">Hangi konudan kaç soru var?</h2>
+@@KONULAR@@
+<h2 id="cozumler">Cevap anahtarı ve çözümler</h2>
+<p>Önce denemeyi bitir, sonra aç. Çözümler yalnızca sen dokununca görünür.</p>
+<details class="mfd-a"><summary>Cevap anahtarı</summary><ul class="mfd-an">@@CEVAPLAR@@</ul></details>
+@@COZUMLER@@
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfd');if(!K){return;}
+var AD='mf-'+K.getAttribute('data-ad'),C=K.getAttribute('data-c'),N=C.length,H='ABCDE';
+var kutu=K.querySelector('.mfd-js'),r=K.querySelector('.mfd-r'),g=K.querySelector('.mfd-g'),o=K.querySelector('.mfd-o'),u=K.querySelector('.mfd-u'),bt=K.querySelector('.mfd-b'),sf=K.querySelector('.iki');
+var d={i:{},b:0,g:0},soru=false;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.i){d={i:e.i,b:e.b?1:0,g:Math.min(Math.max(e.g|0,0),N/10-1)};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function say(a,z){var n=0;for(var q=a;q<=z;q++){if(d.i[q]){n++;}}return n;}
+for(var t=0;t<N/10;t++){(function(t){var b=document.createElement('button');b.type='button';b.innerHTML=(t*10+1)+'–'+(t*10+10)+'<small></small>';b.onclick=function(){d.g=t;soru=false;ciz();};g.appendChild(b);})(t);}
+function ciz(){
+  K.classList.toggle('bitti',!!d.b);o.innerHTML='';
+  for(var q=d.g*10+1;q<=d.g*10+10;q++){(function(q){var s=document.createElement('div');s.className='mfd-s';s.innerHTML='<b>'+q+'</b>';
+    H.split('').forEach(function(h){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+h+'</span>';b.setAttribute('aria-pressed',d.i[q]===h);
+      var ek='';if(d.b){if(C[q-1]===h){b.className=d.i[q]===h?'d':'k';ek=', doğru cevap';}else if(d.i[q]===h){b.className='y';ek=', yanlış';}}
+      b.setAttribute('aria-label',q+'. soru '+h+ek);
+      b.onclick=function(){if(d.b){return;}if(d.i[q]===h){delete d.i[q];}else{d.i[q]=h;}soru=false;[].forEach.call(s.querySelectorAll('button'),function(x,i){x.setAttribute('aria-pressed',d.i[q]===H[i]);});alt();yaz();};
+      s.appendChild(b);});o.appendChild(s);})(q);}
+  alt();yaz();}
+function alt(){
+  [].forEach.call(g.children,function(b,t){b.setAttribute('aria-pressed',t===d.g);var n=say(t*10+1,t*10+10),dg=0;for(var q=t*10+1;q<=t*10+10;q++){if(d.i[q]===C[q-1]){dg++;}}b.querySelector('small').textContent=d.b?dg+' doğru':n+'/10';});
+  var n=say(1,N),bos=N-n;sf.hidden=!d.b;
+  if(d.b){u.textContent='Yeşil: doğru cevabın. Kırmızı: yanlış işaretin. Yeşil çerçeve: doğru şık.';bt.hidden=d.g===N/10-1;bt.textContent='Sonraki 10 soru';}
+  else{bt.hidden=false;var son=d.g===N/10-1||!bos;u.textContent=soru?bos+' soru boş. Boşlar netini düşürmez. Yine de bitirmek istiyor musun?':n+' / '+N+' işaretlendi.';bt.textContent=son?(soru?'Evet, sonucu göster':'Bitir ve netimi gör'):'Sonraki 10 soru';}}
+bt.onclick=function(){var bos=N-say(1,N);
+  if(d.g<N/10-1&&(d.b||bos)){d.g++;ciz();g.scrollIntoView({block:'start'});return;}
+  if(bos&&!soru){soru=true;alt();return;}
+  d.b=1;soru=false;d.g=0;sonuc();ciz();r.scrollIntoView({block:'start'});r.focus({preventScroll:true});};
+sf.onclick=function(){d={i:{},b:0,g:0};r.hidden=true;ciz();g.scrollIntoView({block:'start'});};
+function sonuc(){var dg=0,y=0,L={},S=[];
+  for(var q=1;q<=N;q++){var v=d.i[q];if(v===C[q-1]){dg++;continue;}if(v){y++;}var c=document.getElementById('cozum-'+q),a=c.getAttribute('data-k');if(!L[a]){L[a]={l:c.querySelector('h4 a').href,s:[]};S.push(a);}L[a].s.push([q,v?'y':'']);}
+  S.sort(function(a,b){return L[b].s.length-L[a].s.length;});
+  r.innerHTML='<p class="mfd-net">'+String(dg-y/4).replace('.',',')+' <small>net</small></p><p class="mfd-ay">'+dg+' doğru, '+y+' yanlış, '+(N-dg-y)+' boş</p>'+
+   (S.length?'<h3>Dönmen gereken konular</h3><ul>'+S.map(function(a){return '<li><a href="'+L[a].l+'">'+a+'</a><span>'+L[a].s.map(function(x){return '<a class="'+x[1]+'" href="#cozum-'+x[0]+'" aria-label="'+x[0]+'. sorunun çözümü">'+x[0]+'</a>';}).join('')+'</span></li>';}).join('')+'</ul><p class="mfd-u" style="margin:10px 0 0">Kırmızı numara yanlış, mavi numara boş. Dokununca çözümü açılır.</p>':'<p class="mfd-ay"><b>Hepsi doğru, tebrikler!</b></p>');
+  r.hidden=false;}
+function ac(){var m=/^#cozum-(\d+)$/.exec(location.hash);if(!m){return;}var c=document.getElementById('cozum-'+m[1]);if(c){c.parentNode.open=true;c.scrollIntoView({block:'start'});}}
+K.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href^="#cozum-"]'):null;if(a){document.getElementById(a.getAttribute('href').slice(1)).parentNode.open=true;setTimeout(ac,0);}});
+window.addEventListener('hashchange',ac);
+kutu.hidden=false;if(d.b){sonuc();}ciz();ac();
+})();
+</script>
