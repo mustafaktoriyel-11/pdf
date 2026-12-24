@@ -7,8 +7,8 @@
 <meta name="description" content="Konu anlatımı PDF'ini tarayıcıda oku.">
 <meta name="theme-color" content="#141B3F">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="../css/site.css?v=241224b">
-<link rel="stylesheet" href="../css/goruntule.css?v=241224b">
+<link rel="stylesheet" href="../css/site.css?v=241224c">
+<link rel="stylesheet" href="../css/goruntule.css?v=241224c">
 <script>try{var q=new URLSearchParams(location.search),h=document.documentElement,g=q.get('gom')==='1',t=g?q.get('gece'):localStorage.getItem('mf-tema');if(t==='gece'||t==='dark'||t==='1')h.classList.add('mf-gece');if(g)h.classList.add('gom');if(localStorage.getItem('mf-pdf-renk')==='koyu')h.classList.add('pdf-koyu');}catch(e){}</script>
 </head>
 <body class="gor">
@@ -24,6 +24,7 @@
       <button type="button" class="dgm dgm-ust" id="arti" aria-label="Yakınlaştır" title="Yakınlaştır" disabled><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
     </div>
     <div class="ar-grup">
+      <button type="button" class="dgm dgm-ust ar-yazi" id="ciz" aria-pressed="false" hidden><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L16.4 4.2a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z"/><path d="M14.5 6.1l3.4 3.4"/></svg><span class="ar-et"></span></button>
       <a class="dgm dgm-ust ar-yazi" id="indir" href="#" download aria-label="İndir" title="İndir"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ar-et">İndir</span></a>
       <button type="button" class="dgm dgm-ust ar-yazi" id="yazdir" aria-label="Yazdır" title="Yazdır" hidden disabled><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg><span class="ar-et">Yazdır</span></button>
       <button type="button" class="dgm dgm-ust ar-yazi" id="paylas" aria-label="Paylaş" title="Paylaş" disabled><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg><span class="ar-et">Paylaş</span></button>
@@ -47,6 +48,6 @@
   <div class="gor-sayfalar" id="sayfalar"></div>
   <div class="hata" id="hata" hidden></div>
 </main>
-<script src="../js/goruntule.js?v=241224b" type="module"></script>
+<script src="../js/goruntule.js?v=241224c" type="module"></script>
 </body>
 </html>

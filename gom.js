@@ -99,7 +99,9 @@
     var g=el('button','mf-pdf-d');g.type='button';g.setAttribute('aria-expanded','false');g.innerHTML=IK_GOZ;var gy=el('span','','Göz at');g.appendChild(gy);
     var i=el('a','mf-pdf-d mf-pdf-ikinci');i.href=TABAN+m.dosya;i.setAttribute('download','');i.setAttribute('aria-label',m.baslik+' dosyasını indir');i.innerHTML=IK_IND;i.appendChild(el('span','','İndir'));
     i.addEventListener('click',function(e){indir(e,i,m);});
-    d.appendChild(g);d.appendChild(i);
+    d.appendChild(g);
+    if(m.tur!=='Konu özeti'){var cz=el('a','mf-pdf-d mf-pdf-ikinci');cz.href=TABAN+'g/?d='+encodeURIComponent(m.id)+'&ciz=1';cz.setAttribute('aria-label',m.baslik+' üzerinde çöz');cz.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L16.4 4.2a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z"/><path d="M14.5 6.1l3.4 3.4"/></svg>';cz.appendChild(el('span','','Üzerinde çöz'));d.appendChild(cz);}
+    d.appendChild(i);
     if(FARE&&window.fetch&&window.URL&&URL.createObjectURL){var yz=el('button','mf-pdf-d mf-pdf-ikinci');yz.type='button';yz.setAttribute('aria-label',m.baslik+' dosyasını yazdır');yz.innerHTML=IK_YAZ;yz.appendChild(el('span','','Yazdır'));
       yz.addEventListener('click',function(){yazdir(yz,m);});d.appendChild(yz);}
     b.appendChild(d);
