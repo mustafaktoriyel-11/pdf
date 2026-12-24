@@ -108,7 +108,7 @@
     g.addEventListener('click',function(){
       if(fr){cerceveler.splice(cerceveler.indexOf(fr),1);fr.remove();fr=null;g.setAttribute('aria-expanded','false');gy.textContent='Göz at';return;}
       fr=document.createElement('iframe');fr.className='mf-pdf-cerceve';fr.loading='lazy';fr.title=m.baslik+' (PDF görüntüleyici)';
-      fr.setAttribute('allowfullscreen','');fr.src=TABAN+'g/?d='+encodeURIComponent(m.id)+'&gom=1'+(gece()?'&gece=1':'');cerceveler.push(fr);
+      fr.setAttribute('allowfullscreen','');fr.src=TABAN+'g/?d='+encodeURIComponent(m.id)+'&gom=1&v=3'+(gece()?'&gece=1':'');cerceveler.push(fr);
       k.appendChild(fr);g.setAttribute('aria-expanded','true');gy.textContent='Kapat';
     });
     kap.textContent='';kap.appendChild(k);kurulan.push({kap:kap,m:m});
