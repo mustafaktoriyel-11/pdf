@@ -1,0 +1,696 @@
+[
+{
+"id": "9-0282",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekildeki üçgenler için $ABC \\cong RPQ$ eşliği verilmiştir. Buna göre $m(\\widehat{Q})$ kaç derecedir?",
+"o": [
+"$119$",
+"$132$",
+"$71$",
+"$48$",
+"$61$"
+],
+"c": 4,
+"a": "Eşlikte köşeler yazılış sırasıyla eşlenir; $Q$ köşesi $C$ köşesine karşılık gelir. $m(\\widehat{Q})=m(\\widehat{C})=180-48-71=61^\\circ$.",
+"sekil": "<svg viewBox=\"-8 0 260 136\"><line x1=\"53.5\" y1=\"26.4\" x2=\"24\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"112\" x2=\"100.9\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"100.9\" y1=\"112\" x2=\"53.5\" y2=\"26.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"140.9\" y1=\"22\" x2=\"150.3\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150.3\" y1=\"112\" x2=\"220\" y2=\"79.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"79.5\" x2=\"140.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 47.3 44.4 A 19 19 0 0 0 62.7 43.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"56.2\" y=\"62.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text><path d=\"M 37 112 A 13 13 0 0 0 28.2 99.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"45.2\" y=\"100.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">71°</text><circle cx=\"53.5\" cy=\"26.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"43.5\" y=\"21.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"112\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"100.9\" cy=\"112\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"90.9\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"140.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"150.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"150.3\" cy=\"112\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160.3\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"220\" cy=\"79.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"93.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Q</text></svg>"
+},
+{
+"id": "9-0283",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ ve $DEF$ üçgenlerinde aynı sayıda çizgiyle işaretlenen kenarlar eşittir. Bu işaretlere ve verilen açılara göre üçgenlerin eşliğini aşağıdakilerden hangisi doğrudan sağlar?",
+"o": [
+"Yalnız benzerlik vardır, eşlik için bilgi yetmez",
+"Açı kenarların arasında olmadığından eşlik yoktur",
+"Kenar-Kenar-Kenar (KKK)",
+"Açı-Kenar-Açı (AKA)",
+"Kenar-Açı-Kenar (KAK)"
+],
+"c": 4,
+"a": "$|AB|=|DE|$, $|BC|=|EF|$ ve bu kenarların arasındaki açılar $52^\\circ$'dir. Bu, KAK eşlik koşuludur.",
+"sekil": "<svg viewBox=\"-8 0 260 100.5\"><line x1=\"66.6\" y1=\"22\" x2=\"24\" y2=\"76.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"76.5\" x2=\"104.7\" y2=\"76.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"104.7\" y1=\"76.5\" x2=\"66.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.9\" y1=\"22\" x2=\"139.3\" y2=\"76.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"139.3\" y1=\"76.5\" x2=\"220\" y2=\"76.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"76.5\" x2=\"181.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 76.5 A 13 13 0 0 0 32 66.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"47.4\" y=\"69.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">52°</text><path d=\"M 152.3 76.5 A 13 13 0 0 0 147.3 66.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"162.7\" y=\"69.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">52°</text><line x1=\"41.4\" y1=\"46.2\" x2=\"49.2\" y2=\"52.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"156.6\" y1=\"46.2\" x2=\"164.5\" y2=\"52.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"62.4\" y1=\"81.5\" x2=\"62.4\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"66.4\" y1=\"81.5\" x2=\"66.4\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"177.6\" y1=\"81.5\" x2=\"177.6\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"181.6\" y1=\"81.5\" x2=\"181.6\" y2=\"71.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"66.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"76.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"90.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"104.7\" cy=\"76.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"94.7\" y=\"90.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"181.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"139.3\" cy=\"76.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"149.3\" y=\"90.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"220\" cy=\"76.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"90.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0284",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekilde aynı sayıda çizgiyle işaretlenen kenarlar eşittir. Buna göre aşağıdaki eşliklerden hangisi doğrudur?",
+"o": [
+"$ABC \\cong EDF$",
+"$ABC \\cong FDE$",
+"$ABC \\cong EFD$",
+"$ABC \\cong DEF$",
+"$ABC \\cong FED$"
+],
+"c": 2,
+"a": "$A$, bir ve üç çizgili kenarların ortak köşesidir; diğer üçgende bu köşe $E$'dir. $B$ bir ve iki çizgili kenarların köşesi olduğundan $F$, kalan $C$ de $D$ ile eşlenir.",
+"sekil": "<svg viewBox=\"-8 0 260 132.7\"><line x1=\"52.8\" y1=\"41.3\" x2=\"24\" y2=\"91.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"91.2\" x2=\"116.2\" y2=\"91.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"116.2\" y1=\"91.2\" x2=\"52.8\" y2=\"41.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.2\" y1=\"32\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"188.5\" y2=\"108.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.5\" y1=\"108.7\" x2=\"163.2\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34.1\" y1=\"63.7\" x2=\"42.7\" y2=\"68.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"192.5\" y1=\"31.9\" x2=\"190.7\" y2=\"22.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"68.1\" y1=\"96.2\" x2=\"68.1\" y2=\"86.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"72.1\" y1=\"96.2\" x2=\"72.1\" y2=\"86.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"200.2\" y1=\"61.7\" x2=\"209.6\" y2=\"65.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"198.8\" y1=\"65.5\" x2=\"208.2\" y2=\"68.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"90.8\" y1=\"64.8\" x2=\"84.6\" y2=\"72.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"87.6\" y1=\"62.3\" x2=\"81.4\" y2=\"70.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"84.5\" y1=\"59.8\" x2=\"78.3\" y2=\"67.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"181.8\" y1=\"72.6\" x2=\"172.3\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"180.6\" y1=\"68.8\" x2=\"171.1\" y2=\"71.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"179.3\" y1=\"65\" x2=\"169.8\" y2=\"68.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"52.8\" cy=\"41.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42.8\" y=\"36.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"91.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"105.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"116.2\" cy=\"91.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"106.2\" y=\"105.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"188.5\" cy=\"108.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"198.5\" y=\"122.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"163.2\" cy=\"32\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"173.2\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0285",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekilde $ABC \\cong DEF$ olup uzunluklar santimetre cinsindendir. Buna göre $|EF|$ kaç cm'dir?",
+"o": [
+"$4$",
+"$8$",
+"$9$",
+"$10$",
+"$7$"
+],
+"c": 4,
+"a": "Karşılıklı kenarlar eşittir: $|AB|=|DE|$ olduğundan $2x+1=9$ ve $x=4$. Buradan $|EF|=|BC|=x+3=7$ cm.",
+"sekil": "<svg viewBox=\"-4.8 0 260 146.7\"><line x1=\"52.5\" y1=\"22\" x2=\"30.4\" y2=\"112.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30.4\" y1=\"112.2\" x2=\"102.6\" y2=\"112.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.6\" y1=\"112.2\" x2=\"52.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"176.3\" y1=\"22\" x2=\"154.2\" y2=\"112.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.2\" y1=\"112.2\" x2=\"226.4\" y2=\"112.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"226.4\" y1=\"112.2\" x2=\"176.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"52.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"30.4\" cy=\"112.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"20.4\" y=\"126.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"102.6\" cy=\"112.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"92.6\" y=\"126.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"176.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"186.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"154.2\" cy=\"112.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"164.2\" y=\"126.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"226.4\" cy=\"112.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"236.4\" y=\"126.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"24\" y=\"62.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x+1</text><text x=\"66.5\" y=\"122.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x+3</text><text x=\"147.8\" y=\"62.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"216.4\" y=\"58.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "9-0289",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekilde $[AE]$ ile $[BD]$ doğru parçaları $C$ noktasında kesişmektedir. $|AC|=|CE|$, $|BC|=|CD|$ olduğuna göre $m(\\widehat{D})$ kaç derecedir?",
+"o": [
+"$102$",
+"$142$",
+"$78$",
+"$64$",
+"$38$"
+],
+"c": 2,
+"a": "Ters açılardan $m(\\widehat{DCE})=m(\\widehat{BCA})$; KAK ile $ABC \\cong EDC$ olur. $m(\\widehat{D})=m(\\widehat{B})=180-38-64=78^\\circ$.",
+"sekil": "<svg viewBox=\"-8 0 260 156.9\"><line x1=\"24\" y1=\"77.4\" x2=\"220\" y2=\"77.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"22\" x2=\"149\" y2=\"132.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"77.4\" x2=\"95\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"149\" y1=\"132.9\" x2=\"220\" y2=\"77.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43 77.4 A 19 19 0 0 0 39 65.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"54.3\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38°</text><path d=\"M 116.3 65.8 A 13 13 0 0 0 109 77.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"100\" y=\"67.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">64°</text><line x1=\"73\" y1=\"82.4\" x2=\"73\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"171\" y1=\"82.4\" x2=\"171\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"103.1\" y1=\"50.1\" x2=\"112.1\" y2=\"45.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"104.9\" y1=\"53.7\" x2=\"113.9\" y2=\"49.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"130.1\" y1=\"105.6\" x2=\"139.1\" y2=\"101.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"131.9\" y1=\"109.1\" x2=\"140.9\" y2=\"104.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"77.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"72.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"95\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"85\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"122\" cy=\"77.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"72.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"149\" cy=\"132.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"159\" y=\"146.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"220\" cy=\"77.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"72.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "9-0296",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekilde $ABC \\sim DEF$'dir ve uzunluklar cm cinsindendir. Buna göre $|EF|$ kaç cm'dir?",
+"o": [
+"$17$",
+"$2{,}5$",
+"$11{,}25$",
+"$20$",
+"$3{,}2$"
+],
+"c": 3,
+"a": "Benzerlik oranı $\\dfrac{|DE|}{|AB|}=\\dfrac{15}{6}=\\dfrac{5}{2}$ olur. $|EF|=8\\cdot\\dfrac{5}{2}=20$ cm.",
+"sekil": "<svg viewBox=\"0 0 265.1 141\"><line x1=\"48.5\" y1=\"70.2\" x2=\"28.3\" y2=\"102.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"28.3\" y1=\"102.3\" x2=\"78.9\" y2=\"102.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"78.9\" y1=\"102.3\" x2=\"48.5\" y2=\"70.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.1\" y1=\"22\" x2=\"114.7\" y2=\"102.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.7\" y1=\"102.3\" x2=\"241.1\" y2=\"102.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"241.1\" y1=\"102.3\" x2=\"165.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"48.5\" cy=\"70.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"38.5\" y=\"65.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"28.3\" cy=\"102.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"18.3\" y=\"116.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"78.9\" cy=\"102.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"68.9\" y=\"116.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"165.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"175.1\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"114.7\" cy=\"102.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"124.7\" y=\"116.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"241.1\" cy=\"102.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"251.1\" y=\"116.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"24\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"53.6\" y=\"117\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"125.5\" y=\"53.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text></svg>"
+},
+{
+"id": "9-0297",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ ve $KLM$ üçgenleri için aşağıdaki benzerlik ifadelerinden hangisi doğrudur?",
+"o": [
+"$ABC \\sim KML$",
+"$ABC \\sim KLM$",
+"$ABC \\sim MKL$",
+"$ABC \\sim MLK$",
+"$ABC \\sim LKM$"
+],
+"c": 2,
+"a": "$m(\\widehat{A})=m(\\widehat{M})=40^\\circ$ ve $m(\\widehat{B})=m(\\widehat{K})=75^\\circ$'dir. Kalan $C$ köşesi $L$ ile eşlenir: $ABC \\sim MKL$.",
+"sekil": "<svg viewBox=\"0 0 272 128.9\"><line x1=\"45\" y1=\"22\" x2=\"24\" y2=\"100.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"100.5\" x2=\"81.7\" y2=\"100.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"81.7\" y1=\"100.5\" x2=\"45\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"148.1\" y1=\"23.7\" x2=\"118.5\" y2=\"104.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"118.5\" y1=\"104.9\" x2=\"248\" y2=\"93.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"93.6\" x2=\"148.1\" y2=\"23.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 40.1 40.4 A 19 19 0 0 0 53.1 39.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"47.8\" y=\"57.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40°</text><path d=\"M 37 100.5 A 13 13 0 0 0 27.4 88\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"44.6\" y=\"88.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">75°</text><path d=\"M 143.7 35.9 A 13 13 0 0 0 158.8 31.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"155.9\" y=\"52.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">75°</text><path d=\"M 232.4 82.7 A 19 19 0 0 0 229.1 95.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"217.1\" y=\"89.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40°</text><circle cx=\"45\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"35\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"100.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"81.7\" cy=\"100.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"71.7\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"148.1\" cy=\"23.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"158.1\" y=\"18.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"118.5\" cy=\"104.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"128.5\" y=\"118.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"248\" cy=\"93.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"107.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text></svg>"
+},
+{
+"id": "9-0298",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "İki açısı $52^\\circ$ ve $61^\\circ$ olan bir üçgene kesinlikle benzer olan üçgenin iki açısı aşağıdakilerden hangisi olabilir?",
+"o": [
+"$38^\\circ$ ve $29^\\circ$",
+"$26^\\circ$ ve $30{,}5^\\circ$",
+"$61^\\circ$ ve $67^\\circ$",
+"$62^\\circ$ ve $71^\\circ$",
+"$52^\\circ$ ve $71^\\circ$"
+],
+"c": 2,
+"a": "Verilen üçgenin üçüncü açısı $180-52-61=67^\\circ$'dir. $61^\\circ$ ve $67^\\circ$ açılarına sahip üçgen AA koşuluyla ona benzerdir."
+},
+{
+"id": "9-0299",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "$ABC \\sim DEF$ olan iki üçgen için aşağıdaki eşitliklerden hangisi her zaman doğrudur?",
+"o": [
+"$\\dfrac{|AB|}{|DE|}=\\dfrac{|AC|}{|DF|}$",
+"$\\dfrac{|AB|}{|BC|}=\\dfrac{|EF|}{|DE|}$",
+"$\\dfrac{|AB|}{|DE|}=\\dfrac{|AC|}{|EF|}$",
+"$|AB|=|DE|$",
+"$|AB|-|DE|=|BC|-|EF|$"
+],
+"c": 0,
+"a": "Köşeler sırayla eşlenir: $[AB]$ ile $[DE]$, $[AC]$ ile $[DF]$ karşılıklıdır. Karşılıklı kenarların oranları eşittir."
+},
+{
+"id": "9-0300",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Aşağıdaki üçgen çiftlerinden hangisindeki iki üçgenin benzer olması GEREKMEZ?",
+"o": [
+"Büyüklükleri farklı iki ikizkenar dik üçgen",
+"Kenarları farklı uzunlukta iki eşkenar üçgen",
+"Birer açısı $50^\\circ$ olan iki ikizkenar üçgen",
+"Birer açısı $100^\\circ$ olan iki ikizkenar üçgen",
+"Tepe açıları $40^\\circ$ olan iki ikizkenar üçgen"
+],
+"c": 2,
+"a": "$50^\\circ$ birinde tepe açısı ($50,65,65$), diğerinde taban açısı ($50,50,80$) olabilir. Diğer çiftlerde açılar tek türlü belirlenir."
+},
+{
+"id": "9-0424",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Bir $T$ üçgeninin $5$ cm ve $8$ cm'lik iki kenarı arasındaki açı $50^\\circ$'dir. Aşağıda tanımlanan üçgenlerden hangisi $T$ ile kesinlikle eştir?",
+"o": [
+"Üç açısının ölçüsü $T$'nin açılarına eşit olan üçgen",
+"$8$ cm ve $5$ cm'lik kenarları arasındaki açı $50^\\circ$ olan üçgen",
+"Bir kenarı $8$ cm ve bu kenarın bir ucundaki açı $50^\\circ$ olan üçgen",
+"İki kenarı $5$ cm ve $8$ cm, $8$ cm'lik kenarın karşısındaki açı $50^\\circ$ olan üçgen",
+"Bir açısı $50^\\circ$ ve çevresi $T$'nin çevresine eşit olan üçgen"
+],
+"c": 1,
+"a": "İki kenar ve aralarındaki açı eşit olduğunda KAK koşulu sağlanır; kenarların söyleniş sırası önemli değildir. Öbür bilgilerle $T$'ye eş olmayan üçgenler de çizilebilir."
+},
+{
+"id": "9-0425",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "İki üçgenin eş olduğunu göstermek için aşağıdaki bilgilerden hangisi tek başına YETERLİ DEĞİLDİR?",
+"o": [
+"İki kenarı ve aralarındaki açının karşılıklı eşit olması",
+"Üç açısının karşılıklı eşit olması",
+"Bir kenarı ve uçlarındaki iki açının karşılıklı eşit olması",
+"Üç kenarının karşılıklı eşit olması",
+"Dik üçgenlerde dik kenarların karşılıklı eşit olması"
+],
+"c": 1,
+"a": "Açıları eşit olan üçgenler benzerdir ama boyutları farklı olabilir. Örneğin kenarı $2$ cm ve $5$ cm olan eşkenar üçgenler eş değildir."
+},
+{
+"id": "9-0427",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "$ABCD$ dörtgeninde $[AC]$ köşegeni çiziliyor. $m(\\widehat{BAC})=m(\\widehat{DCA})$, $m(\\widehat{BCA})=m(\\widehat{DAC})$, $|AB|=8$ cm ve $|BC|=13$ cm'dir. $|AD|-|CD|$ farkı kaç cm'dir?",
+"o": [
+"$0$",
+"$-5$",
+"$21$",
+"$13$",
+"$5$"
+],
+"c": 4,
+"a": "$[AC]$ ortaktır; AKA ile $ABC\\cong CDA$. Buradan $|AD|=|CB|=13$ cm, $|CD|=|AB|=8$ cm; fark $5$ cm'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 146.3\"><line x1=\"60.5\" y1=\"22\" x2=\"24\" y2=\"122.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"122.3\" x2=\"197.5\" y2=\"122.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"197.5\" y1=\"122.3\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"60.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"60.5\" y1=\"22\" x2=\"197.5\" y2=\"122.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"60.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"50.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"122.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"136.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"197.5\" cy=\"122.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"207.5\" y=\"136.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0428",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "$|AB|=|AC|$ olan $ABC$ üçgeninde $D\\in[AB]$, $E\\in[AC]$ ve $|AD|=|AE|$'dir. $m(\\widehat{A})=50^\\circ$ ve $m(\\widehat{ABE})=24^\\circ$ olduğuna göre $m(\\widehat{BDC})$ kaç derecedir?",
+"o": [
+"$74^\\circ$",
+"$24^\\circ$",
+"$130^\\circ$",
+"$156^\\circ$",
+"$106^\\circ$"
+],
+"c": 0,
+"a": "$ABE\\cong ACD$ (KAK, $A$ ortak) olduğundan $m(\\widehat{ACD})=24^\\circ$. $BDC$, $ADC$ üçgeninin dış açısıdır: $50^\\circ+24^\\circ=74^\\circ$.",
+"sekil": "<svg viewBox=\"-27.7 0 260 214\"><line x1=\"102.3\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"180.7\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.7\" y1=\"190\" x2=\"102.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"135.5\" y2=\"93.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.7\" y1=\"190\" x2=\"69.2\" y2=\"93.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"81.2\" y1=\"55.4\" x2=\"90.3\" y2=\"59.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"114.4\" y1=\"59.7\" x2=\"123.4\" y2=\"55.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"42.9\" y1=\"137.6\" x2=\"52\" y2=\"141.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"41.2\" y1=\"141.2\" x2=\"50.3\" y2=\"145.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"152.7\" y1=\"141.8\" x2=\"161.8\" y2=\"137.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"154.4\" y1=\"145.5\" x2=\"163.5\" y2=\"141.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"102.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"180.7\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"190.7\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"69.2\" cy=\"93.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"59.2\" y=\"88.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"135.5\" cy=\"93.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"145.5\" y=\"88.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "9-0460",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ ve $DEF$ üçgenleri için $\\triangle ABC\\cong\\triangle DEF$'dir. $|AB|=(3x-2)$ cm ve $|DE|=(x+8)$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$26$",
+"$5$",
+"$13$",
+"$7$",
+"$2{,}5$"
+],
+"c": 2,
+"a": "Eş üçgenlerde karşılıklı kenarlar eşittir: $3x-2=x+8$, $x=5$. Buradan $|AB|=13$ cm olur.",
+"sekil": "<svg viewBox=\"0 0 279 117.9\"><line x1=\"88.9\" y1=\"22\" x2=\"24\" y2=\"93.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"93.9\" x2=\"128.3\" y2=\"93.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"128.3\" y1=\"93.9\" x2=\"88.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"215.6\" y1=\"22\" x2=\"150.7\" y2=\"93.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150.7\" y1=\"93.9\" x2=\"255\" y2=\"93.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"93.9\" x2=\"215.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"88.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"78.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"93.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"107.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"128.3\" cy=\"93.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118.3\" y=\"107.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"215.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"225.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"150.7\" cy=\"93.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160.7\" y=\"107.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"255\" cy=\"93.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"265\" y=\"107.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0464",
+"konu": "9.4.2",
+"zorluk": 1,
+"s": "Şekilde $ABC$ üçgeninin $BC$ doğrusuna göre yansıması $A'BC$ üçgenidir. $|AB|=7$ cm, $|AC|=9$ cm ve $|BC|=8$ cm olduğuna göre $ABA'C$ dörtgeninin çevresi kaç cm'dir?",
+"o": [
+"$32$",
+"$34$",
+"$24$",
+"$40$",
+"$48$"
+],
+"c": 0,
+"a": "Yansıma eş üçgen oluşturur: $|A'B|=7$ ve $|A'C|=9$. $[BC]$ dörtgenin içinde kalır, çevre $2\\cdot(7+9)=32$ cm'dir.",
+"sekil": "<svg viewBox=\"-55.9 0 260 214\"><line x1=\"49\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"49\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"49\" y1=\"190\" x2=\"124.2\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124.2\" y1=\"106\" x2=\"49\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"124.2\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"49\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"124.2\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"134.2\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"49\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text></svg>"
+},
+{
+"id": "9-0286",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $|AB|=|DE|$ ve $m(\\widehat{B})=m(\\widehat{E})$ olduğu işaretlenmiştir. Aşağıdaki bilgilerden hangisi eklenirse $ABC \\cong DEF$ eşliği kesin olarak sağlanır?",
+"o": [
+"$|BC|=|DF|$",
+"$|AC|=|EF|$",
+"$|BC|=|EF|$",
+"$m(\\widehat{A})=m(\\widehat{E})$",
+"$|AC|=|DF|$"
+],
+"c": 2,
+"a": "$|BC|=|EF|$ eklenirse eşit açılar, eşit kenar çiftlerinin arasında kalır ve KAK koşulu sağlanır.",
+"sekil": "<svg viewBox=\"-8 0 260 98.5\"><line x1=\"56.8\" y1=\"22\" x2=\"24\" y2=\"74.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"74.5\" x2=\"106.5\" y2=\"74.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.5\" y1=\"74.5\" x2=\"56.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.3\" y1=\"22\" x2=\"137.5\" y2=\"74.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"137.5\" y1=\"74.5\" x2=\"220\" y2=\"74.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"74.5\" x2=\"170.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 74.5 A 13 13 0 0 0 30.9 63.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"46.7\" y=\"65.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">58°</text><path d=\"M 150.5 74.5 A 13 13 0 0 0 144.4 63.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"160.2\" y=\"65.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">58°</text><line x1=\"36.2\" y1=\"45.6\" x2=\"44.6\" y2=\"50.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"149.6\" y1=\"45.6\" x2=\"158.1\" y2=\"50.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"56.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"46.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"74.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"88.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"106.5\" cy=\"74.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"96.5\" y=\"88.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"170.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"180.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"137.5\" cy=\"74.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"147.5\" y=\"88.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"220\" cy=\"74.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"88.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0287",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $A$, $D$ ve $C$ noktaları doğrusaldır ve $|BD|=|BC|$'dir. $ABD$ ve $ABC$ üçgenleri için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Üçer kenarları eşit olduğundan KKK koşuluyla eştirler.",
+"İkişer kenarları ile birer açıları eşittir ama eş değildirler.",
+"Ortak açıları vardır ama eşit hiçbir kenar çiftleri yoktur.",
+"İki kenar ve bir açı eşit olduğundan KAK koşuluyla eştirler.",
+"İkişer açıları ile ortak kenarları olduğundan AKA ile eştirler."
+],
+"c": 1,
+"a": "$[AB]$ ortak, $|BD|=|BC|$ ve $A$ açısı ortaktır; fakat açı bu kenarların arasında değildir. $|AD|<|AC|$ olduğundan üçgenler eş değildir.",
+"sekil": "<svg viewBox=\"-8 0 260 140.5\"><line x1=\"24\" y1=\"116.5\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"220\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"116.5\" x2=\"24\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"108.1\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"131.7\" y1=\"66.7\" x2=\"140.3\" y2=\"71.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"187.7\" y1=\"71.8\" x2=\"196.3\" y2=\"66.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"116.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"130.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"116.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"130.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108.1\" cy=\"116.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98.1\" y=\"130.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0288",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "İki açısının ölçüsü $40^\\circ$ ve $75^\\circ$, kenarlarından biri $8$ cm olan, birbirine eş olmayan kaç farklı üçgen çizilebilir?",
+"o": [
+"Sonsuz sayıda",
+"$3$",
+"$6$",
+"$1$",
+"$2$"
+],
+"c": 1,
+"a": "Üçüncü açı $65^\\circ$'dir. $8$ cm'lik kenar $40^\\circ$, $75^\\circ$ ya da $65^\\circ$'lik açının karşısında olabilir; açılar farklı olduğundan $3$ farklı üçgen oluşur."
+},
+{
+"id": "9-0290",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $|AB|=|AD|$ ve $|CB|=|CD|$'dir. $m(\\widehat{BAD})=46^\\circ$ ve $m(\\widehat{BCD})=100^\\circ$ olduğuna göre $m(\\widehat{ABC})$ kaç derecedir?",
+"o": [
+"$214$",
+"$107$",
+"$67$",
+"$40$",
+"$27$"
+],
+"c": 1,
+"a": "KKK koşuluyla $ABC \\cong ADC$ olduğundan $m(\\widehat{B})=m(\\widehat{D})$. Dörtgenin açıları toplamı $360^\\circ$: $m(\\widehat{ABC})=(360-46-100)\\div2=107^\\circ$.",
+"sekil": "<svg viewBox=\"-53.4 0 260 214\"><line x1=\"76.6\" y1=\"22\" x2=\"129.2\" y2=\"145.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"145.9\" x2=\"76.6\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.6\" y1=\"190\" x2=\"24\" y2=\"145.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"145.9\" x2=\"76.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69.2 39.5 A 19 19 0 0 0 84 39.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"76.6\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">46°</text><path d=\"M 86.5 181.6 A 13 13 0 0 0 66.6 181.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"76.6\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">100°</text><line x1=\"98.3\" y1=\"85.9\" x2=\"107.5\" y2=\"82\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"45.7\" y1=\"82\" x2=\"54.9\" y2=\"85.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"104.6\" y1=\"173.1\" x2=\"98.1\" y2=\"165.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"107.6\" y1=\"170.5\" x2=\"101.2\" y2=\"162.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"55\" y1=\"165.4\" x2=\"48.6\" y2=\"173.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"52\" y1=\"162.8\" x2=\"45.5\" y2=\"170.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"76.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"129.2\" cy=\"145.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139.2\" y=\"159.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"76.6\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.6\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"145.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"159.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0291",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ karesinde $E \\in [BC]$, $F \\in [CD]$ ve $|BE|=|CF|$'dir. $m(\\widehat{BAE})=26^\\circ$ olduğuna göre $m(\\widehat{BFD})$ kaç derecedir?",
+"o": [
+"$154$",
+"$64$",
+"$26$",
+"$90$",
+"$116$"
+],
+"c": 4,
+"a": "KAK ile $ABE \\cong BCF$ olduğundan $m(\\widehat{CBF})=26^\\circ$. $m(\\widehat{BFC})=90-26=64^\\circ$ ve $m(\\widehat{BFD})=180-64=116^\\circ$.",
+"sekil": "<svg viewBox=\"-22 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"108.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"110.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"184,190 184,182 192,182\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><path d=\"M 43 190 A 19 19 0 0 0 41.1 181.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"60.1\" y=\"185.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">26°</text><line x1=\"197\" y1=\"149\" x2=\"187\" y2=\"149\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"151\" y1=\"17\" x2=\"151\" y2=\"27\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"192\" cy=\"108.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"122.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"110.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"100.1\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0292",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $|AB|=|AC|$, $|AD|=|AE|$ ve $m(\\widehat{BAC})=m(\\widehat{DAE})=52^\\circ$'dir. $m(\\widehat{ABD})=23^\\circ$ ve $m(\\widehat{ADB})=118^\\circ$ olduğuna göre $m(\\widehat{CAE})$ kaç derecedir?",
+"o": [
+"$23$",
+"$29$",
+"$62$",
+"$13$",
+"$39$"
+],
+"c": 4,
+"a": "$m(\\widehat{BAD})=m(\\widehat{CAE})$ (ikisi de $52^\\circ - m(\\widehat{DAC})$), böylece KAK ile $ABD \\cong ACE$. $m(\\widehat{CAE})=m(\\widehat{BAD})=180-23-118=39^\\circ$.",
+"sekil": "<svg viewBox=\"-24.1 0 260 214\"><line x1=\"105.9\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"124.5\" y2=\"102.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124.5\" y1=\"102.6\" x2=\"105.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.9\" y1=\"22\" x2=\"187.9\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"187.9\" y1=\"190\" x2=\"180.9\" y2=\"57\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.9\" y1=\"57\" x2=\"105.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.9\" y1=\"22\" x2=\"187.9\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"60.5\" y1=\"103.8\" x2=\"69.5\" y2=\"108.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"142.4\" y1=\"108.2\" x2=\"151.4\" y2=\"103.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"109.9\" y1=\"61.5\" x2=\"119.7\" y2=\"59.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110.8\" y1=\"65.4\" x2=\"120.6\" y2=\"63.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"139.5\" y1=\"43.2\" x2=\"143.7\" y2=\"34.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"143.1\" y1=\"44.9\" x2=\"147.4\" y2=\"35.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"105.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"95.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"187.9\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"197.9\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"124.5\" cy=\"102.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"114.5\" y=\"97.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"180.9\" cy=\"57\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"190.9\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "9-0294",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "$|AB|=|AC|$ olan üçgende $D$, $[BC]$'nin orta noktasıdır. $m(\\widehat{B})=m(\\widehat{C})$ olduğu şöyle gösteriliyor: (1) $|AB|=|AC|$, (2) $|BD|=|DC|$, (3) ?, (4) KKK ile $ABD \\cong ACD$. Üçüncü adıma ne yazılmalıdır?",
+"o": [
+"$[AD]$, $A$ açısını iki eş açıya böler.",
+"$[AD]$, $[BC]$ kenarına diktir.",
+"$|BC|=|AB|$'dir.",
+"$[AD]$ ortak kenardır.",
+"$m(\\widehat{B})=m(\\widehat{C})$'dir."
+],
+"c": 3,
+"a": "KKK için üç kenar çifti gerekir. İlk iki adım iki çifti verir; üçüncü çift, iki üçgende ortak olan $[AD]$ kenarıdır.",
+"sekil": "<svg viewBox=\"-37.6 0 260 200\"><line x1=\"92.4\" y1=\"22\" x2=\"24\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"176\" x2=\"160.9\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"160.9\" y1=\"176\" x2=\"92.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"92.4\" y1=\"22\" x2=\"92.4\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"53.7\" y1=\"97\" x2=\"62.8\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"122.1\" y1=\"101\" x2=\"131.2\" y2=\"97\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"56.2\" y1=\"181\" x2=\"56.2\" y2=\"171\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"60.2\" y1=\"181\" x2=\"60.2\" y2=\"171\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"124.7\" y1=\"181\" x2=\"124.7\" y2=\"171\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"128.7\" y1=\"181\" x2=\"128.7\" y2=\"171\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"92.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"160.9\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"170.9\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"92.4\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.4\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0301",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $m(\\widehat{A})=m(\\widehat{D})$'dir ve uzunluklar cm cinsindendir. Aşağıdakilerden hangisi bilinirse $ABC \\sim DEF$ olduğu kesinleşir?",
+"o": [
+"$|EF|=6$ cm",
+"$|DF|=4$ cm",
+"$|DF|=7$ cm",
+"$|DF|=13{,}5$ cm",
+"$|DF|=6$ cm"
+],
+"c": 4,
+"a": "KAK benzerliği için eşit açının kollarında $\\dfrac{|DE|}{|AB|}=\\dfrac{|DF|}{|AC|}$ olmalıdır: $\\dfrac{4}{6}=\\dfrac{|DF|}{9}$, yani $|DF|=6$ cm.",
+"sekil": "<svg viewBox=\"-8 0 260 159.1\"><line x1=\"24\" y1=\"118.3\" x2=\"102.4\" y2=\"118.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"118.3\" x2=\"91.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.5\" y1=\"22\" x2=\"24\" y2=\"118.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.7\" y1=\"118.3\" x2=\"220\" y2=\"118.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"118.3\" x2=\"212.7\" y2=\"54.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"54.1\" x2=\"167.7\" y2=\"118.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 118.3 A 13 13 0 0 0 31.5 107.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"47.1\" y=\"110.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">55°</text><path d=\"M 180.7 118.3 A 13 13 0 0 0 175.2 107.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"190.8\" y=\"110.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">55°</text><circle cx=\"24\" cy=\"118.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"102.4\" cy=\"118.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"92.4\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"91.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"81.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"167.7\" cy=\"118.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"177.7\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"220\" cy=\"118.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"212.7\" cy=\"54.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"222.7\" y=\"49.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"63.2\" y=\"135.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"44\" y=\"60.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"193.9\" y=\"135.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "9-0302",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Kenar uzunlukları $6$ cm, $8$ cm ve $12$ cm olan üçgene benzer üçgenin kenar uzunlukları aşağıdakilerden hangisi olabilir?",
+"o": [
+"$8$, $10$ ve $14$ cm",
+"$12$, $16$ ve $20$ cm",
+"$12$, $18$ ve $24$ cm",
+"$9$, $12$ ve $18$ cm",
+"$3$, $5$ ve $6$ cm"
+],
+"c": 3,
+"a": "$\\dfrac{9}{6}=\\dfrac{12}{8}=\\dfrac{18}{12}=\\dfrac{3}{2}$ olduğundan KKK koşulu sağlanır."
+},
+{
+"id": "9-0303",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki üç üçgen I, II ve III olarak adlandırılmıştır. Verilen bilgilere göre hangi üçgenlerin benzer olduğu kesindir?",
+"o": [
+"I, II ve III",
+"Yalnız II ile III",
+"Hiçbir ikisi",
+"Yalnız I ile III",
+"Yalnız I ile II"
+],
+"c": 4,
+"a": "I ve II'de $\\dfrac{4}{6}=\\dfrac{6}{9}$ ve aradaki açılar $70^\\circ$'dir (KAK). III'te $70^\\circ$, verilen iki kenarın arasında değildir; bu yüzden benzerlik söylenemez.",
+"sekil": "<svg viewBox=\"-27.3 0 260 267.2\"><line x1=\"30.3\" y1=\"107.2\" x2=\"70.6\" y2=\"107.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.6\" y1=\"107.2\" x2=\"51\" y2=\"50.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"51\" y1=\"50.4\" x2=\"30.3\" y2=\"107.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"121\" y1=\"107.2\" x2=\"181.4\" y2=\"107.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.4\" y1=\"107.2\" x2=\"152\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"152\" y1=\"22\" x2=\"121\" y2=\"107.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50.5\" y1=\"218\" x2=\"78\" y2=\"142.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"78\" y1=\"142.3\" x2=\"172.3\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"172.3\" y1=\"218\" x2=\"50.5\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43.3 107.2 A 13 13 0 0 0 34.8 95\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"51.6\" y=\"96.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><path d=\"M 134 107.2 A 13 13 0 0 0 125.4 95\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"142.3\" y=\"96.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><path d=\"M 63.5 218 A 13 13 0 0 0 54.9 205.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"71.8\" y=\"207.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><text x=\"50.5\" y=\"117.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"24\" y=\"72.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"151.2\" y=\"117.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"119.8\" y=\"58.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"47.6\" y=\"174.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"134.8\" y=\"168.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"53.5\" y=\"132.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"154.3\" y=\"132.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">II</text><text x=\"103.1\" y=\"243.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">III</text></svg>"
+},
+{
+"id": "9-0304",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki $ABC$ üçgeninde $D \\in [AB]$, $E \\in [AC]$ ve $m(\\widehat{ADE})=m(\\widehat{ACB})$'dir. Buna göre $|EC|$ kaç cm'dir?",
+"o": [
+"$12$",
+"$3{,}75$",
+"$9$",
+"$5$",
+"$6$"
+],
+"c": 2,
+"a": "$A$ açısı ortak olduğundan $ADE \\sim ACB$'dir. $\\dfrac{4}{|AC|}=\\dfrac{3}{9}$ olup $|AC|=12$, $|EC|=12-3=9$ cm.",
+"sekil": "<svg viewBox=\"-28.2 0 260 200\"><line x1=\"90.7\" y1=\"22\" x2=\"24\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"137.5\" x2=\"179.6\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"179.6\" y1=\"176\" x2=\"90.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"61\" y1=\"73.3\" x2=\"112.9\" y2=\"60.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"90.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"100.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"137.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"151.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"179.6\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"189.6\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"61\" cy=\"73.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"51\" y=\"68.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"112.9\" cy=\"60.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122.9\" y=\"55.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><text x=\"61\" y=\"39.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"27.7\" y=\"96.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"116.7\" y=\"32.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "9-0305",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki $ABC$ üçgeninde $D \\in [AB]$ ve $m(\\widehat{ACD})=m(\\widehat{ABC})$'dir. Buna göre $|AC|$ kaç cm'dir?",
+"o": [
+"$12$",
+"$18$",
+"$6\\sqrt{5}$",
+"$9$",
+"$4\\sqrt{5}$"
+],
+"c": 0,
+"a": "$A$ açısı ortak olduğundan $ACD \\sim ABC$'dir. $\\dfrac{|AC|}{18}=\\dfrac{8}{|AC|}$ olur; $|AC|^2=144$ ve $|AC|=12$ cm.",
+"sekil": "<svg viewBox=\"-17.8 0 260 186\"><line x1=\"182.7\" y1=\"22\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"200.4\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200.4\" y1=\"162\" x2=\"182.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200.4\" y1=\"162\" x2=\"112.2\" y2=\"84.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"182.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"192.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"200.4\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"210.4\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"112.2\" cy=\"84.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.2\" y=\"79.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"137.1\" y=\"41.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"57.8\" y=\"111.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "9-0306",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $D \\in [AB]$, $E \\in [AC]$ ve $m(\\widehat{AED})=m(\\widehat{ABC})$'dir. $|AE|=4$ cm, $|AB|=10$ cm, $|AC|=15$ cm ve $ABC$ üçgeninin çevresi $35$ cm olduğuna göre $AED$ üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$14$",
+"$29$",
+"$\\dfrac{28}{3}$",
+"$\\dfrac{70}{3}$",
+"$5{,}6$"
+],
+"c": 0,
+"a": "$A$ ortak olduğundan $AED \\sim ABC$ ve benzerlik oranı $\\dfrac{|AE|}{|AB|}=\\dfrac{4}{10}=\\dfrac{2}{5}$'tir. Çevreler de aynı orandadır: $35\\cdot\\dfrac{2}{5}=14$ cm.",
+"sekil": "<svg viewBox=\"-57.5 0 260 200\"><line x1=\"62.8\" y1=\"22\" x2=\"24\" y2=\"124.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"124.7\" x2=\"121\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"121\" y1=\"176\" x2=\"62.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"39.5\" y1=\"83.6\" x2=\"78.3\" y2=\"63.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"62.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"52.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"124.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"138.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"121\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"131\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"39.5\" cy=\"83.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"29.5\" y=\"78.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"78.3\" cy=\"63.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"88.3\" y=\"58.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "9-0307",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ dörtgeninde $m(\\widehat{ABD})=m(\\widehat{DBC})$ ve $m(\\widehat{BAD})=m(\\widehat{BDC})$'dir. Uzunluklar cm cinsinden olduğuna göre $|DC|$ kaç cm'dir?",
+"o": [
+"$\\dfrac{10}{3}$",
+"$10$",
+"$11{,}25$",
+"$7{,}5$",
+"$6$"
+],
+"c": 3,
+"a": "$ABD \\sim DBC$ olduğundan $\\dfrac{4}{|BD|}=\\dfrac{|BD|}{9}$, $|BD|^2=36$, $|BD|=6$. Benzerlik oranı $\\dfrac{4}{6}=\\dfrac{2}{3}$; $\\dfrac{5}{|DC|}=\\dfrac{2}{3}$ ise $|DC|=7{,}5$ cm.",
+"sekil": "<svg viewBox=\"0 0 282.5 169.7\"><line x1=\"24\" y1=\"49.8\" x2=\"56.9\" y2=\"133.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"56.9\" y1=\"133.1\" x2=\"258.5\" y2=\"133.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"258.5\" y1=\"133.1\" x2=\"132.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"132.5\" y1=\"22\" x2=\"24\" y2=\"49.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"56.9\" y1=\"133.1\" x2=\"132.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 64.2 122.4 A 13 13 0 0 0 52.1 121\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"59.8\" y=\"111.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><path d=\"M 69.9 133.1 A 13 13 0 0 0 64.2 122.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"79.9\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><path d=\"M 28.8 61.9 A 13 13 0 0 0 36.6 46.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"47.2\" y=\"65.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">β</text><path d=\"M 125.2 32.7 A 13 13 0 0 0 142.3 30.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"135.8\" y=\"51.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">β</text><circle cx=\"56.9\" cy=\"133.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"46.9\" y=\"147.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"258.5\" cy=\"133.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"268.5\" y=\"147.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"132.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"142.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"24\" cy=\"49.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"44.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"29.2\" y=\"95.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"157.7\" y=\"145.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"78.2\" y=\"27.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "9-0309",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Kenarları $4$ cm, $6$ cm ve $8$ cm olan bir üçgene benzer üçgenlerin bir kenarı $12$ cm'dir. Bu koşulu sağlayan birbirine eş olmayan üçgenlerin çevreleri toplamı kaç cm'dir?",
+"o": [
+"$90$",
+"$54$",
+"$81$",
+"$117$",
+"$63$"
+],
+"c": 3,
+"a": "İlk üçgenin çevresi $18$'dir. $12$ cm sırayla $4$, $6$, $8$ cm'lik kenarlara karşılık gelirse çevreler $54$, $36$, $27$ olur; toplam $117$ cm."
+},
+{
+"id": "9-0426",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $B$, $E$, $C$, $F$ doğrusaldır ve aynı çizgi sayılı parçalar eşittir. $m(\\widehat{BAC})=68^\\circ$ ve $m(\\widehat{ABC})=47^\\circ$ olduğuna göre $m(\\widehat{DFE})$ kaç derecedir?",
+"o": [
+"$68^\\circ$",
+"$65^\\circ$",
+"$133^\\circ$",
+"$115^\\circ$",
+"$47^\\circ$"
+],
+"c": 1,
+"a": "$|BE|=|CF|$ olduğundan $|BC|=|EF|$. KKK ile $ABC\\cong DEF$, yani $m(\\widehat{F})=m(\\widehat{C})=180^\\circ-68^\\circ-47^\\circ=65^\\circ$.",
+"sekil": "<svg viewBox=\"-1 0 260 153.2\"><line x1=\"124\" y1=\"22\" x2=\"24\" y2=\"129.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"22\" x2=\"174\" y2=\"129.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"129.2\" x2=\"234\" y2=\"129.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"184\" y1=\"22\" x2=\"84\" y2=\"129.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"184\" y1=\"22\" x2=\"234\" y2=\"129.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.3\" y1=\"72.2\" x2=\"77.7\" y2=\"79\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"130.3\" y1=\"72.2\" x2=\"137.7\" y2=\"79\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"143.6\" y1=\"75.9\" x2=\"152.7\" y2=\"71.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"145.3\" y1=\"79.5\" x2=\"154.4\" y2=\"75.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"203.6\" y1=\"75.9\" x2=\"212.7\" y2=\"71.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"205.3\" y1=\"79.5\" x2=\"214.4\" y2=\"75.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"50\" y1=\"134.2\" x2=\"50\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"54\" y1=\"134.2\" x2=\"54\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"134.2\" x2=\"58\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"200\" y1=\"134.2\" x2=\"200\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"134.2\" x2=\"204\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"208\" y1=\"134.2\" x2=\"208\" y2=\"124.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"124\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"114\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"129.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"143.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"174\" cy=\"129.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"184\" y=\"143.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"184\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"194\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"84\" cy=\"129.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"74\" y=\"143.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"234\" cy=\"129.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"143.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0429",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "$ABCD$ dörtgeninde $[AC]$ köşegeni için $ABC\\sim ACD$'dir (köşeler bu sırayla eşlenir). $|AB|=4$ cm, $|BC|=5$ cm, $|AC|=6$ cm olduğuna göre $ACD$ üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$37{,}5$",
+"$22{,}5$",
+"$33{,}75$",
+"$10$",
+"$21$"
+],
+"c": 1,
+"a": "$[AB]$ ile $[AC]$ eşlendiğinden oran $\\dfrac{6}{4}=\\dfrac{3}{2}$'dir. $ABC$'nin çevresi $15$ cm, $ACD$'ninki $15\\cdot\\dfrac{3}{2}=22{,}5$ cm.",
+"sekil": "<svg viewBox=\"-59.1 0 260 214\"><line x1=\"24\" y1=\"138.3\" x2=\"59.2\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59.2\" y1=\"190\" x2=\"117.8\" y2=\"138.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"117.8\" y1=\"138.3\" x2=\"103.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"103.1\" y1=\"22\" x2=\"24\" y2=\"138.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"138.3\" x2=\"117.8\" y2=\"138.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"138.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"152.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"117.8\" cy=\"138.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"127.8\" y=\"152.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"59.2\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49.2\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"103.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"113.1\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0430",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekilde $[AB]\\perp[BC]$, $[DC]\\perp[BC]$ ve $|AB|=|DC|$'dir. $[AC]$ ile $[BD]$, $O$ noktasında kesişiyor. $m(\\widehat{ACB})=34^\\circ$ olduğuna göre $m(\\widehat{BOC})$ kaç derecedir?",
+"o": [
+"$124^\\circ$",
+"$146^\\circ$",
+"$112^\\circ$",
+"$56^\\circ$",
+"$68^\\circ$"
+],
+"c": 2,
+"a": "$ABC\\cong DCB$ (KAK, $[BC]$ ortak) olduğundan $m(\\widehat{DBC})=34^\\circ$. $BOC$ üçgeninde $m(\\widehat{BOC})=180^\\circ-2\\cdot34^\\circ=112^\\circ$.",
+"sekil": "<svg viewBox=\"-1 0 260 187.7\"><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"163.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"163.7\" x2=\"234\" y2=\"163.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"163.7\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"234\" y2=\"163.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"163.7\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"24,155.7 32,155.7 32,163.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"226,163.7 226,155.7 234,155.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><line x1=\"19\" y1=\"92.8\" x2=\"29\" y2=\"92.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"229\" y1=\"92.8\" x2=\"239\" y2=\"92.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"163.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"177.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"163.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"177.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"129\" cy=\"92.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"129\" y=\"83\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">O</text></svg>"
+},
+{
+"id": "9-0466",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki üçgenlerde $\\triangle ABC\\cong\\triangle DEF$, $m(\\widehat{A})=(3x+5)^\\circ$, $m(\\widehat{E})=70^\\circ$ ve $m(\\widehat{F})=(2x+5)^\\circ$'dir. Buna göre $m(\\widehat{D})$ kaç derecedir?",
+"o": [
+"$45$",
+"$65$",
+"$110$",
+"$70$",
+"$20$"
+],
+"c": 1,
+"a": "$m(\\widehat{B})=m(\\widehat{E})=70^\\circ$ ve $m(\\widehat{C})=m(\\widehat{F})$'dir. $(3x+5)+70+(2x+5)=180$ ise $x=20$, $m(\\widehat{D})=m(\\widehat{A})=65^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 279 119.6\"><line x1=\"50.8\" y1=\"22\" x2=\"24\" y2=\"95.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"95.6\" x2=\"124.4\" y2=\"95.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124.4\" y1=\"95.6\" x2=\"50.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.4\" y1=\"22\" x2=\"154.6\" y2=\"95.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.6\" y1=\"95.6\" x2=\"255\" y2=\"95.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"95.6\" x2=\"181.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"50.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"40.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"95.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"109.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"124.4\" cy=\"95.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"114.4\" y=\"109.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"181.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"154.6\" cy=\"95.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"164.6\" y=\"109.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"255\" cy=\"95.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"265\" y=\"109.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0469",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki üçgenlerde $\\triangle ABC\\cong\\triangle DEF$, $|AB|=5$ cm ve $|EF|=9$ cm'dir. $|DF|$ santimetre cinsinden tam sayı olduğuna göre kaç farklı değer alabilir?",
+"o": [
+"$9$",
+"$10$",
+"$4$",
+"$13$",
+"$11$"
+],
+"c": 0,
+"a": "Eşlikten $|BC|=|EF|=9$ ve $|DF|=|AC|$'dir. $9-5<|AC|<9+5$ olduğundan $5$'ten $13$'e kadar $9$ değer vardır.",
+"sekil": "<svg viewBox=\"0 0 279 94.6\"><line x1=\"49.7\" y1=\"22\" x2=\"24\" y2=\"70.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"70.6\" x2=\"123\" y2=\"70.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"123\" y1=\"70.6\" x2=\"49.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.7\" y1=\"22\" x2=\"156\" y2=\"70.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"156\" y1=\"70.6\" x2=\"255\" y2=\"70.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"70.6\" x2=\"181.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"49.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"70.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"84.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"123\" cy=\"70.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"113\" y=\"84.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"181.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"156\" cy=\"70.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"166\" y=\"84.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"255\" cy=\"70.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"265\" y=\"84.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0590",
+"konu": "9.4.2",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ dörtgeninde eş kenarlar ve eş açılar işaretlenmiştir. $|AB|=7$ cm, $|BC|=(2x+1)$ cm ve $|CD|=(x+6)$ cm olduğuna göre dörtgenin çevresi kaç cm'dir?",
+"o": [
+"$36$",
+"$30$",
+"$5$",
+"$25$",
+"$18$"
+],
+"c": 0,
+"a": "$[AC]$ ortak, $|AB|=|AD|$ ve aradaki açılar eş olduğundan $ABC$ ile $ADC$ eştir (KAK). $2x+1=x+6$ ise $x=5$, $|BC|=|CD|=11$. Çevre $2(7+11)=36$ cm.",
+"sekil": "<svg viewBox=\"0 0 272 172\"><line x1=\"24\" y1=\"85\" x2=\"99.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.6\" y1=\"22\" x2=\"248\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"85\" x2=\"99.6\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.6\" y1=\"148\" x2=\"24\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"85\" x2=\"248\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43 85 A 19 19 0 0 0 38.6 72.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"54.1\" y=\"78.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><path d=\"M 38.6 97.2 A 19 19 0 0 0 43 85\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"54.1\" y=\"99.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><line x1=\"65\" y1=\"57.3\" x2=\"58.6\" y2=\"49.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"58.6\" y1=\"120.3\" x2=\"65\" y2=\"112.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"99.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"99.6\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.6\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0293",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "Şekildeki $ABCD$ karesinde $E$ noktası $[AC]$ köşegeni üzerindedir ve $DE$ doğrusu $[AB]$ kenarını $F$ noktasında kesmektedir. $m(\\widehat{AFD})=68^\\circ$ olduğuna göre $m(\\widehat{BEC})$ kaç derecedir?",
+"o": [
+"$134$",
+"$68$",
+"$22$",
+"$113$",
+"$67$"
+],
+"c": 4,
+"a": "$m(\\widehat{ADF})=90-68=22^\\circ$. KAK ile $ADE \\cong ABE$ olduğundan $m(\\widehat{ABE})=22^\\circ$. $ABE$ üçgeninde dış açı: $m(\\widehat{BEC})=45+22=67^\\circ$.",
+"sekil": "<svg viewBox=\"-22 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"91.9\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.3\" y1=\"141.7\" x2=\"192\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 87 177.9 A 13 13 0 0 0 78.9 190\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"70.3\" y=\"179.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">68°</text><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"72.3\" cy=\"141.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"62.3\" y=\"155.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"91.9\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"81.9\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "9-0295",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "$AB \\parallel DC$, $|AB|=|DC|$ ve köşegenler $O$'da kesişiyor. Bir öğrencinin ispatı: (1) $|AB|=|CD|$, (2) $m(\\widehat{OAB})=m(\\widehat{OCD})$, (3) $m(\\widehat{OBA})=m(\\widehat{ODC})$, (4) AKA ile $AOB \\cong DOC$, (5) $|OA|=|OD|$. İlk hatalı adım hangisidir?",
+"o": [
+"$3$. adım",
+"$2$. adım",
+"$1$. adım",
+"$4$. adım",
+"$5$. adım"
+],
+"c": 3,
+"a": "(2) ve (3) eşlemesi $A \\to C$, $B \\to D$ olduğunu gösterir. Doğru yazım $AOB \\cong COD$'dir; $4$. adımda köşeler yanlış eşlenmiştir.",
+"sekil": "<svg viewBox=\"-8 0 260 136.5\"><line x1=\"24\" y1=\"112.5\" x2=\"174.8\" y2=\"112.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174.8\" y1=\"112.5\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"69.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"69.2\" y1=\"22\" x2=\"24\" y2=\"112.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"112.5\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174.8\" y1=\"112.5\" x2=\"69.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"112.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"174.8\" cy=\"112.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"184.8\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"69.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"59.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"122\" cy=\"67.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"62.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "9-0308",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "Şekildeki $ABC$ üçgeninde $D \\in [BC]$ ve $m(\\widehat{BAD})=m(\\widehat{ACB})$'dir. Buna göre $ADC$ üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$30$",
+"$33$",
+"$25$",
+"$19$",
+"$38$"
+],
+"c": 1,
+"a": "$B$ ortak olduğundan $ABD \\sim CBA$; oran $\\dfrac{|BD|}{|BA|}=\\dfrac{1}{2}$. Buradan $|BC|=16$, $|DC|=12$, $|AD|=7$. Çevre $7+12+14=33$ cm.",
+"sekil": "<svg viewBox=\"-8 0 260 142.2\"><line x1=\"71.5\" y1=\"22\" x2=\"24\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"107.7\" x2=\"220\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"107.7\" x2=\"71.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.5\" y1=\"22\" x2=\"73\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"71.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"61.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"73\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"63\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"32.7\" y=\"56.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"48.5\" y=\"118.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"152.9\" y=\"52.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text></svg>"
+},
+{
+"id": "9-0310",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "$ABC$ üçgeninde $|AB|=12$ cm, $|AC|=18$ cm'dir. $D \\in [AB]$, $E \\in [AC]$, $|AD|=6$ cm ve $ADE$ üçgeni $ABC$ üçgenine benzerdir (köşe eşlemesi verilmemiştir, $A$ açıları eşlenir). $|AE|$ uzunluğunun alabileceği değerlerin toplamı kaç cm'dir?",
+"o": [
+"$4$",
+"$9$",
+"$13$",
+"$5$",
+"$36$"
+],
+"c": 2,
+"a": "$D \\to B$ ise $\\dfrac{6}{12}=\\dfrac{|AE|}{18}$, $|AE|=9$. $D \\to C$ ise $\\dfrac{6}{18}=\\dfrac{|AE|}{12}$, $|AE|=4$. Toplam $13$ cm."
+},
+{
+"id": "9-0311",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "Kenarları $4$, $6$, $x$ cm ve $6$, $9$, $y$ cm olan iki üçgen; $4$ ile $6$, $6$ ile $9$, $x$ ile $y$ eşlenerek benzerdir. $x$ ve $y$ tam sayıdır. I. $x$ çift sayıdır. II. $x$ üç farklı değer alabilir. III. $y$ en çok $14$ olabilir. Hangileri doğrudur?",
+"o": [
+"I ve III",
+"I ve II",
+"I, II ve III",
+"Yalnız II",
+"Yalnız I"
+],
+"c": 1,
+"a": "$y=\\dfrac{3x}{2}$ tam sayı olduğundan $x$ çifttir. $2<x<10$ olduğundan $x$, $4$, $6$ ya da $8$'dir. Bu durumda $y$ en çok $12$ olur; III yanlıştır."
+},
+{
+"id": "9-0431",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "$|BC|=12$ cm, $|AC|=18$ cm olan $ABC$ üçgeninde, $BC$ doğrusunun $A$'ya göre karşı tarafında $D$ noktası $m(\\widehat{CBD})=m(\\widehat{ACB})$ olacak biçimde seçiliyor. $BCD$ ve $ABC$ üçgenleri benzer olduğuna göre $|BD|$'nin alabileceği değerlerin toplamı kaç cm'dir?",
+"o": [
+"$18$",
+"$26$",
+"$35$",
+"$8$",
+"$30$"
+],
+"c": 1,
+"a": "Eşit açıların kollarında $12$, $|BD|$ ile $12$, $18$ vardır. $\\dfrac{|BD|}{12}=\\dfrac{12}{18}$ ise $|BD|=8$; $\\dfrac{|BD|}{12}=\\dfrac{18}{12}$ ise $|BD|=18$ (eşlik). Toplam $26$ cm.",
+"sekil": "<svg viewBox=\"-64.9 0 260 214\"><line x1=\"26.9\" y1=\"22\" x2=\"24\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"116.5\" x2=\"106.2\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.2\" y1=\"116.5\" x2=\"26.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"116.5\" x2=\"85.7\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.7\" y1=\"190\" x2=\"106.2\" y2=\"116.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 94 101.9 A 19 19 0 0 0 87.2 116.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"77.2\" y=\"107\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><path d=\"M 32.4 126.5 A 13 13 0 0 0 37 116.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"47.6\" y=\"131.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">α</text><circle cx=\"26.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"16.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"116.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"130.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"106.2\" cy=\"116.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"116.2\" y=\"130.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"85.7\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"95.7\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "9-0473",
+"konu": "9.4.2",
+"zorluk": 3,
+"s": "Şekildeki $ABC$ üçgeninde $D$, $E\\in[BC]$, $|AB|=|AC|$ ve $|AD|=|AE|$'dir. $|BD|=(3x-5)$ cm, $|CE|=(x+7)$ cm ve $|AB|-|AD|=4$ cm olduğuna göre $ABC$'nin çevresi $ADE$'nin çevresinden kaç cm fazladır?",
+"o": [
+"$8$",
+"$26$",
+"$34$",
+"$21$",
+"$30$"
+],
+"c": 2,
+"a": "$ABD$ ile $ACE$ üçgenleri eştir, $|BD|=|CE|$: $3x-5=x+7$, $x=6$, $|BD|=13$. Çevre farkı $2(|AB|-|AD|)+|BD|+|CE|=8+26=34$ cm'dir.",
+"sekil": "<svg viewBox=\"-12.4 0 260 214\"><line x1=\"117.6\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"211.2\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"211.2\" y1=\"190\" x2=\"117.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"117.6\" y1=\"22\" x2=\"100\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"117.6\" y1=\"22\" x2=\"135.1\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"117.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"127.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"211.2\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"221.2\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"100\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"90\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"135.1\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"145.1\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+}
+]

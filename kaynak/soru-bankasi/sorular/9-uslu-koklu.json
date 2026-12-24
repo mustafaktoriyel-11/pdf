@@ -1,0 +1,679 @@
+[
+{
+"id": "9-0001",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\sqrt{18}+\\sqrt{8}-\\sqrt{2}$ işleminin sonucu kaçtır?",
+"o": [
+"$3\\sqrt{2}$",
+"$4\\sqrt{2}$",
+"$5\\sqrt{2}$",
+"$6\\sqrt{2}$",
+"$4\\sqrt{3}$"
+],
+"c": 1,
+"a": "$\\sqrt{18}=3\\sqrt{2}$, $\\sqrt{8}=2\\sqrt{2}$ olduğundan $3\\sqrt{2}+2\\sqrt{2}-\\sqrt{2}=4\\sqrt{2}$ bulunur."
+},
+{
+"id": "9-0013",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\dfrac{4^{3}\\cdot 8^{2}}{2^{10}}$ işleminin sonucu kaçtır?",
+"o": [
+"$2$",
+"$8$",
+"$16$",
+"$64$",
+"$4$"
+],
+"c": 4,
+"a": "$4^{3}=2^{6}$ ve $8^{2}=2^{6}$ olduğundan pay $2^{12}$ olur. $\\dfrac{2^{12}}{2^{10}}=2^{2}=4$ bulunur."
+},
+{
+"id": "9-0062",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$(-2)^{3}+(-3)^{2}-2^{0}$ işleminin sonucu kaçtır?",
+"o": [
+"$-18$",
+"$-2$",
+"$2$",
+"$16$",
+"$0$"
+],
+"c": 4,
+"a": "$(-2)^{3}=-8$, $(-3)^{2}=9$ ve $2^{0}=1$ olduğundan $-8+9-1=0$ bulunur."
+},
+{
+"id": "9-0063",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\dfrac{\\sqrt{48}+\\sqrt{12}}{\\sqrt{3}}$ işleminin sonucu kaçtır?",
+"o": [
+"$2 \\sqrt{3}$",
+"$6$",
+"$4$",
+"$5$",
+"$8$"
+],
+"c": 1,
+"a": "$\\sqrt{48}=4\\sqrt{3}$ ve $\\sqrt{12}=2\\sqrt{3}$ olduğundan pay $6\\sqrt{3}$ olur. $\\dfrac{6\\sqrt{3}}{\\sqrt{3}}=6$."
+},
+{
+"id": "9-0069",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\dfrac{2^{5}\\cdot 3^{4}}{2^{3}\\cdot 3^{2}}$ işleminin sonucu kaçtır?",
+"o": [
+"$36$",
+"$6$",
+"$12$",
+"$18$",
+"$72$"
+],
+"c": 0,
+"a": "Aynı tabanlı üslü sayılar bölünürken üsler çıkarılır: $2^{5-3}\\cdot 3^{4-2}=2^{2}\\cdot 3^{2}=4\\cdot 9=36$."
+},
+{
+"id": "9-0072",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$5^{-2}\\cdot 10^{2}$ işleminin sonucu kaçtır?",
+"o": [
+"$2$",
+"$5$",
+"$4$",
+"$20$",
+"$25$"
+],
+"c": 2,
+"a": "$5^{-2}=\\dfrac{1}{25}$ olduğundan $\\dfrac{100}{25}=4$ bulunur."
+},
+{
+"id": "9-0146",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\left(\\dfrac{8}{27}\\right)^{-2/3}$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{3}{2}$",
+"$\\dfrac{9}{8}$",
+"$\\dfrac{4}{9}$",
+"$\\dfrac{9}{4}$",
+"$-\\dfrac{4}{9}$"
+],
+"c": 3,
+"a": "Negatif üs tersi alır: $\\left(\\dfrac{27}{8}\\right)^{2/3}=\\left(\\sqrt[3]{\\dfrac{27}{8}}\\right)^{2}=\\left(\\dfrac{3}{2}\\right)^{2}=\\dfrac{9}{4}$."
+},
+{
+"id": "9-0147",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\sqrt{54}$ sayısının eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$3+\\sqrt{6}$",
+"$9\\sqrt{6}$",
+"$27\\sqrt{2}$",
+"$3\\sqrt{6}$",
+"$6\\sqrt{3}$"
+],
+"c": 3,
+"a": "$54=9\\cdot6$ olduğundan $\\sqrt{54}=\\sqrt{9}\\cdot\\sqrt{6}=3\\sqrt{6}$ bulunur."
+},
+{
+"id": "9-0148",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$2^{-3}+4^{-1}$ işleminin sonucu kaçtır?",
+"o": [
+"$12$",
+"$-12$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{1}{12}$",
+"$\\dfrac{3}{8}$"
+],
+"c": 4,
+"a": "$2^{-3}=\\dfrac{1}{8}$ ve $4^{-1}=\\dfrac{1}{4}$ olduğundan toplam $\\dfrac{1}{8}+\\dfrac{2}{8}=\\dfrac{3}{8}$ olur."
+},
+{
+"id": "9-0149",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\dfrac{(2^{3})^{4}}{2^{5}\\cdot2^{2}}$ işleminin sonucu kaçtır?",
+"o": [
+"$4$",
+"$5$",
+"$512$",
+"$1$",
+"$32$"
+],
+"c": 4,
+"a": "Pay $2^{12}$, payda $2^{5+2}=2^{7}$ olur. $2^{12-7}=2^{5}=32$ bulunur."
+},
+{
+"id": "9-0150",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$0{,}00045\\cdot6\\,000\\,000$ çarpımının bilimsel gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$2{,}7\\cdot10^{11}$",
+"$2{,}7\\cdot10^{1}$",
+"$27\\cdot10^{2}$",
+"$2{,}7\\cdot10^{3}$",
+"$2{,}7\\cdot10^{2}$"
+],
+"c": 3,
+"a": "$0{,}00045=4{,}5\\cdot10^{-4}$ ve $6\\,000\\,000=6\\cdot10^{6}$ olduğundan çarpım $27\\cdot10^{2}$ olur. Bilimsel gösterimde $1\\le a<10$ olmalıdır: $2{,}7\\cdot10^{3}$."
+},
+{
+"id": "9-0208",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\left(\\sqrt{12}-\\sqrt3\\right)^2$ ifadesinin değeri kaçtır?",
+"o": [
+"$27$",
+"$9$",
+"$3$",
+"$21$",
+"$15$"
+],
+"c": 2,
+"a": "$\\sqrt{12}=2\\sqrt3$ olduğundan ifade $\\left(2\\sqrt3-\\sqrt3\\right)^2=\\left(\\sqrt3\\right)^2=3$ olur. $(a-b)^2$ özdeşliğiyle de $12+3-2\\sqrt{36}=15-12=3$ bulunur."
+},
+{
+"id": "9-0358",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "İkizkenar bir üçgenin iki kenarının uzunluğu $\\sqrt{12}$ cm ve $\\sqrt{48}$ cm'dir. Bu üçgenin çevresi kaç cm'dir?",
+"o": [
+"$6\\sqrt3$",
+"$10\\sqrt3$",
+"$8\\sqrt3$",
+"$12\\sqrt3$",
+"$6\\sqrt2$"
+],
+"c": 1,
+"a": "$\\sqrt{12}=2\\sqrt3$, $\\sqrt{48}=4\\sqrt3$. $2\\sqrt3+2\\sqrt3=4\\sqrt3$ olduğundan eş kenar $2\\sqrt3$ olamaz. Çevre $4\\sqrt3+4\\sqrt3+2\\sqrt3=10\\sqrt3$ cm."
+},
+{
+"id": "9-0476",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$\\sqrt{75}$ sayısı aşağıdakilerden hangisiyle çarpılırsa sonuç bir rasyonel sayı olur?",
+"o": [
+"$\\sqrt6$",
+"$\\sqrt{25}$",
+"$\\sqrt5$",
+"$\\sqrt3$",
+"$\\sqrt{15}$"
+],
+"c": 3,
+"a": "$\\sqrt{75}=5\\sqrt3$'tür. $5\\sqrt3\\cdot\\sqrt3=15$ bir rasyonel sayıdır."
+},
+{
+"id": "9-0584",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "Koordinat düzlemindeki $A(\\sqrt2,\\,0)$ noktası $\\sqrt{18}$ birim sağa öteleniyor. Elde edilen noktanın apsisi kaçtır?",
+"o": [
+"$2\\sqrt2$",
+"$6$",
+"$2\\sqrt5$",
+"$3\\sqrt2$",
+"$4\\sqrt2$"
+],
+"c": 4,
+"a": "Sağa ötelemede apsise $\\sqrt{18}=3\\sqrt2$ eklenir: $\\sqrt2+3\\sqrt2=4\\sqrt2$."
+},
+{
+"id": "9-0713",
+"konu": "9.1.1",
+"zorluk": 1,
+"s": "$x\\sqrt3-\\sqrt{12}>\\sqrt{27}$ eşitsizliğini sağlayan en küçük $x$ tam sayısı kaçtır?",
+"o": [
+"$14$",
+"$6$",
+"$5$",
+"$4$",
+"$2$"
+],
+"c": 1,
+"a": "$\\sqrt{12}=2\\sqrt3$ ve $\\sqrt{27}=3\\sqrt3$'tür. Eşitsizlik $x\\sqrt3>5\\sqrt3$, yani $x>5$ olur. En küçük tam sayı $6$'dır."
+},
+{
+"id": "9-0002",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$2^{x+1}+2^{x}=48$ eşitliğini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$2$",
+"$3$",
+"$4$",
+"$5$",
+"$6$"
+],
+"c": 2,
+"a": "$2\\cdot 2^{x}+2^{x}=3\\cdot 2^{x}=48$ ise $2^{x}=16$ olur, buradan $x=4$ bulunur."
+},
+{
+"id": "9-0014",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{10}{\\sqrt{5}-\\sqrt{3}}$ ifadesinin eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$- 5 \\sqrt{3} + 5 \\sqrt{5}$",
+"$10 \\sqrt{3} + 10 \\sqrt{5}$",
+"$5 \\sqrt{2}$",
+"$5 \\sqrt{3} + 5 \\sqrt{5}$",
+"$\\sqrt{2 \\sqrt{15} + 8}$"
+],
+"c": 3,
+"a": "Pay ve paydayı $\\sqrt{5}+\\sqrt{3}$ ile çarparız. Payda $5-3=2$ olur; $\\dfrac{10(\\sqrt{5}+\\sqrt{3})}{2}=5\\sqrt{5}+5\\sqrt{3}$."
+},
+{
+"id": "9-0066",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\sqrt{7+\\sqrt{48}}$ ifadesinin eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$2 \\sqrt{3}$",
+"$\\sqrt{2 \\sqrt{21} + 10}$",
+"$\\sqrt{2} + 3$",
+"$\\sqrt{3} + 4$",
+"$\\sqrt{3} + 2$"
+],
+"c": 4,
+"a": "$7+\\sqrt{48}=7+2\\sqrt{12}$ ve $4+3=7$, $4\\cdot 3=12$ olduğundan $7+2\\sqrt{12}=(\\sqrt{4}+\\sqrt{3})^{2}$ olur. Kök $2+\\sqrt{3}$ bulunur."
+},
+{
+"id": "9-0067",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\sqrt{2}\\cdot\\sqrt[3]{2}\\cdot\\sqrt[6]{2}$ işleminin sonucu kaçtır?",
+"o": [
+"$\\sqrt[6]{2}$",
+"$\\sqrt[3]{2}$",
+"$\\sqrt{2}$",
+"$2$",
+"$4$"
+],
+"c": 3,
+"a": "Üslü yazalım: $2^{\\frac12}\\cdot 2^{\\frac13}\\cdot 2^{\\frac16}=2^{\\frac{3+2+1}{6}}=2^{1}=2$."
+},
+{
+"id": "9-0068",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$n$ bir doğal sayı olmak üzere $2^{n}+2^{n}+2^{n}+2^{n}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$2^{4n}$",
+"$2^{n+4}$",
+"$2^{n+2}$",
+"$8^{n}$",
+"$4^{n}+2$"
+],
+"c": 2,
+"a": "Dört tane $2^{n}$ toplanırsa $4\\cdot 2^{n}=2^{2}\\cdot 2^{n}=2^{n+2}$ olur."
+},
+{
+"id": "9-0070",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$3^{x}=5$ ise $3^{x+2}-3^{x-1}$ ifadesinin değeri kaçtır?",
+"o": [
+"$\\dfrac{130}{9}$",
+"$\\dfrac{130}{3}$",
+"$30$",
+"$\\dfrac{100}{3}$",
+"$40$"
+],
+"c": 1,
+"a": "$3^{x+2}=9\\cdot 3^{x}=45$ ve $3^{x-1}=\\dfrac{3^{x}}{3}=\\dfrac{5}{3}$ olur. Fark $45-\\dfrac{5}{3}=\\dfrac{130}{3}$."
+},
+{
+"id": "9-0071",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{6}{\\sqrt{7}-1}$ ifadesinin eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$-1 + \\sqrt{7}$",
+"$\\sqrt{6}$",
+"$-6 + 6 \\sqrt{7}$",
+"$1 + \\sqrt{7}$",
+"$6 + 6 \\sqrt{7}$"
+],
+"c": 3,
+"a": "Pay ve paydayı $\\sqrt{7}+1$ ile çarparız. Payda $7-1=6$ olur: $\\dfrac{6(\\sqrt{7}+1)}{6}=\\sqrt{7}+1$."
+},
+{
+"id": "9-0151",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{4^{x}\\cdot8}{2^{x+1}}=128$ eşitliğini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$5$",
+"$6$",
+"$1$",
+"$3$",
+"$\\dfrac{5}{3}$"
+],
+"c": 0,
+"a": "Tabanlar $2$ yapılırsa $\\dfrac{2^{2x}\\cdot2^{3}}{2^{x+1}}=2^{2x+3-x-1}=2^{x+2}$ olur. $2^{x+2}=2^{7}$ olduğundan $x=5$ bulunur."
+},
+{
+"id": "9-0152",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\sqrt[3]{4}\\cdot\\sqrt{2}$ çarpımının eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$\\sqrt[6]{128}$",
+"$\\sqrt[6]{256}$",
+"$2$",
+"$\\sqrt[5]{8}$",
+"$\\sqrt[6]{8}$"
+],
+"c": 0,
+"a": "Kök dereceleri $6$'da eşitlenir: $\\sqrt[3]{4}=\\sqrt[6]{4^{2}}=\\sqrt[6]{16}$ ve $\\sqrt{2}=\\sqrt[6]{2^{3}}=\\sqrt[6]{8}$. Çarpım $\\sqrt[6]{16\\cdot8}=\\sqrt[6]{128}$ olur."
+},
+{
+"id": "9-0153",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{\\sqrt{5}+2}{\\sqrt{5}-2}$ ifadesinin eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$\\dfrac{9+4\\sqrt{5}}{9}$",
+"$5+4\\sqrt{5}$",
+"$\\sqrt{5}+2$",
+"$9+4\\sqrt{5}$",
+"$9$"
+],
+"c": 3,
+"a": "Pay ve payda $\\sqrt{5}+2$ ile genişletilir: $\\dfrac{(\\sqrt{5}+2)^{2}}{5-4}=5+4\\sqrt{5}+4=9+4\\sqrt{5}$."
+},
+{
+"id": "9-0154",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "Aşağıdaki sayılardan hangisi en büyüktür?",
+"o": [
+"$\\sqrt[4]{25}$",
+"$\\sqrt[6]{29}$",
+"$\\sqrt[3]{17}$",
+"$\\sqrt{3}$",
+"$\\sqrt[12]{12}$"
+],
+"c": 2,
+"a": "Kök dereceleri $12$'de eşitlenir: $3^{6}=729$, $17^{4}=83\\,521$, $25^{3}=15\\,625$, $29^{2}=841$ ve $12^{1}=12$. En büyük kök içi $17^{4}$ olduğundan en büyük sayı $\\sqrt[3]{17}$'dir."
+},
+{
+"id": "9-0155",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "Şekilde alanı verilen kare biçimindeki $ABCD$ bahçesinde $A$ köşesinden $C$ köşesine düz bir patika yapılacaktır. Patikanın uzunluğu kaç metredir?",
+"o": [
+"$75\\sqrt{2}$",
+"$15$",
+"$5\\sqrt{3}$",
+"$5\\sqrt{6}$",
+"$10\\sqrt{3}$"
+],
+"c": 3,
+"a": "Kenar uzunluğu $\\sqrt{75}=5\\sqrt{3}$ m'dir. Köşegen, kenarın $\\sqrt{2}$ katıdır: $5\\sqrt{3}\\cdot\\sqrt{2}=5\\sqrt{6}$ m.",
+"sekil": "<svg viewBox=\"0 0 188 186\"><line x1=\"24\" y1=\"162\" x2=\"164\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"162\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"68.8\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">75 m²</text></svg>"
+},
+{
+"id": "9-0156",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "Bir bakteri kültüründe bakteri sayısı her $20$ dakikada ikiye katlanmaktadır. Başlangıçta $5$ bakteri varsa $3$ saat $20$ dakika sonra kültürde kaç bakteri olur?",
+"o": [
+"$10\\,240$",
+"$5\\,120$",
+"$10^{10}$",
+"$5\\cdot2^{200}$",
+"$2\\,560$"
+],
+"c": 1,
+"a": "$3$ saat $20$ dakika $=200$ dakikadır. $200\\div20=10$ kez ikiye katlanma olur. Bakteri sayısı $5\\cdot2^{10}=5\\,120$ bulunur."
+},
+{
+"id": "9-0157",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "Bir öğrenci $\\left(\\dfrac{1}{3}\\right)^{-2}-\\sqrt{16}\\cdot2^{-1}$ işlemini şöyle çözüyor: I. $\\left(\\dfrac{1}{3}\\right)^{-2}=3^{2}=9$ II. $2^{-1}=-2$ III. $\\sqrt{16}\\cdot(-2)=-8$ IV. $9-(-8)=17$. Öğrenci hatayı ilk olarak hangi adımda yapmıştır?",
+"o": [
+"I",
+"II",
+"III",
+"IV",
+"Hata yapmamıştır"
+],
+"c": 1,
+"a": "$2^{-1}=\\dfrac{1}{2}$ olmalıdır; negatif üs sayıyı negatif yapmaz. Doğru işlem $9-4\\cdot\\dfrac{1}{2}=7$ olur. Sonraki adımlar II.'deki hataya bağlı olarak tutarlıdır."
+},
+{
+"id": "9-0158",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$a$ ve $b$ pozitif gerçek sayılar olmak üzere aşağıdaki eşitliklerden hangisi her zaman doğrudur?",
+"o": [
+"$\\sqrt{a+b}=\\sqrt{a}+\\sqrt{b}$",
+"$(ab)^{-2}=\\dfrac{1}{a^{2}b^{2}}$",
+"$a^{-2}=-a^{2}$",
+"$\\sqrt{a^{2}+b^{2}}=a+b$",
+"$(2a)^{3}=2a^{3}$"
+],
+"c": 1,
+"a": "$(ab)^{-2}=\\dfrac{1}{(ab)^{2}}=\\dfrac{1}{a^{2}b^{2}}$ her zaman doğrudur. $a=b=1$ için diğerlerinde sol ve sağ taraflar farklı çıkar: $\\sqrt{2}\\neq2$, $8\\neq2$, $1\\neq-1$, $\\sqrt{2}\\neq2$."
+},
+{
+"id": "9-0366",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}+\\dfrac{\\sqrt7-\\sqrt3}{\\sqrt7+\\sqrt3}$ toplamının değeri kaçtır?",
+"o": [
+"$5$",
+"$2$",
+"$20$",
+"$\\sqrt{21}$",
+"$10$"
+],
+"c": 0,
+"a": "Ortak payda $(\\sqrt7)^2-(\\sqrt3)^2=4$'tür. Pay $(\\sqrt7+\\sqrt3)^2+(\\sqrt7-\\sqrt3)^2=20$ olur. Sonuç $5$."
+},
+{
+"id": "9-0367",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$6{,}4\\cdot10^{10}$ baytlık bir bellek kartının $1{,}2\\cdot10^{10}$ baytı doludur. Her biri $2{,}5\\cdot10^{8}$ bayt olan videolardan bu karta en çok kaç tane daha eklenebilir?",
+"o": [
+"$304$",
+"$2080$",
+"$256$",
+"$48$",
+"$208$"
+],
+"c": 4,
+"a": "$2{,}5\\cdot10^8x\\le(6{,}4-1{,}2)\\cdot10^{10}$ olmalıdır. $x\\le\\dfrac{5{,}2\\cdot10^{10}}{2{,}5\\cdot10^{8}}=208$."
+},
+{
+"id": "9-0368",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$n$, $100$'den küçük veya $100$'e eşit bir pozitif tam sayıdır. $\\sqrt{12n}$ sayısı doğal sayı olacak biçimde kaç farklı $n$ vardır?",
+"o": [
+"$5$",
+"$33$",
+"$1$",
+"$2$",
+"$10$"
+],
+"c": 0,
+"a": "$\\sqrt{12n}=2\\sqrt{3n}$ olduğundan $n=3k^2$ olmalıdır. $n=3,12,27,48,75$ olur; $5$ tanedir."
+},
+{
+"id": "9-0482",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "$8^{x-1}=4^{x+2}$ olduğuna göre $x$ kaçtır?",
+"o": [
+"$-8$",
+"$3$",
+"$7$",
+"$4$",
+"$5$"
+],
+"c": 2,
+"a": "$2^{3(x-1)}=2^{2(x+2)}$ olur. $3x-3=2x+4$ eşitliğinden $x=7$ bulunur."
+},
+{
+"id": "9-0602",
+"konu": "9.1.1",
+"zorluk": 2,
+"s": "Şekildeki algoritmanın yazdığı $x$ değeri aşağıdakilerden hangisidir? (← : sağdaki değer soldakine yazılır.)",
+"o": [
+"$17\\sqrt2$",
+"$25\\sqrt2$",
+"$13\\sqrt2$",
+"$15\\sqrt2$",
+"$16+5\\sqrt2$"
+],
+"c": 3,
+"a": "$\\sqrt{50}=5\\sqrt2$ ve $\\sqrt8=2\\sqrt2$'dir. $7\\sqrt2$, $9\\sqrt2$, $11\\sqrt2$, $13\\sqrt2$ değerleri $20$'den küçüktür; $15\\sqrt2\\approx21{,}2$ olunca döngü durur.",
+"sekil": "<svg viewBox=\"0 0 300 88\"><rect x=\"2\" y=\"4\" width=\"296\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.2\"/><text x=\"22\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"28\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← √50</text><text x=\"22\" y=\"39\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"28\" y=\"39\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x &lt; 20 olduğu sürece tekrarla:</text><text x=\"22\" y=\"56\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"40\" y=\"56\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x ← x + √8</text><text x=\"22\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"28\" y=\"73\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">x değerini yaz</text></svg>"
+},
+{
+"id": "9-0003",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$n$ pozitif tam sayı olmak üzere $\\dfrac{3^{n+2}-3^{n}}{3^{n-1}}$ ifadesinin değeri kaçtır?",
+"o": [
+"$3$",
+"$8$",
+"$16$",
+"$24$",
+"$72$"
+],
+"c": 3,
+"a": "Pay: $3^{n}(9-1)=8\\cdot 3^{n}$. Paydaya bölünce $8\\cdot 3^{n-(n-1)}=8\\cdot 3=24$ olur."
+},
+{
+"id": "9-0015",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$a=2^{40}$, $b=3^{30}$ ve $c=5^{20}$ sayıları için aşağıdaki sıralamalardan hangisi doğrudur?",
+"o": [
+"$a<b<c$",
+"$a<c<b$",
+"$b<a<c$",
+"$c<b<a$",
+"$c<a<b$"
+],
+"c": 1,
+"a": "Üsleri $10$'da eşitleriz: $a=(2^4)^{10}=16^{10}$, $b=(3^3)^{10}=27^{10}$, $c=(5^2)^{10}=25^{10}$. Tabanlar $16<25<27$ olduğundan $a<c<b$ olur."
+},
+{
+"id": "9-0061",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$\\dfrac{1}{\\sqrt{1}+\\sqrt{2}}+\\dfrac{1}{\\sqrt{2}+\\sqrt{3}}+\\cdots+\\dfrac{1}{\\sqrt{99}+\\sqrt{100}}$ toplamı kaçtır?",
+"o": [
+"$8$",
+"$10$",
+"$11$",
+"$9$",
+"$99$"
+],
+"c": 3,
+"a": "Her terimi eşleniğiyle çarparsak $\\dfrac{1}{\\sqrt{n}+\\sqrt{n+1}}=\\sqrt{n+1}-\\sqrt{n}$ olur. Terimler birbirini götürür: $\\sqrt{100}-\\sqrt{1}=10-1=9$."
+},
+{
+"id": "9-0064",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$x=\\sqrt{12+\\sqrt{12+\\sqrt{12+\\cdots}}}$ olduğuna göre $x$ kaçtır?",
+"o": [
+"$4$",
+"$3$",
+"$2 \\sqrt{3}$",
+"$6$",
+"$12$"
+],
+"c": 0,
+"a": "İç kısım da $x$'e eşittir: $x=\\sqrt{12+x}$. Karesini alınca $x^{2}-x-12=0$, yani $(x-4)(x+3)=0$ olur. $x>0$ olduğundan $x=4$ bulunur."
+},
+{
+"id": "9-0065",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$2^{x}+2^{-x}=3$ ise $4^{x}+4^{-x}$ ifadesinin değeri kaçtır?",
+"o": [
+"$5$",
+"$6$",
+"$7$",
+"$9$",
+"$11$"
+],
+"c": 2,
+"a": "$(2^{x}+2^{-x})^{2}=4^{x}+2+4^{-x}$ olduğundan $9=4^{x}+4^{-x}+2$ ve $4^{x}+4^{-x}=7$ bulunur."
+},
+{
+"id": "9-0159",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$2^{a}=5$ olduğuna göre $\\dfrac{8^{a}+4^{a}}{2^{a+1}}$ ifadesinin değeri kaçtır?",
+"o": [
+"$\\dfrac{5}{2}$",
+"$\\dfrac{625}{2}$",
+"$15$",
+"$25$",
+"$6$"
+],
+"c": 2,
+"a": "$8^{a}=(2^{a})^{3}=125$, $4^{a}=(2^{a})^{2}=25$ ve $2^{a+1}=2\\cdot2^{a}=10$ olur. Değer $\\dfrac{125+25}{10}=15$ bulunur."
+},
+{
+"id": "9-0160",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$n$ pozitif tam sayı olmak üzere $\\sqrt[3]{n}<\\sqrt{20}$ koşulunu sağlayan en büyük $n$ değeri kaçtır?",
+"o": [
+"$13$",
+"$90$",
+"$7\\,999$",
+"$89$",
+"$7$"
+],
+"c": 3,
+"a": "İki tarafın $6.$ kuvveti alınırsa $n^{2}<20^{3}=8\\,000$ olur. $89^{2}=7\\,921<8\\,000$ ve $90^{2}=8\\,100>8\\,000$ olduğundan en büyük $n$ değeri $89$'dur."
+},
+{
+"id": "9-0161",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$a$ pozitif gerçek sayı olmak üzere $\\sqrt{a}\\cdot\\sqrt[3]{a}=32$ ise $a$ aşağıdakilerden hangisidir?",
+"o": [
+"$2^{6}$",
+"$2^{25/2}$",
+"$2^{30}$",
+"$2^{25}$",
+"$2^{15}$"
+],
+"c": 0,
+"a": "$\\sqrt{a}\\cdot\\sqrt[3]{a}=a^{1/2+1/3}=a^{5/6}$ olur. $a^{5/6}=2^{5}$ olduğundan $a=2^{5\\cdot6/5}=2^{6}$ bulunur."
+},
+{
+"id": "9-0493",
+"konu": "9.1.1",
+"zorluk": 3,
+"s": "$x=3+2\\sqrt2$ olduğuna göre $\\sqrt{x}+\\dfrac{1}{\\sqrt{x}}$ ifadesinin değeri kaçtır?",
+"o": [
+"$8$",
+"$\\sqrt{6}$",
+"$2\\sqrt{2}$",
+"$6$",
+"$2$"
+],
+"c": 2,
+"a": "$x=(\\sqrt2+1)^2$ olduğundan $\\sqrt x=\\sqrt2+1$, $\\dfrac{1}{\\sqrt x}=\\sqrt2-1$'dir. Toplam $2\\sqrt2$ olur."
+}
+]
