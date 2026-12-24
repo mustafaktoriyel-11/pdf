@@ -73,9 +73,9 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 13 | 11.3.2 trigonometrik-denklemler 43 · 11.4.1 ustel-fonksiyonlar 38 · 11.4.2 logaritma 26 | yayında, 25 Aralık |
 | 14 | 12.4.1 donusumler 37 · 12.5.1 limit-sureklilik 51 · 12.5.2 turev 104 (iki sayfa) | yayında, 25 Aralık |
 | 15 | 9.5.1 algoritma 70 · 9.5.2 mantik 41 · 9.7.1 + 9.7.2 olasilik 18+30 | yayında, 25 Aralık |
-| 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | **sırada** |
-| 17 | 10.2.1 + 10.2.2 kategorik-veri 34+20 · 10.4.6 fonksiyon-problemleri 49 · 10.5.1 sayma 59 | |
-| 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | |
+| 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | yayında, 25 Aralık |
+| 17 | 10.2.1 + 10.2.2 kategorik-veri 34+20 · 10.4.6 fonksiyon-problemleri 49 · 10.5.1 sayma 59 | yayında, 25 Aralık |
+| 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | **sırada** |
 | 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | |
 | 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | |
 | 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | |
