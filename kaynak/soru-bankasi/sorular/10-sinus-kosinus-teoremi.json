@@ -1,0 +1,568 @@
+[
+{
+"id": "10-0019",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $|BC|=6$ cm, $m(\\widehat{A})=30^\\circ$ ve $m(\\widehat{B})=45^\\circ$ ise $|AC|$ kaç cm'dir?",
+"o": [
+"$3 \\sqrt{2}$",
+"$6 \\sqrt{2}$",
+"$6$",
+"$6 \\sqrt{3}$",
+"$12$"
+],
+"c": 1,
+"a": "Sinüs teoremi: $\\dfrac{|AC|}{\\sin 45^\\circ}=\\dfrac{6}{\\sin 30^\\circ}$. $|AC|=6\\cdot\\dfrac{\\sqrt{2}/2}{1/2}=6\\sqrt{2}$ cm."
+},
+{
+"id": "10-0020",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $|AB|=5$ cm, $|AC|=8$ cm ve $m(\\widehat{A})=60^\\circ$ ise $|BC|$ kaç cm'dir?",
+"o": [
+"$6$",
+"$9$",
+"$13$",
+"$7$",
+"$\\sqrt{89}$"
+],
+"c": 3,
+"a": "Kosinüs teoremi: $|BC|^{2}=25+64-2\\cdot 5\\cdot 8\\cdot\\cos 60^\\circ=89-40=49$. $|BC|=7$ cm."
+},
+{
+"id": "10-0097",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $|AB|=6$ cm, $|AC|=10$ cm ve $m(\\widehat{A})=120^\\circ$ ise $|BC|$ kaç cm'dir?",
+"o": [
+"$8$",
+"$2 \\sqrt{34}$",
+"$14$",
+"$12$",
+"$16$"
+],
+"c": 2,
+"a": "Kosinüs teoremi: $|BC|^{2}=36+100-2\\cdot 6\\cdot 10\\cdot\\cos 120^\\circ=136+60=196$. $|BC|=14$ cm."
+},
+{
+"id": "10-0100",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $m(\\widehat{A})=30^\\circ$, $m(\\widehat{C})=45^\\circ$ ve $|BC|=8$ cm ise $|AB|$ kaç cm'dir?",
+"o": [
+"$4 \\sqrt{2}$",
+"$8 \\sqrt{2}$",
+"$4 \\sqrt{3}$",
+"$8$",
+"$16$"
+],
+"c": 1,
+"a": "Sinüs teoremi: $\\dfrac{|AB|}{\\sin 45^\\circ}=\\dfrac{8}{\\sin 30^\\circ}$ ise $|AB|=\\dfrac{8\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{1}{2}}=8\\sqrt{2}$ cm."
+},
+{
+"id": "10-0102",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $|AB|=7$ cm, $|BC|=8$ cm ve $m(\\widehat{B})=60^\\circ$ ise $|AC|$ kaç cm'dir?",
+"o": [
+"$7$",
+"$\\sqrt{57}$",
+"$\\sqrt{65}$",
+"$9$",
+"$\\sqrt{113}$"
+],
+"c": 1,
+"a": "Kosinüs teoremi: $|AC|^{2}=49+64-2\\cdot 7\\cdot 8\\cdot\\dfrac{1}{2}=113-56=57$. $|AC|=\\sqrt{57}$ cm."
+},
+{
+"id": "10-0108",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "Çevrel çemberinin yarıçapı $5$ cm olan $ABC$ üçgeninde $m(\\widehat{A})=30^\\circ$ ise $|BC|$ kaç cm'dir?",
+"o": [
+"$\\dfrac{5}{2}$",
+"$5 \\sqrt{2}$",
+"$5$",
+"$5 \\sqrt{3}$",
+"$10$"
+],
+"c": 2,
+"a": "Sinüs teoremi: $\\dfrac{|BC|}{\\sin A}=2R$ ise $|BC|=2\\cdot 5\\cdot\\sin 30^\\circ=5$ cm."
+},
+{
+"id": "10-0185",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "Bir $ABC$ üçgeninde yalnız üç ölçü biliniyor. Aşağıdakilerin hangisinde bilinmeyen bir kenarı bulmaya sinüs teoremiyle değil, kosinüs teoremiyle başlamak gerekir?",
+"o": [
+"$m(\\widehat{A})=30^\\circ$, $m(\\widehat{B})=45^\\circ$, $|BC|=8$",
+"$m(\\widehat{A})=60^\\circ$, $|AB|=5$, $|AC|=9$",
+"$m(\\widehat{A})=120^\\circ$, $m(\\widehat{C})=30^\\circ$, $|BC|=10$",
+"$m(\\widehat{A})=30^\\circ$, $m(\\widehat{C})=135^\\circ$, $|AB|=7$",
+"$m(\\widehat{B})=45^\\circ$, $m(\\widehat{C})=60^\\circ$, $|AB|=6$"
+],
+"c": 1,
+"a": "Sinüs teoremi için bir kenar ile karşısındaki açı bilinmelidir. Yalnız $|AB|=5$, $|AC|=9$ ve aradaki $60^\\circ$ verildiğinde böyle bir çift yoktur; $|BC|$ kosinüs teoremiyle bulunur."
+},
+{
+"id": "10-0186",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "$ABC$ üçgeninde $|AB|=5$ cm ve $|AC|=7$ cm'dir. Bu kenarlar değişmeden $m(\\widehat{A})$ ölçüsü $60^\\circ$'den $120^\\circ$'ye çıkarılırsa $|BC|^2$ değeri kaç artar?",
+"o": [
+"$0$",
+"$35$",
+"$140$",
+"$70$",
+"$70\\sqrt3$"
+],
+"c": 3,
+"a": "$60^\\circ$ için $|BC|^2=25+49-2\\cdot5\\cdot7\\cdot\\dfrac12=39$. $120^\\circ$ için $\\cos120^\\circ=-\\dfrac12$ olduğundan $|BC|^2=74+35=109$. Artış $109-39=70$."
+},
+{
+"id": "10-0324",
+"konu": "10.1.4",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ üçgeninde $|AB|=|AC|=6$ cm, $m(\\widehat{BAC})=120^\\circ$ ve $[AD]$ kenarortaydır. $|BD|$ kaç cm'dir?",
+"o": [
+"$6$",
+"$3\\sqrt{2}$",
+"$3$",
+"$6\\sqrt{3}$",
+"$3\\sqrt{3}$"
+],
+"c": 4,
+"a": "$|BC|^2=36+36-2\\cdot36\\cdot\\cos120^\\circ=108$, $|BC|=6\\sqrt{3}$. $D$ orta nokta olduğundan $|BD|=3\\sqrt{3}$ cm.",
+"sekil": "<svg viewBox=\"0 0 193.5 88\"><line x1=\"96.8\" y1=\"22\" x2=\"24\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"64\" x2=\"169.5\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.5\" y1=\"64\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"22\" x2=\"96.8\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 84.7 29 A 14 14 0 0 0 108.9 29\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"96.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"169.5\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"179.5\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"96.8\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.8\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"110.8\" y=\"48.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">120°</text><text x=\"49.2\" y=\"34.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"144.4\" y=\"34.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text></svg>"
+},
+{
+"id": "10-0021",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Kenar uzunlukları $5$, $6$ ve $7$ cm olan üçgende $7$ cm'lik kenarın karşısındaki açının kosinüsü kaçtır?",
+"o": [
+"$- \\dfrac{1}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{7}$",
+"$\\dfrac{2}{7}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 1,
+"a": "$\\cos\\theta=\\dfrac{5^{2}+6^{2}-7^{2}}{2\\cdot 5\\cdot 6}=\\dfrac{12}{60}=\\dfrac{1}{5}$."
+},
+{
+"id": "10-0022",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$|BC|=8$ cm ve $m(\\widehat{A})=30^\\circ$ olan $ABC$ üçgeninin çevrel çemberinin yarıçapı kaç cm'dir?",
+"o": [
+"$4$",
+"$16$",
+"$8$",
+"$4 \\sqrt{3}$",
+"$8 \\sqrt{3}$"
+],
+"c": 2,
+"a": "Sinüs teoremi: $\\dfrac{|BC|}{\\sin A}=2R$ ise $2R=\\dfrac{8}{1/2}=16$ ve $R=8$ cm."
+},
+{
+"id": "10-0098",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Aynı noktadan, aralarındaki açı $60^\\circ$ olan iki yola çıkan iki yaya sırasıyla saatte $3$ km ve $5$ km hızla yürümektedir. $2$ saat sonra aralarındaki uzaklık kaç km'dir?",
+"o": [
+"$8$",
+"$4 \\sqrt{5}$",
+"$2 \\sqrt{34}$",
+"$2 \\sqrt{19}$",
+"$14$"
+],
+"c": 3,
+"a": "Yollar $6$ km ve $10$ km'dir. Kosinüs teoremi: $d^{2}=36+100-2\\cdot 6\\cdot 10\\cdot\\cos 60^\\circ=136-60=76$. $d=\\sqrt{76}=2\\sqrt{19}$ km."
+},
+{
+"id": "10-0099",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $\\sin A=\\dfrac{1}{3}$ ve $\\sin B=\\dfrac{1}{2}$ ise $\\dfrac{|BC|}{|AC|}$ oranı kaçtır?",
+"o": [
+"$\\dfrac{2}{3}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{3}{2}$",
+"$6$"
+],
+"c": 0,
+"a": "Sinüs teoremine göre $\\dfrac{|BC|}{\\sin A}=\\dfrac{|AC|}{\\sin B}$ olur. $\\dfrac{|BC|}{|AC|}=\\dfrac{\\sin A}{\\sin B}=\\dfrac{1/3}{1/2}=\\dfrac{2}{3}$."
+},
+{
+"id": "10-0103",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Kenar uzunlukları $7$, $8$ ve $9$ cm olan üçgenin en küçük açısının kosinüsü kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{11}{21}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{3}{4}$"
+],
+"c": 3,
+"a": "En küçük açı en kısa kenarın ($7$ cm) karşısındadır. $\\cos\\theta=\\dfrac{8^{2}+9^{2}-7^{2}}{2\\cdot 8\\cdot 9}=\\dfrac{96}{144}=\\dfrac{2}{3}$."
+},
+{
+"id": "10-0104",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $|BC|=6$ cm, $m(\\widehat{B})=45^\\circ$ ve $m(\\widehat{C})=75^\\circ$ ise $|AC|$ kaç cm'dir?",
+"o": [
+"$2 \\sqrt{6}$",
+"$2 \\sqrt{3}$",
+"$3 \\sqrt{2}$",
+"$6$",
+"$3 \\sqrt{6}$"
+],
+"c": 0,
+"a": "$m(\\widehat{A})=60^\\circ$ olur. Sinüs teoremi: $\\dfrac{|AC|}{\\sin 45^\\circ}=\\dfrac{6}{\\sin 60^\\circ}$ ise $|AC|=\\dfrac{6\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{\\sqrt{3}}{2}}=2\\sqrt{6}$ cm."
+},
+{
+"id": "10-0106",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $|AB|=3$ cm, $|AC|=5$ cm ve $|BC|=7$ cm ise $m(\\widehat{A})$ kaç derecedir?",
+"o": [
+"$60$",
+"$90$",
+"$100$",
+"$135$",
+"$120$"
+],
+"c": 4,
+"a": "$\\cos A=\\dfrac{3^{2}+5^{2}-7^{2}}{2\\cdot 3\\cdot 5}=\\dfrac{-15}{30}=-\\dfrac{1}{2}$ olduğundan $m(\\widehat{A})=120^\\circ$."
+},
+{
+"id": "10-0107",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $a^{2}+b^{2}=c^{2}+ab$ bağıntısı sağlanıyorsa $m(\\widehat{C})$ kaç derecedir? (Kenarlar $a=|BC|$, $b=|AC|$, $c=|AB|$ ile gösterilmiştir.)",
+"o": [
+"$30$",
+"$45$",
+"$90$",
+"$60$",
+"$120$"
+],
+"c": 3,
+"a": "Kosinüs teoremi: $c^{2}=a^{2}+b^{2}-2ab\\cos C$. Verilenle karşılaştırınca $2ab\\cos C=ab$ ise $\\cos C=\\dfrac{1}{2}$ ve $m(\\widehat{C})=60^\\circ$."
+},
+{
+"id": "10-0187",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Şekilde $ABCD$ dörtgeninde $|AB|=5$ cm, $|BC|=8$ cm, $m(\\widehat{B})=60^\\circ$, $|AD|=5$ cm ve $|CD|=3$ cm'dir. $m(\\widehat{ADC})$ kaç derecedir?",
+"o": [
+"$150^\\circ$",
+"$120^\\circ$",
+"$90^\\circ$",
+"$30^\\circ$",
+"$60^\\circ$"
+],
+"c": 1,
+"a": "$ABC$'de $|AC|^2=25+64-2\\cdot5\\cdot8\\cdot\\dfrac{1}{2}=49$, $|AC|=7$. $ADC$'de $49=25+9-2\\cdot5\\cdot3\\cos D$ ise $\\cos D=-\\dfrac{1}{2}$. $m(\\widehat{ADC})=120^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 160 106.6\"><line x1=\"59\" y1=\"22\" x2=\"24\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"82.6\" x2=\"136\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"82.6\" x2=\"126.2\" y2=\"41.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"126.2\" y1=\"41.7\" x2=\"59\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"22\" x2=\"136\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"59\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"82.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"96.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"136\" cy=\"82.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"96.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"126.2\" cy=\"41.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"136.2\" y=\"36.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "10-0188",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Kıyıdaki $A$ ve $B$ gözlem noktaları arasındaki uzaklık $60$ m'dir. Denizdeki $C$ teknesi için $m(\\widehat{CAB})=45^\\circ$ ve $m(\\widehat{CBA})=105^\\circ$ ölçülüyor. Teknenin $B$ noktasına uzaklığı kaç metredir?",
+"o": [
+"$120$",
+"$60\\sqrt{3}$",
+"$60$",
+"$60\\sqrt{2}$",
+"$30\\sqrt{2}$"
+],
+"c": 3,
+"a": "$m(\\widehat{C})=180^\\circ-45^\\circ-105^\\circ=30^\\circ$. Sinüs teoremi: $\\dfrac{|BC|}{\\sin45^\\circ}=\\dfrac{60}{\\sin30^\\circ}=120$. $|BC|=120\\cdot\\dfrac{\\sqrt2}{2}=60\\sqrt2$ m."
+},
+{
+"id": "10-0189",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Şekilde bir gölün karşılıklı iki ucu $A$ ve $B$'dir. $C$ noktasından ölçülen $m(\\widehat{ACB})=120^\\circ$'dir. Gölün genişliği $|AB|$ kaç metredir?",
+"o": [
+"$70$",
+"$10\\sqrt{19}$",
+"$20$",
+"$80$",
+"$10\\sqrt{34}$"
+],
+"c": 0,
+"a": "Kosinüs teoremi: $|AB|^2=30^2+50^2-2\\cdot30\\cdot50\\cdot\\cos120^\\circ=900+2500+1500=4900$. $|AB|=70$ m.",
+"sekil": "<svg viewBox=\"0 0 196.4 114.6\"><line x1=\"35.9\" y1=\"22\" x2=\"67.4\" y2=\"76.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"67.4\" y1=\"76.6\" x2=\"172.4\" y2=\"76.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"35.9\" y1=\"22\" x2=\"172.4\" y2=\"76.6\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"35.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"25.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"172.4\" cy=\"76.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"182.4\" y=\"90.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"67.4\" cy=\"76.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"57.4\" y=\"90.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"24\" y=\"54.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30 m</text><text x=\"119.2\" y=\"90.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50 m</text></svg>"
+},
+{
+"id": "10-0190",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Kenar uzunlukları $6$ cm, $7$ cm ve $10$ cm olan üçgen için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Dar açılı bir üçgendir.",
+"En büyük açısının kosinüsü pozitiftir.",
+"En büyük açısı geniş açıdır.",
+"En küçük açısı geniş açıdır.",
+"Dik üçgendir."
+],
+"c": 2,
+"a": "En büyük kenar $10$ cm'dir; karşısındaki açının kosinüsü $\\dfrac{6^2+7^2-10^2}{2\\cdot6\\cdot7}=-\\dfrac{15}{84}<0$. Kosinüs negatif olduğundan bu açı geniştir; diğer açılar dardır."
+},
+{
+"id": "10-0191",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $[AH]\\perp[BC]$'dir ($H\\in[BC]$). $|AH|=c\\sin B$, $|BH|=c\\cos B$ ve $|HC|=a-c\\cos B$'dir. $|AC|^2=|AH|^2+|HC|^2=c^2\\sin^2B+a^2-2ac\\cos B+c^2\\cos^2B$ eşitliğinden $b^2=a^2+c^2-2ac\\cos B$ sonucuna geçerken hangi özdeşlik kullanılır?",
+"o": [
+"$\\tan B\\cdot\\cot B=1$",
+"$\\tan B=\\dfrac{\\sin B}{\\cos B}$",
+"$\\sin^2B+\\cos^2B=1$",
+"$\\sin(90^\\circ-B)=\\cos B$",
+"$\\cot B=\\dfrac{\\cos B}{\\sin B}$"
+],
+"c": 2,
+"a": "$c^2\\sin^2B+c^2\\cos^2B=c^2(\\sin^2B+\\cos^2B)$ yazılır. $\\sin^2B+\\cos^2B=1$ olduğundan bu toplam $c^2$ olur ve $b^2=a^2+c^2-2ac\\cos B$ elde edilir."
+},
+{
+"id": "10-0325",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $|AB|=5$ cm, $|AC|=8$ cm, $m(\\widehat{A})=60^\\circ$ ve $H\\in[BC]$ olmak üzere $[AH]\\perp[BC]$'dir. $|AH|$ kaç cm'dir?",
+"o": [
+"$4\\sqrt{3}$",
+"$\\dfrac{40\\sqrt{3}}{7}$",
+"$\\dfrac{10\\sqrt{3}}{7}$",
+"$\\dfrac{20\\sqrt{3}}{7}$",
+"$\\dfrac{5\\sqrt{3}}{2}$"
+],
+"c": 3,
+"a": "Kosinüs teoremiyle $|BC|^2=25+64-40=49$, $|BC|=7$. Alan $\\dfrac{1}{2}\\cdot5\\cdot8\\cdot\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}$. $\\dfrac{7\\cdot|AH|}{2}=10\\sqrt{3}$ ise $|AH|=\\dfrac{20\\sqrt{3}}{7}$."
+},
+{
+"id": "10-0433",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "Şekildeki $ABC$ üçgeninde $\\widehat{A}$ dar açı, $\\cos A=\\dfrac35$, $\\sin B=\\dfrac23$ ve $|BC|=12$ cm'dir. $|AC|$ kaç cm'dir?",
+"o": [
+"$10$",
+"$\\dfrac{40}{3}$",
+"$8$",
+"$\\dfrac{72}{5}$",
+"$6$"
+],
+"c": 0,
+"a": "$\\sin A=\\dfrac45$'tir. $\\dfrac{12}{\\sin A}=\\dfrac{|AC|}{\\sin B}$ olduğundan $|AC|=12\\cdot\\dfrac23\\cdot\\dfrac54=10$ cm.",
+"sekil": "<svg viewBox=\"-1 0 260 220.3\"><line x1=\"218.9\" y1=\"22\" x2=\"24\" y2=\"196.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"196.3\" x2=\"234\" y2=\"196.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"196.3\" x2=\"218.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"196.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"210.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"196.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"210.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"218.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"228.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "10-0717",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$ABC$ üçgeninde $|AB|=5$ cm, $|AC|=6$ cm'dir. $\\widehat{A}$ geniş açı ve $\\sin A=\\dfrac45$ olduğuna göre $|BC|$ kaç cm'dir?",
+"o": [
+"$\\sqrt{97}$",
+"$\\sqrt{109}$",
+"$11$",
+"$5$",
+"$\\sqrt{61}$"
+],
+"c": 0,
+"a": "Geniş açıda $\\cos A=-\\dfrac35$. $|BC|^2=25+36-2\\cdot 5\\cdot 6\\cdot\\left(-\\dfrac35\\right)=97$."
+},
+{
+"id": "10-0810",
+"konu": "10.1.4",
+"zorluk": 2,
+"s": "$f(x)=2x-2$ fonksiyonu için $|AC|=f^{-1}(10)$ cm'dir. Şekildeki açılara göre $|BC|$ kaç cm'dir?",
+"o": [
+"$18\\sqrt2$",
+"$6\\sqrt2$",
+"$9$",
+"$6\\sqrt3$",
+"$3\\sqrt2$"
+],
+"c": 1,
+"a": "$f^{-1}(10)=6$'dır. Sinüs teoreminden $\\dfrac{|BC|}{\\sin45^\\circ}=\\dfrac{6}{\\sin30^\\circ}=12$, $|BC|=6\\sqrt2$ cm.",
+"sekil": "<svg viewBox=\"0 0 272 128\"><line x1=\"24\" y1=\"104\" x2=\"248\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"104\" x2=\"106\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106\" y1=\"22\" x2=\"24\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43 104 A 19 19 0 0 0 37.4 90.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"53.6\" y=\"95.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45°</text><path d=\"M 231.5 94.5 A 19 19 0 0 0 229 104\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"212.3\" y=\"98.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30°</text><circle cx=\"24\" cy=\"104\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"248\" cy=\"104\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"106\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"96\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "10-0023",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "$ABC$ üçgeninde $\\sin A:\\sin B:\\sin C=3:5:7$ ise $m(\\widehat{C})$ kaç derecedir?",
+"o": [
+"$60$",
+"$90$",
+"$120$",
+"$135$",
+"$150$"
+],
+"c": 2,
+"a": "Sinüs teoremine göre kenarlar $3k$, $5k$, $7k$ ile orantılıdır. $\\cos C=\\dfrac{9+25-49}{2\\cdot 3\\cdot 5}=-\\dfrac{1}{2}$ olduğundan $m(\\widehat{C})=120^\\circ$."
+},
+{
+"id": "10-0024",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "$ABC$ üçgeninde $|AB|=8$ cm, $|AC|=5$ cm ve $A(ABC)=10\\sqrt{3}$ cm$^{2}$'dir. $\\widehat{A}$ dar açı ise $|BC|$ kaç cm'dir?",
+"o": [
+"$6$",
+"$9$",
+"$\\sqrt{89}$",
+"$7$",
+"$\\sqrt{129}$"
+],
+"c": 3,
+"a": "$\\dfrac{1}{2}\\cdot 8\\cdot 5\\cdot\\sin A=10\\sqrt{3}$ ise $\\sin A=\\dfrac{\\sqrt{3}}{2}$; dar açı için $A=60^\\circ$. $|BC|^{2}=64+25-40=49$ ve $|BC|=7$ cm."
+},
+{
+"id": "10-0101",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Kenar uzunlukları $6$ cm ve $8$ cm, aralarındaki açı $60^\\circ$ olan bir paralelkenarın kısa köşegeni kaç cm'dir?",
+"o": [
+"$2 \\sqrt{17}$",
+"$10$",
+"$2 \\sqrt{37}$",
+"$14$",
+"$2 \\sqrt{13}$"
+],
+"c": 4,
+"a": "Kısa köşegen $60^\\circ$'nin karşısındadır: $d^{2}=36+64-2\\cdot 6\\cdot 8\\cdot\\cos 60^\\circ=100-48=52$. $d=2\\sqrt{13}$ cm. (Uzun köşegen $120^\\circ$'nin karşısında olup $\\sqrt{148}$ cm'dir.)"
+},
+{
+"id": "10-0105",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Kenar uzunlukları $5$, $7$ ve $8$ cm olan üçgenin çevrel çemberinin yarıçapı kaç cm'dir?",
+"o": [
+"$\\dfrac{7 \\sqrt{3}}{6}$",
+"$\\sqrt{7}$",
+"$\\dfrac{7 \\sqrt{3}}{3}$",
+"$\\dfrac{7}{2}$",
+"$7$"
+],
+"c": 2,
+"a": "$7$ cm'lik kenarın karşısındaki açı için $\\cos\\theta=\\dfrac{25+64-49}{2\\cdot 5\\cdot 8}=\\dfrac{1}{2}$ ise $\\theta=60^\\circ$. $2R=\\dfrac{7}{\\sin 60^\\circ}=\\dfrac{14}{\\sqrt{3}}$ ve $R=\\dfrac{7}{\\sqrt{3}}=\\dfrac{7\\sqrt{3}}{3}$ cm."
+},
+{
+"id": "10-0192",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Şekilde $|AB|=6$ cm, $|BC|=12$ cm ve $|AC|=10$ cm'dir; $D$, $[BC]$'nin orta noktasıdır. $|AD|$ kaç cm'dir?",
+"o": [
+"$6\\sqrt2$",
+"$4\\sqrt2$",
+"$4\\sqrt7$",
+"$10$",
+"$6$"
+],
+"c": 1,
+"a": "$ABC$'de $\\cos B=\\dfrac{36+144-100}{2\\cdot6\\cdot12}=\\dfrac{5}{9}$. $ABD$'de $|BD|=6$: $|AD|^2=36+36-2\\cdot6\\cdot6\\cdot\\dfrac{5}{9}=32$. $|AD|=4\\sqrt2$ cm.",
+"sekil": "<svg viewBox=\"0 0 216 115.8\"><line x1=\"70.7\" y1=\"22\" x2=\"24\" y2=\"91.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"91.8\" x2=\"192\" y2=\"91.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.7\" y1=\"22\" x2=\"192\" y2=\"91.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.7\" y1=\"22\" x2=\"108\" y2=\"91.8\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"70.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"60.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"91.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"105.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"91.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"105.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"91.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"105.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "10-0193",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "$ABC$ üçgeninde $m(\\widehat{A})=60^\\circ$, $|AC|=2|AB|$ ve $|BC|=6\\sqrt{3}$ cm ise $|AC|$ kaç cm'dir?",
+"o": [
+"$6$",
+"$18$",
+"$12$",
+"$12\\sqrt{3}$",
+"$9$"
+],
+"c": 2,
+"a": "$|AB|=x$, $|AC|=2x$ olsun. $108=x^2+4x^2-2\\cdot x\\cdot2x\\cdot\\dfrac{1}{2}=3x^2$ ise $x=6$. $|AC|=12$ cm."
+},
+{
+"id": "10-0326",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "$ABC$ üçgeninde $m(\\widehat{A})=120^\\circ$ ve $|AB|+|AC|=8$ cm'dir. $|BC|$ en az kaç cm olabilir?",
+"o": [
+"$48$",
+"$4\\sqrt{2}$",
+"$4\\sqrt{3}$",
+"$8$",
+"$4$"
+],
+"c": 2,
+"a": "$|AB|=x$ olsun. $|BC|^2=x^2+(8-x)^2+x(8-x)=(x-4)^2+48$. En küçük değer $x=4$'te $48$, yani $|BC|=4\\sqrt{3}$ cm.",
+"sekil": "<svg viewBox=\"0 0 164.2 93.6\"><line x1=\"70.2\" y1=\"58.4\" x2=\"140.2\" y2=\"58.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"140.2\" y1=\"58.4\" x2=\"49.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"49.2\" y1=\"22\" x2=\"70.2\" y2=\"58.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 81.4 58.4 A 11.2 11.2 0 0 0 64.6 48.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"70.2\" cy=\"58.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"60.2\" y=\"72.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"140.2\" cy=\"58.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"150.2\" y=\"72.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"49.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"94.7\" y=\"53.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">120°</text><text x=\"105.2\" y=\"69.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x cm</text><text x=\"24\" y=\"44.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(8 − x) cm</text></svg>"
+},
+{
+"id": "10-0434",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Şekildeki $ABC$ üçgeninde $D\\in[BC]$, $|AB|=8$ cm, $|BD|=5$ cm, $|AD|=7$ cm ve $A(ADC)=20\\sqrt3$ cm$^2$'dir. $|AC|$ kaç cm'dir?",
+"o": [
+"$13$",
+"$2\\sqrt{21}$",
+"$\\sqrt{409}$",
+"$\\sqrt{79}$",
+"$17$"
+],
+"c": 0,
+"a": "$49=64+25-80\\cos B$ ise $B=60^\\circ$ ve $A(ABD)=10\\sqrt3$. Alanlar oranından $|DC|=10$, $|BC|=15$. $|AC|^2=64+225-120=169$, $|AC|=13$.",
+"sekil": "<svg viewBox=\"-1 0 260 143\"><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"119\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"119\" x2=\"234\" y2=\"119\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"119\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"94\" y2=\"119\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"119\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"94\" cy=\"119\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"234\" cy=\"119\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "10-0542",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Şekildeki $ABC$ üçgeninde $|AB|=x$ cm, $|AC|=x+2$ cm, $m(\\widehat{A})=60^\\circ$ ve $|BC|=2\\sqrt7$ cm'dir. Üçgenin çevresi kaç cm'dir?",
+"o": [
+"$10+2\\sqrt7$",
+"$6+2\\sqrt7$",
+"$10$",
+"$12+2\\sqrt7$",
+"$50+2\\sqrt7$"
+],
+"c": 0,
+"a": "$28=x^2+(x+2)^2-x(x+2)=x^2+2x+4$ olur. $(x+1)^2=25$, $x>0$ olduğundan $x=4$. Kenarlar $4$, $6$, $2\\sqrt7$; çevre $10+2\\sqrt7$.",
+"sekil": "<svg viewBox=\"-36 0 260 227.9\"><line x1=\"24\" y1=\"203.9\" x2=\"164\" y2=\"203.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"203.9\" x2=\"129\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"22\" x2=\"24\" y2=\"203.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 203.9 A 13 13 0 0 0 30.5 192.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"46.5\" y=\"194.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60°</text><circle cx=\"24\" cy=\"203.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"217.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"203.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"217.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"129\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "10-0543",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Şekildeki $ABC$ üçgeninde $|AB|=5$ cm, $|BC|=8$ cm ve $|AC|=7$ cm'dir. $[AD]$ kenarortay olduğuna göre $|AD|$ kaç cm'dir?",
+"o": [
+"$\\sqrt{61}$",
+"$\\sqrt{41}$",
+"$\\sqrt{31}$",
+"$\\sqrt{21}$",
+"$6$"
+],
+"c": 3,
+"a": "$ABC$'de $49=25+64-80\\cos B$ ise $\\cos B=\\dfrac12$. $|BD|=4$ olup $ABD$'de $|AD|^2=25+16-2\\cdot 5\\cdot 4\\cdot\\dfrac12=21$.",
+"sekil": "<svg viewBox=\"0 0 272 167.2\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"143.2\" x2=\"248\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"143.2\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"136\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"148.2\" x2=\"80\" y2=\"138.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"148.2\" x2=\"192\" y2=\"138.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"143.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"157.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"143.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"157.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"143.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"157.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "10-0726",
+"konu": "10.1.4",
+"zorluk": 3,
+"s": "Şekilde $|AB|=5$, $|AC|=8$, $|BD|=3$ cm, $m(\\widehat{BAC})=60^\\circ$ ve $m(\\widehat{BDC})=120^\\circ$'dir. $ABDC$ dörtgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$10\\sqrt3$",
+"$\\dfrac{55}{4}$",
+"$16\\sqrt3$",
+"$\\dfrac{55\\sqrt3}{2}$",
+"$\\dfrac{55\\sqrt3}{4}$"
+],
+"c": 4,
+"a": "$|BC|^2=25+64-40=49$. $BDC$'de $49=9+y^2+3y$, $(y+1{,}5)^2=42{,}25$, $y=5$. Alan $\\dfrac{40\\sqrt3}{4}+\\dfrac{15\\sqrt3}{4}=\\dfrac{55\\sqrt3}{4}$.",
+"sekil": "<svg viewBox=\"-24.1 0 260 220.6\"><line x1=\"24\" y1=\"196.6\" x2=\"150\" y2=\"196.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"196.6\" x2=\"187.8\" y2=\"131.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"187.8\" y1=\"131.1\" x2=\"124.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124.8\" y1=\"22\" x2=\"24\" y2=\"196.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"196.6\" x2=\"124.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><path d=\"M 37 196.6 A 13 13 0 0 0 30.5 185.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"46.5\" y=\"187.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60°</text><path d=\"M 181.3 119.8 A 13 13 0 0 0 181.3 142.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"161.8\" y=\"135.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">120°</text><circle cx=\"24\" cy=\"196.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"210.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"150\" cy=\"196.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"210.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"124.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"134.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"187.8\" cy=\"131.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"197.8\" y=\"126.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+}
+]
