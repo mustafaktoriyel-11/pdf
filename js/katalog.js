@@ -50,6 +50,7 @@
   ara.addEventListener('input',ciz);
   (function(){var u=new URLSearchParams(location.search);var s=u.get('s');if(s&&GRUP[s])filtre=s;if(u.get('q'))ara.value=u.get('q');})();
   if(filtre==='LGS'){
+    document.documentElement.classList.add('mf-lgs');
     cipler.hidden=true;
     var h1=document.querySelector('main h1'),alt=document.querySelector('main .alt'),logo=document.querySelector('.logo');
     if(h1)h1.textContent='Ortaokul · LGS PDF\'leri';

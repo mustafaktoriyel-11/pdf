@@ -21,6 +21,9 @@ SIRA = {
          'Trigonometri 3: Formüller ve Denklemler','Meraklısına Trigonometri','Üstel–Logaritmik 1','Üstel–Logaritmik 2',
          'Aritmetik Dizi','Geometrik Dizi','Sayma ve Olasılık','Limit','Süreklilik','Türev 1','Türev 2','Türev 3',
          'İntegral 1','İntegral 2','İntegral 3'],
+ 'LGS': ['Çarpanlar ve Katlar','Üslü İfadeler','Kareköklü İfadeler','Veri Analizi','Olasılık',
+         'Cebirsel İfadeler ve Özdeşlikler','Doğrusal Denklemler','Eşitsizlikler','Üçgenler','Eşlik ve Benzerlik',
+         'Dönüşüm Geometrisi','Geometrik Cisimler'],
 }
 
 YAZILI = r'(?:(\d+)\.\s*Dönem\s+)?(\d+)\.\s*Yazılı'

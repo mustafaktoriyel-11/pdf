@@ -87,11 +87,13 @@ def sayfa(p, L):
         {"@type": "ListItem", "position": 2, "name": GRUP.get(p['sinav'], p['sinav']), "item": SITE + '?s=' + p['sinav']},
         {"@type": "ListItem", "position": 3, "name": p['baslik'], "item": url}]}
     bol = ''.join(f'<li>{e(b)}</li>' for b in p.get('bolumler', []))
+    sinif_ = ' class="mf-lgs"' if p['sinav'] == 'LGS' else ''
+    css_ = '?v=251226b' if sinif_ else ''
     kok = '../../?s=LGS' if p['sinav'] == 'LGS' else '../../'
     bilgi = [e(p['tur'])] + ([f"{p['soru']} soru"] if p.get('soru') else []) + ([f"{p['sure_dk']} dk"] if p.get('sure_dk') else []) + [f"{p['sayfa']} sayfa"]
     diger = ''.join(f'<li><a href="../{e(q["id"])}/">{e(q["baslik"])}</a></li>' for q in grup)
     return f'''<!DOCTYPE html>
-<html lang="tr">
+<html lang="tr"{sinif_}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -108,7 +110,7 @@ def sayfa(p, L):
 <link rel="icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/site.css{css_}">
 <script>try{{var t=localStorage.getItem('mf-tema');if(t==='gece'||t==='dark')document.documentElement.classList.add('mf-gece');}}catch(e){{}}</script>
 <script type="application/ld+json">{json.dumps([ld, yol], ensure_ascii=False)}</script>
 </head>

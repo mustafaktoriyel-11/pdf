@@ -77,3 +77,9 @@ html.mf-gece .yol a,html.mf-gece .tanit-il a,html.mf-gece .tanit-diger a{color:#
 .sinav-k{display:grid;gap:16px;margin-top:16px}
 .sinav-b{margin:2px 0 0;font-size:20px;font-weight:900;line-height:1.2}.sinav-b a{color:inherit;text-decoration:none}.sinav-b a:hover{text-decoration:underline}
 @media(min-width:900px){.sinav-k{grid-template-columns:1fr 1fr}.sinav-k .tanit-ust{grid-template-columns:minmax(110px,160px) 1fr}}
+
+/* Ortaokul · LGS: turkuaz */
+html.mf-lgs{--lac:#00525F;--mavi:#007A91;--mavi-k:#00525F;--mavi-a:#0E93A8;--tur:#5EEAD4;--tur-y:#006478;--bg:#ECF6F8;--kart:#F9FEFF;--kenar:#C4E3E8;--acik:#E4F4F7;--yazi:#10343B;--yazi2:#476970}
+html.mf-lgs.mf-gece{--lac:#00363F;--bg:#08222A;--kart:#0E323B;--kenar:#1D505B;--acik:#143F49;--yazi:#E2F4F6;--yazi2:#A3C9CF;--tur-y:#5EEAD4}
+html.mf-lgs .kart-t{color:var(--tur-y);background:rgba(0,122,145,.13)}
+html.mf-lgs .dgm-c,html.mf-lgs.mf-gece .dgm-c{color:var(--yazi)}
