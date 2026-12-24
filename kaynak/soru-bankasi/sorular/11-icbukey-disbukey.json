@@ -1,0 +1,575 @@
+[
+{
+"id": "11-0031",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Şekildeki dörtgen için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Dışbükey bir çokgendir; iki köşegeni vardır ve ikisi de içeridedir.",
+"İçbükey bir çokgendir; bir iç açısı $180^\\circ$'den büyüktür.",
+"Dışbükey bir çokgendir; tüm iç açıları $180^\\circ$'den küçüktür.",
+"İçbükey bir çokgendir; iki köşegeni de çokgenin içinde kalır.",
+"Kenarları paralel olan bir yamuktur."
+],
+"c": 1,
+"a": "Alt köşedeki girinti nedeniyle şekildeki dörtgenin bir iç açısı $180^\\circ$'den büyüktür. İç açılarından biri $180^\\circ$'den büyük olan çokgen içbükeydir.",
+"sekil": "<svg viewBox=\"0 0 220 150\"><polygon points=\"40,110 110,15 180,110 110,75\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><text x=\"30\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"10\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"190\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"110\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text></svg>"
+},
+{
+"id": "11-0032",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi dışbükey çokgenin tanımına uygundur?",
+"o": [
+"Çokgenin en az iki kenarı birbirine paraleldir.",
+"Çokgenin köşegenlerinden en az biri çokgenin dışında kalır.",
+"Çokgenin en az bir iç açısı $180^\\circ$'den büyüktür.",
+"Çokgenin içinde alınan herhangi iki noktayı birleştiren doğru parçası tamamen çokgenin içinde kalır.",
+"Çokgenin bütün kenarları eşit uzunluktadır."
+],
+"c": 3,
+"a": "Dışbükey çokgende içindeki iki noktayı birleştiren her doğru parçası çokgenin içinde kalır. Bu durumda tüm iç açılar $180^\\circ$'den küçüktür."
+},
+{
+"id": "11-0037",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi her zaman dışbükey bir çokgendir?",
+"o": [
+"Üçgen",
+"Deltoid",
+"Beşgen",
+"Altıgen",
+"Dörtgen"
+],
+"c": 0,
+"a": "Üçgenin her iç açısı $180^\\circ$'den küçüktür; bu yüzden üçgen daima dışbükeydir. Dörtgen ve daha çok kenarlı çokgenler içbükey olabilir."
+},
+{
+"id": "11-0109",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Bir çokgenin köşegenlerinden en az biri çokgenin dışında kalıyorsa bu çokgen için aşağıdakilerden hangisi söylenebilir?",
+"o": [
+"Bir üçgendir.",
+"Dışbükey bir çokgendir.",
+"İçbükey bir çokgendir.",
+"Düzgün bir çokgendir.",
+"Dörtgen olamaz."
+],
+"c": 2,
+"a": "Dışbükey çokgende tüm köşegenler çokgenin içinde kalır. Bir köşegen dışarıda kalıyorsa çokgen içbükeydir."
+},
+{
+"id": "11-0118",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Şekilde numaralanmış üç çokgen verilmiştir. Bunlardan hangileri dışbükeydir?",
+"o": [
+"Yalnız I",
+"Yalnız II",
+"I ve III",
+"II ve III",
+"I, II ve III"
+],
+"c": 2,
+"a": "Dışbükey çokgende hiçbir iç açı $180^\\circ$'den büyük değildir. II numaralı çokgenin üstündeki çentik köşesinde içe dönük bir açı vardır; I ve III dışbükeydir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"12,60 30,25 62,25 80,60 62,95 30,95\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><polygon points=\"90,100 92,28 118,64 146,28 152,100\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><polygon points=\"165,100 178,32 232,48 228,100\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><text x=\"46\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">I</text><text x=\"121\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">II</text><text x=\"197\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">III</text></svg>"
+},
+{
+"id": "11-0119",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi içbükey bir çokgenin özelliği DEĞİLDİR?",
+"o": [
+"En az bir iç açısı $180^\\circ$'den büyüktür.",
+"En az bir köşegeni çokgenin dışında kalır.",
+"İçindeki iki noktayı birleştiren doğru parçası çokgenin dışına çıkabilir.",
+"Bütün köşegenleri çokgenin içinde kalır.",
+"En az $4$ kenarı vardır."
+],
+"c": 3,
+"a": "İçbükey çokgende içe dönük bir köşe bulunur; bu yüzden bir iç açı $180^\\circ$'den büyüktür ve en az bir köşegen dışarıda kalır. Bütün köşegenlerin içte kalması dışbükey çokgenlerin özelliğidir."
+},
+{
+"id": "11-0120",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Aşağıdaki çokgenlerden hangisinin içbükey olan bir örneği yoktur?",
+"o": [
+"Dörtgen",
+"Beşgen",
+"Altıgen",
+"Sekizgen",
+"Üçgen"
+],
+"c": 4,
+"a": "Üçgenin iç açıları toplamı $180^\\circ$'dir; bir açı $180^\\circ$'den büyük olsaydı toplam aşılırdı. Bu yüzden her üçgen dışbükeydir; dörtgenden itibaren içbükey örnekler çizilebilir."
+},
+{
+"id": "11-0161",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Şekildeki $ABCDE$ beşgeninin iç bölgesinde $K$ ve $L$ noktaları işaretlenmiştir. Bu şekle bakılarak aşağıdakilerden hangisi söylenebilir?",
+"o": [
+"$K$ ve $L$ çokgenin içinde olduğundan çokgen dışbükeydir.",
+"Çokgenin bütün iç açıları $180^\\circ$'den küçüktür.",
+"$[KL]$ bir köşegen olduğu için çokgen dışbükeydir.",
+"$[KL]$ çokgenin dışına taştığı için çokgen içbükeydir.",
+"$[KL]$ bir kenar olmadığı için çokgen dışbükeydir."
+],
+"c": 3,
+"a": "Dışbükey çokgende içindeki iki noktayı birleştiren parça tamamen çokgenin içinde kalır. Burada $K$ ve $L$ içeridedir, fakat $[KL]$ $D$ köşesinin üst tarafından geçerek çokgenin dışına taşar. Bu yüzden çokgen içbükeydir.",
+"sekil": "<svg viewBox=\"0 0 216 186\"><line x1=\"24\" y1=\"162\" x2=\"192\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"162\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"108\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"106\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"78\" x2=\"164\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"52\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"164\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "11-0162",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Aşağıdaki dörtgen iç açı ölçülerinden hangisi bir içbükey dörtgene ait olabilir?",
+"o": [
+"$25^\\circ$, $35^\\circ$, $210^\\circ$, $90^\\circ$",
+"$190^\\circ$, $185^\\circ$, $5^\\circ$, $20^\\circ$",
+"$25^\\circ$, $35^\\circ$, $210^\\circ$, $100^\\circ$",
+"$120^\\circ$, $100^\\circ$, $80^\\circ$, $60^\\circ$",
+"$200^\\circ$, $100^\\circ$, $90^\\circ$, $60^\\circ$"
+],
+"c": 0,
+"a": "Her dörtgenin iç açıları toplamı $360^\\circ$'dir; içbükey dörtgende $180^\\circ$'den büyük en az bir açı vardır. $25+35+210+90=360$ olduğundan bu şık uygundur. Diğer şıklarda ya toplam $360^\\circ$ değildir ya da hiçbir açı $180^\\circ$'den büyük değildir."
+},
+{
+"id": "11-0163",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Bir altıgenin beş iç açısı $90^\\circ$, $100^\\circ$, $110^\\circ$, $50^\\circ$ ve $120^\\circ$'dir. Bu altıgen için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Altıncı iç açı $110^\\circ$'dir ve altıgen dışbükeydir.",
+"Altıncı iç açı $250^\\circ$'dir ve altıgen oluşturulamaz.",
+"Altıncı iç açı $250^\\circ$'dir ve altıgen içbükeydir.",
+"Altıncı iç açı $70^\\circ$'dir ve altıgen dışbükeydir.",
+"Altıncı iç açı $250^\\circ$'dir ve altıgen dışbükeydir."
+],
+"c": 2,
+"a": "Altıgenin iç açıları toplamı $(6-2)\\cdot180=720^\\circ$'dir (içbükey de olsa). Beş açının toplamı $470^\\circ$ olduğundan altıncı açı $720-470=250^\\circ$ olur. $250^\\circ>180^\\circ$ olduğundan altıgen içbükeydir."
+},
+{
+"id": "11-0269",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Şekildeki $ABCDEF$ çokgeninin içbükey olduğunu göstermek için köşeleri birleştiren bir doğru parçasının çokgenin dışına taştığını göstermek yeterlidir. Aşağıdakilerden hangisi bu amaçla kullanılabilir?",
+"o": [
+"$[AD]$",
+"$[CE]$",
+"$[AC]$",
+"$[BD]$",
+"$[DF]$"
+],
+"c": 1,
+"a": "$D$ köşesindeki iç açı $180^\\circ$'den büyüktür. $C$ ile $E$'yi birleştiren doğru parçası $D$'nin üstünden, çokgenin dışından geçer.",
+"sekil": "<svg viewBox=\"0 0 272 214\"><line x1=\"24\" y1=\"190\" x2=\"248\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"190\" x2=\"248\" y2=\"40.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"40.7\" x2=\"154.7\" y2=\"87.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.7\" y1=\"87.3\" x2=\"61.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"61.3\" y1=\"22\" x2=\"24\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"248\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"40.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"35.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"154.7\" cy=\"87.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"164.7\" y=\"82.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"61.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"51.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "11-0284",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Köşegen sayısı $14$ olan bir dışbükey çokgenle aynı kenar sayısına sahip içbükey bir çokgenin iç açıları toplamı kaç derecedir?",
+"o": [
+"$720$",
+"$1260$",
+"$1080$",
+"$360$",
+"$900$"
+],
+"c": 4,
+"a": "$\\dfrac{n(n-3)}{2}=14$ ise $n=7$. İçbükey yedigen de $5$ üçgene ayrılabilir; iç açıları toplamı $5\\cdot180^\\circ=900^\\circ$."
+},
+{
+"id": "11-0750",
+"konu": "11.2.3",
+"zorluk": 1,
+"s": "Şekildeki $ABCDE$ beşgeninde yalnız $D$ köşesi, işaretli noktalardan birine taşınacak; öbür köşeler yerinde kalacaktır. $D$ hangi noktaya taşınırsa oluşan beşgen içbükey olur?",
+"o": [
+"$L$",
+"$N$",
+"$P$",
+"$M$",
+"$K$"
+],
+"c": 4,
+"a": "$D$, $[CE]$ doğru parçasının altına inerse $D$'deki iç açı $180^\\circ$'yi geçer. Yalnız $K$ bu parçanın altındadır; öbür noktalarda bütün iç açılar $180^\\circ$'den küçük kalır.",
+"sekil": "<svg viewBox=\"0 0 250 218\"><polygon points=\"32,186 208,186 208,98 120,32 32,98\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"208\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"208\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"208\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"208\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"208\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"208\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"208\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"208\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"208\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"208\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"208\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"208\" x2=\"230\" y2=\"208\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,186 208,186 208,98 120,32 32,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"186\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"27\" y=\"200\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"208\" cy=\"186\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"200\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"208\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"120\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"27\" y=\"93\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"120\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"164\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"76\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"98\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text><circle cx=\"186\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "11-0033",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Köşeleri sırasıyla verilen çokgenlerden hangisi içbükeydir?",
+"o": [
+"$(0,0),(4,0),(6,3),(2,6)$",
+"$(0,0),(6,0),(6,4),(0,4)$",
+"$(1,0),(5,1),(6,4),(3,6),(0,3)$",
+"$(0,0),(4,0),(5,3),(2,5),(-1,3)$",
+"$(0,0),(5,0),(3,2),(5,5),(0,5)$"
+],
+"c": 4,
+"a": "Köşeleri sırayla dolaşırken yön hep aynı tarafa dönüyorsa çokgen dışbükeydir. $(5,0)\\to(3,2)\\to(5,5)$ geçişinde dönüş yönü değiştiği için $(3,2)$ köşesindeki iç açı $180^\\circ$'den büyüktür."
+},
+{
+"id": "11-0034",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Bir içbükey dörtgenin iç açılarından biri $230^\\circ$, ikisi $35^\\circ$ ve $45^\\circ$'dir. Dördüncü açı kaç derecedir?",
+"o": [
+"$50^\\circ$",
+"$40^\\circ$",
+"$105^\\circ$",
+"$70^\\circ$",
+"$60^\\circ$"
+],
+"c": 0,
+"a": "Dörtgenin iç açıları toplamı $360^\\circ$'dir. $360^\\circ-(230^\\circ+35^\\circ+45^\\circ)=50^\\circ$ bulunur."
+},
+{
+"id": "11-0036",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Bir doğru, dışbükey bir çokgenin sınırını (kenarları üzerinde bir doğru parçası oluşturmayacak biçimde) en çok kaç noktada kesebilir?",
+"o": [
+"$3$",
+"$1$",
+"$2$",
+"Çokgenin kenar sayısı kadar",
+"$4$"
+],
+"c": 2,
+"a": "Dışbükey çokgende doğruyla çokgenin kesişimi tek bir doğru parçasıdır. Bu parça sınırı yalnızca iki uç noktada keser."
+},
+{
+"id": "11-0107",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki çokgenin $180^\\circ$'den büyük kaç iç açısı vardır?",
+"o": [
+"$4$",
+"$0$",
+"$2$",
+"$1$",
+"$3$"
+],
+"c": 2,
+"a": "Köşelerin içe doğru girdiği noktalarda iç açı $180^\\circ$'den büyüktür. Şekildeki çokgende bu tür köşe sayısı $2$'dir.",
+"sekil": "<svg viewBox=\"0 0 220 150\"><polygon points=\"20,120 30,30 80,95 130,30 180,95 200,20 210,120\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/></svg>"
+},
+{
+"id": "11-0108",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Köşeleri sırasıyla verilen çokgenlerden hangisi dışbükeydir?",
+"o": [
+"$(0,0),(4,0),(2,1),(4,4),(0,4)$",
+"$(0,0),(3,1),(6,0),(6,5),(0,5)$",
+"$(0,0),(6,0),(6,2),(3,1),(0,2)$",
+"$(0,0),(5,0),(6,3),(3,5),(0,3)$",
+"$(0,0),(4,0),(4,4),(2,2),(0,4)$"
+],
+"c": 3,
+"a": "Dışbükey çokgende hiçbir köşede içe dönük (reflex) açı yoktur. Diğer çokgenlerin her birinde bir köşe içe doğru girmektedir; yalnız $(0,0),(5,0),(6,3),(3,5),(0,3)$ dışbükeydir."
+},
+{
+"id": "11-0121",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki $ABCDE$ beşgeninin köşegenlerinden kaç tanesi çokgenin dışında kalır?",
+"o": [
+"$0$",
+"$1$",
+"$2$",
+"$3$",
+"$4$"
+],
+"c": 3,
+"a": "Beşgenin $5$ köşegeni vardır: $AC$ ve $CE$ çokgenin içinde kalır. İçe dönük $C$ köşesinin üstünden geçen $AD$, $BD$ ve $BE$ köşegenleri ise çokgenin dışına taşar.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"20,110 60,30 120,70 180,30 220,110\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><text x=\"12\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"60\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"120\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"180\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"230\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text></svg>"
+},
+{
+"id": "11-0122",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Bir içbükey beşgenin iç açılarının ölçüleri $40^\\circ$, $70^\\circ$, $x$, $2x$ ve $220^\\circ$'dir. $x$ kaçtır?",
+"o": [
+"$70^\\circ$",
+"$10^\\circ$",
+"$35^\\circ$",
+"$60^\\circ$",
+"$190^\\circ$"
+],
+"c": 0,
+"a": "Beşgenin iç açıları toplamı $3\\cdot180^\\circ=540^\\circ$'dir. $40+70+220+3x=540$ ise $3x=210$ ve $x=70^\\circ$ bulunur."
+},
+{
+"id": "11-0123",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Köşeleri $A(0,0)$, $B(10,0)$, $C(10,8)$, $D(5,k)$ ve $E(0,8)$ olan $ABCDE$ beşgeni dışbükey olacağına göre $k$'nın alabileceği en küçük tam sayı değeri kaçtır?",
+"o": [
+"$6$",
+"$7$",
+"$8$",
+"$9$",
+"$10$"
+],
+"c": 3,
+"a": "$D$ noktası $[CE]$ doğru parçasının (yani $y=8$ doğrusunun) üstünde kalırsa köşe dışa dönük olur: $k>8$. $k=8$ için $C,D,E$ doğrusal olup çokgen dörtgene dönüşür; bu yüzden en küçük tam sayı $9$'dur."
+},
+{
+"id": "11-0164",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki $ABCD$ ok başı biçimindeki dörtgende $m(\\widehat{A})=25^\\circ$, $m(\\widehat{C})=35^\\circ$ ve $D$ köşesinde çokgenin dışında kalan $\\widehat{ADC}$ açısı $115^\\circ$'dir ($180^\\circ$'den küçük olan açı). $m(\\widehat{B})$ kaç derecedir?",
+"o": [
+"$175^\\circ$",
+"$185^\\circ$",
+"$55^\\circ$",
+"$120^\\circ$",
+"$90^\\circ$"
+],
+"c": 2,
+"a": "$D$ köşesindeki iç açı $180^\\circ$'den büyüktür: $360-115=245^\\circ$. Dörtgenin iç açıları toplamı $360^\\circ$ olduğundan $m(\\widehat{B})=360-245-25-35=55^\\circ$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 209.4 201.1\"><line x1=\"24\" y1=\"22\" x2=\"185.4\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"185.4\" y1=\"106\" x2=\"48.8\" y2=\"177.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"48.8\" y1=\"177.1\" x2=\"86.9\" y2=\"104\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"86.9\" y1=\"104\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"185.4\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"195.4\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"48.8\" cy=\"177.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"38.8\" y=\"191.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"86.9\" cy=\"104\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"96.9\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0165",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki $ABCDEF$ çokgeninin her kenarını içeren doğru çizilirse, bu doğrulardan kaç tanesi çokgenin iç bölgesinden geçer?",
+"o": [
+"$3$",
+"$1$",
+"$2$",
+"$4$",
+"$0$"
+],
+"c": 2,
+"a": "Dışbükey olmayan çokgenlerde bazı kenarların uzantısı çokgeni keser. $D$ köşesindeki iç açı $270^\\circ$'dir. Bu köşeye bağlı $[CD]$ ve $[DE]$ kenarlarının doğruları çokgenin iç bölgesinden geçer. Diğer dört kenarın doğruları çokgenin dışında kalır ya da yalnızca sınırına değer.",
+"sekil": "<svg viewBox=\"0 0 216 214\"><line x1=\"24\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"190\" x2=\"192\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"106\" x2=\"108\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"106\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "11-0166",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Aşağıdaki sınıflandırmalardan hangisi YANLIŞTIR?",
+"o": [
+"Açıları $100^\\circ$, $110^\\circ$, $120^\\circ$, $130^\\circ$, $80^\\circ$ olan beşgen dışbükeydir.",
+"Açıları $40^\\circ$, $100^\\circ$, $190^\\circ$, $30^\\circ$ olan dörtgen içbükeydir.",
+"Bir iç açısı $200^\\circ$ olan beşgen içbükeydir.",
+"Açıları $60^\\circ$, $60^\\circ$, $60^\\circ$ olan üçgen dışbükeydir.",
+"Açıları $150^\\circ$, $160^\\circ$, $100^\\circ$, $110^\\circ$, $100^\\circ$, $100^\\circ$ olan altıgen içbükeydir."
+],
+"c": 4,
+"a": "İç açıları $150,160,100,110,100,100$ olan altıgenin açılarının toplamı $720^\\circ$'dir ve hepsi $180^\\circ$'den küçüktür. Geniş açı ($90^\\circ$'den büyük) içbükeylik demek değildir; $180^\\circ$'den büyük iç açı gerekir. Bu altıgen dışbükeydir."
+},
+{
+"id": "11-0188",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Bir altıgenin iç açılarından dördü $50^\\circ$, $60^\\circ$, $70^\\circ$ ve $90^\\circ$'dir. Diğer iki iç açıdan biri diğerinin $2$ katıdır. Bu altıgenin en büyük iç açısı kaç derecedir?",
+"o": [
+"$150^\\circ$",
+"$300^\\circ$",
+"$270^\\circ$",
+"$180^\\circ$",
+"$225^\\circ$"
+],
+"c": 1,
+"a": "Altıgenin iç açıları toplamı $720^\\circ$'dir; içbükey de olsa değişmez. Dört açının toplamı $270^\\circ$ olduğundan diğer ikisi $y$ ve $2y$ için $3y=450$, $y=150$ ve $2y=300$ bulunur. En büyük açı $300^\\circ$'dir (altıgen içbükeydir)."
+},
+{
+"id": "11-0270",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Ok biçimindeki içbükey yedigen $A$'dan geçen düşey eksene göre simetriktir. $m(\\widehat{A})=80^\\circ$, $m(\\widehat{B})=m(\\widehat{G})=35^\\circ$ ve $m(\\widehat{D})=m(\\widehat{E})=90^\\circ$'dir. $C$ ile $F$ köşelerindeki iç açılar eş olduğuna göre $F$ köşesindeki iç açı kaç derecedir?",
+"o": [
+"$570$",
+"$195$",
+"$75$",
+"$105$",
+"$285$"
+],
+"c": 4,
+"a": "Yedigende iç açılar toplamı $900^\\circ$'dir: $80+2\\cdot35+2\\cdot90+2x=900$, $x=285$.",
+"sekil": "<svg viewBox=\"-23.8 0 260 242\"><line x1=\"106.2\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"120\" x2=\"85.2\" y2=\"103.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.2\" y1=\"103.6\" x2=\"85.2\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.2\" y1=\"218\" x2=\"127.2\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"127.2\" y1=\"218\" x2=\"127.2\" y2=\"103.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"127.2\" y1=\"103.6\" x2=\"188.5\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.5\" y1=\"120\" x2=\"106.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 97.9 32 A 13 13 0 0 0 114.6 32\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"106.2\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80°</text><path d=\"M 42.4 115.1 A 19 19 0 0 0 36.2 105.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"55.2\" y=\"104.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><circle cx=\"106.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"116.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"85.2\" cy=\"103.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"75.2\" y=\"98.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"85.2\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"75.2\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"127.2\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"137.2\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"127.2\" cy=\"103.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"137.2\" y=\"98.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"188.5\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"198.5\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text></svg>"
+},
+{
+"id": "11-0296",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki içbükey $ABCD$ dörtgeninde $|AB|=|CB|=17$ cm, $|AD|=|CD|=10$ cm ve $|AC|=16$ cm'dir. $D$ noktası $ABC$ üçgeninin içindedir. Dörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$120$",
+"$144$",
+"$72$",
+"$168$",
+"$48$"
+],
+"c": 2,
+"a": "$B$ ve $D$'nin $[AC]$'ye uzaklıkları $\\sqrt{17^2-8^2}=15$ ve $\\sqrt{10^2-8^2}=6$'dır. Alan $\\dfrac{16\\cdot15}{2}-\\dfrac{16\\cdot6}{2}=72$ cm$^2$.",
+"sekil": "<svg viewBox=\"-16.4 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"113.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"113.6\" y1=\"22\" x2=\"203.2\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"190\" x2=\"113.6\" y2=\"122.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"113.6\" y1=\"122.8\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"113.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"123.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"203.2\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"213.2\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"113.6\" cy=\"122.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"123.6\" y=\"117.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0297",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki içbükey $ABCED$ beşgeni biçimindeki pankartta $|AB|=|BC|=|AD|=10$ dm, $m(\\widehat{A})=m(\\widehat{B})=90^\\circ$ ve $m(\\widehat{ADE})=m(\\widehat{BCE})=30^\\circ$'dir. $E$'deki iç açı $180^\\circ$'den büyük olduğuna göre pankartın alanı kaç dm$^2$'dir?",
+"o": [
+"$100-50\\sqrt{3}$",
+"$100+25\\sqrt{3}$",
+"$100-\\dfrac{25\\sqrt{3}}{4}$",
+"$75$",
+"$100-25\\sqrt{3}$"
+],
+"c": 4,
+"a": "$ABCD$ karedir ve $m(\\widehat{EDC})=m(\\widehat{ECD})=60^\\circ$; $DEC$ eşkenardır. Alan $100-\\dfrac{10^2\\sqrt3}{4}=100-25\\sqrt3$ dm$^2$.",
+"sekil": "<svg viewBox=\"-15 0 260 228\"><line x1=\"24\" y1=\"204\" x2=\"206\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"204\" x2=\"206\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"22\" x2=\"115\" y2=\"179.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"179.6\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 24 41 A 19 19 0 0 0 33.5 38.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"33.6\" y=\"61.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30°</text><path d=\"M 196.5 38.5 A 19 19 0 0 0 206 41\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"196.4\" y=\"61.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30°</text><circle cx=\"24\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"206\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"206\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"115\" cy=\"179.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"193.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0684",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki ikizkenar yamuğa eş parçalar yan kenarlarından yan yana birleştirilerek, dış kenarları uzun tabanlardan oluşan düzgün çokgen biçimli bir çerçeve yapılıyor. Bunun için kaç parça gerekir?",
+"o": [
+"$16$",
+"$9$",
+"$20$",
+"$18$",
+"$36$"
+],
+"c": 3,
+"a": "Her köşede iki parça buluştuğundan çokgenin iç açısı $2\\cdot80^\\circ=160^\\circ$'dir. Dış açı $20^\\circ$, parça sayısı $360:20=18$ olur.",
+"sekil": "<svg viewBox=\"-8 0 260 130\"><line x1=\"24\" y1=\"106\" x2=\"220\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"106\" x2=\"205.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.2\" y1=\"22\" x2=\"38.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38.8\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 106 A 13 13 0 0 0 26.3 93.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"43.9\" y=\"93.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80°</text><path d=\"M 217.7 93.2 A 13 13 0 0 0 207 106\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"200.1\" y=\"93.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80°</text><line x1=\"36.3\" y1=\"64.9\" x2=\"26.5\" y2=\"63.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"217.5\" y1=\"63.1\" x2=\"207.7\" y2=\"64.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"205.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"215.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"38.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"28.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "11-0751",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki içbükey $ABCD$ dörtgeninde $|DA|=|DB|=|DC|$'dir. $D$ köşesindeki iç açının ölçüsü $230^\\circ$, $m(\\widehat{DAB})=25^\\circ$ olduğuna göre $m(\\widehat{DCB})$ kaç derecedir?",
+"o": [
+"$52{,}5^\\circ$",
+"$105^\\circ$",
+"$65^\\circ$",
+"$90^\\circ$",
+"$40^\\circ$"
+],
+"c": 4,
+"a": "$DAB$ ve $DCB$ ikizkenardır; bu yüzden $m(\\widehat{B})=25^\\circ+x$. İç açılar toplamından $25+(25+x)+x+230=360$, $x=40$.",
+"sekil": "<svg viewBox=\"0 0 272 217.6\"><line x1=\"24\" y1=\"193.6\" x2=\"168\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168\" y1=\"22\" x2=\"248\" y2=\"193.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"193.6\" x2=\"136\" y2=\"141.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"141.4\" x2=\"24\" y2=\"193.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168\" y1=\"22\" x2=\"136\" y2=\"141.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"193.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"207.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"168\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"178\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"193.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"207.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"141.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"136\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text></svg>"
+},
+{
+"id": "11-0752",
+"konu": "11.2.3",
+"zorluk": 2,
+"s": "Şekildeki artı biçimli içbükey onikigen karton, doğru parçaları boyunca kesilerek parçalara ayrılacaktır. Parçaların her biri dışbükey çokgen olacağına göre en az kaç parça elde edilir?",
+"o": [
+"$2$",
+"$4$",
+"$5$",
+"$10$",
+"$3$"
+],
+"c": 4,
+"a": "Şekil, ortadan geçen uzun dikdörtgen ve iki yan kol olarak $3$ dışbükey parçaya ayrılır. $4$ içbükey köşe vardır, bir kesik en çok ikisini giderir; bu yüzden $2$ parça yetmez.",
+"sekil": "<svg viewBox=\"-1 0 260 256\"><line x1=\"94\" y1=\"232\" x2=\"164\" y2=\"232\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"232\" x2=\"164\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"162\" x2=\"234\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"162\" x2=\"234\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"92\" x2=\"164\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"92\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"92\" x2=\"24\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"92\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"94\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"162\" x2=\"94\" y2=\"232\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "11-0035",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "Kenar sayısı $8$ olan bir içbükey çokgenin $180^\\circ$'den büyük en çok kaç iç açısı olabilir?",
+"o": [
+"$5$",
+"$3$",
+"$8$",
+"$4$",
+"$6$"
+],
+"c": 0,
+"a": "Bir çokgende $180^\\circ$'den büyük iç açıların sayısı en çok $n-3$ olabilir, çünkü en az $3$ köşe dışbükey kalmak zorundadır. $n=8$ için en çok $8-3=5$ bulunur."
+},
+{
+"id": "11-0124",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "Şekildeki $ABCDEF$ çokgeninin köşegenlerinden kaç tanesi (uç noktaları dışında) tamamen çokgenin içinde kalır?",
+"o": [
+"$3$",
+"$4$",
+"$5$",
+"$6$",
+"$7$"
+],
+"c": 2,
+"a": "Altıgenin $9$ köşegeni vardır: $AC$, $AD$, $AE$, $BD$ ve $DF$ çokgenin içindedir. $BE$, $BF$, $CE$ ve $CF$ ise içbükey $D$ köşesinin çevresinden dışarı taşar.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"60,118 180,118 180,78 100,78 100,18 60,18\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2.5\"/><text x=\"52\" y=\"127\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"188\" y=\"127\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"190\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"108\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"108\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"52\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">F</text><text x=\"120\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">6</text><text x=\"190\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">2</text><text x=\"140\" y=\"72\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">4</text><text x=\"112\" y=\"50\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">3</text><text x=\"80\" y=\"12\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">2</text><text x=\"50\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\">5</text></svg>"
+},
+{
+"id": "11-0125",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "I. Dışbükey bir çokgenin bütün iç açıları $180^\\circ$'den küçüktür.\nII. İki iç açısı $180^\\circ$'den büyük olan bir dörtgen çizilebilir.\nIII. Üç iç açısı $180^\\circ$'den büyük olan bir beşgen çizilebilir.\nIV. İki iç açısı $180^\\circ$'den büyük olan bir çokgenin en az $5$ kenarı vardır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+"o": [
+"Yalnız I",
+"I ve II",
+"I ve III",
+"I ve IV",
+"II, III ve IV"
+],
+"c": 3,
+"a": "Dışbükey çokgende her iç açı $180^\\circ$'den küçüktür. $k$ tane içe dönük açısı olan çokgenin en az $k+3$ kenarı vardır; bu yüzden iki içe dönük açı için en az $5$ kenar gerekir (II ve III yanlış, IV doğru)."
+},
+{
+"id": "11-0167",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "Bir dörtgenin iç açılarının ölçüleri $50^\\circ$, $40^\\circ$, $x$ ve $270^\\circ-x$ olup $x$ bir tam sayıdır. Dörtgenin dışbükey olmasını sağlayan kaç farklı $x$ değeri vardır? (Bütün iç açılar $180^\\circ$'den farklıdır.)",
+"o": [
+"$179$",
+"$89$",
+"$178$",
+"$88$",
+"$91$"
+],
+"c": 1,
+"a": "Toplam $50+40+x+(270-x)=360$ olur. Dışbükey için $x<180$ ve $270-x<180$ yani $x>90$ gerekir. $x=91,92,\\dots,179$ değerleri uygundur: $179-91+1=89$ tane. $x=90$ ve $x=180$ için bir açı $180^\\circ$ olur, geçersizdir."
+},
+{
+"id": "11-0271",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "Şekildeki içbükey $ABCDEFGH$ sekizgeninde yalnız $D$ köşesindeki iç açı $180^\\circ$'den büyüktür. $D$'den başka bir köşeye çizilen tek bir doğru parçasıyla sekizgen iki dışbükey çokgene ayrılacaktır. Bunu sağlayan kaç farklı köşe vardır?",
+"o": [
+"$1$",
+"$2$",
+"$3$",
+"$4$",
+"$5$"
+],
+"c": 1,
+"a": "$D$'deki iki parçanın da $180^\\circ$'den küçük olması için kesim, $[CD]$ ve $[ED]$'nin $D$'den öteye uzantıları arasındaki bölgeye gitmelidir. Bu bölgede yalnız $A$ ve $H$ köşeleri vardır.",
+"sekil": "<svg viewBox=\"-16 0 260 214\"><line x1=\"24\" y1=\"130\" x2=\"84\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"190\" x2=\"192\" y2=\"166\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"166\" x2=\"120\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"106\" x2=\"204\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"70\" x2=\"132\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"132\" y1=\"22\" x2=\"72\" y2=\"28\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"28\" x2=\"24\" y2=\"58\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"58\" x2=\"24\" y2=\"130\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"130\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"144\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"84\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"74\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"166\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"120\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"130\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"204\" cy=\"70\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"214\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"132\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"142\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"72\" cy=\"28\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"62\" y=\"23\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"24\" cy=\"58\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "11-0301",
+"konu": "11.2.3",
+"zorluk": 3,
+"s": "Kenarı $6$ cm olan düzgün altıgen bir kartondan, birbirine komşu olmayan üç kenarın üzerinden içeriye doğru ikizkenar üçgenler kesilip atılıyor. Şekildeki içbükey dokuzgende $180^\\circ$'den büyük her iç açı $240^\\circ$'dir. Kalan alan kaç cm$^2$'dir?",
+"o": [
+"$45\\sqrt{3}$",
+"$36\\sqrt{3}$",
+"$63\\sqrt{3}$",
+"$27\\sqrt{3}$",
+"$51\\sqrt{3}$"
+],
+"c": 0,
+"a": "Kesilen üçgenin tepe açısı $360^\\circ-240^\\circ=120^\\circ$, yüksekliği $\\sqrt3$, alanı $3\\sqrt3$. Altıgen $54\\sqrt3$; kalan $54\\sqrt3-9\\sqrt3=45\\sqrt3$ cm$^2$.",
+"sekil": "<svg viewBox=\"-0.9 0 260 228\"><line x1=\"76.5\" y1=\"22\" x2=\"129.1\" y2=\"52.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.1\" y1=\"52.3\" x2=\"181.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.6\" y1=\"22\" x2=\"234.2\" y2=\"113\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234.2\" y1=\"113\" x2=\"181.6\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.6\" y1=\"143.3\" x2=\"181.6\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.6\" y1=\"204\" x2=\"76.5\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.5\" y1=\"204\" x2=\"76.5\" y2=\"143.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.5\" y1=\"143.3\" x2=\"24\" y2=\"113\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"113\" x2=\"76.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"76.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"66.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"181.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234.2\" cy=\"113\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244.2\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"181.6\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.6\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"76.5\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"66.5\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"24\" cy=\"113\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+}
+]
