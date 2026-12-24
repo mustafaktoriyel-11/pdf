@@ -1,0 +1,1 @@
+- Çarpanlar ve Katlar: özet(8s)+test+yazı+kapak bitti, bağımsız denetim geçti. Kusur: testte bazı sorular arası geniş boşluk (özellikle 3. sayfa).
