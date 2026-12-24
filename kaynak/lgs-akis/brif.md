@@ -1,7 +1,7 @@
 # Konu paketi brifi (8. Sınıf LGS) – üretici ajan
 
 Depo /home/claude/pdf, dal claude/lgs-8-uretim. Sana verilen KONU için dört şey yaz: konu özeti (8 sayfa), 20 soruluk test, blog yazısı, kapak.
-Soru sorma, makul olanı seç, varsayımını raporla. Commit/push/git checkout YOK. DEVIR.md ve ILERLEME.md'ye yazma. kaynak/ortak/, araclar/, liste.json, k/, sitemap ve depo köküne dokunma. Paket kurma.
+Soru sorma, makul olanı seç, varsayımını raporla. Başka ajanlar aynı anda çalışıyor: geçici dosyalarını yalnız /home/claude/is/<k>/ altında tut. Commit/push/git checkout YOK. DEVIR.md ve ILERLEME.md'ye yazma. kaynak/ortak/, araclar/, liste.json, k/, sitemap ve depo köküne dokunma. Paket kurma.
 
 ## Önce oku
 - kaynak/lgs-akis/DEVIR.md: "Özet standardı", "Test standardı", "Yazı ve kapak" bölümleri bağlayıcıdır.
