@@ -14,7 +14,7 @@ Soru sorma, makul olanı seç, varsayımını raporla. Commit/push/git checkout 
 1. kaynak/lgs-<k>-konu-ozeti/uret.py -> konu-ozeti.html (yaz(..., tema='lgs', ders='8. Sınıf Matematik'); çağrı biçimini örnekten al). 8 kutu, sayfada 1 kutu.
 2. kaynak/lgs-<k>-yeni-nesil-test/uret.py -> test.html. ekle() denetimleri aynen; her cevap sorunun verilerinden kodla bağımsız hesaplanır (sabiti sabitle karşılaştıran assert yazma).
 3. kaynak/geo-akis/blog-lgs-<k>.py (örneğin kopyası gibi): şekiller gorsel/lgs-<k>-N.png, blogger/yazilar/lgs-<k>.html, blogger/yeni/lgs-<k>.json, kapak çizimi kaynak/gorsel/cizim/lgs-<k>.svg. Önizleme klasörü ONIZ='/home/claude/is/yazi/<k>/' (yoksa oluştur). kaynak/gorsel/konular.json ortaktır: kaydı yalnız fcntl.flock kilidi altında (kilit: /home/claude/is/konular.lock) oku-ekle-yaz.
-   Sonra `python3 araclar/gorsel.py lgs-<k>` -> gorsel/lgs-<k>.jpg.
+   Sonra `flock /home/claude/is/gorsel.lock python3 araclar/gorsel.py lgs-<k>` -> gorsel/lgs-<k>.jpg.
 
 ## Denetle (bitirmeden)
 - `python3 uret.py` (klasöründe), sonra kökte `sh kaynak/lgs-akis/arac/onizle.sh lgs-<k>-konu-ozeti konu-ozeti` ve `sh kaynak/lgs-akis/arac/onizle.sh lgs-<k>-yeni-nesil-test test`. UYARI kalmasın, özet 8 sayfa.
