@@ -1,0 +1,595 @@
+[
+{
+"id": "10-0002",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Şekilde $m(\\widehat{B})=90^\\circ$, $|AB|=6$ ve $|BC|=8$ ise $\\sin A$ kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{4}{3}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{5}{4}$"
+],
+"c": 3,
+"a": "Pisagor'dan $|AC|=\\sqrt{36+64}=10$ bulunur. $\\sin A=\\dfrac{|BC|}{|AC|}=\\dfrac{8}{10}=\\dfrac{4}{5}$.",
+"sekil": "<svg viewBox=\"0 0 220 180\"><polygon points=\"40,150 160,150 40,60\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"40,138 52,138 52,150\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"168\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">B</text><text x=\"162\" y=\"166\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">C</text><text x=\"26\" y=\"58\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">A</text><text x=\"24\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#FF8A1F\">6</text><text x=\"100\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#FF8A1F\">8</text></svg>"
+},
+{
+"id": "10-0004",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$\\sin 30^\\circ+\\cos 60^\\circ\\cdot\\tan 45^\\circ+\\tan 60^\\circ\\cdot\\cot 60^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$1$",
+"$\\dfrac{3}{2}$",
+"$\\dfrac{5}{2}$",
+"$2$",
+"$3$"
+],
+"c": 3,
+"a": "$\\dfrac{1}{2}+\\dfrac{1}{2}\\cdot 1+1=2$ bulunur. ($\\tan 60^\\circ\\cdot\\cot 60^\\circ=1$ olduğuna dikkat edilir.)"
+},
+{
+"id": "10-0061",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Şekilde $m(\\widehat{B})=90^\\circ$, $|AB|=5$ ve $|BC|=12$ ise $\\cos C$ kaçtır?",
+"o": [
+"$\\dfrac{5}{13}$",
+"$\\dfrac{5}{12}$",
+"$\\dfrac{13}{12}$",
+"$\\dfrac{12}{13}$",
+"$\\dfrac{12}{5}$"
+],
+"c": 3,
+"a": "Pisagor'dan $|AC|=\\sqrt{25+144}=13$ bulunur. $\\cos C=\\dfrac{|BC|}{|AC|}=\\dfrac{12}{13}$.",
+"sekil": "<svg viewBox=\"0 0 230 180\"><polygon points=\"40,45 40,150 190,150\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><polyline points=\"50,150 50,140 40,140\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"26\" y=\"168\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">B</text><text x=\"192\" y=\"166\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">C</text><text x=\"26\" y=\"50\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">A</text><text x=\"24\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#FF8A1F\">5</text><text x=\"115\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#FF8A1F\">12</text></svg>"
+},
+{
+"id": "10-0064",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$\\alpha$ dar açı ve $\\cos\\alpha=\\dfrac{4}{5}$ ise $\\tan\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{5}{4}$",
+"$\\dfrac{4}{3}$",
+"$\\dfrac{5}{3}$"
+],
+"c": 1,
+"a": "$\\sin^{2}\\alpha=1-\\dfrac{16}{25}=\\dfrac{9}{25}$ ve $\\alpha$ dar olduğundan $\\sin\\alpha=\\dfrac{3}{5}$ olur. $\\tan\\alpha=\\dfrac{3/5}{4/5}=\\dfrac{3}{4}$."
+},
+{
+"id": "10-0069",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Boyu $10$ m olan bir merdiven duvara dayandığında yerle $30^\\circ$ açı yapıyor. Merdivenin duvarda ulaştığı yükseklik kaç metredir?",
+"o": [
+"$\\dfrac{10}{3}$",
+"$5 \\sqrt{2}$",
+"$5 \\sqrt{3}$",
+"$10$",
+"$5$"
+],
+"c": 4,
+"a": "Yükseklik, $30^\\circ$'lik açının karşısındaki kenardır: $10\\cdot\\sin 30^\\circ=10\\cdot\\dfrac{1}{2}=5$ m."
+},
+{
+"id": "10-0070",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$\\sin 45^\\circ\\cdot\\cos 45^\\circ+\\tan 45^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{1}{2}$",
+"$\\dfrac{3}{2}$",
+"$1$",
+"$\\sqrt{2}$",
+"$2$"
+],
+"c": 1,
+"a": "$\\sin 45^\\circ=\\cos 45^\\circ=\\dfrac{\\sqrt{2}}{2}$ olduğundan çarpım $\\dfrac{1}{2}$ olur. $\\tan 45^\\circ=1$ ile toplam $\\dfrac{3}{2}$."
+},
+{
+"id": "10-0155",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ dik üçgeninde $m(\\widehat{B})=90^\\circ$'dir. Aşağıdaki oranlardan hangisi en büyüktür?",
+"o": [
+"$\\cot C$",
+"$\\sin C$",
+"$\\cos C$",
+"$\\tan C$",
+"$\\sin C+\\cos C$"
+],
+"c": 0,
+"a": "$|AC|=\\sqrt{49+576}=25$. $\\sin C=\\dfrac{7}{25}$, $\\cos C=\\dfrac{24}{25}$, $\\tan C=\\dfrac{7}{24}$, $\\cot C=\\dfrac{24}{7}$, $\\sin C+\\cos C=\\dfrac{31}{25}$. Yalnız $\\cot C$ $1$'den büyük ve $\\dfrac{31}{25}$'ten de büyüktür ($\\dfrac{24}{7}>3$).",
+"sekil": "<svg viewBox=\"0 0 238.4 110.4\"><line x1=\"46.4\" y1=\"22\" x2=\"46.4\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"71\" x2=\"214.4\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"22\" x2=\"214.4\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"46.4,63 54.4,63 54.4,71\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"46.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"36.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"46.4\" cy=\"71\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"36.4\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"214.4\" cy=\"71\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"224.4\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"24\" y=\"46.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"130.4\" y=\"86.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24 cm</text></svg>"
+},
+{
+"id": "10-0156",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Bir dik üçgende dar açılardan biri $\\alpha$ ve $\\sin\\alpha=\\dfrac{2}{5}$'tir. Benzer olan başka bir dik üçgende hipotenüs $35$ cm ise $\\alpha$'nın karşısındaki kenar kaç cm'dir?",
+"o": [
+"$87{,}5$",
+"$21$",
+"$14$",
+"$33$",
+"$2$"
+],
+"c": 2,
+"a": "Sinüs oranı üçgenin büyüklüğüne bağlı değildir: $\\sin\\alpha=\\dfrac{k}{h}=\\dfrac{2}{5}$. Karşı kenar $=35\\cdot\\dfrac{2}{5}=14$ cm olur."
+},
+{
+"id": "10-0157",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi $\\sin 70^\\circ$ değerine eşittir?",
+"o": [
+"$\\sin 20^\\circ$",
+"$\\tan 20^\\circ$",
+"$2\\sin35^\\circ$",
+"$\\cot 20^\\circ$",
+"$\\cos 20^\\circ$"
+],
+"c": 4,
+"a": "$70^\\circ+20^\\circ=90^\\circ$ olduğundan açılar tümlerdir ve $\\sin70^\\circ=\\cos20^\\circ$'dir. Değerler: $\\sin70^\\circ\\approx0{,}94$, $2\\sin35^\\circ\\approx1{,}15$, $\\sin20^\\circ\\approx0{,}34$, $\\tan20^\\circ\\approx0{,}36$, $\\cot20^\\circ\\approx2{,}75$; yalnız $\\cos20^\\circ$ eşittir."
+},
+{
+"id": "10-0213",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Hipotenüsü $34$ cm olan bir dik üçgenin dar açılarından biri $\\alpha$ ve $\\sin\\alpha=\\dfrac{8}{17}$'dir. Bu üçgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$510$",
+"$120$",
+"$240$",
+"$272$",
+"$480$"
+],
+"c": 2,
+"a": "Karşı kenar $34\\cdot\\dfrac{8}{17}=16$ cm. Diğer dik kenar $\\sqrt{34^2-16^2}=30$ cm. Alan $\\dfrac{16\\cdot30}{2}=240$ cm$^2$."
+},
+{
+"id": "10-0315",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "Şekildeki $ABC$ üçgeninde $[AH]$ yükseklik, $|AB|=10$ cm ve $|HC|=15$ cm'dir. $\\sin B=\\dfrac{4}{5}$ olduğuna göre $\\tan C$ kaçtır?",
+"o": [
+"$\\dfrac{2}{3}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{8}{17}$",
+"$\\dfrac{8}{15}$",
+"$\\dfrac{15}{8}$"
+],
+"c": 3,
+"a": "$ABH$ dik üçgeninde $|AH|=10\\cdot\\dfrac{4}{5}=8$ cm. $AHC$ dik üçgeninde $\\tan C=\\dfrac{8}{15}$.",
+"sekil": "<svg viewBox=\"0 0 268.5 130\"><line x1=\"87\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"244.5\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"244.5\" y1=\"106\" x2=\"87\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"22\" x2=\"87\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"87,98 95,98 95,106\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"87\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"244.5\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"254.5\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"87\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "10-0427",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$f(x)=2\\sqrt{x}$ grafiği üzerinde apsisi $16$ olan nokta $P$'dir. $O$ orijin olmak üzere $[OP]$ doğru parçasının $x$ ekseninin pozitif yönüyle yaptığı açının tanjantı kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt5}{5}$",
+"$\\dfrac{2\\sqrt5}{5}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$2$"
+],
+"c": 3,
+"a": "$f(16)=8$ olduğundan $P(16,8)$'dir. Dik üçgende $\\tan\\alpha=\\dfrac{8}{16}=\\dfrac12$."
+},
+{
+"id": "10-0535",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$\\alpha$ dar açı, $f(x)=4x+4$ ve $\\tan\\alpha=f^{-1}(7)$ olduğuna göre $\\cos\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac35$",
+"$\\dfrac34$",
+"$\\dfrac54$",
+"$\\dfrac45$",
+"$\\dfrac43$"
+],
+"c": 3,
+"a": "$f^{-1}(7)$ için $4x+4=7$, $x=\\dfrac34$ bulunur. $\\tan\\alpha=\\dfrac34$ olan dik üçgende kenarlar $3$, $4$, $5$ ile orantılıdır; $\\cos\\alpha=\\dfrac45$."
+},
+{
+"id": "10-0707",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$\\alpha$ dar açı ve $f(x)=1-x^2$'dir. $f(\\cos\\alpha)=\\dfrac{9}{25}$ olduğuna göre $\\tan\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac43$",
+"$\\dfrac45$",
+"$\\dfrac34$",
+"$\\dfrac{9}{16}$",
+"$\\dfrac35$"
+],
+"c": 2,
+"a": "$f(\\cos\\alpha)=1-\\cos^2\\alpha=\\sin^2\\alpha=\\dfrac9{25}$. Dar açıda $\\sin\\alpha=\\dfrac35$, $\\cos\\alpha=\\dfrac45$ ve $\\tan\\alpha=\\dfrac34$."
+},
+{
+"id": "10-0807",
+"konu": "10.1.1",
+"zorluk": 1,
+"s": "$f(x)=\\sqrt{x}$ olmak üzere $\\alpha$ dar açısı için $\\sin\\alpha=\\dfrac{f(9)}{f(25)}$'tir. Buna göre $\\tan\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{3}{4}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{9}{16}$",
+"$\\dfrac{4}{3}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 0,
+"a": "$\\sin\\alpha=\\dfrac35$'tir. Karşı kenar $3$, hipotenüs $5$ ise komşu kenar $4$ olur; $\\tan\\alpha=\\dfrac34$."
+},
+{
+"id": "10-0001",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\alpha$ dar açı ve $\\sin\\alpha=\\dfrac{5}{13}$ ise $\\cos\\alpha+\\tan\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{17}{13}$",
+"$\\dfrac{209}{156}$",
+"$\\dfrac{13}{12}$",
+"$\\dfrac{179}{156}$",
+"$\\dfrac{229}{156}$"
+],
+"c": 1,
+"a": "$\\sin^{2}\\alpha+\\cos^{2}\\alpha=1$ ve $\\alpha$ dar olduğundan $\\cos\\alpha=\\dfrac{12}{13}$, $\\tan\\alpha=\\dfrac{5}{12}$ olur. Toplam $\\dfrac{144+65}{156}=\\dfrac{209}{156}$."
+},
+{
+"id": "10-0005",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "Boyu $13$ m olan bir merdiven duvara dayanmıştır ve ayağı duvardan $5$ m uzaktadır. Merdivenin yerle yaptığı açı $\\alpha$ ise $\\tan\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{5}{12}$",
+"$\\dfrac{5}{13}$",
+"$\\dfrac{12}{13}$",
+"$\\dfrac{13}{12}$",
+"$\\dfrac{12}{5}$"
+],
+"c": 4,
+"a": "Duvardaki yükseklik $\\sqrt{13^{2}-5^{2}}=12$ m olur. $\\tan\\alpha=\\dfrac{\\text{karşı}}{\\text{komşu}}=\\dfrac{12}{5}$."
+},
+{
+"id": "10-0006",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\tan x=2$ ise $\\dfrac{\\sin x+\\cos x}{\\sin x-\\cos x}$ ifadesinin değeri kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$1$",
+"$2$",
+"$5$",
+"$3$"
+],
+"c": 4,
+"a": "Pay ve paydayı $\\cos x$'e böleriz: $\\dfrac{\\tan x+1}{\\tan x-1}=\\dfrac{2+1}{2-1}=3$."
+},
+{
+"id": "10-0063",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$x$ dar açı ve $\\sin x=\\dfrac{3}{5}$ ise $\\sin^{4}x-\\cos^{4}x$ kaçtır?",
+"o": [
+"$- \\dfrac{1}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{7}{25}$",
+"$\\dfrac{9}{25}$",
+"$- \\dfrac{7}{25}$"
+],
+"c": 4,
+"a": "$\\sin^{4}x-\\cos^{4}x=(\\sin^{2}x-\\cos^{2}x)(\\sin^{2}x+\\cos^{2}x)=\\sin^{2}x-\\cos^{2}x$. $\\cos x=\\dfrac{4}{5}$ olduğundan $\\dfrac{9}{25}-\\dfrac{16}{25}=-\\dfrac{7}{25}$."
+},
+{
+"id": "10-0065",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$m(\\widehat{B})=90^\\circ$ olan $ABC$ üçgeninde $|AC|=26$ cm ve $\\sin A=\\dfrac{5}{13}$ ise üçgenin çevresi kaç cm'dir?",
+"o": [
+"$60$",
+"$50$",
+"$56$",
+"$64$",
+"$72$"
+],
+"c": 0,
+"a": "$|BC|=26\\cdot\\dfrac{5}{13}=10$ cm olur. Pisagor'dan $|AB|=\\sqrt{676-100}=24$ cm. Çevre $10+24+26=60$ cm."
+},
+{
+"id": "10-0066",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{1}{1+\\sin x}+\\dfrac{1}{1-\\sin x}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$\\dfrac{2}{\\sin^{2}x}$",
+"$2\\tan^{2}x$",
+"$\\dfrac{1}{\\cos^{2}x}$",
+"$\\dfrac{2}{\\cos^{2}x}$",
+"$2$"
+],
+"c": 3,
+"a": "Payda eşitlenirse $\\dfrac{(1-\\sin x)+(1+\\sin x)}{1-\\sin^{2}x}=\\dfrac{2}{\\cos^{2}x}$ bulunur."
+},
+{
+"id": "10-0068",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\sin 25^\\circ\\cdot\\cos 65^\\circ+\\cos 25^\\circ\\cdot\\sin 65^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$0$",
+"$\\dfrac{1}{2}$",
+"$1$",
+"$\\dfrac{\\sqrt{2}}{2}$",
+"$2$"
+],
+"c": 2,
+"a": "$\\cos 65^\\circ=\\sin 25^\\circ$ ve $\\sin 65^\\circ=\\cos 25^\\circ$ olduğundan ifade $\\sin^{2}25^\\circ+\\cos^{2}25^\\circ=1$ olur."
+},
+{
+"id": "10-0071",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\sin 60^\\circ\\cdot\\cot 30^\\circ-\\cos 60^\\circ$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{1}{2}$",
+"$\\dfrac{3}{2}$",
+"$\\sqrt{3}$",
+"$1$",
+"$2$"
+],
+"c": 3,
+"a": "$\\sin 60^\\circ=\\dfrac{\\sqrt{3}}{2}$ ve $\\cot 30^\\circ=\\sqrt{3}$ olduğundan çarpım $\\dfrac{3}{2}$ olur. $\\cos 60^\\circ=\\dfrac{1}{2}$ çıkarılınca $1$ bulunur."
+},
+{
+"id": "10-0072",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$x$ dar açı ve $\\tan x+\\cot x=4$ ise $\\sin x\\cdot\\cos x$ kaçtır?",
+"o": [
+"$\\dfrac{1}{16}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$2$",
+"$4$"
+],
+"c": 1,
+"a": "$\\tan x+\\cot x=\\dfrac{\\sin^{2}x+\\cos^{2}x}{\\sin x\\cos x}=\\dfrac{1}{\\sin x\\cos x}=4$ olduğundan $\\sin x\\cos x=\\dfrac{1}{4}$."
+},
+{
+"id": "10-0158",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "Şekilde $[AB]$ yere dik bir kuledir; $B$, $D$ ve $C$ noktaları yerde doğrusaldır. $\\tan(\\widehat{ADB})=\\dfrac{3}{2}$, $\\tan(\\widehat{ACB})=\\dfrac{1}{2}$ ve $|DC|=40$ m ise kulenin yüksekliği kaç metredir?",
+"o": [
+"$20$",
+"$60$",
+"$40$",
+"$80$",
+"$30$"
+],
+"c": 4,
+"a": "Yükseklik $h$ olsun. $\\tan D=\\dfrac{h}{|BD|}=\\dfrac{3}{2}$ ise $|BD|=\\dfrac{2h}{3}$; $\\tan C=\\dfrac{h}{|BC|}=\\dfrac{1}{2}$ ise $|BC|=2h$. $|DC|=|BC|-|BD|=\\dfrac{4h}{3}=40$ olduğundan $h=30$ m.",
+"sekil": "<svg viewBox=\"0 0 199.2 121.6\"><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"97.6\" x2=\"175.2\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"74.4\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"175.2\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"24,89.6 32,89.6 32,97.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"74.4\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84.4\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"175.2\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"185.2\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "10-0159",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\dfrac{(1-\\sin x)(1+\\sin x)}{\\cos x}\\cdot\\tan x$ ifadesi aşağıdakilerden hangisine eşittir? ($x$ dar açı)",
+"o": [
+"$\\dfrac{\\cos^2x}{\\sin x}$",
+"$\\sin x\\cos x$",
+"$\\cos x$",
+"$\\sin x$",
+"$\\dfrac{\\sin x}{\\cos^2x}$"
+],
+"c": 3,
+"a": "$(1-\\sin x)(1+\\sin x)=1-\\sin^2x=\\cos^2x$ olur. $\\dfrac{\\cos^2x}{\\cos x}=\\cos x$ ve $\\cos x\\cdot\\tan x=\\cos x\\cdot\\dfrac{\\sin x}{\\cos x}=\\sin x$ bulunur."
+},
+{
+"id": "10-0160",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "Bir rampanın yerle yaptığı açı $\\alpha$ ve $\\tan\\alpha=0{,}15$'tir. Rampanın üst ucu yerden $1{,}2$ m yüksekte ise rampanın yerde kapladığı yatay uzunluk kaç metredir?",
+"o": [
+"$0{,}18$",
+"$1{,}35$",
+"$6{,}8$",
+"$80$",
+"$8$"
+],
+"c": 4,
+"a": "Yükseklik $y$, yatay uzunluk $x$ olsun. $\\tan\\alpha=\\dfrac{y}{x}$ olduğundan $x=\\dfrac{1{,}2}{0{,}15}=8$ m'dir."
+},
+{
+"id": "10-0161",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$x$ dar açı ve $\\sin x=\\dfrac{4}{5}$ iken bir öğrenci şu adımları yazmıştır: 1) $\\cos^2x=1-\\dfrac{16}{25}=\\dfrac{9}{25}$; 2) $\\cos x=\\dfrac{3}{5}$; 3) $\\tan x=\\dfrac{\\cos x}{\\sin x}=\\dfrac{3}{4}$; 4) $\\cot x=\\dfrac{1}{\\tan x}=\\dfrac{4}{3}$. Öğrencinin ilk hata yaptığı adım hangisidir?",
+"o": [
+"1. adım",
+"2. adım",
+"3. adım",
+"4. adım",
+"Hata yoktur"
+],
+"c": 2,
+"a": "$\\sin^2x+\\cos^2x=1$ ile $\\cos x=\\dfrac{3}{5}$ doğru bulunmuştur. Ancak $\\tan x=\\dfrac{\\sin x}{\\cos x}=\\dfrac{4/5}{3/5}=\\dfrac{4}{3}$ olmalıydı; öğrenci oranı ters yazmıştır. İlk hata 3. adımdadır."
+},
+{
+"id": "10-0162",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "Göz yüksekliği $1{,}6$ m olan bir kişi, ayakta durduğu yerden $50$ m uzaktaki bir binanın tepesine bakıyor. Bakış doğrusunun yatayla yaptığı açının tanjantı $0{,}6$ ise bina yerden kaç metre yüksektir?",
+"o": [
+"$28{,}4$",
+"$33{,}2$",
+"$30$",
+"$31{,}6$",
+"$51{,}6$"
+],
+"c": 3,
+"a": "Bakış doğrusunun göz hizasından yukarıda kalan yüksekliği $50\\cdot0{,}6=30$ m'dir. Bina yüksekliği bu değere göz yüksekliği eklenerek $30+1{,}6=31{,}6$ m bulunur."
+},
+{
+"id": "10-0316",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$\\alpha$ dar açıdır. $f(x)=x\\cdot\\sin\\alpha-2\\cos\\alpha$ fonksiyonunun sıfırı $\\dfrac{8}{3}$ olduğuna göre $\\cos\\alpha-\\sin\\alpha$ kaçtır?",
+"o": [
+"$\\dfrac{5}{\\sqrt{73}}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{7}{5}$",
+"$-\\dfrac{1}{5}$"
+],
+"c": 1,
+"a": "$\\dfrac{8}{3}\\sin\\alpha=2\\cos\\alpha$ ise $\\tan\\alpha=\\dfrac{3}{4}$. Dar açı için $\\sin\\alpha=\\dfrac{3}{5}$, $\\cos\\alpha=\\dfrac{4}{5}$; fark $\\dfrac{1}{5}$ olur."
+},
+{
+"id": "10-0428",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$f(x)=-\\dfrac{15}{64}(x-8)^2+15$ parabolü $x$ eksenini $O$ orijininde ve $A$ noktasında kesiyor; tepe noktası $T$'dir. Buna göre $\\sin(\\widehat{TOA})$ kaçtır?",
+"o": [
+"$\\dfrac{8}{15}$",
+"$\\dfrac{15}{17}$",
+"$\\dfrac{15}{16}$",
+"$\\dfrac{15}{8}$",
+"$\\dfrac{8}{17}$"
+],
+"c": 1,
+"a": "$T(8,15)$'tir. $T$'den inen dikmeyle oluşan üçgende dik kenarlar $8$ ve $15$, hipotenüs $17$'dir. $\\sin(\\widehat{TOA})=\\dfrac{15}{17}$."
+},
+{
+"id": "10-0536",
+"konu": "10.1.1",
+"zorluk": 2,
+"s": "$x$ dar açı olmak üzere $\\cos^2x+\\sin x=\\dfrac54$ olduğuna göre $\\tan x$ kaçtır?",
+"o": [
+"$\\dfrac12$",
+"$\\dfrac23$",
+"$\\dfrac{\\sqrt3}{3}$",
+"$\\dfrac{\\sqrt3}{2}$",
+"$\\sqrt3$"
+],
+"c": 2,
+"a": "$\\cos^2x=1-\\sin^2x$ yazılırsa $\\sin^2x-\\sin x+\\dfrac14=0$, yani $\\left(\\sin x-\\dfrac12\\right)^2=0$ olur. $\\sin x=\\dfrac12$, $x=30^\\circ$ ve $\\tan x=\\dfrac{\\sqrt3}{3}$."
+},
+{
+"id": "10-0003",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "$\\sin x+\\cos x=\\dfrac{7}{5}$ ise $\\sin x\\cdot\\cos x$ kaçtır?",
+"o": [
+"$\\dfrac{12}{25}$",
+"$\\dfrac{6}{25}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{24}{25}$"
+],
+"c": 0,
+"a": "Her iki tarafın karesini alırız: $\\sin^{2}x+\\cos^{2}x+2\\sin x\\cos x=\\dfrac{49}{25}$. Buradan $2\\sin x\\cos x=\\dfrac{24}{25}$ ve $\\sin x\\cos x=\\dfrac{12}{25}$ olur."
+},
+{
+"id": "10-0062",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "$x$ dar açı ve $\\sin x\\cdot\\cos x=\\dfrac{1}{3}$ ise $\\sin x+\\cos x$ kaçtır?",
+"o": [
+"$\\dfrac{\\sqrt{3}}{3}$",
+"$\\dfrac{\\sqrt{5}}{3}$",
+"$\\dfrac{\\sqrt{15}}{3}$",
+"$\\dfrac{4}{3}$",
+"$\\dfrac{5}{3}$"
+],
+"c": 2,
+"a": "$(\\sin x+\\cos x)^{2}=1+2\\sin x\\cos x=1+\\dfrac{2}{3}=\\dfrac{5}{3}$ olur. Toplam pozitif olduğundan $\\sin x+\\cos x=\\sqrt{\\dfrac{5}{3}}=\\dfrac{\\sqrt{15}}{3}$."
+},
+{
+"id": "10-0067",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "Şekilde $m(\\widehat{ABC})=90^\\circ$, $[BH]\\perp[AC]$, $|AH|=4$ ve $|HC|=9$ ise $\\sin(\\widehat{HBC})$ kaçtır?",
+"o": [
+"$\\dfrac{3 \\sqrt{13}}{13}$",
+"$\\dfrac{2 \\sqrt{13}}{13}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{9}{13}$",
+"$\\dfrac{3}{2}$"
+],
+"c": 0,
+"a": "Öklid'den $|BH|^{2}=4\\cdot 9=36$ ve $|BH|=6$ olur. $|BC|=\\sqrt{6^{2}+9^{2}}=\\sqrt{117}=3\\sqrt{13}$. $HBC$ üçgeninde $\\sin(\\widehat{HBC})=\\dfrac{|HC|}{|BC|}=\\dfrac{9}{3\\sqrt{13}}=\\dfrac{3\\sqrt{13}}{13}$.",
+"sekil": "<svg viewBox=\"0 0 240 180\"><polygon points=\"20,160 84,64 228,160\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><line x1=\"84\" y1=\"64\" x2=\"84\" y2=\"160\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><polyline points=\"94,160 94,150 84,150\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"8\" y=\"176\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">A</text><text x=\"230\" y=\"176\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">C</text><text x=\"80\" y=\"58\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">B</text><text x=\"80\" y=\"176\" font-size=\"13\" font-weight=\"bold\" fill=\"#141B3F\">H</text><text x=\"42\" y=\"176\" font-size=\"12\" fill=\"#FF8A1F\">4</text><text x=\"144\" y=\"176\" font-size=\"12\" fill=\"#FF8A1F\">9</text></svg>"
+},
+{
+"id": "10-0163",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "$x$ dar açı ve $\\sin x-\\cos x=\\dfrac{1}{5}$ ise $\\tan x+\\cot x$ kaçtır?",
+"o": [
+"$5$",
+"$\\dfrac{25}{24}$",
+"$\\dfrac{24}{25}$",
+"$\\dfrac{25}{12}$",
+"$\\dfrac{12}{25}$"
+],
+"c": 3,
+"a": "$(\\sin x-\\cos x)^2=1-2\\sin x\\cos x=\\dfrac{1}{25}$ olduğundan $\\sin x\\cos x=\\dfrac{12}{25}$ olur. $\\tan x+\\cot x=\\dfrac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\dfrac{1}{\\sin x\\cos x}=\\dfrac{25}{12}$ bulunur."
+},
+{
+"id": "10-0164",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "Şekilde $ABCD$ bir karedir ve $E\\in[DC]$'dir. Buna göre $\\sin(\\widehat{EAB})+\\cos(\\widehat{DAE})$ toplamı kaçtır?",
+"o": [
+"$\\dfrac{12}{13}$",
+"$1$",
+"$\\dfrac{10}{13}$",
+"$\\dfrac{24}{13}$",
+"$\\dfrac{17}{13}$"
+],
+"c": 3,
+"a": "$|DC|=5+7=12$ olduğundan kenar $12$'dir; $|AE|=\\sqrt{12^2+5^2}=13$. $\\widehat{EAB}$ ile $\\widehat{DAE}$ tümler olduğundan $\\sin(\\widehat{EAB})=\\cos(\\widehat{DAE})=\\dfrac{12}{13}$. Toplam $\\dfrac{24}{13}$.",
+"sekil": "<svg viewBox=\"0 0 174 181.8\"><line x1=\"24\" y1=\"157.8\" x2=\"150\" y2=\"157.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"157.8\" x2=\"150\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"31.8\" x2=\"24\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"31.8\" x2=\"24\" y2=\"157.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"157.8\" x2=\"76.5\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"157.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"171.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"150\" cy=\"157.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"171.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"26.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"26.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"76.5\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"66.5\" y=\"26.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><text x=\"50.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"113.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "10-0217",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "Şekilde $m(\\widehat{B})=90^\\circ$, $\\tan C=\\dfrac{3}{4}$ ve $|BC|=16$ cm'dir. $G$, $ABC$ üçgeninin ağırlık merkezi ise $A(GBC)$ kaç cm$^2$'dir?",
+"o": [
+"$48$",
+"$32$",
+"$96$",
+"$24$",
+"$64$"
+],
+"c": 1,
+"a": "$\\tan C=\\dfrac{|AB|}{|BC|}=\\dfrac{3}{4}$ olduğundan $|AB|=12$ cm; $A(ABC)=\\dfrac{12\\cdot16}{2}=96$ cm$^2$. $G$ ağırlık merkezi olduğundan $A(GBC)=\\dfrac{1}{3}A(ABC)=32$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 160 130\"><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"136\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"136\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"61.4\" y1=\"78\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"61.4\" y1=\"78\" x2=\"136\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"24,98 32,98 32,106\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"136\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"61.4\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"71.4\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text></svg>"
+},
+{
+"id": "10-0317",
+"konu": "10.1.1",
+"zorluk": 3,
+"s": "$x$ dar açı olmak üzere $4\\cos^2x+4\\sin x+1$ ifadesinin alabileceği en büyük değer kaçtır?",
+"o": [
+"$0{,}5$",
+"$13$",
+"$6$",
+"$5$",
+"$9$"
+],
+"c": 2,
+"a": "$\\sin x=t$, $0<t<1$. İfade $4(1-t^2)+4t+1=6-4\\left(t-\\dfrac{1}{2}\\right)^2$ olur. $t=\\dfrac{1}{2}$ mümkün olduğundan en büyük değer $6$'dır."
+}
+]
