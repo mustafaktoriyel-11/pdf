@@ -1,0 +1,544 @@
+[
+{
+"id": "10-0053",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "Bir doğal sayı $17$ ile bölündüğünde bölüm $5$, kalan $3$ olmaktadır. Bu sayı kaçtır?",
+"o": [
+"$85$",
+"$86$",
+"$88$",
+"$90$",
+"$102$"
+],
+"c": 2,
+"a": "Bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan olduğundan $17\\cdot 5+3=88$."
+},
+{
+"id": "10-0054",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$a$ sayısının $7$ ile bölümünden kalan $4$ ise $3a+2$ sayısının $7$ ile bölümünden kalan kaçtır?",
+"o": [
+"$1$",
+"$2$",
+"$4$",
+"$6$",
+"$0$"
+],
+"c": 4,
+"a": "$a=7k+4$ ise $3a+2=21k+14=7(3k+2)$ olur. Sayı $7$'nin katıdır; kalan $0$."
+},
+{
+"id": "10-0059",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$a$ sayısı $9$ ile bölündüğünde $4$, $b$ sayısı $9$ ile bölündüğünde $5$ kalanını veriyor. $a\\cdot b$ sayısının $9$ ile bölümünden kalan kaçtır?",
+"o": [
+"$2$",
+"$0$",
+"$4$",
+"$5$",
+"$8$"
+],
+"c": 0,
+"a": "$a\\cdot b\\equiv 4\\cdot 5=20\\equiv 2\\pmod 9$ olur."
+},
+{
+"id": "10-0147",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "Üç basamaklı $\\overline{37x}$ sayısı $9$ ile tam bölünebildiğine göre $x$ kaçtır?",
+"o": [
+"$0$",
+"$1$",
+"$2$",
+"$9$",
+"$8$"
+],
+"c": 4,
+"a": "$9$ ile bölünebilmek için rakamlar toplamı $9$'un katı olmalıdır: $3+7+x=10+x$. Rakam olarak yalnızca $x=8$ için toplam $18$ olur ($378=9\\cdot 42$)."
+},
+{
+"id": "10-0148",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$5\\,183\\,372$ sayısının $8$ ile bölümünden kalan kaçtır?",
+"o": [
+"$0$",
+"$2$",
+"$4$",
+"$3$",
+"$6$"
+],
+"c": 2,
+"a": "$1000$ sayısı $8$'in katı olduğundan kalan yalnızca son üç basamaktan bulunur: $372=8\\cdot 46+4$. Kalan $4$'tür."
+},
+{
+"id": "10-0149",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$a$ doğal sayısının $8$ ile bölümünden kalan $5$'tir. $a$ sayısının $4$ ile bölümünden kalan kaçtır?",
+"o": [
+"$0$",
+"$1$",
+"$2$",
+"$3$",
+"$5$"
+],
+"c": 1,
+"a": "$a=8k+5=4(2k+1)+1$ yazılır. $8k+4$ sayısı $4$'ün katı olduğundan kalan $1$'dir."
+},
+{
+"id": "10-0237",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$84\\,537\\,264$ sayısının $9$ ile bölümünden kalan kaçtır?",
+"o": [
+"$7$",
+"$4$",
+"$1$",
+"$3$",
+"$39$"
+],
+"c": 3,
+"a": "$9$ ile bölümünden kalan, rakamlar toplamının $9$ ile bölümünden kalanıdır. $8+4+5+3+7+2+6+4=39=4\\cdot9+3$ olduğundan kalan $3$'tür."
+},
+{
+"id": "10-0238",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "Dört basamaklı $\\overline{27a6}$ sayısı $4$ ile tam bölünebildiğine göre $a$'nın alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$45$",
+"$25$",
+"$9$",
+"$16$",
+"$20$"
+],
+"c": 1,
+"a": "$4$ ile bölünme için son iki basamak $\\overline{a6}=10a+6$ sayısı $4$'ün katı olmalıdır. $16,\\ 36,\\ 56,\\ 76,\\ 96$ sağlar; $a=1,3,5,7,9$. Toplam $25$."
+},
+{
+"id": "10-0239",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$A$ doğal sayısı $B$ ile bölündüğünde bölüm $7$, kalan $B-3$ olmaktadır. $A=93$ ise $B$ kaçtır?",
+"o": [
+"$12$",
+"$13$",
+"$14$",
+"$11$",
+"$15$"
+],
+"c": 0,
+"a": "$A=7B+(B-3)=8B-3$ olur. $8B-3=93$ ise $B=12$. Kalan $9$, $12$'den küçüktür; koşul sağlanır."
+},
+{
+"id": "10-0240",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "Bir doğal sayının $12$ ile bölümünden elde edilen bölüm, kalana eşittir. Bu sayı en çok kaçtır?",
+"o": [
+"$132$",
+"$156$",
+"$143$",
+"$11$",
+"$144$"
+],
+"c": 2,
+"a": "Sayı $A=12q+r$ ve $q=r$ ise $A=13r$. Kalan $12$'den küçük olmalı: $r\\le11$. En büyük sayı $13\\cdot11=143$."
+},
+{
+"id": "10-0335",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$A=\\{14,23,32,41\\}$ kümesinde $f(n)$, $n$'nin $k$ ile bölümünden kalan olarak tanımlanıyor. $k$ aşağıdakilerden hangisi olursa $f$ bire bir olur?",
+"o": [
+"$3$",
+"$5$",
+"$2$",
+"$9$",
+"$6$"
+],
+"c": 1,
+"a": "$5$ ile bölümden kalanlar $4,3,2,1$'dir ve hepsi farklıdır. $2$, $3$, $6$ ve $9$ ile bölmede en az iki eleman aynı kalanı verir."
+},
+{
+"id": "10-0440",
+"konu": "10.3.3",
+"zorluk": 1,
+"s": "$A=\\{123,\\ 456,\\ 789,\\ 1011\\}$ kümesinde $f(n)$, $n$ sayısının $9$ ile bölümünden kalandır. $f$ fonksiyonunun görüntü kümesindeki elemanların toplamı kaçtır?",
+"o": [
+"$4$",
+"$48$",
+"$21$",
+"$2$",
+"$9$"
+],
+"c": 4,
+"a": "Rakam toplamları $6, 15, 24, 3$; kalanlar $6, 6, 6, 3$'tür. Görüntü kümesi $\\{3,6\\}$, toplam $9$."
+},
+{
+"id": "10-0055",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$2^{100}$ sayısının $7$ ile bölümünden kalan kaçtır?",
+"o": [
+"$2$",
+"$1$",
+"$3$",
+"$4$",
+"$6$"
+],
+"c": 0,
+"a": "$2^{3}=8\\equiv 1\\pmod 7$ olduğundan $2^{100}=(2^{3})^{33}\\cdot 2\\equiv 2\\pmod 7$."
+},
+{
+"id": "10-0056",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$n$ doğal sayısı $5$ ile de $8$ ile de bölündüğünde $3$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?",
+"o": [
+"$123$",
+"$103$",
+"$113$",
+"$125$",
+"$143$"
+],
+"c": 0,
+"a": "$n-3$ sayısı $\\text{EKOK}(5,8)=40$'ın katıdır. $n=40k+3$ olur; $k=3$ için $n=123$, $k=2$ için $83$ (iki basamaklı)."
+},
+{
+"id": "10-0057",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$13^{2026}$ sayısının birler basamağındaki rakam kaçtır?",
+"o": [
+"$1$",
+"$3$",
+"$7$",
+"$9$",
+"$8$"
+],
+"c": 3,
+"a": "Birler basamağı $3^{2026}$ ile aynıdır. $3$'ün kuvvetlerinin birler basamağı $3,9,7,1$ diye tekrar eder. $2026=4\\cdot 506+2$ olduğundan birler basamağı $9$."
+},
+{
+"id": "10-0129",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$7$ ile bölündüğünde $3$, $5$ ile bölündüğünde $2$ kalanını veren iki basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"$17$",
+"$10$",
+"$12$",
+"$22$",
+"$27$"
+],
+"c": 0,
+"a": "$7$ ile bölümünden $3$ kalanı veren iki basamaklı sayılar $10,17,24,\\dots$; bunlardan $5$ ile bölümünden $2$ kalan ilk sayı $17$'dir."
+},
+{
+"id": "10-0130",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$3^{50}$ sayısının $8$ ile bölümünden kalan kaçtır?",
+"o": [
+"$2$",
+"$1$",
+"$3$",
+"$5$",
+"$7$"
+],
+"c": 1,
+"a": "$3^{2}=9$ ve $9$'un $8$ ile bölümünden kalan $1$'dir. $3^{50}=(3^{2})^{25}$ olduğundan kalan $1^{25}=1$ olur."
+},
+{
+"id": "10-0150",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Tabloda $n$ doğal sayısının $4$ ve $6$ ile bölümünden kalanlar verilmiştir. $n$ sayısının $12$ ile bölümünden kalan kaçtır?",
+"o": [
+"$1$",
+"$3$",
+"$4$",
+"$9$",
+"$7$"
+],
+"c": 3,
+"a": "$n=4a+1$ ve $n=6b+3$ olduğundan $n$ tek sayıdır. $\\text{EKOK}(4,6)=12$ olduğundan $12$ ile kalan $0$ ile $11$ arasındadır; hem $4$'le bölümünden $1$ hem $6$'yla bölümünden $3$ kalanını veren tek değer $9$'dur ($9=4\\cdot2+1=6\\cdot1+3$).",
+"sekil": "<svg viewBox=\"0 0 240 100\"><rect x=\"30\" y=\"20\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"20\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"20\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"50\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"50\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"50\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60\" y=\"40\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">Bölen</text><text x=\"120\" y=\"40\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1E3BD6\">4</text><text x=\"180\" y=\"40\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1E3BD6\">6</text><text x=\"60\" y=\"70\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">Kalan</text><text x=\"120\" y=\"70\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FF8A1F\">1</text><text x=\"180\" y=\"70\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FF8A1F\">3</text></svg>"
+},
+{
+"id": "10-0151",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Üç basamaklı $\\overline{6a4}$ sayısının $3$ ile bölümünden kalan $2$ ise $a$'nın alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$12$",
+"$9$",
+"$15$",
+"$18$",
+"$22$"
+],
+"c": 0,
+"a": "Bir sayının $3$ ile bölümünden kalan, rakamları toplamının kalanına eşittir: $6+a+4=10+a$. $10+a$ sayısının $3$ ile kalanı $2$ ise $a\\in\\{1,4,7\\}$ olur; toplam $12$."
+},
+{
+"id": "10-0152",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$n$, $6$ ile bölündüğünde $4$ kalanını veren bir doğal sayıdır. Aşağıdakilerden hangisi her zaman doğru DEĞİLDİR?",
+"o": [
+"$n$ çift sayıdır.",
+"$n$ sayısının $4$ ile bölümünden kalan $0$'dır.",
+"$n$ sayısının $3$ ile bölümünden kalan $1$'dir.",
+"$n+2$, $6$'nın katıdır.",
+"$n+5$, $3$'ün katıdır."
+],
+"c": 1,
+"a": "$n=6k+4$ yazılır. Seçeneklerin dördü her $k$ için doğrudur. Ancak $n=10$ için $4$ ile bölümünden kalan $2$'dir; bu ifade her zaman doğru değildir."
+},
+{
+"id": "10-0241",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Dört basamaklı $\\overline{3a5b}$ sayısı hem $5$ hem $9$ ile tam bölünebiliyor. $a+b$ toplamının alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$11$",
+"$25$",
+"$1$",
+"$6$",
+"$10$"
+],
+"c": 0,
+"a": "$5$ ile bölünme için $b=0$ ya da $5$. $9$ için rakamlar toplamı $8+a+b$, $9$'un katı olmalı. $b=0$ ise $a=1$ ($a+b=1$); $b=5$ ise $a=5$ ($a+b=10$). Toplam $1+10=11$."
+},
+{
+"id": "10-0242",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Tabloda $a$ ve $b$ doğal sayılarının $6$ ile bölümünden kalanlar verilmiştir. $2a+3b$ sayısının $6$ ile bölümünden kalan kaçtır?",
+"o": [
+"$8$",
+"$2$",
+"$5$",
+"$3$",
+"$23$"
+],
+"c": 2,
+"a": "$a=6m+4,\\ b=6n+5$ yazılırsa $2a+3b=12m+8+18n+15=6(2m+3n)+23=6(2m+3n+3)+5$. Kalan $5$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">6 ile bölümünden kalan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">a</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">b</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "10-0243",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Elif, “iki basamaklı bir sayıdan rakamları yer değiştirmiş sayı çıkarılırsa fark $9$'un katıdır” önermesini şöyle göstermeye çalışıyor. I. $\\overline{ab}-\\overline{ba}=(10a+b)-(10b+a)$ II. $=10a+b-10b+a$ III. $=11a-9b$ IV. $9$'un katıdır. İlk hatalı adım hangisidir?",
+"o": [
+"I. adım",
+"II. adım",
+"III. adım",
+"IV. adım",
+"Hata yoktur"
+],
+"c": 1,
+"a": "$-(10b+a)$ ifadesinde parantez açılırken $a$'nın işareti de değişmelidir: $10a+b-10b-a=9a-9b=9(a-b)$. II. adımda $+a$ yazılması ilk hatadır; sonraki adımlar bu hatayı taşır."
+},
+{
+"id": "10-0244",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Bugün Pazartesi ise bugünden $150$ gün sonra hangi gün olur?",
+"o": [
+"Cuma",
+"Pazartesi",
+"Cumartesi",
+"Perşembe",
+"Çarşamba"
+],
+"c": 3,
+"a": "Haftalar $7$ günde tekrarlar. $150=7\\cdot21+3$ olduğundan $21$ tam hafta sonra yine Pazartesi, $3$ gün sonrası Perşembe'dir."
+},
+{
+"id": "10-0245",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Bir depodaki $\\overline{5a6}$ adet kalem $8$'erli de, $9$'arlı da paketlendiğinde hiç kalem artmamaktadır. $a$ kaçtır?",
+"o": [
+"$4$",
+"$9$",
+"$7$",
+"$1$",
+"$3$"
+],
+"c": 2,
+"a": "$8$ ile bölünme için son üç basamağa, yani sayının kendisine bakılır: $536=8\\cdot67$ ve $576=8\\cdot72$ ($a=3$ ya da $7$). $9$ için rakamlar toplamı $11+a$, $9$'un katı olmalı: $a=7$. $576=8\\cdot72=9\\cdot64$."
+},
+{
+"id": "10-0246",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "Bölünebilmeyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+"o": [
+"Birler basamağı $4$ olan her sayı $4$ ile tam bölünür.",
+"Son iki basamağı $24$ olan her sayı $8$ ile tam bölünür.",
+"$4$ ve $6$ ile tam bölünen her sayı $12$ ile de tam bölünür.",
+"Rakamları toplamı $15$ olan her sayı $6$ ile tam bölünür.",
+"$3$ ve $6$ ile tam bölünen her sayı $18$ ile de tam bölünür."
+],
+"c": 2,
+"a": "$4$ ve $6$'ya bölünen sayı bunların EKOK'u olan $12$'ye bölünür. Diğerleri yanlıştır: $6$, $3$ ve $6$'ya bölünür ama $18$'e bölünmez; $124$, $8$'e; $69$, $6$'ya; $14$, $4$'e bölünmez."
+},
+{
+"id": "10-0336",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$g(x)=50-(x-6)^2$ fonksiyonunda $x$, $0$ ile $16$ arasındaki (uçlar dahil) tam sayılardır. Kaç $x$ değeri için $g(x)$ pozitif ve $5$ ile tam bölünür?",
+"o": [
+"$3$",
+"$2$",
+"$14$",
+"$1$",
+"$4$"
+],
+"c": 0,
+"a": "$50$, $5$'e bölündüğünden $(x-6)^2$ de $5$'in katı olmalıdır: $x=1,6,11,16$. $g(16)=-50$ negatiftir; $3$ değer kalır."
+},
+{
+"id": "10-0441",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$f(x)=(x+2)^2+3$ olsun. $n$ doğal sayısı $6$ ile bölündüğünde $5$ kalanını verdiğine göre $f(n)$ sayısının $6$ ile bölümünden kalan kaçtır?",
+"o": [
+"$3$",
+"$0$",
+"$1$",
+"$5$",
+"$4$"
+],
+"c": 4,
+"a": "$n+2$'nin $6$ ile bölümünden kalan $1$'dir; karesinin kalanı da $1$ olur. $1+3=4$."
+},
+{
+"id": "10-0551",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$f(x)=3x+2$ ve $n=\\overline{4a1}$ üç basamaklı bir sayıdır. $f^{-1}(n)$ bir tam sayı olduğuna göre $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+"o": [
+"$9$",
+"$15$",
+"$4$",
+"$12$",
+"$18$"
+],
+"c": 4,
+"a": "$f^{-1}(n)=\\dfrac{n-2}{3}$ tam sayıysa $n$'nin $3$ ile bölümünden $2$ kalır. $4+a+1=a+5$ için bu, $a=0,3,6,9$ demektir. Toplam $18$."
+},
+{
+"id": "10-0552",
+"konu": "10.3.3",
+"zorluk": 2,
+"s": "$(x-20)^2<169$ eşitsizliğini sağlayan ve $4$ ile bölümünden $1$ kalanını veren $x$ tam sayılarının toplamı kaçtır?",
+"o": [
+"$6$",
+"$126$",
+"$147$",
+"$120$",
+"$114$"
+],
+"c": 4,
+"a": "$-13<x-20<13$, yani $7<x<33$. Kalanı $1$ olanlar $9$, $13$, $17$, $21$, $25$ ve $29$'dur; toplamları $114$."
+},
+{
+"id": "10-0058",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "$n$ sayısı $4$ ile bölündüğünde $3$, $5$ ile bölündüğünde $4$, $6$ ile bölündüğünde $5$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?",
+"o": [
+"$59$",
+"$115$",
+"$119$",
+"$120$",
+"$179$"
+],
+"c": 2,
+"a": "Her durumda bölenden $1$ eksik kalan vardır; $n+1$ sayısı $\\text{EKOK}(4,5,6)=60$'ın katıdır. $n=60k-1$; en küçük üç basamaklı değer $k=2$ için $119$."
+},
+{
+"id": "10-0060",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "$1!+2!+3!+\\cdots+100!$ toplamının $12$ ile bölümünden kalan kaçtır?",
+"o": [
+"$1$",
+"$9$",
+"$3$",
+"$6$",
+"$11$"
+],
+"c": 1,
+"a": "$4!=24$ ve sonraki tüm faktöriyeller $12$'nin katıdır. Kalan $1!+2!+3!=9$'un $12$ ile bölümünden kalanıdır: $9$."
+},
+{
+"id": "10-0153",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "$n$ sayısı $8$ ile bölündüğünde $3$, $6$ ile bölündüğünde $1$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?",
+"o": [
+"$107$",
+"$109$",
+"$121$",
+"$123$",
+"$115$"
+],
+"c": 4,
+"a": "$n=8k+3$ sayıları tek ve $6$ ile bölümünden kalan $1$ olacak biçimde aranır: $3,11,19,\\dots$ içinde $19$ ilk uygun sayıdır ve uygun sayılar $24$ aralıkla gelir ($24=\\text{EKOK}(8,6)$). $24t+19$ biçiminde en küçük üç basamaklı değer $t=4$ için $115$'tir."
+},
+{
+"id": "10-0154",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "$n$ pozitif bir tam sayı olmak üzere $n^{2}$ sayısının $8$ ile bölümünden kalan olabilecek tüm değerlerin toplamı kaçtır?",
+"o": [
+"$8$",
+"$10$",
+"$5$",
+"$14$",
+"$28$"
+],
+"c": 2,
+"a": "$n$ sayısının $8$ ile kalanı $0,\\dots,7$ olabilir ve karelerin $8$ ile kalanları $0,1,4,1,0,1,4,1$ olur. Farklı kalanlar $0,1,4$; toplam $5$."
+},
+{
+"id": "10-0247",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "Rakamları birbirinden farklı olan dört basamaklı $\\overline{6a3b}$ sayısı $12$ ile tam bölünebiliyor. Bu koşullarda sayı en çok kaçtır?",
+"o": [
+"$6930$",
+"$6132$",
+"$6936$",
+"$6732$",
+"$6932$"
+],
+"c": 3,
+"a": "$12$ ile bölünme için sayı $3$ ve $4$ ile bölünmelidir. $\\overline{3b}$ sayısı $4$'ün katı olmalı: $b=2$ ya da $6$; $6$ kullanılmış olduğundan $b=2$. Rakamlar toplamı $11+a$, $3$'ün katı: $a=1,4,7$. En büyük $6732$."
+},
+{
+"id": "10-0248",
+"konu": "10.3.3",
+"zorluk": 3,
+"s": "Bir doğal sayı $9$ ile bölündüğünde bölüm $q$, kalan $r$ olmaktadır. $q=r+4$ ve sayı $110$'dan küçük ise bu sayı en çok kaçtır?",
+"o": [
+"$116$",
+"$86$",
+"$126$",
+"$106$",
+"$96$"
+],
+"c": 3,
+"a": "$A=9q+r=9(r+4)+r=10r+36$. $r\\le8$ olmalı ve $10r+36<110$ ise $r\\le7$. En büyük $r=7$ için $A=106$ olur; bölüm $11$, kalan $7$."
+}
+]

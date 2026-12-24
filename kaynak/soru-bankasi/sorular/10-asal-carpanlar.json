@@ -1,0 +1,574 @@
+[
+{
+"id": "10-0038",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$360$ sayısının pozitif bölenlerinin sayısı kaçtır?",
+"o": [
+"$12$",
+"$18$",
+"$20$",
+"$24$",
+"$30$"
+],
+"c": 3,
+"a": "$360=2^{3}\\cdot 3^{2}\\cdot 5$ olduğundan bölen sayısı $(3+1)(2+1)(1+1)=24$."
+},
+{
+"id": "10-0039",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$210$ sayısının asal bölenlerinin toplamı kaçtır?",
+"o": [
+"$12$",
+"$15$",
+"$17$",
+"$19$",
+"$21$"
+],
+"c": 2,
+"a": "$210=2\\cdot 3\\cdot 5\\cdot 7$ olur. Asal bölenler toplamı $2+3+5+7=17$."
+},
+{
+"id": "10-0125",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$2^{5}\\cdot 3^{3}\\cdot 7$ sayısının kaç tane pozitif böleni vardır?",
+"o": [
+"$24$",
+"$36$",
+"$42$",
+"$56$",
+"$48$"
+],
+"c": 4,
+"a": "Bölen sayısı $(5+1)(3+1)(1+1)=6\\cdot 4\\cdot 2=48$."
+},
+{
+"id": "10-0131",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "Şekildeki çarpan ağacında $252$ sayısı iki çarpana, ardından çarpanlardan biri yeniden iki çarpana ayrılmıştır. $a+b+c$ toplamı kaçtır?",
+"o": [
+"$189$",
+"$231$",
+"$210$",
+"$126$",
+"$252$"
+],
+"c": 2,
+"a": "$252=2\\cdot a$ olduğundan $a=126$; $126=2\\cdot b$ olduğundan $b=63$; $63=3\\cdot c$ olduğundan $c=21$. Toplam $126+63+21=210$.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"120\" y1=\"22\" x2=\"85\" y2=\"46\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"22\" x2=\"160\" y2=\"46\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"56\" x2=\"132\" y2=\"78\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"56\" x2=\"195\" y2=\"78\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><line x1=\"195\" y1=\"88\" x2=\"172\" y2=\"110\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><line x1=\"195\" y1=\"88\" x2=\"224\" y2=\"110\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><text x=\"120\" y=\"18\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">252</text><text x=\"80\" y=\"54\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"160\" y=\"54\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FF8A1F\">a</text><text x=\"128\" y=\"90\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"195\" y=\"88\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FF8A1F\">b</text><text x=\"168\" y=\"124\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"226\" y=\"124\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FF8A1F\">c</text></svg>"
+},
+{
+"id": "10-0132",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$36$ öğrencilik bir sınıf, her grupta eşit sayıda öğrenci olacak, her grupta en az $2$ öğrenci bulunacak ve en az $2$ grup oluşacak biçimde gruplara ayrılacaktır. Bir gruptaki öğrenci sayısı kaç farklı değer alabilir?",
+"o": [
+"$7$",
+"$9$",
+"$8$",
+"$6$",
+"$5$"
+],
+"c": 0,
+"a": "Grup büyüklüğü $36$'nın bölenidir. $36$'nın $9$ böleninden $1$ (grup başına tek öğrenci) ve $36$ (tek grup) koşulları sağlamaz; kalan $2,3,4,6,9,12,18$ olmak üzere $7$ değer bulunur."
+},
+{
+"id": "10-0133",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "Aşağıdaki sayılardan hangisinin tam olarak $6$ tane pozitif böleni vardır?",
+"o": [
+"$16$",
+"$24$",
+"$30$",
+"$36$",
+"$18$"
+],
+"c": 4,
+"a": "$18=2\\cdot 3^{2}$ için bölen sayısı $(1+1)(2+1)=6$. Diğerleri: $16$ için $5$, $24$ için $8$, $30$ için $8$, $36$ için $9$ bölen vardır."
+},
+{
+"id": "10-0218",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$540$ sayısının tam sayı bölenlerinin sayısı kaçtır?",
+"o": [
+"$24$",
+"$48$",
+"$12$",
+"$6$",
+"$18$"
+],
+"c": 1,
+"a": "$540=2^{2}\\cdot3^{3}\\cdot5$ olduğundan pozitif bölen sayısı $(2+1)(3+1)(1+1)=24$ olur. Her pozitif bölenin negatifi de bir bölen olduğundan tam sayı bölenlerin sayısı $2\\cdot24=48$'dir."
+},
+{
+"id": "10-0219",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "Tabloda, bir $n$ doğal sayısının asal çarpanlarına ayrılmış biçimindeki asal çarpanlar ve üsleri verilmiştir. $n$ sayısının kaç tane asal böleni vardır?",
+"o": [
+"$7$",
+"$4$",
+"$30$",
+"$10$",
+"$3$"
+],
+"c": 4,
+"a": "Asal bölenler, asal çarpanların kendileridir: $2$, $3$ ve $5$. Üsler asal bölen sayısını değiştirmez. Bu sayının $3$ tane asal böleni vardır. (Pozitif bölen sayısı ise $5\\cdot2\\cdot3=30$ olurdu.)",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Asal çarpan</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Üs</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "10-0220",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$p$ ve $q$ farklı asal sayılar olmak üzere $p^{2}\\cdot q$ sayısının kaç tane pozitif böleni vardır?",
+"o": [
+"$3$",
+"$2$",
+"$6$",
+"$4$",
+"$5$"
+],
+"c": 2,
+"a": "Bölenler $1,\\ p,\\ p^{2},\\ q,\\ pq,\\ p^{2}q$ olur. Sayıca $(2+1)(1+1)=6$ tane pozitif bölen vardır."
+},
+{
+"id": "10-0329",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$f:\\{1,2,3,\\dots,70\\}\\to\\mathbb{N}$, $f(n)$ sayısı $n$'nin farklı asal bölenlerinin sayısıdır. $f$ en büyük değerini kaç farklı $n$ için alır?",
+"o": [
+"$4$",
+"$1$",
+"$2$",
+"$3$",
+"$5$"
+],
+"c": 4,
+"a": "En büyük değer $3$'tür; dört farklı asalın en küçük çarpımı $210>70$'tir. $3$ asal böleni olanlar $30,42,60,66,70$: $5$ sayı."
+},
+{
+"id": "10-0436",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$f(x)=\\sqrt{x}$ ve $n=2^6\\cdot 3^4$ olduğuna göre $f(n)$ sayısının kaç pozitif tam sayı böleni vardır?",
+"o": [
+"$6$",
+"$24$",
+"$35$",
+"$5$",
+"$12$"
+],
+"c": 4,
+"a": "$f(n)=\\sqrt{2^6\\cdot3^4}=2^3\\cdot3^2$. Pozitif bölen sayısı $(3+1)(2+1)=12$'dir."
+},
+{
+"id": "10-0546",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$f(x)=5x-3$ olduğuna göre $f^{-1}(357)$ sayısının kaç pozitif tam sayı böleni vardır?",
+"o": [
+"$12$",
+"$6$",
+"$5$",
+"$2$",
+"$20$"
+],
+"c": 0,
+"a": "$5x-3=357$ ise $x=72=2^3\\cdot 3^2$. Pozitif bölen sayısı $(3+1)(2+1)=12$'dir."
+},
+{
+"id": "10-0710",
+"konu": "10.3.1",
+"zorluk": 1,
+"s": "$f(n)$, $n$'nin pozitif bölen sayısıdır. Tanım kümesi aşağıdakilerden hangisi olursa $f$ fonksiyonu bire bir olur?",
+"o": [
+"$\\{16,25,49\\}$",
+"$\\{2,4,6,12\\}$",
+"$\\{3,5,9\\}$",
+"$\\{10,14,16\\}$",
+"$\\{6,8,9\\}$"
+],
+"c": 1,
+"a": "$2$, $4$, $6$ ve $12$ için bölen sayıları sırasıyla $2$, $3$, $4$ ve $6$'dır; hepsi farklıdır. Diğer kümelerde en az iki değer eşittir."
+},
+{
+"id": "10-0040",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$2^{a}\\cdot 3^{2}$ sayısının $18$ tane pozitif böleni varsa $a$ kaçtır?",
+"o": [
+"$3$",
+"$4$",
+"$6$",
+"$5$",
+"$8$"
+],
+"c": 3,
+"a": "Bölen sayısı $(a+1)(2+1)=18$ ise $a+1=6$ ve $a=5$ olur."
+},
+{
+"id": "10-0041",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$2^{3}\\cdot 3\\cdot 5$ sayısının pozitif bölenlerinden kaç tanesi tek sayıdır?",
+"o": [
+"$2$",
+"$4$",
+"$8$",
+"$16$",
+"$32$"
+],
+"c": 1,
+"a": "Tek bölenler yalnızca $3\\cdot 5$'in bölenleridir: $1,3,5,15$. Bu nedenle $4$ tanedir."
+},
+{
+"id": "10-0042",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$504$ sayısını tam kare yapan en küçük pozitif tam sayı kaçtır?",
+"o": [
+"$2$",
+"$7$",
+"$18$",
+"$28$",
+"$14$"
+],
+"c": 4,
+"a": "$504=2^{3}\\cdot 3^{2}\\cdot 7$ olur. Üsleri çift yapmak için $2\\cdot 7=14$ ile çarpılır; $504\\cdot 14=84^{2}$."
+},
+{
+"id": "10-0124",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$450\\cdot n$ sayısının bir tam küp olması için $n$ pozitif tam sayısı en az kaç olabilir?",
+"o": [
+"$15$",
+"$60$",
+"$30$",
+"$40$",
+"$45$"
+],
+"c": 1,
+"a": "$450=2\\cdot 3^{2}\\cdot 5^{2}$ olur. Tam küp için üslerin $3$'ün katı olması gerekir: $2^{3}$, $3^{3}$, $5^{3}$. Eksik çarpan $2^{2}\\cdot 3\\cdot 5=60$."
+},
+{
+"id": "10-0134",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+"o": [
+"Her asal sayının tam olarak iki pozitif böleni vardır.",
+"Pozitif bölen sayısı tek olan her doğal sayı asaldır.",
+"$2$ dışındaki her asal sayı tek sayıdır.",
+"Bir doğal sayının her asal çarpanı o sayıyı böler.",
+"Ardışık iki pozitif tam sayının ortak asal böleni yoktur."
+],
+"c": 1,
+"a": "$9$ sayısının $1,3,9$ olmak üzere $3$ (tek sayıda) böleni vardır ama $9$ asal değildir. Diğer dört ifade doğrudur."
+},
+{
+"id": "10-0135",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$2^{4}\\cdot 3^{2}$ sayısının pozitif bölenlerinden kaç tanesi $6$'nın katıdır?",
+"o": [
+"$10$",
+"$12$",
+"$15$",
+"$8$",
+"$6$"
+],
+"c": 3,
+"a": "$6$'nın katı olan bölenler $2^{x}\\cdot 3^{y}$ biçimindedir ve $x\\ge 1$, $y\\ge 1$ olmalıdır. $x$ için $4$, $y$ için $2$ seçenek vardır: $4\\cdot 2=8$."
+},
+{
+"id": "10-0136",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "Pozitif bölenlerinin sayısı tek olan iki basamaklı kaç doğal sayı vardır?",
+"o": [
+"$6$",
+"$3$",
+"$5$",
+"$7$",
+"$9$"
+],
+"c": 0,
+"a": "Bölenler $d$ ve $n/d$ diye eş gelir; yalnızca $d=n/d$ olan tam karelerde bu eşleşme bozulur. İki basamaklı tam kareler $16,25,36,49,64,81$ olup $6$ tanedir."
+},
+{
+"id": "10-0221",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$\\dfrac{n+14}{n-4}$ ifadesi bir tam sayı olacak biçimde kaç farklı $n$ tam sayısı vardır?",
+"o": [
+"$8$",
+"$13$",
+"$9$",
+"$12$",
+"$6$"
+],
+"c": 3,
+"a": "$\\dfrac{n+14}{n-4}=1+\\dfrac{18}{n-4}$ olduğundan $n-4$, $18$'in bir tam sayı böleni olmalıdır. $18=2\\cdot3^{2}$'nin $6$ pozitif böleni vardır; negatifleriyle $12$ bölen olur. Her birinden bir $n$ gelir."
+},
+{
+"id": "10-0222",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$2^{4}\\cdot3^{3}$ sayısının pozitif bölenlerinden kaç tanesi $12$'nin böleni DEĞİLDİR?",
+"o": [
+"$14$",
+"$6$",
+"$11$",
+"$9$",
+"$18$"
+],
+"c": 0,
+"a": "Sayının pozitif bölen sayısı $(4+1)(3+1)=20$'dir. Hem bu sayıyı hem $12=2^{2}\\cdot3$ sayısını bölenler $2^{x}3^{y}$ ($x\\le2,\\ y\\le1$) biçimindedir: $3\\cdot2=6$ tane. İstenen $20-6=14$'tür."
+},
+{
+"id": "10-0223",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "Alanı $144$ cm$^2$ olan, kenar uzunlukları tam sayı cm ve birbirinden farklı olan kaç farklı dikdörtgen vardır? (Kenarları yer değiştirerek elde edilen dikdörtgenler aynı sayılır.)",
+"o": [
+"$7$",
+"$8$",
+"$30$",
+"$14$",
+"$15$"
+],
+"c": 0,
+"a": "$144=2^{4}\\cdot3^{2}$'nin $15$ pozitif böleni vardır. Biri $12$ (kare); kalan $14$ bölen, çarpımları $144$ olan $7$ çift oluşturur. Sıra gözetilmediğinden $7$ dikdörtgen vardır."
+},
+{
+"id": "10-0224",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerden hangisi doğrudur?",
+"o": [
+"$1$ sayısı asal sayıdır.",
+"$91$ sayısı asal sayıdır.",
+"$100$ sayısının tam sayı bölenlerinin sayısı $18$'dir.",
+"$p$ ve $q$ farklı asal ise $p\\cdot q$ sayısının $3$ tane pozitif böleni vardır.",
+"$2^{3}\\cdot3$ sayısının $4$ tane asal böleni vardır."
+],
+"c": 2,
+"a": "$100=2^{2}\\cdot5^{2}$'nin pozitif bölen sayısı $3\\cdot3=9$, tam sayı bölen sayısı $18$'dir. $91=7\\cdot13$ asal değildir; $2^{3}\\cdot3$'ün asal bölenleri $2$ ve $3$'tür; $1$ asal değildir; $pq$'nun $4$ böleni vardır."
+},
+{
+"id": "10-0279",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "Üç basamaklı $\\overline{2a4}$ sayısı $9$ ile tam bölünebildiğine göre bu sayının kaç tane pozitif böleni vardır?",
+"o": [
+"$4$",
+"$3$",
+"$6$",
+"$24$",
+"$12$"
+],
+"c": 4,
+"a": "Rakamlar toplamı $6+a$, $9$'un katı olmalı: $a=3$, sayı $234$. $234=2\\cdot3^{2}\\cdot13$ olduğundan pozitif bölen sayısı $(1+1)(2+1)(1+1)=12$."
+},
+{
+"id": "10-0330",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$a$ ve $b$ doğal sayıları için $a+b=10$'dur. $2^a\\cdot3^b$ sayısının pozitif bölen sayısı en çok kaç olabilir?",
+"o": [
+"$36$",
+"$25$",
+"$35$",
+"$11$",
+"$12$"
+],
+"c": 0,
+"a": "Bölen sayısı $(a+1)(b+1)=(a+1)(11-a)=36-(a-5)^2$ olur. $a=5$ için en büyük değer $36$'dır."
+},
+{
+"id": "10-0547",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$a$ pozitif tam sayı ve $f(a)$, $6^a$ sayısının pozitif bölen sayısıdır. $20<f(a)<100$ koşulunu sağlayan kaç farklı $a$ vardır?",
+"o": [
+"$6$",
+"$39$",
+"$8$",
+"$79$",
+"$5$"
+],
+"c": 4,
+"a": "$6^a=2^a\\cdot 3^a$ olduğundan $f(a)=(a+1)^2$. $20<(a+1)^2<100$ ise $5\\le a+1\\le 9$, yani $a$ sayısı $4$'ten $8$'e kadar $5$ değer alır."
+},
+{
+"id": "10-0548",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$720$ sayısının pozitif tam sayı bölenlerinden kaç tanesi $6$ ile tam bölünmez?",
+"o": [
+"$10$",
+"$6$",
+"$16$",
+"$30$",
+"$14$"
+],
+"c": 4,
+"a": "$720=2^4\\cdot 3^2\\cdot 5$ olup $30$ böleni vardır. $6$ ile bölünenler $6\\cdot k$ biçimindedir ve $k$, $120$'nin $16$ böleninden biridir. $30-16=14$."
+},
+{
+"id": "10-0811",
+"konu": "10.3.1",
+"zorluk": 2,
+"s": "$f(x)=(x-2)^2-9$ fonksiyonu veriliyor. $f(n)$'yi bir asal sayı yapan $n$ tam sayılarının çarpımı kaçtır?",
+"o": [
+"$6$",
+"$-12$",
+"$12$",
+"$7$",
+"$-5$"
+],
+"c": 1,
+"a": "$f(n)=(n-5)(n+1)$ olur. Çarpımın asal olması için çarpanlardan biri $1$ ya da $-1$ olmalıdır. $n=6$ ve $n=-2$ için $f(n)=7$; $n=4$ ve $n=0$ için $f(n)=-5$'tir. Çarpım $6\\cdot(-2)=-12$."
+},
+{
+"id": "10-0043",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "Pozitif bölenlerinin sayısı $15$ olan en küçük doğal sayı kaçtır?",
+"o": [
+"$225$",
+"$324$",
+"$144$",
+"$400$",
+"$1024$"
+],
+"c": 2,
+"a": "$15=5\\cdot 3$ olduğundan $n=p^{4}q^{2}$ biçimindedir. En küçük değer $2^{4}\\cdot 3^{2}=144$ olur."
+},
+{
+"id": "10-0044",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "$3600$ sayısının pozitif bölenlerinden kaç tanesi tam karedir?",
+"o": [
+"$8$",
+"$10$",
+"$12$",
+"$15$",
+"$45$"
+],
+"c": 2,
+"a": "$3600=2^{4}\\cdot 3^{2}\\cdot 5^{2}$ olur. Tam kare bölenlerin üsleri çift olmalıdır: $3\\cdot 2\\cdot 2=12$."
+},
+{
+"id": "10-0126",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "Pozitif bölenlerinin sayısı $12$ olan en küçük doğal sayı kaçtır?",
+"o": [
+"$48$",
+"$72$",
+"$60$",
+"$84$",
+"$96$"
+],
+"c": 2,
+"a": "$12=3\\cdot 2\\cdot 2$ olduğundan en küçük sayı $2^{2}\\cdot 3\\cdot 5=60$ biçimindedir. Diğer biçimler: $2^{5}\\cdot 3=96$, $2^{3}\\cdot 3^{2}=72$, $2^{11}$ daha büyüktür."
+},
+{
+"id": "10-0137",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "$a$ ve $b$ pozitif tam sayılar ve $a>b$ olmak üzere $n=2^{a}\\cdot 3^{b}$ sayısının tam $20$ tane pozitif böleni vardır. $n<1000$ olduğuna göre $n$ kaçtır?",
+"o": [
+"$648$",
+"$1536$",
+"$432$",
+"$576$",
+"$864$"
+],
+"c": 2,
+"a": "$(a+1)(b+1)=20$ ve $a>b\\ge 1$ olduğundan $(a,b)=(4,3)$ veya $(9,1)$. $2^{9}\\cdot 3=1536>1000$ olduğundan $n=2^{4}\\cdot 3^{3}=432$."
+},
+{
+"id": "10-0138",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "$15$'in katı olan ve tam olarak $16$ tane pozitif böleni bulunan en küçük doğal sayı kaçtır?",
+"o": [
+"$60$",
+"$150$",
+"$180$",
+"$210$",
+"$120$"
+],
+"c": 4,
+"a": "$16=2\\cdot2\\cdot2\\cdot2=4\\cdot2\\cdot2$ ve sayı $3\\cdot5$'e bölünmelidir. $2\\cdot3\\cdot5\\cdot7=210$ ve $2^{3}\\cdot3\\cdot5=120$ olur ($(3+1)\\cdot2\\cdot2=16$); en küçüğü $120$'dir."
+},
+{
+"id": "10-0225",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "Üç basamaklı ve tam olarak $10$ tane pozitif böleni olan en büyük doğal sayı kaçtır?",
+"o": [
+"$976$",
+"$512$",
+"$625$",
+"$891$",
+"$992$"
+],
+"c": 0,
+"a": "$(a+1)(b+1)=10$ için sayı $p^{9}$ ya da $p^{4}q$ biçimindedir. $p^{4}q$ için $2^{4}q<1000$ ve $q$ asal olmalı: $q\\le62$ olduğundan en büyük asal $61$, sayı $976$. $3^{4}q$ ile en çok $891$, $2^{9}=512$ olur. En büyüğü $976$'dır."
+},
+{
+"id": "10-0226",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "Tam olarak $21$ tane pozitif böleni olan en küçük doğal sayı ile tam olarak $14$ tane pozitif böleni olan en küçük doğal sayının farkı kaçtır?",
+"o": [
+"$7616$",
+"$882$",
+"$2724$",
+"$768$",
+"$384$"
+],
+"c": 4,
+"a": "$21=3\\cdot7$ ise en küçük sayı $2^{6}\\cdot3^{2}=576$ (büyük üs küçük asala). $14=2\\cdot7$ ise $2^{6}\\cdot3=192$ ($2^{13}=8192$ daha büyüktür). Fark $576-192=384$."
+},
+{
+"id": "10-0331",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "İki kenarının uzunlukları cm cinsinden aralarında asal tam sayılar, bu kenarlar arasındaki açı $150^\\circ$ ve alanı $63$ cm$^2$ olan birbirine eş olmayan kaç üçgen vardır?",
+"o": [
+"$8$",
+"$18$",
+"$4$",
+"$9$",
+"$3$"
+],
+"c": 2,
+"a": "$\\dfrac{1}{2}ab\\sin150^\\circ=63$ ise $ab=252=2^2\\cdot3^2\\cdot7$. Aralarında asal çiftler $(1,252)$, $(4,63)$, $(7,36)$, $(9,28)$ olmak üzere $4$ tanedir."
+},
+{
+"id": "10-0437",
+"konu": "10.3.1",
+"zorluk": 3,
+"s": "$a$ pozitif tam sayı olmak üzere $f(x)=\\dfrac{a}{x}$ grafiği üzerinde iki koordinatı da tam sayı olan tam $18$ nokta vardır. $a$ en az kaçtır?",
+"o": [
+"$18$",
+"$256$",
+"$180$",
+"$36$",
+"$100$"
+],
+"c": 3,
+"a": "Her tam sayı bölen bir nokta verir; yarısı pozitiftir. $a$'nın $9$ pozitif böleni olmalıdır. $2^8=256$ ile $2^2\\cdot3^2=36$'dan küçüğü $36$'dır."
+}
+]

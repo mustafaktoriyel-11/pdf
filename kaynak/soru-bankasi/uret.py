@@ -10,7 +10,7 @@ for t,(z,l) in enumerate(c['T']):
     o+=f'<h3 class="mfs-h">Test {t+1} <span>{z}</span></h3>\n'
     for k,i in enumerate(l):
         q=c['Q'][i]; h='ABCDE'[q['c']]; assert len(q['o'])==5==len(set(q['o'])),i
-        tip='kisa' if all(map(kisa,q['o'])) else 'uzun'; f=sekil(q,c)
+        tip='kisa' if all(map(kisa,q['o'])) and i not in c.get('UZUN',()) else 'uzun'; f=sekil(q,c)
         o+=(f'<section class="mfs-q" id="s{i}" data-t="{t}" data-c="{q["c"]}">\n<p class="mfs-n">Soru {k+1}</p>\n<div class="mfs-s">{cev(q["s"])}</div>\n'+(f'<div class="mfs-f">{f}</div>\n' if f else '')
           +f'<div class="mfs-o {tip}">'+''.join(f'<button type="button" class="mfs-b"><b>{"ABCDE"[j]}</b><span>{cev(v)}</span></button>' for j,v in enumerate(q['o']))+'</div>\n<p class="mfs-d" role="status"></p>\n'
           +f'<details class="mfs-c"><summary>Çözümü göster</summary><div>{cev(q["a"])} <strong>Cevap: {h}</strong></div></details>\n</section>\n')

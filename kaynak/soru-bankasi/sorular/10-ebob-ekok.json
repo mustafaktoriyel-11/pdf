@@ -1,0 +1,579 @@
+[
+{
+"id": "10-0045",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$48$ ile $72$ sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"$24$",
+"$12$",
+"$16$",
+"$36$",
+"$144$"
+],
+"c": 0,
+"a": "$48=2^{4}\\cdot 3$ ve $72=2^{3}\\cdot 3^{2}$ olur. Ortak asal çarpanların en küçük üsleri: $2^{3}\\cdot 3=24$."
+},
+{
+"id": "10-0046",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$12$, $18$ ve $30$ sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"$180$",
+"$90$",
+"$120$",
+"$360$",
+"$540$"
+],
+"c": 0,
+"a": "$12=2^{2}\\cdot 3$, $18=2\\cdot 3^{2}$, $30=2\\cdot 3\\cdot 5$. En büyük üsler alınır: $2^{2}\\cdot 3^{2}\\cdot 5=180$."
+},
+{
+"id": "10-0139",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "Aşağıdaki sayı ikililerinden hangisi aralarında asaldır?",
+"o": [
+"$18$ ve $27$",
+"$12$ ve $35$",
+"$21$ ve $49$",
+"$24$ ve $40$",
+"$15$ ve $45$"
+],
+"c": 1,
+"a": "Aralarında asal sayıların EBOB'u $1$ olur. $\\text{EBOB}(12,35)=1$; diğer ikililerin EBOB'u sırasıyla $9$, $7$, $8$ ve $15$ olduğundan aralarında asal değildir."
+},
+{
+"id": "10-0140",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$24$ sayısının pozitif bölenleri $1,2,3,4,6,8,12,24$; $36$ sayısının pozitif bölenleri $1,2,3,4,6,9,12,18,36$'dır. Bu iki sayının ortak pozitif bölenlerinin sayısı kaçtır?",
+"o": [
+"$4$",
+"$5$",
+"$8$",
+"$6$",
+"$12$"
+],
+"c": 3,
+"a": "Her iki listede de bulunanlar $1,2,3,4,6,12$ olup $6$ tanedir. En büyüğü $12$ olduğundan $\\text{EBOB}(24,36)=12$ olur."
+},
+{
+"id": "10-0141",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "Bir fener $6$ saniyede, diğer bir fener $10$ saniyede bir yanıp sönmektedir. İkisi aynı anda yanıp söndükten sonraki ilk $2$ dakika içinde, başlangıç anı sayılmadan ($120$. saniye dahil), kaç kez birlikte yanıp sönerler?",
+"o": [
+"$4$",
+"$2$",
+"$3$",
+"$5$",
+"$6$"
+],
+"c": 0,
+"a": "Birlikte yanıp sönme aralığı $\\text{EKOK}(6,10)=30$ saniyedir. $120$ saniyede $30,60,90,120$. saniyelerde olmak üzere $4$ kez birlikte yanıp söner."
+},
+{
+"id": "10-0227",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$2^{3}\\cdot3^{2}\\cdot5$ ve $2^{2}\\cdot3^{4}\\cdot7$ sayılarının EBOB'u kaçtır?",
+"o": [
+"$36$",
+"$6$",
+"$648$",
+"$22680$",
+"$1260$"
+],
+"c": 0,
+"a": "EBOB için yalnız ortak asal çarpanlar ($2$ ve $3$) alınır ve üslerin küçüğü yazılır: $2^{2}\\cdot3^{2}=36$."
+},
+{
+"id": "10-0228",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$a$ ve $b$ pozitif tam sayıları için EBOB$(a,b)=6$ ve $a\\cdot b=360$ ise EKOK$(a,b)$ kaçtır?",
+"o": [
+"$2160$",
+"$354$",
+"$366$",
+"$60$",
+"$10$"
+],
+"c": 3,
+"a": "İki sayının çarpımı, EBOB ile EKOK'un çarpımına eşittir: $360=6\\cdot x$ ise EKOK $x=60$ olur. (Örneğin $a=12$, $b=30$.)"
+},
+{
+"id": "10-0229",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "Ardışık iki pozitif tam sayının EKOK'u $156$'dır. Bu sayıların toplamı kaçtır?",
+"o": [
+"$32$",
+"$157$",
+"$55$",
+"$80$",
+"$25$"
+],
+"c": 4,
+"a": "Ardışık sayılar aralarında asaldır; EKOK'ları çarpımlarına eşittir: $n(n+1)=156$. $12\\cdot13=156$ olduğundan sayılar $12$ ve $13$, toplamları $25$'tir."
+},
+{
+"id": "10-0550",
+"konu": "10.3.2",
+"zorluk": 1,
+"s": "$f(x)=4x-10$ fonksiyonu veriliyor. $54$ ile $90$ sayılarının EBOB'u $m$ olduğuna göre $f^{-1}(m)$ kaçtır?",
+"o": [
+"$18$",
+"$2$",
+"$7$",
+"$70$",
+"$62$"
+],
+"c": 2,
+"a": "$54=2\\cdot 3^3$ ve $90=2\\cdot 3^2\\cdot 5$ olduğundan $m=18$'dir. $f^{-1}(18)$ için $4x-10=18$, yani $x=7$."
+},
+{
+"id": "10-0047",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$84$ kırmızı ve $108$ mavi balon, her pakette aynı sayıda kırmızı ve aynı sayıda mavi balon olacak ve hiç balon artmayacak biçimde paketlenecektir. En çok kaç paket yapılabilir?",
+"o": [
+"$6$",
+"$12$",
+"$9$",
+"$18$",
+"$24$"
+],
+"c": 1,
+"a": "Paket sayısı hem $84$'ü hem $108$'i bölmelidir. En çok paket sayısı $\\text{EBOB}(84,108)=12$ olur."
+},
+{
+"id": "10-0048",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Üç zil sırasıyla $8$, $12$ ve $18$ dakikada bir çalmaktadır. Saat $09{:}00$'da birlikte çaldıktan sonra tekrar ilk kez saat kaçta birlikte çalarlar?",
+"o": [
+"09:36",
+"10:00",
+"10:12",
+"10:48",
+"11:12"
+],
+"c": 2,
+"a": "$\\text{EKOK}(8,12,18)=72$ dakika $=1$ saat $12$ dakikadır. $09{:}00$'dan $72$ dakika sonra saat $10{:}12$ olur."
+},
+{
+"id": "10-0049",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$a$ ve $b$ doğal sayıları için $\\text{EBOB}(a,b)=4$, $\\text{EKOK}(a,b)=120$ ve $a=24$ ise $b$ kaçtır?",
+"o": [
+"$5$",
+"$10$",
+"$30$",
+"$40$",
+"$20$"
+],
+"c": 4,
+"a": "$\\text{EBOB}\\cdot\\text{EKOK}=a\\cdot b$ olduğundan $4\\cdot 120=24\\cdot b$ ve $b=20$ bulunur."
+},
+{
+"id": "10-0051",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$84$ cm $\\times$ $60$ cm boyutlarındaki dikdörtgen biçimli bir zemin, kenarları tam sayı cm olan eş kare karolarla boşluk kalmadan döşenecektir. En az kaç karo gerekir?",
+"o": [
+"$12$",
+"$35$",
+"$60$",
+"$70$",
+"$140$"
+],
+"c": 1,
+"a": "Karonun kenarı $84$ ve $60$'ı bölmelidir; karo sayısı en az olsun diye kenar $\\text{EBOB}(84,60)=12$ alınır. Karo sayısı $7\\cdot 5=35$ olur."
+},
+{
+"id": "10-0127",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Uzunlukları $24$ cm, $36$ cm ve $60$ cm olan üç şerit, hiç artık kalmayacak biçimde eşit uzunlukta en az kaç parçaya bölünebilir?",
+"o": [
+"$5$",
+"$6$",
+"$12$",
+"$10$",
+"$15$"
+],
+"c": 3,
+"a": "Parça uzunluğu en çok $\\text{EBOB}(24,36,60)=12$ cm olabilir. Parça sayısı $2+3+5=10$."
+},
+{
+"id": "10-0128",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$30$ ve $45$ sayılarının EKOK'u, EBOB'unun kaç katıdır?",
+"o": [
+"$2$",
+"$3$",
+"$5$",
+"$9$",
+"$6$"
+],
+"c": 4,
+"a": "$\\text{EBOB}(30,45)=15$ ve $\\text{EKOK}(30,45)=90$ olur. $\\dfrac{90}{15}=6$ kat."
+},
+{
+"id": "10-0142",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Boyutları $72$ m ve $90$ m olan dikdörtgen biçimli bir bahçenin çevresine, köşelerde de birer fidan olacak ve komşu iki fidan arasındaki uzaklık birbirine eşit olacak biçimde fidan dikilecektir. En az kaç fidan gerekir?",
+"o": [
+"$9$",
+"$27$",
+"$36$",
+"$54$",
+"$18$"
+],
+"c": 4,
+"a": "Aralık her iki kenarı da bölmelidir; fidan sayısı en az olsun diye aralık $\\text{EBOB}(72,90)=18$ m alınır. Çevre $2(72+90)=324$ m olduğundan $324:18=18$ fidan gerekir."
+},
+{
+"id": "10-0143",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$a$ ve $b$ pozitif tam sayılar olmak üzere aşağıdaki ifadelerden hangisi her zaman doğrudur?",
+"o": [
+"$\\text{EKOK}(a,b)=a\\cdot b$",
+"$\\text{EBOB}(a,b)<a$",
+"$\\text{EBOB}(a,b)$, $\\text{EKOK}(a,b)$ sayısını böler.",
+"$\\text{EKOK}(a,b)>a$",
+"$\\text{EBOB}(a,b)\\cdot\\text{EKOK}(a,b)<a\\cdot b$"
+],
+"c": 2,
+"a": "EBOB, $a$'yı böldüğü için $a$'nın bir katı olan EKOK'u da böler. Karşı örnekler: $(2,4)$ için EKOK $\\neq a\\cdot b$; $(3,3)$ için EBOB $<a$ değil; $(4,2)$ için EKOK $>a$ değil. EBOB$\\cdot$EKOK ise her zaman $a\\cdot b$'ye eşittir."
+},
+{
+"id": "10-0144",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Şekilde $0$'dan $36$'ya kadar olan sayı doğrusu üzerinde, $4$'ün katları üstteki doğruda turuncu, $6$'nın katları alttaki doğruda mavi noktalarla gösterilmiştir. Üst ve alt doğrudaki noktalar eşit uzaklıkla çizilmiştir. Aynı sayıya karşılık gelen iki noktanın bulunduğu, $0$ dışındaki sayıların sayısı kaçtır?",
+"o": [
+"$2$",
+"$4$",
+"$5$",
+"$3$",
+"$6$"
+],
+"c": 3,
+"a": "Hem $4$'ün hem $6$'nın katı olan sayılar $\\text{EKOK}(4,6)=12$'nin katlarıdır. $0$ ile $36$ arasında $12,24,36$ olmak üzere $3$ sayı vardır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"10\" y1=\"40\" x2=\"226\" y2=\"40\" stroke=\"#9AA3C7\" stroke-width=\"1\"/><line x1=\"10\" y1=\"75\" x2=\"226\" y2=\"75\" stroke=\"#9AA3C7\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"34\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"58\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"82\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"106\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"130\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"154\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"178\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"202\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"226\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\"/><circle cx=\"10\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"46\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"82\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"118\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"154\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"190\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><circle cx=\"226\" cy=\"75\" r=\"3.5\" fill=\"#1E3BD6\"/><text x=\"10\" y=\"22\" font-size=\"12\" fill=\"#FF8A1F\">4'ün katları</text><text x=\"10\" y=\"102\" font-size=\"12\" fill=\"#1E3BD6\">6'nın katları</text><text x=\"10\" y=\"122\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"226\" y=\"122\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#141B3F\">36</text></svg>"
+},
+{
+"id": "10-0230",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Boyutları $72$ cm, $48$ cm ve $120$ cm olan dikdörtgenler prizması biçimli bir blok, hiç boşluk ve artık kalmayacak biçimde eş küplere ayrılacaktır. En az kaç küp elde edilir?",
+"o": [
+"$10$",
+"$720$",
+"$24$",
+"$240$",
+"$30$"
+],
+"c": 4,
+"a": "En az küp için küpler en büyük olmalıdır: kenar EBOB$(72,48,120)=24$ cm. Boylara $72\\div24=3$, $48\\div24=2$, $120\\div24=5$ küp sığar. Toplam $3\\cdot2\\cdot5=30$ küp."
+},
+{
+"id": "10-0231",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Tabloda, birbirine geçmiş iki dişlinin diş sayıları verilmiştir. Birbirine değen işaretli dişler ilk kez yeniden aynı konumda değdiğinde iki dişlinin attığı tur sayılarının toplamı kaçtır?",
+"o": [
+"$180$",
+"$12$",
+"$15$",
+"$4$",
+"$7$"
+],
+"c": 4,
+"a": "İşaretli dişler, $45$ ve $60$'ın EKOK'u olan $180$ diş geçildiğinde yeniden aynı konuma gelir. $A$ dişlisi $180\\div45=4$, $B$ dişlisi $180\\div60=3$ tur atar. Toplam $4+3=7$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Dişli</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Diş sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text></svg>"
+},
+{
+"id": "10-0232",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Bir pistte üç koşucu aynı anda, aynı yönde ve başlangıç çizgisinden koşmaya başlıyor. Tabloda her birinin bir turu tamamlama süresi verilmiştir. Üçü başlangıç çizgisinde ilk kez yeniden bir araya geldiğinde Veli kaç tur atmış olur?",
+"o": [
+"$10$",
+"$1080$",
+"$18$",
+"$12$",
+"$15$"
+],
+"c": 3,
+"a": "Yeniden bir araya gelme süresi, $72$, $90$ ve $108$'in EKOK'udur: $1080$ saniye. Veli bu sürede $1080\\div90=12$ tur atar.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Koşucu</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tur süresi (sn)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ali</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Veli</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Can</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">108</text></svg>"
+},
+{
+"id": "10-0233",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Bir kutudaki bilyelerden $7$ tanesi alınırsa kalan bilyeler $12$'şerli, $15$'erli ve $20$'şerli gruplara hiç artmayacak biçimde ayrılabilmektedir. Kutudaki bilye sayısı $500$'den çok, $600$'den az olduğuna göre kutuda kaç bilye vardır?",
+"o": [
+"$547$",
+"$607$",
+"$533$",
+"$540$",
+"$487$"
+],
+"c": 0,
+"a": "Kalan sayı $12$, $15$ ve $20$'nin EKOK'u olan $60$'ın katıdır. $500$ ile $600$ arasındaki tek $60$ katı $540$'tır. Alınan $7$ bilye geri eklenirse $540+7=547$ bulunur."
+},
+{
+"id": "10-0234",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "$A=2^{a}\\cdot3^{2}\\cdot5$ ve $B=2^{3}\\cdot3^{b}\\cdot7$ sayıları için EBOB$(A,B)=36$ ve EKOK$(A,B)=2^{3}\\cdot3^{4}\\cdot5\\cdot7$ olduğuna göre $a+b$ kaçtır?",
+"o": [
+"$8$",
+"$5$",
+"$4$",
+"$7$",
+"$6$"
+],
+"c": 4,
+"a": "EBOB'da $2$'nin üssü küçük olandır: $\\min(a,3)=2$ ise $a=2$. EKOK'ta $3$'ün üssü büyük olandır: $\\max(2,b)=4$ ise $b=4$. $a+b=6$."
+},
+{
+"id": "10-0332",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Şekildeki dik üçgende $\\tan\\alpha=\\dfrac{5}{12}$'dir. Dik kenar uzunlukları cm cinsinden tam sayılar ve EKOK'ları $360$ ise hipotenüs kaç cm'dir?",
+"o": [
+"$78$",
+"$390$",
+"$72$",
+"$180$",
+"$102$"
+],
+"c": 0,
+"a": "Dik kenarlar $5k$ ve $12k$'dir. $5$ ile $12$ aralarında asal olduğundan EKOK$=60k=360$, $k=6$. Hipotenüs $13k=78$ cm.",
+"sekil": "<svg viewBox=\"0 0 216 116\"><line x1=\"24\" y1=\"92\" x2=\"192\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"92\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"24\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 59 92 A 35 35 0 0 0 56.3 78.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><polyline points=\"184,92 184,84 192,84\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"70.2\" y=\"84.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">α</text></svg>"
+},
+{
+"id": "10-0333",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Uzunlukları $72$ cm ve $120$ cm olan iki çubuk, artık kalmadan eşit ve olabildiğince uzun parçalara kesiliyor. Bu parçalardan ikisi, aralarında $150^\\circ$ açı bulunan iki kenar olacak biçimde bir üçgen kuruluyor. Üçgenin alanı kaç cm$^2$ olur?",
+"o": [
+"$144$",
+"$144\\sqrt{3}$",
+"$288$",
+"$36$",
+"$576$"
+],
+"c": 0,
+"a": "Parça uzunluğu EBOB$(72,120)=24$ cm'dir. Alan $\\dfrac{1}{2}\\cdot24\\cdot24\\cdot\\sin150^\\circ=144$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 204.8 88\"><line x1=\"96.8\" y1=\"64\" x2=\"180.8\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.8\" y1=\"64\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"96.8\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 112.2 64 A 15.4 15.4 0 0 0 83.5 56.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"96.8\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"86.8\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"180.8\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"190.8\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"129\" y=\"60.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">150°</text></svg>"
+},
+{
+"id": "10-0438",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Şekildeki $ABC$ dik üçgeni biçimindeki parkta $|AB|=35$ m ve $\\tan C=\\dfrac{5}{12}$'dir. Köşelere de gelmek üzere çevreye eşit ve tam sayı metre aralıklarla en az kaç fidan dikilir?",
+"o": [
+"$210$",
+"$31$",
+"$30$",
+"$7$",
+"$17$"
+],
+"c": 2,
+"a": "$|BC|=84$, $|AC|=91$ m'dir. En büyük aralık EBOB$(35,84,91)=7$ m. Fidan sayısı $\\dfrac{210}{7}=30$.",
+"sekil": "<svg viewBox=\"0 0 283.2 144\"><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"120\" x2=\"259.2\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"259.2\" y1=\"120\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"24,112 32,112 32,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"259.2\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"269.2\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "10-0439",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Dik kenarları $6$ cm ve $8$ cm olan eş dik üçgen biçimli karolardan ikisi şekildeki gibi bir dikdörtgen oluşturuyor. Bu dikdörtgenler döndürülmeden, boşluksuz dizilerek yapılabilecek en küçük karede kaç karo bulunur?",
+"o": [
+"$4$",
+"$96$",
+"$7$",
+"$12$",
+"$24$"
+],
+"c": 4,
+"a": "Kenar EKOK$(6,8)=24$ cm'dir. Alanı $576$ cm$^2$, bir karonun alanı $24$ cm$^2$; $576\\div24=24$ karo.",
+"sekil": "<svg viewBox=\"0 0 272 214\"><line x1=\"24\" y1=\"190\" x2=\"248\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"190\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"190\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "10-0549",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "İki pozitif tam sayının farkı, bu sayıların EBOB'una eşittir. EBOB'ları $6$, EKOK'ları $180$ olduğuna göre küçük sayı kaçtır?",
+"o": [
+"$5$",
+"$33$",
+"$36$",
+"$30$",
+"$66$"
+],
+"c": 3,
+"a": "Sayılar $a$ ve $a+6$'dır. EBOB ile EKOK'un çarpımı sayıların çarpımına eşittir: $a(a+6)=1080$, $(a+3)^2=1089$. $a>0$ olduğundan $a=30$."
+},
+{
+"id": "10-0719",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Bir üçgenin iki kenarının cm cinsinden uzunlukları tam sayıdır; EBOB'ları $12$, EKOK'ları $72$'dir. Bu kenarlar arasındaki açı $30^\\circ$ ise alan kaç cm$^2$'dir?",
+"o": [
+"$216$",
+"$216\\sqrt3$",
+"$864$",
+"$108$",
+"$432$"
+],
+"c": 0,
+"a": "Kenarların çarpımı EBOB ile EKOK'un çarpımına eşittir: $12\\cdot 72=864$. Alan $\\dfrac12\\cdot 864\\cdot\\dfrac12=216$."
+},
+{
+"id": "10-0812",
+"konu": "10.3.2",
+"zorluk": 2,
+"s": "Koordinat düzleminde $A(-6,\\,5)$ ve $B(30,\\,59)$ veriliyor. $[AB]$, bütün bölme noktalarının iki koordinatı da tam sayı olacak biçimde eş parçalara ayrılacaktır. En çok kaç eş parça elde edilir?",
+"o": [
+"$17$",
+"$9$",
+"$18$",
+"$108$",
+"$6$"
+],
+"c": 2,
+"a": "Koordinat farkları $36$ ve $54$'tür. Parça sayısı ikisini de bölmelidir; en çok EBOB$(36,54)=18$ olur."
+},
+{
+"id": "10-0050",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a>b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için $\\text{EBOB}(a,b)=12$ ve $a+b=96$ ise $a-b$ farkı en çok kaç olabilir?",
+"o": [
+"$24$",
+"$48$",
+"$60$",
+"$72$",
+"$84$"
+],
+"c": 3,
+"a": "$a=12m$, $b=12n$ ve $m+n=8$, $\\text{EBOB}(m,n)=1$ olmalıdır. $(m,n)\\in\\{(7,1),(5,3)\\}$. Fark $12(7-1)=72$ ve $12(5-3)=24$; en büyüğü $72$."
+},
+{
+"id": "10-0052",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$n$ pozitif tam sayı olmak üzere $\\text{EKOK}(n,12)=60$ ise $n$ kaç farklı değer alır?",
+"o": [
+"$6$",
+"$4$",
+"$5$",
+"$7$",
+"$8$"
+],
+"c": 0,
+"a": "$n$, $60$'ın böleni ve $5$'in katı olmalıdır: $n\\in\\{5,10,15,20,30,60\\}$. Hepsinde $\\text{EKOK}(n,12)=60$ olduğundan $6$ değer vardır."
+},
+{
+"id": "10-0145",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için $\\text{EBOB}(a,b)=4$ ve $\\text{EKOK}(a,b)=240$ ise kaç farklı $(a,b)$ ikilisi vardır?",
+"o": [
+"$6$",
+"$4$",
+"$3$",
+"$5$",
+"$2$"
+],
+"c": 1,
+"a": "$a=4m$, $b=4n$ ve $\\text{EBOB}(m,n)=1$ yazılır; $a\\cdot b=\\text{EBOB}\\cdot\\text{EKOK}$ olduğundan $m\\cdot n=60$. $m<n$ ve aralarında asal olan çiftler $(1,60),(3,20),(4,15),(5,12)$; $(2,30)$ ve $(6,10)$ ortak çarpan içerdiğinden uygun değildir. Cevap $4$."
+},
+{
+"id": "10-0146",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a$ ve $b$ pozitif tam sayıları için $\\text{EKOK}(a,b)$, $\\text{EBOB}(a,b)$'nin $20$ katıdır. $a+b=36$ ise $a\\cdot b$ kaçtır?",
+"o": [
+"$320$",
+"$180$",
+"$405$",
+"$576$",
+"$720$"
+],
+"c": 0,
+"a": "$\\text{EBOB}=g$, $a=gm$, $b=gn$ olsun; $\\text{EKOK}=gmn=20g$ olduğundan $mn=20$, $m,n$ aralarında asaldır: $(1,20)$ veya $(4,5)$. $g(m+n)=36$ yalnızca $(4,5)$ ve $g=4$ için sağlanır; $a,b=16,20$ ve $a\\cdot b=320$."
+},
+{
+"id": "10-0235",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için EBOB$(a,b)=6$ ve EKOK$(a,b)=360$ ise $a+b$ toplamı en az kaçtır?",
+"o": [
+"$138$",
+"$366$",
+"$102$",
+"$96$",
+"$114$"
+],
+"c": 2,
+"a": "$a=6x,\\ b=6y$ ve $x,y$ aralarında asaldır; EKOK$=6xy=360$ ise $xy=60$. Aralarında asal çiftler $(1,60),(3,20),(4,15),(5,12)$. Toplam $6(x+y)$ en küçük $x+y=17$ iken $102$ olur: $a=30,\\ b=72$."
+},
+{
+"id": "10-0236",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için EKOK$(a,b)-$EBOB$(a,b)=132$ ve $a+b=84$ ise $a\\cdot b$ kaçtır?",
+"o": [
+"$864$",
+"$1440$",
+"$1728$",
+"$1280$",
+"$1568$"
+],
+"c": 2,
+"a": "EBOB$=d$ ise $a=dx,\\ b=dy$ ($x,y$ aralarında asal) ve EKOK$=dxy$. $d(xy-1)=132$, $d(x+y)=84$; $d$, $12$'yi böler. $d=12$ için $xy=12$, $x+y=7$: $x=3,\\ y=4$. $a=36,\\ b=48$ ve $a\\cdot b=1728$."
+},
+{
+"id": "10-0280",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$f(n)=$ EBOB$(n,36)$ olsun, $g(n)$ de $n$ sayısının $5$ ile bölümünden kalanı göstersin. $f(n)=6$ ve $g(n)=3$ koşullarını sağlayan en küçük üç basamaklı $n$ sayısı kaçtır?",
+"o": [
+"$108$",
+"$103$",
+"$198$",
+"$138$",
+"$168$"
+],
+"c": 3,
+"a": "EBOB$(n,36)=6$ için $n=6k$ ve $k$, $6$ ile aralarında asal olmalı. $5$ ile bölümünden kalan $3$ ise $n=6k$ için $n$ sayıları $108,\\ 138,\\ 168,\\ 198,\\dots$ ($30$ arayla). $108$'de EBOB $36$, $138=6\\cdot23$'te EBOB $6$ olur. İstenen sayı $138$."
+},
+{
+"id": "10-0334",
+"konu": "10.3.2",
+"zorluk": 3,
+"s": "$a$ ve $b$ pozitif tam sayıları için $a+b=60$ ve EBOB$(a,b)=6$'dır. $a\\cdot b$ çarpımı en çok kaç olabilir?",
+"o": [
+"$864$",
+"$900$",
+"$324$",
+"$21$",
+"$756$"
+],
+"c": 4,
+"a": "$a=6m$, $b=6n$, $m+n=10$ ve $m,n$ aralarında asal. Uygun çiftler $(1,9)$ ve $(3,7)$'dir. En büyük çarpım $18\\cdot42=756$."
+}
+]
