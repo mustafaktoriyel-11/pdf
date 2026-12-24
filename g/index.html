@@ -7,9 +7,9 @@
 <meta name="description" content="Konu anlatımı PDF'ini tarayıcıda oku.">
 <meta name="theme-color" content="#141B3F">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="../css/site.css?v=241224">
-<link rel="stylesheet" href="../css/goruntule.css?v=241224">
-<script>try{var q=new URLSearchParams(location.search),h=document.documentElement,g=q.get('gom')==='1',t=g&&q.get('gece')?q.get('gece'):localStorage.getItem('mf-tema');if(t==='gece'||t==='dark'||t==='1')h.classList.add('mf-gece');if(g)h.classList.add('gom');if(localStorage.getItem('mf-pdf-renk')==='koyu')h.classList.add('pdf-koyu');}catch(e){}</script>
+<link rel="stylesheet" href="../css/site.css?v=241224b">
+<link rel="stylesheet" href="../css/goruntule.css?v=241224b">
+<script>try{var q=new URLSearchParams(location.search),h=document.documentElement,g=q.get('gom')==='1',t=g?q.get('gece'):localStorage.getItem('mf-tema');if(t==='gece'||t==='dark'||t==='1')h.classList.add('mf-gece');if(g)h.classList.add('gom');if(localStorage.getItem('mf-pdf-renk')==='koyu')h.classList.add('pdf-koyu');}catch(e){}</script>
 </head>
 <body class="gor">
 <header class="ust ar" id="ar">
@@ -47,6 +47,6 @@
   <div class="gor-sayfalar" id="sayfalar"></div>
   <div class="hata" id="hata" hidden></div>
 </main>
-<script src="../js/goruntule.js?v=241224" type="module"></script>
+<script src="../js/goruntule.js?v=241224b" type="module"></script>
 </body>
 </html>

@@ -23,6 +23,7 @@ body.gor{height:100vh;height:100dvh;overflow:hidden}
 .hata h2{margin:0 0 8px;font-weight:900;color:var(--yazi)}
 .hata .dgm{margin:6px 4px 0}
 /* gömme modu */
+html.gom,html.gom.mf-gece{color-scheme:only light}
 html.gom body{background:transparent}
 html.gom .gor-kap{padding:8px 6px 16px}
 html.gom .ar{position:relative}
