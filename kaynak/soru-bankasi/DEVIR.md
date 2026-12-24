@@ -4,6 +4,7 @@ Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriy
 Örnek (yayında, tasarımı onaylı): https://www.mustafaktoriyel.com/2026/12/9-sinif-mutlak-deger-sorulari.html
 
 ## Mustafa'nın kararları
+- **24 Aralık: Soruları baştan ÇÖZME, yeniden denetleme.** Hepsi modüle girerken çözülüp denetlendi. Bu iş kopyalamadır, az kota harcamalı.
 - Tasarım onaylandı: ekranda tek soru, 10'arlık testler, numara şeridi, sonuç, "yanlışlarımı tekrar çöz", listeleme. **Tasarımı yeniden açma.**
 - Tarihi gelmemiş (`ilk`) sorular da konur; oyunu bozacağı itirazı yersiz.
 - PDF değil, web yazısı. Modüle (odak deposu) dokunulmaz, sorular yalnızca kopyalanır.
@@ -16,26 +17,29 @@ Mustafa'nın MF Odak "Matematiğin İzinde" sorularını konu konu mustafaktoriy
 - `git clone --depth 1 https://github.com/mustafaktoriyel-11/odak /tmp/odak`
 - Kabuk siteye erişemez (403), canlı kontrol WebFetch ile (`?x=1` ekleyerek).
 
-## Bir konunun adımları (`kaynak/soru-bankasi/` içinde)
-1. `python3 cek.py 9.2.1 9-dogrusal-fonksiyon` → soruları kopyalar, `konular/<ad>.py` taslağını açar. 70'ten kalabalık konu: `... 1/2` ve `... 2/2`, iki ayrı adla.
-2. `/tmp/dene/<ad>.txt` dosyasını oku, **her soruyu kendin çöz**, cevabı karşılaştır. `<ad>-sekiller.png` görüntüsüne bak: şekil soruyla uyuşuyor mu, yazı çizgiye biniyor mu.
-3. `konular/<ad>.py` dosyasını doldur. Örnek: `konular/9-mutlak-deger.py`.
-   - `TESTLER` hazır bölünmüş gelir; aynı kalıbın art arda gelmesini boz.
-   - Kapsam dışı ya da tekrar soru: `TESTLER`'den çıkar, `CIKAR`'a sebebiyle yaz. Yerine `EK` ile yeni soru (id: `9-y002` gibi, `$...$` yazımı).
-   - Yanlış ya da belirsiz soru: `DUZELT` ile düzelt, Mustafa'ya söyle (modülde de düzeltilmesi gerekir, onu sen yapma).
-   - Sıkışık grafik: `SEKIL`'e `G(...)` ile yeniden çiz. Diğer şekiller modülden gelir, gece moduna kendiliğinden uyar.
-   - `ANLATIM`: konunun sitedeki yazısı (adresler `kaynak/sinif-sayfalari/uret.py` içindeki `K`). Yoksa `None`.
-   - `HATIRLATMA`: 3-5 kısa kural, `$...$` ile.
-4. `python3 uret.py <ad>` sonra `python3 dene.py <ad>` → `TAMAM` demeli. `-test1.png`, zor testin görüntüsü ve `-gece1.png`'ye bak.
-5. Mustafa'ya göster: `-test1.png` ile şekilli bir test görüntüsü, kısa liste (konu, soru sayısı, çıkarılan/düzeltilen sorular). Sayfayı artifact yapmaya gerek yok. Onay iste.
-6. Partinin hepsi birden: `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, hiçbir şey yazmaz), onaydan sonra aynı komut `--yayinla` ile. Yazıları açar, sınıf sayfasındaki "Soru bankası" kartlarını ekler, main'i eşitler. Her satır `TAMAM` olmalı.
-7. WebFetch ile bir yazıya ve sınıf sayfasına bak. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console'da dizine ekleyecek).
+## Bir partinin adımları (`kaynak/soru-bankasi/` içinde)
+Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
+1. Her konu için `python3 cek.py 10.3.1 10-asal-carpanlar` → soruları kopyalar, testlere bölünmüş `konular/<ad>.py` taslağını açar. 70'ten kalabalık konu: `... 1/2` ve `... 2/2`, iki ayrı adla.
+2. `python3 tara.py <ad1> <ad2> <ad3>` → yalnız riskli soruları listeler, yalnız bunlara bak:
+   - ARALIK: "hangi aralıkta" kökünde başka bir şık doğru aralığın içinde kalıyorsa iki doğru vardır; `DUZELT` ile kökü "en geniş aralık ... hangisidir?" yap.
+   - ALGORİTMA: 9.5.1 ve 10.5.2 dışındaki konularda `TESTLER`'den çıkar, `CIKAR`'a sebebiyle yaz.
+   - KOPYA?: sayılar dışında aynı kök; gerçekten aynıysa birini çıkar.
+3. **Tek bir Haiku ajanı** üç taslağın boş alanlarını doldurur. Ona örnek olarak yalnız `konular/9-sayi-kumeleri.py`'nin baş kısmını ver; soru çözdürme.
+   - `TARIH` o günkü yıl/ay. `BASLIK` "<n>. Sınıf <Konu> Soruları ve Çözümleri". `ADRES` Türkçe harfsiz, en çok 39 harf. `KART` soru ve test sayıları gerçek sayıyla tutmalı (soru çıkarıldıysa düzelt).
+   - `ANLATIM`: adresler `kaynak/sinif-sayfalari/uret.py` içindeki `K`; uygun yazı yoksa `None`.
+   - `YAZILI`: konu 2. yazılı kapsamındaysa örnekteki cümle, bağlantıdaki sınıf numarası değişir (`P(n)`); değilse boş.
+   - `HATIRLATMA`: 3-5 kısa kural, `$...$` ile. Bunları ana model okur; yeni yazılan tek metin budur.
+4. `python3 uret.py <ad>` ve `python3 dene.py <ad>` → `TAMAM` demeli. 320 genişlikte tek tük taşma önemsiz.
+5. Ana model konu başına bir görüntüye bakar: en çok şekilli test (`/tmp/dene/<ad>-test<k>.png`). Çizgiye binen, okunmayan yazı varsa `SEKIL` ile düzelt; küçük kusuru bırak.
+6. Mustafa'ya iki görüntü ve kısa liste (konu, soru sayısı, çıkarılan/düzeltilen). Onay iste.
+7. `python3 yayin.py <ad1> <ad2> <ad3>` (deneme, siteye yazmaz), onaydan sonra aynı komut `--yayinla` ile. Her satır `TAMAM` olmalı.
+8. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console).
+
+## Blogger yazı açma sınırı
+24 Aralık'ta 6. yazıda 429 (`rateLimitExceeded`) geldi; aynı gün başka oturum da yazı açıyordu. **Günde bir parti (3 yazı) yayınla.** 429 gelirse zorlama: açılanlar kalır, ertesi gün aynı `yayin.py ... --yayinla` komutu açılmış olanları `ATLANDI` diye geçer. O arada sınıf sayfasında ölü kart kalmasın diye açılamayanın `blogger/yazilar/` HTML'ini sil, komutu yalnız açılanlarla çalıştır.
 
 ## Modülde de düzeltilecekler (odak deposu, bu işten ayrı)
 - 9-0127, 9-0111, 9-0074, 9-0585: "hangi aralıkta" kökünde birden çok doğru şık var; yeni kökler konu dosyalarındaki `DUZELT`'te.
-
-## İş bölümü (Mustafa, 24 Aralık: kota az gitsin)
-- Haiku soruları cevap anahtarını görmeden çözer; Sonnet konu dosyasını doldurur, şekilleri denetler; ana model yalnız uyuşmayanlara ve son görüntülere bakar.
 
 ## Dikkat
 - "Hangi aralıkta" sorularında alt aralık olan şık da doğru sayılır; kökü "en geniş aralık" yap.
@@ -52,9 +56,9 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | Parti | Konular (no, ad, soru) | Durum |
 |---|---|---|
 | 0 | 9.2.2 mutlak değer 40 | yayında, 23 Aralık |
-| 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | hazır, Mustafa’nın yayın onayını bekliyor (24 Aralık) |
-| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | hazır, yayın onayını bekliyor (24 Aralık) |
-| 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | 2. yazılı |
+| 1 | 9.2.1 dogrusal-fonksiyon 48 · 9.2.3 denklem-esitsizlik-problemleri 44 · 9.3.1 ucgende-aci-kenar 41 | yayında, 24 Aralık |
+| 2 | 9.1.2 araliklar 40 · 9.1.3 sayi-kumeleri 33 · 9.1.4 islem-ozellikleri 41 | 9.1.2 ve 9.1.3 yayında; **9.1.4 onaylı, sınır yüzünden açılamadı**: `python3 yayin.py 9-islem-ozellikleri --yayinla` |
+| 3 | 10.3.1 asal-carpanlar 38 · 10.3.2 ebob-ekok 38 · 10.3.3 bolumden-kalanlar 36 | **sırada** (2. yazılı) |
 | 4 | 10.1.3 ucgenin-alani 38 · 10.1.4 sinus-kosinus-teoremi 37 · 10.4.1 fonksiyonlar 40 | 2. yazılı |
 | 5 | 11.2.2 ozel-dortgenler 40 · 11.2.3 icbukey-disbukey 37 · 11.2.4 disbukey-cokgenler 62 | 2. yazılı |
 | 6 | 11.2.1 dortgenler 71 (iki sayfa) · 11.2.5 cokgen-problemleri 41 · 11.3.1 trigonometrik-fonksiyonlar 62 | 2. yazılı |
@@ -77,3 +81,5 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 23 | 12.6.2 belirli-integral 110 (iki sayfa) | |
 
 Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
+
+5-8. sınıf ve Mezun bu tabloda yok: sitede 5-8 sayfası yok, Mezun soruları zaten 9-12’den seçme. Mustafa istemeden başlama.
