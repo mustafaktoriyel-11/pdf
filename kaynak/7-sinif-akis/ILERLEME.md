@@ -2,3 +2,4 @@
 - sayilar-1: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20; kalan: test 1-2. sayfa sütun altında küçük boşluk.
 - geometrik-nicelikler-1: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - istatistik: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
+- donusum: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
