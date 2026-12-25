@@ -8,3 +8,4 @@
 - Cebirsel İfadeler ve Örüntüler: paket bitti, denetim geçti (20/20; 5 soru tekrar nedeniyle değişti). Kusur: özet 3'teki sayı makinesi 5. sınıf testindekine benziyor.
 - Alan ve Çemberin Uzunluğu: paket bitti; ilk denetçinin kör çözümü kanıtsız sayıldı, ayrı kör çözücü 20/20.
 - Geometrik Şekiller: paket bitti, denetim geçti (20/20; 3 soru tekrar, 3 şekil hatası düzeltildi). Kusur: test 2, 18, 19 özetteki sorulara yakın.
+- YAYINDA (25 Aralık 2026, Mustafa sohbette onayladı): 14 PDF (dosya/6/), 7 Blogger yazısı, liste.json yazi bağlantıları, 6. sınıf sayfası düğmeleri.
