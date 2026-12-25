@@ -1,4 +1,4 @@
-"""AYT Matematik testleri ortak şablonu (mavi tema, iki sütun, sayfada yaklaşık 6 soru).
+"""AYT ve TYT Matematik testleri ortak şablonu (TYT için Test(..., sinav='TYT')) (mavi tema, iki sütun, sayfada yaklaşık 6 soru).
 
 Kullanım (kaynak/<ID>/uret.py):
 
@@ -115,7 +115,9 @@ def _esit(a, b):
 
 
 class Test:
-    def __init__(self, pid, konu, altlar, sure, bolum=None):
+    def __init__(self, pid, konu, altlar, sure, bolum=None, sinav='AYT'):
+        assert sinav in ('AYT', 'TYT')
+        self.sinav = sinav
         self.pid, self.konu, self.altlar, self.sure = pid, konu, list(altlar), sure
         self.bolum = bolum or konu.replace('i', 'İ').replace('ı', 'I').upper()
         self.S = []
@@ -152,7 +154,10 @@ class Test:
                 satir.append([])
             satir[-1].append(x)
         if len(satir) > 1 and len(satir[-1]) == 1:
-            satir[-1].insert(0, satir[-2].pop())
+            if len(satir[-2]) > 1:
+                satir[-1].insert(0, satir[-2].pop())
+            else:                                   # iki uzun başlık: tek satırda kalır
+                satir[-2] += satir.pop()
         assert len(satir) <= 4 and all(satir) and len(satir[-1]) >= 2, ('alt başlık sığmıyor', satir)
         return ''.join(f'<span>{" • ".join(s)}{" •" if i < len(satir) - 1 else ""}</span>'
                        for i, s in enumerate(satir))
@@ -173,7 +178,7 @@ class Test:
             tablolar += ('<tr>' + ''.join(f'<th>{i + j + 1}</th>' for j in range(10)) + '</tr><tr>'
                          + ''.join(f'<td>{self.S[i + j]["harf"] if i + j < n else ""}</td>' for j in range(10)) + '</tr>')
         coz = ''.join(f'<div class="cozum"><b>{i}. ({z["harf"]})</b> {z["cozum"]}</div>' for i, z in enumerate(self.S, 1))
-        ders = 'AYT Matematik'
+        ders = f'{self.sinav} Matematik'
         uzun = ' uzun' if len(self.konu) > 24 else ''
         return ('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">'
                 f'<meta name="ust-yazi" content="{ders} • {self.konu}">'

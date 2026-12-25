@@ -25,7 +25,7 @@ def yazili_adi(p):                                   # "1. Dönem 2. Yazılı" -
 
 def aciklama(p):
     ne = {'Konu özeti': 'konu özeti', 'Test': 'yeni nesil test', 'Yazılı testi': 'yazılıya hazırlık testi'}.get(p['tur'], p['tur'].lower())
-    if p.get('sinav') == 'AYT' and p['tur'] == 'Test' and p['baslik'].endswith(' – Test'): ne = 'test'
+    if p.get('sinav') in ('AYT', 'TYT') and p['tur'] == 'Test' and p['baslik'].endswith(' – Test'): ne = 'test'
     bas = (f"{p['sinif']}. sınıf {p['ders']} {yazili_adi(p)}ya hazırlık {'testi' if p['tur'] == 'Yazılı testi' else ne}, {ogretim_yili(p)}" if p.get('sinif')
            else f"{p['sinav']} {p['ders']} {p['unite']} {ne}")
     ek = []
