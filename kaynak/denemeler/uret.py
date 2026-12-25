@@ -35,7 +35,7 @@ for n in NN:
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/ayt-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(n,len(o)//1024,'KB',len(k),'konu')
 stil=open(KOK+'/kaynak/sinif-sayfalari/stil.css',encoding='utf-8').read()
 kart=''
-for n in NN: kart+=f'<a class="mf-s9-k{" mf-s9-a" if n==1 else ""}" href="{S}{YOL%n}"><b>AYT Matematik Denemesi {n}</b><span>40 soru. En çok: {", ".join(a+" "+str(s) for a,(u,s) in ozet[n][:3])}</span><u>PDF, optik form ve çözümler</u></a>\n'
+for n in NN: kart+=f'<a class="mf-s9-k{" mf-s9-a" if n==1 else ""}" href="{S}{YOL%n}"><b>AYT Matematik Denemesi {n}</b><span>40 soru</span><u>PDF, optik form ve çözümler</u></a>\n'
 open(KOK+'/blogger/sayfalar/ayt-matematik-denemeleri.html','w',encoding='utf-8').write(f'''<p>Ücretsiz AYT matematik denemeleri: her biri 40 soru, matematik ve geometri birlikte. PDF’i indir, çöz, cevaplarını optik forma işaretle; netini ve dönmen gereken konuları gör.</p>
 <!-- mf-deneme-sayfasi -->
 <style>
