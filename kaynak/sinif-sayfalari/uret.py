@@ -18,7 +18,7 @@ for f in glob.glob('kaynak/soru-bankasi/konular/*.py'):
     if os.path.exists('blogger/yazilar/'+ad.replace('-','-sinif-',1)+'-sorulari.html'): BANKA.setdefault(c['SINIF'],[]).append(([c.get('SIRA',0)]+[int(x) for x in c['KONU'].split('.')],ad,(c['TARIH']+'/'+c['ADRES'].lower().replace(' ','-'),ad)+tuple(c['KART'])))
 BANKA={n:[x[2] for x in sorted(l)] for n,l in BANKA.items()}
 # Soru bankası kitaplığı: görünüm kitaplik/ klasöründen (pdf.mustafaktoriyel.com), sayfada yalnız bağlantılar durur
-KT='https://pdf.mustafaktoriyel.com/kitaplik/'; KV='1'
+KT='https://pdf.mustafaktoriyel.com/kitaplik/'; KV='2'
 def kitaplik(n):
     o=f'<link rel="stylesheet" href="{KT}kitaplik.css?v={KV}">\n<div class="mf-kitaplik"><div class="kt-raf">\n'
     for u,ad,b,a in BANKA[n]:
