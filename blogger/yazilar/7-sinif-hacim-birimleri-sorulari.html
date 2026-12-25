@@ -1,0 +1,689 @@
+<p>7. sınıf hacim birimleri ve problemler konusundan 68 çözümlü soru, 7 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="7-hacim-birimleri" data-zor="Kolay,Kolay,Orta,Orta,Orta,Zor,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Komşu iki hacim birimi arasında <span class="m">1000</span> kat vardır.</li>
+<li><span class="m">1</span> dm<span class="m"><sup>3</sup></span> <span class="m">= 1</span> L, <span class="m">1</span> cm<span class="m"><sup>3</sup></span> <span class="m">= 1</span> mL, <span class="m">1</span> m<span class="m"><sup>3</sup></span> <span class="m">= 1000</span> L</li>
+<li>Problemde önce bütün ölçüleri aynı birime çevir.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s7-0043" data-t="0" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">3</span> litre kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">300</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3000</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">30000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> L <span class="m">= 1000</span> cm<span class="m"><sup>3</sup></span> olduğundan <span class="m">3</span> L <span class="m">= 3000</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0044" data-t="0" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">2,5</span> m<span class="m"><sup>3</sup></span> kaç dm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">250</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">25000</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2500</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> m<span class="m"><sup>3</sup> = 1000</span> dm<span class="m"><sup>3</sup></span> olduğundan <span class="m">2,5 · 1000 = 2500</span> dm<span class="m"><sup>3</sup>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0139" data-t="0" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Ayrıtı <span class="m">1</span> cm olan küp biçimindeki bir kesme şekerin hacmi kaç mm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">100</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1000</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10 000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> cm <span class="m">= 10</span> mm olduğundan hacim <span class="m">10 · 10 · 10 = 1000</span> mm<span class="m"><sup>3</sup>'tür.</span> Yani <span class="m">1</span> cm<span class="m"><sup>3</sup> = 1000</span> mm<span class="m"><sup>3</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0140" data-t="0" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Aşağıdaki hacim ifadelerinden hangisi <span class="m">1</span> litreye eşittir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span> cm<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1</span> m<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span> dm<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">100</span> cm<span class="m"><sup>3</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> litre <span class="m">= 1</span> dm<span class="m"><sup>3</sup> = 1000</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> cm<span class="m"><sup>3</sup></span> yalnızca <span class="m">1</span> mL, <span class="m">1</span> m<span class="m"><sup>3</sup></span> ise <span class="m">1000</span> litredir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0147" data-t="0" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Ayrıtı <span class="m">2</span> m olan küp biçimindeki bir sandığın dış yüzeyinin tamamı boyanacaktır. <span class="m">1</span> m<span class="m"><sup>2</sup></span> boya <span class="m">12</span> TL ise boya maliyeti kaç TL'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">192</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">144</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">288</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yüzey alanı <span class="m">6 · 2<sup>2</sup> = 24</span> m<span class="m"><sup>2</sup>'dir.</span> Maliyet <span class="m">24 · 12 = 288</span> TL'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0138" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekilde iç ölçüleri verilen süt kutusu dikdörtgenler prizması biçimindedir. Kutu ağzına kadar süt dolu ise içindeki süt kaç mL'dir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="70,18 114,18 114,110 70,110" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="70,18 100,2 144,2 114,18" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="114,18 144,2 144,94 114,110" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="92.0" y="124" font-size="10" text-anchor="middle" fill="var(--baslik)">8 cm</text><text x="64" y="68.0" font-size="10" text-anchor="end" fill="var(--baslik)">20 cm</text><text x="148" y="56.0" font-size="10" text-anchor="start" fill="var(--baslik)">6 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">960</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">96</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9600</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9,6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacim <span class="m">8 · 6 · 20 = 960</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> cm<span class="m"><sup>3</sup> = 1</span> mL olduğundan kutuda <span class="m">960</span> mL süt vardır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0148" data-t="0" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Hacmi <span class="m">360</span> cm<span class="m"><sup>3</sup></span> olan dikdörtgenler prizması biçimindeki bir kalem kutusunun taban alanı <span class="m">45</span> cm<span class="m"><sup>2</sup>'dir.</span> Kutunun yüksekliği kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">315</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">405</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">V =</span> taban alanı <span class="m">·</span> yükseklik olduğundan yükseklik <span class="m">360 : 45 = 8</span> cm'dir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0146" data-t="0" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki hediye kutusunun tüm yüzeyi ambalaj kâğıdıyla kaplanacaktır. En az kaç cm<span class="m"><sup>2</sup></span> kâğıt gerekir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="60,45 160,45 160,105 60,105" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="60,45 100,19 200,19 160,45" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="160,45 200,19 200,79 160,105" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="110.0" y="119" font-size="10" text-anchor="middle" fill="var(--baslik)">5 cm</text><text x="54" y="79.0" font-size="10" text-anchor="end" fill="var(--baslik)">3 cm</text><text x="204" y="62.0" font-size="10" text-anchor="start" fill="var(--baslik)">4 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">47</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">94</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">120</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yüzey alanı <span class="m uz">2(5 · 4 + 5 · 3 + 4 · 3)</span> <span class="m">= 2(20 + 15 + 12)</span> <span class="m">= 94</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0227" data-t="0" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir sınıfın içindeki havanın hacmi için aşağıdaki ölçülerden hangisi en uygundur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1 500</span> m<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">150</span> m<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">150</span> dm<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">15</span> cm<span class="m"><sup>3</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir sınıf yaklaşık <span class="m">8</span> m <span class="m">×</span> <span class="m">6</span> m <span class="m">×</span> <span class="m">3</span> m olduğundan hacmi yaklaşık <span class="m">144</span> m<span class="m"><sup>3</sup>'tür.</span> Bu değere en yakın ölçü <span class="m">150</span> m<span class="m"><sup>3</sup>'tür.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s7-0228" data-t="1" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Ayrıtı <span class="m">20</span> cm olan küp biçimindeki bir kabın hacmi kaç litredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">80</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">800</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8 000</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacim <span class="m uz">20 · 20 · 20 = 8 000</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> litre <span class="m">1 000</span> cm<span class="m"><sup>3</sup></span> olduğundan kabın hacmi <span class="m">8 000 ÷ 1 000 = 8</span> litredir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0229" data-t="1" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir sürahide <span class="m">1,2</span> litre su vardır. Sürahiye <span class="m">350</span> mL su daha ekleniyor. Sürahideki suyun hacmi kaç cm<span class="m"><sup>3</sup></span> olur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12 350</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">470</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">351,2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1 550</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1,2</span> litre <span class="m">1 200</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> mL <span class="m">1</span> cm<span class="m"><sup>3</sup></span> olduğundan <span class="m">350</span> mL <span class="m">= 350</span> cm<span class="m"><sup>3</sup>'tür.</span> Toplam <span class="m">1 200 + 350 = 1 550</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0235" data-t="1" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Ayrıtı <span class="m">5</span> dm olan küp biçimindeki kapalı bir sandığın içine kum doldurulacak ve dış yüzeyi boyanacaktır. Sandığa sığacak kum miktarı ile boyanacak yüzeyin büyüklüğü sırasıyla aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">125</span> dm<span class="m"><sup>3</sup></span> ve <span class="m">75</span> dm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">125</span> dm<span class="m"><sup>3</sup></span> ve <span class="m">150</span> dm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">25</span> dm<span class="m"><sup>3</sup></span> ve <span class="m">150</span> dm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">150</span> dm<span class="m"><sup>3</sup></span> ve <span class="m">125</span> dm<span class="m"><sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kum, sandığın içini doldurduğu için hacme bağlıdır: <span class="m">5 · 5 · 5 = 125</span> dm<span class="m"><sup>3</sup>.</span> Boya yüzeye sürüldüğü için yüzey alanı gerekir: <span class="m">6 · 25 = 150</span> dm<span class="m"><sup>2</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0451" data-t="1" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir sürahide <span class="m">2</span> dm<span class="m"><sup>3</sup>,</span> bir şişede <span class="m">800</span> mL su vardır. Sürahideki su miktarının şişedeki su miktarına oranı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>400</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2</span> dm<span class="m"><sup>3</sup> = 2</span> L <span class="m">= 2000</span> mL'dir. <span class="m">2000 ÷ 800 = <span class="mfs-k"><span>5</span><span>2</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0286" data-t="1" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki akvaryumun yarısı su doludur. Boş kısım, <span class="m">1,5</span> litrelik bir sürahi her defasında tam doldurularak suyla doldurulacaktır. Sürahi kaç kez boşaltılmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 223.9 140"><rect x="50" y="78.9" width="93.8" height="39.1" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="143.8,118 171.9,96.1 171.9,57.1 143.8,78.9" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><rect x="50" y="39.9" width="93.8" height="78.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="39.9" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="39.9" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="118" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="78.1" y1="18" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="171.9" y1="18" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="78.1" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="96.9" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">60 cm</text><text x="163.8" y="117.1" font-size="12" text-anchor="start" fill="var(--baslik)">40 cm</text><text x="44" y="82.9" font-size="12" text-anchor="end" fill="var(--baslik)">50 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">80</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">90</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Akvaryumun hacmi <span class="m uz">60 · 40 · 50 = 120 000</span> cm<span class="m"><sup>3</sup></span> <span class="m">= 120</span> litredir. Boş kısım <span class="m">60</span> litredir. <span class="m">60 ÷ 1,5 = 40</span> kez boşaltılır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0045" data-t="1" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Ayrıtları <span class="m">4</span> dm, <span class="m">5</span> dm ve <span class="m">3</span> dm olan dikdörtgenler prizması biçimindeki bir akvaryum ağzına kadar suyla dolduruluyor. Akvaryumda kaç litre su vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">47</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">600</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">V = 4 · 5 · 3 = 60</span> dm<span class="m"><sup>3</sup></span> ve <span class="m">1</span> dm<span class="m"><sup>3</sup> = 1</span> L olduğundan <span class="m">60</span> L su vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0561" data-t="1" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekildeki kutu ağzına kadar meyve suyu doludur. Bir şişede ise <span class="m">1,2</span> L meyve suyu vardır. Kutudaki meyve suyu miktarının şişedekine oranı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:365px" viewBox="0 0 252 126"><rect x="50" y="48.9" width="110.3" height="55.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="48.9" x2="89.7" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="160.3" y1="48.9" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="160.3" y1="104" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="89.7" y1="18" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="200" y1="18" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="104" x2="89.7" y2="73.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="89.7" y1="73.1" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="89.7" y1="73.1" x2="89.7" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="105.1" y="119" font-size="12" text-anchor="middle" fill="var(--baslik)">10 cm</text><text x="186.1" y="98.6" font-size="12" text-anchor="start" fill="var(--baslik)">8 cm</text><text x="44" y="80.5" font-size="12" text-anchor="end" fill="var(--baslik)">5 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1000</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>10</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kutunun hacmi <span class="m">10 · 8 · 5 = 400</span> cm<span class="m"><sup>3</sup> = 400</span> mL'dir. <span class="m">400 ÷ 1200 = <span class="mfs-k"><span>1</span><span>3</span></span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0046" data-t="1" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">2</span> L <span class="m">250</span> mL kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">225</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2025</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2250</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2500</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2</span> L <span class="m">= 2000</span> mL, toplam <span class="m">2250</span> mL. <span class="m">1</span> mL <span class="m">= 1</span> cm<span class="m"><sup>3</sup></span> olduğundan <span class="m">2250</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0729" data-t="1" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki kap tamamen su doludur. Suyun <span class="m"><span class="mfs-k"><span>2</span><span>3</span></span>'ü</span> kaç litredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:365px" viewBox="0 0 252 116.5"><rect x="50" y="39.4" width="122.4" height="55.1" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="172.4,94.5 200,73.1 200,18 172.4,39.4" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><rect x="50" y="39.4" width="122.4" height="55.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="39.4" x2="77.6" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="172.4" y1="39.4" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="172.4" y1="94.5" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="77.6" y1="18" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="200" y1="18" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="94.5" x2="77.6" y2="73.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="77.6" y1="73.1" x2="200" y2="73.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="77.6" y1="73.1" x2="77.6" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="111.2" y="109.5" font-size="12" text-anchor="middle" fill="var(--baslik)">20 cm</text><text x="192.2" y="93.8" font-size="12" text-anchor="start" fill="var(--baslik)">10 cm</text><text x="44" y="71" font-size="12" text-anchor="end" fill="var(--baslik)">9 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1,2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1,8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacim <span class="m">20 · 10 · 9 = 1800</span> cm<span class="m"><sup>3</sup>,</span> yani <span class="m">1,8</span> L. <span class="m"><span class="mfs-k"><span>2</span><span>3</span></span>'ü</span> <span class="m">1,2</span> L'dir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0047" data-t="1" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m">3 400 000</span> cm<span class="m"><sup>3</sup></span> kaç m<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,34</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3,4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">34</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">340</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> m<span class="m"><sup>3</sup> = 1 000 000</span> cm<span class="m"><sup>3</sup></span> olduğundan <span class="m uz">3 400 000 : 1 000 000</span> <span class="m">= 3,4</span> m<span class="m"><sup>3</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s7-0049" data-t="2" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Tabanı <span class="m">50</span> cm <span class="m">×</span> <span class="m">40</span> cm olan dikdörtgenler prizması biçimindeki bir akvaryuma <span class="m">12</span> litre su daha ekleniyor. Su seviyesi kaç cm yükselir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12</span> L <span class="m">= 12 000</span> cm<span class="m"><sup>3</sup>.</span> Yükselme <span class="m uz">12 000 : (50 · 40) = 6</span> cm. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0050" data-t="2" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tabanı <span class="m">20</span> cm <span class="m">×</span> <span class="m">15</span> cm olan dikdörtgenler prizması biçimindeki bir kapta <span class="m">8</span> cm yüksekliğinde su vardır. Kaba bir taş atılınca su seviyesi <span class="m">10</span> cm oluyor. Taşın hacmi kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">300</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">600</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">450</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yükselen su hacmi taşın hacmine eşittir: <span class="m">20 · 15 · 2 = 600</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0051" data-t="2" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Yüzey alanı <span class="m">150</span> cm<span class="m"><sup>2</sup></span> olan bir küpün hacmi kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">75</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">150</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">125</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6<i>a</i><sup>2</sup> = 150</span> ise <span class="m"><i>a</i> = 5</span> cm. Hacim <span class="m">5<sup>3</sup> = 125</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0052" data-t="2" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Tabanı <span class="m">4</span> m <span class="m">×</span> <span class="m">3</span> m, yüksekliği <span class="m">2</span> m olan dikdörtgenler prizması biçimindeki bir odanın dört duvarı, metrekaresi <span class="m">15</span> TL olan boyayla boyanacaktır. Boya maliyeti kaç TL'dir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">210</span> TL</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">360</span> TL</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">420</span> TL</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">540</span> TL</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dört duvarın alanı <span class="m">2(4 + 3) · 2 = 28</span> m<span class="m"><sup>2</sup>.</span> Maliyet <span class="m">28 · 15 = 420</span> TL. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0132" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">0,004</span> m<span class="m"><sup>3</sup></span> kaç litredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4000</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> m<span class="m"><sup>3</sup> = 1000</span> dm<span class="m"><sup>3</sup></span> olduğundan <span class="m">0,004</span> m<span class="m"><sup>3</sup> = 4</span> dm<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> dm<span class="m"><sup>3</sup> = 1</span> litre olduğundan <span class="m">4</span> litredir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0134" data-t="2" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Tabanı <span class="m">30</span> cm <span class="m">×</span> <span class="m">20</span> cm olan dikdörtgenler prizması biçimindeki boş bir kaba dakikada <span class="m">3</span> litre su akıtan bir musluk açılıyor. Kaptaki su yüksekliği <span class="m">25</span> cm olduğunda kaç dakika geçmiştir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Su hacmi <span class="m uz">30 · 20 · 25 = 15000</span> cm<span class="m"><sup>3</sup> = 15</span> litredir. Dakikada <span class="m">3</span> litre aktığından <span class="m">15 : 3 = 5</span> dakika geçmiştir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0141" data-t="2" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir şişedeki <span class="m">1,5</span> litre meyve suyu, her biri <span class="m">25</span> cL olan bardaklara eşit olarak paylaştırılıyor. Kaç bardak gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">150</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> L <span class="m">= 100</span> cL olduğundan <span class="m">1,5</span> L <span class="m">= 150</span> cL'dir. <span class="m">150 : 25 = 6</span> bardak gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0142" data-t="2" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir şurup şişesinde <span class="m">150</span> mL ilaç vardır. Hasta günde <span class="m">3</span> kez, her seferinde <span class="m">5</span> cm<span class="m"><sup>3</sup></span> şurup içiyor. Şişe kaç gün yeter?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">50</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Günlük kullanım <span class="m">3 · 5 = 15</span> cm<span class="m"><sup>3</sup> = 15</span> mL'dir. <span class="m">1</span> cm<span class="m"><sup>3</sup> = 1</span> mL olduğundan <span class="m">150 : 15 = 10</span> gün yeter. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0149" data-t="2" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki akvaryum üstü açık dikdörtgenler prizması biçimindedir. Akvaryumun tabanı ve dört yan yüzü camdan yapılacağına göre kaç cm<span class="m"><sup>2</sup></span> cam gerekir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="48,40 168,40 168,116 48,116" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="48,40 88,14 208,14 168,40" fill="none" stroke="var(--baslik)" stroke-width="1.5" stroke-dasharray="4 3"/><polygon points="168,40 208,14 208,90 168,116" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="108.0" y="130" font-size="10" text-anchor="middle" fill="var(--baslik)">60 cm</text><text x="42" y="82.0" font-size="10" text-anchor="end" fill="var(--baslik)">40 cm</text><text x="212" y="65.0" font-size="10" text-anchor="start" fill="var(--baslik)">30 cm</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10 800</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9000</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7200</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3600</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Taban <span class="m">60 · 30 = 1800,</span> yan yüzler <span class="m uz">2(60 · 40) + 2(30 · 40)</span> <span class="m">= 7200</span> cm<span class="m"><sup>2</sup>'dir.</span> Toplam <span class="m">1800 + 7200 = 9000</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0143" data-t="2" data-c="0">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Aşağıdaki hacimlerden hangisi en büyüktür?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,5</span> dm<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">450</span> cm<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,0004</span> m<span class="m"><sup>3</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">480 000</span> mm<span class="m"><sup>3</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hepsi cm<span class="m"><sup>3</sup></span> cinsinden yazılırsa: <span class="m">0,5</span> dm<span class="m"><sup>3</sup> = 500,</span> <span class="m">0,0004</span> m<span class="m"><sup>3</sup> = 400,</span> <span class="m">480 000</span> mm<span class="m"><sup>3</sup> = 480</span> cm<span class="m"><sup>3</sup>'tür.</span> En büyük <span class="m">500</span> cm<span class="m"><sup>3</sup>'tür.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s7-0150" data-t="3" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekilde açınımı verilen dikdörtgenler prizması biçimindeki kutunun ayrıtları <span class="m">6</span> cm, <span class="m">4</span> cm ve <span class="m">3</span> cm'dir. Bu kutunun yüzey alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="30,48 66,48 66,75 30,75" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="66,48 120,48 120,75 66,75" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="120,48 156,48 156,75 120,75" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="156,48 210,48 210,75 156,75" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="66,12 120,12 120,48 66,48" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="66,75 120,75 120,111 66,111" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="93.0" y="9" font-size="10" text-anchor="middle" fill="var(--baslik)">6 cm</text><text x="62" y="34" font-size="10" text-anchor="end" fill="var(--baslik)">4 cm</text><text x="26" y="65" font-size="10" text-anchor="end" fill="var(--baslik)">3 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">72</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">54</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">84</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">108</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üst ve alt yüzler <span class="m">2 · 24 = 48,</span> ön ve arka <span class="m">2 · 18 = 36,</span> yanlar <span class="m">2 · 12 = 24</span> cm<span class="m"><sup>2</sup>'dir.</span> Toplam <span class="m">108</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0230" data-t="3" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tabloda üç kabın hacmi verilmiştir. Kapların hacimleri küçükten büyüğe doğru nasıl sıralanır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kap</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Hacim</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">K</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">2 dm³ 350 cm³</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">L</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2,4 L</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">M</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">2 300 mL</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>L, M, K</span></button><button type="button" class="mfs-b"><b>B</b><span>K, L, M</span></button><button type="button" class="mfs-b"><b>C</b><span>M, K, L</span></button><button type="button" class="mfs-b"><b>D</b><span>K, M, L</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hepsini mL (cm<span class="m"><sup>3</sup>)</span> olarak yazalım: K <span class="m">= 2 350,</span> L <span class="m">= 2 400,</span> M <span class="m">= 2 300.</span> Sıralama M <span class="m">&lt;</span> K <span class="m">&lt;</span> L olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0151" data-t="3" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">İç boyutları <span class="m">24</span> cm, <span class="m">16</span> cm ve <span class="m">12</span> cm olan dikdörtgenler prizması biçimindeki bir koliye, boyutları <span class="m">6</span> cm, <span class="m">4</span> cm ve <span class="m">3</span> cm olan sabun kalıpları boşluk kalmayacak biçimde yerleştirilecektir. Koliye en çok kaç sabun sığar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">32</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">64</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">96</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Koli hacmi <span class="m">24 · 16 · 12 = 4608,</span> bir sabunun hacmi <span class="m">6 · 4 · 3 = 72</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">4608 : 72 = 64</span> sabun sığar (her boyutta <span class="m">4</span> sıra). <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0233" data-t="3" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki boş bir depo, <span class="m">20</span> litrelik bidonlarla taşınan suyla ağzına kadar doldurulacaktır. Bunun için kaç bidon su gerekir? (<span class="m">1</span> dm<span class="m"><sup>3</sup> = 1</span> litredir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:365px" viewBox="0 0 252 124.6"><rect x="50" y="44.9" width="115.4" height="57.7" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="44.9" x2="84.6" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="165.4" y1="44.9" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="165.4" y1="102.6" x2="200" y2="75.7" stroke="var(--baslik)" stroke-width="1.5"/><line x1="84.6" y1="18" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="200" y1="18" x2="200" y2="75.7" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="102.6" x2="84.6" y2="75.7" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="84.6" y1="75.7" x2="200" y2="75.7" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="84.6" y1="75.7" x2="84.6" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="107.7" y="117.6" font-size="12" text-anchor="middle" fill="var(--baslik)">3 m</text><text x="188.7" y="99.2" font-size="12" text-anchor="start" fill="var(--baslik)">2 m</text><text x="44" y="77.8" font-size="12" text-anchor="end" fill="var(--baslik)">1,5 m</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">45</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9 000</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">450</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4 500</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Depo hacmi <span class="m">3 · 2 · 1,5 = 9</span> m<span class="m"><sup>3</sup>'tür.</span> <span class="m">1</span> m<span class="m"><sup>3</sup> = 1 000</span> dm<span class="m"><sup>3</sup> = 1 000</span> litre olduğundan depoya <span class="m">9 000</span> litre sığar. Bidon sayısı <span class="m">9 000 ÷ 20 = 450'dir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0231" data-t="3" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir kapta <span class="m">2</span> L <span class="m">400</span> mL su vardır. Kaptan <span class="m">1 200</span> cm<span class="m"><sup>3</sup></span> su alınıyor, kalan su <span class="m">4</span> eş bardağa paylaştırılıyor. Her bardakta kaç mL su olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">600</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">300</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2 100</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1 200</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kapta <span class="m">2 400</span> mL su vardır. <span class="m">1 200</span> cm<span class="m"><sup>3</sup> = 1 200</span> mL alınınca <span class="m">1 200</span> mL kalır. Dört bardağa paylaştırınca her birinde <span class="m">1 200 ÷ 4 = 300</span> mL olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0237" data-t="3" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Tabloda üç kutunun iç ölçüleri verilmiştir. Bu kutulardan en çok ürün alabileni kartondan yapılacaktır. Kutu için kaç cm<span class="m"><sup>2</sup></span> karton gerekir? (Kartonun kalınlığı ve birleştirme payı önemsenmeyecektir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="75" y1="5" x2="75" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="215" y1="5" x2="215" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="40" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kutu</text><text x="110" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Boy (cm)</text><text x="180" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">En (cm)</text><text x="250" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Yük. (cm)</text><text x="40" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">K</text><text x="110" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">10</text><text x="180" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="250" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="40" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">L</text><text x="110" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text><text x="180" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="250" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="40" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">M</text><text x="110" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><text x="180" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="250" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">222</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">262</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">248</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">280</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alabileceği ürün miktarı hacme bağlıdır: K <span class="m">= 240,</span> L <span class="m">= 280,</span> M <span class="m">= 180</span> cm<span class="m"><sup>3</sup>.</span> En büyük hacim L'dedir. L'nin yüzey alanı <span class="m uz">2(8 · 5 + 5 · 7 + 8 · 7)</span> <span class="m">= 2(40 + 35 + 56)</span> <span class="m">= 262</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0232" data-t="3" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bozuk bir musluk her saniye <span class="m">1</span> damla su damlatmaktadır. <span class="m">20</span> damla suyun hacmi <span class="m">1</span> mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4 320</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">432</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4,32</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">43,2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir günde <span class="m uz">24 · 60 · 60 = 86 400</span> damla akar. <span class="m">86 400 ÷ 20 = 4 320</span> mL su eder. <span class="m">1</span> litre <span class="m">1 000</span> mL olduğundan <span class="m">4 320</span> mL <span class="m">= 4,32</span> litredir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0238" data-t="3" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki kabın yüksekliğinin <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span>'i</span> kadarı su doludur. Kabı ağzına kadar doldurmak için kaç litre su daha eklenmelidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 223.9 140"><rect x="50" y="71.1" width="93.8" height="46.9" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="143.8,118 171.9,96.1 171.9,49.2 143.8,71.1" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><rect x="50" y="39.9" width="93.8" height="78.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="39.9" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="39.9" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="118" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="78.1" y1="18" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="171.9" y1="18" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="78.1" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="96.9" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">30 cm</text><text x="163.8" y="117.1" font-size="12" text-anchor="start" fill="var(--baslik)">20 cm</text><text x="44" y="82.9" font-size="12" text-anchor="end" fill="var(--baslik)">25 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kabın yüksekliği <span class="m">25</span> cm olduğundan su yüksekliği <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span> · 25 = 15</span> cm'dir; <span class="m">10</span> cm'lik boşluk kalır. Boşluğun hacmi <span class="m uz">30 · 20 · 10 = 6 000</span> cm<span class="m"><sup>3</sup> = 6</span> litredir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0236" data-t="3" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">A kutusunun ayrıtları <span class="m">6</span> cm, <span class="m">4</span> cm ve <span class="m">2</span> cm; B kutusunun ayrıtları <span class="m">4</span> cm, <span class="m">4</span> cm ve <span class="m">3</span> cm'dir. Kutulara sığacak eşya miktarı ve dış yüzeylerinin kaplanması için gereken kâğıt miktarı karşılaştırılıyor. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>A'nın hacmi ve yüzey alanı daha büyüktür.</span></button><button type="button" class="mfs-b"><b>B</b><span>Kutuların hacimleri eşit olduğundan yüzey alanları da eşittir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Kutuların hacimleri eşittir; B'nin yüzey alanı <span class="m">8</span> cm<span class="m"><sup>2</sup></span> fazladır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Kutuların hacimleri eşittir; A'nın yüzey alanı <span class="m">8</span> cm<span class="m"><sup>2</sup></span> fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacimler <span class="m">6 · 4 · 2 = 48</span> ve <span class="m">4 · 4 · 3 = 48</span> cm<span class="m"><sup>3</sup></span> olup eşittir. Yüzey alanları <span class="m">2(24 + 8 + 12) = 88</span> cm<span class="m"><sup>2</sup></span> ve <span class="m uz">2(16 + 12 + 12) = 80</span> cm<span class="m"><sup>2</sup>'dir.</span> A'nınki <span class="m">8</span> cm<span class="m"><sup>2</sup></span> fazladır. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s7-0241" data-t="4" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekil, ayrıtı <span class="m">2</span> cm olan eş küplerle yapılmış L biçimli bir yapının üstten görünümüdür. Karelerdeki sayılar o sütundaki küp sayısını gösterir. Bu yapının tüm dış yüzeyinin (alt yüz dâhil) alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:218px" viewBox="0 0 150 78"><rect x="14" y="8" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.3"/><text x="26" y="24" font-size="12" text-anchor="middle" fill="var(--baslik)">2</text><rect x="14" y="32" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.3"/><text x="26" y="48" font-size="12" text-anchor="middle" fill="var(--baslik)">2</text><rect x="38" y="32" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.3"/><text x="50" y="48" font-size="12" text-anchor="middle" fill="var(--baslik)">2</text><rect x="62" y="32" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.3"/><text x="74" y="48" font-size="12" text-anchor="middle" fill="var(--baslik)">2</text><text x="50" y="71" font-size="11" text-anchor="middle" fill="var(--baslik)">Ön</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">96</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">112</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">80</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alt ve üst yüzler <span class="m">4'er</span> kareden toplam <span class="m">8</span> kare yapar. Yan yüzlerde tabanın çevresi <span class="m">10</span> birim, yükseklik <span class="m">2</span> küp olduğundan <span class="m">20</span> kare vardır. Toplam <span class="m">28</span> kare; her karenin alanı <span class="m">2 · 2 = 4</span> cm<span class="m"><sup>2</sup></span> olduğundan alan <span class="m">28 · 4 = 112</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0242" data-t="4" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Şekildeki kapalı kutunun alt ve üst yüzü kalın kartondan (<span class="m">1</span> cm<span class="m"><sup>2</sup>'si</span> <span class="m">3</span> kuruş), dört yan yüzü ince kartondan (<span class="m">1</span> cm<span class="m"><sup>2</sup>'si</span> <span class="m">1</span> kuruş) yapılacaktır. Kutunun karton maliyeti kaç TL'dir? (<span class="m">1</span> TL <span class="m">= 100</span> kuruş)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:365px" viewBox="0 0 252 105.4"><rect x="50" y="44.9" width="115.4" height="38.5" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="44.9" x2="84.6" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="165.4" y1="44.9" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="165.4" y1="83.4" x2="200" y2="56.5" stroke="var(--baslik)" stroke-width="1.5"/><line x1="84.6" y1="18" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="200" y1="18" x2="200" y2="56.5" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="83.4" x2="84.6" y2="56.5" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="84.6" y1="56.5" x2="200" y2="56.5" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="84.6" y1="56.5" x2="84.6" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="107.7" y="98.4" font-size="12" text-anchor="middle" fill="var(--baslik)">30 cm</text><text x="188.7" y="79.9" font-size="12" text-anchor="start" fill="var(--baslik)">20 cm</text><text x="44" y="68.2" font-size="12" text-anchor="end" fill="var(--baslik)">10 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">46</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">66</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">42</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alt ve üst yüzlerin alanı <span class="m">2 · 30 · 20 = 1 200</span> cm<span class="m"><sup>2</sup>;</span> maliyeti <span class="m">1 200 · 3 = 3 600</span> kuruştur. Yan yüzlerin alanı <span class="m">2 · (30 + 20) · 10</span> <span class="m">= 1 000</span> cm<span class="m"><sup>2</sup>;</span> maliyeti <span class="m">1 000</span> kuruştur. Toplam <span class="m">4 600</span> kuruş <span class="m">= 46</span> TL. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0376" data-t="4" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekildeki boş kaba, dakikada <span class="m">1<span class="mfs-k"><span>1</span><span>4</span></span></span> litre su akıtan bir musluk <span class="m">18</span> dakika açık bırakılıyor. Kapta su yüksekliği kaç cm olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:330px" viewBox="0 0 227.7 140"><rect x="50" y="38.8" width="99" height="79.2" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="38.8" x2="76.7" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="149" y1="38.8" x2="175.7" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="149" y1="118" x2="175.7" y2="97.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="76.7" y1="18" x2="175.7" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="175.7" y1="18" x2="175.7" y2="97.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="76.7" y2="97.2" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="76.7" y1="97.2" x2="175.7" y2="97.2" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="76.7" y1="97.2" x2="76.7" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="99.5" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">50 cm</text><text x="168.4" y="117.6" font-size="12" text-anchor="start" fill="var(--baslik)">30 cm</text><text x="44" y="82.4" font-size="12" text-anchor="end" fill="var(--baslik)">40 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">150</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Akan su <span class="m">1,25 · 18 = 22,5</span> litre <span class="m">= 22 500</span> cm<span class="m"><sup>3</sup>'tür.</span> Taban alanı <span class="m">50 · 30 = 1 500</span> cm<span class="m"><sup>2</sup>;</span> yükseklik <span class="m">15</span> cm. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0239" data-t="4" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Tabanı <span class="m">30</span> cm <span class="m">×</span> <span class="m">20</span> cm olan dikdörtgenler prizması biçimindeki A kabında <span class="m">12</span> cm yüksekliğinde su vardır. Tabanı <span class="m">20</span> cm <span class="m">×</span> <span class="m">20</span> cm olan boş B kabı yanına konuyor ve A kabındaki suyun bir kısmı B kabına aktarılarak iki kaptaki su yüksekliği eşitleniyor. Eşitlenen su yüksekliği kaç cm olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7,2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Suyun hacmi <span class="m uz">30 · 20 · 12 = 7 200</span> cm<span class="m"><sup>3</sup>'tür.</span> Su iki kaba da aynı yükseklikte yayılınca toplam taban alanı <span class="m">600 + 400 = 1 000</span> cm<span class="m"><sup>2</sup></span> olur. Yükseklik <span class="m">7 200 ÷ 1 000 = 7,2</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0379" data-t="4" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki dikdörtgen kartonun köşelerinden eş kareler kesiliyor ve kenarlar kesik çizgilerden katlanarak üstü açık bir kutu yapılıyor. Kutunun hacmi kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:409px" viewBox="0 0 281.8 211.2"><line x1="47.8" y1="173.2" x2="257.8" y2="173.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="47.8" y1="33.2" x2="257.8" y2="33.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="47.8" y1="173.2" x2="47.8" y2="33.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="257.8" y1="173.2" x2="257.8" y2="33.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="75.8" y1="173.2" x2="75.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="75.8" y1="145.2" x2="47.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="229.8" y1="173.2" x2="229.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="229.8" y1="145.2" x2="257.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="47.8" y1="61.2" x2="75.8" y2="61.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="75.8" y1="61.2" x2="75.8" y2="33.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="229.8" y1="61.2" x2="257.8" y2="61.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="229.8" y1="61.2" x2="229.8" y2="33.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="75.8" y1="145.2" x2="229.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="229.8" y1="145.2" x2="229.8" y2="61.2" stroke="var(--baslik)" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="229.8" y1="61.2" x2="75.8" y2="61.2" stroke="var(--baslik)" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="75.8" y1="61.2" x2="75.8" y2="145.2" stroke="var(--baslik)" stroke-width="1.2" stroke-dasharray="5 3"/><circle cx="47.8" cy="173.2" r="2.2" fill="var(--baslik)"/><circle cx="75.8" cy="173.2" r="2.2" fill="var(--baslik)"/><circle cx="229.8" cy="173.2" r="2.2" fill="var(--baslik)"/><circle cx="257.8" cy="173.2" r="2.2" fill="var(--baslik)"/><circle cx="47.8" cy="145.2" r="2.2" fill="var(--baslik)"/><circle cx="75.8" cy="145.2" r="2.2" fill="var(--baslik)"/><circle cx="229.8" cy="145.2" r="2.2" fill="var(--baslik)"/><circle cx="257.8" cy="145.2" r="2.2" fill="var(--baslik)"/><circle cx="47.8" cy="61.2" r="2.2" fill="var(--baslik)"/><circle cx="75.8" cy="61.2" r="2.2" fill="var(--baslik)"/><circle cx="229.8" cy="61.2" r="2.2" fill="var(--baslik)"/><circle cx="257.8" cy="61.2" r="2.2" fill="var(--baslik)"/><circle cx="47.8" cy="33.2" r="2.2" fill="var(--baslik)"/><circle cx="75.8" cy="33.2" r="2.2" fill="var(--baslik)"/><circle cx="229.8" cy="33.2" r="2.2" fill="var(--baslik)"/><circle cx="257.8" cy="33.2" r="2.2" fill="var(--baslik)"/><text x="152.8" y="187.2" font-size="11" text-anchor="middle" fill="var(--baslik)">30 cm</text><text x="24" y="103.2" font-size="11" text-anchor="middle" fill="var(--baslik)">20 cm</text><text x="61.8" y="22" font-size="11" text-anchor="middle" fill="var(--baslik)">4 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1 056</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1 664</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">536</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2 400</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Taban ayrıtları <span class="m">30 − 8 = 22</span> cm ve <span class="m">20 − 8 = 12</span> cm, yükseklik <span class="m">4</span> cm'dir. Hacim <span class="m">22 · 12 · 4 = 1 056</span> cm<span class="m"><sup>3</sup>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0291" data-t="4" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Ayrıtı <span class="m">6</span> cm olan bir küp, bir yüzüne paralel iki kesikle <span class="m">3</span> eş dikdörtgenler prizmasına ayrılıyor. Parçaların yüzey alanları toplamı, küpün yüzey alanından kaç cm<span class="m"><sup>2</sup></span> fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">144</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">72</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">108</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">216</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her kesik, iki yanındaki parçalarda birer yeni yüz oluşturur. İki kesikte <span class="m">4</span> yeni yüz olur; her biri <span class="m">6 · 6 = 36</span> cm<span class="m"><sup>2</sup>'dir.</span> Artış <span class="m">4 · 36 = 144</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0560" data-t="4" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekildeki boş akvaryuma hep aynı hızla dakikada <span class="m">750</span> mL su akıtılıyor. Akvaryumun <span class="m"><span class="mfs-k"><span>4</span><span>5</span></span>'i</span> kaç dakikada dolar? (<span class="m">1</span> mL <span class="m">= 1</span> cm<span class="m"><sup>3</sup>)</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 223.9 140"><rect x="50" y="39.9" width="93.8" height="78.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="39.9" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="39.9" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="118" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="78.1" y1="18" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="171.9" y1="18" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="78.1" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="96.9" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">30 cm</text><text x="163.8" y="117.1" font-size="12" text-anchor="start" fill="var(--baslik)">20 cm</text><text x="44" y="82.9" font-size="12" text-anchor="end" fill="var(--baslik)">25 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">160</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacim <span class="m uz">30 · 20 · 25 = 15000</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m"><span class="mfs-k"><span>4</span><span>5</span></span>'i</span> <span class="m">12000</span> mL eder; <span class="m">12000 ÷ 750 = 16</span> dakika. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0377" data-t="4" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">İç ayrıtları <span class="m">20</span> cm, <span class="m">16</span> cm ve <span class="m">10</span> cm olan dikdörtgenler prizması biçimindeki kap ağzına kadar su doludur. Bu suyun tamamı, iç ayrıtı <span class="m">15</span> cm olan küp biçimindeki boş bir kaba boşaltılıyor. Küp kabın tamamen dolması için kaç mL daha su gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">175</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">17,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,175</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1 750</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Prizmadaki su <span class="m uz">20 · 16 · 10 = 3 200</span> cm<span class="m"><sup>3</sup>,</span> küpün iç hacmi <span class="m uz">15 · 15 · 15 = 3 375</span> cm<span class="m"><sup>3</sup>'tür.</span> Fark <span class="m">175</span> cm<span class="m"><sup>3</sup></span> ve <span class="m">1</span> cm<span class="m"><sup>3</sup> = 1</span> mL olduğundan <span class="m">175</span> mL su gerekir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0678" data-t="4" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki kapalı dikdörtgenler prizmasının taban ayrıtları <span class="m">6</span> cm ve <span class="m">4</span> cm, yüzey alanı <span class="m">148</span> cm<span class="m"><sup>2</sup>'dir.</span> Bu prizmanın hacmi kaç cm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 223.9 140"><rect x="50" y="39.9" width="93.8" height="78.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="39.9" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="39.9" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="143.8" y1="118" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="78.1" y1="18" x2="171.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="171.9" y1="18" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="78.1" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="171.9" y2="96.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="78.1" y1="96.1" x2="78.1" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="96.9" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">6 cm</text><text x="163.8" y="117.1" font-size="12" text-anchor="start" fill="var(--baslik)">4 cm</text><text x="44" y="82.9" font-size="12" text-anchor="end" fill="var(--baslik)">h</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">120</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">100</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">240</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2 · 24 + 20<i>h</i> = 148</span> olduğundan <span class="m"><i>h</i> = 5</span> cm'dir. Hacim <span class="m">6 · 4 · 5 = 120</span> cm<span class="m"><sup>3</sup></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0677" data-t="4" data-c="3">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Tabanı <span class="m">20</span> cm <span class="m">×</span> <span class="m">15</span> cm olan dikdörtgenler prizması biçimindeki kapta bir miktar su vardır. Kaba <span class="m">1,5</span> L daha su eklenince kaptaki su miktarı <span class="m">3,6</span> L oluyor. Başlangıçta su yüksekliği kaç santimetreydi?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">17</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> L <span class="m">= 1000</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">300<i>h</i> + 1500 = 3600</span> olduğundan <span class="m"><i>h</i> = 7</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s7-0048" data-t="5" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Boyutları <span class="m">1,2</span> m, <span class="m">50</span> cm ve <span class="m">0,8</span> m olan dikdörtgenler prizması biçimindeki bir su tankının <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span>'ü</span> dolu ise tankta kaç litre su vardır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">288</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">288000</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">480</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Birimler cm yapılır: <span class="m uz">120 · 50 · 80 = 480 000</span> cm<span class="m"><sup>3</sup> = 480</span> L. <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span> · 480 = 288</span> L. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0053" data-t="5" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Ayrıtları <span class="m">6</span> cm, <span class="m">5</span> cm ve <span class="m">4</span> cm olan dikdörtgenler prizmasının bir köşesinden, ayrıtı <span class="m">2</span> cm olan bir küp çıkarılıyor. Kalan şeklin yüzey alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">140</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">156</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">148</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">172</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Köşeden küp çıkarılınca kaybolan <span class="m">3</span> yüzey kadar yeni <span class="m">3</span> yüzey açılır; yüzey alanı değişmez: <span class="m uz">2(30 + 24 + 20) = 148</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0054" data-t="5" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir inşaata <span class="m">17</span> m<span class="m"><sup>3</sup></span> kum gerekmektedir. Kamyon kasasının iç boyutları <span class="m">2,5</span> m, <span class="m">2</span> m ve <span class="m">1,2</span> m'dir ve kasa her seferinde ağzına kadar doldurulmaktadır. En az kaç sefer gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kasa hacmi <span class="m">2,5 · 2 · 1,2 = 6</span> m<span class="m"><sup>3</sup>.</span> <span class="m">17 : 6 ≈ 2,83</span> olduğundan en az <span class="m">3</span> sefer gerekir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0133" data-t="5" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">2</span> m<span class="m"><sup>3</sup></span> <span class="m">50</span> dm<span class="m"><sup>3</sup></span> hacmi kaç litredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20050</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2050</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2500</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">250</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2</span> m<span class="m"><sup>3</sup> = 2000</span> dm<span class="m"><sup>3</sup>'tür.</span> <span class="m">2000 + 50 = 2050</span> dm<span class="m"><sup>3</sup> = 2050</span> litredir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0730" data-t="5" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Tabanı <span class="m">30</span> cm <span class="m">×</span> <span class="m">20</span> cm olan dikdörtgenler prizması biçimindeki boş kaba, hep aynı hızla su akıtılıyor. Grafik kaptaki su miktarını (L) zamana (dk) göre gösteriyor. Su yüksekliği kaçıncı dakikada <span class="m">12</span> cm olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kaptaki su (L)</text><polyline points="49,150 119,112 189,74 259,36" fill="none" stroke="var(--link)" stroke-width="2"/><circle cx="49" cy="150" r="2.6" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="49" y="144" font-size="9" text-anchor="middle" fill="var(--baslik)">0</text><circle cx="119" cy="112" r="2.6" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="119" y="106" font-size="9" text-anchor="middle" fill="var(--baslik)">1,2</text><circle cx="189" cy="74" r="2.6" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="189" y="68" font-size="9" text-anchor="middle" fill="var(--baslik)">2,4</text><circle cx="259" cy="36" r="2.6" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="259" y="30" font-size="9" text-anchor="middle" fill="var(--baslik)">3,6</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="49" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">0</text><text x="119" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">2</text><text x="189" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">4</text><text x="259" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">6</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">120</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Gereken su <span class="m">30 · 20 · 12 = 7200</span> cm<span class="m"><sup>3</sup> = 7,2</span> L. Dakikada <span class="m">0,6</span> L aktığından süre <span class="m">7,2 ÷ 0,6 = 12</span> dakikadır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0135" data-t="5" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">İç boyutları <span class="m">40</span> cm, <span class="m">40</span> cm ve <span class="m">50</span> cm olan dikdörtgenler prizması biçimindeki bir akvaryumun <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span>'ü</span> doludur. Kalan boşluk <span class="m">4</span> litrelik bir kovayla doldurulacaksa kaç kova su gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Akvaryumun hacmi <span class="m uz">40 · 40 · 50 = 80000</span> cm<span class="m"><sup>3</sup> = 80</span> litredir. Boş kısım <span class="m"><span class="mfs-k"><span>2</span><span>5</span></span>'idir:</span> <span class="m">80 · <span class="mfs-k"><span>2</span><span>5</span></span> = 32</span> litre. <span class="m">32 : 4 = 8</span> kova gerekir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0731" data-t="5" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Hacmi <span class="m">360</span> cm<span class="m"><sup>3</sup></span> olan şekildeki kutunun yalnız dört yan yüzü etiketle tamamen kaplanacaktır. Etiket kâğıdının <span class="m">1</span> dm<span class="m"><sup>2</sup>'si</span> <span class="m">0,8</span> TL'dir. Bir kutunun etiketi kaç TL tutar? (<span class="m">1</span> dm<span class="m"><sup>2</sup> = 100</span> cm<span class="m"><sup>2</sup>)</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:365px" viewBox="0 0 252 132.9"><rect x="50" y="51.3" width="107.1" height="59.5" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="51.3" x2="92.9" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157.1" y1="51.3" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157.1" y1="110.9" x2="200" y2="77.5" stroke="var(--baslik)" stroke-width="1.5"/><line x1="92.9" y1="18" x2="200" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="200" y1="18" x2="200" y2="77.5" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="110.9" x2="92.9" y2="77.5" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="92.9" y1="77.5" x2="200" y2="77.5" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="92.9" y1="77.5" x2="92.9" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="103.6" y="125.9" font-size="12" text-anchor="middle" fill="var(--baslik)">9 cm</text><text x="184.6" y="104.2" font-size="12" text-anchor="start" fill="var(--baslik)">8 cm</text><text x="44" y="85.1" font-size="12" text-anchor="end" fill="var(--baslik)">?</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2,512</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">13,6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1,36</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,68</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yükseklik <span class="m">360 ÷ 72 = 5</span> cm. Yan alan <span class="m uz">2 · (9 + 8) · 5 = 170</span> cm<span class="m"><sup>2</sup> = 1,7</span> dm<span class="m"><sup>2</sup>.</span> Tutar <span class="m">1,7 · 0,8 = 1,36</span> TL. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0145" data-t="5" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Deniz, <span class="m">3,2</span> litreyi <span class="m">320</span> cm<span class="m"><sup>3</sup></span> olarak yazmıştır. Aşağıdakilerden hangisi onun hatasını doğru açıklar?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span> L <span class="m">= 10</span> cm<span class="m"><sup>3</sup></span> almıştır; doğru sonuç <span class="m">32</span> cm<span class="m"><sup>3</sup>'tür.</span></span></button><button type="button" class="mfs-b"><b>B</b><span>Hata yoktur; <span class="m">3,2</span> L <span class="m">= 320</span> cm<span class="m"><sup>3</sup>'tür.</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span> L <span class="m">= 100</span> cm<span class="m"><sup>3</sup></span> almıştır; doğru sonuç <span class="m">3200</span> cm<span class="m"><sup>3</sup>'tür.</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span> L <span class="m">= 1000</span> cm<span class="m"><sup>3</sup></span> almış ancak virgülü yanlış kaydırmıştır; doğru sonuç <span class="m">32 000</span> cm<span class="m"><sup>3</sup>'tür.</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> L <span class="m">= 1000</span> cm<span class="m"><sup>3</sup></span> olduğundan <span class="m">3,2</span> L <span class="m">= 3200</span> cm<span class="m"><sup>3</sup>'tür.</span> Deniz <span class="m">1</span> L'yi <span class="m">100</span> cm<span class="m"><sup>3</sup></span> almıştır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0144" data-t="5" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki küp biçimindeki depo ağzına kadar su doludur. Depodaki su, <span class="m">250</span> mL'lik bardaklara boşaltılıyor. Kaç bardak su gerekir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="70,45 130,45 130,105 70,105" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="70,45 102,21 162,21 130,45" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="130,45 162,21 162,81 130,105" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="100.0" y="119" font-size="10" text-anchor="middle" fill="var(--baslik)">40 cm</text><text x="64" y="79.0" font-size="10" text-anchor="end" fill="var(--baslik)">40 cm</text><text x="166" y="63.0" font-size="10" text-anchor="start" fill="var(--baslik)">40 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">64</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25,6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2560</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">256</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hacim <span class="m">40<sup>3</sup> = 64 000</span> cm<span class="m"><sup>3</sup> = 64 000</span> mL'dir. <span class="m">64 000 : 250 = 256</span> bardak gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0152" data-t="5" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir küpün ayrıtları <span class="m">2</span> katına çıkarılırsa yüzey alanı ve hacmi için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yüzey alanı <span class="m">2</span> katına, hacmi <span class="m">4</span> katına çıkar.</span></button><button type="button" class="mfs-b"><b>B</b><span>Yüzey alanı <span class="m">4</span> katına, hacmi <span class="m">8</span> katına çıkar.</span></button><button type="button" class="mfs-b"><b>C</b><span>Yüzey alanı <span class="m">4</span> katına, hacmi <span class="m">4</span> katına çıkar.</span></button><button type="button" class="mfs-b"><b>D</b><span>Yüzey alanı <span class="m">8</span> katına, hacmi <span class="m">4</span> katına çıkar.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ayrıt <span class="m"><i>a</i></span> iken <span class="m">2<i>a</i></span> olursa yüzey alanı <span class="m">6(2<i>a</i>)<sup>2</sup> = 4 · 6<i>a</i><sup>2</sup>,</span> hacim <span class="m">(2<i>a</i>)<sup>3</sup> = 8<i>a</i><sup>3</sup></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 7 <span>Zor</span></h3>
+<section class="mfs-q" id="s7-0234" data-t="6" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Tabanı <span class="m">8</span> m <span class="m">×</span> <span class="m">5</span> m olan dikdörtgenler prizması biçimindeki bir havuzda su yüksekliği <span class="m">90</span> cm'dir. Havuzdaki su yüksekliğini <span class="m">1,5</span> m'ye çıkarmak için dakikada <span class="m">400</span> litre su akıtan bir pompa kullanılıyor. Pompa kaç dakika çalışmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">150</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">600</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yükselmesi gereken su yüksekliği <span class="m">150 − 90 = 60</span> cm <span class="m">= 0,6</span> m'dir. Eklenecek su <span class="m">8 · 5 · 0,6 = 24</span> m<span class="m"><sup>3</sup> = 24 000</span> litredir. Süre <span class="m">24 000 ÷ 400 = 60</span> dakikadır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0243" data-t="6" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Hacmi <span class="m">36</span> cm<span class="m"><sup>3</sup></span> olan, ayrıtları birer doğal sayı olan kapalı bir dikdörtgenler prizması biçiminde kutu yapılacaktır. Kutu için en az kaç cm<span class="m"><sup>2</sup></span> karton gerekir? (Birleştirme payı yoktur.)</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">66</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">96</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">72</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">80</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ayrıtlar birbirine ne kadar yakınsa yüzey alanı o kadar küçük olur. Örneğin <span class="m">(2, 3, 6)</span> için <span class="m">72,</span> <span class="m">(2, 2, 9)</span> için <span class="m">80,</span> <span class="m">(1, 6, 6)</span> için <span class="m">96</span> cm<span class="m"><sup>2</sup></span> gerekir. En az karton, ayrıtları <span class="m">3, 3</span> ve <span class="m">4</span> cm olan kutu için gerekir: <span class="m">2(9 + 12 + 12) = 66</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0153" data-t="6" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki kabın iç tabanı <span class="m">40</span> cm <span class="m">×</span> <span class="m">25</span> cm, yüksekliği <span class="m">20</span> cm'dir ve <span class="m">18</span> cm yüksekliğe kadar su doludur. Kaba hacmi <span class="m">4</span> litre olan bir taş tamamen batacak biçimde bırakılıyor. Kaptan kaç litre su taşar?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="40,57 150,57 150,116 40,116" fill="none" stroke="var(--link)" stroke-width="2"/><text x="95.0" y="73" font-size="10" text-anchor="middle" fill="var(--link)">18 cm</text><polygon points="40,50 150,50 150,116 40,116" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="40,50 80,26 190,26 150,50" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="150,50 190,26 190,92 150,116" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><text x="95.0" y="130" font-size="10" text-anchor="middle" fill="var(--baslik)">40 cm</text><text x="34" y="87.0" font-size="10" text-anchor="end" fill="var(--baslik)">20 cm</text><text x="194" y="71.0" font-size="10" text-anchor="start" fill="var(--baslik)">25 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kapta boş kalan hacim <span class="m">40 · 25 · 2 = 2000</span> cm<span class="m"><sup>3</sup> = 2</span> L'dir. Taş <span class="m">4</span> L yer kaplar, bu yüzden <span class="m">4 − 2 = 2</span> L su taşar. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0290" data-t="6" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Ayrıtı <span class="m">24</span> cm olan küp biçimindeki bir kap, yüksekliğinin <span class="m"><span class="mfs-k"><span>3</span><span>4</span></span>'üne</span> kadar su ile doludur. Bu su, tabanı <span class="m">36</span> cm <span class="m">×</span> <span class="m">32</span> cm olan dikdörtgenler prizması biçimindeki boş bir kaba boşaltılıyor. İkinci kapta suyun yüksekliği kaç santimetre olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>16</span></button><button type="button" class="mfs-b"><b>B</b><span>9</span></button><button type="button" class="mfs-b"><b>C</b><span>18</span></button><button type="button" class="mfs-b"><b>D</b><span>12</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Küpteki su: <span class="m uz">24 · 24 · 18 = 10 368</span> cm<span class="m"><sup>3</sup>.</span> İkinci kabın taban alanı <span class="m">36 · 32 = 1 152</span> cm<span class="m"><sup>2</sup>.</span> Yükseklik <span class="m">10 368 ÷ 1 152 = 9</span> cm. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0240" data-t="6" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki dikdörtgenler prizması biçimindeki kabın <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span>'ü</span> su doludur. Kap, en büyük alanlı yüzü zemine gelecek biçimde çevriliyor. Kabın içindeki su yüksekliği kaç cm olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 223.8 140"><rect x="50" y="70.5" width="95" height="47.5" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="145,118 171.8,97.2 171.8,49.7 145,70.5" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><rect x="50" y="38.8" width="95" height="79.2" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="38.8" x2="76.7" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="145" y1="38.8" x2="171.8" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="145" y1="118" x2="171.8" y2="97.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="76.7" y1="18" x2="171.8" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="171.8" y1="18" x2="171.8" y2="97.2" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="76.7" y2="97.2" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="76.7" y1="97.2" x2="171.8" y2="97.2" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="76.7" y1="97.2" x2="76.7" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="97.5" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">24 cm</text><text x="164.4" y="117.6" font-size="12" text-anchor="start" fill="var(--baslik)">15 cm</text><text x="44" y="82.4" font-size="12" text-anchor="end" fill="var(--baslik)">20 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14,4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Su hacmi <span class="m uz">24 · 15 · 12 = 4 320</span> cm<span class="m"><sup>3</sup>'tür.</span> En büyük alanlı yüz <span class="m">24 · 20 = 480</span> cm<span class="m"><sup>2</sup>'dir;</span> kap bu yüzü üzerine çevrilince taban alanı <span class="m">480</span> cm<span class="m"><sup>2</sup></span> olur. Su yüksekliği <span class="m">4 320 ÷ 480 = 9</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0378" data-t="6" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Yüzey alanı <span class="m">216</span> cm<span class="m"><sup>2</sup></span> olan bir küple aynı hacimde, taban ayrıtları <span class="m">4</span> cm ve <span class="m">9</span> cm olan kapalı bir dikdörtgenler prizması yapılıyor. İki cismin yüzey alanları arasındaki fark kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">102</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Küpün bir yüzü <span class="m">216 ÷ 6 = 36,</span> ayrıtı <span class="m">6</span> cm, hacmi <span class="m">216</span> cm<span class="m"><sup>3</sup>'tür.</span> Prizmanın yüksekliği <span class="m">216 ÷ 36 = 6</span> cm, yüzey alanı <span class="m">228</span> cm<span class="m"><sup>2</sup>.</span> Fark <span class="m">12.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0618" data-t="6" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Tabanının kenarları <span class="m">20</span> cm ve <span class="m">10</span> cm olan dikdörtgenler prizması biçimindeki kapta <span class="m">(<i>x</i> + 5)</span> cm yüksekliğinde su vardır. Kaptan <span class="m">600</span> mL su boşaltılırsa kapta kaç litre su kalır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:340px" viewBox="0 0 234.4 140"><rect x="50" y="69.4" width="108.1" height="48.6" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="158.1,118 182.4,99.1 182.4,50.4 158.1,69.4" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><rect x="50" y="36.9" width="108.1" height="81.1" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="36.9" x2="74.3" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="158.1" y1="36.9" x2="182.4" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="158.1" y1="118" x2="182.4" y2="99.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="74.3" y1="18" x2="182.4" y2="18" stroke="var(--baslik)" stroke-width="1.5"/><line x1="182.4" y1="18" x2="182.4" y2="99.1" stroke="var(--baslik)" stroke-width="1.5"/><line x1="50" y1="118" x2="74.3" y2="99.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="74.3" y1="99.1" x2="182.4" y2="99.1" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="74.3" y1="99.1" x2="74.3" y2="18" stroke="var(--baslik)" stroke-width="0.8" stroke-dasharray="4 3"/><text x="104.1" y="133" font-size="12" text-anchor="middle" fill="var(--baslik)">20 cm</text><text x="176.3" y="118.5" font-size="12" text-anchor="start" fill="var(--baslik)">10 cm</text><text x="44" y="81.5" font-size="12" text-anchor="end" fill="var(--baslik)"></text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,2<i>x</i> + 1,6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">200<i>x</i> + 400</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2<i>x</i> + 9,4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,2<i>x</i> + 0,4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Suyun hacmi <span class="m">200(<i>x</i> + 5),</span> yani <span class="m">200<i>x</i> + 1000</span> cm<span class="m"><sup>3</sup>'tür.</span> <span class="m">600</span> mL çıkınca <span class="m">200<i>x</i> + 400</span> mL kalır. Bu da <span class="m">0,2<i>x</i> + 0,4</span> litredir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0562" data-t="6" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Taban ayrıtı <span class="m">1,5</span> dm olan kare prizma biçimindeki bir kutunun dört yan yüzünün alanları toplamı <span class="m">12</span> dm<span class="m"><sup>2</sup>'dir.</span> Bu kutunun hacmi kaç dm<span class="m"><sup>3</sup>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir yan yüz <span class="m">3</span> dm<span class="m"><sup>2</sup>'dir;</span> yükseklik <span class="m">3 ÷ 1,5 = 2</span> dm olur. Hacim <span class="m">1,5 · 1,5 · 2 = 4,5</span> dm<span class="m"><sup>3</sup>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0683" data-t="6" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Dikdörtgenler prizması biçimindeki iki kabın taban alanları ve su yükseklikleri (cm) tablodadır. A kabından B kabına kaç litre su aktarılırsa iki kaptaki su yükseklikleri eşit olur? (Su taşmıyor.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kap</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Taban (cm²)</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Su (cm)</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">200</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">30</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">300</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2,25</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Son yükseklik <span class="m"><i>h</i></span> ise <span class="m">200<i>h</i> + 300<i>h</i></span> <span class="m">= 200 · 30 + 300 · 5,</span> <span class="m"><i>h</i> = 15</span> cm. A'dan <span class="m">200 · 15 = 3000</span> cm<span class="m"><sup>3</sup> = 3</span> L aktarılır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s7-0732" data-t="6" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir dikdörtgenler prizmasının taban ayrıtlarının oranı <span class="m"><span class="mfs-k"><span>3</span><span>2</span></span>,</span> taban alanı <span class="m">54</span> cm<span class="m"><sup>2</sup></span> ve hacmi <span class="m">270</span> cm<span class="m"><sup>3</sup>'tür.</span> Prizmanın dört yan yüzünün alanları toplamı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">258</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">75</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">150</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">50</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Taban <span class="m">3 × 2 = 6</span> eş kareye ayrılır; her biri <span class="m">9</span> cm<span class="m"><sup>2</sup>,</span> kenarı <span class="m">3</span> cm'dir. Ayrıtlar <span class="m">9</span> ve <span class="m">6</span> cm, yükseklik <span class="m">5</span> cm. Yan alan <span class="m">2 · 15 · 5 = 150</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">68 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/7-sinif-dikdortgenler-prizmasi-gorunum.html">dikdörtgenler prizması konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/7-sinif-matematik.html">7. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
