@@ -21,6 +21,8 @@
   +'.mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#E2E8FF,#EEF1FD);padding:14px 0 0;align-items:flex-start}html.mf-gece .mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#222B63,#1A2150)}'
   +'.mf-kart-g img.mf-kart-kapak{width:62%;max-width:190px;height:auto;aspect-ratio:497/702;object-fit:cover;object-position:top;border-radius:8px 8px 0 0;box-shadow:0 4px 14px rgba(20,27,63,.22)}'
   +'@media(max-width:720px){.mf-kart-g.mf-kart-pdf{padding:8px 0 0}.mf-kart-g img.mf-kart-kapak{width:70%}}'
+  +'a.mf-kart-g.mf-kart-pdf.mf-kart-ktp{display:flex;align-items:center;justify-content:center;padding:0}'
+  +'a.mf-kart-g.mf-kart-ktp img.mf-kart-kapak{width:auto;max-width:92%;height:92%;aspect-ratio:auto;object-fit:contain;border-radius:0;box-shadow:none;background:none}'
   +'.mf-pdf-alt{font-size:13px;color:var(--y2)}'
   +'.mf-pdf-dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}'
   +'.mf-pdf-d{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #1E3BD6;font:700 14px Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#1E3BD6;color:#fff;box-sizing:border-box}'
@@ -279,14 +281,17 @@
     var g=document.querySelectorAll('a.mf-kart-g');if(!g.length)return;
     var bos=[].filter.call(g,function(a){return a.querySelector('.mf-bos')&&!a.querySelector('img');});if(!bos.length)return;
     stil();
-    yukle().then(function(liste){
-      var Y={};
+    /* Soru bankası yazılarının görseli kitaplıktaki cilt kapağıdır. */
+    var kitap=fetch(TABAN+'kitaplik/kapaklar.json').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});
+    Promise.all([yukle(),kitap]).then(function(v){
+      var liste=v[0],Y={};
+      Object.keys(v[1]).forEach(function(y){Y[y]={kapak:'kitaplik/k/'+v[1][y]+'.webp',kitap:1};});
       liste.forEach(function(p){if(!p.yazi||!p.kapak)return;if(!Y[p.yazi]||(Y[p.yazi].tur!=='Konu özeti'&&p.tur==='Konu özeti'))Y[p.yazi]=p;});
       bos.forEach(function(a){
         var y;try{y=new URL(a.href,location.href).pathname;}catch(e){return;}
         var p=Y[y];if(!p)return;
         var im=new Image();im.src=TABAN+p.kapak;im.alt='';im.loading='lazy';im.className='mf-kart-kapak';
-        var b=a.querySelector('.mf-bos');b.parentNode.replaceChild(im,b);a.classList.add('mf-kart-pdf');
+        var b=a.querySelector('.mf-bos');b.parentNode.replaceChild(im,b);a.classList.add('mf-kart-pdf');if(p.kitap)a.classList.add('mf-kart-ktp');
       });
     }).catch(function(){});
   }
