@@ -1,0 +1,786 @@
+[
+{
+"id": "7-0055",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Bir ayakkabı mağazası bir haftada satılan ayakkabı numaralarını $37,38,38,39,38,40,41,38$ olarak kaydetmiştir. Mağaza en çok satılan numaradan fazla sipariş vereceğine göre hangi numaradan fazla sipariş vermelidir?",
+"o": [
+"$38$",
+"$37$",
+"$39$",
+"$41$"
+],
+"c": 0,
+"a": "En çok tekrar eden değer yani tepe değer $38$'dir ($4$ kez)."
+},
+{
+"id": "7-0154",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Aşağıdaki nokta grafiği $8$ öğrencinin bir günde kitap okuduğu süreyi (dakika) göstermektedir. Bu verinin tepe değeri kaçtır?",
+"o": [
+"$4$",
+"$30$",
+"$50$",
+"$20$"
+],
+"c": 1,
+"a": "En çok tekrar eden süre $30$ dakikadır ($4$ öğrenci). Tepe değer $30$'dur; $4$ ise tekrar sayısıdır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"14\" y1=\"100\" x2=\"226\" y2=\"100\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"100\" x2=\"30\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"30\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><circle cx=\"30\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"30\" cy=\"77\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"90\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><circle cx=\"90\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"90\" cy=\"77\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"90\" cy=\"63\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"90\" cy=\"49\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"100\" x2=\"150\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"150\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><circle cx=\"150\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"210\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><circle cx=\"210\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><text x=\"220\" y=\"128\" font-size=\"9\" text-anchor=\"end\" fill=\"#9AA3C7\">dakika</text></svg>"
+},
+{
+"id": "7-0155",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Bir kentte beş gece boyunca ölçülen en düşük sıcaklıklar $-3,\\ 2,\\ 5,\\ -1,\\ 4$ derecedir. Bu verinin açıklığı kaç derecedir?",
+"o": [
+"$8$",
+"$2$",
+"$5$",
+"$4$"
+],
+"c": 0,
+"a": "Açıklık, en büyük değerden en küçük değerin çıkarılmasıdır: $5-(-3)=8$."
+},
+{
+"id": "7-0156",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Bir öğrencinin $8$ hafta boyunca girdiği denemelerdeki net sayılarının zamanla nasıl değiştiğini göstermek için aşağıdakilerden hangisi en uygun araçtır?",
+"o": [
+"Tepe değer",
+"Açıklık",
+"Ortanca",
+"Çizgi grafiği"
+],
+"c": 3,
+"a": "Zamana bağlı değişimi göstermek için çizgi grafiği kullanılır. Diğerleri verinin tek bir özetini verir, değişimi göstermez."
+},
+{
+"id": "7-0244",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Grafik, $10$ öğrencinin bir ayda okuduğu kitap sayısını göstermektedir. Bu ayda en az $3$ kitap okuyan kaç öğrenci vardır?",
+"o": [
+"$8$",
+"$5$",
+"$3$",
+"$12$"
+],
+"c": 1,
+"a": "$3$ kitap okuyan $3$, $4$ kitap okuyan $1$, $5$ kitap okuyan $1$ öğrenci vardır. En az $3$ kitap okuyan $3+1+1=5$ öğrencidir.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okunan kitap sayısı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"63.3\" y1=\"50\" x2=\"63.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"63.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"50\" x2=\"106.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"50\" x2=\"193.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"193.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"236.7\" y1=\"50\" x2=\"236.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"236.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"236.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "7-0245",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Grafik, $8$ öğrencinin bir ayda sinemaya gitme sayısını göstermektedir. Bu verinin ortancası kaçtır?",
+"o": [
+"$4$",
+"$5$",
+"$3{,}75$",
+"$3$"
+],
+"c": 0,
+"a": "Veri sıralanınca $1,2,2,3,5,5,5,7$ olur. Ortadaki $4.$ ve $5.$ değerler $3$ ve $5$'tir; ortanca $\\dfrac{3+5}{2}=4$'tür.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sinemaya gitme sayısı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"52.5\" y1=\"50\" x2=\"52.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"52.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"52.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"85\" y1=\"50\" x2=\"85\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"85\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"85\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"117.5\" y1=\"50\" x2=\"117.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"117.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"117.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"182.5\" y1=\"50\" x2=\"182.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"182.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"182.5\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"182.5\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"215\" y1=\"50\" x2=\"215\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"247.5\" y1=\"50\" x2=\"247.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"247.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"247.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>"
+},
+{
+"id": "7-0247",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Bir çalışma grubundaki $5$ öğrencinin çözdüğü soru sayıları $3,5,9,11$ ve $12$'dir. Gruba katılan altıncı öğrenci kaç soru çözerse grubun aritmetik ortalaması değişmez?",
+"o": [
+"$8$",
+"$9$",
+"$3$",
+"$12$"
+],
+"c": 0,
+"a": "Ortalama $\\dfrac{3+5+9+11+12}{5}=8$'dir. Yeni değer ortalamaya eşit olursa toplam ve sayı aynı oranda arttığından ortalama değişmez; altıncı öğrenci $8$ soru çözmelidir."
+},
+{
+"id": "7-0254",
+"konu": "7.3.2",
+"zorluk": 1,
+"s": "Bir marka, iki ürünün müşteri puanını gösteren sütun grafiğinin dikey eksenini $80$'den başlatmıştır. A ürününün puanı $84$, B ürününün puanı $88$'dir ve grafikte B'nin sütunu A'nınkinin iki katı yüksekliktedir. Bu grafikle ilgili hangisi doğrudur?",
+"o": [
+"B'nin puanı A'nın puanının iki katıdır.",
+"İki ürünün puanları arasındaki fark $8$'dir.",
+"B'nin puanı A'nınkinin iki katı değildir; eksen farkı büyütmüştür.",
+"Eksenin nereden başladığı sütunların oranını değiştirmez."
+],
+"c": 2,
+"a": "Sütun yükseklikleri $84-80=4$ ve $88-80=8$ birimdir; bu yüzden oran $2$ görünür. Gerçek puanlar $84$ ve $88$'dir; $88\\div84\\approx1{,}05$, yani B'nin puanı A'nın iki katı değildir."
+},
+{
+"id": "7-0257",
+"konu": "7.3.2",
+"zorluk": 1,
+"s": "Bir okul, kütüphanenin okul genelinde ne kadar sevildiğini anlamak için bir anket yapacaktır. Aşağıdaki yöntemlerden hangisiyle elde edilen sonuç tüm öğrencileri temsil ETMEZ?",
+"o": [
+"Tüm öğrencilere aynı soruların sorulması",
+"Cevapların isimsiz alınması",
+"Her sınıftan rastgele $5$ öğrencinin seçilmesi",
+"Anketin yalnızca kütüphanede bulunan öğrencilere yapılması"
+],
+"c": 3,
+"a": "Kütüphanede bulunan öğrenciler kütüphaneyi zaten kullanan kişilerdir; sonuç kütüphaneyi sevenler lehine taraflı olur. Diğer yöntemler tüm öğrencilere eşit ulaşır."
+},
+{
+"id": "7-0350",
+"konu": "7.3.2",
+"zorluk": 1,
+"s": "Bir haberde tablodaki müze için “Ziyaretçi sayısı her yıl bir önceki yıla göre artmıştır.” deniyor. Aşağıdakilerden hangisi bu iddiayı çürütür?",
+"o": [
+"$2021$'deki sayının tablodaki en küçük sayı olması",
+"$2025$'teki sayının $2024$'tekinden fazla olması",
+"$2023$'teki sayının $2021$'dekinden fazla olması",
+"$2023$'teki sayının $2022$'dekinden az olması"
+],
+"c": 3,
+"a": "“Her yıl artmıştır” iddiasını tek bir azalış çürütür. Sayı $2022$'de $15\\,100$ iken $2023$'te $14\\,300$'e düşmüştür.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yıl</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ziyaretçi</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2021</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12 400</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2022</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15 100</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2023</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14 300</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2024</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16 800</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2025</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18 200</text></svg>"
+},
+{
+"id": "7-0353",
+"konu": "7.3.2",
+"zorluk": 1,
+"s": "Mahalledekilerin parkı ne sıklıkla kullandığını öğrenmek isteyen bir görevli, yalnız hafta içi saat $10.00$'da parkta bulunanlara soru soruyor. Sonucun yanıltıcı olabilmesinin nedeni hangisidir?",
+"o": [
+"O saatte parkta az kişi olursa cevaplar yüzde olarak hiç gösterilemez.",
+"Parka gelmeyenler ile o saatte işte ya da okulda olanlar araştırmaya katılamaz.",
+"Sorular yazılı anket yerine yüz yüze sorulduğu için cevaplar kullanılamaz.",
+"Mahalledeki herkese tek tek sorulmadan hiçbir araştırma sonuç veremez."
+],
+"c": 1,
+"a": "Yalnız o saatte parkta olanlar seçildiği için parkı az kullananlar ve çalışanlar ya da öğrenciler dışarıda kalır; grup mahalleyi temsil etmez."
+},
+{
+"id": "7-0380",
+"konu": "7.3.1",
+"zorluk": 1,
+"s": "Tabloda dört öğrencinin bir soruyu çözme süreleri verilmiştir. Bu sürelerin ortancası kaç dakikadır?",
+"o": [
+"$0{,}5625$",
+"$0{,}575$",
+"$0{,}35$",
+"$0{,}55$"
+],
+"c": 3,
+"a": "Süreler küçükten büyüğe $0{,}4$; $0{,}5$; $0{,}6$; $0{,}75$ dakikadır. Ortadaki iki değerin ortası $(0{,}5+0{,}6)\\div2=0{,}55$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre (dk)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ada</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Bora</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3/4</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Cem</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2/5</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Defne</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,6</text></svg>"
+},
+{
+"id": "7-0056",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir atölyede çalışanların aylık maaşları (bin TL) $8,\\ 9,\\ 9,\\ 10,\\ 11,\\ 60$'tır. Tipik maaşı en iyi temsil eden ölçü ve değeri hangisidir?",
+"o": [
+"Aritmetik ortalama: $17{,}8$",
+"En büyük değer: $60$",
+"Açıklık: $52$",
+"Ortanca: $9{,}5$"
+],
+"c": 3,
+"a": "Uç değer $60$ ortalamayı $17{,}8$'e çıkarır. Ortanca $\\dfrac{9+10}{2}=9{,}5$ olup grubu daha iyi temsil eder."
+},
+{
+"id": "7-0057",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Efe'nin ilk $5$ matematik sınavının ortalaması $72$'dir. $6$ sınav sonunda ortalamasını $75$ yapmak için altıncı sınavdan kaç almalıdır?",
+"o": [
+"$78$",
+"$90$",
+"$84$",
+"$87$"
+],
+"c": 1,
+"a": "İlk beş notun toplamı $360$. Altı notun toplamı $450$ olmalı; altıncı not $90$ olur."
+},
+{
+"id": "7-0058",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "İki sınıfın bir sınavdaki notları A sınıfı: $60,65,70,75,80$; B sınıfı: $68,69,70,71,72$'dir. Ortalamaları eşit olduğuna göre notlar hakkında hangisi söylenebilir?",
+"o": [
+"A sınıfının notları daha dar aralıktadır (açıklık $20$).",
+"B sınıfının notları daha dar aralıktadır (açıklık $4$).",
+"Sınıfların açıklıkları eşittir.",
+"B sınıfının ortalaması daha yüksektir."
+],
+"c": 1,
+"a": "Her iki ortalama $70$'tir. A'nın açıklığı $20$, B'nin açıklığı $4$ olduğundan B'nin notları daha az dağılmıştır."
+},
+{
+"id": "7-0136",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir sınavda not ortalaması $70$ olan $20$ öğrenci ile not ortalaması $80$ olan $30$ öğrenci birlikte değerlendiriliyor. Bu $50$ öğrencinin not ortalaması kaçtır?",
+"o": [
+"$76$",
+"$74$",
+"$78$",
+"$75$"
+],
+"c": 0,
+"a": "Notlar toplamı $20\\cdot70+30\\cdot80=1400+2400=3800$'dür. Ortalama $3800:50=76$'dır."
+},
+{
+"id": "7-0137",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir basketbolcunun $7$ maçta attığı sayılar $12,15,9,15,18,15,10$'dur. Bu veriler için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Tepe değer ile ortanca eşittir.",
+"Tepe değer $9$'dur.",
+"Ortanca $12$'dir.",
+"Aritmetik ortalama $15$'tir."
+],
+"c": 0,
+"a": "Sıralı veri $9,10,12,15,15,15,18$'dir. Ortanca $15$, tepe değer $15$'tir. Ortalama $94:7\\approx13{,}4$'tür."
+},
+{
+"id": "7-0157",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir otobüs durağında beş gün boyunca beklenen süreler (dakika) $12,\\ 14,\\ 15,\\ 19,\\ 20$'dir. Bu verinin ortalama mutlak sapması kaç dakikadır?",
+"o": [
+"$16$",
+"$14$",
+"$2{,}8$",
+"$3{,}5$"
+],
+"c": 2,
+"a": "Ortalama $80:5=16$'dır. Sapmalar $4,2,1,3,4$ olup toplamları $14$'tür. $14:5=2{,}8$."
+},
+{
+"id": "7-0158",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Aşağıdaki nokta grafiği $10$ öğrencinin günlük ekran sürelerini (saat) göstermektedir. Bu veri için hangisi doğrudur?",
+"o": [
+"Tepe değer $2$'dir.",
+"Açıklık $9$'dur.",
+"Aritmetik ortalama ortancadan büyüktür.",
+"Ortanca $3{,}5$'tir."
+],
+"c": 2,
+"a": "Ortalama $32:10=3{,}2$, ortanca $3$'tür. Tepe değer $3$, açıklık $9-1=8$'dir. $9$ değeri ortalamayı ortancadan yükseğe çeker.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"14\" y1=\"100\" x2=\"226\" y2=\"100\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"100\" x2=\"30\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"30\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"30\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"52\" y1=\"100\" x2=\"52\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"52\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"52\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"52\" cy=\"77\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"52\" cy=\"63\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"75\" y1=\"100\" x2=\"75\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"75\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"75\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"75\" cy=\"77\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"75\" cy=\"63\" r=\"6\" fill=\"#1E3BD6\"/><circle cx=\"75\" cy=\"49\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"98\" y1=\"100\" x2=\"98\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"98\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"98\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"120\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"142\" y1=\"100\" x2=\"142\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"142\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"165\" y1=\"100\" x2=\"165\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"165\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"188\" y1=\"100\" x2=\"188\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"188\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"105\" stroke=\"#141B3F\"/><text x=\"210\" y=\"117\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"210\" cy=\"91\" r=\"6\" fill=\"#1E3BD6\"/><text x=\"220\" y=\"128\" font-size=\"9\" text-anchor=\"end\" fill=\"#9AA3C7\">saat</text></svg>"
+},
+{
+"id": "7-0159",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir basketbol takımındaki iki oyuncunun son $5$ maçtaki sayıları A: $8,10,12,10,10$ ve B: $4,16,10,6,14$'tür. İkisinin de ortalaması $10$'dur. Hangi oyuncunun performansı daha tutarlıdır ve gerekçesi nedir?",
+"o": [
+"B oyuncusu; çünkü ortalama mutlak sapması $0{,}8$'dir.",
+"A oyuncusu; çünkü ortalama mutlak sapması $4$'tür.",
+"İkisi de eşit tutarlıdır; çünkü ortalamaları eşittir.",
+"A oyuncusu; çünkü ortalama mutlak sapması $0{,}8$'dir."
+],
+"c": 3,
+"a": "A'nın sapmaları $2,0,2,0,0$ ve ortalaması $4:5=0{,}8$; B'nin sapmaları $6,6,0,4,4$ ve ortalaması $20:5=4$'tür. Sapma küçük olan A daha tutarlıdır."
+},
+{
+"id": "7-0246",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Grafik, $12$ öğrencinin haftalık kitap okuma süresini (saat) göstermektedir. Süresi aritmetik ortalamadan kısa olan kaç öğrenci vardır?",
+"o": [
+"$8$",
+"$4$",
+"$3$",
+"$5$"
+],
+"c": 0,
+"a": "Toplam süre $6+6+12+12+16=52$, ortalama $52\\div12\\approx4{,}3$ saattir. Süresi bundan kısa olanlar $2$ saatlik $3$, $3$ saatlik $2$, $4$ saatlik $3$ öğrenci: $8$ öğrenci.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okuma süresi (saat)</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"48.9\" y1=\"50\" x2=\"48.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"77.8\" y1=\"50\" x2=\"77.8\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.8\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"77.8\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"77.8\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"77.8\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"50\" x2=\"106.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"135.6\" y1=\"50\" x2=\"135.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"135.6\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"135.6\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"135.6\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"164.4\" y1=\"50\" x2=\"164.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"164.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"193.3\" y1=\"50\" x2=\"193.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"193.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"193.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"222.2\" y1=\"50\" x2=\"222.2\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"222.2\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"251.1\" y1=\"50\" x2=\"251.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><circle cx=\"251.1\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"251.1\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "7-0248",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Tabloda bir basketbolcunun beş maçta attığı sayılar verilmiştir. En yüksek sayıyı attığı maç verilerden çıkarılırsa aritmetik ortalama kaç azalır?",
+"o": [
+"$0{,}5$",
+"$6$",
+"$5$",
+"$1{,}5$"
+],
+"c": 3,
+"a": "İlk ortalama $\\dfrac{80}{5}=16$'dır. $22$ çıkarılınca kalan dört sayının toplamı $58$, ortalama $14{,}5$ olur. Azalma $16-14{,}5=1{,}5$'tir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Maç</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text></svg>"
+},
+{
+"id": "7-0249",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "$4,6,8,10,12$ verisinin her değerine $3$ eklenerek yeni bir veri elde ediliyor. Yeni verinin ortalama mutlak sapması için hangisi doğrudur?",
+"o": [
+"Değişmez, $2{,}4$ olarak kalır.",
+"$7{,}2$ olur.",
+"$5{,}4$ olur.",
+"$0$ olur."
+],
+"c": 0,
+"a": "İlk ortalama $8$, sapmalar $4,2,0,2,4$; OMS $\\dfrac{12}{5}=2{,}4$. Her değere $3$ eklenince ortalama $11$ olur, her değerin ortalamadan uzaklığı aynı kalır; OMS $2{,}4$'tür."
+},
+{
+"id": "7-0250",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Bir okulda her öğrencinin okula geliş şekli (yürüyerek, servis, bisiklet, özel araç) sorulacaktır. Öğrenci sayısını geliş şekline göre karşılaştırmak için hangi araç ve gerekçe uygundur?",
+"o": [
+"Sütun grafiği; veri kategoriktir, her kategorinin sayısı karşılaştırılır.",
+"Aritmetik ortalama; geliş şekillerinin ortalaması bulunur.",
+"Ortanca; geliş şekilleri küçükten büyüğe sıralanır.",
+"Çizgi grafiği; her geliş şeklinin zamanla değişimi gösterilir."
+],
+"c": 0,
+"a": "Geliş şekli kategorik bir veridir; her kategoriye düşen öğrenci sayısı karşılaştırılacağından sütun grafiği uygundur. Kategorilerin ortalaması ya da ortancası anlamlı değildir; zamana bağlı değişim de sorulmamaktadır."
+},
+{
+"id": "7-0252",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Tabloda, uzunluğu $50$ mm olması gereken parçaları üreten iki makinenin $20$ parçalık ölçüm sonuçlarının özetleri (mm) verilmiştir. Üretimin hedefe daha tutarlı yakın olması için hangisi tercih edilmeli ve neden?",
+"o": [
+"B makinesi; OMS'si büyük olduğundan ölçümler daha çeşitlidir.",
+"İkisi aynıdır; ortalama ve ortancaları eşittir.",
+"A makinesi; OMS'si küçük olduğundan ölçümler ortalamaya daha yakındır.",
+"A makinesi; OMS'si küçük olduğundan ortalaması daha küçüktür."
+],
+"c": 2,
+"a": "İki makinenin ortalaması ve ortancası $50$ mm'dir; fark yayılımdadır. OMS küçük olan A'da ölçümler ortalamaya daha yakındır, bu da daha tutarlı üretimdir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Makine</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortanca</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">OMS</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,8</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,5</text></svg>"
+},
+{
+"id": "7-0255",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Bir mağazanın satışlarını gösteren çizgi grafiğinde yatay eksende Ocak, Şubat, Mart, Eylül, Ekim ayları eşit aralıklarla gösterilmiştir. Satışlar sırasıyla $40,45,50,80,85$ bin TL'dir. Mart-Eylül arası çizgi çok diktir. Hangisi doğrudur?",
+"o": [
+"Aylık artış her dönemde $5$ bin TL'dir; dik görünüm eşit olmayan zaman aralıklarının eşit çizilmesinden gelir.",
+"Mart-Eylül arasında aylık artış $30$ bin TL'dir.",
+"En hızlı artış Mart-Eylül arasındadır; çünkü çizgi en diktir.",
+"Ocak-Şubat arasındaki aylık artış diğerlerinden fazladır."
+],
+"c": 0,
+"a": "Mart-Eylül arası $6$ aydır ve satış $30$ bin TL artmıştır: aylık $5$ bin TL. Ocak-Şubat ve Eylül-Ekim aylık $5$ bin TL'dir. Artış hızı hep aynıdır; dik görünüm aralıkların eşit çizilmesindendir."
+},
+{
+"id": "7-0256",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Bir sütun grafiğinde dikey eksen $40$'tan başlıyor. B sütunu $44$ değerini göstermektedir ve A sütununun çizilen yüksekliği B sütununun yüksekliğinin $3$ katıdır. A'nın gerçek değeri, B'ninkinin yaklaşık kaç katıdır?",
+"o": [
+"$1{,}1$",
+"$1{,}2$",
+"$0{,}3$",
+"$3$"
+],
+"c": 1,
+"a": "B'nin sütun yüksekliği $44-40=4$ birimdir; A'nın yüksekliği $12$ birimdir, yani A'nın değeri $40+12=52$'dir. Oran $52\\div44\\approx1{,}2$."
+},
+{
+"id": "7-0258",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Bir belediye, yeni bisiklet yolu için halkın görüşünü ölçecektir. Hangi anket sorusu cevapları bir yöne yönlendirmediği için en uygundur?",
+"o": [
+"Çevreyi koruyan bisiklet yoluna karşı çıkanlar var; siz de karşı mısınız?",
+"Trafiği azaltacak bisiklet yolunun yapılmasını destekliyorsunuz, değil mi?",
+"Bisiklet yolu yapımı için ayrılan paranın boşa gideceğini kabul ediyor musunuz?",
+"Şehrimize yeni bir bisiklet yolu yapılmasını nasıl değerlendirirsiniz? (Olumlu, Olumsuz, Kararsız)"
+],
+"c": 3,
+"a": "Tarafsız soru, cevabı etkileyecek övgü ya da yergi içermeyen ve tüm seçenekleri sunan sorudur. Diğer sorularda 'trafiği azaltan', 'çevreyi koruyan', 'boşa gidecek' ifadeleri cevabı bir yöne çeker."
+},
+{
+"id": "7-0259",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Tabloda beş öğrencinin matematik sınavı puanları verilmiştir. Ece, 'Sınıftaki öğrencilerin yarısından fazlası ortalamanın üzerinde puan almıştır' diyor. Ece'nin iddiası için hangisi doğrudur?",
+"o": [
+"Yanlıştır; ortalama $60$'tır ve yalnızca $1$ öğrenci bunun üzerindedir.",
+"Yanlıştır; ortalama $52$'dir ve hiç öğrenci bunun üzerinde değildir.",
+"Doğrudur; ortalama $60$'tır ve $3$ öğrenci bunun üzerindedir.",
+"Doğrudur; ortanca ortalamadan büyüktür."
+],
+"c": 0,
+"a": "Ortalama $\\dfrac{48+50+52+54+96}{5}=60$'tır. Ortalamadan yüksek puan yalnızca $96$'dır; $5$ öğrencinin yarısından fazlası değil, yalnız $1$'i ortalamanın üzerindedir. İddia yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Puan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">52</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">54</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">96</text></svg>"
+},
+{
+"id": "7-0261",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Daire grafiği, bir okuldaki öğrencilerin en çok sevdiği spor dalının dağılımını göstermektedir. Aşağıdakilerden hangisi bu grafikten ÇIKARILAMAZ?",
+"o": [
+"Futbolu seçen öğrenci sayısı $75$'ten fazladır.",
+"Voleybolu seçen öğrenci sayısı yüzmeyi seçenlerden fazladır.",
+"Basketbolu seçenler öğrencilerin dörtte biridir.",
+"Futbolu seçenler öğrencilerin yarısından azdır."
+],
+"c": 0,
+"a": "Daire grafiği oranları verir, toplam öğrenci sayısı bilinmediğinden kişi sayısı bulunamaz. Diğerleri açılardan çıkar: $150^\\circ<180^\\circ$, $72^\\circ>48^\\circ$, $90^\\circ=\\dfrac{360^\\circ}{4}$.",
+"sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 106 128.7 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Futbol 150°</text><path d=\"M 75 75 L 106 128.7 A 62 62 0 0 1 21.3 106 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Basketbol 90°</text><path d=\"M 75 75 L 21.3 106 A 62 62 0 0 1 28.9 33.5 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Voleybol 72°</text><path d=\"M 75 75 L 28.9 33.5 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yüzme 48°</text></svg>"
+},
+{
+"id": "7-0292",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Grafikte $10$ öğrencinin bir ayda okuduğu kitap sayıları gösterilmiştir. Bu verilerin aritmetik ortalaması ile ortancası arasındaki fark kaçtır?",
+"o": [
+"$0{,}6$",
+"$1{,}1$",
+"$1{,}9$",
+"$0{,}1$"
+],
+"c": 0,
+"a": "Toplam: $1\\cdot2+2\\cdot3+3+5\\cdot4=31$; ortalama $3{,}1$. Sıralı veride $5.$ ve $6.$ değerler $2$ ve $3$: ortanca $2{,}5$. Fark $3{,}1-2{,}5=0{,}6$.",
+"sekil": "<svg viewBox=\"0 0 300 86\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okunan kitap sayısı</text><line x1=\"8\" y1=\"64\" x2=\"292\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"61\" x2=\"20\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"63.3\" y1=\"61\" x2=\"63.3\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"63.3\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"61\" x2=\"106.7\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"106.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"61\" x2=\"150\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"150\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"61\" x2=\"193.3\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"236.7\" y1=\"61\" x2=\"236.7\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"236.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"236.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"61\" x2=\"280\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "7-0351",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Grafik bir mağazanın bir yıldaki şapka satışlarını mevsimlere göre gösteriyor. Bir haber sitesi “Yıllık satışın yarısından fazlası yazın yapıldı.” diyor. Bu başlık için hangisi doğrudur?",
+"o": [
+"Uyuşur; yaz satışı kış satışının iki katı olduğu için yarıyı geçer.",
+"Uyuşur; en yüksek sütun yaz olduğundan yarıdan fazlası yazındır.",
+"Uyuşmaz; yaz satışı ilkbahar satışından yalnız $80$ fazladır.",
+"Uyuşmaz; yaz satışı, toplam satışın yarısı olan $360$'tan azdır."
+],
+"c": 3,
+"a": "Toplam $180+260+150+130=720$, yarısı $360$'tır. Yaz satışı $260<360$ olduğundan başlık veriyle uyuşmaz.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Şapka satışı</text><rect x=\"36\" y=\"71.1\" width=\"26\" height=\"78.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"49\" y=\"68.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><rect x=\"106\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"119\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">260</text><rect x=\"176\" y=\"84.2\" width=\"26\" height=\"65.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"189\" y=\"81.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><rect x=\"246\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"259\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">İlkb.</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Yaz</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sonb.</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Kış</text></svg>"
+},
+{
+"id": "7-0352",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Bir ilçede uyarı tabelaları $2024$ yılının başında dikilmiştir. Grafik yıllık kaza sayılarını gösteriyor. Yetkili, “Kazalardaki azalmayı tabelalar sağladı.” diyor. Bu veriye göre en doğru değerlendirme hangisidir?",
+"o": [
+"Kazalar önceki yıllarda da aynı miktarda azaldığından azalma yalnız tabelalara bağlanamaz.",
+"Kazalar tabelalardan sonra da azaldığından azalmanın tek nedeni kesinlikle tabelalardır.",
+"En az kaza $2025$'te olduğundan tabelaların azalmayı sağladığı kanıtlanmıştır.",
+"Grafik, tabelalar dikilmeseydi kaza sayısının hiç azalmayacağını göstermektedir."
+],
+"c": 0,
+"a": "Kaza sayısı tabelalardan önce de her yıl $12$ azalıyordu; sonrasında da aynı biçimde azalmıştır. Bu veri azalmanın tabelalardan kaynaklandığını göstermez.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kaza sayısı</text><polyline points=\"42,36 98,50.2 154,64.5 210,78.8 266,93\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"36\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"42\" y=\"30\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">96</text><circle cx=\"98\" cy=\"50.2\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"98\" y=\"44.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">84</text><circle cx=\"154\" cy=\"64.5\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"58.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">72</text><circle cx=\"210\" cy=\"78.8\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"210\" y=\"72.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><circle cx=\"266\" cy=\"93\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"266\" y=\"87\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">48</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2021</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2022</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2023</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2024</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">2025</text></svg>"
+},
+{
+"id": "7-0354",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Bir ilin yedinci sınıf öğrencilerinin günlük uyku süresi araştırılacaktır. Araştırmacı, sınav haftasında bir okulun spor takımındaki $20$ öğrenciye soru soruyor. Hangi değişiklik araştırmayı en çok iyileştirir?",
+"o": [
+"Aynı okulun bütün yedinci sınıf öğrencilerine yine sınav haftasında sormak",
+"Farklı okullardan rastgele seçilen öğrencilere sınav olmayan haftalarda sormak",
+"Farklı okulların spor takımlarındaki öğrencilere yine sınav haftasında sormak",
+"Aynı okulun bütün spor takımlarındaki öğrencilere yine sınav haftasında sormak"
+],
+"c": 1,
+"a": "Sporcular ilin bütün öğrencilerini temsil etmez, sınav haftasında da uyku düzeni farklı olabilir. Hem kime hem ne zaman sorulduğu düzeltilmelidir."
+},
+{
+"id": "7-0355",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Grafik, Deniz'in beş gündeki bisiklet yolunu gösteriyor. Arda ortalamaya bakıp “Bir günde genellikle $16$ km gidiyor.”, Selin ortancaya bakıp “Genellikle $10$ km gidiyor.” diyor. Hangi değerlendirme doğrudur?",
+"o": [
+"Selin'inki daha uygundur; çünkü ortanca, veride en çok tekrar eden değerdir.",
+"İkisi de uygun değildir; tipik değer en büyük ile en küçüğün farkı olan $34$ km'dir.",
+"Arda'nınki daha uygundur; ortalama tüm verileri kullandığı için her zaman en iyisidir.",
+"Selin'inki daha uygundur; uç değer ortalamayı yükseltmiş, ortancayı pek etkilememiştir."
+],
+"c": 3,
+"a": "Günlerin dördünde $8$-$11$ km gidilmiştir. $42$ km ortalamayı $16$'ya çıkarır; ortanca olan $10$ km tipik günü daha iyi anlatır.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yol (km)</text><rect x=\"29\" y=\"128.3\" width=\"26\" height=\"21.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"42\" y=\"125.3\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><rect x=\"85\" y=\"122.9\" width=\"26\" height=\"27.1\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"98\" y=\"119.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"141\" y=\"125.6\" width=\"26\" height=\"24.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"122.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"197\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"210\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">42</text><rect x=\"253\" y=\"120.1\" width=\"26\" height=\"29.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"266\" y=\"117.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Cum</text></svg>"
+},
+{
+"id": "7-0357",
+"konu": "7.3.2",
+"zorluk": 2,
+"s": "Tablo iki okulu gösteriyor. Selin “A okulunun yüzdesi daha büyük, demek ki satranç kulübünde A'nın daha çok öğrencisi var.” diyor. Hangisi doğrudur?",
+"o": [
+"Doğrudur; A okulunun kulübünde $30$, B'ninkinde $18$ öğrenci vardır.",
+"Doğrudur; A okulunun kulübünde B'ninkinden $12$ fazla öğrenci vardır.",
+"Yanlıştır; B okulunun kulübünde A'nınkinden $300$ fazla öğrenci vardır.",
+"Yanlıştır; B okulunun kulübünde A'nınkinden $30$ fazla öğrenci vardır."
+],
+"c": 3,
+"a": "A'da $200$ öğrencinin $\\%30$'u $60$, B'de $500$ öğrencinin $\\%18$'i $90$ kişidir. B'nin kulübü $30$ kişi daha kalabalıktır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okul</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci sayısı</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kulüptekiler</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">200</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%30</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">500</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%18</text></svg>"
+},
+{
+"id": "7-0381",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Tabanlarının her biri $20$ cm$^2$ olan dört dikdörtgenler prizması biçimindeki kutunun yükseklikleri grafikte verilmiştir. Kutuların hacimlerinin aritmetik ortalaması kaç cm$^3$'tür?",
+"o": [
+"$150$",
+"$600$",
+"$140$",
+"$170$"
+],
+"c": 0,
+"a": "Yüksekliklerin ortalaması $(4+12+5+9)\\div4=7{,}5$ cm'dir. Ortalama hacim $20\\cdot7{,}5=150$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yükseklik (cm)</text><rect x=\"36\" y=\"112\" width=\"26\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"49\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"106\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"119\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"176\" y=\"102.5\" width=\"26\" height=\"47.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"189\" y=\"99.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><rect x=\"246\" y=\"64.5\" width=\"26\" height=\"85.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"259\" y=\"61.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">N</text></svg>"
+},
+{
+"id": "7-0382",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Grafik bir sporcunun ilk dört gün yüzdüğü mesafeleri gösteriyor. Beş günlük ortalamanın $2{,}5$ km olması için beşinci gün kaç km yüzmelidir?",
+"o": [
+"$3{,}5$",
+"$2{,}5$",
+"$6$",
+"$1$"
+],
+"c": 0,
+"a": "Beş günlük toplam $5\\cdot2{,}5=12{,}5$ km'dir. İlk dört günün toplamı $9$ km; beşinci gün $12{,}5-9=3{,}5$ km.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Mesafe (km)</text><rect x=\"36\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"49\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1,5</text><rect x=\"106\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"119\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"176\" y=\"55\" width=\"26\" height=\"95\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"189\" y=\"52\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2,5</text><rect x=\"246\" y=\"74\" width=\"26\" height=\"76\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"259\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text></svg>"
+},
+{
+"id": "7-0455",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Deniz'in iki sınavdan aldığı puanların aritmetik ortalaması $70$'tir. Birinci puanının ikinci puanına oranı $\\dfrac34$ olduğuna göre ikinci sınavdan kaç puan almıştır?",
+"o": [
+"$80$",
+"$60$",
+"$52{,}5$",
+"$40$"
+],
+"c": 0,
+"a": "Puanların toplamı $2\\cdot70=140$'tır. Bu toplam $3+4=7$ eş parçadır; $1$ parça $20$. İkinci puan $4\\cdot20=80$."
+},
+{
+"id": "7-0459",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Tabloda altı ölçümün sonuçları verilmiştir. Bu verilerin ortancası kaçtır?",
+"o": [
+"$-0{,}225$",
+"$0{,}55$",
+"$-0{,}6$",
+"$-0{,}4$"
+],
+"c": 3,
+"a": "Sıralama: $-0{,}7$; $-\\dfrac23$; $-0{,}6$; $-\\dfrac15$; $\\dfrac14$; $0{,}5$. Ortanca $(-0{,}6+(-0{,}2))\\div2=-0{,}4$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ölçüm</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sonuç</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2/3</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,5</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-0,7</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ölçüm</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sonuç</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1/4</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1/5</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-0,6</text></svg>"
+},
+{
+"id": "7-0570",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Nokta grafiği $8$ öğrencinin çözdüğü bulmaca sayılarını gösteriyor. Rastgele seçilen bir öğrencinin, grubun aritmetik ortalamasından FAZLA bulmaca çözmüş olma olasılığı kaçtır?",
+"o": [
+"$1$",
+"$\\dfrac58$",
+"$\\dfrac12$",
+"$\\dfrac38$"
+],
+"c": 2,
+"a": "Ortalama $56\\div8=7$'dir. $7$'den fazla çözenler $8$, $9$, $10$, $12$'dir: $\\dfrac48=\\dfrac12$.",
+"sekil": "<svg viewBox=\"0 0 300 53\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bulmaca sayısı</text><line x1=\"8\" y1=\"31\" x2=\"292\" y2=\"31\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"28\" x2=\"20\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"20\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"46\" y1=\"28\" x2=\"46\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"46\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"72\" y1=\"28\" x2=\"72\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"72\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"98\" y1=\"28\" x2=\"98\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"98\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"124\" y1=\"28\" x2=\"124\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"124\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"150\" y1=\"28\" x2=\"150\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"150\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><circle cx=\"176\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"202\" y1=\"28\" x2=\"202\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"202\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"202\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"228\" y1=\"28\" x2=\"228\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><circle cx=\"228\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"254\" y1=\"28\" x2=\"254\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"280\" y1=\"28\" x2=\"280\" y2=\"34\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><circle cx=\"280\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/></svg>"
+},
+{
+"id": "7-0571",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Sütun grafiği bir fidanlıkta beş günde dikilen fidan sayılarını gösteriyor. Bu verilerin aritmetik ortalamasının ortancasına oranı kaçtır?",
+"o": [
+"$2$",
+"$\\dfrac45$",
+"$4$",
+"$\\dfrac54$"
+],
+"c": 3,
+"a": "Ortalama $100\\div5=20$; sıralı verilerde ortanca $16$'dır. Oran $\\dfrac{20}{16}=\\dfrac54$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Dikilen fidan</text><rect x=\"29\" y=\"104.4\" width=\"26\" height=\"45.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"42\" y=\"101.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><rect x=\"85\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"98\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><rect x=\"141\" y=\"121.5\" width=\"26\" height=\"28.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"118.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"197\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"210\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"253\" y=\"110.1\" width=\"26\" height=\"39.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"266\" y=\"107.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Cum</text></svg>"
+},
+{
+"id": "7-0627",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Tabloda bir kantinde dört günde satılan sandviç sayıları verilmiştir. Günlük ortalama satış sayısı aşağıdakilerden hangisidir? ($x>1$)",
+"o": [
+"$2x+12$",
+"$8x+12$",
+"$2x+3$",
+"$4x+6$"
+],
+"c": 2,
+"a": "Toplam satış $x+4+2x-1+3x+4+2x+5$, yani $8x+12$'dir. $4$'e bölününce ortalama $2x+3$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Gün</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satış</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Pazartesi</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x + 4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Salı</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x − 1</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Çarşamba</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3x + 4</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Perşembe</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x + 5</text></svg>"
+},
+{
+"id": "7-0822",
+"konu": "7.3.1",
+"zorluk": 2,
+"s": "Daire grafiği, Ece'nin dört günde kitap okuduğu toplam sürenin günlere dağılımını gösteriyor. Ece salı günü $2\\dfrac12$ saat okumuştur. En az okuduğu gündeki süre, dört günlük ortalamadan kaç saat azdır?",
+"o": [
+"$\\dfrac{25}{4}$",
+"$\\dfrac58$",
+"$\\dfrac{15}{8}$",
+"$\\dfrac54$"
+],
+"c": 1,
+"a": "$120^\\circ$'lik salı dilimi $2{,}5$ saattir; $30^\\circ$'ye $\\dfrac58$ saat düşer. Toplam $7{,}5$ saat, ortalama $\\dfrac{15}{8}$ saattir. En az süre $\\dfrac54$ saattir. Fark $\\dfrac{15}{8}-\\dfrac54=\\dfrac58$ saattir.",
+"sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 137 75 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Pazartesi 90°</text><path d=\"M 75 75 L 137 75 A 62 62 0 0 1 44 128.7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Salı 120°</text><path d=\"M 75 75 L 44 128.7 A 62 62 0 0 1 13 75 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Çarşamba 60°</text><path d=\"M 75 75 L 13 75 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Perşembe 90°</text></svg>"
+},
+{
+"id": "7-0059",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Beş sayının aritmetik ortalaması $12$'dir. Bu sayıların en büyüğü çıkarılınca kalan dört sayının ortalaması $10$ oluyor. Çıkarılan sayı kaçtır?",
+"o": [
+"$10$",
+"$20$",
+"$16$",
+"$24$"
+],
+"c": 1,
+"a": "İlk toplam $60$, kalan dört sayının toplamı $40$. Çıkarılan sayı $60-40=20$."
+},
+{
+"id": "7-0060",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Bir sınıfta kardeş sayısı $0$ olan $3$, $1$ olan $8$, $2$ olan $6$ ve $3$ olan $3$ öğrenci vardır. Öğrencilerin ortalama kardeş sayısı kaçtır?",
+"o": [
+"$1{,}45$",
+"$1{,}5$",
+"$1{,}25$",
+"$1{,}6$"
+],
+"c": 0,
+"a": "Toplam kardeş: $0\\cdot3+1\\cdot8+2\\cdot6+3\\cdot3=29$. Öğrenci sayısı $20$; ortalama $29:20=1{,}45$."
+},
+{
+"id": "7-0160",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Aşağıdaki çizgi grafiği bir mağazanın ocak-haziran aylarındaki satışlarını göstermektedir. Bu grafiğe göre aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"En büyük aylık artış nisan ayındadır.",
+"Altı aylık satışların ortalaması $60$ bin TL'dir.",
+"Ortanca $57{,}5$ bin TL'dir.",
+"Açıklık $50$ bin TL'dir."
+],
+"c": 0,
+"a": "Artışlar: şubat $+15$, nisan $+15$, haziran $+30$'dur; en büyüğü haziranda. Ortalama $360:6=60$, ortanca $57{,}5$, açıklık $90-40=50$ doğrudur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"34\" y1=\"8\" x2=\"34\" y2=\"100\" stroke=\"#141B3F\"/><line x1=\"34\" y1=\"100\" x2=\"228\" y2=\"100\" stroke=\"#141B3F\"/><text x=\"52\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Oca</text><line x1=\"52\" y1=\"100\" x2=\"52\" y2=\"103\" stroke=\"#141B3F\"/><text x=\"84\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Şub</text><line x1=\"84\" y1=\"100\" x2=\"84\" y2=\"103\" stroke=\"#141B3F\"/><text x=\"116\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Mar</text><line x1=\"116\" y1=\"100\" x2=\"116\" y2=\"103\" stroke=\"#141B3F\"/><text x=\"148\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Nis</text><line x1=\"148\" y1=\"100\" x2=\"148\" y2=\"103\" stroke=\"#141B3F\"/><text x=\"180\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">May</text><line x1=\"180\" y1=\"100\" x2=\"180\" y2=\"103\" stroke=\"#141B3F\"/><text x=\"212\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Haz</text><line x1=\"212\" y1=\"100\" x2=\"212\" y2=\"103\" stroke=\"#141B3F\"/><polyline points=\"52,88 84,70 116,76 148,58 180,64 212,28\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"88\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"52\" y=\"81\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><circle cx=\"84\" cy=\"70\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"84\" y=\"63\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">55</text><circle cx=\"116\" cy=\"76\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"116\" y=\"69\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><circle cx=\"148\" cy=\"58\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"148\" y=\"51\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">65</text><circle cx=\"180\" cy=\"64\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"180\" y=\"57\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><circle cx=\"212\" cy=\"28\" r=\"3.5\" fill=\"#FF8A1F\"/><text x=\"212\" y=\"21\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"30\" y=\"12\" font-size=\"9\" text-anchor=\"end\" fill=\"#9AA3C7\">bin TL</text></svg>"
+},
+{
+"id": "7-0161",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Beş sayının aritmetik ortalaması $10$'dur. Bu sayılardan dördü $6,\\ 8,\\ 10$ ve $12$ olduğuna göre beş sayının ortalama mutlak sapması kaçtır?",
+"o": [
+"$2$",
+"$2{,}4$",
+"$2{,}8$",
+"$3$"
+],
+"c": 1,
+"a": "Toplam $50$ olduğundan beşinci sayı $50-36=14$'tür. Sapmalar $4,2,0,2,4$; toplamı $12$ ve $12:5=2{,}4$."
+},
+{
+"id": "7-0251",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Bir belediye dört parkta sabah $08.00$'den akşam $20.00$'ye kadar her saat ziyaretçi sayısını sayacak; her parkın gün içindeki yoğunluk değişimini görüp parkları karşılaştırmak istiyor. Hangi gösterim bu amaca en uygundur?",
+"o": [
+"Her parkın günlük ortalama ziyaretçisini gösteren sütun grafiği",
+"Her parkın tepe değerini gösteren tablo",
+"Aynı eksende, her park için ayrı çizgi çizilen çizgi grafiği",
+"Her parkın toplam ziyaretçi payını gösteren tek bir daire grafiği"
+],
+"c": 2,
+"a": "Amaç hem zamana bağlı değişimi hem de parkların karşılaştırmasını görmektir. Aynı eksendeki dört çizgi her parkın saatlere göre değişimini ve parkların birbirine göre durumunu birlikte gösterir; daire, ortalama ya da tepe değer zaman bilgisini kaybettirir."
+},
+{
+"id": "7-0253",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "İki satranç takımının son beş turda aldığı puanlar şöyledir. X takımı: $12,14,15,16,18$; Y takımı: $6,10,15,20,24$. Okul, puanları birbirine daha yakın olan (istikrarlı) takımı seçecektir. Seçilen takım ve onun ortalama mutlak sapması hangisidir?",
+"o": [
+"X takımı, $1{,}6$",
+"Y takımı, $5{,}6$",
+"X takımı, $0$",
+"X takımı, $8$"
+],
+"c": 0,
+"a": "İki takımın da ortalaması $15$'tir. X için mutlak sapmalar $3,1,0,1,3$; OMS $\\dfrac{8}{5}=1{,}6$. Y için $9,5,0,5,9$; OMS $\\dfrac{28}{5}=5{,}6$. OMS küçük olan X daha istikrarlıdır."
+},
+{
+"id": "7-0260",
+"konu": "7.3.2",
+"zorluk": 3,
+"s": "Tabloda Kerem'in beş sınavdan aldığı notlar verilmiştir. Kerem, 'Ortalamam $80$ olduğuna göre her sınavdan en az $70$ aldım' diyor. Kerem'in iddiası için hangisi doğrudur?",
+"o": [
+"Doğrudur; açıklık $55$ olduğundan notlar $80$'e yakındır.",
+"Doğrudur; ortalaması $80$ olan verinin hiçbir değeri $70$'in altında kalamaz.",
+"Yanlıştır; çünkü ortanca $90$'dır.",
+"Yanlıştır; ortalama tek başına en düşük notu belirlemez, en düşük not $45$'tir."
+],
+"c": 3,
+"a": "Notların toplamı $400$, ortalaması $80$'dir. Ancak en düşük not $45$'tir; ortalama bir yayılım ölçüsü değildir ve tek tek değerler hakkında garanti vermez. İddia yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınav</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Not</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">95</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45</text></svg>"
+},
+{
+"id": "7-0293",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Grafikte bir öğrencinin beş gün boyunca ders çalıştığı süreler saat olarak gösterilmiştir. Bu verilerin ortalama mutlak sapması kaç saattir?",
+"o": [
+"$0$",
+"$4$",
+"$1{,}2$",
+"$6$"
+],
+"c": 2,
+"a": "Ortalama: $(2+4{,}5+6+3+4{,}5)\\div5=4$. Mutlak sapmalar: $2,\\ 0{,}5,\\ 2,\\ 1,\\ 0{,}5$; toplamları $6$. Ortalama mutlak sapma $6\\div5=1{,}2$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çalışma süresi (saat)</text><rect x=\"29\" y=\"112\" width=\"26\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"42\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"85\" y=\"64.5\" width=\"26\" height=\"85.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"98\" y=\"61.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4,5</text><rect x=\"141\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"197\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"210\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"253\" y=\"64.5\" width=\"26\" height=\"85.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"266\" y=\"61.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4,5</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Cum</text></svg>"
+},
+{
+"id": "7-0356",
+"konu": "7.3.2",
+"zorluk": 3,
+"s": "Grafik bir basketbolcunun $8$ maçta attığı sayıları gösteriyor. I: Maçların yarısında $14$'ten fazla sayı atmıştır. II: Ortalaması $12$'den büyük olduğundan maçların çoğunda $12$ dolayında atmıştır. III: Tepe değer $6$ olduğundan maçların yarısından çoğunda $6$ atmıştır. Hangileri doğrudur?",
+"o": [
+"I ve III",
+"Yalnız I",
+"I ve II",
+"II ve III"
+],
+"c": 1,
+"a": "$14$'ten büyük değerler $15$, $16$, $17$, $18$ olup maçların yarısıdır. $12$ dolayında hiç sonuç yoktur. $6$ sayı $8$ maçın yalnız $3$'ünde atılmıştır.",
+"sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Atılan sayı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"38.6\" y1=\"50\" x2=\"38.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"38.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"38.6\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"38.6\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"38.6\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"57.1\" y1=\"50\" x2=\"57.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"57.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"75.7\" y1=\"50\" x2=\"75.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"94.3\" y1=\"50\" x2=\"94.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"94.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"112.9\" y1=\"50\" x2=\"112.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"112.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"131.4\" y1=\"50\" x2=\"131.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"131.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><line x1=\"168.6\" y1=\"50\" x2=\"168.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"168.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><line x1=\"187.1\" y1=\"50\" x2=\"187.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"187.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><circle cx=\"187.1\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"205.7\" y1=\"50\" x2=\"205.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"205.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><circle cx=\"205.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"224.3\" y1=\"50\" x2=\"224.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"224.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><circle cx=\"224.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"242.9\" y1=\"50\" x2=\"242.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"242.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><circle cx=\"242.9\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"261.4\" y1=\"50\" x2=\"261.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"261.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><circle cx=\"261.4\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text></svg>"
+},
+{
+"id": "7-0383",
+"konu": "7.3.1",
+"zorluk": 3,
+"s": "Tablodaki dört ölçüme bir beşinci ölçüm eklenince aritmetik ortalama $-0{,}5$ oluyor. Beş ölçümün ortalama mutlak sapması kaçtır?",
+"o": [
+"$9$",
+"$2{,}25$",
+"$1{,}8$",
+"$0$"
+],
+"c": 2,
+"a": "Beş verinin toplamı $-2{,}5$, beşinci ölçüm $1{,}5$'tir. $-0{,}5$'e uzaklıklar $3$; $1{,}5$; $1{,}5$; $1$; $2$, toplamı $9$. $9\\div5=1{,}8$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ölçüm</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Değer</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1.</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-3,5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2.</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3.</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4.</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,5</text></svg>"
+}
+]

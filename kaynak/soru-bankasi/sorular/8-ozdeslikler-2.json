@@ -1,0 +1,518 @@
+[
+{
+"id": "8-0222",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "$-x^2+6x-y+9$ cebirsel ifadesi için aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"$x^2$ teriminin katsayısı $1$'dir.",
+"$y$ teriminin katsayısı $-1$'dir.",
+"Terim sayısı $4$'tür.",
+"Sabit terimi $9$'dur."
+],
+"c": 0,
+"a": "$-x^2=-1\\cdot x^2$ olduğundan $x^2$ teriminin katsayısı $-1$'dir, $1$ değildir. Terimler $-x^2$, $6x$, $-y$ ve $9$'dur."
+},
+{
+"id": "8-0226",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "$(-3a^2b)\\cdot(4ab^3)$ çarpımının sonucu aşağıdakilerden hangisidir?",
+"o": [
+"$-7a^3b^4$",
+"$-12a^2b^3$",
+"$12a^3b^4$",
+"$-12a^3b^4$"
+],
+"c": 3,
+"a": "Katsayılar: $-3\\cdot4=-12$. Aynı tabanlı çarpımda üsler toplanır: $a^2\\cdot a=a^3$, $b\\cdot b^3=b^4$. Sonuç $-12a^3b^4$."
+},
+{
+"id": "8-0232",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "$(3x-5)^2$ ifadesinin açılımı aşağıdakilerden hangisidir?",
+"o": [
+"$9x^2-15x+25$",
+"$9x^2-25$",
+"$9x^2-30x+25$",
+"$9x^2+30x+25$"
+],
+"c": 2,
+"a": "$(a-b)^2=a^2-2ab+b^2$ olduğundan $(3x)^2-2\\cdot3x\\cdot5+25=9x^2-30x+25$."
+},
+{
+"id": "8-0239",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "$9x^2-25$ ifadesi, katsayıları tam sayı olan iki birinci dereceden çarpanın çarpımı olarak yazılıyor. Bu iki çarpanın toplamı aşağıdakilerden hangisidir?",
+"o": [
+"$6x$",
+"$6x+10$",
+"$6x-10$",
+"$18x$"
+],
+"c": 0,
+"a": "$9x^2-25=(3x-5)(3x+5)$. Çarpanların toplamı: $(3x-5)+(3x+5)=6x$."
+},
+{
+"id": "8-0257",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "Şekildeki alan modelinde büyük dikdörtgen iki parçaya ayrılmış, parçaların içine alanları yazılmıştır. Buna göre soru işareti yerine hangi sayı gelmelidir?",
+"o": [
+"$28$",
+"$32$",
+"$7$",
+"$24$"
+],
+"c": 2,
+"a": "Sağdaki parçanın bir kenarı $4x$, alanı $28x$'tir. Diğer kenar $28x\\div4x=7$ olur.",
+"sekil": "<svg viewBox=\"0 0 280 103.4\"><text x=\"52\" y=\"63.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">4x</text><rect x=\"60\" y=\"24\" width=\"85.7\" height=\"71.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"102.9\" y=\"63.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4x²</text><text x=\"102.9\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"145.7\" y=\"24\" width=\"114.3\" height=\"71.4\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202.9\" y=\"63.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">28x</text><text x=\"202.9\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "8-0262",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "Aşağıdaki eşitliklerden hangisi bir özdeşlik DEĞİLDİR?",
+"o": [
+"$4(x-2)=4x-8$",
+"$(x+1)^2-2x=x^2+1$",
+"$(x+2)^2=x^2+4$",
+"$(x-3)(x+3)=x^2-9$"
+],
+"c": 2,
+"a": "$(x+2)^2=x^2+4x+4$'tür. $x^2+4$'e yalnız $x=0$ için eşit olduğundan özdeşlik değildir."
+},
+{
+"id": "8-0269",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "$x^2+\\square+81$ ifadesinin bir tam kare olması için $\\square$ yerine aşağıdakilerden hangisi yazılabilir?",
+"o": [
+"$18$",
+"$81x$",
+"$9x$",
+"$18x$"
+],
+"c": 3,
+"a": "$81=9^2$ olduğundan $(x+9)^2=x^2+18x+81$. Kutuya $18x$ yazılabilir."
+},
+{
+"id": "8-0392",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "Şekildeki alan modelinde büyük dikdörtgen dört parçaya ayrılmıştır. Kenar parçalarının uzunlukları verildiğine göre büyük dikdörtgenin alanını veren ifade hangisidir? ($x>0$)",
+"o": [
+"$3x^2+15x+10$",
+"$3x^2+17x+10$",
+"$4x+7$",
+"$3x^2+10$"
+],
+"c": 1,
+"a": "Parçaların alanları $3x^2$, $2x$, $15x$ ve $10$'dur. Toplam $3x^2+17x+10$ olur.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">x</text><rect x=\"60\" y=\"24\" width=\"96\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"108\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"108\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3x</text><rect x=\"156\" y=\"24\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"180\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"180\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"52\" y=\"112\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">5</text><rect x=\"60\" y=\"72\" width=\"96\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"108\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"156\" y=\"72\" width=\"48\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"180\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text></svg>"
+},
+{
+"id": "8-0397",
+"konu": "8.6.1",
+"zorluk": 1,
+"s": "Alanı $(4x^2+10x)$ cm$^2$ olan bir dikdörtgenin bir kenarı $2x$ cm'dir ($x>0$). Diğer kenarının uzunluğunu santimetre cinsinden veren ifade hangisidir?",
+"o": [
+"$2x+5$",
+"$2x+10$",
+"$2x^2+5x$",
+"$4x+10$"
+],
+"c": 0,
+"a": "$4x^2+10x=2x(2x+5)$ olduğundan diğer kenar $(2x+5)$ cm'dir."
+},
+{
+"id": "8-0224",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Bir tel üç parçaya ayrılıyor. Birinci parça $(2x+3)$ cm, ikinci parça birinci parçadan $(x-1)$ cm kısa, üçüncü parça ikinci parçanın 2 katından $4$ cm uzundur. $x>1$ olmak üzere telin ilk uzunluğu kaç cm'dir?",
+"o": [
+"$5x+19$",
+"$5x+13$",
+"$5x+15$",
+"$11x+13$"
+],
+"c": 0,
+"a": "İkinci parça: $(2x+3)-(x-1)=x+4$. Üçüncü parça: $2(x+4)+4=2x+12$. Toplam: $(2x+3)+(x+4)+(2x+12)=5x+19$."
+},
+{
+"id": "8-0228",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "$(x+4)(2x-3)-x(x-2)$ ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+"o": [
+"$x^2+3x-12$",
+"$x^2+2x-12$",
+"$x^2+7x+12$",
+"$x^2+7x-12$"
+],
+"c": 3,
+"a": "$(x+4)(2x-3)=2x^2-3x+8x-12=2x^2+5x-12$ ve $-x(x-2)=-x^2+2x$. Toplam: $x^2+7x-12$."
+},
+{
+"id": "8-0230",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Şekilde, dikdörtgen biçimli bir levhanın \"Kesilen\" yazılı parçası çıkarılacaktır. Kenar uzunlukları verildiğine göre ($x>0$) kalan kısmın alanını veren ifade aşağıdakilerden hangisidir?",
+"o": [
+"$12x$",
+"$x^2+10x$",
+"$x^2+10x+24$",
+"$x^2+10x-24$"
+],
+"c": 1,
+"a": "Kalan parçalar: $x\\cdot x=x^2$, $6\\cdot x=6x$, $4\\cdot x=4x$. Toplam: $x^2+10x$. (Tüm alan $(x+6)(x+4)$'ten $6\\cdot4=24$ çıkarılırsa da aynı sonuç bulunur.)",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"64\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">x</text><rect x=\"60\" y=\"24\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"96\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"132\" y=\"24\" width=\"48\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"156\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"52\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">4</text><rect x=\"60\" y=\"96\" width=\"72\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"132\" y=\"96\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">Kesilen</text></svg>"
+},
+{
+"id": "8-0234",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Şekilde, parçalara ayrılmış bir karenin kenar uzunlukları verilmiştir. Karenin alanını veren cebirsel ifadede $x$ teriminin katsayısı kaçtır?",
+"o": [
+"$5$",
+"$0$",
+"$6$",
+"$12$"
+],
+"c": 3,
+"a": "Kenar $2x+3$. Boş iki parçanın her biri $2x\\cdot3=6x$'tir. Toplam $12x$; katsayı $12$.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"64\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">2x</text><rect x=\"60\" y=\"24\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4x²</text><text x=\"96\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2x</text><rect x=\"132\" y=\"24\" width=\"48\" height=\"72\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><text x=\"156\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"52\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">3</text><rect x=\"60\" y=\"96\" width=\"72\" height=\"48\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><rect x=\"132\" y=\"96\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "8-0240",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Alanı $9x^2-24x+16$ cm$^2$ olan karenin çevresi kaç cm'dir? ($x>2$)",
+"o": [
+"$12x-4$",
+"$12x+16$",
+"$12x-16$",
+"$6x-8$"
+],
+"c": 2,
+"a": "$9x^2-24x+16=(3x-4)^2$ olduğundan kenar $3x-4$ cm. Çevre: $4(3x-4)=12x-16$ cm."
+},
+{
+"id": "8-0255",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Eş çubuklarla, şekildeki gibi yan yana bitişik kareler yapılıyor. Şekilde ilk $3$ kare gösterilmiştir. Aşağıdakilerden hangisi $n$ kare için gereken çubuk sayısını VERMEZ?",
+"o": [
+"$4n-(n-1)$",
+"$4+3n$",
+"$4+3(n-1)$",
+"$2(n+1)+n-1$"
+],
+"c": 1,
+"a": "İlk kare $4$, sonraki her kare $3$ çubuk ister: $4+3(n-1)=3n+1$. $4n-(n-1)$ ve $2(n+1)+n-1$ de $3n+1$'e eşittir. $4+3n$ ise $3$ çubuk fazladır.",
+"sekil": "<svg viewBox=\"0 0 216 102\"><line x1=\"24\" y1=\"78\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"78\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"78\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"78\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"80\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"78\" x2=\"136\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"78\" x2=\"192\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"22\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"80\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"136\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"136\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "8-0258",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgen biçimli bahçede, kenarlara paralel ve genişliği $2$ m olan iki yol birbirini kesmektedir. Kenar uzunlukları metre cinsinden verildiğine göre ($x>0$) yolların dışında kalan alan kaç m$^2$'dir?",
+"o": [
+"$x^2+9x+14$",
+"$x^2+9x+18$",
+"$x^2+13x+36$",
+"$x^2+11x+30$"
+],
+"c": 1,
+"a": "Yollar kenara kaydırılırsa kalan parçalar kenarları $x+6$ ve $x+3$ olan bir dikdörtgen oluşturur: $(x+6)(x+3)=x^2+9x+18$.",
+"sekil": "<svg viewBox=\"0 0 273.4 221\"><line x1=\"33.8\" y1=\"185.8\" x2=\"229.8\" y2=\"185.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"229.8\" y1=\"185.8\" x2=\"229.8\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"229.8\" y1=\"31.8\" x2=\"33.8\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"33.8\" y1=\"31.8\" x2=\"33.8\" y2=\"185.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"103.8\" y1=\"185.8\" x2=\"103.8\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"131.8\" y1=\"185.8\" x2=\"131.8\" y2=\"31.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"33.8\" y1=\"129.8\" x2=\"229.8\" y2=\"129.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"33.8\" y1=\"101.8\" x2=\"229.8\" y2=\"101.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"33.8\" cy=\"185.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"229.8\" cy=\"185.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"229.8\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"33.8\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"103.8\" cy=\"185.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"131.8\" cy=\"185.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"131.8\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"103.8\" cy=\"31.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"33.8\" cy=\"129.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"229.8\" cy=\"129.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"229.8\" cy=\"101.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"33.8\" cy=\"101.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"180.8\" y=\"197\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x + 8</text><text x=\"249.4\" y=\"73.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x + 5</text><text x=\"117.8\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"24\" y=\"115.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"173.8\" y=\"115.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">yol</text><text x=\"117.8\" y=\"66.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">yol</text></svg>"
+},
+{
+"id": "8-0263",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Baran $(2x-3)^2-(x-3)(x+3)$ ifadesini sadeleştiriyor. 1. adım: $(2x-3)^2=4x^2-12x+9$. 2. adım: $(x-3)(x+3)=x^2-9$. 3. adım: $4x^2-12x+9-x^2-9$. 4. adım: $3x^2-12x$. Baran ilk hatayı hangi adımda yapmıştır?",
+"o": [
+"2. adımda",
+"3. adımda",
+"1. adımda",
+"4. adımda"
+],
+"c": 1,
+"a": "3. adımda eksi işareti parantezdeki iki terime de dağıtılmalıydı: $-(x^2-9)=-x^2+9$. Doğru sonuç $3x^2-12x+18$'dir."
+},
+{
+"id": "8-0265",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Kenar uzunlukları arasındaki fark $4$ cm olan iki karenin alanları farkı $104$ cm$^2$'dir. Bu iki karenin birer kenar uzunluğunun toplamı kaç cm'dir?",
+"o": [
+"$52$",
+"$100$",
+"$13$",
+"$26$"
+],
+"c": 3,
+"a": "$a^2-b^2=(a-b)(a+b)$ olduğundan $104=4(a+b)$. Buradan $a+b=26$ cm bulunur."
+},
+{
+"id": "8-0271",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Şekilde dikdörtgen biçimli bir zeminin kısa kenar uzunluğu (m) ile içine yazılmış alanı (m$^2$) verilmiştir ($x>4$). Bu zeminin çevresi kaç metredir?",
+"o": [
+"$4x$",
+"$2x+7$",
+"$8x$",
+"$8x-28$"
+],
+"c": 2,
+"a": "$4x^2-49=(2x-7)(2x+7)$ olduğundan uzun kenar $2x+7$'dir. Çevre $2(2x-7+2x+7)=8x$ metredir.",
+"sekil": "<svg viewBox=\"0 0 267.8 130\"><line x1=\"24\" y1=\"106\" x2=\"220\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"106\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"220\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4x² − 49</text><text x=\"243.8\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x − 7</text></svg>"
+},
+{
+"id": "8-0273",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerden hangisi, iki kare farkı özdeşliğiyle katsayıları tam sayı olan iki çarpana ayrılabilir?",
+"o": [
+"$25a-16$",
+"$a^2+16$",
+"$25a^2-16$",
+"$a^2-8$"
+],
+"c": 2,
+"a": "$25a^2-16=(5a)^2-4^2=(5a-4)(5a+4)$ olur."
+},
+{
+"id": "8-0298",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "$x=\\sqrt{7}+3$ olduğuna göre $x^2-6x$ ifadesinin değeri kaçtır?",
+"o": [
+"$-2$",
+"$7$",
+"$-2-6\\sqrt{7}$",
+"$-2-3\\sqrt{7}$"
+],
+"c": 0,
+"a": "$x-3=\\sqrt7$ olduğundan $(x-3)^2=7$, yani $x^2-6x+9=7$. Buradan $x^2-6x=-2$."
+},
+{
+"id": "8-0301",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "$3^{10}-3^{8}$ ifadesi ortak çarpan parantezine alınıp sadeleştirildiğinde aşağıdakilerden hangisi elde edilir?",
+"o": [
+"$8\\cdot3^{8}$",
+"$9\\cdot3^{8}$",
+"$3^{2}$",
+"$2\\cdot3^{8}$"
+],
+"c": 0,
+"a": "$3^{10}-3^8=3^8(3^2-1)=8\\cdot3^8$."
+},
+{
+"id": "8-0304",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Yedi kartta $x^2-16$, $2x-8$, $x^2-8x+16$, $x^2+16$, $x^2+4x$, $x^2-4$ ve $x^2+8x+16$ ifadeleri yazılıdır. Rastgele çekilen karttaki ifadenin çarpanlarından birinin $x-4$ olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{7}$",
+"$\\dfrac{2}{7}$",
+"$\\dfrac{3}{7}$",
+"$\\dfrac{4}{7}$"
+],
+"c": 2,
+"a": "$x^2-16=(x-4)(x+4)$, $2x-8=2(x-4)$ ve $x^2-8x+16=(x-4)^2$ uygundur. Olasılık $\\dfrac37$."
+},
+{
+"id": "8-0395",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Kenarı $65$ cm olan kare bir levhanın köşesinden kenarı $35$ cm olan bir kare kesiliyor. Kalan parça uygun biçimde ikiye ayrılıp kısa kenarı $30$ cm olan bir dikdörtgen oluşturuluyor. Bu dikdörtgenin uzun kenarı kaç santimetredir?",
+"o": [
+"$95$",
+"$100$",
+"$130$",
+"$30$"
+],
+"c": 1,
+"a": "Kalan alan $65^2-35^2=(65-35)(65+35)=30\\cdot100$ cm$^2$'dir. Kısa kenar $30$ cm ise uzun kenar $100$ cm'dir."
+},
+{
+"id": "8-0414",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Alanları $28$ cm$^2$ ve $63$ cm$^2$ olan iki karenin birer kenar uzunluğu toplanıyor. Kenarı bu toplam kadar olan yeni karenin alanı kaç santimetrekaredir?",
+"o": [
+"$91$",
+"$175$",
+"$1183$",
+"$133$"
+],
+"c": 1,
+"a": "Kenarlar $2\\sqrt{7}$ cm ve $3\\sqrt{7}$ cm'dir. Toplam $5\\sqrt{7}$ cm, yeni alan $(5\\sqrt{7})^2=175$ cm$^2$'dir."
+},
+{
+"id": "8-0523",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "$(3x+1)^2-(x-5)^2$ ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+"o": [
+"$(2x+6)(4x+6)$",
+"$(2x-4)(4x-4)$",
+"$(2x+6)(4x-4)$",
+"$(2x+6)^2$"
+],
+"c": 2,
+"a": "İki kare farkından $[(3x+1)-(x-5)]\\cdot[(3x+1)+(x-5)]=(2x+6)(4x-4)$ olur."
+},
+{
+"id": "8-0711",
+"konu": "8.6.1",
+"zorluk": 2,
+"s": "Şekilde bir kare; iki küçük kare ile iki eş dikdörtgene ayrılmış, bazı parçaların alanları içlerine yazılmıştır. $x>0$ olduğuna göre büyük karenin bir kenar uzunluğunu veren ifade hangisidir?",
+"o": [
+"$9x+5$",
+"$3x+15$",
+"$3x+5$",
+"$3x+25$"
+],
+"c": 2,
+"a": "Alanı $9x^2$ olan karenin kenarı $3x$'tir. Dikdörtgenin diğer kenarı $15x:3x=5$ olur. Büyük karenin kenarı $3x+5$'tir; alanı $(3x+5)^2=9x^2+30x+25$ eder.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"64\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\"></text><rect x=\"60\" y=\"24\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">9x²</text><text x=\"96\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"132\" y=\"24\" width=\"48\" height=\"72\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">15x</text><text x=\"156\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"52\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\"></text><rect x=\"60\" y=\"96\" width=\"72\" height=\"48\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"96\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">15x</text><rect x=\"132\" y=\"96\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"156\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text></svg>"
+},
+{
+"id": "8-0236",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Şekilde, kare biçimli bir kartonun bir köşesinden küçük bir kare kesilip çıkarılmıştır ($x>2$). Kalan parçanın alanını veren ifade aşağıdakilerden hangisidir?",
+"o": [
+"$2x+13$",
+"$10x+5$",
+"$25$",
+"$13$"
+],
+"c": 1,
+"a": "Alan $(x+3)^2-(x-2)^2=[(x+3)-(x-2)][(x+3)+(x-2)]=5\\cdot(2x+1)=10x+5$.",
+"sekil": "<svg viewBox=\"0 0 220 150\"><polygon points=\"50,20 128,20 128,62 170,62 170,140 50,140\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><polyline points=\"128,20 170,20 170,62\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"40\" y=\"84\" font-size=\"13\" text-anchor=\"end\" fill=\"#141B3F\">x+3</text><text x=\"149\" y=\"15\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">x-2</text><text x=\"176\" y=\"45\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\">x-2</text></svg>"
+},
+{
+"id": "8-0242",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "$3x^2-12x+12$ ifadesi $a(x-b)^2$ biçiminde yazılıyor. Buna göre $a+b$ kaçtır?",
+"o": [
+"$5$",
+"$9$",
+"$1$",
+"$7$"
+],
+"c": 0,
+"a": "$3x^2-12x+12=3(x^2-4x+4)=3(x-2)^2$. $a=3$, $b=2$; $a+b=5$."
+},
+{
+"id": "8-0266",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Çevresi $34$ cm, alanı $60$ cm$^2$ olan bir dikdörtgenin bir kısa ve bir uzun kenarı üzerine, dışa doğru birer kare çiziliyor. Bu iki karenin alanları toplamı kaç cm$^2$'dir?",
+"o": [
+"$229$",
+"$289$",
+"$1036$",
+"$169$"
+],
+"c": 3,
+"a": "$a+b=17$ ve $ab=60$'tır. $a^2+b^2=(a+b)^2-2ab=289-120=169$ cm$^2$."
+},
+{
+"id": "8-0274",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Uzun kenarı kısa kenarının $3$ katı olan bir dikdörtgenin alanı $(3x^2+24x+48)$ cm$^2$'dir ($x>0$). Bu dikdörtgenin çevresi kaç cm'dir?",
+"o": [
+"$8x+32$",
+"$4x+16$",
+"$8x+16$",
+"$12x+48$"
+],
+"c": 0,
+"a": "Alan $3(x+4)^2$'dir. Kenarlar $k$ ve $3k$ ise $3k^2=3(x+4)^2$, yani $k=x+4$. Çevre $2(k+3k)=8x+32$ cm."
+},
+{
+"id": "8-0299",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Alanı $75$ cm$^2$ olan kare kartonun köşesinden alanı $12$ cm$^2$ olan bir kare kesiliyor. Kalan parça şekildeki kesikli çizgiden ikiye ayrılıp parçalar, eşit kenarları birleştirilerek tek bir dikdörtgen yapılıyor. Bu dikdörtgenin çevresi kaç cm'dir?",
+"o": [
+"$28\\sqrt{3}$",
+"$10\\sqrt{3}$",
+"$20\\sqrt{3}$",
+"$12\\sqrt{3}$"
+],
+"c": 2,
+"a": "Kenarlar $5\\sqrt3$ ve $2\\sqrt3$'tür. $a^2-b^2=(a-b)(a+b)$ gereği dikdörtgen $3\\sqrt3$'e $7\\sqrt3$ olur. Çevre $20\\sqrt3$ cm.",
+"sekil": "<svg viewBox=\"0 0 169.2 167.2\"><line x1=\"24\" y1=\"143.2\" x2=\"145.2\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145.2\" y1=\"143.2\" x2=\"145.2\" y2=\"70.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145.2\" y1=\"70.4\" x2=\"96.8\" y2=\"70.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"70.4\" x2=\"96.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.8\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"70.4\" x2=\"96.8\" y2=\"70.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"143.2\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145.2\" cy=\"143.2\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145.2\" cy=\"70.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"96.8\" cy=\"70.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"96.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"70.4\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "8-0305",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Tablodaki beş eşitliğin her biri ayrı bir karta yazılıyor. Rastgele çekilen karttaki eşitliğin bir özdeşlik olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{5}$",
+"$\\dfrac{4}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 3,
+"a": "$1$, $3$ ve $5$ numaralı eşitlikler her $x$ için doğrudur. $(x+3)^2$ ile $(x-7)^2$ açılımlarında ortadaki terimler eksiktir. Olasılık $\\dfrac35$.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kart</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Eşitlik</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(x+4)² − 8x = x² + 16</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(x+3)² = x² + 9</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(x+1)² − (x−1)² = 4x</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x² − 49 = (x−7)²</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(2x+1)² = 4x² + 4x + 1</text></svg>"
+},
+{
+"id": "8-0399",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "$x\\cdot y=15$ ve $x^2y+xy^2=120$ olduğuna göre $x^2+y^2$ kaçtır?",
+"o": [
+"$64$",
+"$49$",
+"$34$",
+"$105$"
+],
+"c": 2,
+"a": "$x^2y+xy^2=xy(x+y)$ olduğundan $x+y=120\\div15=8$'dir. $x^2+y^2=8^2-2\\cdot15=34$."
+},
+{
+"id": "8-0421",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "$2^{12}+2^{8}+4$ sayısı, aşağıdaki sayılardan hangisinin karesine eşittir?",
+"o": [
+"$128$",
+"$68$",
+"$66$",
+"$82$"
+],
+"c": 2,
+"a": "$2^{12}+2^{8}+4=(2^{6})^2+2\\cdot2^{6}\\cdot2+2^2=(2^{6}+2)^2$'dir. $2^{6}+2=66$ olur."
+},
+{
+"id": "8-0619",
+"konu": "8.6.1",
+"zorluk": 3,
+"s": "Şekildeki iç içe iki karenin kenarları paraleldir ve aradaki çerçevenin genişliği her yerde $4$ cm'dir. Çerçevenin alanı $176$ cm$^2$ olduğuna göre içteki karenin alanı kaç santimetrekaredir?",
+"o": [
+"$121$",
+"$49$",
+"$400$",
+"$225$"
+],
+"c": 1,
+"a": "Kenarlar $a$ ve $b$ ise $a-b=8$ ve $a^2-b^2=(a-b)(a+b)=176$. $a+b=22$ olur; $b=7$ ve alan $49$ cm$^2$.",
+"sekil": "<svg viewBox=\"-1 0 260 256\"><line x1=\"24\" y1=\"232\" x2=\"234\" y2=\"232\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"232\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"232\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"176\" x2=\"178\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"176\" x2=\"178\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"78\" x2=\"80\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"78\" x2=\"80\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"232\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"246\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"232\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"246\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"80\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"178\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"178\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"80\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+}
+]

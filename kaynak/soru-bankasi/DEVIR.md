@@ -37,7 +37,7 @@ Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
 8. Aşağıdaki tabloda partiyi işaretle, commit + iki dala gönder. Yeni adresleri Mustafa'ya kod bloğunda ver (Search Console).
 
 ## Blogger yazı açma sınırı
-24 Aralık'ta 6. yazıda 429 (`rateLimitExceeded`) geldi; aynı gün başka oturum da yazı açıyordu. **Günde bir parti (3 yazı) yayınla.** 429 gelirse zorlama: açılanlar kalır, ertesi gün aynı `yayin.py ... --yayinla` komutu açılmış olanları `ATLANDI` diye geçer. O arada sınıf sayfasında ölü kart kalmasın diye açılamayanın `blogger/yazilar/` HTML'ini sil, komutu yalnız açılanlarla çalıştır.
+24 Aralık'ta 6. yazıda 429 (`rateLimitExceeded`) geldi; aynı gün başka oturum da yazı açıyordu. 25 Aralık’ta görüldü: sınır art arda 5’ten çok yazıda çıkıyor; 7-8 dk arayla 4’erli gruplar sorunsuz (`sur.py` böyle yapar). 429 gelirse zorlama: açılanlar kalır, ertesi gün aynı `yayin.py ... --yayinla` komutu açılmış olanları `ATLANDI` diye geçer. O arada sınıf sayfasında ölü kart kalmasın diye açılamayanın `blogger/yazilar/` HTML'ini sil, komutu yalnız açılanlarla çalıştır.
 
 ### Bekleyen 13 yazı (25 Aralık 2026)
 Konu dosyaları doldurulmuş ve `dene.py` ile denetlenmiş durumda; yeniden hazırlama, yalnız yayınla (HTML'i `yayin.py` üretir):
@@ -88,4 +88,4 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 
 Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
 
-5-8. sınıf ve Mezun bu tabloda yok: sitede 5-8 sayfası yok, Mezun soruları zaten 9-12’den seçme. Mustafa istemeden başlama.
+**5-8. sınıf ve bekleyen 13 lise yazısı: `DEVIR-ORTAOKUL.md`.** Mezun soruları 9-12’den seçme olduğu için taşınmaz.

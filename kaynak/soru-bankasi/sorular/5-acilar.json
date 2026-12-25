@@ -1,0 +1,732 @@
+[
+{
+"id": "5-0029",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Ölçüsü $90^\\circ$ olan açıya ne ad verilir?",
+"o": [
+"Dik açı",
+"Dar açı",
+"Geniş açı",
+"Doğru açı"
+],
+"c": 0,
+"a": "Ölçüsü tam $90^\\circ$ olan açı dik açıdır."
+},
+{
+"id": "5-0030",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Ölçüsü $65^\\circ$ olan açı hangi açı türündendir?",
+"o": [
+"Dik açı",
+"Geniş açı",
+"Doğru açı",
+"Dar açı"
+],
+"c": 3,
+"a": "$90^\\circ$'den küçük açılara dar açı denir. $65^\\circ<90^\\circ$ olduğundan dar açıdır."
+},
+{
+"id": "5-0031",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Ölçüsü $135^\\circ$ olan açı hangi açı türündendir?",
+"o": [
+"Dar açı",
+"Geniş açı",
+"Dik açı",
+"Doğru açı"
+],
+"c": 1,
+"a": "$90^\\circ$'den büyük, $180^\\circ$'den küçük açılara geniş açı denir."
+},
+{
+"id": "5-0032",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Doğru açının ölçüsü kaç derecedir?",
+"o": [
+"$90^\\circ$",
+"$180^\\circ$",
+"$360^\\circ$",
+"$120^\\circ$"
+],
+"c": 1,
+"a": "Kenarları bir doğru oluşturan açıya doğru açı denir; ölçüsü $180^\\circ$'dir."
+},
+{
+"id": "5-0035",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Aşağıdaki açı ölçülerinden hangisi bir dar açıya aittir?",
+"o": [
+"$90^\\circ$",
+"$91^\\circ$",
+"$180^\\circ$",
+"$89^\\circ$"
+],
+"c": 3,
+"a": "Dar açı $90^\\circ$'den küçüktür. Seçenekler içinde yalnızca $89^\\circ$ bu koşulu sağlar."
+},
+{
+"id": "5-0037",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "İletki ile bir açıyı ölçerken iletkinin merkezi açının neresine getirilmelidir?",
+"o": [
+"Açının köşesine",
+"Açının kenarlarından birinin ortasına",
+"Açının iç bölgesinde herhangi bir noktaya",
+"Açının kenarlarından birinin uç noktasına"
+],
+"c": 0,
+"a": "İletkinin merkez işareti açının köşesine, $0$ çizgisi de kenarlardan birinin üzerine yerleştirilir."
+},
+{
+"id": "5-0043",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "İki doğru bir noktada kesişince kaç tane açı oluşur?",
+"o": [
+"$2$",
+"$3$",
+"$6$",
+"$4$"
+],
+"c": 3,
+"a": "İki doğru kesişince dört açı oluşur; karşılıklı olanlar eşittir."
+},
+{
+"id": "5-0044",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $50^\\circ$'dir. Soru işaretiyle gösterilen açı kaç derecedir?",
+"o": [
+"$50^\\circ$",
+"$130^\\circ$",
+"$40^\\circ$",
+"$90^\\circ$"
+],
+"c": 0,
+"a": "Soru işaretli açı, $50^\\circ$'lik açının karşısındadır. Karşılıklı açıların ölçüleri eşit olduğundan $50^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"71.3\" y1=\"123\" x2=\"168.7\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><path d=\"M134 65 A14 14 0 0 0 129 54.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"147.2\" y=\"55.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">50°</text><path d=\"M106 65 A14 14 0 0 0 111 75.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"92.8\" y=\"81.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">?</text><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0046",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Bir doğru üzerinde yan yana duran iki açıdan biri $72^\\circ$'dir. Diğer açı kaç derecedir?",
+"o": [
+"$18^\\circ$",
+"$108^\\circ$",
+"$118^\\circ$",
+"$72^\\circ$"
+],
+"c": 1,
+"a": "Doğru üzerindeki komşu iki açının toplamı $180^\\circ$'dir. $180^\\circ-72^\\circ=108^\\circ$ olur."
+},
+{
+"id": "5-0055",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Bir makasın iki bıçağı kesişim noktasında dört açı oluşturur. Bu açılardan biri $40^\\circ$ ise karşısındaki açı kaç derecedir?",
+"o": [
+"$140^\\circ$",
+"$40^\\circ$",
+"$50^\\circ$",
+"$80^\\circ$"
+],
+"c": 1,
+"a": "Kesişen doğruların karşılıklı açıları eşittir. Karşıdaki açı da $40^\\circ$'dir."
+},
+{
+"id": "5-0161",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\\angle AOB$ hangi açı türündendir?",
+"o": [
+"Dik açı",
+"Doğru açı",
+"Dar açı",
+"Geniş açı"
+],
+"c": 3,
+"a": "$[OA$ sağdaki $0$ çizgisinde olduğundan dış sıra okunur. $[OB$ ışını $90$'dan büyük, $180$'den küçük bir değerde; açı geniş açıdır.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"276\" y2=\"142\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"287\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"69\" y2=\"45.5\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"61.9\" y=\"41.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0162",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\\angle AOC$ açısı, dik açıdan kaç derece büyüktür?",
+"o": [
+"$65^\\circ$",
+"$115^\\circ$",
+"$25^\\circ$",
+"$205^\\circ$"
+],
+"c": 2,
+"a": "$[OA$ sağdaki $0$ çizgisinde olduğundan dış sıra okunur: $\\angle AOC=115^\\circ$. Dik açı $90^\\circ$ olduğundan fark $115-90=25^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"276\" y2=\"142\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"287\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"96.8\" y2=\"27.8\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"92.1\" y=\"21.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0163",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "$45^\\circ$, $90^\\circ$, $91^\\circ$, $120^\\circ$, $179^\\circ$ ve $180^\\circ$ ölçülerinden kaç tanesi geniş açıya aittir?",
+"o": [
+"$4$",
+"$2$",
+"$5$",
+"$3$"
+],
+"c": 3,
+"a": "Geniş açının ölçüsü $90^\\circ$'den büyük, $180^\\circ$'den küçüktür. Bu koşula $91^\\circ$, $120^\\circ$ ve $179^\\circ$ uyar; $3$ tanedir."
+},
+{
+"id": "5-0169",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. $\\angle AOB=160^\\circ$ olduğuna göre komşu açısı olan $\\angle BOC$ kaç derecedir?",
+"o": [
+"$200$",
+"$80$",
+"$160$",
+"$20$"
+],
+"c": 3,
+"a": "Komşu açıların toplamı $180^\\circ$'dir. $\\angle BOC=180-160=20^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 241 86.8\"><line x1=\"217\" y1=\"28.8\" x2=\"24\" y2=\"62.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"28.8\" x2=\"217\" y2=\"62.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"120.5\" cy=\"45.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"130.5\" y=\"59.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"217\" cy=\"28.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"227\" y=\"23.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"28.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"23.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"62.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"76.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"217\" cy=\"62.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"227\" y=\"76.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"120.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">160°</text><text x=\"58.9\" y=\"45.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0170",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. $\\angle COD$ kaç derecedir?",
+"o": [
+"$50$",
+"$65$",
+"$230$",
+"$130$"
+],
+"c": 3,
+"a": "$\\angle COD$, $\\angle AOB$'nin karşılıklı açısıdır. Karşılıklı açılar eştir; $\\angle COD=130^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 225.6 128.8\"><line x1=\"201.6\" y1=\"22\" x2=\"24\" y2=\"104.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"201.6\" y2=\"104.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"112.8\" cy=\"63.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122.8\" y=\"58.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"201.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"211.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"104.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"118.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"201.6\" cy=\"104.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"211.6\" y=\"118.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"112.8\" y=\"32.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">130°</text><text x=\"112.8\" y=\"99.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0171",
+"konu": "5.3.4",
+"zorluk": 1,
+"s": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir ve $\\angle AOB=72^\\circ$'dir. $\\angle BOC$ ile $\\angle COD$ açılarının ölçüleri toplamı kaç derecedir?",
+"o": [
+"$288$",
+"$144$",
+"$180$",
+"$108$"
+],
+"c": 2,
+"a": "$\\angle BOC=180-72=108^\\circ$. $\\angle COD$, $\\angle AOB$'nin karşılıklı açısıdır: $72^\\circ$. Toplam $108+72=180^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 232.2 241.9\"><line x1=\"208.2\" y1=\"86.4\" x2=\"24\" y2=\"153.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.7\" y1=\"22\" x2=\"119.5\" y2=\"217.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"116.1\" cy=\"119.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"106.1\" y=\"133.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"208.2\" cy=\"86.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"218.2\" y=\"81.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"112.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"153.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"167.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"119.5\" cy=\"217.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"109.5\" y=\"231.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"141.1\" y=\"82.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72°</text></svg>"
+},
+{
+"id": "5-0772",
+"konu": "5.3.3",
+"zorluk": 1,
+"s": "Bir duvar saatinin yelkovanı $20$ dakikada kaç derecelik açı kadar döner?",
+"o": [
+"$20$",
+"$120$",
+"$100$",
+"$240$"
+],
+"c": 1,
+"a": "Yelkovan $60$ dakikada $360^\\circ$ döner; $1$ dakikada $6^\\circ$ döner. $20$ dakikada $20\\times 6^\\circ=120^\\circ$ döner."
+},
+{
+"id": "5-0033",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\\angle AOB$ kaç derecedir?",
+"o": [
+"$140^\\circ$",
+"$50^\\circ$",
+"$130^\\circ$",
+"$40^\\circ$"
+],
+"c": 3,
+"a": "$[OA$ sağdaki $0$ çizgisinde olduğundan sağdan $0$ ile başlayan sıra okunur. $[OB$ ışını $40$ değerini gösterir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"24\" y1=\"112\" x2=\"216\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><path d=\"M210 112 A90 90 0 0 0 30 112\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"210\" y1=\"112\" x2=\"202\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"208.6\" y1=\"96.4\" x2=\"203.7\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"204.6\" y1=\"81.2\" x2=\"199.9\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"67\" x2=\"191\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"188.9\" y1=\"54.1\" x2=\"185.1\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"177.9\" y1=\"43.1\" x2=\"174.6\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"165\" y1=\"34.1\" x2=\"161\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150.8\" y1=\"27.4\" x2=\"149.1\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"135.6\" y1=\"23.4\" x2=\"134.8\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"104.4\" y1=\"23.4\" x2=\"105.2\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"89.2\" y1=\"27.4\" x2=\"90.9\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"34.1\" x2=\"79\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"62.1\" y1=\"43.1\" x2=\"65.4\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"51.1\" y1=\"54.1\" x2=\"54.9\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"67\" x2=\"49\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"35.4\" y1=\"81.2\" x2=\"40.1\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"31.4\" y1=\"96.4\" x2=\"36.3\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"30\" y1=\"112\" x2=\"38\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"179\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">180</text><text x=\"183.2\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"171.1\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">150</text><text x=\"156.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"149.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">120</text><text x=\"120\" y=\"42\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"120\" y=\"56\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">90</text><text x=\"83.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"90.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">60</text><text x=\"56.8\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"68.9\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">30</text><text x=\"47\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"61\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">0</text><line x1=\"120\" y1=\"112\" x2=\"220\" y2=\"112\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"112\" x2=\"196.6\" y2=\"47.7\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><text x=\"227\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"202\" y=\"46.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"112\" r=\"2.4\" fill=\"#141B3F\"/><text x=\"120\" y=\"126\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text></svg>"
+},
+{
+"id": "5-0034",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sol taraftaki $0$ çizgisine yerleştirilmiştir. $\\angle AOB$ kaç derecedir?",
+"o": [
+"$110^\\circ$",
+"$70^\\circ$",
+"$80^\\circ$",
+"$20^\\circ$"
+],
+"c": 1,
+"a": "$[OA$ sol taraftaki $0$ çizgisinde olduğundan soldan başlayan sıra okunur. $[OB$ ışını $70$ değerini gösterir; $110$ ise sağdan başlayan sıradır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"24\" y1=\"112\" x2=\"216\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><path d=\"M210 112 A90 90 0 0 0 30 112\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"210\" y1=\"112\" x2=\"202\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"208.6\" y1=\"96.4\" x2=\"203.7\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"204.6\" y1=\"81.2\" x2=\"199.9\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"67\" x2=\"191\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"188.9\" y1=\"54.1\" x2=\"185.1\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"177.9\" y1=\"43.1\" x2=\"174.6\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"165\" y1=\"34.1\" x2=\"161\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150.8\" y1=\"27.4\" x2=\"149.1\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"135.6\" y1=\"23.4\" x2=\"134.8\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"104.4\" y1=\"23.4\" x2=\"105.2\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"89.2\" y1=\"27.4\" x2=\"90.9\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"34.1\" x2=\"79\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"62.1\" y1=\"43.1\" x2=\"65.4\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"51.1\" y1=\"54.1\" x2=\"54.9\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"67\" x2=\"49\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"35.4\" y1=\"81.2\" x2=\"40.1\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"31.4\" y1=\"96.4\" x2=\"36.3\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"30\" y1=\"112\" x2=\"38\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"179\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">180</text><text x=\"183.2\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"171.1\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">150</text><text x=\"156.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"149.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">120</text><text x=\"120\" y=\"42\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"120\" y=\"56\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">90</text><text x=\"83.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"90.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">60</text><text x=\"56.8\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"68.9\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">30</text><text x=\"47\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"61\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">0</text><line x1=\"120\" y1=\"112\" x2=\"20\" y2=\"112\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"112\" x2=\"85.8\" y2=\"18\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><text x=\"13\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"83.4\" y=\"14.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"112\" r=\"2.4\" fill=\"#141B3F\"/><text x=\"120\" y=\"126\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text></svg>"
+},
+{
+"id": "5-0036",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Dar açının ölçüsü $90^\\circ$'den büyüktür.",
+"Dik açının ölçüsü $180^\\circ$'dir.",
+"Geniş açının ölçüsü $90^\\circ$'den büyük, $180^\\circ$'den küçüktür.",
+"Doğru açı, geniş açıdan küçüktür."
+],
+"c": 2,
+"a": "Geniş açı $90^\\circ$ ile $180^\\circ$ arasındadır. Dar açı $90^\\circ$'den küçük, dik açı $90^\\circ$, doğru açı ise $180^\\circ$'dir."
+},
+{
+"id": "5-0040",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Saat tam 6.00'yı gösterirken akrep ile yelkovanın oluşturduğu açı hangi açı türüdür?",
+"o": [
+"Dik açı",
+"Dar açı",
+"Doğru açı",
+"Geniş açı"
+],
+"c": 2,
+"a": "6.00'da akrep ve yelkovan zıt yönleri gösterir; ibreler bir doğru oluşturur. Bu açı $180^\\circ$'dir, yani doğru açıdır."
+},
+{
+"id": "5-0041",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Bir pencere kanadı kapalı konumdan başlayarak $75^\\circ$ açılmıştır. Kanat ile kapalı konumdaki yeri arasındaki açının dik açı olması için kanat kaç derece daha açılmalıdır?",
+"o": [
+"$15^\\circ$",
+"$25^\\circ$",
+"$105^\\circ$",
+"$165^\\circ$"
+],
+"c": 0,
+"a": "Dik açı $90^\\circ$'dir. Geriye $90^\\circ-75^\\circ=15^\\circ$ kalır."
+},
+{
+"id": "5-0045",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $65^\\circ$'dir. Bu açıya komşu olan ve soru işaretiyle gösterilen açı kaç derecedir?",
+"o": [
+"$65^\\circ$",
+"$25^\\circ$",
+"$125^\\circ$",
+"$115^\\circ$"
+],
+"c": 3,
+"a": "Komşu açıların ölçüleri toplamı $180^\\circ$'dir. $180^\\circ-65^\\circ=115^\\circ$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"93\" y1=\"123\" x2=\"147\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><path d=\"M134 65 A14 14 0 0 0 125.9 52.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"145.3\" y=\"52.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">65°</text><path d=\"M125.9 52.3 A14 14 0 0 0 106 65\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"103.9\" y=\"43.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">?</text><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0047",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $110^\\circ$'dir. Oluşan dört açının en küçüğü kaç derecedir?",
+"o": [
+"$110^\\circ$",
+"$70^\\circ$",
+"$20^\\circ$",
+"$90^\\circ$"
+],
+"c": 1,
+"a": "$110^\\circ$'lik açıya komşu açılar $180^\\circ-110^\\circ=70^\\circ$'dir. Dört açı $110^\\circ,70^\\circ,110^\\circ,70^\\circ$ olup en küçüğü $70^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"98.9\" y1=\"123\" x2=\"141.1\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><path d=\"M124.8 51.8 A14 14 0 0 0 106 65\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"102.8\" y=\"43.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">110°</text><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0048",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Kesişen iki doğrunun oluşturduğu açılardan biri $90^\\circ$ ise diğer üç açı için ne söylenebilir?",
+"o": [
+"İkisi $90^\\circ$, biri $45^\\circ$'dir.",
+"İkisi $90^\\circ$, biri $180^\\circ$'dir.",
+"İkisi $90^\\circ$, biri $270^\\circ$'dir.",
+"Üçü de $90^\\circ$'dir."
+],
+"c": 3,
+"a": "Karşılıklı açı $90^\\circ$, komşu açılar $180^\\circ-90^\\circ=90^\\circ$ olur. Dört açının hepsi dik açıdır."
+},
+{
+"id": "5-0050",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde üç doğru aynı noktada kesişmektedir. Yatay doğrunun üst tarafında kalan açılardan ikisi $35^\\circ$ ve $80^\\circ$'dir. Soru işaretli açı kaç derecedir?",
+"o": [
+"$65^\\circ$",
+"$55^\\circ$",
+"$75^\\circ$",
+"$115^\\circ$"
+],
+"c": 0,
+"a": "Bir doğrunun bir tarafındaki açıların toplamı $180^\\circ$'dir. $180^\\circ-35^\\circ-80^\\circ=65^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"47.9\" y1=\"115.5\" x2=\"192.1\" y2=\"14.5\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"147\" y1=\"123\" x2=\"93\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><path d=\"M134 65 A14 14 0 0 0 131.5 57\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"158.1\" y=\"56.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">35°</text><path d=\"M131.5 57 A14 14 0 0 0 114.1 52.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"127.8\" y=\"39.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">80°</text><path d=\"M114.1 52.3 A14 14 0 0 0 106 65\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"94.7\" y=\"52.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">?</text><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0052",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Selin, kesişen iki doğrunun oluşturduğu karşılıklı iki açıdan birine $70^\\circ$, diğerine $110^\\circ$ demiştir. Selin'in hatası nedir?",
+"o": [
+"Karşılıklı açıların toplamı $90^\\circ$ olmalıdır.",
+"Hata yoktur; karşılıklı açılar farklı olur.",
+"Karşılıklı açıların toplamı $360^\\circ$ olmalıdır.",
+"Karşılıklı açılar eşit olmalıdır."
+],
+"c": 3,
+"a": "Kesişen iki doğruda karşılıklı açıların ölçüleri eşittir. Bu yüzden ikisi de $70^\\circ$ ya da ikisi de $110^\\circ$ olmalıdır."
+},
+{
+"id": "5-0054",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Bir doğru üzerinde yan yana duran üç açıdan ikisi $48^\\circ$ ve $77^\\circ$'dir. Üçüncü açı kaç derecedir?",
+"o": [
+"$125^\\circ$",
+"$65^\\circ$",
+"$45^\\circ$",
+"$55^\\circ$"
+],
+"c": 3,
+"a": "Üç açının toplamı $180^\\circ$'dir. $48^\\circ+77^\\circ=125^\\circ$ olduğundan üçüncü açı $180^\\circ-125^\\circ=55^\\circ$'dir."
+},
+{
+"id": "5-0056",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Kesişen iki doğrunun oluşturduğu dört açının ölçüleri toplamı kaç derecedir?",
+"o": [
+"$180^\\circ$",
+"$360^\\circ$",
+"$270^\\circ$",
+"$90^\\circ$"
+],
+"c": 1,
+"a": "Komşu iki açının toplamı $180^\\circ$'dir. İki çift komşu açı olduğundan toplam $180^\\circ+180^\\circ=360^\\circ$ olur."
+},
+{
+"id": "5-0164",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekilde iletkinin merkezi $O$ noktasındadır. $[OA$ ve $[OB$ ışınları iletkinin dış sırasında bir değer göstermektedir. $\\angle AOB$ kaç derecedir?",
+"o": [
+"$145$",
+"$75$",
+"$35$",
+"$110$"
+],
+"c": 1,
+"a": "Ölçüm $0$'dan başlamadığı için iki değerin farkı alınır: $110-35=75$.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"253.2\" y2=\"69.7\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"262.2\" y=\"67.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"106.9\" y2=\"23.6\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"103.1\" y=\"17.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0165",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını $0$ çizgisine yerleştirilmiştir. $\\angle AOB$'nin kolları, uzunlukları iki katı olacak biçimde uzatılarak $\\angle COD$ çiziliyor. $\\angle COD$ kaç derecedir?",
+"o": [
+"$25$",
+"$100$",
+"$40$",
+"$50$"
+],
+"c": 3,
+"a": "Açının ölçüsü kolların uzunluğuna bağlı değildir. Kollar uzayınca açı değişmez; $\\angle COD=\\angle AOB$ olur. İletki $50$ gösterir.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"276\" y2=\"142\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"287\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"231\" y2=\"45.5\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"238.1\" y=\"41.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0166",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekilde saat tam $5.00$'i göstermektedir. Akrep ile yelkovanın arasındaki, saatin içinden görünen (küçük) açı kaç derecedir?",
+"o": [
+"$120$",
+"$210$",
+"$150$",
+"$30$"
+],
+"c": 2,
+"a": "Saatte iki rakam arası $360\\div12=30^\\circ$'dir. Yelkovan $12$'de, akrep $5$'te; arada $5$ aralık vardır: $5\\cdot30=150^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 230 233.6\"><line x1=\"115\" y1=\"118.6\" x2=\"115\" y2=\"34.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"118.6\" x2=\"143\" y2=\"167.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"115\" cy=\"118.6\" r=\"91\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"115\" cy=\"118.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"115\" cy=\"34.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"143\" cy=\"167.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"115\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"161.2\" y=\"174.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "5-0172",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $[OY$ ışını $LR$ doğrusuna diktir. $\\angle ROX=34^\\circ$ olduğuna göre $\\angle XOY$ kaç derecedir?",
+"o": [
+"$56$",
+"$124$",
+"$146$",
+"$34$"
+],
+"c": 0,
+"a": "$\\angle ROY=90^\\circ$ ve $\\angle ROX=34^\\circ$ olduğundan $\\angle XOY=90-34=56^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 144\"><line x1=\"24\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"120\" x2=\"203.2\" y2=\"65.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"120\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"203.2\" cy=\"65.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"213.2\" y=\"60.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">X</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><text x=\"164.8\" y=\"106.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">34°</text><text x=\"143\" y=\"80.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0173",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $LR$ bir doğrudur ve $[OX$ ile $[OY$ ışınları birbirine diktir. $\\angle ROX=40^\\circ$ olduğuna göre $\\angle YOL$ kaç derecedir?",
+"o": [
+"$50$",
+"$90$",
+"$140$",
+"$40$"
+],
+"c": 0,
+"a": "$\\angle ROX+\\angle XOY+\\angle YOL=180^\\circ$ olduğundan $\\angle YOL=180-40-90=50^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 121.1\"><line x1=\"24\" y1=\"97.1\" x2=\"220\" y2=\"97.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"97.1\" x2=\"197.1\" y2=\"34.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"97.1\" x2=\"59\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"97.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"111.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"97.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"111.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"220\" cy=\"97.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"111.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"197.1\" cy=\"34.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"207.1\" y=\"29.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">X</text><circle cx=\"59\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><text x=\"164.1\" y=\"81.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40°</text><text x=\"81.4\" y=\"78.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0174",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $AD$, $BE$ ve $CF$ doğruları $O$ noktasında kesişmektedir. $\\angle AOB=35^\\circ$ ve $\\angle COD=65^\\circ$ olduğuna göre $\\angle BOC$ ile $\\angle DOE$ açılarının toplamı kaç derecedir?",
+"o": [
+"$80$",
+"$100$",
+"$145$",
+"$115$"
+],
+"c": 3,
+"a": "$AD$ doğru olduğundan $\\angle BOC=180-35-65=80^\\circ$. $\\angle DOE$, $\\angle AOB$'nin karşılıklı açısıdır: $35^\\circ$. Toplam $80+35=115^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 223.6\"><line x1=\"220\" y1=\"110.8\" x2=\"24\" y2=\"110.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"202.3\" y1=\"54.6\" x2=\"41.7\" y2=\"167\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80.6\" y1=\"22\" x2=\"163.4\" y2=\"199.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"110.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"124.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"220\" cy=\"110.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"124.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"202.3\" cy=\"54.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"212.3\" y=\"49.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"80.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"110.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"124.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"41.7\" cy=\"167\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"31.7\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"163.4\" cy=\"199.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"173.4\" y=\"213.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"164.8\" y=\"97.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><text x=\"84\" y=\"87.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">65°</text></svg>"
+},
+{
+"id": "5-0175",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $d$ ve $e$ doğruları birbirine diktir ve üçüncü bir doğru da aynı $O$ noktasından geçmektedir. Gösterilen açı $62^\\circ$ ise soru işaretiyle gösterilen açı kaç derecedir?",
+"o": [
+"$62$",
+"$28$",
+"$152$",
+"$118$"
+],
+"c": 1,
+"a": "Dik doğrular $90^\\circ$'lik açılar oluşturur. $62^\\circ$'lik açının yanındaki açı $90-62=28^\\circ$'dir. Soru işaretli açı, bu açının karşılıklı açısı olduğundan $28^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 242\"><line x1=\"220\" y1=\"120\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"122\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168\" y1=\"33.5\" x2=\"76\" y2=\"206.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"168\" cy=\"33.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"178\" y=\"28.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"76\" cy=\"206.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"66\" y=\"220.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"160.4\" y=\"96.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">62°</text><text x=\"111.2\" y=\"163.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0176",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $LR$ bir doğrudur. $\\angle ROX$, $\\angle XOL$'den $24^\\circ$ fazladır. $\\angle ROX$ kaç derecedir?",
+"o": [
+"$102$",
+"$78$",
+"$204$",
+"$156$"
+],
+"c": 0,
+"a": "İki açının toplamı $180^\\circ$'dir. Fazlalık olan $24^\\circ$ çıkarılırsa kalan $180-24=156^\\circ$ iki eş parçadır; küçük açı $156\\div2=78^\\circ$. Büyük açı $78+24=102^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 244 141.9\"><line x1=\"24\" y1=\"117.9\" x2=\"220\" y2=\"117.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"117.9\" x2=\"101.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"117.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"131.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"117.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"131.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"220\" cy=\"117.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"131.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"101.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"91.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">X</text><text x=\"150.2\" y=\"83\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0773",
+"konu": "5.3.3",
+"zorluk": 2,
+"s": "Şekildeki $[OB$ ışını, $O$ noktası etrafında $[OA$ ışınından uzaklaşacak yönde döndürülecektir. $\\angle AOB$'nin dik açı olması için $[OB$ kaç derece döndürülmelidir?",
+"o": [
+"$60$",
+"$150$",
+"$110$",
+"$20$"
+],
+"c": 0,
+"a": "$\\angle AOB=70^\\circ-40^\\circ=30^\\circ$'dir. Dik açı $90^\\circ$ olduğundan $[OB$ ışını $90^\\circ-30^\\circ=60^\\circ$ döndürülmelidir.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"246.5\" y2=\"61\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"254.9\" y=\"57.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"193.1\" y2=\"23.6\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"196.9\" y=\"17.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0774",
+"konu": "5.3.4",
+"zorluk": 2,
+"s": "Şekilde $d$ doğrusu, $e$ ve $f$ doğrularını kesmektedir. $x$ ve $y$ ile gösterilen açıların ölçüleri toplamı kaç derecedir?",
+"o": [
+"$135$",
+"$175$",
+"$225$",
+"$185$"
+],
+"c": 2,
+"a": "$x$, $65^\\circ$'lik açının komşusudur: $180^\\circ-65^\\circ=115^\\circ$. $y$, $110^\\circ$'lik açının karşısındadır: $110^\\circ$. Toplam $225^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 286 185.4\"><line x1=\"24\" y1=\"95.6\" x2=\"262\" y2=\"95.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"123.5\" y1=\"32.2\" x2=\"64.5\" y2=\"159.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168.1\" y1=\"29.8\" x2=\"215.9\" y2=\"161.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 106.6 95.6 A 12.6 12.6 0 0 0 99.3 84.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M 98.1 86.8 A 9.8 9.8 0 0 0 84.2 95.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M 203.2 95.6 A 11.2 11.2 0 0 0 188.2 85.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M 180.8 95.6 A 11.2 11.2 0 0 0 195.8 106.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"117.8\" y=\"83.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">65°</text><text x=\"82.1\" y=\"79.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"208.4\" y=\"77.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">110°</text><text x=\"179.1\" y=\"116.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><text x=\"256.4\" y=\"87.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"127.2\" y=\"24.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">e</text><text x=\"165.1\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f</text></svg>"
+},
+{
+"id": "5-0038",
+"konu": "5.3.3",
+"zorluk": 3,
+"s": "Burak, dar açı olduğu gözle açıkça görülen bir açıyı iletkiyle ölçüp $120^\\circ$ bulmuştur. Burak'ın hatası ne olabilir?",
+"o": [
+"Hata yapmamıştır; dar açı $120^\\circ$ olabilir.",
+"İletki dar açıları ölçemez.",
+"Açının köşesi iletkine yerleştirilmemelidir.",
+"İletkinin $0$ ile başlamayan sırasından okumuş olabilir."
+],
+"c": 3,
+"a": "Dar açı $90^\\circ$'den küçüktür, bu yüzden $120^\\circ$ olamaz. Büyük olasılıkla iletkinin diğer sırasından okumuştur."
+},
+{
+"id": "5-0039",
+"konu": "5.3.3",
+"zorluk": 3,
+"s": "Şekilde $\\angle AOB=110^\\circ$ ve $\\angle AOC=35^\\circ$'dir. $\\angle COB$ kaç derecedir?",
+"o": [
+"$145^\\circ$",
+"$75^\\circ$",
+"$85^\\circ$",
+"$70^\\circ$"
+],
+"c": 1,
+"a": "$[OC$ ışını $\\angle AOB$'nin içinde olduğundan $\\angle COB=110^\\circ-35^\\circ=75^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"70\" y1=\"100\" x2=\"210\" y2=\"100\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"100\" x2=\"184.7\" y2=\"19.7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"100\" x2=\"38.5\" y2=\"13.5\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"100\" r=\"2.2\" fill=\"#141B3F\"/><path d=\"M118 100 A48 48 0 0 0 109.3 72.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M94 100 A24 24 0 0 0 61.8 77.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.6\"/><path d=\"M120.8 64.4 A62 62 0 0 0 48.8 41.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"72\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><text x=\"218\" y=\"104\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">A</text><text x=\"190.7\" y=\"21.7\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">C</text><text x=\"30.5\" y=\"11.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">B</text><text x=\"130\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">35°</text><text x=\"94\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">110°</text><text x=\"90\" y=\"25\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">?</text></svg>"
+},
+{
+"id": "5-0042",
+"konu": "5.3.3",
+"zorluk": 3,
+"s": "Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OB$, $[OC$ ve $[OD$ ışınları iletki üzerinde sırasıyla $30$, $80$ ve $140$ değerlerini gösterir. $\\angle BOD$ kaç derecedir?",
+"o": [
+"$110^\\circ$",
+"$140^\\circ$",
+"$60^\\circ$",
+"$170^\\circ$"
+],
+"c": 0,
+"a": "$[OB$ ışını $30$, $[OD$ ışını $140$ değerini gösterir. Aradaki açı $140^\\circ-30^\\circ=110^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"24\" y1=\"112\" x2=\"216\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><path d=\"M210 112 A90 90 0 0 0 30 112\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"210\" y1=\"112\" x2=\"202\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"208.6\" y1=\"96.4\" x2=\"203.7\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"204.6\" y1=\"81.2\" x2=\"199.9\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"67\" x2=\"191\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"188.9\" y1=\"54.1\" x2=\"185.1\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"177.9\" y1=\"43.1\" x2=\"174.6\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"165\" y1=\"34.1\" x2=\"161\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150.8\" y1=\"27.4\" x2=\"149.1\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"135.6\" y1=\"23.4\" x2=\"134.8\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"104.4\" y1=\"23.4\" x2=\"105.2\" y2=\"28.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"89.2\" y1=\"27.4\" x2=\"90.9\" y2=\"32.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"34.1\" x2=\"79\" y2=\"41\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"62.1\" y1=\"43.1\" x2=\"65.4\" y2=\"46.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"51.1\" y1=\"54.1\" x2=\"54.9\" y2=\"57.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"67\" x2=\"49\" y2=\"71\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"35.4\" y1=\"81.2\" x2=\"40.1\" y2=\"82.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"31.4\" y1=\"96.4\" x2=\"36.3\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"30\" y1=\"112\" x2=\"38\" y2=\"112\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"179\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">180</text><text x=\"183.2\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"171.1\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">150</text><text x=\"156.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"149.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">120</text><text x=\"120\" y=\"42\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"120\" y=\"56\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">90</text><text x=\"83.5\" y=\"51.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"90.5\" y=\"63.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">60</text><text x=\"56.8\" y=\"78.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"68.9\" y=\"85.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">30</text><text x=\"47\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"61\" y=\"115\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1E3BD6\">0</text><line x1=\"120\" y1=\"112\" x2=\"220\" y2=\"112\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"112\" x2=\"206.6\" y2=\"62\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"112\" x2=\"137.4\" y2=\"13.5\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"112\" x2=\"43.4\" y2=\"47.7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"227\" y=\"115\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"212.7\" y=\"61.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"138.6\" y=\"9.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"38\" y=\"46.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"120\" cy=\"112\" r=\"2.4\" fill=\"#141B3F\"/><text x=\"120\" y=\"126\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text></svg>"
+},
+{
+"id": "5-0049",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Şekilde üç doğru aynı noktada kesişmektedir. Bu noktada, içinde başka ışın bulunmayan (yan yana duran iki ışının oluşturduğu) kaç tane açı vardır?",
+"o": [
+"$6$",
+"$3$",
+"$4$",
+"$9$"
+],
+"c": 0,
+"a": "Üç doğru altı ışın oluşturur. Altı ışın yan yana dizildiğinden aralarında $6$ açı oluşur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"52.6\" y1=\"121.6\" x2=\"187.4\" y2=\"8.4\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"130.2\" y1=\"123\" x2=\"109.8\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0051",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Şekilde üç doğru aynı noktada kesişmektedir. İki açının ölçüsü $40^\\circ$ ve $80^\\circ$ olarak verilmiştir. Soru işaretiyle gösterilen açı kaç derecedir?",
+"o": [
+"$100^\\circ$",
+"$80^\\circ$",
+"$60^\\circ$",
+"$120^\\circ$"
+],
+"c": 2,
+"a": "Üst tarafta kalan ortadaki açı $180^\\circ-40^\\circ-80^\\circ=60^\\circ$'dir. Soru işaretli açı bu açının karşısında olduğundan o da $60^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><line x1=\"32\" y1=\"65\" x2=\"208\" y2=\"65\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"52.6\" y1=\"121.6\" x2=\"187.4\" y2=\"8.4\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"130.2\" y1=\"123\" x2=\"109.8\" y2=\"7\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><path d=\"M134 65 A14 14 0 0 0 130.7 56\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"157.6\" y=\"54.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">40°</text><path d=\"M117.6 51.2 A14 14 0 0 0 106 65\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"97\" y=\"49.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1E3BD6\" font-weight=\"bold\">80°</text><path d=\"M109.3 74 A14 14 0 0 0 122.4 78.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"109.7\" y=\"96.7\" font-size=\"10\" text-anchor=\"middle\" fill=\"#FF8A1F\" font-weight=\"bold\">?</text><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0053",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Kesişen iki doğrunun oluşturduğu karşılıklı iki açının ölçüleri toplamı $120^\\circ$'dir. Bu açılardan birine komşu olan açı kaç derecedir?",
+"o": [
+"$60^\\circ$",
+"$120^\\circ$",
+"$240^\\circ$",
+"$90^\\circ$"
+],
+"c": 1,
+"a": "Karşılıklı açılar eşit olduğundan her biri $120^\\circ\\div2=60^\\circ$'dir. Komşu açı $180^\\circ-60^\\circ=120^\\circ$ olur."
+},
+{
+"id": "5-0167",
+"konu": "5.3.3",
+"zorluk": 3,
+"s": "Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OA$, $[OB$, $[OC$, $[OD$ ve $[OE$ ışınlarından ikisinin oluşturduğu açılardan kaç tanesi geniş açıdır?",
+"o": [
+"$2$",
+"$3$",
+"$5$",
+"$4$"
+],
+"c": 1,
+"a": "İki ışın arasındaki açı, gösterdikleri değerlerin farkıdır. $90$'dan büyük farklar: $\\angle AOD=110^\\circ$, $\\angle AOE=160^\\circ$ ve $\\angle BOE=160-30=130^\\circ$. $\\angle BOD$ ve $\\angle COE$ $80^\\circ$, yani dardır. $3$ geniş açı vardır.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"276\" y2=\"142\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"287\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"259.1\" y2=\"79\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"268.6\" y=\"77.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><line x1=\"150\" y1=\"142\" x2=\"171.9\" y2=\"17.9\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"173.8\" y=\"11.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><line x1=\"150\" y1=\"142\" x2=\"106.9\" y2=\"23.6\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"103.1\" y=\"17.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><line x1=\"150\" y1=\"142\" x2=\"31.6\" y2=\"98.9\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"21.3\" y=\"99.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0168",
+"konu": "5.3.3",
+"zorluk": 3,
+"s": "Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OC$ ışını $\\angle BOD$'nin içindedir ve $\\angle BOC=\\angle COD$'dir. $\\angle AOC$ kaç derecedir?",
+"o": [
+"$60$",
+"$90$",
+"$45$",
+"$120$"
+],
+"c": 1,
+"a": "$\\angle BOD=150-30=120$ olur. $[OC$ onu eşit ikiye böler: her biri $60$. $\\angle AOC=30+60=90$.",
+"sekil": "<svg viewBox=\"0 0 300 162\"><path d=\"M 32 142 A 118 118 0 0 1 268 142 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"142\" x2=\"259\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"236\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><line x1=\"266.2\" y1=\"121.5\" x2=\"260.3\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"250.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"260.9\" y1=\"101.6\" x2=\"255.2\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"245.8\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"252.2\" y1=\"83\" x2=\"244.4\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"238.3\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"224.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><line x1=\"240.4\" y1=\"66.2\" x2=\"235.8\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228.1\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><line x1=\"225.8\" y1=\"51.6\" x2=\"222\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215.6\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><line x1=\"209\" y1=\"39.8\" x2=\"204.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"201\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"193\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><line x1=\"190.4\" y1=\"31.1\" x2=\"188.3\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"184.9\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><line x1=\"170.5\" y1=\"25.8\" x2=\"169.4\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"167.7\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><line x1=\"150\" y1=\"24\" x2=\"150\" y2=\"33\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"43\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"150\" y=\"59\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><line x1=\"129.5\" y1=\"25.8\" x2=\"130.6\" y2=\"31.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"132.3\" y=\"44.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><line x1=\"109.6\" y1=\"31.1\" x2=\"111.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"115.1\" y=\"49.2\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">110</text><line x1=\"91\" y1=\"39.8\" x2=\"95.5\" y2=\"47.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"99\" y=\"56.7\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"107\" y=\"70.5\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"74.2\" y1=\"51.6\" x2=\"78\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"84.4\" y=\"66.9\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">130</text><line x1=\"59.6\" y1=\"66.2\" x2=\"64.2\" y2=\"70\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"71.9\" y=\"79.4\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">140</text><line x1=\"47.8\" y1=\"83\" x2=\"55.6\" y2=\"87.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"61.7\" y=\"94\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">150</text><text x=\"75.5\" y=\"102\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"39.1\" y1=\"101.6\" x2=\"44.8\" y2=\"103.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"54.2\" y=\"110.1\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">160</text><line x1=\"33.8\" y1=\"121.5\" x2=\"39.7\" y2=\"122.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"49.5\" y=\"127.3\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">170</text><line x1=\"32\" y1=\"142\" x2=\"41\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">180</text><text x=\"64\" y=\"139\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"150\" y1=\"142\" x2=\"276\" y2=\"142\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"287\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><line x1=\"150\" y1=\"142\" x2=\"259.1\" y2=\"79\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"268.6\" y=\"77.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><line x1=\"150\" y1=\"142\" x2=\"40.9\" y2=\"79\" stroke=\"#FF8A1F\" stroke-width=\"2.2\"/><text x=\"31.4\" y=\"77.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"150\" cy=\"142\" r=\"3\" fill=\"#141B3F\"/><text x=\"150\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "5-0177",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Şekilde $LR$ bir doğrudur ve $O$ noktasında yan yana üç açı vardır. İkinci açı birincinin $2$ katı, üçüncü açı ikincinin $20^\\circ$ fazlasıdır. En büyük açı kaç derecedir?",
+"o": [
+"$116$",
+"$92$",
+"$84$",
+"$64$"
+],
+"c": 2,
+"a": "Birinci açı $1$ parça ise ikinci $2$ parça, üçüncü $2$ parça ve $20^\\circ$ fazlasıdır. $180-20=160^\\circ$, $5$ eş parçadır; bir parça $32^\\circ$. Açılar $32^\\circ$, $64^\\circ$ ve $84^\\circ$ olur. En büyüğü $84^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 244 143.5\"><line x1=\"24\" y1=\"119.5\" x2=\"220\" y2=\"119.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"119.5\" x2=\"205.1\" y2=\"67.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"119.5\" x2=\"111.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"119.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"133.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"119.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"133.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"220\" cy=\"119.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"133.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"205.1\" cy=\"67.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"215.1\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">X</text><circle cx=\"111.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text></svg>"
+},
+{
+"id": "5-0178",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. Komşu açıların farkı $40^\\circ$'dir. Oluşan iki büyük açının ölçüleri toplamı kaç derecedir?",
+"o": [
+"$180$",
+"$140$",
+"$220$",
+"$110$"
+],
+"c": 2,
+"a": "Komşu iki açının toplamı $180^\\circ$, farkı $40^\\circ$'dir. $180-40=140$, $140\\div2=70$ olduğundan küçük açı $70^\\circ$, büyük açı $110^\\circ$'dir. Karşılıklı iki büyük açının toplamı $110+110=220^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 230.2\"><line x1=\"220\" y1=\"114.1\" x2=\"24\" y2=\"114.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"155.5\" y1=\"22\" x2=\"88.5\" y2=\"206.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"114.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"109.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"220\" cy=\"114.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"109.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"155.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"165.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"114.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"109.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"88.5\" cy=\"206.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"78.5\" y=\"220.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "5-0775",
+"konu": "5.3.4",
+"zorluk": 3,
+"s": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmektedir. $\\angle AOB=48^\\circ$ ve $\\angle BOE$, $\\angle EOC$'den $20^\\circ$ fazladır. Buna göre $\\angle DOE$ kaç derecedir?",
+"o": [
+"$124$",
+"$94$",
+"$146$",
+"$104$"
+],
+"c": 3,
+"a": "$\\angle BOC=180^\\circ-48^\\circ=132^\\circ$'dir. $132-20=112$ ve $112:2=56$ olur; $\\angle EOC=56^\\circ$, $\\angle BOE=76^\\circ$. $BD$ doğru olduğundan $\\angle DOE=180^\\circ-76^\\circ=104^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 189.1\"><line x1=\"24\" y1=\"97.5\" x2=\"220\" y2=\"97.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"61.1\" y1=\"29.8\" x2=\"182.9\" y2=\"165.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"97.5\" x2=\"172.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 107 80.8 A 22.4 22.4 0 0 0 99.6 97.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"97.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"24\" cy=\"97.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"97.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"61.1\" cy=\"29.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"51.1\" y=\"24.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"182.9\" cy=\"165.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"192.9\" y=\"179.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"172.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"182.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><text x=\"87.4\" y=\"84.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text></svg>"
+}
+]

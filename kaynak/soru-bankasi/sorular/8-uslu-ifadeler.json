@@ -1,0 +1,836 @@
+[
+{
+"id": "8-0014",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$(-2)^{4}-2^{4}+(-3)^{2}$ işleminin sonucu kaçtır?",
+"o": [
+"$-23$",
+"$41$",
+"$-9$",
+"$9$"
+],
+"c": 3,
+"a": "$(-2)^{4}=16$, $2^{4}=16$ ve $(-3)^{2}=9$ olduğundan $16-16+9=9$ bulunur."
+},
+{
+"id": "8-0015",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$\\left(\\dfrac{2}{3}\\right)^{-2}$ işleminin sonucu kaçtır?",
+"o": [
+"$\\dfrac{9}{4}$",
+"$\\dfrac{4}{9}$",
+"$-\\dfrac{4}{3}$",
+"$\\dfrac{9}{2}$"
+],
+"c": 0,
+"a": "Negatif kuvvet, tabanın çarpmaya göre tersinin kuvvetidir: $\\left(\\dfrac{3}{2}\\right)^{2}=\\dfrac{9}{4}$."
+},
+{
+"id": "8-0017",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$0{,}00045$ sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$4{,}5\\cdot10^{-3}$",
+"$4{,}5\\cdot10^{-5}$",
+"$4{,}5\\cdot10^{4}$",
+"$4{,}5\\cdot10^{-4}$"
+],
+"c": 3,
+"a": "Virgül, ilk sıfırdan farklı rakamın sağına gelecek biçimde $4$ basamak sağa kaydırılır: $4{,}5\\cdot10^{-4}$."
+},
+{
+"id": "8-0021",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$2^{x+1}\\cdot2^{x}=32$ eşitliğini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$3$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 3,
+"a": "Tabanlar eşit olduğundan üsler toplanır: $2^{2x+1}=2^{5}$. Buradan $2x+1=5$ ve $x=2$ olur."
+},
+{
+"id": "8-0024",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$\\dfrac{10^{3}\\cdot10^{-5}}{10^{-4}}$ işleminin sonucu kaçtır?",
+"o": [
+"$0{,}01$",
+"$10$",
+"$100$",
+"$1000$"
+],
+"c": 2,
+"a": "Pay: $10^{3-5}=10^{-2}$. Bölme işleminde üsler çıkarılır: $10^{-2-(-4)}=10^{2}=100$."
+},
+{
+"id": "8-0064",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$(-3)^{3}+(-2)^{4}-(-1)^{101}$ işleminin sonucu kaçtır?",
+"o": [
+"$-42$",
+"$-10$",
+"$12$",
+"$-8$"
+],
+"c": 1,
+"a": "$(-3)^{3}=-27$, $(-2)^{4}=16$ ve $(-1)^{101}=-1$ olduğundan $-27+16+1=-10$ bulunur."
+},
+{
+"id": "8-0071",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$\\left(\\dfrac{1}{2}\\right)^{-3}+\\left(\\dfrac{1}{3}\\right)^{-2}$ işleminin sonucu kaçtır?",
+"o": [
+"$17$",
+"$\\dfrac{31}{72}$",
+"$5$",
+"$13$"
+],
+"c": 0,
+"a": "$\\left(\\dfrac{1}{2}\\right)^{-3}=2^{3}=8$ ve $\\left(\\dfrac{1}{3}\\right)^{-2}=3^{2}=9$ olduğundan toplam $17$ bulunur."
+},
+{
+"id": "8-0072",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$2^{x}=\\dfrac{1}{32}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$5$",
+"$-16$",
+"$16$",
+"$-5$"
+],
+"c": 3,
+"a": "$\\dfrac{1}{32}=2^{-5}$ olduğundan $x=-5$ bulunur."
+},
+{
+"id": "8-0135",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$(2^{3})^{2}$ ifadesi aşağıdakilerden hangisine eşittir?",
+"o": [
+"$2^{5}$",
+"$4^{3}$",
+"$2^{9}$",
+"$2^{4}$"
+],
+"c": 1,
+"a": "$(2^{3})^{2}=2^{3\\cdot2}=2^{6}$ olur. $4^{3}=(2^{2})^{3}=2^{6}$ olduğundan $4^{3}$ eşittir."
+},
+{
+"id": "8-0136",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$305{,}0702=3\\cdot10^{a}+5\\cdot10^{b}+7\\cdot10^{c}+2\\cdot10^{d}$ olduğuna göre $a+b+c+d$ kaçtır?",
+"o": [
+"$-4$",
+"$8$",
+"$0$",
+"$-1$"
+],
+"c": 0,
+"a": "$305{,}0702$'de $3$ yüzler, $5$ birler basamağındadır: $a=2,\\ b=0$. Virgülden sonra $0,\\ 7,\\ 0,\\ 2$ gelir: $7$ yüzde birler, $2$ on binde birler basamağındadır: $c=-2,\\ d=-4$. Toplam $-4$."
+},
+{
+"id": "8-0169",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Aşağıdaki sayılardan hangisi negatif sayıdır?",
+"o": [
+"$(-3)^{2}\\cdot(-2)^{4}$",
+"$(-2)^{-2}$",
+"$-(-3)^{3}$",
+"$(-3)^{3}\\cdot(-2)^{2}$"
+],
+"c": 3,
+"a": "$(-3)^{3}=-27$, $(-2)^{2}=4$ olduğundan çarpım $-108$ olur. Diğerleri: $(-2)^{-2}=\\dfrac14$, $-(-3)^{3}=27$, $(-3)^{2}\\cdot(-2)^{4}=144$; hepsi pozitiftir."
+},
+{
+"id": "8-0173",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$9\\cdot10^{2}+3\\cdot10^{-2}+7\\cdot10^{-1}$ çözümlemesi verilen sayı aşağıdakilerden hangisidir?",
+"o": [
+"$900{,}37$",
+"$900{,}73$",
+"$900{,}073$",
+"$90{,}73$"
+],
+"c": 1,
+"a": "$9\\cdot10^{2}=900$, $7\\cdot10^{-1}=0{,}7$, $3\\cdot10^{-2}=0{,}03$. Toplam $900{,}73$."
+},
+{
+"id": "8-0175",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$52000$ sayısı $a\\cdot10^{3}$ ve $b\\cdot10^{5}$ biçiminde yazılırsa $a+b$ kaçtır?",
+"o": [
+"$520{,}52$",
+"$52{,}52$",
+"$52{,}052$",
+"$57{,}2$"
+],
+"c": 1,
+"a": "$52000=52\\cdot10^{3}$ olduğundan $a=52$. $52000=0{,}52\\cdot10^{5}$ olduğundan $b=0{,}52$. Toplam $52{,}52$."
+},
+{
+"id": "8-0245",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$\\sqrt{4\\cdot10^{8}}$ ifadesinin bilimsel gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$4\\cdot10^{4}$",
+"$2\\cdot10^{16}$",
+"$2\\cdot10^{4}$",
+"$2\\cdot10^{8}$"
+],
+"c": 2,
+"a": "$\\sqrt{4\\cdot10^{8}}=\\sqrt4\\cdot\\sqrt{10^8}=2\\cdot10^{4}$. Bu ifade $1\\le a<10$ koşulunu sağladığından bilimsel gösterimdir."
+},
+{
+"id": "8-0279",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi $\\dfrac{1}{81}$ sayısına eşit DEĞİLDİR?",
+"o": [
+"$3^{-4}$",
+"$(-3)^{-4}$",
+"$9^{-2}$",
+"$-3^{-4}$"
+],
+"c": 3,
+"a": "$-3^{-4}$ ifadesinde eksi tabana ait değildir: $-\\dfrac{1}{81}$ eder. Diğer üçü $\\dfrac{1}{81}$'dir."
+},
+{
+"id": "8-0371",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Tablodaki kartlardan hangilerinde yazan ifadeler $2^{6}$ sayısına eşittir?",
+"o": [
+"K, L ve M",
+"K ve L",
+"Yalnız K",
+"K, L ve N"
+],
+"c": 1,
+"a": "K: $2^{2+4}=2^{6}$. L: $4^{3}=(2^{2})^{3}=2^{6}$. M: $2^{3}+2^{3}=2^{4}$. N: $2^{12-2}=2^{10}$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kart</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İfade</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2² · 2⁴</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4³</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2³ + 2³</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2¹² : 2²</text></svg>"
+},
+{
+"id": "8-0373",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Bir barajda $46$ milyar litre su birikmiştir. Bu miktarın litre cinsinden bilimsel gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$4{,}6\\cdot10^{10}$",
+"$4{,}6\\cdot10^{7}$",
+"$4{,}6\\cdot10^{9}$",
+"$46\\cdot10^{9}$"
+],
+"c": 0,
+"a": "$46$ milyar $=46\\cdot10^{9}=4{,}6\\cdot10^{10}$ litredir."
+},
+{
+"id": "8-0512",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "$2^5\\cdot5^5$ sayısı kaç basamaklıdır?",
+"o": [
+"$11$",
+"$5$",
+"$6$",
+"$26$"
+],
+"c": 2,
+"a": "$2^5\\cdot5^5=10^5=100000$ olur. Bu sayı $6$ basamaklıdır."
+},
+{
+"id": "8-0610",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Tabloda dört kabın hacimleri (mL) verilmiştir. Hacimleri birbirine eşit olan iki kap hangisidir?",
+"o": [
+"K ve L",
+"K ve M",
+"M ve N",
+"K ve N"
+],
+"c": 0,
+"a": "$2^6=64$, $8^2=64$, $6^2=36$, $3^4=81$. Eşit olanlar K ve L'dir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kap</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hacim</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2⁶</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8²</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6²</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3⁴</text></svg>"
+},
+{
+"id": "8-0704",
+"konu": "8.2.1",
+"zorluk": 1,
+"s": "Tabloda bilgisayarda kullanılan bazı birimlerin ilişkisi verilmiştir. Buna göre $4$ MB'lık bir fotoğraf kaç bayttır?",
+"o": [
+"$4\\cdot10^{6}$",
+"$4\\cdot100^{6}$",
+"$4\\cdot10^{3}$",
+"$4\\cdot10^{9}$"
+],
+"c": 0,
+"a": "$1$ MB $=10^3$ kB $=10^3\\cdot10^3$ bayt $=10^6$ bayttır. Bu yüzden $4$ MB $=4\\cdot10^6$ bayt olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Birim</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Eşiti</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 kB</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10³ bayt</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 MB</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10³ kB</text></svg>"
+},
+{
+"id": "8-0016",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$(3\\cdot10^{4})\\cdot(2\\cdot10^{-6})$ işleminin sonucu aşağıdakilerden hangisidir?",
+"o": [
+"$0{,}6$",
+"$0{,}006$",
+"$0{,}06$",
+"$60$"
+],
+"c": 2,
+"a": "$3\\cdot2=6$ ve $10^{4}\\cdot10^{-6}=10^{-2}$ olduğundan sonuç $6\\cdot10^{-2}=0{,}06$ olur."
+},
+{
+"id": "8-0018",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$4^{3}\\cdot8^{2}=2^{x}$ eşitliğinde $x$ kaçtır?",
+"o": [
+"$6$",
+"$12$",
+"$5$",
+"$36$"
+],
+"c": 1,
+"a": "$4^{3}=2^{6}$ ve $8^{2}=2^{6}$ olduğundan çarpım $2^{12}$ olur. Buradan $x=12$ bulunur."
+},
+{
+"id": "8-0019",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$5^{10}+5^{10}+5^{10}+5^{10}+5^{10}$ toplamı $5^{x}$ biçiminde yazılırsa $x$ kaçtır?",
+"o": [
+"$50$",
+"$15$",
+"$11$",
+"$10$"
+],
+"c": 2,
+"a": "Toplam $5\\cdot5^{10}=5^{11}$ olduğundan $x=11$ bulunur."
+},
+{
+"id": "8-0020",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Işık saniyede yaklaşık $3\\cdot10^{5}$ km yol alır. Güneş'ten çıkan ışık Dünya'ya yaklaşık $5\\cdot10^{2}$ saniyede ulaştığına göre Güneş-Dünya uzaklığı yaklaşık kaç km'dir?",
+"o": [
+"$1{,}5\\cdot10^{8}$",
+"$1{,}5\\cdot10^{7}$",
+"$1{,}5\\cdot10^{10}$",
+"$8\\cdot10^{7}$"
+],
+"c": 0,
+"a": "Yol $=$ hız $\\times$ süre olduğundan $3\\cdot10^{5}\\cdot5\\cdot10^{2}=15\\cdot10^{7}=1{,}5\\cdot10^{8}$ km bulunur."
+},
+{
+"id": "8-0022",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$12^{3}\\cdot\\left(\\dfrac{1}{6}\\right)^{3}$ işleminin sonucu kaçtır?",
+"o": [
+"$6$",
+"$8$",
+"$2$",
+"$72$"
+],
+"c": 1,
+"a": "Üsler eşit olduğundan tabanlar çarpılır: $\\left(12\\cdot\\dfrac{1}{6}\\right)^{3}=2^{3}=8$."
+},
+{
+"id": "8-0026",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$2^{40}$, $4^{15}$, $8^{10}$ ve $16^{8}$ sayılarından hangisi en büyüktür?",
+"o": [
+"$2^{40}$",
+"$4^{15}$",
+"$8^{10}$",
+"$16^{8}$"
+],
+"c": 0,
+"a": "Hepsini $2$ tabanında yazalım: $2^{40}$, $2^{30}$, $2^{30}$ ve $2^{32}$. Üssü en büyük olan $2^{40}$'tır."
+},
+{
+"id": "8-0065",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$\\left(-\\dfrac{1}{2}\\right)^{-3}$ işleminin sonucu kaçtır?",
+"o": [
+"$8$",
+"$-\\dfrac{1}{8}$",
+"$-8$",
+"$\\dfrac{1}{8}$"
+],
+"c": 2,
+"a": "Negatif kuvvet, tabanın çarpmaya göre tersinin kuvvetidir: $\\left(-\\dfrac{1}{2}\\right)^{-3}=(-2)^{3}=-8$."
+},
+{
+"id": "8-0066",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$3\\cdot10^{2}+5\\cdot10^{0}+4\\cdot10^{-2}$ işleminin sonucu aşağıdakilerden hangisidir?",
+"o": [
+"$305{,}04$",
+"$350{,}4$",
+"$305{,}4$",
+"$300{,}54$"
+],
+"c": 0,
+"a": "$300+5+0{,}04=305{,}04$ bulunur."
+},
+{
+"id": "8-0067",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$3{,}2\\cdot10^{5}+8{,}5\\cdot10^{4}$ toplamının bilimsel gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$11{,}7\\cdot10^{5}$",
+"$4{,}05\\cdot10^{5}$",
+"$4{,}05\\cdot10^{9}$",
+"$1{,}17\\cdot10^{5}$"
+],
+"c": 1,
+"a": "$3{,}2\\cdot10^{5}=320000$ ve $8{,}5\\cdot10^{4}=85000$ olduğundan toplam $405000=4{,}05\\cdot10^{5}$ olur."
+},
+{
+"id": "8-0068",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Boyu $2\\cdot10^{-6}$ metre olan bakterilerden $5\\cdot10^{3}$ tanesi aynı doğru üzerinde uç uca dizilirse toplam uzunluk kaç santimetre olur?",
+"o": [
+"$10$",
+"$100$",
+"$0{,}1$",
+"$1$"
+],
+"c": 3,
+"a": "Toplam uzunluk $2\\cdot10^{-6}\\cdot5\\cdot10^{3}=10\\cdot10^{-3}=10^{-2}$ metre $=1$ santimetredir."
+},
+{
+"id": "8-0069",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Boş hafızası $4\\cdot10^{9}$ bayt olan bir telefona, her biri $2\\cdot10^{6}$ bayt olan fotoğraflardan en fazla kaç tane kaydedilebilir?",
+"o": [
+"$2\\cdot10^{15}$",
+"$8\\cdot10^{3}$",
+"$2\\cdot10^{3}$",
+"$2\\cdot10^{2}$"
+],
+"c": 2,
+"a": "Fotoğraf sayısı $\\dfrac{4\\cdot10^{9}}{2\\cdot10^{6}}=2\\cdot10^{3}$ bulunur."
+},
+{
+"id": "8-0070",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$\\dfrac{9^{3}}{3^{4}}$ işleminin sonucu kaçtır?",
+"o": [
+"$3$",
+"$9$",
+"$27$",
+"$81$"
+],
+"c": 1,
+"a": "$9^{3}=3^{6}$ olduğundan $\\dfrac{3^{6}}{3^{4}}=3^{2}=9$ olur."
+},
+{
+"id": "8-0073",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$a=2^{-1}$, $b=3^{-1}$ ve $c=6^{-1}$ olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+"o": [
+"$a<b<c$",
+"$b<a<c$",
+"$c<b<a$",
+"$c<a<b$"
+],
+"c": 2,
+"a": "$a=\\dfrac{1}{2}$, $b=\\dfrac{1}{3}$ ve $c=\\dfrac{1}{6}$ olur. Paydası büyük olan birim kesir daha küçüktür: $c<b<a$."
+},
+{
+"id": "8-0137",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$2500\\cdot10^{-6}=25\\cdot10^{a}=2{,}5\\cdot10^{b}$ olduğuna göre $a+b$ kaçtır?",
+"o": [
+"$-17$",
+"$-7$",
+"$5$",
+"$-9$"
+],
+"c": 1,
+"a": "$2500\\cdot10^{-6}=25\\cdot10^{2}\\cdot10^{-6}=25\\cdot10^{-4}$, yani $a=-4$. $25\\cdot10^{-4}=2{,}5\\cdot10^{1}\\cdot10^{-4}=2{,}5\\cdot10^{-3}$, yani $b=-3$. Toplam $-7$."
+},
+{
+"id": "8-0138",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Dört virüsün metre cinsinden çapları $A:\\ 4{,}5\\cdot10^{-7}$, $B:\\ 0{,}52\\cdot10^{-6}$, $C:\\ 2{,}1\\cdot10^{-7}$ ve $D:\\ 3\\cdot10^{-8}$'dir. Virüslerin çaplarına göre küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
+"o": [
+"$D<B<C<A$",
+"$B<C<A<D$",
+"$B<C<D<A$",
+"$D<C<A<B$"
+],
+"c": 3,
+"a": "$B=0{,}52\\cdot10^{-6}=5{,}2\\cdot10^{-7}$ yazılır. Ortak $10^{-7}$ ile: $D=0{,}3\\cdot10^{-7}$, $C=2{,}1$, $A=4{,}5$, $B=5{,}2$ ($\\cdot10^{-7}$). Sıra $D<C<A<B$."
+},
+{
+"id": "8-0170",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$a=-2^{2}$, $b=(-2)^{-2}$ ve $c=-2^{-2}$ olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+"o": [
+"$b<c<a$",
+"$c<b<a$",
+"$c<a<b$",
+"$a<c<b$"
+],
+"c": 3,
+"a": "$a=-4$, $b=\\dfrac{1}{(-2)^{2}}=\\dfrac14$, $c=-\\dfrac{1}{2^{2}}=-\\dfrac14$. Negatiflerden $-4<-\\dfrac14$ olduğundan $a<c<b$ olur."
+},
+{
+"id": "8-0171",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Kenar uzunlukları $2^{3}$ cm ve $2^{5}$ cm olan dikdörtgenin çevresi $2^{a}\\cdot5$ cm olduğuna göre $a$ kaçtır?",
+"o": [
+"$4$",
+"$2$",
+"$3$",
+"$5$"
+],
+"c": 0,
+"a": "Çevre $2\\cdot(2^{3}+2^{5})=2\\cdot(8+32)=80$ cm. $80=2^{4}\\cdot5$ olduğundan $a=4$."
+},
+{
+"id": "8-0174",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$7391{,}25$ sayısında $9$ ile $5$ rakamlarının yerleri değiştirilirse sayı nasıl değişir?",
+"o": [
+"$40{,}04$ azalır",
+"$40$ azalır",
+"$39{,}96$ azalır",
+"$39{,}96$ artar"
+],
+"c": 2,
+"a": "$9$ onlar basamağındayken ($90$), yüzde birler basamağına geçince $0{,}09$ değerini alır; $5$ ise $0{,}05$ yerine $50$ olur. Yeni sayı $7351{,}29$. Fark $7391{,}25-7351{,}29=39{,}96$; sayı $39{,}96$ azalır."
+},
+{
+"id": "8-0176",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$0{,}00072$ sayısının aşağıdaki yazılışlarından hangisi YANLIŞTIR?",
+"o": [
+"$72\\cdot10^{-5}$",
+"$0{,}72\\cdot10^{-2}$",
+"$7{,}2\\cdot10^{-4}$",
+"$720\\cdot10^{-6}$"
+],
+"c": 1,
+"a": "$0{,}72\\cdot10^{-2}=0{,}0072$ olur, $0{,}00072$ değildir. Diğerleri: $72\\cdot10^{-5}=0{,}00072$, $7{,}2\\cdot10^{-4}=0{,}00072$, $720\\cdot10^{-6}=0{,}00072$."
+},
+{
+"id": "8-0177",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$0{,}0072\\cdot10^{-5}$ sayısı bilimsel gösterimde $a\\cdot10^{n}$ ($1\\le a<10$) biçiminde yazılırsa $n$ kaçtır?",
+"o": [
+"$-3$",
+"$-7$",
+"$-8$",
+"$-2$"
+],
+"c": 2,
+"a": "$0{,}0072=7{,}2\\cdot10^{-3}$. Buradan $7{,}2\\cdot10^{-3}\\cdot10^{-5}=7{,}2\\cdot10^{-8}$ olur, $n=-8$."
+},
+{
+"id": "8-0246",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Bir torbada $2^4$ tane kırmızı, $2^5$ tane mavi ve $2^3$ tane sarı bilye vardır. Torbadan rastgele bir bilye çekiliyor. Çekilen bilyenin kırmızı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{2}{7}$",
+"$\\dfrac{1}{256}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 0,
+"a": "Kırmızı $2^4=16$, mavi $2^5=32$, sarı $2^3=8$ tanedir; toplam $56$ bilye. Olasılık $\\dfrac{16}{56}=\\dfrac{2}{7}$."
+},
+{
+"id": "8-0247",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$\\sqrt{2^{10}+2^{10}+2^{10}+2^{10}}$ işleminin sonucu kaçtır?",
+"o": [
+"64",
+"128",
+"32",
+"2048"
+],
+"c": 0,
+"a": "Aynı dört terimin toplamı $4\\cdot2^{10}=2^2\\cdot2^{10}=2^{12}$ olur. $\\sqrt{2^{12}}=2^6=64$."
+},
+{
+"id": "8-0280",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$9^{8}$ sayısının üçte biri aşağıdakilerden hangisidir?",
+"o": [
+"$9^{7}$",
+"$3^{15}$",
+"$3^{9}$",
+"$3^{8}$"
+],
+"c": 1,
+"a": "$9^8=(3^2)^8=3^{16}$'dır. $3^{16}\\div3=3^{15}$ olur."
+},
+{
+"id": "8-0281",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Tabloda dört ülkenin nüfusu ve yüz ölçümü verilmiştir. Kilometrekare başına düşen kişi sayısı en fazla olan ülke hangisidir?",
+"o": [
+"M",
+"K",
+"L",
+"N"
+],
+"c": 0,
+"a": "Nüfus yüz ölçümüne bölünür: K için $120$, L için $7{,}5$, M için $250$, N için $160$ kişi. En fazlası M ülkesindedir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ülke</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Nüfus</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Alan (km²)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6·10⁷</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5·10⁵</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3·10⁷</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4·10⁶</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2·10⁶</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8·10³</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4,8·10⁸</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3·10⁶</text></svg>"
+},
+{
+"id": "8-0372",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Tablonun her satırındaki üç sayının çarpımı birbirine eşittir. Buna göre $\\bigstar$ yerine hangi sayı yazılmalıdır?",
+"o": [
+"$2^{15}$",
+"$2^{9}$",
+"$2^{11}$",
+"$2^{7}$"
+],
+"c": 1,
+"a": "Birinci satırın çarpımı $2^{4}\\cdot2^{5}\\cdot2^{3}=2^{12}$'dir. İkinci satırda $2^{4}\\cdot2^{-1}=2^{3}$ olduğundan $\\bigstar=2^{12-3}=2^{9}$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1. sayı</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2. sayı</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">3. sayı</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4²</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2⁵</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">★</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2⁻¹</text></svg>"
+},
+{
+"id": "8-0374",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Tablodaki dört sayı bilimsel gösterimle yazılmıştır. Hangi satırdaki yazılış YANLIŞTIR?",
+"o": [
+"B",
+"D",
+"C",
+"A"
+],
+"c": 2,
+"a": "$0{,}0000709$ sayısında virgül $5$ basamak sağa kayınca $7{,}09$ elde edilir. Doğrusu $7{,}09\\cdot10^{-5}$'tir. Diğer satırlar doğrudur.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satır</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilimsel gösterim</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,000032</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3,2 · 10⁻⁵</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">540 000</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5,4 · 10⁵</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,0000709</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7,09 · 10⁻⁶</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">81 000 000</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8,1 · 10⁷</text></svg>"
+},
+{
+"id": "8-0513",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "$3^x=a$ olduğuna göre $9^{x+1}$ ifadesinin $a$ cinsinden eşiti aşağıdakilerden hangisidir?",
+"o": [
+"$9a$",
+"$18a$",
+"$9a^2$",
+"$a^2+9$"
+],
+"c": 2,
+"a": "$9^{x+1}=9^x\\cdot9$ ve $9^x=(3^x)^2=a^2$ olduğundan sonuç $9a^2$'dir."
+},
+{
+"id": "8-0611",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgenin içine alanı, soluna bir kenarının uzunluğu yazılmıştır. Bu dikdörtgenin çevresi kaç santimetredir?",
+"o": [
+"$80$",
+"$256$",
+"$65$",
+"$40$"
+],
+"c": 0,
+"a": "$4^4=2^8$ olduğundan diğer kenar $2^8\\div2^5=2^3=8$ cm'dir. Çevre $2\\cdot(32+8)=80$ cm.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"88\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">2⁵ cm</text><rect x=\"60\" y=\"24\" width=\"60\" height=\"120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"90\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4⁴ cm²</text><text x=\"90\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "8-0705",
+"konu": "8.2.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgen kartonda $|AB|=9^{3}$ mm, $|BC|=3^{5}$ mm'dir. Karton, hiç parça artmadan bir kenarı $3^{2}$ mm olan eş karelere kesilecektir. Kaç kare elde edilir?",
+"o": [
+"$3^{7}$",
+"$108$",
+"$3^{9}$",
+"$3^{4}$"
+],
+"c": 0,
+"a": "$9^3=3^6$ olduğundan kartonun alanı $3^6\\cdot3^5=3^{11}$ mm$^2$, bir karenin alanı $3^4$ mm$^2$ olur. Kare sayısı $3^{11}:3^4=3^7$'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 116\"><line x1=\"24\" y1=\"92\" x2=\"234\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"92\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "8-0023",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "$3^{2027}$ sayısının birler basamağındaki rakam kaçtır?",
+"o": [
+"$7$",
+"$1$",
+"$3$",
+"$9$"
+],
+"c": 0,
+"a": "$3$'ün kuvvetlerinin birler basamağı $3,9,7,1$ diye döner. $2027=4\\cdot506+3$ olduğundan üçüncü terim olan $7$ gelir."
+},
+{
+"id": "8-0025",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "$a=5^{10}$, $b=2^{30}$ ve $c=3^{20}$ sayıları için aşağıdaki sıralamalardan hangisi doğrudur?",
+"o": [
+"$b<a<c$",
+"$a<c<b$",
+"$c<b<a$",
+"$a<b<c$"
+],
+"c": 3,
+"a": "$2^{30}=(2^{3})^{10}=8^{10}$ ve $3^{20}=(3^{2})^{10}=9^{10}$ olur. Üsler eşit olduğundan $5^{10}<8^{10}<9^{10}$ yani $a<b<c$ bulunur."
+},
+{
+"id": "8-0074",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "$n$ tek doğal sayı olmak üzere $(-1)^{n}+(-1)^{n+1}+(-1)^{2n}$ işleminin sonucu kaçtır?",
+"o": [
+"$-1$",
+"$0$",
+"$3$",
+"$1$"
+],
+"c": 3,
+"a": "$n$ tek ise $(-1)^{n}=-1$, $n+1$ çift olduğundan $(-1)^{n+1}=1$, $2n$ çift olduğundan $(-1)^{2n}=1$ olur. Toplam $-1+1+1=1$ bulunur."
+},
+{
+"id": "8-0075",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "Bir yıldız kümesine uzaklık $1{,}2\\cdot10^{21}$ km'dir. Bir ışık yılı yaklaşık $9{,}6\\cdot10^{12}$ km olduğuna göre bu uzaklık kaç ışık yılıdır?",
+"o": [
+"$1{,}25\\cdot10^{8}$",
+"$1{,}25\\cdot10^{9}$",
+"$8\\cdot10^{8}$",
+"$1{,}25\\cdot10^{7}$"
+],
+"c": 0,
+"a": "$\\dfrac{1{,}2\\cdot10^{21}}{9{,}6\\cdot10^{12}}=0{,}125\\cdot10^{9}=1{,}25\\cdot10^{8}$ ışık yılıdır."
+},
+{
+"id": "8-0076",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "$\\dfrac{0{,}0003\\cdot5000}{0{,}06}$ işleminin sonucu kaçtır?",
+"o": [
+"$2{,}5$",
+"$25$",
+"$250$",
+"$0{,}25$"
+],
+"c": 1,
+"a": "$0{,}0003=3\\cdot10^{-4}$, $5000=5\\cdot10^{3}$ ve $0{,}06=6\\cdot10^{-2}$ olduğundan $\\dfrac{15\\cdot10^{-1}}{6\\cdot10^{-2}}=2{,}5\\cdot10=25$ bulunur."
+},
+{
+"id": "8-0139",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "Bir laboratuvarda $A$ kabındaki $5$ bakteri her saat sayısını iki katına çıkarmaktadır. $B$ kabındaki $1280$ bakteri ise her saat sayısını yarıya indirmektedir. Kaç saat sonra iki kaptaki bakteri sayısı eşit olur?",
+"o": [
+"16",
+"8",
+"4",
+"2"
+],
+"c": 2,
+"a": "$t$ saat sonra $A$'da $5\\cdot2^{t}$, $B$'de $1280\\div2^{t}$ bakteri vardır. Eşitlenirse $5\\cdot2^{t}\\cdot2^{t}=1280$, yani $2^{2t}=256=2^{8}$. Buradan $2t=8$, $t=4$."
+},
+{
+"id": "8-0172",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "$2^{10}+2^{10}+2^{11}+2^{12}$ toplamı $2^{x}$ biçiminde yazıldığına göre $x$ kaçtır?",
+"o": [
+"$12$",
+"$14$",
+"$43$",
+"$13$"
+],
+"c": 3,
+"a": "$2^{10}+2^{10}=2^{11}$ olur. $2^{11}+2^{11}=2^{12}$, sonra $2^{12}+2^{12}=2^{13}$. Toplam $2^{13}$'tür, $x=13$."
+},
+{
+"id": "8-0178",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "Bir DNA sarmalının çapı yaklaşık $2\\cdot10^{-9}$ metre, bir saç telinin kalınlığı yaklaşık $8\\cdot10^{-2}$ milimetredir. Saç telinin kalınlığı DNA çapının kaç katıdır?",
+"o": [
+"$4\\cdot10^{5}$",
+"$4\\cdot10^{4}$",
+"$2{,}5\\cdot10^{-5}$",
+"$4\\cdot10^{7}$"
+],
+"c": 1,
+"a": "$1$ mm $=10^{-3}$ m olduğundan saç kalınlığı $8\\cdot10^{-2}\\cdot10^{-3}=8\\cdot10^{-5}$ m. Oran $\\dfrac{8\\cdot10^{-5}}{2\\cdot10^{-9}}=4\\cdot10^{4}$."
+},
+{
+"id": "8-0282",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "Bir deney kabında başlangıçta $5\\cdot2^3$ mikroorganizma vardır ve sayıları her $30$ dakikada $4$ katına çıkmaktadır. $2$ saat sonraki sayı $5\\cdot2^{n}$ olduğuna göre $n$ kaçtır?",
+"o": [
+"$8$",
+"$19$",
+"$7$",
+"$11$"
+],
+"c": 3,
+"a": "$2$ saatte $4$ kez $30$ dakika vardır: çarpan $4^4=2^8$. Sayı $5\\cdot2^3\\cdot2^8=5\\cdot2^{11}$ olur."
+},
+{
+"id": "8-0375",
+"konu": "8.2.1",
+"zorluk": 3,
+"s": "Ayrıtı $2^{6}$ cm olan küp biçimli bir kutu, ayrıtı $2^{2}$ cm olan küplerle tamamen doludur. Bu küçük küplerin hepsi masaya tek kat olarak, boşluksuz bir kare oluşturacak biçimde diziliyor. Oluşan karenin çevresi kaç santimetredir?",
+"o": [
+"$2^{16}$",
+"$2^{10}$",
+"$2^{8}$",
+"$2^{14}$"
+],
+"c": 1,
+"a": "Küp sayısı $(2^{4})^{3}=2^{12}$'dir. $2^{12}=2^{6}\\cdot2^{6}$ olduğundan bir kenarda $2^{6}$ küp vardır. Kenar $2^{8}$ cm, çevre $4\\cdot2^{8}=2^{10}$ cm'dir."
+}
+]

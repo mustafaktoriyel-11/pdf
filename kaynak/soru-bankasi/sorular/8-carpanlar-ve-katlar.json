@@ -1,0 +1,773 @@
+[
+{
+"id": "8-0001",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$48$ ve $72$ sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"$12$",
+"$24$",
+"$144$",
+"$6$"
+],
+"c": 1,
+"a": "$48=2^{4}\\cdot3$ ve $72=2^{3}\\cdot3^{2}$ olduğundan ortak asal çarpanların en küçük kuvvetleri çarpılır: $2^{3}\\cdot3=24$."
+},
+{
+"id": "8-0004",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+"o": [
+"$(21,40)$",
+"$(22,33)$",
+"$(26,39)$",
+"$(34,51)$"
+],
+"c": 0,
+"a": "Aralarında asal sayıların EBOB'u $1$ olur. $\\text{EBOB}(21,40)=1$; diğer çiftlerin EBOB'ları sırasıyla $11$, $13$ ve $17$'dir."
+},
+{
+"id": "8-0005",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$462$ sayısının farklı asal çarpanlarının toplamı kaçtır?",
+"o": [
+"$21$",
+"$23$",
+"$13$",
+"$24$"
+],
+"c": 1,
+"a": "$462=2\\cdot3\\cdot7\\cdot11$ olduğundan farklı asal çarpanlar $2$, $3$, $7$ ve $11$'dir. Toplam $2+3+7+11=23$ olur."
+},
+{
+"id": "8-0012",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$100$'den küçük pozitif tam sayılardan kaç tanesi $12$'nin katıdır?",
+"o": [
+"$9$",
+"$8$",
+"$7$",
+"$12$"
+],
+"c": 1,
+"a": "$12\\cdot8=96<100<108=12\\cdot9$ olduğundan $12,24,\\dots,96$ olmak üzere $8$ tane vardır."
+},
+{
+"id": "8-0051",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$150$ sayısı asal çarpanlarının çarpımı biçiminde $2^{a}\\cdot3^{b}\\cdot5^{c}$ olarak yazılıyor. Buna göre $a+b+c$ toplamı kaçtır?",
+"o": [
+"$3$",
+"$4$",
+"$5$",
+"$6$"
+],
+"c": 1,
+"a": "$150=2\\cdot3\\cdot5^{2}$ olduğundan $a=1$, $b=1$, $c=2$ ve toplam $4$ bulunur."
+},
+{
+"id": "8-0054",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Bir okulda $60$ kız ve $84$ erkek öğrenci, her grupta kız sayısı aynı ve erkek sayısı aynı olacak biçimde, kimse açıkta kalmadan en fazla kaç gruba ayrılabilir?",
+"o": [
+"$12$",
+"$6$",
+"$24$",
+"$420$"
+],
+"c": 0,
+"a": "Grup sayısı $60$ ve $84$'ün ortak böleni olmalıdır. En fazla grup için $\\text{EBOB}(60,84)=12$ alınır."
+},
+{
+"id": "8-0058",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Hem $12$ hem de $18$ ile tam bölünebilen en küçük üç basamaklı doğal sayı kaçtır?",
+"o": [
+"$100$",
+"$108$",
+"$104$",
+"$144$"
+],
+"c": 1,
+"a": "Ortak katlar $\\text{EKOK}(12,18)=36$'nın katlarıdır. $36\\cdot3=108$ ilk üç basamaklı kattır."
+},
+{
+"id": "8-0059",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$45$ sayısının pozitif tam sayı çarpanlarının toplamı kaçtır?",
+"o": [
+"$78$",
+"$63$",
+"$45$",
+"$48$"
+],
+"c": 0,
+"a": "$45$'in çarpanları $1,3,5,9,15,45$ sayılarıdır. Toplamları $78$ bulunur."
+},
+{
+"id": "8-0063",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi her zaman doğrudur?",
+"o": [
+"Ardışık iki pozitif tam sayı aralarında asaldır.",
+"İki asal sayının toplamı asaldır.",
+"Aralarında asal iki sayıdan en az biri asaldır.",
+"İki çift sayı aralarında asal olabilir."
+],
+"c": 0,
+"a": "Ardışık $n$ ve $n+1$ sayılarının ortak böleni $1$ olduğundan aralarında asaldır. $(8,9)$ çiftinde ikisi de asal olmadığı gibi $3+5=8$ asal değildir; çift sayıların ortak böleni en az $2$'dir."
+},
+{
+"id": "8-0131",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Bir doğal sayının pozitif bölenleri küçükten büyüğe $1,\\ 2,\\ 3,\\ 4,\\ A,\\ 9,\\ 12,\\ B,\\ 36$ biçiminde sıralanmıştır. Buna göre $A+B$ kaçtır?",
+"o": [
+"23",
+"24",
+"30",
+"21"
+],
+"c": 1,
+"a": "Bölenler çiftler hâlinde çarpımı $36$ olacak biçimde eşleşir: $4\\cdot9=36$ ve $6\\cdot6=36$ olduğundan $A=6$; $2\\cdot18=36$ olduğundan $B=18$. $A+B=24$."
+},
+{
+"id": "8-0159",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Bir çarpan ağacında $1260$ sayısı $36$ ile $a$ sayılarının çarpımı olarak yazılmıştır. $36$ sayısı da $4$ ile $b$ sayılarının çarpımına ayrılmıştır. Buna göre $a+b$ kaçtır?",
+"o": [
+"$44$",
+"$35$",
+"$67$",
+"$324$"
+],
+"c": 0,
+"a": "$a=1260\\div36=35$ ve $b=36\\div4=9$ bulunur. $a+b=35+9=44$."
+},
+{
+"id": "8-0163",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "$A=2^{3}\\cdot3^{2}\\cdot5$ ve $B=2^{2}\\cdot3^{4}\\cdot7$ olduğuna göre $A$ ile $B$ sayılarının EBOB'u kaçtır?",
+"o": [
+"$1260$",
+"$648$",
+"$36$",
+"$6$"
+],
+"c": 2,
+"a": "EBOB için ortak asal çarpanların küçük üslüleri alınır: $2^{2}\\cdot3^{2}=36$."
+},
+{
+"id": "8-0167",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Aralarında asal iki doğal sayının EKOK'u $210$'dur. Sayılardan biri $14$ ise diğeri kaçtır?",
+"o": [
+"$196$",
+"$15$",
+"$30$",
+"$224$"
+],
+"c": 1,
+"a": "Aralarında asal sayıların EKOK'u çarpımlarına eşittir. $14\\cdot x=210$ ise $x=15$. ($14$ ve $15$ aralarında asaldır.)"
+},
+{
+"id": "8-0276",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Bir koleksiyoncu pullarını $8$'erli grupladığında da $14$'erli grupladığında da hiç pul artmıyor. Pul sayısı $100$'den fazla ve $150$'den az olduğuna göre kaç pulu vardır?",
+"o": [
+"$128$",
+"$56$",
+"$112$",
+"$140$"
+],
+"c": 2,
+"a": "Pul sayısı $8$ ile $14$'ün ortak katıdır. EKOK $56$ olduğundan aralıktaki tek ortak kat $112$'dir."
+},
+{
+"id": "8-0366",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Kenar uzunlukları santimetre cinsinden doğal sayı ve alanı $54$ cm$^2$ olan, birbirine eş olmayan kaç farklı dikdörtgen çizilebilir?",
+"o": [
+"$3$",
+"$2$",
+"$8$",
+"$4$"
+],
+"c": 3,
+"a": "$54=1\\cdot54=2\\cdot27=3\\cdot18=6\\cdot9$ olduğundan $4$ farklı dikdörtgen çizilebilir."
+},
+{
+"id": "8-0510",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Kenarları $16$ cm ve $24$ cm olan dikdörtgen biçimli eş kartlar, döndürülmeden ve boşluksuz yan yana dizilerek bir kare oluşturulacaktır. Bunun için en az kaç kart gerekir?",
+"o": [
+"$5$",
+"$48$",
+"$384$",
+"$6$"
+],
+"c": 3,
+"a": "Karenin kenarı en az EKOK$(16,24)=48$ cm'dir. $48:16=3$ ve $48:24=2$ olduğundan $3\\cdot2=6$ kart gerekir."
+},
+{
+"id": "8-0608",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "İki oyuncak robot aynı noktadan aynı yöne yürüyor ve kumda iz bırakıyor. Birinin adımı $45$ cm, diğerinin $60$ cm'dir. $900$ cm'lik yolda, başlangıç dışında kaç yerde iki robotun izi üst üste gelir?",
+"o": [
+"$6$",
+"$15$",
+"$60$",
+"$5$"
+],
+"c": 3,
+"a": "İzler $45$ ile $60$'ın EKOK'u olan $180$ cm'de bir çakışır. $900\\div180=5$."
+},
+{
+"id": "8-0702",
+"konu": "8.1.1",
+"zorluk": 1,
+"s": "Bir oyuncak tasarımcısı, $24$ dişli bir çarkın yanına, diş sayısı $24$ ile aralarında asal olan ikinci bir çark takmak istiyor. İkinci çarkın diş sayısı aşağıdakilerden hangisi olabilir?",
+"o": [
+"$32$",
+"$35$",
+"$27$",
+"$39$"
+],
+"c": 1,
+"a": "Aralarında asal sayıların $1$'den başka ortak pozitif böleni yoktur. $24=2^3\\cdot3$ olduğundan diş sayısı $2$'ye ve $3$'e bölünmemelidir. $35=5\\cdot7$ bu koşulu sağlar."
+},
+{
+"id": "8-0002",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Bir durakta A hattı $12$ dakikada bir, B hattı $18$ dakikada bir hareket etmektedir. İkisi saat 08.00'de birlikte hareket ettiğine göre bir sonraki birlikte hareket saati kaçtır?",
+"o": [
+"08.30",
+"08.06",
+"09.00",
+"08.36"
+],
+"c": 3,
+"a": "$12$ ve $18$'in EKOK'u $36$ olduğundan iki hat $36$ dakika sonra, yani 08.36'da yeniden birlikte hareket eder."
+},
+{
+"id": "8-0003",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Uzunlukları $84$ cm ve $126$ cm olan iki ip, hiç artmayacak ve parça boyları eşit olacak biçimde kesiliyor. Parça boyu en büyük olacaksa toplam kaç parça elde edilir?",
+"o": [
+"$42$",
+"$10$",
+"$5$",
+"$6$"
+],
+"c": 2,
+"a": "Parça boyu $\\text{EBOB}(84,126)=42$ cm olur. Parça sayısı $84\\div 42+126\\div 42=2+3=5$ bulunur."
+},
+{
+"id": "8-0006",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$72$ sayısının pozitif tam bölenlerinin sayısı kaçtır?",
+"o": [
+"$12$",
+"$6$",
+"$9$",
+"$18$"
+],
+"c": 0,
+"a": "$72=2^{3}\\cdot3^{2}$ olduğundan bölen sayısı $(3+1)(2+1)=12$ bulunur."
+},
+{
+"id": "8-0010",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$2^{a}\\cdot3$ biçimindeki bir doğal sayının tam $12$ pozitif böleni vardır. Buna göre $a$ kaçtır?",
+"o": [
+"$6$",
+"$4$",
+"$3$",
+"$5$"
+],
+"c": 3,
+"a": "Bölen sayısı $(a+1)(1+1)=12$ olmalıdır. Buradan $a+1=6$ ve $a=5$ bulunur."
+},
+{
+"id": "8-0052",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$36$ ve $48$ sayılarını birlikte tam bölen kaç farklı pozitif tam sayı vardır?",
+"o": [
+"$4$",
+"$12$",
+"$8$",
+"$6$"
+],
+"c": 3,
+"a": "Ortak bölenler EBOB olan $12$'nin bölenleridir: $1,2,3,4,6,12$. Toplam $6$ tanedir."
+},
+{
+"id": "8-0053",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "İki koşucu aynı çizgiden aynı anda ve aynı yöne doğru pistte koşmaya başlıyor. Biri bir turu $40$ saniyede, diğeri $60$ saniyede tamamlıyor. İkisi çizgide ilk kez yeniden yan yana kaç dakika sonra bulunur?",
+"o": [
+"$1$",
+"$3$",
+"$2$",
+"$4$"
+],
+"c": 2,
+"a": "$\\text{EKOK}(40,60)=120$ saniyedir. $120\\div60=2$ dakika sonra çizgide yeniden buluşurlar."
+},
+{
+"id": "8-0055",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$10$ ile $20$ arasındaki ($10$ ve $20$ dahil) kaç doğal sayı $24$ ile aralarında asaldır?",
+"o": [
+"$3$",
+"$4$",
+"$5$",
+"$2$"
+],
+"c": 1,
+"a": "$24=2^{3}\\cdot3$ olduğundan $2$ ve $3$ ile bölünmeyen sayılar aranır: $11,13,17,19$. Toplam $4$ sayı vardır."
+},
+{
+"id": "8-0056",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "İki doğal sayının çarpımı $1200$, EBOB'u $10$'dur. Bu sayıların EKOK'u kaçtır?",
+"o": [
+"$12$",
+"$1190$",
+"$60$",
+"$120$"
+],
+"c": 3,
+"a": "$\\text{EBOB}\\cdot\\text{EKOK}=$ sayıların çarpımı olduğundan $10\\cdot\\text{EKOK}=1200$ ve $\\text{EKOK}=120$ bulunur."
+},
+{
+"id": "8-0057",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Üç arkadaş okul kütüphanesinde sırasıyla $4$, $6$ ve $9$ günde bir nöbet tutuyor. Pazartesi günü üçü birlikte nöbet tuttuğuna göre bir sonraki birlikte nöbetleri hangi güne denk gelir?",
+"o": [
+"Pazartesi",
+"Çarşamba",
+"Salı",
+"Perşembe"
+],
+"c": 2,
+"a": "$\\text{EKOK}(4,6,9)=36$ gündür. $36=5\\cdot7+1$ olduğundan Pazartesi'den $1$ gün sonrası, yani Salı olur."
+},
+{
+"id": "8-0062",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Bir terminalden $15$ dakikada bir ve $20$ dakikada bir iki hat otobüsü kalkıyor. İki otobüs saat $09.00$'da birlikte kalktığına göre $09.00$ ile $12.00$ arasında ($09.00$ ve $12.00$ dahil) kaç kez birlikte kalkarlar?",
+"o": [
+"$3$",
+"$5$",
+"$12$",
+"$4$"
+],
+"c": 3,
+"a": "$\\text{EKOK}(15,20)=60$ dakikadır. Birlikte kalkış saatleri $09.00$, $10.00$, $11.00$ ve $12.00$ olduğundan $4$ kez kalkarlar."
+},
+{
+"id": "8-0132",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Birbirini döndüren iki dişli çarktan birinde $12$, diğerinde $18$ diş vardır. Başlangıçta iki çarktan birer diş işaretleniyor ve bu dişler birbirine değiyor. İşaretli dişler ilk kez yeniden birbirine değdiğinde $18$ dişli çark kaç tur atmış olur?",
+"o": [
+"2 tur",
+"3 tur",
+"6 tur",
+"36 tur"
+],
+"c": 0,
+"a": "İşaretli dişler yeniden karşılaşana kadar geçen diş sayısı $12$ ve $18$'in ortak katı olmalı; ilk kez için en küçüğü $36$'dır. $18$ dişli çark $36\\div18=2$ tur atar."
+},
+{
+"id": "8-0133",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$a$ iki basamaklı bir doğal sayı ve $a<50$'dir. $a$ ile $10$ aralarında asaldır, $a$ ile $21$ ise aralarında asal DEĞİLDİR. Bu koşullara uyan kaç farklı $a$ sayısı vardır?",
+"o": [
+"$4$",
+"$1$",
+"$5$",
+"$8$"
+],
+"c": 2,
+"a": "$10=2\\cdot5$ olduğundan $a$, $2$'ye ve $5$'e bölünmez. $21=3\\cdot7$ olduğundan $a$, $3$'e ya da $7$'ye bölünür. Bu sayılar $21,27,33,39,49$'dur; $5$ tanedir."
+},
+{
+"id": "8-0160",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$12\\cdot18\\cdot20$ çarpımı asal çarpanlarına ayrılıp $2^{a}\\cdot3^{b}\\cdot5^{c}$ biçiminde yazılıyor. Buna göre $a+b+c$ toplamı kaçtır?",
+"o": [
+"$5$",
+"$8$",
+"$15$",
+"$9$"
+],
+"c": 3,
+"a": "$12=2^{2}\\cdot3$, $18=2\\cdot3^{2}$, $20=2^{2}\\cdot5$. Çarpımda $2^{5}\\cdot3^{3}\\cdot5^{1}$ olur. $a+b+c=5+3+1=9$."
+},
+{
+"id": "8-0161",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Çarpımları $144$ ve toplamları $30$ olan iki pozitif tam sayının farkı kaçtır?",
+"o": [
+"$4$",
+"$6$",
+"$24$",
+"$18$"
+],
+"c": 3,
+"a": "Çarpımı $144$ olan çiftler arasında $(4,36)$, $(6,24)$, $(8,18)$ ve $(9,16)$ vardır; toplamları $40$, $30$, $26$ ve $25$'tir. Toplamı $30$ olan çift $(6,24)$ olduğundan fark $24-6=18$'dir."
+},
+{
+"id": "8-0164",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Tabloda $72$ ve $60$ sayılarının EKOK'unu bulmak için yapılan asal çarpan algoritmasının ilk satırları verilmiştir. Algoritma iki sayı da $1$ olana dek aynı biçimde sürdürülüyor. Buna göre bulunan EKOK kaçtır?",
+"o": [
+"$360$",
+"$12$",
+"$180$",
+"$540$"
+],
+"c": 0,
+"a": "$6\\div?=3$ olduğundan $?=2$. Bölenler sırasıyla $2,2,3,2,3,5$ olur (son iki satır: $3\\div3=1$, $5\\div5=1$). EKOK $=2\\cdot2\\cdot3\\cdot2\\cdot3\\cdot5=360$.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı 1</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı 2</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bölen</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><text x=\"51.7\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"238.3\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "8-0165",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Bir yol $A$'dan $B$'ye $156$ m, $B$'den $C$'ye $234$ m uzunluğundadır. $A$, $B$ ve $C$ noktalarına birer direk gelecek ve ardışık direklerin arası yol boyunca hep eşit olacaktır. Bu iş için en az kaç direk gerekir?",
+"o": [
+"$5$",
+"$7$",
+"$6$",
+"$11$"
+],
+"c": 2,
+"a": "En az direk için aralık en büyük olmalıdır: EBOB$(156,234)=78$ m. Aralık sayısı $156:78+234:78=2+3=5$'tir. Direk sayısı aralık sayısından $1$ fazladır: $6$."
+},
+{
+"id": "8-0243",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Üzerinde $1$'den $30$'a kadar birer sayı yazan $30$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayının $30$ ile aralarında asal olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{4}{15}$",
+"$\\dfrac{7}{30}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{11}{30}$"
+],
+"c": 0,
+"a": "$30=2\\cdot3\\cdot5$ olduğundan $2$, $3$ ya da $5$'e bölünmeyen sayılar aranır: $1,\\ 7,\\ 11,\\ 13,\\ 17,\\ 19,\\ 23,\\ 29$ ($8$ sayı). Olasılık $\\dfrac{8}{30}=\\dfrac{4}{15}$."
+},
+{
+"id": "8-0244",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$12^3$ ve $18^2$ sayılarının en büyük ortak böleni kaçtır?",
+"o": [
+"324",
+"36",
+"5184",
+"108"
+],
+"c": 3,
+"a": "$12^3=(2^2\\cdot3)^3=2^6\\cdot3^3$ ve $18^2=(2\\cdot3^2)^2=2^2\\cdot3^4$. EBOB için ortak asal çarpanların küçük üsleri alınır: $2^2\\cdot3^3=4\\cdot27=108$."
+},
+{
+"id": "8-0277",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Bir mağazanın açılışında gelen her $12.$ müşteriye kalem, her $15.$ müşteriye defter hediye ediliyor. İlk $200$ müşteriden kaç tanesi hem kalem hem defter almıştır?",
+"o": [
+"$66$",
+"$3$",
+"$1$",
+"$29$"
+],
+"c": 1,
+"a": "İkisini birden alanların sırası $12$ ile $15$'in ortak katıdır. EKOK $60$ olduğundan $60.$, $120.$ ve $180.$ müşteriler, yani $3$ kişi."
+},
+{
+"id": "8-0367",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$a$, $b$ ve $c$ birbirinden farklı asal sayılardır. $1400=a^{3}\\cdot b^{2}\\cdot c$ olduğuna göre $a+b\\cdot c$ işleminin sonucu kaçtır?",
+"o": [
+"$19$",
+"$37$",
+"$17$",
+"$49$"
+],
+"c": 1,
+"a": "$1400=2^{3}\\cdot5^{2}\\cdot7$ olduğundan $a=2$, $b=5$, $c=7$'dir. $a+b\\cdot c=2+35=37$."
+},
+{
+"id": "8-0368",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Kalınlığı $18$ mm olan dergiler bir yığın, kalınlığı $24$ mm olan ansiklopediler ayrı bir yığın yapılacak şekilde üst üste konuyor. İki yığının yüksekliği eşit ve $30$ cm'den fazla olacaktır. Bu iş için toplam en az kaç yayın gerekir?",
+"o": [
+"$42$",
+"$28$",
+"$35$",
+"$7$"
+],
+"c": 2,
+"a": "$18$ ile $24$'ün EKOK'u $72$'dir. $300$ mm'den büyük en küçük kat $360$ mm'dir. $360\\div18=20$, $360\\div24=15$; toplam $35$."
+},
+{
+"id": "8-0370",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Üzerlerinde $14$, $15$, $27$ ve $35$ yazan dört karttan ikisi seçilecektir. Kartlardaki sayılar aralarında asal olacak biçimde kaç farklı kart ikilisi seçilebilir?",
+"o": [
+"$6$",
+"$3$",
+"$5$",
+"$4$"
+],
+"c": 1,
+"a": "Aralarında asal ikililer: $14$ ile $15$, $14$ ile $27$, $27$ ile $35$. Diğer ikililerin $1$'den büyük ortak böleni vardır. Sonuç $3$'tür."
+},
+{
+"id": "8-0511",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "Bir öğretmen $178$ cevizi ve $125$ fındığı öğrencilerine paylaştırıyor. Her öğrenci eşit sayıda ceviz ve eşit sayıda fındık alınca $10$ ceviz ile $5$ fındık artıyor. Öğrenci sayısı en fazla kaçtır?",
+"o": [
+"$1$",
+"$2$",
+"$24$",
+"$12$"
+],
+"c": 2,
+"a": "Dağıtılan ceviz $168$, fındık $120$ tanedir. EBOB$(168,120)=24$'tür ve $24$, artan sayılardan büyüktür."
+},
+{
+"id": "8-0703",
+"konu": "8.1.1",
+"zorluk": 2,
+"s": "$240$ cm'lik bir şeritte başlangıç noktasından ($0$ cm) itibaren her $8$ cm'de bir ve yine $0$'dan itibaren her $14$ cm'de bir işaret konacaktır. Aynı yere gelen iki işaret tek işaret sayılıyor. Şerit üzerinde kaç farklı yer işaretlenmiş olur?",
+"o": [
+"$44$",
+"$43$",
+"$49$",
+"$39$"
+],
+"c": 0,
+"a": "$8$ cm'lik işaretler $31$ tane, $14$ cm'lik işaretler $18$ tanedir. EKOK$(8,14)=56$ olduğundan $0, 56, 112, 168$ ve $224$'te çakışırlar. $31+18-5=44$ yer işaretlenir."
+},
+{
+"id": "8-0007",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "İki doğal sayının EBOB'u $6$, EKOK'u $90$'dır. Sayılardan biri $18$ ise diğeri kaçtır?",
+"o": [
+"$15$",
+"$36$",
+"$30$",
+"$45$"
+],
+"c": 2,
+"a": "İki sayının çarpımı EBOB ile EKOK'un çarpımına eşittir: $18\\cdot x=6\\cdot90$ ise $x=30$ olur."
+},
+{
+"id": "8-0008",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Üç lamba sırasıyla $6$, $8$ ve $12$ saniyede bir yanmaktadır. Üçü birlikte yandıktan sonraki $2$ dakika içinde ($120$. saniye dahil) kaç kez daha birlikte yanar?",
+"o": [
+"$6$",
+"$4$",
+"$10$",
+"$5$"
+],
+"c": 3,
+"a": "$\\text{EKOK}(6,8,12)=24$ saniyedir. $120\\div24=5$ olduğundan $5$ kez daha birlikte yanar."
+},
+{
+"id": "8-0011",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "$4$'e bölündüğünde $3$, $6$'ya bölündüğünde $5$, $10$'a bölündüğünde $9$ kalanını veren en küçük pozitif doğal sayı kaçtır?",
+"o": [
+"$60$",
+"$61$",
+"$59$",
+"$29$"
+],
+"c": 2,
+"a": "Her bölmede kalan, bölenden $1$ eksiktir; yani $x+1$ sayısı $4$, $6$ ve $10$'a bölünür. EKOK $60$ olduğundan en küçük $x=59$ bulunur."
+},
+{
+"id": "8-0013",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "$1$ ile $18$ arasında ($1$ ve $18$ dahil) $18$ ile aralarında asal olan kaç sayı vardır?",
+"o": [
+"$5$",
+"$6$",
+"$7$",
+"$8$"
+],
+"c": 1,
+"a": "$18=2\\cdot3^{2}$ olduğundan $2$ ve $3$'e bölünmeyenler aranır: $1,5,7,11,13,17$ olmak üzere $6$ sayı vardır."
+},
+{
+"id": "8-0060",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Çarpımları $91$ olan ve her ikisi de $1$'den büyük iki doğal sayı aralarında asaldır. Bu sayıların toplamı kaçtır?",
+"o": [
+"$92$",
+"$14$",
+"$24$",
+"$20$"
+],
+"c": 3,
+"a": "$91=7\\cdot13$ olduğundan sayılar $7$ ve $13$'tür. İkisi de asal olduğu için aralarında asaldır. Toplam $20$ bulunur."
+},
+{
+"id": "8-0061",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Bir kırtasiyede $36$ kalem, $54$ silgi ve $90$ defter vardır. Hiçbir ürün artmayacak ve her pakette üç ürün çeşidinden de aynı sayıda bulunacak biçimde en fazla sayıda özdeş paket hazırlanıyor. Bir pakette toplam kaç ürün vardır?",
+"o": [
+"$18$",
+"$6$",
+"$10$",
+"$3$"
+],
+"c": 2,
+"a": "$\\text{EBOB}(36,54,90)=18$ paket yapılır. Bir pakette $2$ kalem, $3$ silgi, $5$ defter olduğundan toplam $10$ ürün vardır."
+},
+{
+"id": "8-0134",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?",
+"o": [
+"4",
+"3",
+"2",
+"5"
+],
+"c": 1,
+"a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."
+},
+{
+"id": "8-0162",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Çarpımları $420$ olan ve ikisi de çift sayı olan iki pozitif tam sayının toplamı en az kaç olabilir?",
+"o": [
+"$44$",
+"$41$",
+"$52$",
+"$76$"
+],
+"c": 0,
+"a": "Çarpımı $420$ olup ikisi de çift olan çiftler: $(2,210),(6,70),(10,42),(14,30)$. Toplamlar $212,76,52,44$. En küçüğü $44$'tür. ($20\\cdot21$ çiftinde $21$ tek olduğu için uymaz.)"
+},
+{
+"id": "8-0166",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "A ve B vapurları bir iskeleden sırasıyla $40$ ve $75$ dakikada bir kalkmaktadır. İki vapur sabah $06.00$'da birlikte kalktığına göre, bu kalkış sayılmazsa üçüncü kez birlikte kalktıkları an hangisidir?",
+"o": [
+"Ertesi gün 02.00",
+"Aynı gün 12.00",
+"Ertesi gün 12.00",
+"Ertesi gün 00.00"
+],
+"c": 2,
+"a": "$40=2^{3}\\cdot5$, $75=3\\cdot5^{2}$; EKOK $=600$ dakika $=10$ saat. Üçüncü birlikte kalkış $3\\cdot10=30$ saat sonradır: $06.00+30$ saat $=$ ertesi gün $12.00$."
+},
+{
+"id": "8-0168",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Ardışık iki çift doğal sayının EKOK'u $840$'tır. Bu sayıların toplamı kaçtır?",
+"o": [
+"$82$",
+"$58$",
+"$42$",
+"$40$"
+],
+"c": 0,
+"a": "Ardışık iki çift sayının EBOB'u $2$'dir. $a\\cdot(a+2)=840\\cdot2=1680$ olur; $a=40$. Sayılar $40$ ve $42$, toplam $82$. (Kontrol: EKOK$(40,42)=840$.)"
+},
+{
+"id": "8-0278",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "$a$ ve $b$, $1$'den büyük ve aralarında asal iki doğal sayıdır. $a\\cdot b=2^3\\cdot3^2\\cdot5\\cdot7$ olduğuna göre $a+b$ toplamı en az kaçtır?",
+"o": [
+"$101$",
+"$29$",
+"$107$",
+"$103$"
+],
+"c": 0,
+"a": "Aynı asalın kuvveti bölünemez: $8$, $9$, $5$ ve $7$ iki gruba ayrılır. Toplam en az, sayılar birbirine en yakınken olur: $5\\cdot9=45$, $8\\cdot7=56$; toplam $101$."
+},
+{
+"id": "8-0369",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "Bir gösteride öğrenciler $10$'arlı sıralara dizilince $3$ öğrenci artıyor. $12$'şerli sıralara dizilince son sırayı tamamlamak için $5$ öğrenci daha gerekiyor. Öğrenci sayısı $200$ ile $250$ arasında olduğuna göre kaçtır?",
+"o": [
+"$243$",
+"$235$",
+"$223$",
+"$233$"
+],
+"c": 2,
+"a": "$12$'şerli dizilişte $12-5=7$ öğrenci artar. $10$'a bölümde $3$, $12$'ye bölümde $7$ kalanını veren sayılar $60$ arayla gelir: $43,\\ 103,\\ 163,\\ 223$. Aralıktaki sayı $223$'tür."
+},
+{
+"id": "8-0609",
+"konu": "8.1.1",
+"zorluk": 3,
+"s": "$1$'den başlayarak numaralanmış kitaplar sırayla, her rafa $n$ kitap gelecek biçimde diziliyor. $100$, $172$ ve $268$ numaralı kitapların her biri kendi rafında soldan aynı sıraya geliyor. $n$ en fazla kaçtır?",
+"o": [
+"$96$",
+"$72$",
+"$24$",
+"$4$"
+],
+"c": 2,
+"a": "Aynı sırada olmaları için numara farkları $n$'nin katı olmalıdır: $172-100=72$ ve $268-172=96$. EBOB$(72,96)=24$."
+}
+]

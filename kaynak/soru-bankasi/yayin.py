@@ -5,7 +5,7 @@ from ortak import *
 D='claude/baslik-guncelleme-1223'; ad=[x for x in sys.argv[1:] if x[0]!='-']; yay='--yayinla' in sys.argv
 def k(*a,**o): return subprocess.run(a,cwd=KOK,text=True,capture_output=True,check=True,**o).stdout.strip()
 k('git','fetch','-q','origin','main'); M=k('git','rev-parse','FETCH_HEAD'); k('git','merge-base','--is-ancestor',M,'HEAD')
-yeni=[];sinif=set()
+yeni=[];sinif=set(); sd=lambda n:f'blogger/sayfalar/{n}-sinif'+('-matematik' if n<9 else '')+'.html'
 for a in ad:
     c=ayar(a)
     if '...' in c['BASLIK']+c['ADRES']+''.join(c['ETIKET'])+c['KART'][0]+c['KONU_ADI']+''.join(c['HATIRLATMA']) or not re.fullmatch(r'20\d\d/\d\d',c['TARIH']): sys.exit(a+': doldurulmamış alan var')
@@ -15,7 +15,7 @@ for a in ad:
     k(sys.executable,f'{K}/uret.py',a); sinif.add(c['SINIF'])
     yeni.append(dict(tur='posts',yol=c['YOL'],adres_basligi=c['ADRES'],title=c['BASLIK'],labels=c['ETIKET'],dosya=c['DOSYA']))
 k(sys.executable,'kaynak/sinif-sayfalari/uret.py')
-gun=[dict(yol=f'/p/{n}-sinif-matematik.html',dosya=f'blogger/sayfalar/{n}-sinif.html',eski_sha=hashlib.sha256(k('git','show',f'{M}:blogger/sayfalar/{n}-sinif.html').strip().encode()).hexdigest()) for n in sorted(sinif)]
+gun=[dict(yol=f'/p/{n}-sinif-matematik.html',dosya=sd(n),eski_sha=hashlib.sha256(k('git','show',f'{M}:{sd(n)}').strip().encode()).hexdigest()) for n in sorted(sinif)]
 json.dump(dict(kuru=not yay,not_=time.strftime('%F %T'),yeni=yeni,guncelle=gun),open(f'{KOK}/blogger/ekler/yeni.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 k('git','add','-A'); k('git','commit','-qm',('Soru bankası yayın: ' if yay else 'Soru bankası deneme: ')+', '.join(ad)); k('git','push','-q','origin',f'HEAD:{D}'); sha=k('git','rev-parse','HEAD')
 R='repos/mustafaktoriyel-11/pdf/actions'

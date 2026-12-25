@@ -1,0 +1,818 @@
+[
+{
+"id": "6-0009",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$20$ ile $40$ arasında kaç tane asal sayı vardır?",
+"o": [
+"$3$",
+"$5$",
+"$6$",
+"$4$"
+],
+"c": 3,
+"a": "$23,29,31,37$ asal sayılardır. Toplam $4$ tane asal sayı vardır."
+},
+{
+"id": "6-0010",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+"o": [
+"$51$",
+"$57$",
+"$91$",
+"$61$"
+],
+"c": 3,
+"a": "$51=3\\cdot17$, $57=3\\cdot19$, $91=7\\cdot13$ olduğundan asal değildir. $61$'in $1$ ve kendisinden başka böleni yoktur."
+},
+{
+"id": "6-0013",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "$18$ ve $24$ sayılarının en büyük ortak böleni (OBEB) kaçtır?",
+"o": [
+"$3$",
+"$12$",
+"$6$",
+"$72$"
+],
+"c": 2,
+"a": "$18$'in bölenleri $1,2,3,6,9,18$; $24$'ün bölenleri $1,2,3,4,6,8,12,24$. Ortak bölenlerin en büyüğü $6$'dır."
+},
+{
+"id": "6-0081",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "Asal sayılarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+"o": [
+"$2$ hem çift hem asal bir sayıdır.",
+"Bütün asal sayılar tektir.",
+"$9$ asal sayıdır.",
+"$1$ asal sayıdır."
+],
+"c": 0,
+"a": "$2$'nin yalnızca $1$ ve kendisi bölenidir; tek çift asal sayıdır. $1$ asal değildir, $9=3\\cdot3$ bileşiktir."
+},
+{
+"id": "6-0082",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$1$ ile $15$ arasındaki (bu sayılar dâhil değil) asal sayıların toplamı kaçtır?",
+"o": [
+"$39$",
+"$48$",
+"$40$",
+"$41$"
+],
+"c": 3,
+"a": "Asal sayılar $2,3,5,7,11,13$'tür. Toplamları $41$'dir."
+},
+{
+"id": "6-0083",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$1$ sayısı için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Asal sayıdır.",
+"Ne asal ne de bileşik sayıdır.",
+"Bileşik sayıdır.",
+"Hem asal hem bileşik sayıdır."
+],
+"c": 1,
+"a": "Asal sayının tam iki böleni olmalıdır; $1$'in tek böleni vardır. Bileşik de değildir."
+},
+{
+"id": "6-0091",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "$12$ ve $18$ sayılarının kaç tane ortak böleni vardır?",
+"o": [
+"$3$",
+"$6$",
+"$4$",
+"$5$"
+],
+"c": 2,
+"a": "$12$'nin bölenleri $1,2,3,4,6,12$; $18$'in bölenleri $1,2,3,6,9,18$. Ortak bölenler $1,2,3,6$: $4$ tane."
+},
+{
+"id": "6-0092",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "$6$ ve $8$ sayılarının en küçük ortak katı kaçtır?",
+"o": [
+"$24$",
+"$2$",
+"$48$",
+"$12$"
+],
+"c": 0,
+"a": "$6$'nın katları $6,12,18,24$; $8$'in katları $8,16,24$. İlk ortak kat $24$'tür."
+},
+{
+"id": "6-0093",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "Aralarında asal iki doğal sayının en büyük ortak böleni kaçtır?",
+"o": [
+"$0$",
+"Sayıların çarpımı",
+"$1$",
+"$2$"
+],
+"c": 2,
+"a": "Aralarında asal sayıların $1$'den başka ortak böleni yoktur."
+},
+{
+"id": "6-0217",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$1$, $9$, $17$, $51$, $61$ ve $91$ sayılarından kaç tanesi asal sayıdır?",
+"o": [
+"$3$",
+"$2$",
+"$4$",
+"$5$"
+],
+"c": 1,
+"a": "$9=3\\cdot3$, $51=3\\cdot17$, $91=7\\cdot13$ bileşiktir; $1$ asal değildir. Yalnız $17$ ve $61$ asaldır: $2$ tane."
+},
+{
+"id": "6-0218",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "Bir çarpan ağacında $150$ sayısı önce $6\\cdot25$ biçiminde yazılıyor; $6$ ve $25$ de asal çarpanlarına ayrılarak ağaç tamamlanıyor. Ağacın uçlarında kalan asal sayıların (tekrar edenler dahil) toplamı kaçtır?",
+"o": [
+"$15$",
+"$10$",
+"$30$",
+"$31$"
+],
+"c": 0,
+"a": "$6=2\\cdot3$ ve $25=5\\cdot5$ olduğundan $150=2\\cdot3\\cdot5\\cdot5$. Uçlardaki asal sayıların toplamı $2+3+5+5=15$."
+},
+{
+"id": "6-0224",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "$40$ sayısının pozitif çarpanları $1$, $2$, $4$, $5$, $8$, $10$, $20$ ve $40$; $56$ sayısının pozitif çarpanları $1$, $2$, $4$, $7$, $8$, $14$, $28$ ve $56$ sayılarıdır. Buna göre $40$ ve $56$'nın ortak bölenlerinin toplamı kaçtır?",
+"o": [
+"$14$",
+"$15$",
+"$4$",
+"$8$"
+],
+"c": 1,
+"a": "İki listede de bulunan sayılar $1$, $2$, $4$ ve $8$'dir. Toplamları $1+2+4+8=15$."
+},
+{
+"id": "6-0225",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "Aşağıdaki sayılardan hangisi $18$ ile aralarında asaldır?",
+"o": [
+"$21$",
+"$35$",
+"$27$",
+"$28$"
+],
+"c": 1,
+"a": "$18=2\\cdot3\\cdot3$. $35=5\\cdot7$ ile ortak asal çarpanı yoktur, ortak böleni yalnız $1$'dir. $27$ ve $21$ ile $3$, $28$ ile $2$ ortak bölendir."
+},
+{
+"id": "6-0393",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$30$ ile $45$ arasındaki bütün asal sayıların aritmetik ortalaması kaçtır?",
+"o": [
+"$38$",
+"$152$",
+"$37$",
+"$38{,}2$"
+],
+"c": 0,
+"a": "Asal sayılar $31$, $37$, $41$, $43$'tür. Toplamları $152$, ortalamaları $152:4=38$ olur."
+},
+{
+"id": "6-0396",
+"konu": "6.1.4",
+"zorluk": 1,
+"s": "Grafik dört şubedeki kız ve erkek öğrenci sayılarını göstermektedir. Hangi şubenin kız ve erkek öğrenci sayıları aralarında asaldır?",
+"o": [
+"6C",
+"6A",
+"6D",
+"6B"
+],
+"c": 3,
+"a": "$9$ ile $16$'nın $1$'den başka ortak pozitif böleni yoktur. Diğer çiftlerin ortak bölenleri sırasıyla $3$, $7$ ve $2$'dir.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Şubelerdeki öğrenciler</text><rect x=\"23\" y=\"90.6\" width=\"26\" height=\"59.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"36\" y=\"87.6\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"49\" y=\"75.7\" width=\"26\" height=\"74.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"62\" y=\"72.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><rect x=\"93\" y=\"105.4\" width=\"26\" height=\"44.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"106\" y=\"102.4\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"119\" y=\"70.8\" width=\"26\" height=\"79.2\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"132\" y=\"67.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><rect x=\"163\" y=\"80.7\" width=\"26\" height=\"69.3\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"176\" y=\"77.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><rect x=\"189\" y=\"46\" width=\"26\" height=\"104\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"202\" y=\"43\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">21</text><rect x=\"233\" y=\"100.5\" width=\"26\" height=\"49.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"246\" y=\"97.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"259\" y=\"60.9\" width=\"26\" height=\"89.1\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"272\" y=\"57.9\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6A</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6B</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6C</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6D</text><rect x=\"102\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"114\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Kız</text><rect x=\"144\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"156\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Erkek</text></svg>"
+},
+{
+"id": "6-0635",
+"konu": "6.1.3",
+"zorluk": 1,
+"s": "$180$ sayısının $\\%25$'i olan sayının asal çarpanlarının çarpımı biçiminde yazılışı aşağıdakilerden hangisidir?",
+"o": [
+"$3\\cdot3\\cdot5$",
+"$5\\cdot9$",
+"$5\\cdot31$",
+"$3\\cdot3\\cdot3\\cdot5$"
+],
+"c": 0,
+"a": "$180$'in $\\%25$'i $45$'tir. $45=3\\cdot3\\cdot5$ olur."
+},
+{
+"id": "6-0011",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$360$ sayısının birbirinden farklı asal çarpanlarının toplamı kaçtır?",
+"o": [
+"$12$",
+"$17$",
+"$30$",
+"$10$"
+],
+"c": 3,
+"a": "$360=2^3\\cdot3^2\\cdot5$. Farklı asal çarpanlar $2,3,5$ olup toplamları $10$'dur."
+},
+{
+"id": "6-0014",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+"o": [
+"$12, 35$",
+"$14, 21$",
+"$18, 27$",
+"$20, 45$"
+],
+"c": 0,
+"a": "$12$ ile $35$'in ortak böleni yalnızca $1$'dir. Diğer çiftlerin ortak bölenleri sırasıyla $7,9,5$ vardır."
+},
+{
+"id": "6-0015",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Bir manav $48$ elma ile $72$ armudu, her kasada aynı sayıda elma ve aynı sayıda armut olacak şekilde, artmadan kasalara yerleştirecektir. En çok kaç kasa gerekir?",
+"o": [
+"$12$",
+"$6$",
+"$144$",
+"$24$"
+],
+"c": 3,
+"a": "Kasa sayısı $48$ ve $72$'nin ortak böleni olmalı; en çok kasa için OBEB alınır: $24$ kasa."
+},
+{
+"id": "6-0084",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$84$ sayısının asal çarpanlarının çarpımı biçiminde yazılışı aşağıdakilerden hangisidir?",
+"o": [
+"$2\\cdot3\\cdot14$",
+"$4\\cdot3\\cdot7$",
+"$2\\cdot2\\cdot3\\cdot7$",
+"$2\\cdot6\\cdot7$"
+],
+"c": 2,
+"a": "$84=2\\cdot42=2\\cdot2\\cdot21=2\\cdot2\\cdot3\\cdot7$. Diğerlerinde $4,6,14$ gibi asal olmayan çarpanlar vardır."
+},
+{
+"id": "6-0085",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Aşağıdaki asal sayı çiftlerinden hangisinin farkı $2$'dir?",
+"o": [
+"$17,23$",
+"$13,19$",
+"$7,11$",
+"$11,13$"
+],
+"c": 3,
+"a": "$13-11=2$'dir. Diğer çiftlerin farkları $4,6,6$'dır."
+},
+{
+"id": "6-0086",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$50$'den küçük en büyük asal sayı kaçtır?",
+"o": [
+"$47$",
+"$43$",
+"$48$",
+"$49$"
+],
+"c": 0,
+"a": "$49=7\\cdot7$ ve $48$ çifttir, asal değildir. $47$'nin $1$ ve $47$ dışında böleni yoktur."
+},
+{
+"id": "6-0087",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Çarpımları $91$ olan iki asal sayının toplamı kaçtır?",
+"o": [
+"$14$",
+"$20$",
+"$92$",
+"$26$"
+],
+"c": 1,
+"a": "$91=7\\cdot13$ olup $7$ ve $13$ asaldır. Toplamları $20$'dir."
+},
+{
+"id": "6-0088",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Asal çarpanları yalnızca $2$ ve $3$ olan, ikisini de çarpan olarak içeren üç basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"$128$",
+"$144$",
+"$108$",
+"$162$"
+],
+"c": 2,
+"a": "Aday sayılar: $96=2^5\\cdot3$ iki basamaklıdır. $108=2^2\\cdot3^3$ üç basamaklıdır ve $100$ ile $108$ arasında başka aday yoktur. Cevap $108$."
+},
+{
+"id": "6-0094",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "$24$ ve $36$ sayılarının ortak bölenlerinin toplamı kaçtır?",
+"o": [
+"$60$",
+"$12$",
+"$24$",
+"$28$"
+],
+"c": 3,
+"a": "Ortak bölenler $1,2,3,4,6,12$'dir. Toplamları $28$'dir."
+},
+{
+"id": "6-0095",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Bir otogarda iki otobüs, birincisi $12$ dakikada bir, ikincisi $15$ dakikada bir hareket ediyor. Saat $08{:}00$'de birlikte hareket ettilerse tekrar birlikte hareket edecekleri saat kaçtır?",
+"o": [
+"$09{:}00$",
+"$08{:}27$",
+"$08{:}30$",
+"$10{:}00$"
+],
+"c": 0,
+"a": "$12$ ve $15$'in en küçük ortak katı $60$'tır. Yani $60$ dakika sonra, $09{:}00$'da birlikte hareket ederler."
+},
+{
+"id": "6-0096",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "$84$ m ve $120$ m uzunluğundaki iki şerit, artmayacak biçimde eşit uzunlukta en uzun parçalara ayrılıyor. Toplam kaç parça elde edilir?",
+"o": [
+"$24$",
+"$17$",
+"$12$",
+"$10$"
+],
+"c": 1,
+"a": "Parça uzunluğu için en büyük ortak bölen $12$ m'dir. $84:12=7$ ve $120:12=10$ olduğundan $17$ parça elde edilir."
+},
+{
+"id": "6-0097",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Aşağıdaki sayılardan hangisi $16$ ve $24$ sayılarının ortak katı DEĞİLDİR?",
+"o": [
+"$48$",
+"$72$",
+"$144$",
+"$96$"
+],
+"c": 1,
+"a": "$16$ ile $24$'ün en küçük ortak katı $48$'dir; ortak katlar $48$'in katlarıdır. $72$, $48$'in katı olmadığından ortak kat değildir."
+},
+{
+"id": "6-0100",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Ayşe $6$ günde bir, Burak $8$ günde bir kütüphaneye gidiyor. İkisi $1$ Aralık günü birlikte gittiğine göre tekrar birlikte gidecekleri tarih nedir?",
+"o": [
+"$7$ Aralık",
+"$9$ Aralık",
+"$25$ Aralık",
+"$31$ Aralık"
+],
+"c": 2,
+"a": "$6$ ve $8$'in en küçük ortak katı $24$'tür. $24$ gün sonra, yani $1+24=25$ Aralık'ta birlikte giderler."
+},
+{
+"id": "6-0219",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$A=2\\cdot3\\cdot7$ ve $B=2\\cdot2\\cdot5\\cdot5$ olduğuna göre $A+B$ kaçtır?",
+"o": [
+"$92$",
+"$56$",
+"$112$",
+"$142$"
+],
+"c": 3,
+"a": "$A=2\\cdot3\\cdot7=42$, $B=2\\cdot2\\cdot5\\cdot5=100$. $A+B=142$."
+},
+{
+"id": "6-0220",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Asal çarpanları yalnızca $2$ ve $5$ olan ve her iki asal çarpanı da içeren iki basamaklı kaç doğal sayı vardır?",
+"o": [
+"$5$",
+"$9$",
+"$4$",
+"$6$"
+],
+"c": 0,
+"a": "Her iki asal çarpanı içeren ve başka asal çarpanı olmayan iki basamaklı sayılar: $10$, $20$, $40$, $50$ ve $80$. Toplam $5$ sayı."
+},
+{
+"id": "6-0221",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$p$, $2$ ve $3$'ten farklı bir asal sayıdır. $2\\cdot3\\cdot p$ çarpımı $100$'den küçük bir doğal sayı olduğuna göre bu çarpım en çok kaç olabilir?",
+"o": [
+"$90$",
+"$96$",
+"$66$",
+"$78$"
+],
+"c": 3,
+"a": "$6p<100$ olduğundan $p\\le16$. Bu aralıktaki en büyük asal sayı $13$'tür ($14,15,16$ asal değil). Çarpım $6\\cdot13=78$."
+},
+{
+"id": "6-0222",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Toplamı $31$ olan iki asal sayının çarpımı kaçtır?",
+"o": [
+"$240$",
+"$58$",
+"$29$",
+"$62$"
+],
+"c": 1,
+"a": "İki asal sayının toplamı tek ise biri çifttir; tek çift asal $2$'dir. Diğeri $31-2=29$, o da asaldır. Çarpım $2\\cdot29=58$."
+},
+{
+"id": "6-0226",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Dişli sayıları $12$ ve $20$ olan iki dişli birbirine geçmiştir. Başlangıçta işaretli dişler birbirine değmektedir. Küçük dişli kaç tam tur döndüğünde işaretli dişler ilk kez tekrar birbirine değer?",
+"o": [
+"$4$",
+"$5$",
+"$3$",
+"$60$"
+],
+"c": 1,
+"a": "Tekrar değme, geçen diş sayısının $12$ ve $20$'nin ortak katı olmasıyla olur; ilki en küçük ortak kat olan $60$ dişte gerçekleşir. Küçük dişli $60\\div12=5$ tur döner."
+},
+{
+"id": "6-0227",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Kenar uzunlukları $72$ m ve $108$ m olan dikdörtgen biçimindeki bir bahçenin çevresine, dört köşede de direk bulunacak ve ardışık iki direk arası uzaklık eşit olacak biçimde en az sayıda direk dikilecektir. Kaç direk gerekir?",
+"o": [
+"$5$",
+"$14$",
+"$10$",
+"$20$"
+],
+"c": 2,
+"a": "Direk sayısı en az olsun diye aralık en büyük olmalı; aralık $72$ ve $108$'in en büyük ortak böleni $36$ m'dir. Çevre $2\\cdot(72+108)=360$ m olduğundan $360\\div36=10$ direk gerekir."
+},
+{
+"id": "6-0228",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Kalemler $8$'li, silgiler $12$'li paketlerde satılıyor. Ece, aldığı kalem sayısı ile silgi sayısı eşit olacak biçimde en az sayıda paket alacaktır. Ece kaç paket kalem almalıdır?",
+"o": [
+"$3$",
+"$24$",
+"$4$",
+"$2$"
+],
+"c": 0,
+"a": "Kalem ve silgi sayısı $8$ ve $12$'nin ortak katı olmalı; en az $24$ olur. Kalem için $24\\div8=3$ paket, silgi için $24\\div12=2$ paket alınır."
+},
+{
+"id": "6-0229",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Eni $18$ cm, boyu $30$ cm olan dikdörtgen biçimli özdeş kartlar, boşluk kalmayacak ve üst üste binmeyecek biçimde, hepsi aynı yönde yan yana dizilerek en küçük kare oluşturulacaktır. Bu kare için kaç kart gerekir?",
+"o": [
+"$8$",
+"$5$",
+"$90$",
+"$15$"
+],
+"c": 3,
+"a": "Karenin kenarı $18$ ve $30$'un en küçük ortak katı olan $90$ cm'dir. Bir kenara $90\\div18=5$ kart, diğerine $90\\div30=3$ kart sığar. Gereken kart $5\\cdot3=15$."
+},
+{
+"id": "6-0230",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "$100$ ile $200$ arasında (bu sayılar dahil değil) hem $6$ ile hem $8$ ile kalansız bölünebilen sayıların toplamı kaçtır?",
+"o": [
+"$624$",
+"$336$",
+"$4$",
+"$720$"
+],
+"c": 0,
+"a": "Hem $6$ hem $8$ ile bölünen sayılar, en küçük ortak katları $24$'ün katlarıdır. $100$ ile $200$ arasında $120,144,168,192$ vardır; toplamları $624$."
+},
+{
+"id": "6-0313",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Rakamları $7$ ve $A$ olan iki basamaklı $\\overline{7A}$ sayısı hem $6$ ile hem $9$ ile kalansız bölünebilmektedir. Bu sayı ile $60$'ın en büyük ortak böleni kaçtır?",
+"o": [
+"6",
+"12",
+"4",
+"360"
+],
+"c": 1,
+"a": "$6$ ve $9$'a bölünen sayı $18$'in katıdır; $70$ ile $79$ arasında yalnız $72$ vardır. $72=2\\cdot2\\cdot2\\cdot3\\cdot3$ ve $60=2\\cdot2\\cdot3\\cdot5$ olduğundan en büyük ortak bölen $2\\cdot2\\cdot3=12$'dir."
+},
+{
+"id": "6-0394",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Nokta grafiği, öğrencilerin yaz tatilinde okuduğu kitap sayılarını göstermektedir. Okuduğu kitap sayısı asal sayı olan kaç öğrenci vardır?",
+"o": [
+"$5$",
+"$4$",
+"$10$",
+"$13$"
+],
+"c": 2,
+"a": "Asal değerler $2$, $3$, $5$, $7$'dir. Öğrenci sayısı $5+2+2+1=10$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 97\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okunan kitap sayısı</text><line x1=\"8\" y1=\"75\" x2=\"292\" y2=\"75\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"72\" x2=\"20\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"20\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"20\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"20\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"63.3\" y1=\"72\" x2=\"63.3\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.3\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"63.3\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"72\" x2=\"106.7\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"106.7\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"72\" x2=\"150\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"150\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"72\" x2=\"193.3\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"193.3\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"193.3\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"236.7\" y1=\"72\" x2=\"236.7\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"236.7\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"236.7\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"72\" x2=\"280\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"280\" cy=\"66\" r=\"4\" fill=\"#1E3BD6\"/></svg>"
+},
+{
+"id": "6-0395",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Bir baba ile çocuğu aynı çizgiden, aynı ayakla yürümeye başlıyor. Babanın her adımı $60$ cm, çocuğun her adımı $45$ cm'dir. İkisinin adımları başlangıçtan ilk kez kaç metre sonra aynı noktada biter?",
+"o": [
+"$1{,}05$",
+"$0{,}15$",
+"$1{,}8$",
+"$27$"
+],
+"c": 2,
+"a": "$60$ ile $45$'in en küçük ortak katı $180$'dir. $180$ cm $=1{,}8$ m."
+},
+{
+"id": "6-0518",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "$3{,}15$ m uzunluğundaki bir ipin uzunluğu santimetre cinsinden yazılıyor. Elde edilen sayının asal çarpanlarının çarpımı biçiminde yazılışı hangisidir?",
+"o": [
+"$3\\cdot3\\cdot5\\cdot7$",
+"$2\\cdot2\\cdot3\\cdot3\\cdot5\\cdot5\\cdot5\\cdot7$",
+"$5\\cdot7\\cdot9$",
+"$2\\cdot3\\cdot3\\cdot5\\cdot5\\cdot7$"
+],
+"c": 0,
+"a": "$3{,}15$ m $=315$ cm'dir. $315=3\\cdot105=3\\cdot3\\cdot35=3\\cdot3\\cdot5\\cdot7$ olur."
+},
+{
+"id": "6-0519",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Grafikteki kitaplar raflara dizilecektir. Her rafta tek tür kitap bulunacak, bütün raflarda eşit sayıda kitap olacak ve hiç kitap artmayacaktır. En az kaç raf gerekir?",
+"o": [
+"$30$",
+"$15$",
+"$12$",
+"$180$"
+],
+"c": 1,
+"a": "$48$, $72$ ve $60$'ın en büyük ortak böleni $12$'dir. Raf sayısı $4+6+5=15$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kitap sayıları</text><rect x=\"47.7\" y=\"74\" width=\"26\" height=\"76\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"60.7\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">48</text><rect x=\"141\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">72</text><rect x=\"234.3\" y=\"55\" width=\"26\" height=\"95\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"247.3\" y=\"52\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60.7\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Roman</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Öykü</text><text x=\"247.3\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Şiir</text></svg>"
+},
+{
+"id": "6-0637",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "$48$'in $\\dfrac{3}{4}$'ü ile $120$'nin $\\%45$'i bulunuyor. Bulunan bu iki sayının en büyük ortak böleni kaçtır?",
+"o": [
+"$9$",
+"$108$",
+"$18$",
+"$24$"
+],
+"c": 2,
+"a": "$48$'in $\\dfrac{3}{4}$'ü $36$, $120$'nin $\\%45$'i $54$'tür. $36=2\\cdot2\\cdot3\\cdot3$ ve $54=2\\cdot3\\cdot3\\cdot3$ olduğundan en büyük ortak bölen $2\\cdot3\\cdot3=18$'dir."
+},
+{
+"id": "6-0831",
+"konu": "6.1.4",
+"zorluk": 2,
+"s": "Tablodaki iki çıta, hepsi aynı uzunlukta olacak ve hiç parça artmayacak biçimde kesilecektir. Parça uzunluğu santimetre cinsinden doğal sayı olduğuna göre toplam en az kaç parça elde edilir?",
+"o": [
+"$42$",
+"$5$",
+"$10$",
+"$15$"
+],
+"c": 1,
+"a": "$1{,}26$ m $=126$ cm. $126$ ile $84$'ün en büyük ortak böleni $42$'dir. Parça sayısı $126\\div42+84\\div42=3+2=5$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çıta</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzunluk</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Birinci</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1,26 m</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">İkinci</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">84 cm</text></svg>"
+},
+{
+"id": "6-0833",
+"konu": "6.1.3",
+"zorluk": 2,
+"s": "Kenar uzunlukları santimetre cinsinden asal sayı olan bir dikdörtgenin çevresi $40$ cm'dir. Bu dikdörtgenin alanı en çok kaç santimetrekare olabilir?",
+"o": [
+"$99$",
+"$391$",
+"$91$",
+"$51$"
+],
+"c": 2,
+"a": "İki komşu kenarın toplamı $20$ cm'dir. Toplamı $20$ olan asal çiftleri $3$ ile $17$ ve $7$ ile $13$'tür. Alanlar $51$ ve $91$; en büyüğü $91$."
+},
+{
+"id": "6-0012",
+"konu": "6.1.3",
+"zorluk": 3,
+"s": "Toplamı $50$ olan iki asal sayının farkı en az kaç olabilir?",
+"o": [
+"$12$",
+"$6$",
+"$24$",
+"$36$"
+],
+"c": 0,
+"a": "Toplamı $50$ olan asal çiftler: $3+47,\\ 7+43,\\ 13+37,\\ 19+31$. Farklar $44,36,24,12$ olup en küçüğü $12$'dir."
+},
+{
+"id": "6-0016",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "$4$, $6$ ve $9$ sayılarının üçüne de kalansız bölünebilen $100$'den küçük en büyük doğal sayı kaçtır?",
+"o": [
+"$36$",
+"$72$",
+"$90$",
+"$96$"
+],
+"c": 1,
+"a": "OKEK$(4,6,9)=36$. Ortak katlar $36,72,108,\\dots$; $100$'den küçük en büyüğü $72$'dir."
+},
+{
+"id": "6-0089",
+"konu": "6.1.3",
+"zorluk": 3,
+"s": "Toplamı $36$ olan ardışık iki asal sayının çarpımı kaçtır?",
+"o": [
+"$275$",
+"$323$",
+"$325$",
+"$35$"
+],
+"c": 1,
+"a": "Ardışık asal sayılar $17$ ve $19$'dur ($17+19=36$). Çarpımları $17\\cdot19=323$."
+},
+{
+"id": "6-0090",
+"konu": "6.1.3",
+"zorluk": 3,
+"s": "Ardışık üç tek sayının üçü de asal ise bu sayıların toplamı kaçtır?",
+"o": [
+"$31$",
+"$33$",
+"$21$",
+"$15$"
+],
+"c": 3,
+"a": "$3,5,7$ üçü de asaldır. Diğer ardışık tek sayı üçlülerinden birinde $3$'ün katı bir sayı bulunur ve o sayı asal olamaz. Toplam $15$."
+},
+{
+"id": "6-0098",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "Hem $8$ hem $12$ ile kalansız bölünebilen en küçük üç basamaklı doğal sayı kaçtır?",
+"o": [
+"$120$",
+"$108$",
+"$144$",
+"$112$"
+],
+"c": 0,
+"a": "$8$ ve $12$'nin en küçük ortak katı $24$'tür. $24\\cdot5=120$ üç basamaklı en küçük katıdır."
+},
+{
+"id": "6-0099",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "Dikdörtgen biçimindeki $36$ m $\\times$ $48$ m'lik bir alan, kenarları alanın kenarlarına paralel, birbirinin aynı kare karolarla boşluk kalmayacak biçimde döşenecektir. Karo kenarı en büyük seçilirse kaç karo gerekir?",
+"o": [
+"$7$",
+"$144$",
+"$6$",
+"$12$"
+],
+"c": 3,
+"a": "Karo kenarı $36$ ve $48$'in en büyük ortak böleni $12$ m olur. $36:12=3$ ve $48:12=4$ karo sığar; $3\\cdot4=12$ karo gerekir."
+},
+{
+"id": "6-0223",
+"konu": "6.1.3",
+"zorluk": 3,
+"s": "Toplamı $40$ olan birbirinden farklı üç asal sayının çarpımı kaçtır?",
+"o": [
+"$434$",
+"$217$",
+"$722$",
+"$330$"
+],
+"c": 0,
+"a": "Üç tek sayının toplamı tek olur; toplam $40$ çift olduğundan sayılardan biri $2$'dir. Diğer ikisinin toplamı $38$ ve farklı asaldırlar: $7$ ve $31$. Çarpım $2\\cdot7\\cdot31=434$."
+},
+{
+"id": "6-0231",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "$4$, $6$ ve $9$ ile bölündüğünde kalan her seferinde $1$ olan üç basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"$108$",
+"$109$",
+"$217$",
+"$37$"
+],
+"c": 1,
+"a": "Sayıdan $1$ çıkarılırsa $4$, $6$ ve $9$'un ortak katı olur; en küçük ortak katları $36$'dır. Sayı $36k+1$ biçimindedir: $37$, $73$, $109$. Üç basamaklı en küçüğü $109$'dur."
+},
+{
+"id": "6-0232",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "$300$'den küçük, $4$ ile bölündüğünde kalan $1$, $6$ ile bölündüğünde kalan $1$ olan ve $5$ ile kalansız bölünebilen doğal sayıların toplamı kaçtır?",
+"o": [
+"$700$",
+"$725$",
+"$600$",
+"$435$"
+],
+"c": 1,
+"a": "Kalanlar $1$ olduğundan sayı $12$'nin katının $1$ fazlasıdır. $5$'in katı olan ilk sayı $25$; sonra $12$ ve $5$'in en küçük ortak katı $60$'la artar: $25,85,145,205,265$. Toplam $725$."
+},
+{
+"id": "6-0397",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "Bir mağaza, sırayla gelen her $4$. müşteriye kalem, her $10$. müşteriye defter veriyor. İlk $200$ müşterinin yüzde kaçı yalnız kalem almıştır?",
+"o": [
+"$\\%25$",
+"$\\%22{,}5$",
+"$\\%20$",
+"$\\%5$"
+],
+"c": 2,
+"a": "Kalem alan $50$ kişidir. $20$'nin katı olan $10$ kişi ikisini de alır. Yalnız kalem alan $40$ kişi, yani $\\%20$'dir."
+},
+{
+"id": "6-0520",
+"konu": "6.1.4",
+"zorluk": 3,
+"s": "$1{,}08$ km'lik düz bir yolun başından sonuna (iki uç da dahil) $18$ m'de bir fidan, $24$ m'de bir lamba yerleştiriliyor. İkisinin denk geldiği yere ikisi de konuyor. Kaç noktada yalnız fidan ya da yalnız lamba vardır?",
+"o": [
+"$107$",
+"$91$",
+"$16$",
+"$75$"
+],
+"c": 3,
+"a": "$1080$ m'de $61$ fidan, $46$ lamba vardır. Ortak noktalar $72$ m'de birdir: $16$ tane. Yalnız fidan $61-16=45$, yalnız lamba $46-16=30$; toplam $75$ olur."
+},
+{
+"id": "6-0647",
+"konu": "6.1.3",
+"zorluk": 3,
+"s": "Birbirinden farklı beş asal sayının aritmetik ortalaması $8$, ortancası $7$'dir. En küçüğü $2$ olduğuna göre en büyüğü en çok kaç olabilir?",
+"o": [
+"$23$",
+"$21$",
+"$17$",
+"$19$"
+],
+"c": 2,
+"a": "Toplam $40$'tır. Büyük sayı en çok olsun diye ikinci sayı $3$, dördüncü sayı $11$ seçilir: $40-2-3-7-11=17$; $17$ asaldır."
+}
+]

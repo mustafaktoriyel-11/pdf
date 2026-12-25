@@ -20,6 +20,7 @@ def sekil(q,c):
     if not v or 'mfs-' in v: return v
     v=re.sub(r'(<text[^>]*fill=")#FF8A1F',r'\1var(--f2)',v,flags=re.I)
     v=re.sub(r'(<path[^>]*fill="#9AA3C7")',r'\1 fill-opacity=".3"',v,flags=re.I)   # koyu dilimde yazı okunsun
+    if c['SINIF']<9: v=re.sub(r'(<(?:rect|polygon|circle|ellipse)(?![^>]*fill-opacity)[^>]*fill="#9AA3C7")',r'\1 fill-opacity=".3"',v,flags=re.I)
     for a,b in RENK.items(): v=re.sub(a,b,v,flags=re.I)
     w=float(re.search(r'viewBox="[-\d.]+ [-\d.]+ ([\d.]+)',v)[1])
     return re.sub(r'<svg ',f'<svg class="mfs-m" style="max-width:{min(440,max(200,w*1.45)):.0f}px" ',re.sub(r'(<svg[^>]*?) (?:width|height|style)="[^"]*"',r'\1',v),count=1)

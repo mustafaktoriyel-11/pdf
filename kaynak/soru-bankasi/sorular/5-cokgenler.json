@@ -1,0 +1,691 @@
+[
+{
+"id": "5-0057",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Bir üçgenin kaç kenarı, kaç köşesi ve kaç açısı vardır?",
+"o": [
+"$3$ kenar, $4$ köşe, $3$ açı",
+"$4$ kenar, $3$ köşe, $4$ açı",
+"$3$ kenar, $3$ köşe, $3$ açı",
+"$3$ kenar, $3$ köşe, $4$ açı"
+],
+"c": 2,
+"a": "Üçgende kenar, köşe ve açı sayıları birbirine eşittir; üçü de $3$'tür."
+},
+{
+"id": "5-0058",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Bir altıgenin kaç köşesi vardır?",
+"o": [
+"$6$",
+"$5$",
+"$7$",
+"$12$"
+],
+"c": 0,
+"a": "Çokgenin adı kenar sayısını gösterir. Altıgenin $6$ kenarı ve $6$ köşesi vardır."
+},
+{
+"id": "5-0059",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi her çokgen için doğrudur?",
+"o": [
+"Kenar sayısı köşe sayısına eşittir.",
+"Kenar sayısı köşe sayısından fazladır.",
+"Açı sayısı köşe sayısından azdır.",
+"Kenarlardan biri eğri olabilir."
+],
+"c": 0,
+"a": "Çokgenin her köşesinde iki kenar buluşur; bu yüzden kenar, köşe ve açı sayıları eşittir. Kenarlar doğru parçalarıdır."
+},
+{
+"id": "5-0060",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Aşağıdaki şekillerden hangisi çokgen DEĞİLDİR?",
+"o": [
+"Çember",
+"Üçgen",
+"Beşgen",
+"Dikdörtgen"
+],
+"c": 0,
+"a": "Çokgenin kenarları doğru parçalarıdır. Çemberin kenarı yoktur, eğri bir çizgidir; çokgen değildir."
+},
+{
+"id": "5-0063",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Köşe sayısı $7$ olan çokgenin adı aşağıdakilerden hangisidir?",
+"o": [
+"Altıgen",
+"Sekizgen",
+"Beşgen",
+"Yedigen"
+],
+"c": 3,
+"a": "Çokgenler köşe (kenar) sayısına göre adlanır. $7$ köşeli çokgen yedigendir."
+},
+{
+"id": "5-0065",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Üçgen, dörtgen ve beşgenin kenar sayıları toplamı kaçtır?",
+"o": [
+"$9$",
+"$15$",
+"$60$",
+"$12$"
+],
+"c": 3,
+"a": "$3+4+5=12$ bulunur."
+},
+{
+"id": "5-0071",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Üç kenarı da eşit uzunlukta olan üçgene ne ad verilir?",
+"o": [
+"Eşkenar üçgen",
+"Çeşitkenar üçgen",
+"Dik üçgen",
+"Geniş açılı üçgen"
+],
+"c": 0,
+"a": "Üç kenarı eşit olan üçgen eşkenar üçgendir."
+},
+{
+"id": "5-0072",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Bir açısı $90^\\circ$ olan üçgene ne ad verilir?",
+"o": [
+"Eşkenar üçgen",
+"Geniş açılı üçgen",
+"Dik üçgen",
+"Dar açılı üçgen"
+],
+"c": 2,
+"a": "Açılarından biri dik açı olan üçgene dik üçgen denir."
+},
+{
+"id": "5-0073",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Dört kenarı eşit olan ve dört açısı da dik olan dörtgenin özel adı nedir?",
+"o": [
+"Beşgen",
+"Üçgen",
+"Altıgen",
+"Kare"
+],
+"c": 3,
+"a": "Karenin dört kenarı eşit, dört açısı dik açıdır. Dikdörtgende yalnızca karşılıklı kenarlar eşittir."
+},
+{
+"id": "5-0074",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Dört açısı da dik olan ve komşu kenarları farklı uzunlukta olan dörtgen aşağıdakilerden hangisidir?",
+"o": [
+"Kare",
+"Üçgen",
+"Beşgen",
+"Dikdörtgen"
+],
+"c": 3,
+"a": "Dikdörtgenin açıları diktir, karşılıklı kenarları eşittir ama komşu kenarları farklı olabilir. Karenin komşu kenarları eşittir."
+},
+{
+"id": "5-0077",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Bir açısı $110^\\circ$ olan üçgen, açılarına göre hangi türdendir?",
+"o": [
+"Dar açılı üçgen",
+"Geniş açılı üçgen",
+"Dik üçgen",
+"Doğru açılı üçgen"
+],
+"c": 1,
+"a": "$110^\\circ$ geniş açıdır. Geniş açısı olan üçgene geniş açılı üçgen denir."
+},
+{
+"id": "5-0081",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Bir kenarı $6$ cm olan eşkenar üçgenin çevresi kaç cm'dir?",
+"o": [
+"$18$",
+"$12$",
+"$24$",
+"$36$"
+],
+"c": 0,
+"a": "Eşkenar üçgenin üç kenarı eşittir. Çevre $6+6+6=18$ cm olur."
+},
+{
+"id": "5-0179",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Bir çokgenin her köşesinde kaç kenar birleşir?",
+"o": [
+"$3$",
+"$2$",
+"$1$",
+"$4$"
+],
+"c": 1,
+"a": "Çokgenin kenarları köşelerde uç uca eklenir. Her köşede yalnızca iki kenar buluşur; biri köşeye gelir, öteki köşeden çıkar."
+},
+{
+"id": "5-0180",
+"konu": "5.3.5",
+"zorluk": 1,
+"s": "Şekildeki çokgenin kaç açısı vardır?",
+"o": [
+"$5$",
+"$4$",
+"$3$",
+"$10$"
+],
+"c": 0,
+"a": "Çokgende kenar, köşe ve açı sayısı eşittir. Şekilde $5$ köşe vardır; içe çöken köşe de bir açı oluşturur. Açı sayısı $5$'tir.",
+"sekil": "<svg viewBox=\"0 0 160 130\"><line x1=\"24\" y1=\"106\" x2=\"136\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"106\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"22\" x2=\"80\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"64\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"136\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"136\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"80\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "5-0187",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Kareli zeminde çizilmiş şekildeki üçgen, açılarına göre hangi türdendir?",
+"o": [
+"Dar açılı üçgen",
+"Geniş açılı üçgen",
+"Dik açılı üçgen",
+"Eşkenar üçgen"
+],
+"c": 2,
+"a": "Köşelerden birinden diğer iki köşeye giden doğru parçaları kareli zeminde $3$ sağa $1$ yukarı ve $1$ sola $3$ yukarı gidiyor. Bu iki yön birbirine diktir; üçgenin bir açısı diktir.",
+"sekil": "<svg viewBox=\"0 0 184 152\"><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"164\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"164\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"164\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"164\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"164\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"164\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"120\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"120\" y1=\"98\" x2=\"32\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"40\" y=\"64\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"32\" y1=\"54\" x2=\"54\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"62\" y=\"130\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text></svg>"
+},
+{
+"id": "5-0188",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Kareli zeminde çizilmiş şekil için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Eğik durduğu için kare sayılmaz.",
+"Açıları dik olmadığından dörtgen sayılmaz.",
+"Dört kenarı eşit uzunlukta, dört açısı da dik açıdır.",
+"Karşılıklı kenarları eşit olmadığından dikdörtgen sayılmaz."
+],
+"c": 2,
+"a": "Her kenar $3$ birim bir yönde, $2$ birim öbür yönde gider; kenarlar eşittir. Komşu kenarların yönleri birbirine diktir. Şeklin duruşu türünü değiştirmez; bu şekil bir karedir.",
+"sekil": "<svg viewBox=\"0 0 206 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"186\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"142\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"150\" y=\"130\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"142\" y1=\"120\" x2=\"98\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"64\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"98\" y1=\"54\" x2=\"32\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"40\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"32\" y1=\"98\" x2=\"76\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"84\" y=\"174\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text></svg>"
+},
+{
+"id": "5-0189",
+"konu": "5.3.6",
+"zorluk": 1,
+"s": "Kareli zeminde çizilmiş şekildeki üçgen, kenarlarına göre hangi türdendir?",
+"o": [
+"İkizkenar üçgen",
+"Eşkenar üçgen",
+"Çeşitkenar üçgen",
+"Dik açılı üçgen"
+],
+"c": 0,
+"a": "Tepe köşesinden tabanın iki ucuna giden doğru parçaları, kareli zeminde $3$ birim yatay ve $5$ birim dikey ilerler. İki kenar eşittir. Taban farklıdır. Üçgen ikizkenardır.",
+"sekil": "<svg viewBox=\"0 0 206 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"164\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"172\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"164\" y1=\"142\" x2=\"98\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"42\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"98\" y1=\"32\" x2=\"32\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"40\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text></svg>"
+},
+{
+"id": "5-0061",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Yandaki şekil dört doğru parçasından oluşmaktadır. Bu şekil neden çokgen sayılmaz?",
+"o": [
+"Kenarlarının sayısı az olduğu için.",
+"Doğru parçalarıyla çizilmediği için.",
+"Köşesi bulunmadığı için.",
+"Başlangıç ve bitiş noktaları birleşmediği için kapalı değildir."
+],
+"c": 3,
+"a": "Çokgen, kapalı bir şekildir. Burada $A$ ile $E$ noktaları birleşmediğinden şekil açıktır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polyline points=\"30,95 60,30 130,85 180,30 205,95\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"95\" r=\"3\" fill=\"#FF8A1F\"/><circle cx=\"205\" cy=\"95\" r=\"3\" fill=\"#FF8A1F\"/><text x=\"30\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"205\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">E</text></svg>"
+},
+{
+"id": "5-0062",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Düzlemde doğrular, son doğru ilk doğruyla kesişecek biçimde ardışık olarak kesişerek kapalı bir şekil oluşturacaktır. Bunun için en az kaç doğru gerekir?",
+"o": [
+"$2$",
+"$4$",
+"$3$",
+"$6$"
+],
+"c": 2,
+"a": "İki doğru kapalı bir şekil oluşturamaz. Üç doğru ardışık kesişince üçgen oluşur; bu en az sayıdır."
+},
+{
+"id": "5-0064",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Şekildeki çokgenin kaç kenarı vardır?",
+"o": [
+"$6$",
+"$8$",
+"$7$",
+"$14$"
+],
+"c": 2,
+"a": "Şekilde $A,B,C,D,E,F,G$ olmak üzere $7$ köşe vardır. Çokgende kenar sayısı köşe sayısına eşit olduğundan $7$ kenar vardır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"120,13 73.1,27.6 73.2,75.7 94.8,117.3 141.7,110 180.4,78.8 162.2,31.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"13\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"73.1\" cy=\"27.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"73.2\" cy=\"75.7\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"94.8\" cy=\"117.3\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"141.7\" cy=\"110\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"180.4\" cy=\"78.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"162.2\" cy=\"31.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"120\" y=\"6.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"65.3\" y=\"24.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"63.5\" y=\"81.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"90.5\" y=\"129.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"146\" y=\"122.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"190.2\" y=\"84.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">F</text><text x=\"170\" y=\"28.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">G</text></svg>"
+},
+{
+"id": "5-0066",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Hiçbir kibrit çöpü ortak kullanılmadan ayrı ayrı $4$ üçgen oluşturulacaktır. Toplam kaç kibrit çöpü gerekir?",
+"o": [
+"$12$",
+"$9$",
+"$16$",
+"$7$"
+],
+"c": 0,
+"a": "Her üçgenin $3$ kenarı vardır. $4\\cdot3=12$ çöp gerekir."
+},
+{
+"id": "5-0067",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Dört doğru, son doğru ilk doğruyla kesişecek biçimde ardışık kesişerek kapalı bir şekil oluşturuyor. Oluşan şeklin adı nedir?",
+"o": [
+"Dörtgen",
+"Üçgen",
+"Beşgen",
+"Altıgen"
+],
+"c": 0,
+"a": "Dört doğru ardışık kesiştiğinde $4$ kesişim noktası, yani $4$ köşe ve $4$ kenar oluşur. Bu şekil dörtgendir."
+},
+{
+"id": "5-0069",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Bir bahçenin köşelerine $8$ direk dikilmiştir. Komşu her iki direk bir telle birleştirilerek bahçe çevrilmiştir. Kullanılan tel parçalarının sayısı kaçtır?",
+"o": [
+"$7$",
+"$9$",
+"$8$",
+"$16$"
+],
+"c": 2,
+"a": "Bahçe $8$ köşeli bir çokgendir. Çokgende kenar sayısı köşe sayısına eşit olduğundan $8$ tel parçası gerekir."
+},
+{
+"id": "5-0075",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"Eşkenar üçgen",
+"İkizkenar üçgen",
+"Çeşitkenar üçgen",
+"Dik üçgen"
+],
+"c": 1,
+"a": "İki kenarı $5$ cm olduğundan üçgen ikizkenardır. Üçüncü kenar $6$ cm olduğu için eşkenar değildir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"60,105 180,105 120,25\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"84\" y=\"62\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">5 cm</text><text x=\"156\" y=\"62\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text><text x=\"120\" y=\"121\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text></svg>"
+},
+{
+"id": "5-0076",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Aşağıdaki şekilde kenar uzunlukları cm cinsinden verilen üçgenin kenarlarına göre adı nedir?",
+"o": [
+"Eşkenar üçgen",
+"İkizkenar üçgen",
+"Dik üçgen",
+"Çeşitkenar üçgen"
+],
+"c": 3,
+"a": "Üç kenarın uzunluğu $4$, $5$ ve $6$ cm olup hepsi farklıdır. Böyle üçgene çeşitkenar üçgen denir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"48,105 192,105 102,25.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><text x=\"63\" y=\"65.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">4 cm</text><text x=\"159\" y=\"65.3\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text><text x=\"120\" y=\"121\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text></svg>"
+},
+{
+"id": "5-0078",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Aşağıdakilerden hangisi karenin özelliği DEĞİLDİR?",
+"o": [
+"Dört kenarı eşittir.",
+"Dört açısı da dik açıdır.",
+"Karşılıklı kenarları paralel değildir.",
+"Dört köşesi vardır."
+],
+"c": 2,
+"a": "Karenin dört kenarı eşit, dört açısı dik açıdır ve karşılıklı kenarları paraleldir. Bu yüzden \"karşılıklı kenarları paralel değildir\" ifadesi yanlıştır."
+},
+{
+"id": "5-0082",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Çevresi $20$ cm olan bir ikizkenar üçgenin eşit kenarlarından her biri $7$ cm'dir. Üçüncü kenar kaç cm'dir?",
+"o": [
+"$13$",
+"$7$",
+"$6$",
+"$14$"
+],
+"c": 2,
+"a": "Eşit kenarların toplamı $7+7=14$ cm'dir. Üçüncü kenar $20-14=6$ cm olur."
+},
+{
+"id": "5-0083",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Çevresi $28$ cm olan bir karenin bir kenarı kaç cm'dir?",
+"o": [
+"$14$",
+"$56$",
+"$24$",
+"$7$"
+],
+"c": 3,
+"a": "Karenin dört kenarı eşittir. Bir kenar $28\\div4=7$ cm'dir."
+},
+{
+"id": "5-0181",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Ardışık doğrular, son doğru ilk doğruyu kesecek biçimde kesişerek kapalı bir şekil oluşturuyor. Şeklin kenar, köşe ve açılarının sayısı toplamı $21$'dir. Kaç doğru kullanılmıştır?",
+"o": [
+"$21$",
+"$7$",
+"$10$",
+"$18$"
+],
+"c": 1,
+"a": "Kapalı şekilde doğru sayısı kenar sayısına eşittir. Kenar, köşe ve açı sayıları da birbirine eşit olduğundan toplam, kenar sayısının $3$ katıdır. Doğru sayısı $21\\div3=7$'dir."
+},
+{
+"id": "5-0182",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Kenar sayısı $8$ olan çokgen şeklindeki bir kâğıt, komşu olmayan iki köşesinden geçen düz bir çizgi boyunca kesilerek iki çokgene ayrılıyor. Parçalardan birinin $6$ kenarı varsa diğerinin kaç kenarı vardır?",
+"o": [
+"$14$",
+"$4$",
+"$3$",
+"$2$"
+],
+"c": 1,
+"a": "Kesik çizgi iki parçanın da bir kenarı olur. Parçaların kenar sayıları toplamı $8+2=10$'dur. Diğer parçanın kenar sayısı $10-6=4$'tür."
+},
+{
+"id": "5-0183",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Aynı uzunlukta $17$ çubuk vardır. Çubuklar kırılmadan, ortak çubuk kullanılmadan ayrı ayrı üçgenler ve dörtgenler yapılıyor. Hiç çubuk artmıyor ve her iki şekilden de en az bir tane yapılıyor. Kaç şekil yapılmıştır?",
+"o": [
+"$4$",
+"$3$",
+"$6$",
+"$5$"
+],
+"c": 3,
+"a": "Dörtgen sayısını deneyelim. $1$ dörtgen: kalan $13$ çubuk $3$'erli bölünmez. $2$ dörtgen: kalan $9$ çubukla $3$ üçgen olur. $3$ dörtgen: kalan $5$, $4$ dörtgen: kalan $1$; ikisi de olmaz. Toplam $2+3=5$ şekil."
+},
+{
+"id": "5-0184",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Bir üçgen şeklindeki kâğıdın üç köşesinin her biri düz bir çizgiyle kesilip atılıyor. Kesikler birbirine değmiyor. Kalan çokgenin kaç kenarı vardır?",
+"o": [
+"$4$",
+"$6$",
+"$9$",
+"$3$"
+],
+"c": 1,
+"a": "Üçgenin $3$ kenarı kalır, her kesik de yeni bir kenar olur. Kenar sayısı $3+3=6$'dır."
+},
+{
+"id": "5-0185",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Bir kutuda yalnızca üçgen ve dörtgen biçiminde $9$ karton vardır. Kartonların toplam kenar sayısı $31$'dir. Kutuda kaç tane üçgen vardır?",
+"o": [
+"$3$",
+"$5$",
+"$4$",
+"$7$"
+],
+"c": 1,
+"a": "Hepsi üçgen olsaydı $9\\cdot3=27$ kenar olurdu. $31-27=4$ fazla kenar vardır. Üçgenin yerine dörtgen konunca kenar $1$ artar; $4$ dörtgen vardır. Üçgen sayısı $9-4=5$."
+},
+{
+"id": "5-0190",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen hem açılarına hem kenarlarına göre nasıl adlandırılır?",
+"o": [
+"Geniş açılı çeşitkenar üçgen",
+"Dar açılı ikizkenar üçgen",
+"Geniş açılı ikizkenar üçgen",
+"Dik açılı ikizkenar üçgen"
+],
+"c": 2,
+"a": "İki kenarı $5$ cm olduğundan üçgen ikizkenardır. Tabanın karşısındaki açı dik açıdan büyük görünür; bu açı geniş açıdır. Üçgen geniş açılı ikizkenar üçgendir.",
+"sekil": "<svg viewBox=\"0 0 160 99.2\"><line x1=\"24\" y1=\"64\" x2=\"136\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"64\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"136\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"46.4\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"113.6\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"80\" y=\"75.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>"
+},
+{
+"id": "5-0191",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Dört açısı da dik olan bir dörtgenin bir kenarı $6$ cm, çevresi $24$ cm'dir. Bu dörtgen için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Komşu kenarları $6$ cm ve $9$ cm olan bir dikdörtgendir.",
+"Komşu kenarları $6$ cm ve $12$ cm olan bir dikdörtgendir.",
+"Dört kenarı da $6$ cm olan bir karedir.",
+"Komşu kenarları $6$ cm ve $8$ cm olan bir dikdörtgendir."
+],
+"c": 2,
+"a": "Dört açı dik olduğundan dikdörtgendir. Karşılıklı kenarlar eşit olduğundan iki kenarı $6$ cm'dir; bu ikisi $12$ cm eder. Kalan iki kenarın toplamı $24-12=12$ cm'dir. Her biri $6$ cm olur; dörtgen karedir."
+},
+{
+"id": "5-0192",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Şekildeki altıgenin çevresi $34$ cm'dir. Üzerinde uzunluğu yazılmayan $[EF]$ kenarı kaç cm'dir?",
+"o": [
+"$9$",
+"$6$",
+"$16$",
+"$28$"
+],
+"c": 1,
+"a": "Yazılı kenarların toplamı $10+4+4+3+7=28$ cm'dir. Çevre $34$ cm olduğundan $[EF]=34-28=6$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 224.4 158\"><line x1=\"43.6\" y1=\"120\" x2=\"183.6\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.6\" y1=\"120\" x2=\"183.6\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.6\" y1=\"64\" x2=\"127.6\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"127.6\" y1=\"64\" x2=\"127.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"127.6\" y1=\"22\" x2=\"43.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"43.6\" y1=\"22\" x2=\"43.6\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"43.6\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"33.6\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"183.6\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"193.6\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"183.6\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"193.6\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"127.6\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"137.6\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"127.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"137.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"43.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"33.6\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"113.6\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"200.4\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"161.2\" y=\"76.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"112.2\" y=\"43\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"24\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text></svg>"
+},
+{
+"id": "5-0193",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Bir kenarı $6$ cm olan karenin çevresi, kısa kenarı $4$ cm olan bir dikdörtgenin çevresine eşittir. Dikdörtgenin uzun kenarı kaç cm'dir?",
+"o": [
+"$12$",
+"$2$",
+"$20$",
+"$8$"
+],
+"c": 3,
+"a": "Karenin çevresi $4\\cdot6=24$ cm'dir. Dikdörtgenin iki komşu kenarının toplamı $24\\div2=12$ cm'dir. Uzun kenar $12-4=8$ cm olur."
+},
+{
+"id": "5-0194",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+"o": [
+"Her dikdörtgen bir karedir.",
+"Her karenin dört kenarı eşit uzunluktadır.",
+"Her dikdörtgenin karşılıklı kenarları eşittir.",
+"Her kare bir dikdörtgendir."
+],
+"c": 0,
+"a": "Karenin dört açısı diktir; bu yüzden her kare bir dikdörtgendir. Ama dikdörtgenin komşu kenarları farklı olabilir. Bu durumda dikdörtgen kare olmaz. Yanlış ifade: Her dikdörtgen bir karedir."
+},
+{
+"id": "5-0776",
+"konu": "5.3.5",
+"zorluk": 2,
+"s": "Şekildeki çokgende $A$ köşesinden çizilebilen bütün köşegenler çizilirse çokgen kaç üçgene ayrılır?",
+"o": [
+"$6$",
+"$7$",
+"$5$",
+"$4$"
+],
+"c": 2,
+"a": "$A$'dan, kendisine ve iki komşu köşeye köşegen çizilemez; $4$ köşegen çizilir. $4$ köşegen çokgeni $5$ üçgene ayırır.",
+"sekil": "<svg viewBox=\"0 0 225.5 219\"><line x1=\"112.8\" y1=\"22\" x2=\"41.6\" y2=\"56.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"41.6\" y1=\"56.3\" x2=\"24\" y2=\"133.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"133.3\" x2=\"73.3\" y2=\"195\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"195\" x2=\"152.2\" y2=\"195\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"152.2\" y1=\"195\" x2=\"201.5\" y2=\"133.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"201.5\" y1=\"133.3\" x2=\"183.9\" y2=\"56.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"56.3\" x2=\"112.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"112.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"41.6\" cy=\"56.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"31.6\" y=\"51.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"133.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"147.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"73.3\" cy=\"195\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"63.3\" y=\"209\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"152.2\" cy=\"195\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"162.2\" y=\"209\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"201.5\" cy=\"133.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"211.5\" y=\"147.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"183.9\" cy=\"56.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"193.9\" y=\"51.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text></svg>"
+},
+{
+"id": "5-0777",
+"konu": "5.3.6",
+"zorluk": 2,
+"s": "Kareli zeminde $[AB]$ çizilmiştir. Üçüncü köşe olarak hangi nokta seçilirse $A$, $B$ ve bu nokta, hem ikizkenar hem de dar açılı bir üçgenin köşeleri olur?",
+"o": [
+"$N$ noktası",
+"$K$ noktası",
+"$L$ noktası",
+"$M$ noktası"
+],
+"c": 1,
+"a": "$K$, $[AB]$'nin ortasının tam üstündedir; $A$ ve $B$'ye uzaklıkları eşittir ve üç açı da dardır. $L$ ve $M$ seçilirse dik açı oluşur, $N$ seçilirse kenarlar farklı olur.",
+"sekil": "<svg viewBox=\"0 0 250 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"186\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"186\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"54\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"186\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"98\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "5-0068",
+"konu": "5.3.5",
+"zorluk": 3,
+"s": "Şekilde bir kare ile bir üçgen, bir kenarları üst üste gelecek biçimde birleştirilmiştir. Kesikli çizgi silinirse oluşan çokgenin kaç kenarı olur?",
+"o": [
+"$5$",
+"$7$",
+"$6$",
+"$3$"
+],
+"c": 0,
+"a": "Kare ve üçgenin toplam kenarı $4+3=7$'dir. Ortak kenar iki şekilden de çıkınca $7-2=5$ kenar kalır; oluşan çokgen beşgendir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"90,52 150,52 150,112 90,112\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><polyline points=\"90,52 120,14 150,52\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"52\" x2=\"150\" y2=\"52\" stroke=\"#FF8A1F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/></svg>"
+},
+{
+"id": "5-0070",
+"konu": "5.3.5",
+"zorluk": 3,
+"s": "Şekilde bir karenin iki köşegeni çizilmiştir. Şekilde toplam kaç tane üçgen vardır?",
+"o": [
+"$4$",
+"$6$",
+"$8$",
+"$12$"
+],
+"c": 2,
+"a": "Küçük üçgenler $4$ tanedir. Yan yana iki küçük üçgenin birleşmesiyle oluşan büyük üçgenler de $4$ tanedir. Toplam $4+4=8$ üçgen vardır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"70,15 170,15 170,115 70,115\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"15\" x2=\"170\" y2=\"115\" stroke=\"#1E3BD6\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"15\" x2=\"70\" y2=\"115\" stroke=\"#1E3BD6\" stroke-width=\"1.6\"/></svg>"
+},
+{
+"id": "5-0079",
+"konu": "5.3.6",
+"zorluk": 3,
+"s": "Aşağıdaki ifadelerden hangisi doğrudur?",
+"o": [
+"Her kare, aynı zamanda bir dikdörtgendir.",
+"Her dikdörtgen bir karedir.",
+"Dikdörtgenin dört kenarı da eşittir.",
+"Karenin açıları dik açı değildir."
+],
+"c": 0,
+"a": "Karenin dört açısı diktir ve karşılıklı kenarları eşittir; dikdörtgenin özelliklerini taşır. Ama dikdörtgenin komşu kenarları farklı olabileceğinden her dikdörtgen kare değildir."
+},
+{
+"id": "5-0080",
+"konu": "5.3.6",
+"zorluk": 3,
+"s": "Şekildeki üçgenin bir açısı dik açıdır ve dik açıyı oluşturan kenarlar $4$ cm uzunluğundadır. Bu üçgen hem açılarına hem de kenarlarına göre nasıl adlandırılır?",
+"o": [
+"Dar açılı ve eşkenar üçgen",
+"Dik ve çeşitkenar üçgen",
+"Geniş açılı ve ikizkenar üçgen",
+"Dik ve ikizkenar üçgen"
+],
+"c": 3,
+"a": "Bir açısı $90^\\circ$ olduğundan dik üçgendir. İki kenarı $4$ cm olduğundan ikizkenardır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><polygon points=\"70,110 182,110 70,-2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><polyline points=\"79,110 79,101 70,101\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.4\"/><text x=\"60\" y=\"57\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">4 cm</text><text x=\"126\" y=\"126\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text></svg>"
+},
+{
+"id": "5-0084",
+"konu": "5.3.6",
+"zorluk": 3,
+"s": "Deniz, \"Kenar uzunlukları $5$ cm, $5$ cm ve $8$ cm olan üçgen eşkenar üçgendir.\" diyor. Deniz'in hatası nedir?",
+"o": [
+"Eşkenar üçgenin kenarları farklı uzunlukta olur.",
+"Eşkenar üçgenin üç kenarı da eşit olmalıdır; bu üçgen ikizkenardır.",
+"Üçgenin kenarları cm ile ölçülemez.",
+"Hata yoktur; bu üçgen eşkenardır."
+],
+"c": 1,
+"a": "Eşkenar üçgenin üç kenarı eşittir. Bu üçgende yalnızca iki kenar eşit olduğundan ikizkenar üçgendir."
+},
+{
+"id": "5-0186",
+"konu": "5.3.5",
+"zorluk": 3,
+"s": "Şekilde bir üçgenin tepe noktasından, karşı kenarın üzerindeki üç noktaya doğru parçaları çizilmiştir. Şekilde kaç tane üçgen vardır?",
+"o": [
+"$4$",
+"$15$",
+"$5$",
+"$10$"
+],
+"c": 3,
+"a": "Her üçgen, tepe noktası ile tabandaki iki noktadan oluşur. Tabanda $5$ nokta vardır. İki nokta seçimleri: $4+3+2+1=10$. Şekilde $10$ üçgen vardır.",
+"sekil": "<svg viewBox=\"0 0 258 158\"><line x1=\"24\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"80\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"136\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"178\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"234\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "5-0195",
+"konu": "5.3.6",
+"zorluk": 3,
+"s": "Kareli zeminde $A$, $B$ ve $C$ köşeleri verilen $ABCD$ dikdörtgeninin dördüncü köşesi olan $D$, şekilde işaretli noktalardan hangisidir?",
+"o": [
+"$K$ noktası",
+"$L$ noktası",
+"$N$ noktası",
+"$M$ noktası"
+],
+"c": 3,
+"a": "$A$'dan $B$'ye $2$ sağa, $1$ yukarı gidilir. Karşı kenar da aynı yönde olmalıdır; $D$'den $C$'ye de $2$ sağa, $1$ yukarı gidilmelidir. $C$'den $2$ sola, $1$ aşağı gelince $D$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 206 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"186\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"120\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"120\" y1=\"142\" x2=\"76\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"84\" y=\"64\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"76\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"120\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"76\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"32\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"120\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"54\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"32\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "5-0196",
+"konu": "5.3.6",
+"zorluk": 3,
+"s": "Bir üçgenin kenar uzunlukları cm cinsinden ardışık üç tek doğal sayıdır. Üçgenin çevresi $45$ cm'dir. Bu üçgen kenarlarına göre hangi türdendir?",
+"o": [
+"Eşkenar üçgen",
+"Çeşitkenar üçgen",
+"Belirlenemez",
+"İkizkenar üçgen"
+],
+"c": 1,
+"a": "Ardışık üç tek sayıda ortadaki sayı, toplamın $3$'e bölümüdür: $45\\div3=15$. Kenarlar $13$, $15$ ve $17$ cm'dir ($13+15+17=45$). Üç kenar da farklıdır; üçgen çeşitkenardır."
+}
+]

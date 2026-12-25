@@ -1,0 +1,493 @@
+[
+{
+"id": "7-0262",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. A noktasının d doğrusuna göre yansıması A' ise $|AA'|$ kaç birimdir?",
+"o": [
+"$6$",
+"$4$",
+"$10$",
+"$8$"
+],
+"c": 3,
+"a": "A, d doğrusuna $4$ birim uzaktadır. Yansıma doğruya uzaklığı korur; A' doğrunun diğer tarafında $4$ birim uzaktadır. $|AA'|=4+4=8$ birim.",
+"sekil": "<svg viewBox=\"0 0 294 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"150\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"54\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0263",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. B noktasının d doğrusuna göre yansıması B' ise B' noktası zeminin alt kenarına kaç birim uzaktadır?",
+"o": [
+"$7$",
+"$2$",
+"$1$",
+"$5$"
+],
+"c": 2,
+"a": "B, d doğrusunun $2$ birim üstündedir. Görüntüsü doğrunun $2$ birim altındadır. d doğrusu alt kenara $3$ birim uzak olduğundan B' alt kenara $3-2=1$ birim uzaktadır.",
+"sekil": "<svg viewBox=\"0 0 294 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"282\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"76\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "7-0264",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "ABC üçgeninin bir d doğrusuna göre yansıması A'B'C' üçgenidir. Aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Karşılıklı açıların ölçüleri eşittir.",
+"Karşılıklı kenarların uzunlukları eşittir.",
+"A'B'C' üçgeninin çevresi ABC üçgeninin çevresinden farklıdır.",
+"İki üçgenin alanları eşittir."
+],
+"c": 2,
+"a": "Yansıma, şeklin biçimini ve boyutunu korur: kenar uzunlukları, açılar, çevre ve alan değişmez. Çevrenin farklı olduğunu söyleyen ifade yanlıştır."
+},
+{
+"id": "7-0294",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zeminde verilen ABC üçgeninin $d$ doğrusuna göre yansıması çizilirse C köşesinin görüntüsü hangi nokta olur?",
+"o": [
+"L noktası",
+"K noktası",
+"M noktası",
+"N noktası"
+],
+"c": 1,
+"a": "C noktası $d$'nin $3$ birim solundadır. Görüntüsü aynı yatay çizgide, $d$'nin $3$ birim sağındadır; bu K noktasıdır.",
+"sekil": "<svg viewBox=\"0 0 250 152\"><polygon points=\"32,120 98,98 54,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"142\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"142\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,120 98,98 54,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"32\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"98\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"54\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"186\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"164\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"208\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"142\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"147\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0295",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zemindeki ABCDE beşgeninin $d$ doğrusuna göre yansıması alınıyor. Hangi köşelerin görüntüsü yine kendisidir?",
+"o": [
+"A, B ve C",
+"Hiçbir köşenin",
+"Yalnız B",
+"A ve C"
+],
+"c": 3,
+"a": "Yansımada yalnız yansıma doğrusu üzerindeki noktalar yerinde kalır. $d$ üzerinde A ve C köşeleri vardır.",
+"sekil": "<svg viewBox=\"0 0 228 152\"><polygon points=\"32,98 98,142 186,98 164,32 76,54\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"142\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"208\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"208\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"208\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"208\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"208\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"208\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,98 98,142 186,98 164,32 76,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"10\" y1=\"98\" x2=\"208\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"216\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"98\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"186\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"164\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"76\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "7-0297",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Şekilde ABC üçgeninin [AB] kenarı $d$ doğrusu üzerindedir ve $|AB|=8$ cm'dir. Üçgen $d$'ye göre yansıtılıyor. Üçgen ile görüntüsünün birlikte oluşturduğu şeklin dış çevresi kaç cm'dir?",
+"o": [
+"$32$",
+"$24$",
+"$20$",
+"$40$"
+],
+"c": 1,
+"a": "Yansımada uzunluklar korunur. [AB] şeklin içinde kalır; dış çevre $2\\cdot(5+7)=24$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 131.3 242\"><line x1=\"34.1\" y1=\"218\" x2=\"34.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"34.1\" y1=\"187.6\" x2=\"107.3\" y2=\"145.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"107.3\" y1=\"145.3\" x2=\"34.1\" y2=\"52.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"34.1\" cy=\"187.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"24.1\" y=\"201.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"34.1\" cy=\"52.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"24.1\" y=\"47.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"107.3\" cy=\"145.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"117.3\" y=\"159.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"34.1\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"34.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77.5\" y=\"178.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"81.4\" y=\"90.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"24\" y=\"25.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0304",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zeminde bazı kareler boyanmıştır. Şeklin $d$ doğrusuna göre simetrik olması için en az kaç kare daha boyanmalıdır?",
+"o": [
+"$2$",
+"$3$",
+"$4$",
+"$6$"
+],
+"c": 2,
+"a": "Soldaki üç karenin sağda eşi yoktur, sağdaki bir karenin de solda eşi yoktur. En az $3+1=4$ kare boyanır.",
+"sekil": "<svg viewBox=\"0 0 206 152\"><polygon points=\"32,120 54,120 54,98 32,98\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"32,120 32,120 32,120\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"32,120 32,120 32,120\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"54,98 76,98 76,76 54,76\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"54,98 54,98 54,98\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"54,98 54,98 54,98\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"76,54 98,54 98,32 76,32\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"76,54 76,54 76,54\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"76,54 76,54 76,54\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"32,54 54,54 54,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"32,54 32,54 32,54\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"32,54 32,54 32,54\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"142,120 164,120 164,98 142,98\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"142,120 142,120 142,120\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"142,120 142,120 142,120\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"164,76 186,76 186,54 164,54\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,120 54,120 54,98 32,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,120 32,120 32,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,120 32,120 32,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 76,98 76,76 54,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 54,98 54,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 54,98 54,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,54 98,54 98,32 76,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,54 76,54 76,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,54 76,54 76,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,54 54,54 54,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,54 32,54 32,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,54 32,54 32,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"142,120 164,120 164,98 142,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"142,120 142,120 142,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"142,120 142,120 142,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"164,76 186,76 186,54 164,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text></svg>"
+},
+{
+"id": "7-0408",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Kareli zeminde K şekli, d doğrusuna göre yansıtılarak L şekli elde edilmiştir. K'den L'ye geçerken aşağıdakilerden hangisi değişmiştir?",
+"o": [
+"Direğin uzunluğu",
+"Bayrağın köşelerindeki açıların ölçüleri",
+"Bayrağın, direğin sağında ya da solunda olması",
+"Bayrağın alanı"
+],
+"c": 2,
+"a": "Yansımada uzunluklar, açı ölçüleri ve alan korunur. Şeklin yönü ise tersine döner: bayrak direğin sağındayken görüntüde solundadır.",
+"sekil": "<svg viewBox=\"0 0 294 174\"><polygon points=\"54,76 120,54 54,32\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"230,76 164,54 230,32\" fill=\"#FF8A1F\" stroke=\"none\"/><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"54,76 120,54 54,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"230,76 164,54 230,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"150\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"62\" y=\"86\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"230\" y1=\"142\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"238\" y=\"86\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"76\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"208\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "7-0619",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Şekilde ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=(x+2)$ cm, $|BC|=5$ cm ve $|AC|=(x+4)$ cm olduğuna göre A'B'C' üçgeninin çevresi kaç santimetredir?",
+"o": [
+"$2x+6$",
+"$4x+22$",
+"$2x+11$",
+"$13x$"
+],
+"c": 2,
+"a": "Yansımada kenar uzunlukları değişmez. Çevre $x+2+5+x+4$, yani $2x+11$ cm'dir.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"120\" x2=\"94\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"120\" x2=\"66\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"50\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"150\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"120\" x2=\"178\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"50\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"134\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"94\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"66\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"150\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"178\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C'</text><text x=\"131.8\" y=\"27.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0675",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Şekildeki DEF üçgeni, ABC üçgeninin d doğrusuna göre yansımasıdır; A, B, C noktalarının görüntüleri sırasıyla D, E, F'dir. $|AB|=(2x+3)$ cm ve $|DE|=17$ cm olduğuna göre $x$ kaçtır?",
+"o": [
+"$8{,}5$",
+"$10$",
+"$7$",
+"$14$"
+],
+"c": 2,
+"a": "Yansımada uzunluklar korunur, $|AB|=|DE|$'dir. $2x+3=17$ ve $x=7$ olur.",
+"sekil": "<svg viewBox=\"-8 0 260 197.2\"><line x1=\"24\" y1=\"159.2\" x2=\"94\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"131.2\" x2=\"38\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"61.2\" x2=\"24\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"159.2\" x2=\"150\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"131.2\" x2=\"206\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"61.2\" x2=\"220\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"173.2\" x2=\"122\" y2=\"33.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"159.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"173.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"94\" cy=\"131.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"145.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"38\" cy=\"61.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"28\" y=\"56.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"220\" cy=\"159.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"173.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"150\" cy=\"131.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"145.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"206\" cy=\"61.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"56.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><text x=\"122\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0734",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Tablodaki harfler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen harfin düşey bir simetri eksenine sahip olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac23$",
+"$\\dfrac56$",
+"$\\dfrac13$",
+"$\\dfrac16$"
+],
+"c": 0,
+"a": "A, H, M ve T harflerinin düşey simetri ekseni vardır. Olasılık $\\dfrac46=\\dfrac23$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kartlardaki harfler</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A, F, H</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M, N, T</text></svg>"
+},
+{
+"id": "7-0818",
+"konu": "7.4.1",
+"zorluk": 1,
+"s": "Şekilde A ile A' ve B ile B' noktaları d doğrusuna göre birbirinin yansımasıdır; A, B, B', A' noktaları aynı doğru üzerindedir. $|AA'|=7{,}5$ cm ve $|AB|=1\\dfrac25$ cm olduğuna göre $|BB'|$ kaç cm'dir?",
+"o": [
+"$6{,}1$",
+"$10{,}3$",
+"$2{,}35$",
+"$4{,}7$"
+],
+"c": 3,
+"a": "A'nın d'ye uzaklığı $7{,}5\\div2=3{,}75$ cm'dir. B'ninki $3{,}75-1{,}4=2{,}35$ cm olur. Yansımada uzaklık korunduğundan $|BB'|=2\\cdot2{,}35=4{,}7$ cm'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 130\"><line x1=\"24\" y1=\"64\" x2=\"234\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"106\" x2=\"129\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"63.2\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"53.2\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"194.8\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"204.8\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"234\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><text x=\"136\" y=\"26.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0265",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=9$ cm, $|A'C'|=12$ cm ve ABC üçgeninin çevresi $34$ cm olduğuna göre $|B'C'|$ kaç cm'dir?",
+"o": [
+"$13$",
+"$22$",
+"$21$",
+"$25$"
+],
+"c": 0,
+"a": "Yansımada uzunluklar korunur: $|AB|=9$, $|AC|=|A'C'|=12$. $|BC|=34-9-12=13$ ve $|B'C'|=|BC|=13$ cm."
+},
+{
+"id": "7-0266",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. Şekildeki dik üçgenin d doğrusuna göre yansıması çizilirse görüntünün alanı kaç birimkare olur?",
+"o": [
+"$6$",
+"$7$",
+"$24$",
+"$12$"
+],
+"c": 0,
+"a": "Üçgenin dik kenarları $4$ ve $3$ birimdir; alan $\\dfrac{4\\cdot3}{2}=6$ birimkaredir. Yansıma alanı korur; görüntünün alanı $6$ birimkaredir.",
+"sekil": "<svg viewBox=\"0 0 330 148.6\"><line x1=\"10\" y1=\"138.6\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"31.4\" y1=\"138.6\" x2=\"31.4\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"52.9\" y1=\"138.6\" x2=\"52.9\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"74.3\" y1=\"138.6\" x2=\"74.3\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"95.7\" y1=\"138.6\" x2=\"95.7\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"117.1\" y1=\"138.6\" x2=\"117.1\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"138.6\" y1=\"138.6\" x2=\"138.6\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"160\" y1=\"138.6\" x2=\"160\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"181.4\" y1=\"138.6\" x2=\"181.4\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"202.9\" y1=\"138.6\" x2=\"202.9\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"224.3\" y1=\"138.6\" x2=\"224.3\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"245.7\" y1=\"138.6\" x2=\"245.7\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"267.1\" y1=\"138.6\" x2=\"267.1\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"288.6\" y1=\"138.6\" x2=\"288.6\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"310\" y1=\"138.6\" x2=\"310\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"138.6\" x2=\"310\" y2=\"138.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"117.1\" x2=\"310\" y2=\"117.1\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"95.7\" x2=\"310\" y2=\"95.7\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"74.3\" x2=\"310\" y2=\"74.3\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"52.9\" x2=\"310\" y2=\"52.9\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"31.4\" x2=\"310\" y2=\"31.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"310\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><polygon points=\"31.4,117.1 117.1,117.1 117.1,52.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.4\" y1=\"138.6\" x2=\"181.4\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"189.4\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text></svg>"
+},
+{
+"id": "7-0267",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Aşağıdaki şekillerden hangisinin simetri doğrusu sayısı en fazladır?",
+"o": [
+"Kare",
+"Düzgün altıgen",
+"Eşkenar üçgen",
+"Dikdörtgen (kare değil)"
+],
+"c": 1,
+"a": "Düzgün çokgenin simetri doğrusu sayısı kenar sayısına eşittir: altıgen $6$, kare $4$, eşkenar üçgen $3$. Kare olmayan dikdörtgenin $2$ simetri doğrusu vardır (köşegenler değil)."
+},
+{
+"id": "7-0268",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Şekilde A ve B noktaları d doğrusuna göre birbirinin yansımasıdır; AB doğru parçası d'yi M'de keser. C noktası d üzerindedir. $|AM|=6{,}5$ cm ve $|AC|=9$ cm olduğuna göre ABC üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$22$",
+"$31$",
+"$15{,}5$",
+"$24{,}5$"
+],
+"c": 1,
+"a": "Yansımada doğruya uzaklıklar eşittir: $|AB|=2\\cdot6{,}5=13$ cm. C, d üzerinde olduğu için yansıması kendisidir; bu yüzden $|BC|=|AC|=9$ cm. Çevre $13+9+9=31$ cm.",
+"sekil": "<svg viewBox=\"0 0 230 186\"><line x1=\"24\" y1=\"134\" x2=\"206\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"115\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"134\" x2=\"115\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"206\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"115\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"105\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"115\" cy=\"47.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"105\" y=\"42.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"115\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"115\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"124.8\" y=\"27.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0296",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. A noktasının $d$ doğrusuna göre yansıması hangi noktadır?",
+"o": [
+"L noktası",
+"M noktası",
+"K noktası",
+"N noktası"
+],
+"c": 2,
+"a": "A'dan $d$'ye dik inen yol çaprazdır: $1{,}5$ kare köşegeniyle doğruya varılır, aynı yönde $1{,}5$ köşegen daha gidilir. Varılan yer K noktasıdır.",
+"sekil": "<svg viewBox=\"0 0 250 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"186\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"194\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"54\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"120\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"186\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"120\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"142\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"147\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0298",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Bir kenarı [AB] olan ABC üçgeninde [AB], $d$ doğrusu üzerindedir ve üçgenin çevresi $30$ cm'dir. Üçgen ile $d$'ye göre yansımasının birlikte oluşturduğu şeklin dış çevresi $36$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$12$",
+"$18$",
+"$24$",
+"$6$"
+],
+"c": 0,
+"a": "İki üçgenin çevreleri toplamı $60$ cm'dir. Ortak [AB] dış çevrede yoktur ve iki kez eksilir: $60-36=24$, $|AB|=24\\div2=12$ cm.",
+"sekil": "<svg viewBox=\"0 0 136.5 242\"><line x1=\"35.1\" y1=\"218\" x2=\"35.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"35.1\" y1=\"193.5\" x2=\"112.5\" y2=\"156.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.5\" y1=\"156.7\" x2=\"35.1\" y2=\"46.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"35.1\" cy=\"193.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"25.1\" y=\"207.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"35.1\" cy=\"46.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"25.1\" y=\"41.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"112.5\" cy=\"156.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122.5\" y=\"170.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"35.1\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"35.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"24\" y=\"26.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0299",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. [AB] doğru parçasının $d$ doğrusuna göre yansıması [A'B']'dür. A, B, B' ve A' noktaları sırayla birleştirilirse oluşan dörtgenin alanı kaç birimkare olur?",
+"o": [
+"$12$",
+"$9$",
+"$18$",
+"$24$"
+],
+"c": 2,
+"a": "A, $d$'ye $2$; B ise $4$ birim uzaktadır: $|AA'|=4$, $|BB'|=8$ birim. Dörtgen, ortada $4\\times3=12$ birimkarelik dikdörtgen ile yanlarda alanı $2\\cdot3\\div2=3$ birimkare olan iki dik üçgenden oluşur: $12+3+3=18$.",
+"sekil": "<svg viewBox=\"0 0 250 130\"><line x1=\"10\" y1=\"120\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"120\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"120\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"120\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"120\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"120\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"120\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"120\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"120\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><line x1=\"76\" y1=\"32\" x2=\"32\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"40\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"76\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "7-0301",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zemindeki eş P ve R üçgenleri $d$ doğrusuna göre birbirinin yansıması mıdır?",
+"o": [
+"Hayır; yansımada şekil ile görüntüsü eş olamaz.",
+"Evet; $d$, iki şeklin arasındaki boşluğun tam ortasındadır.",
+"Evet; iki üçgen eş olduğu için birbirinin yansımasıdır.",
+"Hayır; karşılıklı köşelerin bazıları $d$'ye farklı uzaklıktadır."
+],
+"c": 3,
+"a": "P'nin dik açılı köşesi $d$'ye $4$ birim, R'nin dik açılı köşesi $2$ birim uzaktadır. R, P'nin $6$ birim kaydırılmış hâlidir; yansıması değildir.",
+"sekil": "<svg viewBox=\"0 0 250 152\"><polygon points=\"32,120 76,120 32,54\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"164,120 208,120 164,54\" fill=\"#FF8A1F\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"142\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"142\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,120 76,120 32,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"164,120 208,120 164,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"54\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"186\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">R</text></svg>"
+},
+{
+"id": "7-0302",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde A ile A' ve B ile B' noktaları aynı doğruya göre birbirinin yansımasıdır. Bu yansıma doğrusu aşağıdakilerden hangisidir?",
+"o": [
+"$n$ doğrusu",
+"$k$ doğrusu",
+"$p$ doğrusu",
+"$m$ doğrusu"
+],
+"c": 1,
+"a": "Yansıma doğrusu [AA'] ve [BB'] doğru parçalarını ortadan dik keser. $|AA'|=6$ birim olduğundan doğru A'nın $3$ birim sağındaki $k$'dir.",
+"sekil": "<svg viewBox=\"0 0 228 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"208\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"208\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"208\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"208\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"208\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"208\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"208\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">k</text><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"84\" y=\"64\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">m</text><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"64\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">n</text><line x1=\"10\" y1=\"76\" x2=\"208\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"216\" y=\"86\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">p</text><circle cx=\"32\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"76\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B'</text></svg>"
+},
+{
+"id": "7-0305",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. Boyalı şeklin $d$'ye göre simetrik olması için en az kaç kare daha boyanmalıdır?",
+"o": [
+"$3$",
+"$6$",
+"$4$",
+"$5$"
+],
+"c": 0,
+"a": "Doğrunun kestiği kare kendisinin eşidir. İki boyalı kare de birbirinin eşidir. Kalan üç karenin eşi boyalı değildir; $3$ kare gerekir.",
+"sekil": "<svg viewBox=\"0 0 162 152\"><polygon points=\"10,98 32,98 32,76 10,76\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"10,98 10,98 10,98\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"10,98 10,98 10,98\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"32,76 54,76 54,54 32,54\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"32,76 32,76 32,76\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"32,76 32,76 32,76\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"54,98 76,98 76,76 54,76\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"54,98 54,98 54,98\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"54,98 54,98 54,98\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"76,120 98,120 98,98 76,98\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"76,120 76,120 76,120\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"76,120 76,120 76,120\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"98,142 120,142 120,120 98,120\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"98,142 98,142 98,142\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"98,142 98,142 98,142\" fill=\"#1FA463\" stroke=\"none\"/><polygon points=\"120,98 142,98 142,76 120,76\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"142\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"142\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"142\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"142\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"142\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"142\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"10,98 32,98 32,76 10,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"10,98 10,98 10,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"10,98 10,98 10,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,76 54,76 54,54 32,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,76 32,76 32,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"32,76 32,76 32,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 76,98 76,76 54,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 54,98 54,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"54,98 54,98 54,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,120 98,120 98,98 76,98\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,120 76,120 76,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,120 76,120 76,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"98,142 120,142 120,120 98,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"98,142 98,142 98,142\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"98,142 98,142 98,142\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"120,98 142,98 142,76 120,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"10\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"150\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text></svg>"
+},
+{
+"id": "7-0306",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "İkiye katlanmış bir kâğıttan, şekildeki gibi bir dik kenarı katlama çizgisinde olan ABC dik üçgeni iki kat birlikte kesilip çıkarılıyor ($|BC|=5$ cm). Kâğıt açıldığında oluşan deliğin çevresi kaç cm'dir?",
+"o": [
+"$24$",
+"$20$",
+"$16$",
+"$12$"
+],
+"c": 2,
+"a": "Açılınca delik, C'nin katlama çizgisine göre yansımasıyla birlikte oluşur. Kenarları $5$, $5$ ve $3+3=6$ cm'dir; çevresi $16$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 182.3 228\"><line x1=\"44.4\" y1=\"158.5\" x2=\"112.8\" y2=\"158.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.8\" y1=\"158.5\" x2=\"44.4\" y2=\"67.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44.4\" y1=\"22\" x2=\"158.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.3\" y1=\"22\" x2=\"158.3\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.3\" y1=\"204\" x2=\"44.4\" y2=\"204\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44.4\" y1=\"204\" x2=\"44.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"44.4,150.5 52.4,150.5 52.4,158.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"44.4\" cy=\"158.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"34.4\" y=\"172.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"44.4\" cy=\"67.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"34.4\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"112.8\" cy=\"158.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122.8\" y=\"172.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"44.4\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"44.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"158.3\" cy=\"204\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"158.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"24\" y=\"113\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"78.6\" y=\"172.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"76.4\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">katlama</text></svg>"
+},
+{
+"id": "7-0406",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde A noktasının bir d doğrusuna göre yansıması A' noktasıdır. d doğrusu çizilmemiştir. B noktasının aynı doğruya göre yansıması hangi noktadır?",
+"o": [
+"K",
+"L",
+"M",
+"N"
+],
+"c": 1,
+"a": "d, [AA']'nün orta dikmesidir; A'dan $4$ birim sağdadır. B, d'nin $2$ birim solunda olduğundan görüntüsü aynı satırda $2$ birim sağındadır: L noktası.",
+"sekil": "<svg viewBox=\"0 0 294 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"186\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"252\" y1=\"186\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"274\" y1=\"186\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"274\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"208\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"76\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"252\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"257\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"164\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"76\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"120\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0409",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "A ve B noktaları d doğrusunun aynı tarafındadır; AB doğrusu d'ye diktir. A noktası d'ye $3$ cm, B noktası d'ye $7$ cm uzaklıktadır. B'nin d'ye göre yansıması B' ise $|AB'|$ kaç cm'dir?",
+"o": [
+"$20$",
+"$10$",
+"$14$",
+"$4$"
+],
+"c": 1,
+"a": "B', d'nin öbür tarafında ve d'ye $7$ cm uzaklıktadır. A ile B' arasında d bulunduğundan $|AB'|=3+7=10$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 286 158\"><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"262\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"136\" cy=\"78\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"126\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"229.8\" y=\"27.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0563",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Kareli zeminde d doğrusunun sağındaki P, R, S, T, U noktalarından biri rastgele seçiliyor. Seçilen noktanın, soldaki K, L, M noktalarından birinin d'ye göre yansıması olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac38$",
+"$\\dfrac45$",
+"$\\dfrac35$",
+"$\\dfrac25$"
+],
+"c": 2,
+"a": "K, L ve M'nin yansımaları sırasıyla P, U ve S'dir. $5$ noktanın $3$'ü uygundur.",
+"sekil": "<svg viewBox=\"0 0 206 152\"><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"54\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"76\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"142\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"147\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"164\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"120\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">S</text><circle cx=\"142\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"147\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"164\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">U</text></svg>"
+},
+{
+"id": "7-0620",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "A noktası d doğrusuna $(2x-1)$ cm, B noktası ise $4$ cm uzaklıktadır. A' ve B', bu noktaların d doğrusuna göre yansımalarıdır. $|AA'|+|BB'|$ toplamı kaç santimetredir? ($x>1$)",
+"o": [
+"$2x+3$",
+"$4x+7$",
+"$4x+6$",
+"$4x-2$"
+],
+"c": 2,
+"a": "Bir nokta ile görüntüsü doğruya eşit uzaklıktadır. $|AA'|$ uzunluğu $2(2x-1)$, $|BB'|$ uzunluğu $8$ cm'dir. Toplam $4x+6$ cm olur.",
+"sekil": "<svg viewBox=\"-36 0 260 172\"><line x1=\"94\" y1=\"148\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"50\" x2=\"164\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"38\" y1=\"120\" x2=\"150\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"38\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"28\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"150\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><text x=\"103.8\" y=\"24.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0733",
+"konu": "7.4.1",
+"zorluk": 2,
+"s": "Şekilde ABCD dikdörtgeninin d doğrusuna göre yansıması A'B'C'D' dikdörtgenidir. $|AB|=5$ cm ve B noktasının d'ye uzaklığı $x$ cm'dir. A ile A' noktaları arasındaki uzaklık kaç santimetredir?",
+"o": [
+"$2x+10$",
+"$2x+5$",
+"$2x$",
+"$x+10$"
+],
+"c": 0,
+"a": "A'nın d'ye uzaklığı $x+5$ cm'dir. Yansıması da aynı uzaklıktadır: $2(x+5)=2x+10$.",
+"sekil": "<svg viewBox=\"0 0 272 186\"><line x1=\"24\" y1=\"134\" x2=\"94\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"134\" x2=\"94\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"50\" x2=\"24\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"50\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"134\" x2=\"248\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"134\" x2=\"248\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"50\" x2=\"178\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"50\" x2=\"178\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"162\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"94\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"94\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"178\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"248\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"248\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D'</text><circle cx=\"178\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C'</text><text x=\"144.4\" y=\"24.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0269",
+"konu": "7.4.1",
+"zorluk": 3,
+"s": "Şekilde d$_1$ ve d$_2$ paralel doğrulardır ve aralarındaki uzaklık $7$ cm'dir. A noktası d$_1$'e $3$ cm uzaklıktadır. A önce d$_1$'e göre, elde edilen A' noktası sonra d$_2$'ye göre yansıtılıp A'' bulunuyor. $|AA''|$ kaç cm'dir?",
+"o": [
+"$10$",
+"$7$",
+"$14$",
+"$11$"
+],
+"c": 2,
+"a": "A', d$_1$'in öbür tarafında $3$ cm uzaktadır; d$_2$'ye $7-3=4$ cm kalır. A'' d$_2$'nin ötesinde $4$ cm uzaktadır. $|AA''|=3+7+4=14$ cm.",
+"sekil": "<svg viewBox=\"0 0 199.2 130\"><line x1=\"66\" y1=\"106\" x2=\"66\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"106\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"66\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"164\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"77.2\" y=\"29\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d₁</text><text x=\"175.2\" y=\"29\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d₂</text></svg>"
+},
+{
+"id": "7-0300",
+"konu": "7.4.1",
+"zorluk": 3,
+"s": "Şekilde [AB] kenarı $d$ doğrusu üzerinde olan ABC üçgeninin $d$'ye göre yansıması alınıyor ve C noktasının görüntüsü C' oluyor. $m(\\widehat{CAB})=30^\\circ$ ve $|AC|=10$ cm olduğuna göre ACC' üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$30$",
+"$40$",
+"$20$",
+"$25$"
+],
+"c": 0,
+"a": "Yansımayla $|AC'|=10$ cm ve $m(\\widehat{C'AB})=30^\\circ$ olur. $m(\\widehat{CAC'})=60^\\circ$ olan ikizkenar üçgen eşkenardır. Çevresi $30$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 97.5\"><line x1=\"24\" y1=\"73.5\" x2=\"220\" y2=\"73.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44.6\" y1=\"73.5\" x2=\"133.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"133.9\" y1=\"22\" x2=\"189.1\" y2=\"73.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 71.5 73.5 A 26.9 26.9 0 0 0 67.9 60.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"44.6\" cy=\"73.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"34.6\" y=\"87.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"189.1\" cy=\"73.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"199.1\" y=\"87.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"133.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"143.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"73.5\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"220\" cy=\"73.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84.5\" y=\"62.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30°</text><text x=\"84.2\" y=\"38.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"215.9\" y=\"65.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0303",
+"konu": "7.4.1",
+"zorluk": 3,
+"s": "Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. I. A ile B, II. C ile E, III. F ile G nokta çiftlerinden hangilerindeki noktalar $d$'ye göre birbirinin yansımasıdır?",
+"o": [
+"I ve II",
+"Yalnız III",
+"Yalnız I",
+"I, II ve III"
+],
+"c": 0,
+"a": "A–B ve C–E çiftlerinde birleştiren doğru parçası $d$'ye diktir ve $d$ onu ortalar. F–G yataydır, $d$'ye dik değildir; yansıma olamaz.",
+"sekil": "<svg viewBox=\"0 0 272 196\"><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"186\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"252\" y1=\"186\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"252\" y2=\"186\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"252\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"252\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"252\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"252\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"252\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"252\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"194\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"32\" cy=\"120\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"115\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"76\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"54\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"142\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"147\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"98\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"230\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"235\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">G</text></svg>"
+},
+{
+"id": "7-0307",
+"konu": "7.4.1",
+"zorluk": 3,
+"s": "Kare bir kâğıt önce sağ yarısı sol yarının üstüne, sonra üst yarısı alt yarının üstüne gelecek biçimde katlanıyor. Katlı kâğıtta kenarlara ve katlama yerlerine değmeyen bir yuvarlak delik açılıyor; ayrıca bir katlama kenarının ortasından yarım daire kesiliyor. Kâğıt açılınca kaç delik görülür?",
+"o": [
+"$6$",
+"$3$",
+"$5$",
+"$8$"
+],
+"c": 0,
+"a": "İçteki delik dört katın her birinde bir delik verir: $4$. Yarım dairenin yarıları katlama çizgisinde birleşir; dört kattan $2$ tam delik çıkar. Toplam $6$."
+},
+{
+"id": "7-0407",
+"konu": "7.4.1",
+"zorluk": 3,
+"s": "Kareli zeminde ABC üçgeni, çizilmemiş bir d doğrusuna göre yansıtılınca A köşesinin görüntüsü A' noktası oluyor. B ve C köşelerinin görüntüleri sırasıyla hangileridir?",
+"o": [
+"S noktası ve T noktası",
+"P noktası ve T noktası",
+"R noktası ve C'nin kendisi",
+"P noktası ve C'nin kendisi"
+],
+"c": 3,
+"a": "d, [AA']'nün orta dikmesidir; karelerin köşegenlerinden geçer ve C noktası d üzerindedir. d üzerindeki nokta yerinde kalır. B'nin d'ye göre yansıması P noktasıdır.",
+"sekil": "<svg viewBox=\"0 0 250 196\"><polygon points=\"32,98 54,32 120,76\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"186\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,98 54,32 120,76\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"54\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"98\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><circle cx=\"164\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"186\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">R</text><circle cx=\"120\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">S</text><circle cx=\"186\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"191\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">T</text></svg>"
+}
+]

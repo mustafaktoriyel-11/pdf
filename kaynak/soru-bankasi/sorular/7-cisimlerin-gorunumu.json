@@ -1,0 +1,454 @@
+[
+{
+"id": "7-0021",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Tabanı $3\\times4$ birim kare olan ve $2$ kat yüksekliğinde eş küplerle doldurulmuş bir yapıda kaç küp vardır?",
+"o": [
+"$12$",
+"$18$",
+"$24$",
+"$36$"
+],
+"c": 2,
+"a": "Bir katta $12$ küp vardır; $2$ katta $24$ küp olur."
+},
+{
+"id": "7-0098",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "$2\\times2\\times2$ biçiminde eş küplerle oluşturulmuş büyük bir küpten bir köşedeki küçük küp çıkarılırsa geriye kaç küp kalır?",
+"o": [
+"$6$",
+"$4$",
+"$7$",
+"$8$"
+],
+"c": 2,
+"a": "Büyük küp $2\\cdot2\\cdot2=8$ küçük küpten oluşur. Bir küp çıkarılınca $7$ küp kalır."
+},
+{
+"id": "7-0099",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Şekil, eş küplerle yapılmış bir yapının üstten görünümünü göstermektedir. Her karedeki sayı, o karenin üzerindeki küp sütununun kaç küpten oluştuğunu belirtir. Yapı kaç küpten oluşur?",
+"o": [
+"$9$",
+"$20$",
+"$24$",
+"$18$"
+],
+"c": 1,
+"a": "Sayılar toplanır: $2+3+1+4+1+2+3+2+2=20$ küp.",
+"sekil": "<svg viewBox=\"0 0 120 110\"><rect x=\"20\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"50\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"65\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"80\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"95\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"20\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"50\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"65\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"80\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"95\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"20\" y=\"70\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"50\" y=\"70\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"65\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"80\" y=\"70\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"95\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "7-0199",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Şekilde eş küplerden oluşturulmuş bir yapı görülmektedir. Bu yapıda toplam kaç küp vardır? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+"o": [
+"$5$",
+"$10$",
+"$4$",
+"$6$"
+],
+"c": 1,
+"a": "Arka sırada $3+2+1=6$, ön sırada $2+1+1=4$ küp vardır. Toplam $6+4=10$ küp bulunur.",
+"sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0200",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; karelerdeki sayılar o sütundaki küp sayısını gösterir. Her sütun $3$ küp yüksekliğinde olacak biçimde yapı tamamlanacaktır. Yapıya kaç küp eklenmelidir?",
+"o": [
+"$6$",
+"$12$",
+"$18$",
+"$4$"
+],
+"c": 0,
+"a": "Tamamlanmış yapıda $6\\times3=18$ küp olur. Şimdi $2+3+1+1+3+2=12$ küp vardır. Eklenecek küp sayısı $18-12=6$'dır.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0207",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Ön sıradaki sağ sütunun üzerine bir küp daha konuyor. Bu işlemle ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"İki görünüm de değişmez.",
+"Önden görünüm değişir, sağdan görünüm değişmez.",
+"Önden görünüm değişmez, sağdan görünüm değişir.",
+"İki görünüm de değişir."
+],
+"c": 2,
+"a": "Sağ sütunun arkasında $3$ küplük sütun vardır; önden bakınca bu sütunun yüksekliği $3$ kalır, önden görünüm değişmez. Ön sıranın en yüksek sütunu $2$ iken $3$ olur; sağdan görünümde ön sıra yükselir.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"38\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0370",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Üstten görünümü verilen yapı, ayrıtı $2$ cm olan eş küplerden oluşuyor. Yapıyı döndürmeden içine alabilen en küçük dikdörtgenler prizması biçimindeki kutunun iç hacmi kaç cm$^3$'tür?",
+"o": [
+"$36$",
+"$144$",
+"$18$",
+"$64$"
+],
+"c": 1,
+"a": "Yapı yan yana $3$, arka arkaya $2$ küp yer kaplar ve en çok $3$ küp yüksekliktedir. Kutu $6\\times4\\times6$ cm olur: $144$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0554",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Şekildeki yapıda her küpün altı doludur ve görünmeyen başka sütun yoktur. Yapıdaki küplerden biri rastgele seçiliyor. Seçilen küpün zemine değmeyen bir küp olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac35$",
+"$\\dfrac38$",
+"$\\dfrac58$",
+"$\\dfrac14$"
+],
+"c": 1,
+"a": "Yapıda $8$ küp vardır. Zemine $5$ küp değer, $3$ küp değmez. Olasılık $\\dfrac38$ olur.",
+"sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0555",
+"konu": "7.2.1",
+"zorluk": 1,
+"s": "Eş küplerden yapılan bir yapının üstten görünümünde karelerdeki sayılar sütunlardaki küp sayısıdır; alt kenar öndür. Önden görünümdeki kare sayısının toplam küp sayısına oranı kaçtır?",
+"o": [
+"$\\dfrac85$",
+"$\\dfrac58$",
+"$\\dfrac53$",
+"$\\dfrac12$"
+],
+"c": 1,
+"a": "Önden sütun yükseklikleri $3$ ve $2$ görünür; $5$ kare vardır. Toplam küp $3+1+2+2=8$'dir. Oran $\\dfrac58$.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"38\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0022",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Üstten görünümü $2$ satır ve $3$ sütundan oluşan bir yapıda, karelerin üzerindeki küp yükseklikleri birinci satırda $1,2,3$, ikinci satırda $2,1,1$'dir. Yapı kaç eş küpten oluşmuştur?",
+"o": [
+"$6$",
+"$9$",
+"$12$",
+"$10$"
+],
+"c": 3,
+"a": "Yükseklikler toplanır: $1+2+3+2+1+1=10$ küp."
+},
+{
+"id": "7-0023",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Yan yana duran üç küp sütununun yükseklikleri $4,\\ 2$ ve $3$ küptür. Bu yapının önden görünümünde kaç birim kare görünür?",
+"o": [
+"$9$",
+"$3$",
+"$4$",
+"$24$"
+],
+"c": 0,
+"a": "Önden bakınca her sütunun yüksekliği kadar kare görünür: $4+2+3=9$."
+},
+{
+"id": "7-0024",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "$3\\times3\\times3$ biçiminde eş küplerle oluşturulmuş büyük bir küpün $8$ köşesindeki küçük küpler çıkarılırsa kaç küp kalır?",
+"o": [
+"$8$",
+"$18$",
+"$19$",
+"$25$"
+],
+"c": 2,
+"a": "Toplam $27$ küp vardır. $8$ köşe küpü çıkarılınca $19$ küp kalır."
+},
+{
+"id": "7-0100",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Üstten görünümü şekildeki gibi olan yapıda kutucuklardaki sayılar o sütundaki küp sayısını gösterir. Yapıya soldan (satırların uçlarından) bakıldığında her satırın en yüksek sütunu görünür. Soldan görünümde kaç birim kare görünür?",
+"o": [
+"$10$",
+"$6$",
+"$9$",
+"$7$"
+],
+"c": 3,
+"a": "Birinci satırın en yüksek sütunu $3$, ikinci satırın en yüksek sütunu $4$ küptür. Görünen kare sayısı $3+4=7$'dir.",
+"sekil": "<svg viewBox=\"0 0 120 80\"><rect x=\"20\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"50\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"65\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"80\" y=\"10\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"95\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"20\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"50\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"65\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><rect x=\"80\" y=\"40\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"95\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text></svg>"
+},
+{
+"id": "7-0101",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Eş küplerle oluşturulmuş $5\\times5\\times5$ biçimindeki büyük küpün dış yüzeyi boyanıyor, sonra küçük küplere ayrılıyor. Hiçbir yüzü boyalı olmayan kaç küçük küp vardır?",
+"o": [
+"$9$",
+"$25$",
+"$64$",
+"$27$"
+],
+"c": 3,
+"a": "Boyalı olmayan küpler büyük küpün içindeki $3\\times3\\times3$ bölgededir: $27$ küp."
+},
+{
+"id": "7-0102",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Eş küplerle oluşturulmuş $5\\times5\\times5$ biçimindeki büyük küpün dış yüzeyi boyanıp küçük küplere ayrılıyor. Tam iki yüzü boyalı olan kaç küçük küp vardır?",
+"o": [
+"$36$",
+"$60$",
+"$42$",
+"$24$"
+],
+"c": 0,
+"a": "Tam iki yüzü boyalı küpler büyük küpün $12$ ayrıtı üzerindedir ve her ayrıtta köşeler hariç $3$ küp bulunur: $12\\cdot3=36$."
+},
+{
+"id": "7-0103",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Zemine oturan $2\\times2\\times2$ biçimindeki eş küplerden oluşan yapıya zemin hariç dışarıdan bakıldığında, birim kare olarak kaç yüz görünür?",
+"o": [
+"$16$",
+"$24$",
+"$20$",
+"$32$"
+],
+"c": 2,
+"a": "Üst yüzde $4$, dört yan yüzün her birinde $4$ birim kare görünür: $5\\cdot4=20$."
+},
+{
+"id": "7-0104",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Üstten görünümü $2$ satır ve $3$ sütundan oluşan ($6$ kareli) bir yapıda, her karenin üzerinde en az bir küp bulunduğuna göre yapı en az kaç küpten oluşur?",
+"o": [
+"$12$",
+"$6$",
+"$3$",
+"$5$"
+],
+"c": 1,
+"a": "Her kare üzerinde en az $1$ küp olduğundan $6$ kare için en az $6$ küp gerekir."
+},
+{
+"id": "7-0201",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Şekildeki yapı eş küplerden oluşmaktadır. Yapıya sağdan bakıldığında kaç birim kare görünür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+"o": [
+"$7$",
+"$12$",
+"$5$",
+"$6$"
+],
+"c": 2,
+"a": "Sağdan bakınca her sıranın en yüksek sütunu görünür. Arka sırada en yüksek sütun $3$, ön sırada $2$ küptür. Görünüm $3+2=5$ birim karedir.",
+"sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 91,43.9 69,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,65.9 102,58 102,36 91,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,43.9 91,43.9 102,36 80,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 58,51.8 36,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 69,65.9 69,43.9 58,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,51.8 58,51.8 69,43.9 47,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0202",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Bu yapının önden görünümündeki birim kare sayısı, sağdan görünümündekinden kaç fazladır?",
+"o": [
+"$8$",
+"$4$",
+"$6$",
+"$2$"
+],
+"c": 3,
+"a": "Önden görünümde sütunların en yüksekleri $3,\\ 3$ ve $2$ olduğundan $8$ kare görünür. Sağdan görünümde iki sıranın en yüksekleri $3$ ve $3$ olduğundan $6$ kare görünür. Fark $8-6=2$'dir.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0203",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Aşağıdaki yön çiftlerinden hangisinde yapının görünümleri birbirinin aynısıdır?",
+"o": [
+"Önden ve sağdan",
+"Soldan ve arkadan",
+"Sağdan ve soldan",
+"Önden ve arkadan"
+],
+"c": 3,
+"a": "Önden ve arkadan bakınca iki sütun da $3$ kare yüksekliğinde görünür; görünümler aynıdır. Sağdan bakınca ön sıra ($3$) solda, arka sıra ($1$) sağda; soldan bakınca ters olur. Bu iki görünüm birbirinin aynısı değildir.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"38\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0204",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Şekilde, eş küplerden yapılmış bir yapının önden ve sağdan görünümleri verilmiştir. Bu yapı en çok kaç küpten oluşabilir?",
+"o": [
+"$8$",
+"$11$",
+"$7$",
+"$10$"
+],
+"c": 3,
+"a": "Sağdan görünüme göre bir sıranın en yüksek sütunu $3$, diğerinin $1$ küptür. Önden görünüme göre sütunlar en çok $3,\\ 2,\\ 2$ küp olabilir. En çok durumda yüksekliği $3$ olan sırada $3+2+2=7$, diğer sırada $1+1+1=3$ küp bulunur. Toplam $10$ küp olur.",
+"sekil": "<svg viewBox=\"0 0 174 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"112\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"136\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text></svg>"
+},
+{
+"id": "7-0288",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Şekildeki yapı, ayrıtı $3$ cm olan eş küplerden oluşmuştur. Bu yapının hacmi kaç cm$^3$'tür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+"o": [
+"108",
+"324",
+"189",
+"36"
+],
+"c": 1,
+"a": "Arka sıra: $3+2+2=7$ küp, ön sıra: $2+2+1=5$ küp; toplam $12$ küp. Bir küpün hacmi $3\\cdot3\\cdot3=27$ cm$^3$ olduğundan yapının hacmi $12\\cdot27=324$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 91,43.9 69,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,65.9 102,58 102,36 91,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,43.9 91,43.9 102,36 80,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 58,51.8 36,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 69,65.9 69,43.9 58,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,51.8 58,51.8 69,43.9 47,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0371",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Ayrıtı $1$ cm olan $12$ küpün tamamı kullanılarak içi dolu farklı dikdörtgenler prizmaları yapılıyor. Bu prizmaların yüzey alanlarından en büyüğü ile en küçüğü arasındaki fark kaç cm$^2$'dir?",
+"o": [
+"$12$",
+"$8$",
+"$9$",
+"$18$"
+],
+"c": 3,
+"a": "Prizmalar $1\\times1\\times12$, $1\\times2\\times6$, $1\\times3\\times4$, $2\\times2\\times3$; alanları $50$, $40$, $38$, $32$ cm$^2$'dir. Fark $50-32=18$."
+},
+{
+"id": "7-0722",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Beş sütunlu bir yapının üstten görünümünde sayılar, o karedeki küp sayısıdır; alt kenar öndür. Sütunlardaki küp sayılarının aritmetik ortalaması $2$ olduğuna göre yapının önden görünümünde kaç kare vardır?",
+"o": [
+"$10$",
+"$5$",
+"$8$",
+"$3$"
+],
+"c": 2,
+"a": "Toplam $5\\cdot2=10$ küp vardır; eksik sütunda $10-7=3$ küp bulunur. Önden bakınca sütunların en yükseği $3$, $2$ ve $3$'tür: $8$ kare.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0723",
+"konu": "7.2.1",
+"zorluk": 2,
+"s": "Üstten görünümü verilen yapıdaki sayılar küp sayılarıdır. Her eş küpün kütlesi $(x+2)$ gramdır. Yapıyı, her ayrıtında $3$ küp bulunan büyük bir küpe tamamlamak için eklenecek küplerin kütlesi toplam kaç gramdır?",
+"o": [
+"$17x+34$",
+"$17x+2$",
+"$10x+20$",
+"$8x+16$"
+],
+"c": 0,
+"a": "Yapıda $10$ küp vardır; büyük küp $27$ küptür. $17$ küp eklenir: $17(x+2)=17x+34$.",
+"sekil": "<svg viewBox=\"0 0 150 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+},
+{
+"id": "7-0025",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "Dış yüzeyi tamamen boyanmış $4\\times4\\times4$ biçimindeki büyük küp, eş küçük küplere ayrılıyor. Tam iki yüzü boyalı olan kaç küçük küp vardır?",
+"o": [
+"$8$",
+"$12$",
+"$24$",
+"$36$"
+],
+"c": 2,
+"a": "Tam iki yüzü boyalı olanlar ayrıtların köşe olmayan küplerdir. Her ayrıtta $2$ tane, $12$ ayrıtta $24$ küp vardır."
+},
+{
+"id": "7-0105",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "Eş küplerle oluşturulmuş $5\\times5\\times5$ biçimindeki büyük küpün dış yüzeyi boyanıp küçük küplere ayrılıyor. Tam bir yüzü boyalı olan kaç küçük küp vardır?",
+"o": [
+"$48$",
+"$54$",
+"$72$",
+"$36$"
+],
+"c": 1,
+"a": "Her yüzün ortasında köşe ve kenar küpleri dışında kalan $3\\times3=9$ küp tam bir yüzü boyalıdır. $6$ yüz için $6\\cdot9=54$."
+},
+{
+"id": "7-0106",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "$3\\times3\\times3$ biçimindeki eş küplerden oluşan büyük bir küpün üst yüzünün tam ortasından alt yüzünün ortasına kadar (düşey) $3$ küplük bir sütun çıkarılıyor. Oluşan yapının tüm yüzeylerinin (iç duvarlar dâhil) alanı kaç birimkaredir? (Küçük küpün bir yüzü $1$ birimkaredir.)",
+"o": [
+"$52$",
+"$72$",
+"$64$",
+"$54$"
+],
+"c": 2,
+"a": "Dış yüzeyde yan yüzler $4\\cdot9=36$, üst ve alt yüzler $2\\cdot8=16$ birimkaredir. Delik duvarları $4\\cdot3=12$ birimkaredir. Toplam $36+16+12=64$."
+},
+{
+"id": "7-0205",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "Şekilde, eş küplerden yapılmış bir yapının önden ve sağdan görünümleri verilmiştir. Bu yapı en az kaç küpten oluşabilir?",
+"o": [
+"$9$",
+"$14$",
+"$6$",
+"$8$"
+],
+"c": 0,
+"a": "Sağdan görünümde yüksekliği $3$ olan iki sıra vardır; önden görünümde yüksekliği $3$ olan tek sütun olduğundan bu iki sıranın $3$'lük küpleri aynı sütunda, arka arkaya olmalıdır ($3+3$). Yüksekliği $2$ olan sıra için $2$ küplük sütun, kalan $1$ küplük sütun için de en az $1$ küp gerekir. Toplam $3+3+2+1=9$ küp.",
+"sekil": "<svg viewBox=\"0 0 198 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"112\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"148\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text></svg>"
+},
+{
+"id": "7-0206",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "Şekilde, eş küplerden yapılmış bir yapının önden, sağdan ve üstten görünümleri verilmiştir. Bu yapı kaç küpten oluşur?",
+"o": [
+"$15$",
+"$6$",
+"$10$",
+"$7$"
+],
+"c": 2,
+"a": "Üstten görünümde $5$ sütun vardır. Önden görünüme göre sütunlar en çok $3,\\ 2,\\ 1$ yüksekliğindedir; sağdan görünüme göre ise ön sıra $1$, orta ve arka sıra $3$ küptür. Ön sıradaki iki sütun $1$'er küp, orta sıradaki iki sütun $3$ ve $2$ olmak zorundadır. Arka sıra tek sütun olup $3$ küptür. Toplam $1+1+3+2+3=10$.",
+"sekil": "<svg viewBox=\"0 0 296 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"136\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"148\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text><rect x=\"210\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"210\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"234\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"210\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"258\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"246\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Üstten</text></svg>"
+},
+{
+"id": "7-0289",
+"konu": "7.2.1",
+"zorluk": 3,
+"s": "Üstten görünümü verilen yapı, ayrıtı $2$ cm olan $10$ eş küpten oluşmuştur. Kareler üzerindeki sayılar, o sütundaki küp sayısını göstermektedir. Zemine değen yüzler dahil, yapının bütün dış yüzeyinin alanı kaç santimetrekaredir?",
+"o": [
+"112",
+"34",
+"136",
+"240"
+],
+"c": 2,
+"a": "Üstten ve alttan $6$'şar kare görünür: $12$ yüz. Dört yandan görünen yüzler, komşu sütunlarla yükseklik farkları toplanarak bulunur: $22$ yüz. Toplam $34$ yüz vardır. Her yüz $2\\cdot2=4$ cm$^2$ olduğundan alan $34\\cdot4=136$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>"
+}
+]

@@ -1,0 +1,629 @@
+[
+{
+"id": "8-0744",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki dik prizmanın tabanları beşgendir. Bu prizmanın toplam kaç ayrıtı vardır?",
+"o": [
+"$5$",
+"$7$",
+"$15$",
+"$10$"
+],
+"c": 2,
+"a": "Alt tabanda $5$, üst tabanda $5$ ayrıt ve $5$ yan ayrıt vardır: $5+5+5=15$.",
+"sekil": "<svg viewBox=\"0 0 270 216.4\"><line x1=\"129\" y1=\"64.8\" x2=\"71.9\" y2=\"49.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"184.8\" x2=\"71.9\" y2=\"169.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"64.8\" x2=\"129\" y2=\"184.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.9\" y1=\"49.9\" x2=\"93.7\" y2=\"25.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.9\" y1=\"169.9\" x2=\"93.7\" y2=\"145.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"71.9\" y1=\"49.9\" x2=\"71.9\" y2=\"169.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.7\" y1=\"25.7\" x2=\"164.3\" y2=\"25.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.7\" y1=\"145.7\" x2=\"164.3\" y2=\"145.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"93.7\" y1=\"25.7\" x2=\"93.7\" y2=\"145.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"164.3\" y1=\"25.7\" x2=\"186.1\" y2=\"49.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164.3\" y1=\"145.7\" x2=\"186.1\" y2=\"169.9\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"164.3\" y1=\"25.7\" x2=\"164.3\" y2=\"145.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"186.1\" y1=\"49.9\" x2=\"129\" y2=\"64.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.1\" y1=\"169.9\" x2=\"129\" y2=\"184.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.1\" y1=\"49.9\" x2=\"186.1\" y2=\"169.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "8-0745",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Toplam $8$ yüzü olan bir dik prizmanın tabanları aşağıdakilerden hangisidir?",
+"o": [
+"Altıgen",
+"Yedigen",
+"Dörtgen",
+"Sekizgen"
+],
+"c": 0,
+"a": "Yüzlerin $2$ tanesi taban, kalan $8-2=6$ tanesi yan yüzdür. Yan yüz sayısı tabanın kenar sayısına eşit olduğundan taban altıgendir."
+},
+{
+"id": "8-0746",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekilde açınımı verilen kâğıt katlanıp kapatılırsa hangi cisim elde edilir?",
+"o": [
+"Üçgen dik prizma",
+"Dörtgen dik prizma",
+"Beşgen dik prizma",
+"Silindir"
+],
+"c": 0,
+"a": "Açınımda iki eş üçgen taban ve üç dikdörtgen yan yüz vardır. Bu parçalar üçgen dik prizma oluşturur.",
+"sekil": "<svg viewBox=\"0 0 254 210\"><polygon points=\"96.7,62.5 157.3,62.5 127,10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><polygon points=\"157.3,147.5 96.7,147.5 127,200\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"36\" y=\"62.5\" width=\"60.7\" height=\"84.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"96.7\" y=\"62.5\" width=\"60.7\" height=\"84.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"157.3\" y=\"62.5\" width=\"60.7\" height=\"84.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/></svg>"
+},
+{
+"id": "8-0749",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki üçgen dik prizma açınımı eksik çizilmiştir. Açınımı tamamlamak için ne eklenmelidir?",
+"o": [
+"Üstteki üçgene eş bir üçgen, dikdörtgenlerden birinin alt kenarına",
+"Bir dikdörtgen, en sağdaki dikdörtgenin yanına",
+"Üstteki üçgene eş bir üçgen, dikdörtgenlerden birinin üst kenarına",
+"İki üçgen, dikdörtgenlerden ikisinin alt kenarlarına"
+],
+"c": 0,
+"a": "Üçgen dik prizmada $3$ yan yüz ve $2$ eş taban vardır. Eksik olan ikinci tabandır ve dikdörtgenlerin öbür tarafına, yani alt kenarlarından birine eklenir.",
+"sekil": "<svg viewBox=\"0 0 289.9 210\"><polygon points=\"108.6,72.9 181.3,72.9 144.9,10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"36\" y=\"72.9\" width=\"72.6\" height=\"127.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"108.6\" y=\"72.9\" width=\"72.6\" height=\"127.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"181.3\" y=\"72.9\" width=\"72.6\" height=\"127.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/></svg>"
+},
+{
+"id": "8-0755",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki dik silindirde taban merkezlerini birleştiren doğru parçası gösterilmiştir. Bu doğru parçası için hangisi doğrudur?",
+"o": [
+"Silindirin eksenidir; uzunluğu taban çapına eşittir.",
+"Silindirin eksenidir; uzunluğu yüksekliğe eşittir.",
+"Silindirin ana doğrusudur; yanal yüz üzerindedir.",
+"Taban yarıçapıdır; uzunluğu yüksekliğin yarısıdır."
+],
+"c": 1,
+"a": "Taban merkezlerini birleştiren doğru parçası eksendir. Dik silindirde eksen tabanlara diktir ve uzunluğu yüksekliğe eşittir.",
+"sekil": "<svg viewBox=\"0 0 270 236.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 183.2 A 60 19.2 0 0 0 189 183.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 183.2 A 60 19.2 0 0 1 189 183.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"183.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"183.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"43.2\" x2=\"129\" y2=\"183.2\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"129\" cy=\"183.2\" r=\"2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "8-0756",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Bir dik silindirle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+"o": [
+"Yüksekliği, iki taban arasındaki dik uzaklıktır.",
+"Ana doğrusunun uzunluğu yüksekliğe eşittir.",
+"Yanal yüzü düzleme açıldığında daire elde edilir.",
+"Tabanları birbirine eş iki dairedir."
+],
+"c": 2,
+"a": "Dik silindirin yanal yüzü açıldığında daire değil dikdörtgen elde edilir. Diğer ifadeler doğrudur."
+},
+{
+"id": "8-0758",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekilde bir silindirin açınımı verilmiştir. Dikdörtgenin $x$ ile gösterilen kenarı kaç cm'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$75$",
+"$30$",
+"$15$",
+"$10$"
+],
+"c": 1,
+"a": "$x$, taban çevresine eşittir: $2\\cdot3\\cdot5=30$ cm.",
+"sekil": "<svg viewBox=\"0 0 274.7 190\"><rect x=\"42\" y=\"70.7\" width=\"190.7\" height=\"48.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"137.4\" cy=\"40.4\" r=\"30.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"137.4\" cy=\"149.6\" r=\"30.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"137.4\" cy=\"40.4\" r=\"2\" fill=\"#141B3F\"/><line x1=\"137.4\" y1=\"40.4\" x2=\"167.7\" y2=\"40.4\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"173.7\" y=\"44.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text><text x=\"37\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">8 cm</text><text x=\"137.4\" y=\"113.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">x</text></svg>"
+},
+{
+"id": "8-0759",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Açınımı şekilde verilen silindirin taban yarıçapı kaç cm'dir?",
+"o": [
+"$7$",
+"$14$",
+"$28$",
+"$5$"
+],
+"c": 0,
+"a": "Dikdörtgenin uzun kenarı taban çevresidir: $2\\pi r=14\\pi$, buradan $r=7$ cm.",
+"sekil": "<svg viewBox=\"0 0 280.8 190\"><rect x=\"42\" y=\"72.6\" width=\"196.8\" height=\"44.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"140.4\" cy=\"41.3\" r=\"31.3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"140.4\" cy=\"148.7\" r=\"31.3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"37\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">10 cm</text><text x=\"140.4\" y=\"111.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">14π cm</text></svg>"
+},
+{
+"id": "8-0765",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi hem üçgen dik prizma hem de dik silindir için doğrudur?",
+"o": [
+"Açınımı yalnız dikdörtgenlerden oluşur.",
+"Köşeleri ve ayrıtları vardır.",
+"Yanal yüzü eğri bir yüzeydir.",
+"İki tabanı birbirine eş ve paraleldir."
+],
+"c": 3,
+"a": "Her iki cisimde de eş ve paralel iki taban vardır; prizmada üçgen, silindirde dairedir."
+},
+{
+"id": "8-0766",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki silindirin yanal alanı kaç cm$^2$'dir?",
+"o": [
+"$120\\pi$",
+"$60\\pi$",
+"$192\\pi$",
+"$360\\pi$"
+],
+"c": 0,
+"a": "Yanal alan $2\\pi r h=2\\pi\\cdot6\\cdot10=120\\pi$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 270 196.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 143.2 A 60 19.2 0 0 0 189 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 143.2 A 60 19.2 0 0 1 189 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"195\" y=\"97.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">10 cm</text></svg>"
+},
+{
+"id": "8-0767",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki kapalı silindirin yüzey alanı kaç cm$^2$'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$99$",
+"$90$",
+"$117$",
+"$144$"
+],
+"c": 3,
+"a": "Tabanlar $2\\cdot3\\cdot3^2=54$, yanal yüz $2\\cdot3\\cdot3\\cdot5=90$ cm$^2$'dir. Toplam $144$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 270 196.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 143.2 A 60 19.2 0 0 0 189 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 143.2 A 60 19.2 0 0 1 189 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"195\" y=\"97.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text></svg>"
+},
+{
+"id": "8-0774",
+"konu": "8.12.1",
+"zorluk": 1,
+"s": "Şekildeki silindirin hacmi kaç cm$^3$'tür?",
+"o": [
+"$90\\pi$",
+"$900\\pi$",
+"$45\\pi$",
+"$225\\pi$"
+],
+"c": 3,
+"a": "$V=\\pi r^2h=\\pi\\cdot25\\cdot9=225\\pi$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 270 204.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 151.2 A 60 19.2 0 0 0 189 151.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 151.2 A 60 19.2 0 0 1 189 151.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"151.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"151.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"195\" y=\"101.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">9 cm</text></svg>"
+},
+{
+"id": "8-0747",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki düzgün altıgen dik prizmanın taban ayrıtı $3$ cm, yüksekliği $7$ cm'dir. Açınımı için hangi parçalar kesilmelidir?",
+"o": [
+"Kenarı $7$ cm olan $2$ düzgün altıgen ve $3$ cm'ye $7$ cm'lik $6$ dikdörtgen",
+"Kenarı $3$ cm olan $1$ düzgün altıgen ve $3$ cm'ye $7$ cm'lik $6$ dikdörtgen",
+"Kenarı $3$ cm olan $2$ düzgün altıgen ve $18$ cm'ye $7$ cm'lik $6$ dikdörtgen",
+"Kenarı $3$ cm olan $2$ düzgün altıgen ve $3$ cm'ye $7$ cm'lik $6$ dikdörtgen"
+],
+"c": 3,
+"a": "İki taban kenarı $3$ cm olan eş altıgenlerdir. Altı yan yüzün her biri, bir kenarı taban ayrıtı ($3$ cm), öbürü yükseklik ($7$ cm) olan dikdörtgendir.",
+"sekil": "<svg viewBox=\"0 0 270 236.4\"><line x1=\"144.5\" y1=\"64.1\" x2=\"86.6\" y2=\"58.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"144.5\" y1=\"204.1\" x2=\"86.6\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"144.5\" y1=\"64.1\" x2=\"144.5\" y2=\"204.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"86.6\" y1=\"58.5\" x2=\"71\" y2=\"37.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"86.6\" y1=\"198.5\" x2=\"71\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"86.6\" y1=\"58.5\" x2=\"86.6\" y2=\"198.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71\" y1=\"37.6\" x2=\"113.5\" y2=\"22.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71\" y1=\"177.6\" x2=\"113.5\" y2=\"162.3\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"71\" y1=\"37.6\" x2=\"71\" y2=\"177.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"113.5\" y1=\"22.3\" x2=\"171.4\" y2=\"27.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"113.5\" y1=\"162.3\" x2=\"171.4\" y2=\"167.9\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"113.5\" y1=\"22.3\" x2=\"113.5\" y2=\"162.3\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"171.4\" y1=\"27.9\" x2=\"187\" y2=\"48.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171.4\" y1=\"167.9\" x2=\"187\" y2=\"188.8\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"171.4\" y1=\"27.9\" x2=\"171.4\" y2=\"167.9\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"187\" y1=\"48.8\" x2=\"144.5\" y2=\"64.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"187\" y1=\"188.8\" x2=\"144.5\" y2=\"204.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"187\" y1=\"48.8\" x2=\"187\" y2=\"188.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "8-0748",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekilde açınımı verilen dik prizmanın yan yüzleri eş dikdörtgenlerdir. Açınım kapatıldığında oluşan cismin kaç ayrıtı ve kaç köşesi olur?",
+"o": [
+"$12$ ayrıt, $12$ köşe",
+"$18$ ayrıt, $12$ köşe",
+"$18$ ayrıt, $8$ köşe",
+"$15$ ayrıt, $10$ köşe"
+],
+"c": 1,
+"a": "Altı yan yüz olduğundan taban altıgendir. Ayrıtlar $6+6+6=18$, köşeler $6+6=12$ tanedir.",
+"sekil": "<svg viewBox=\"0 0 280.6 210\"><polygon points=\"105.5,70.2 140.3,70.2 157.7,40.1 140.3,10 105.5,10 88.2,40.1\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><polygon points=\"140.3,139.8 105.5,139.8 88.2,169.9 105.5,200 140.3,200 157.7,169.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"36\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"70.8\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"105.5\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"140.3\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"175.1\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"209.9\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/></svg>"
+},
+{
+"id": "8-0750",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Defne, üçgen dik prizma yapmak için şekildeki açınımı çizmiştir. Bu açınım katlandığında neden kapalı bir prizma oluşmaz?",
+"o": [
+"Yan yüz sayısı az olduğundan bir dikdörtgen daha gerekir.",
+"Tabanlar üçgen olduğundan yan yüzler de üçgen olmalıdır.",
+"İki taban aynı tarafta olduğundan üst üste gelir, öbür taraf açık kalır.",
+"Üçgenler arasında bir dikdörtgen boşluk bulunduğundan tabanlar açıkta kalır."
+],
+"c": 2,
+"a": "Katlandığında iki üçgen de prizmanın aynı ucuna gelir. Bir tabanın dikdörtgenlerin üstünde, öbürünün altında olması gerekirdi.",
+"sekil": "<svg viewBox=\"-1 0 260 204.6\"><line x1=\"24\" y1=\"180.6\" x2=\"234\" y2=\"180.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"82.6\" x2=\"234\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"180.6\" x2=\"24\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"180.6\" x2=\"94\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"180.6\" x2=\"164\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"180.6\" x2=\"234\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"82.6\" x2=\"59\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"22\" x2=\"94\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"82.6\" x2=\"199\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"199\" y1=\"22\" x2=\"234\" y2=\"82.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "8-0751",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekilde açınımı verilen dikdörtgenler prizmasının bütün ayrıtlarının uzunlukları toplamı kaç cm'dir?",
+"o": [
+"$64$",
+"$16$",
+"$32$",
+"$52$"
+],
+"c": 0,
+"a": "Prizmada her uzunluktan $4$ ayrıt vardır: $4\\cdot(8+5+3)=64$ cm.",
+"sekil": "<svg viewBox=\"0 0 302 135\"><rect x=\"24\" y=\"54.2\" width=\"70.8\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"94.8\" y=\"54.2\" width=\"44.2\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"139\" y=\"54.2\" width=\"70.8\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"209.8\" y=\"54.2\" width=\"44.2\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"10\" width=\"70.8\" height=\"44.2\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"80.8\" width=\"70.8\" height=\"44.2\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"59.4\" y=\"68.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text><text x=\"116.9\" y=\"68.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"259\" y=\"71.5\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">3 cm</text></svg>"
+},
+{
+"id": "8-0752",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki üçgen dik prizma açınımında yan yana üç dikdörtgenin oluşturduğu büyük dikdörtgenin çevresi $50$ cm'dir. Prizmanın yüksekliği $7$ cm olduğuna göre bir tabanının çevresi kaç cm'dir?",
+"o": [
+"$36$",
+"$25$",
+"$18$",
+"$43$"
+],
+"c": 2,
+"a": "Büyük dikdörtgenin bir kenarı yükseklik, öbürü taban çevresidir. $50\\div2=25$ ve $25-7=18$ cm.",
+"sekil": "<svg viewBox=\"0 0 275.6 210\"><polygon points=\"92.6,65.4 160.4,65.4 103.9,10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><polygon points=\"160.4,144.6 92.6,144.6 149.1,200\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"36\" y=\"65.4\" width=\"56.6\" height=\"79.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"92.6\" y=\"65.4\" width=\"67.9\" height=\"79.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"160.4\" y=\"65.4\" width=\"79.2\" height=\"79.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/></svg>"
+},
+{
+"id": "8-0754",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki açınımın yan yüzleri eş dikdörtgenlerdir ve açınım düzgün altıgen dik prizma oluşturur. Kapatıldığında L yüzünün tam karşısındaki (L'ye paralel) yan yüz hangisidir?",
+"o": [
+"R",
+"M",
+"P",
+"N"
+],
+"c": 2,
+"a": "Altı yan yüz bir çevre oluşturur. Bir yüzün karşısındaki yüz $3$ sıra sonrakidir: L'den M, N, P. Cevap P yüzüdür.",
+"sekil": "<svg viewBox=\"0 0 298 210\"><polygon points=\"53.4,70.2 88.2,70.2 105.5,40.1 88.2,10 53.4,10 36,40.1\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><polygon points=\"192.5,139.8 157.7,139.8 140.3,169.9 157.7,200 192.5,200 209.9,169.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"53.4\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"88.2\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"122.9\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"157.7\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"192.5\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"227.2\" y=\"70.2\" width=\"34.8\" height=\"69.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"70.8\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><text x=\"105.5\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><text x=\"140.3\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><text x=\"175.1\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text><text x=\"209.9\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><text x=\"244.6\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text></svg>"
+},
+{
+"id": "8-0757",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki dik silindirin bir ana doğrusu, ekseni ve her tabanında birer çapı tel ile yapılacaktır. Bu dört parça için toplam kaç cm tel gerekir?",
+"o": [
+"$25$",
+"$34$",
+"$26$",
+"$33$"
+],
+"c": 1,
+"a": "Ana doğru ve eksen $9$'ar cm, çaplar $2\\cdot4=8$'er cm'dir: $9+9+8+8=34$ cm.",
+"sekil": "<svg viewBox=\"0 0 270 231.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 178.2 A 60 19.2 0 0 0 189 178.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 178.2 A 60 19.2 0 0 1 189 178.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"178.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"178.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><line x1=\"129\" y1=\"43.2\" x2=\"129\" y2=\"178.2\" stroke=\"#141B3F\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"129\" cy=\"178.2\" r=\"2\" fill=\"#141B3F\"/><text x=\"195\" y=\"114.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">9 cm</text></svg>"
+},
+{
+"id": "8-0760",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekilde açınımı verilen silindirde dikdörtgenin çevresi $64$ cm'dir. Taban yarıçapı kaç cm'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$3$",
+"$18$",
+"$6$",
+"$9$"
+],
+"c": 0,
+"a": "Dikdörtgenin öbür kenarı $64\\div2-14=18$ cm'dir. $2\\cdot3\\cdot r=18$ olduğundan $r=3$ cm.",
+"sekil": "<svg viewBox=\"0 0 207.2 190\"><rect x=\"42\" y=\"49.2\" width=\"123.2\" height=\"91.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"103.6\" cy=\"29.6\" r=\"19.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"103.6\" cy=\"160.4\" r=\"19.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"37\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">14 cm</text></svg>"
+},
+{
+"id": "8-0761",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki ABCD dikdörtgeninde |AB| $=30$ cm, |BC| $=24$ cm'dir. AB kenarı taban çevresine sarılacaktır. Silindiri kapatmak için hangi daireler gerekir? ($\\pi=3$ alınız.)",
+"o": [
+"Yarıçapı $10$ cm olan iki daire",
+"Yarıçapı $5$ cm olan iki daire",
+"Çapı $5$ cm olan iki daire",
+"Biri $5$ cm, öbürü $4$ cm yarıçaplı iki daire"
+],
+"c": 1,
+"a": "İki taban eştir ve her birinin çevresi |AB| kadardır: $2\\cdot3\\cdot r=30$, $r=5$ cm.",
+"sekil": "<svg viewBox=\"-1 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"234\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"190\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "8-0762",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki gibi çizilen açınım kapatıldığında silindir oluşmamaktadır. Bunun nedeni ve düzeltmesi hangisidir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"Dikdörtgenin eni $48$ cm olmalı; en, taban alanına eşittir.",
+"Dikdörtgenin eni $24$ cm olmalı; $12$ cm taban çevresinin yarısıdır.",
+"Dikdörtgenin eni $8$ cm olmalı; en, taban çapına eşittir.",
+"Eni doğrudur; dairelerden biri dikdörtgenin yan kenarına çizilmelidir."
+],
+"c": 1,
+"a": "Dikdörtgenin eni taban çevresine eşit olmalıdır: $2\\cdot3\\cdot4=24$ cm. Çizilen en $12$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 159.6 190\"><rect x=\"42\" y=\"60.4\" width=\"75.6\" height=\"69.3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"79.8\" cy=\"35.2\" r=\"25.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"79.8\" cy=\"154.8\" r=\"25.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"79.8\" cy=\"35.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"79.8\" y1=\"35.2\" x2=\"105\" y2=\"35.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"111\" y=\"39.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">4 cm</text><text x=\"37\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">11 cm</text><text x=\"79.8\" y=\"123.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">12 cm</text></svg>"
+},
+{
+"id": "8-0763",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgen kâğıtta |AB| $=42$ cm, |BC| $=24$ cm'dir. Kâğıt bir kez AB, bir kez BC kenarı taban çevresi olacak biçimde kıvrılıyor. İki silindirin yarıçapları farkı kaç cm'dir? ($\\pi=3$)",
+"o": [
+"$6$",
+"$18$",
+"$3$",
+"$9$"
+],
+"c": 2,
+"a": "Yarıçaplar $42\\div6=7$ cm ve $24\\div6=4$ cm'dir. Fark $3$ cm'dir.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "8-0768",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindirin yanal alanı $168\\pi$ cm$^2$'dir. Buna göre yüksekliği kaç cm'dir?",
+"o": [
+"$5$",
+"$24$",
+"$84$",
+"$12$"
+],
+"c": 3,
+"a": "$2\\pi\\cdot7\\cdot h=168\\pi$ olduğundan $14h=168$, $h=12$ cm.",
+"sekil": "<svg viewBox=\"0 0 270 199.3\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 146.1 A 60 19.2 0 0 0 189 146.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 146.1 A 60 19.2 0 0 1 189 146.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"146.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"146.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"195\" y=\"98.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">h</text></svg>"
+},
+{
+"id": "8-0769",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Açınımı şekilde verilen kapalı silindirin yüzey alanı kaç cm$^2$'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$528$",
+"$720$",
+"$336$",
+"$1872$"
+],
+"c": 1,
+"a": "$r=48\\div6=8$ cm. Yanal alan $48\\cdot7=336$, iki taban $2\\cdot3\\cdot64=384$; toplam $720$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 303.1 190\"><rect x=\"42\" y=\"79.7\" width=\"219.1\" height=\"30.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"151.6\" cy=\"44.9\" r=\"34.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"151.6\" cy=\"145.1\" r=\"34.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"37\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">7 cm</text><text x=\"151.6\" y=\"104.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">48 cm</text></svg>"
+},
+{
+"id": "8-0770",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki üstü açık silindir kovanın dış yüzü, tabanı dahil boyanacaktır. Boyanacak alan kaç cm$^2$'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$1050$",
+"$1500$",
+"$1800$",
+"$2100$"
+],
+"c": 2,
+"a": "Taban $3\\cdot10^2=300$, yanal yüz $2\\cdot3\\cdot10\\cdot25=1500$ cm$^2$'dir. Toplam $1800$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 270 246.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 193.2 A 60 19.2 0 0 0 189 193.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 193.2 A 60 19.2 0 0 1 189 193.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"193.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"193.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"195\" y=\"122.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">25 cm</text></svg>"
+},
+{
+"id": "8-0771",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindir biçimli boya rulosu, duvarda kaymadan tam $5$ tur döndürülüyor. En çok kaç cm$^2$'lik alan boyanabilir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$1200$",
+"$2880$",
+"$2400$",
+"$480$"
+],
+"c": 2,
+"a": "Bir turda yanal alan kadar yer boyanır: $2\\cdot3\\cdot4\\cdot20=480$ cm$^2$. Beş turda $2400$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 270 227.2\"><ellipse cx=\"129\" cy=\"33.6\" rx=\"30\" ry=\"9.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 99 183.6 A 30 9.6 0 0 0 159 183.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 99 183.6 A 30 9.6 0 0 1 159 183.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"99\" y1=\"33.6\" x2=\"99\" y2=\"183.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"33.6\" x2=\"159\" y2=\"183.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"33.6\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"33.6\" x2=\"159\" y2=\"33.6\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"144\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"165\" y=\"112.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">20 cm</text></svg>"
+},
+{
+"id": "8-0775",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindirin hacmi $1188$ cm$^3$, yüksekliği $11$ cm'dir. Taban yarıçapı kaç cm'dir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$18$",
+"$12$",
+"$6$",
+"$36$"
+],
+"c": 2,
+"a": "$3\\cdot r^2\\cdot11=1188$ olduğundan $r^2=36$, $r=6$ cm.",
+"sekil": "<svg viewBox=\"0 0 270 206.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 153.2 A 60 19.2 0 0 0 189 153.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 153.2 A 60 19.2 0 0 1 189 153.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"153.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"153.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">r</text><text x=\"195\" y=\"102.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">11 cm</text></svg>"
+},
+{
+"id": "8-0776",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekilde A silindirinin yarıçapı $r$, yüksekliği $h$; B silindirinin yarıçapı $2r$, yüksekliği $\\dfrac{h}{2}$'dir. B'nin hacmi A'nın hacminin kaç katıdır?",
+"o": [
+"$2$",
+"$8$",
+"$4$",
+"$1$"
+],
+"c": 0,
+"a": "B'nin hacmi $\\pi(2r)^2\\cdot\\dfrac{h}{2}=2\\pi r^2h$ olur; A'nın $2$ katıdır.",
+"sekil": "<svg viewBox=\"0 0 342 196.4\"><ellipse cx=\"76\" cy=\"43.2\" rx=\"30\" ry=\"9.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 46 143.2 A 30 9.6 0 0 0 106 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 46 143.2 A 30 9.6 0 0 1 106 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"46\" y1=\"43.2\" x2=\"46\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106\" y1=\"43.2\" x2=\"106\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"76\" y1=\"43.2\" x2=\"106\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"91\" y=\"29.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">r</text><text x=\"112\" y=\"97.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">h</text><text x=\"76\" y=\"168.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><ellipse cx=\"224\" cy=\"93.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 164 143.2 A 60 19.2 0 0 0 284 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 164 143.2 A 60 19.2 0 0 1 284 143.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"164\" y1=\"93.2\" x2=\"164\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"284\" y1=\"93.2\" x2=\"284\" y2=\"143.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"224\" cy=\"93.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"224\" y1=\"93.2\" x2=\"284\" y2=\"93.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"254\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2r</text><text x=\"290\" y=\"122.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">h/2</text><text x=\"224\" y=\"178.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "8-0777",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindir, kare dik prizma biçimli bir kutuya yan yüzlere değecek ve boyu kutunun boyuna eşit olacak biçimde yerleştiriliyor. Kutuda kaç cm$^3$ boşluk kalır? ($\\pi=3$)",
+"o": [
+"$1512$",
+"$432$",
+"$2016$",
+"$504$"
+],
+"c": 3,
+"a": "Kutunun tabanı kenarı $12$ cm olan karedir. Kutu $12\\cdot12\\cdot14=2016$, silindir $3\\cdot36\\cdot14=1512$; boşluk $504$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 270 236.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 183.2 A 60 19.2 0 0 0 189 183.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 183.2 A 60 19.2 0 0 1 189 183.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"183.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"183.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"195\" y=\"117.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">14 cm</text></svg>"
+},
+{
+"id": "8-0778",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki A kabı ağzına kadar su ile doludur. Suyun tamamı, taban yarıçapı $6$ cm olan boş silindir B kabına boşaltılırsa su yüksekliği kaç cm olur?",
+"o": [
+"$12$",
+"$8$",
+"$27$",
+"$40{,}5$"
+],
+"c": 1,
+"a": "Suyun hacmi $\\pi\\cdot16\\cdot18=288\\pi$ cm$^3$'tür. $36\\pi h=288\\pi$ olduğundan $h=8$ cm.",
+"sekil": "<svg viewBox=\"0 0 270 229.3\"><path d=\"M 95.7 34.7 L 95.7 184.7 A 33.3 10.7 0 0 0 162.3 184.7 L 162.3 34.7 A 33.3 10.7 0 0 1 95.7 34.7 Z\" fill=\"#9AA3C7\" stroke=\"none\"/><ellipse cx=\"129\" cy=\"34.7\" rx=\"33.3\" ry=\"10.7\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1\"/><ellipse cx=\"129\" cy=\"34.7\" rx=\"33.3\" ry=\"10.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 95.7 184.7 A 33.3 10.7 0 0 0 162.3 184.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 95.7 184.7 A 33.3 10.7 0 0 1 162.3 184.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"95.7\" y1=\"34.7\" x2=\"95.7\" y2=\"184.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.3\" y1=\"34.7\" x2=\"162.3\" y2=\"184.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"34.7\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"34.7\" x2=\"162.3\" y2=\"34.7\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"145.7\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"168.3\" y=\"113.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">18 cm</text><text x=\"129\" y=\"211.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "8-0779",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki sürahi su ile doludur. Taban çapı $6$ cm, yüksekliği $8$ cm olan silindir bardaklardan kaç tanesi ağzına kadar doldurulabilir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$7$",
+"$6$",
+"$16$",
+"$4$"
+],
+"c": 2,
+"a": "Sürahi $3\\cdot64\\cdot18=3456$ cm$^3$, bardak $3\\cdot9\\cdot8=216$ cm$^3$'tür. $3456\\div216=16$ bardak.",
+"sekil": "<svg viewBox=\"0 0 270 231.4\"><path d=\"M 69 43.2 L 69 178.2 A 60 19.2 0 0 0 189 178.2 L 189 43.2 A 60 19.2 0 0 1 69 43.2 Z\" fill=\"#9AA3C7\" stroke=\"none\"/><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1\"/><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 178.2 A 60 19.2 0 0 0 189 178.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 178.2 A 60 19.2 0 0 1 189 178.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"178.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"178.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text><text x=\"195\" y=\"114.7\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">18 cm</text></svg>"
+},
+{
+"id": "8-0782",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindir biçimli su deposunun taban yarıçapı $2\\cdot10^2$ cm, yüksekliği $5\\cdot10^2$ cm'dir. Hacminin cm$^3$ cinsinden bilimsel gösterimi hangisidir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$6\\cdot10^7$",
+"$6\\cdot10^5$",
+"$6\\cdot10^9$",
+"$3\\cdot10^7$"
+],
+"c": 0,
+"a": "$V=3\\cdot(2\\cdot10^2)^2\\cdot5\\cdot10^2=3\\cdot4\\cdot5\\cdot10^6=6\\cdot10^7$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 270 246.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 193.2 A 60 19.2 0 0 0 189 193.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 193.2 A 60 19.2 0 0 1 189 193.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"193.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"193.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2·10² cm</text><text x=\"195\" y=\"122.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">5·10² cm</text></svg>"
+},
+{
+"id": "8-0783",
+"konu": "8.12.1",
+"zorluk": 2,
+"s": "Şekildeki silindirin taban yarıçapı $3\\sqrt{2}$ cm, yüksekliği $5$ cm'dir. Hacmi kaç cm$^3$'tür? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$270$",
+"$90$",
+"$540$",
+"$90\\sqrt{2}$"
+],
+"c": 0,
+"a": "$r^2=(3\\sqrt{2})^2=18$ olduğundan $V=3\\cdot18\\cdot5=270$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 270 167.1\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 113.9 A 60 19.2 0 0 0 189 113.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 113.9 A 60 19.2 0 0 1 189 113.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"113.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"113.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3√2 cm</text><text x=\"195\" y=\"82.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text></svg>"
+},
+{
+"id": "8-0753",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "$120$ cm telin tamamıyla, şekildeki gibi düzgün beşgen dik prizmanın yalnız ayrıtlarından oluşan bir iskelet yapılıyor. Yükseklik, taban ayrıtının $2$ katı olduğuna göre prizmanın yüksekliği kaç cm'dir?",
+"o": [
+"$16$",
+"$24$",
+"$6$",
+"$12$"
+],
+"c": 3,
+"a": "Taban ayrıtı $a$ ise $10$ taban ayrıtı $10a$, $5$ yan ayrıt $5\\cdot2a=10a$ eder. $20a=120$, $a=6$; yükseklik $12$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 270 237.4\"><line x1=\"129\" y1=\"64.8\" x2=\"71.9\" y2=\"49.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"205.8\" x2=\"71.9\" y2=\"190.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"64.8\" x2=\"129\" y2=\"205.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.9\" y1=\"49.9\" x2=\"93.7\" y2=\"25.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.9\" y1=\"190.9\" x2=\"93.7\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"71.9\" y1=\"49.9\" x2=\"71.9\" y2=\"190.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.7\" y1=\"25.7\" x2=\"164.3\" y2=\"25.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.7\" y1=\"166.7\" x2=\"164.3\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"93.7\" y1=\"25.7\" x2=\"93.7\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"164.3\" y1=\"25.7\" x2=\"186.1\" y2=\"49.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164.3\" y1=\"166.7\" x2=\"186.1\" y2=\"190.9\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"164.3\" y1=\"25.7\" x2=\"164.3\" y2=\"166.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"186.1\" y1=\"49.9\" x2=\"129\" y2=\"64.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.1\" y1=\"190.9\" x2=\"129\" y2=\"205.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.1\" y1=\"49.9\" x2=\"186.1\" y2=\"190.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "8-0764",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "$200$ cm'lik şeritten, şekildeki mumla eş mumları birer kez saracak parçalar kesiliyor. Her parçanın uçları $2$ cm üst üste bineceğine göre en çok kaç mum sarılır? ($\\pi=3$ alınız.)",
+"o": [
+"$14$",
+"$8$",
+"$20$",
+"$7$"
+],
+"c": 3,
+"a": "Her parça $2\\cdot3\\cdot4+2=26$ cm'dir. $200=7\\cdot26+18$ olduğundan en çok $7$ mum sarılır.",
+"sekil": "<svg viewBox=\"0 0 270 186.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 133.2 A 60 19.2 0 0 0 189 133.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 133.2 A 60 19.2 0 0 1 189 133.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"133.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"133.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text></svg>"
+},
+{
+"id": "8-0772",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Şekildeki sütundan $6$ tane vardır; yalnız yanal yüzleri boyanacaktır. $1$ kg boya $3$ m$^2$ yüzeyi boyadığına göre kaç kg boya gerekir? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$2{,}7$",
+"$6{,}48$",
+"$5{,}4$",
+"$10{,}8$"
+],
+"c": 2,
+"a": "$r=0{,}3$ m. Bir sütunun yanal alanı $2\\cdot3\\cdot0{,}3\\cdot1{,}5=2{,}7$ m$^2$; altısı $16{,}2$ m$^2$ eder. $16{,}2\\div3=5{,}4$ kg.",
+"sekil": "<svg viewBox=\"0 0 270 227.2\"><ellipse cx=\"129\" cy=\"33.6\" rx=\"30\" ry=\"9.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 99 183.6 A 30 9.6 0 0 0 159 183.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 99 183.6 A 30 9.6 0 0 1 159 183.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"99\" y1=\"33.6\" x2=\"99\" y2=\"183.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"33.6\" x2=\"159\" y2=\"183.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99\" y1=\"33.6\" x2=\"159\" y2=\"33.6\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"129\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">60 cm</text><text x=\"165\" y=\"112.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">1,5 m</text></svg>"
+},
+{
+"id": "8-0773",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Şekildeki silindir, tabanlarına paralel iki kesimle üç parçaya ayrılıyor. Üç parçanın yüzey alanları toplamı kaç cm$^2$ olur? ($\\pi$ yerine $3$ alınız.)",
+"o": [
+"$780$",
+"$630$",
+"$1080$",
+"$930$"
+],
+"c": 3,
+"a": "İlk alan $2\\cdot3\\cdot25+2\\cdot3\\cdot5\\cdot16=630$ cm$^2$. İki kesim $4$ yeni daire oluşturur: $4\\cdot75=300$. Toplam $930$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 270 238\"><ellipse cx=\"129\" cy=\"39\" rx=\"46.9\" ry=\"15\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 82.1 189 A 46.9 15 0 0 0 175.9 189\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 82.1 189 A 46.9 15 0 0 1 175.9 189\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"82.1\" y1=\"39\" x2=\"82.1\" y2=\"189\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"175.9\" y1=\"39\" x2=\"175.9\" y2=\"189\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"39\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"39\" x2=\"175.9\" y2=\"39\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"152.4\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"181.9\" y=\"118\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">16 cm</text></svg>"
+},
+{
+"id": "8-0780",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Tabanı $30$ cm'ye $20$ cm, yüksekliği $12$ cm olan dikdörtgenler prizması kutuya, şekildeki konservelerden dik olarak sığabildiği kadar yerleştiriliyor. Kutuda kaç cm$^3$ boşluk kalır? ($\\pi=3$)",
+"o": [
+"$5400$",
+"$1800$",
+"$5040$",
+"$6300$"
+],
+"c": 1,
+"a": "Çap $10$ cm olduğundan $3\\cdot2=6$ konserve sığar. Kutu $7200$, konserveler $6\\cdot3\\cdot25\\cdot12=5400$ cm$^3$; boşluk $1800$ cm$^3$.",
+"sekil": "<svg viewBox=\"0 0 270 240.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 187.2 A 60 19.2 0 0 0 189 187.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 187.2 A 60 19.2 0 0 1 189 187.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"187.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"187.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"195\" y=\"119.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">12 cm</text></svg>"
+},
+{
+"id": "8-0781",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Şekildeki silindir kapta su yüksekliği $10$ cm'dir. İçine demir silindirlerden $2$ tanesi atılıyor ve ikisi de tamamen suya batıyor. Su taşmadığına göre yeni su yüksekliği kaç cm olur?",
+"o": [
+"$16$",
+"$13$",
+"$22$",
+"$6$"
+],
+"c": 0,
+"a": "Demirlerin hacmi $2\\cdot\\pi\\cdot9\\cdot12=216\\pi$ cm$^3$'tür. Yükselme $216\\pi\\div36\\pi=6$ cm; yeni yükseklik $16$ cm.",
+"sekil": "<svg viewBox=\"0 0 270 231\"><path d=\"M 46 125.5 L 46 185.5 A 36 11.5 0 0 0 118 185.5 L 118 125.5 A 36 11.5 0 0 1 46 125.5 Z\" fill=\"#9AA3C7\" stroke=\"none\"/><ellipse cx=\"82\" cy=\"125.5\" rx=\"36\" ry=\"11.5\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1\"/><ellipse cx=\"82\" cy=\"35.5\" rx=\"36\" ry=\"11.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 46 185.5 A 36 11.5 0 0 0 118 185.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 46 185.5 A 36 11.5 0 0 1 118 185.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"46\" y1=\"35.5\" x2=\"46\" y2=\"185.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"118\" y1=\"35.5\" x2=\"118\" y2=\"185.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"82\" cy=\"35.5\" r=\"2\" fill=\"#141B3F\"/><line x1=\"82\" y1=\"35.5\" x2=\"118\" y2=\"35.5\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"100\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"82\" y=\"213\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kap</text><ellipse cx=\"194\" cy=\"113.5\" rx=\"18\" ry=\"5.8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 176 185.5 A 18 5.8 0 0 0 212 185.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 176 185.5 A 18 5.8 0 0 1 212 185.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"176\" y1=\"113.5\" x2=\"176\" y2=\"185.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"113.5\" x2=\"212\" y2=\"185.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"113.5\" r=\"2\" fill=\"#141B3F\"/><line x1=\"194\" y1=\"113.5\" x2=\"212\" y2=\"113.5\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"203\" y=\"103.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"218\" y=\"153.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">12 cm</text><text x=\"194\" y=\"207.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Demir</text></svg>"
+},
+{
+"id": "8-0784",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Taban yarıçapı $20$ cm olan silindir depoya sabit hızla su akıtan bir musluk açılıyor. Grafik su yüksekliğini gösteriyor. Depo taşmadığına göre musluktan $84$ L su aktığında kaç dakika geçmiş olur? ($\\pi=3$, $1$ L $=1000$ cm$^3$)",
+"o": [
+"$1{,}4$",
+"$3{,}5$",
+"$12$",
+"$14$"
+],
+"c": 3,
+"a": "Taban alanı $3\\cdot400=1200$ cm$^2$. Su $8$ dakikada $40$ cm, dakikada $5$ cm yükselir. $84\\,000\\div1200=70$ cm yükselme $70\\div5=14$ dakika sürer.",
+"sekil": "<svg viewBox=\"0 0 292 216\"><path d=\"M26 186V16M50 186V16M74 186V16M98 186V16M122 186V16M146 186V16M170 186V16M194 186V16M218 186V16M242 186V16M266 186V16M26 186H266M26 157.7H266M26 129.3H266M26 101H266M26 72.7H266M26 44.3H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"50\" y1=\"183.5\" x2=\"50\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"50\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"74\" y1=\"183.5\" x2=\"74\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"98\" y1=\"183.5\" x2=\"98\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"98\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"122\" y1=\"183.5\" x2=\"122\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"146\" y1=\"183.5\" x2=\"146\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"146\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"170\" y1=\"183.5\" x2=\"170\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"194\" y1=\"183.5\" x2=\"194\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"194\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"218\" y1=\"183.5\" x2=\"218\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"218\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"242\" y1=\"183.5\" x2=\"242\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"242\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><line x1=\"23.5\" y1=\"157.7\" x2=\"28.5\" y2=\"157.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"160.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"23.5\" y1=\"129.3\" x2=\"28.5\" y2=\"129.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"132.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">30</text><line x1=\"23.5\" y1=\"72.7\" x2=\"28.5\" y2=\"72.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"75.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"23.5\" y1=\"44.3\" x2=\"28.5\" y2=\"44.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"47.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">50</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">60</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"210\" font-size=\"11\" text-anchor=\"end\" fill=\"#141B3F\">Süre (dk)</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yükseklik (cm)</text><polyline points=\"26,157.7 218,44.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"157.7\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"218\" cy=\"44.3\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "8-0785",
+"konu": "8.12.1",
+"zorluk": 3,
+"s": "Şekildeki gibi taban yarıçapı $10$ cm olan silindir bir kaba $4$ L su konacak ve su yüzeyi ile kabın ağzı arasında en az $3$ cm kalacaktır. Kabın yüksekliği en az kaç tam santimetre olmalıdır? ($\\pi=3$, $1$ L $=1000$ cm$^3$)",
+"o": [
+"$14$",
+"$17$",
+"$16$",
+"$11$"
+],
+"c": 1,
+"a": "$3\\cdot100\\cdot(h-3)\\geq4000$ olmalıdır. Buradan $h\\geq16\\dfrac{1}{3}$ bulunur; en küçük tam değer $17$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 270 198.4\"><ellipse cx=\"129\" cy=\"43.2\" rx=\"60\" ry=\"19.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 145.2 A 60 19.2 0 0 0 189 145.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69 145.2 A 60 19.2 0 0 1 189 145.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"69\" y1=\"43.2\" x2=\"69\" y2=\"145.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189\" y1=\"43.2\" x2=\"189\" y2=\"145.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"43.2\" r=\"2\" fill=\"#141B3F\"/><line x1=\"129\" y1=\"43.2\" x2=\"189\" y2=\"43.2\" stroke=\"#FF8A1F\" stroke-width=\"1.5\"/><text x=\"159\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"195\" y=\"98.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">h</text></svg>"
+}
+]

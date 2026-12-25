@@ -1,0 +1,388 @@
+[
+{
+"id": "7-0780",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekildeki ABCD eşkenar dörtgeninde $|AC|=14$ cm ve $|BD|=9$ cm'dir. Bu eşkenar dörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$31{,}5$",
+"$23$",
+"$63$",
+"$126$"
+],
+"c": 2,
+"a": "Alan, köşegen uzunlukları çarpımının yarısıdır: $\\dfrac{14\\cdot 9}{2}=63$ cm$^2$.",
+"sekil": "<svg viewBox=\"-8 0 260 172\"><line x1=\"24\" y1=\"85\" x2=\"122\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"148\" x2=\"220\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"85\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"24\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"85\" x2=\"220\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"122\" y1=\"148\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0781",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekildeki ABCD eşkenar dörtgeninde köşegenler O noktasında kesişiyor. Verilen uzunluklara göre eşkenar dörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$48$",
+"$96$",
+"$12$",
+"$24$"
+],
+"c": 0,
+"a": "Köşegenler birbirini ortalar: $|AC|=12$ cm, $|BD|=8$ cm. Alan $\\dfrac{12\\cdot 8}{2}=48$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 300 214\"><line x1=\"24\" y1=\"106\" x2=\"150\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"190\" x2=\"276\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"276\" y1=\"106\" x2=\"150\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"276\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"142,106 142,114 150,114\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"150\" cy=\"190\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"276\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"286\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"150\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"150\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><text x=\"87\" y=\"94.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"172.4\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text></svg>"
+},
+{
+"id": "7-0783",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekilde köşeleri, alanı $84$ cm$^2$ olan bir dikdörtgenin kenarlarının orta noktaları olan bir eşkenar dörtgen boyanmıştır. Boyalı bölgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$63$",
+"$84$",
+"$42$",
+"$21$"
+],
+"c": 2,
+"a": "Eşkenar dörtgenin köşegenleri dikdörtgenin kenarlarına eşittir. Alanı, bu iki uzunluğun çarpımının yarısıdır: $84\\div 2=42$ cm$^2$.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><path d=\"M 122 134 L 220 78 L 122 22 L 24 78 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"24\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "7-0785",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekildeki ABCD yamuğunda $[AB] \\parallel [DC]$'dir ve kesik çizgi yamuğun yüksekliğidir. Verilenlere göre yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$104$",
+"$80$",
+"$65$",
+"$52$"
+],
+"c": 3,
+"a": "Yükseklik $4$ cm'dir; yan kenar kullanılmaz. Alan $\\dfrac{(16+10)\\cdot 4}{2}=52$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 272 130\"><line x1=\"24\" y1=\"92\" x2=\"248\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"92\" x2=\"206\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"36\" x2=\"66\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"36\" x2=\"24\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"36\" x2=\"66\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"66,84 74,84 74,92\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"248\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"206\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"66\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"136\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16 cm</text><text x=\"136\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"85.6\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"248\" y=\"58.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text></svg>"
+},
+{
+"id": "7-0786",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekildeki ABCD dik yamuğunda $[AB] \\parallel [DC]$ ve $[AD] \\perp [AB]$'dir. Verilenlere göre bu yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$52$",
+"$80$",
+"$100$",
+"$160$"
+],
+"c": 1,
+"a": "Dik kenar $[AD]$ yüksekliktir. Alan $\\dfrac{(13+7)\\cdot 8}{2}=80$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"-3.8 0 260 186\"><line x1=\"46.4\" y1=\"148\" x2=\"228.4\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"228.4\" y1=\"148\" x2=\"144.4\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"144.4\" y1=\"36\" x2=\"46.4\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"36\" x2=\"46.4\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"46.4,140 54.4,140 54.4,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"46.4\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"36.4\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"228.4\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"238.4\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"144.4\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"154.4\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"46.4\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"36.4\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"137.4\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13 cm</text><text x=\"95.4\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"24\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text><text x=\"208.8\" y=\"86.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text></svg>"
+},
+{
+"id": "7-0814",
+"konu": "7.8.3",
+"zorluk": 1,
+"s": "Şekildeki eşkenar dörtgenin köşegen uzunlukları $8$ cm ve $(x+3)$ cm'dir. Alanını santimetrekare cinsinden veren ifade hangisidir?",
+"o": [
+"$8x+24$",
+"$4x+3$",
+"$4x+12$",
+"$2x+6$"
+],
+"c": 2,
+"a": "Alan $\\dfrac{8\\cdot (x+3)}{2}=4(x+3)=4x+12$ olur.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"78\" x2=\"122\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"134\" x2=\"220\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"78\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"24\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"78\" x2=\"220\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"122\" y1=\"134\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/></svg>"
+},
+{
+"id": "7-0826",
+"konu": "7.8.4",
+"zorluk": 1,
+"s": "Şekildeki yamuk biçimli bahçeye hazır çim serilecektir. Bir rulo çim $5$ m$^2$ yer kaplıyor ve rulolar bölünerek satılmıyor. Rulolar kesilip parçaları da kullanılabildiğine göre en az kaç rulo alınmalıdır?",
+"o": [
+"$29$",
+"$15$",
+"$12$",
+"$17$"
+],
+"c": 1,
+"a": "Alan $\\dfrac{(14+10)\\cdot 6}{2}=72$ m$^2$'dir. $72\\div5=14{,}4$ olur. $14$ rulo yetmediği için $15$ rulo alınmalıdır.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"192\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"36\" x2=\"52\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"52,112 60,112 60,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"52\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"122\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14 m</text><text x=\"122\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 m</text><text x=\"71.6\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 m</text></svg>"
+},
+{
+"id": "7-0827",
+"konu": "7.8.4",
+"zorluk": 1,
+"s": "Köşegenleri $30$ cm ve $16$ cm olan eşkenar dörtgen biçimindeki eş çinilerle duvarın $1{,}2$ m$^2$'lik bir bölümü kaplanacaktır. Kesilen parçalar da kullanılıyor ve hiç fire olmuyor. Çiniler $8$'li kutularda satıldığına göre en az kaç kutu alınmalıdır?",
+"o": [
+"$7$",
+"$13$",
+"$6$",
+"$4$"
+],
+"c": 0,
+"a": "Bir çini $\\dfrac{30\\cdot16}{2}=240$ cm$^2$'dir. $1{,}2$ m$^2=12000$ cm$^2$ olduğundan $12000\\div240=50$ çini gerekir. $6$ kutuda $48$ çini olduğu için $7$ kutu alınır."
+},
+{
+"id": "7-0782",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "ABCD eşkenar dörtgeninde köşegenler O noktasında kesişiyor. $|AO|=5$ cm'dir ve $[BD]$ köşegeni, $[AC]$ köşegeninden $4$ cm uzundur. Bu eşkenar dörtgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$140$",
+"$70$",
+"$22{,}5$",
+"$35$"
+],
+"c": 1,
+"a": "$|AC|=2\\cdot 5=10$ cm, $|BD|=10+4=14$ cm. Alan $\\dfrac{10\\cdot 14}{2}=70$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"-36 0 260 242\"><line x1=\"24\" y1=\"120\" x2=\"94\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"218\" x2=\"164\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"120\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"120\" x2=\"164\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"94\" y1=\"218\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"94\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"164\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"94\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "7-0784",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekildeki paralelkenar, iki eş yamuktan oluşuyor. Paralelkenarın alanı $108$ cm$^2$, yüksekliği $6$ cm'dir. Yamuklardan birinin kısa tabanı $7$ cm olduğuna göre uzun tabanı kaç santimetredir?",
+"o": [
+"$2$",
+"$18$",
+"$29$",
+"$11$"
+],
+"c": 3,
+"a": "Paralelkenarın tabanı $108\\div 6=18$ cm'dir. Bu taban, bir yamuğun iki tabanının toplamıdır. Uzun taban $18-7=11$ cm olur.",
+"sekil": "<svg viewBox=\"0 0 309.8 117.4\"><line x1=\"24\" y1=\"93.4\" x2=\"238.2\" y2=\"93.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.2\" y1=\"93.4\" x2=\"285.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"285.8\" y1=\"22\" x2=\"71.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.6\" y1=\"22\" x2=\"24\" y2=\"93.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.9\" y1=\"93.4\" x2=\"154.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "7-0787",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekildeki ABCD yamuğunda $[AB] \\parallel [DC]$'dir. $[BD]$ köşegeninin ayırdığı ABD üçgeninin alanı $60$ cm$^2$ olduğuna göre yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$96$",
+"$36$",
+"$192$",
+"$120$"
+],
+"c": 0,
+"a": "ABD üçgeninden yükseklik $2\\cdot 60\\div 15=8$ cm'dir. BCD üçgeni $\\dfrac{9\\cdot 8}{2}=36$ cm$^2$ olur. Yamuk: $60+36=96$ cm$^2$.",
+"sekil": "<svg viewBox=\"-1 0 260 186\"><line x1=\"24\" y1=\"148\" x2=\"234\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"148\" x2=\"192\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"36\" x2=\"66\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"36\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"148\" x2=\"66\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"66\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"129\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15 cm</text><text x=\"129\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9 cm</text></svg>"
+},
+{
+"id": "7-0788",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Tabloda K ve L yamuklarının ölçüleri santimetre olarak verilmiştir. L yamuğunun alanı, K yamuğunun alanından kaç cm$^2$ fazladır?",
+"o": [
+"$75$",
+"$2$",
+"$3$",
+"$4$"
+],
+"c": 1,
+"a": "K: $\\dfrac{(5+11)\\cdot 6}{2}=48$ cm$^2$. L: $\\dfrac{(8+12)\\cdot 5}{2}=50$ cm$^2$. Fark $2$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yamuk</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kısa taban</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzun taban</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yükseklik</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "7-0789",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekildeki ABCD eşkenar dörtgeninin alanı $96$ cm$^2$ ve $|AC|=12$ cm'dir. O köşegenlerin kesim noktası olduğuna göre $|BO|$ kaç santimetredir?",
+"o": [
+"$4$",
+"$32$",
+"$16$",
+"$8$"
+],
+"c": 3,
+"a": "$\\dfrac{12\\cdot |BD|}{2}=96$ olduğundan $|BD|=16$ cm'dir. Köşegenler birbirini ortaladığı için $|BO|=8$ cm olur.",
+"sekil": "<svg viewBox=\"-22 0 260 270\"><line x1=\"24\" y1=\"134\" x2=\"108\" y2=\"246\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"246\" x2=\"192\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"134\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"192\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"108\" y1=\"246\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"108\" cy=\"246\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"260\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"108\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "7-0790",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Alanı $70$ cm$^2$, yüksekliği $7$ cm olan bir yamuğun uzun tabanının kısa tabanına oranı $\\dfrac32$'dir. Uzun taban kaç santimetredir?",
+"o": [
+"$20$",
+"$12$",
+"$6$",
+"$8$"
+],
+"c": 1,
+"a": "Tabanlar toplamı $2\\cdot 70\\div 7=20$ cm'dir. $20$, $3$'e $2$ oranında bölünür: uzun taban $12$ cm olur.",
+"sekil": "<svg viewBox=\"-8 0 260 160.4\"><line x1=\"24\" y1=\"136.4\" x2=\"220\" y2=\"136.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"136.4\" x2=\"187.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"187.4\" y1=\"22\" x2=\"56.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"56.6\" y1=\"22\" x2=\"24\" y2=\"136.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"56.6\" y1=\"22\" x2=\"56.6\" y2=\"136.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"56.6,128.4 64.6,128.4 64.6,136.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><text x=\"78.6\" y=\"80.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text></svg>"
+},
+{
+"id": "7-0792",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekildeki kareli zeminde her küçük karenin bir kenarı $2$ cm'dir. Çizilen yamuğun alanı kaç cm$^2$'dir?",
+"o": [
+"$140$",
+"$35$",
+"$70$",
+"$280$"
+],
+"c": 0,
+"a": "Yamuğun tabanları $20$ cm ve $8$ cm, yüksekliği $10$ cm'dir. Alan $\\dfrac{(20+8)\\cdot 10}{2}=140$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 294 174\"><polygon points=\"32,142 252,142 186,32 98,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,142 252,142 186,32 98,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "7-0793",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekilde yamuk biçimindeki levhadan, köşegenleri $6$ cm ve $4$ cm olan eşkenar dörtgen biçiminde bir parça kesilip çıkarılmıştır. Kalan boyalı bölgenin alanı kaç cm$^2$'dir?",
+"o": [
+"$88$",
+"$212$",
+"$100$",
+"$112$"
+],
+"c": 2,
+"a": "Yamuk: $\\dfrac{(16+12)\\cdot 8}{2}=112$ cm$^2$. Eşkenar dörtgen: $\\dfrac{6\\cdot 4}{2}=12$ cm$^2$. Kalan $112-12=100$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 272 186\"><path d=\"M 24 148 L 248 148 L 220 36 L 52 36 Z M 108 92 L 136 50 L 164 92 L 136 134 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"52,140 60,140 60,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><text x=\"136\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16 cm</text><text x=\"136\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12 cm</text><text x=\"74.4\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text></svg>"
+},
+{
+"id": "7-0794",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Bir yamuğun yüksekliği $6$ cm'dir. Uzun tabanı $7$ cm uzatılıp kısa tabanı $3$ cm kısaltılıyor; yükseklik değişmiyor. Yamuğun alanı kaç cm$^2$ artar?",
+"o": [
+"$30$",
+"$24$",
+"$21$",
+"$12$"
+],
+"c": 3,
+"a": "Tabanlar toplamı $7-3=4$ cm artar. Alandaki artış $\\dfrac{4\\cdot 6}{2}=12$ cm$^2$ olur."
+},
+{
+"id": "7-0815",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve M noktasında onu keser. d üzerinde, $[AB]$'nin farklı taraflarında $|MC|=|MD|=6$ cm olan C ve D noktaları alınıyor. $|AB|=10$ cm ise ACBD dörtgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$30$",
+"$120$",
+"$60$",
+"$15$"
+],
+"c": 2,
+"a": "$[AB]$ ve $[CD]$ birbirini dik ortalar; ACBD eşkenar dörtgendir. $|CD|=12$ cm, alan $\\dfrac{10\\cdot 12}{2}=60$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"-36 0 260 270\"><line x1=\"24\" y1=\"134\" x2=\"164\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"246\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"94\" y2=\"50\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"50\" x2=\"164\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"134\" x2=\"94\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"218\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"102,134 102,126 94,126\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"94\" cy=\"50\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"94\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><text x=\"105.2\" y=\"27.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+},
+{
+"id": "7-0816",
+"konu": "7.8.3",
+"zorluk": 2,
+"s": "Tablodaki dört şekil özdeş kartlara çizilip bir kart rastgele seçiliyor. Eşkenar dörtgende köşegenler; yamukta iki taban ve yükseklik ($h$) santimetre olarak verilmiştir. Seçilen şeklin alanının $24$ cm$^2$'den büyük olma olasılığı kaçtır?",
+"o": [
+"$1$",
+"$\\dfrac14$",
+"$\\dfrac34$",
+"$\\dfrac12$"
+],
+"c": 3,
+"a": "Alanlar sırasıyla $24$, $25$, $25$ ve $20$ cm$^2$'dir. İki kart koşula uyar: $\\dfrac24=\\dfrac12$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kart</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Şekil</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzunluklar</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Eşkenar dörtgen</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 ve 8</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yamuk</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3, 7; h = 5</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Eşkenar dörtgen</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 ve 5</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yamuk</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4, 6; h = 4</text></svg>"
+},
+{
+"id": "7-0828",
+"konu": "7.8.4",
+"zorluk": 2,
+"s": "Tabloda daire biçimindeki iki halının yarıçapları ve fiyatları verilmiştir. Bir metrekaresi daha ucuza gelen halı hangisidir ve metrekare fiyatları arasındaki fark kaç TL'dir? ($\\pi=3$ alınız.)",
+"o": [
+"K halısı, $40$ TL",
+"L halısı, $60$ TL",
+"L halısı, $20$ TL",
+"K halısı, $80$ TL"
+],
+"c": 2,
+"a": "K'nin alanı $3\\cdot1^2=3$ m$^2$, L'nin alanı $3\\cdot2^2=12$ m$^2$'dir. Metrekare fiyatı K'de $360\\div3=120$ TL, L'de $1200\\div12=100$ TL olur. L halısı $20$ TL daha ucuza gelir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Halı</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yarıçap</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 m</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">360 TL</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2 m</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1200 TL</text></svg>"
+},
+{
+"id": "7-0829",
+"konu": "7.8.4",
+"zorluk": 2,
+"s": "Yarıçapı $8$ m olan daire biçimindeki çimliğin merkezi O'daki fıskiye, $6$ m uzağa su atıyor ve yalnız $240^\\circ$'lik bir açıyı tarıyor. Şekilde sulanan bölge boyalıdır. Çimliğin SULANMAYAN kısmının alanı kaç m$^2$'dir? ($\\pi=3$ alınız.)",
+"o": [
+"$72$",
+"$84$",
+"$120$",
+"$156$"
+],
+"c": 2,
+"a": "Çimliğin alanı $3\\cdot8^2=192$ m$^2$'dir. Sulanan dilim $\\dfrac{240}{360}\\cdot3\\cdot6^2=72$ m$^2$'dir. Sulanmayan kısım $192-72=120$ m$^2$ olur.",
+"sekil": "<svg viewBox=\"-22 0 260 214\"><path d=\"M 108 106 L 162.6 137.5 A 63 63 0 1 0 53.4 137.5 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"108\" y1=\"106\" x2=\"162.6\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"106\" x2=\"53.4\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"84\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>"
+},
+{
+"id": "7-0830",
+"konu": "7.8.4",
+"zorluk": 2,
+"s": "Şekildeki pano, bir yamuk ile bir yarım daireden oluşuyor. Ece alanı şöyle hesaplıyor: “Yamuk: $\\dfrac{(12+8)\\cdot5}{2}=50$. Yarım daire: $\\dfrac{3\\cdot8^2}{2}=96$. Toplam: $146$ dm$^2$.” Ece'nin hatası ve doğru toplam alan hangisidir? ($\\pi=3$ alınız.)",
+"o": [
+"Yarım dairede $2$'ye bölmemeliydi; toplam $242$ dm$^2$",
+"Yamukta yalnız alt tabanı kullanmalıydı; toplam $156$ dm$^2$",
+"Yarıçap yerine çapı kullanmış; toplam $74$ dm$^2$",
+"Yamukta $2$'ye bölmemeliydi; toplam $196$ dm$^2$"
+],
+"c": 2,
+"a": "Yarım dairenin çapı yamuğun üst tabanı olan $8$ dm, yarıçapı $4$ dm'dir. Alanı $\\dfrac{3\\cdot4^2}{2}=24$ dm$^2$ olur. Toplam $50+24=74$ dm$^2$'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 217.5\"><line x1=\"24\" y1=\"179.5\" x2=\"234\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"179.5\" x2=\"199\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"92\" x2=\"24\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"92\" x2=\"199\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"59\" y1=\"92\" x2=\"59\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><path d=\"M 199 92 A 70 70 0 0 0 59 92\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><polyline points=\"59,171.5 67,171.5 67,179.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><text x=\"129\" y=\"193.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12 dm</text><text x=\"129\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 dm</text><text x=\"81.4\" y=\"135.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 dm</text></svg>"
+},
+{
+"id": "7-0791",
+"konu": "7.8.3",
+"zorluk": 3,
+"s": "Şekildeki ABCD eşkenar dörtgeninde $|AB|=10$ cm, $|AC|=16$ cm ve $|BD|=12$ cm'dir. D köşesinden $[AB]$ kenarına indirilen $[DH]$ yüksekliği kaç santimetredir?",
+"o": [
+"$12$",
+"$9{,}6$",
+"$4{,}8$",
+"$19{,}2$"
+],
+"c": 1,
+"a": "Alan $\\dfrac{16\\cdot 12}{2}=96$ cm$^2$'dir. Aynı alan $10\\cdot |DH|$ olduğundan $|DH|=9{,}6$ cm olur.",
+"sekil": "<svg viewBox=\"-16.4 0 260 180.4\"><line x1=\"24\" y1=\"156.4\" x2=\"164\" y2=\"156.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"156.4\" x2=\"203.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"22\" x2=\"63.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"63.2\" y1=\"22\" x2=\"24\" y2=\"156.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"156.4\" x2=\"203.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"164\" y1=\"156.4\" x2=\"63.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"63.2\" y1=\"22\" x2=\"63.2\" y2=\"156.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"63.2,148.4 71.2,148.4 71.2,156.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"156.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"170.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"156.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"170.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"203.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"213.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"63.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"53.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"63.2\" cy=\"156.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"53.2\" y=\"170.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "7-0795",
+"konu": "7.8.3",
+"zorluk": 3,
+"s": "Köşegenleri $12$ cm ve $10$ cm olan eşkenar dörtgende uzun köşegen $4$ cm kısaltılıp kısa köşegen $4$ cm uzatılarak yeni bir eşkenar dörtgen çiziliyor. Ali, “Köşegenlerin toplamı aynı kaldığından alan da aynı kalır.” diyor. Hangisi doğrudur?",
+"o": [
+"Ali yanılıyor; alan $4$ cm$^2$ azalır.",
+"Ali yanılıyor; alan $8$ cm$^2$ azalır.",
+"Ali haklı; alan $60$ cm$^2$ olarak kalır.",
+"Ali yanılıyor; alan $4$ cm$^2$ artar."
+],
+"c": 0,
+"a": "İlk alan $\\dfrac{12\\cdot 10}{2}=60$ cm$^2$'dir. Yeni köşegenler $8$ cm ve $14$ cm olup alan $56$ cm$^2$'dir. Alan $4$ cm$^2$ azalır."
+},
+{
+"id": "7-0817",
+"konu": "7.8.3",
+"zorluk": 3,
+"s": "Şekildeki ABCD yamuğunda $[AB] \\parallel [DC]$, $|AB|=14$ cm, $|DC|=5$ cm'dir. $[DE]$, ABD üçgeninin kenarortayıdır. AED üçgeninin alanı $28$ cm$^2$ olduğuna göre EBCD yamuğunun alanı kaç cm$^2$'dir?",
+"o": [
+"$28$",
+"$48$",
+"$76$",
+"$96$"
+],
+"c": 1,
+"a": "E, $[AB]$'nin orta noktasıdır: $|AE|=|EB|=7$ cm. AED'den yükseklik $8$ cm bulunur. EBCD: $\\dfrac{(7+5)\\cdot 8}{2}=48$ cm$^2$.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"122\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"122\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "7-0831",
+"konu": "7.8.4",
+"zorluk": 3,
+"s": "Bir kutu boya, yarıçapı $6$ dm olan daire biçimindeki bir levhanın yalnız BİR yüzünü boyamaya tam yetiyor. Aynı boyanın $3$ kutusu, eşkenar dörtgen biçimindeki bir levhanın İKİ yüzünü boyamaya tam yetiyor. Eşkenar dörtgenin bir köşegeni $12$ dm olduğuna göre öbür köşegeni kaç dm'dir? ($\\pi=3$ alınız.)",
+"o": [
+"$9$",
+"$27$",
+"$54$",
+"$13{,}5$"
+],
+"c": 1,
+"a": "Bir kutu $3\\cdot6^2=108$ dm$^2$, üç kutu $324$ dm$^2$ boyar. İki yüz eş olduğundan bir yüzün alanı $324\\div2=162$ dm$^2$'dir. Köşegenlerin çarpımı $2\\cdot162=324$, öbür köşegen $324\\div12=27$ dm olur."
+}
+]

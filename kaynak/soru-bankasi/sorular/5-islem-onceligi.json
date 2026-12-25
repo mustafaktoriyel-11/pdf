@@ -1,0 +1,955 @@
+[
+{
+"id": "5-0631",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Şekildeki terazi dengededir; sayılar kilogramı gösteriyor. Aşağıdakilerden hangisi yapılırsa denge BOZULUR?",
+"o": [
+"Her kefeye, üzerindekilerin aynısından birer tane daha koymak",
+"İki kefeye de $2$ kg'lık birer ağırlık eklemek",
+"Sağdaki $6$ kg ve $5$ kg yerine $11$ kg'lık tek ağırlık koymak",
+"Sol kefeden $4$ kg'ı, sağ kefeden $5$ kg'ı almak"
+],
+"c": 3,
+"a": "Dengenin korunması için iki kefede aynı miktarda değişiklik olmalıdır. Soldan $4$ kg, sağdan $5$ kg alınırsa kefelerden farklı miktar eksilir.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "5-0632",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Terazi dengededir; sayılar kilogramı gösteriyor. Sol kefedeki, üzerinde sayı yazan ağırlık kaldırılıyor. Dengenin korunması için sağ kefede toplam kaç kilogram kalmalıdır?",
+"o": [
+"$5$",
+"$25$",
+"$11$",
+"$18$"
+],
+"c": 2,
+"a": "Sağ kefede $12+6=18$ kg vardır. Soldan $7$ kg alındığı için sağdan da $7$ kg alınır: $18-7=11$ kg kalır.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "5-0636",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Terazi dengededir; sayılar kilogramı gösterir. Toplama yapmadan, yalnız sayılı ağırlıklar karşılaştırılarak kutunun ağırlığı bulunacaktır. Kutu kaç kilogramdır?",
+"o": [
+"$35$",
+"$41$",
+"$55$",
+"$75$"
+],
+"c": 0,
+"a": "Sağdaki sayılı ağırlık, soldaki $17$'den $3$ fazladır. Toplamlar eşit kalsın diye kutu $38$'den $3$ eksik olmalıdır: $35$.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38</text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "5-0637",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Terazi dengededir; sayılar kilogramdır. Sol kefedeki büyük ağırlığın yerine $55$ kg'lık ağırlık konuyor. Dengenin yeniden sağlanması için hangisi yapılabilir?",
+"o": [
+"$28$ kg yerine $37$ kg koymak",
+"$50$ kg yerine $55$ kg koymak",
+"$24$ kg yerine $33$ kg koymak",
+"$24$ kg yerine $15$ kg koymak"
+],
+"c": 2,
+"a": "Sol kefe $9$ kg ağırlaşır. Sağ kefe de $9$ kg ağırlaşmalıdır: $24+9=33$.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">46</text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">28</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text></svg>"
+},
+{
+"id": "5-0640",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "$(29+56)+44=29+(56+44)$ eşitliğinde hangi özellik kullanılmıştır?",
+"o": [
+"Çarpmanın toplama üzerine dağılma özelliği",
+"Çarpma işleminin birleşme özelliği",
+"Toplama işleminin değişme özelliği",
+"Toplama işleminin birleşme özelliği"
+],
+"c": 3,
+"a": "Sayıların sırası aynı kalmış, yalnız gruplama değişmiştir. Bu, toplamanın birleşme özelliğidir."
+},
+{
+"id": "5-0641",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Aşağıdaki ifade çiftlerinden hangisinde iki ifadenin sonucu birbirinden FARKLIDIR?",
+"o": [
+"$(60+6)+2$ ile $60+(6+2)$",
+"$(60\\times 6)\\times 2$ ile $60\\times (6\\times 2)$",
+"$(60:6):2$ ile $60:(6:2)$",
+"$(60-6)-2$ ile $(60-2)-6$"
+],
+"c": 2,
+"a": "$(60:6):2=5$ iken $60:(6:2)=20$'dir. Bölmede birleşme özelliği yoktur."
+},
+{
+"id": "5-0644",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Şekildeki büyük dikdörtgen iki parçaya ayrılmıştır. Büyük dikdörtgenin alanını veren işlem hangisidir? (Ölçüler santimetredir.)",
+"o": [
+"$(6\\times 20)+(6\\times 7)$",
+"$(6\\times 20)+7$",
+"$(6\\times 20)\\times (6\\times 7)$",
+"$6+(20\\times 7)$"
+],
+"c": 0,
+"a": "Alan iki parçanın alanları toplamıdır: $(6\\times 20)+(6\\times 7)=162$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 280 107\"><text x=\"52\" y=\"65.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">6</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"135\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"135\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"210\" y=\"24\" width=\"50\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"235\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"235\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "5-0655",
+"konu": "5.2.1",
+"zorluk": 1,
+"s": "Bir fırında tablodaki planlardan biri, Asıl plan ile aynı sayıda poğaça veriyor. Çarpımları hesaplamadan bu plan hangisidir?",
+"o": [
+"B planı",
+"A planı",
+"C planı",
+"D planı"
+],
+"c": 3,
+"a": "Asıl planda $15\\times 24$, D planında $24\\times 15$ poğaça vardır. Çarpmanın değişme özelliğine göre ikisi eşittir.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Plan</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tepsi</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Her tepside</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Asıl</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">D</text><text x=\"145\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"238.3\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text></svg>"
+},
+{
+"id": "5-0659",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "$40-12:4+2$ işleminin sonucu kaçtır?",
+"o": [
+"$9$",
+"$38$",
+"$35$",
+"$39$"
+],
+"c": 3,
+"a": "Önce bölme: $12:4=3$. Sonra soldan sağa: $40-3=37$, $37+2=39$."
+},
+{
+"id": "5-0660",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "$18+6\\times(9-5)$ işleminde ilk olarak hangi işlem yapılmalıdır?",
+"o": [
+"$6\\times 5$",
+"$18+6$",
+"$9-5$",
+"$6\\times 9$"
+],
+"c": 2,
+"a": "İşlem önceliğinde önce parantez içi hesaplanır: $9-5$."
+},
+{
+"id": "5-0661",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "İşlemleri yazıldığı sırayla yapan bir hesap makinesine $60-24+9\\times 2$ yazılınca ekranda $90$ çıkıyor. İşlem önceliğine göre doğru sonuç kaçtır?",
+"o": [
+"$90$",
+"$54$",
+"$18$",
+"$47$"
+],
+"c": 1,
+"a": "Önce $9\\times 2=18$. Sonra soldan sağa: $60-24=36$, $36+18=54$."
+},
+{
+"id": "5-0663",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "Şekildeki iki karede bulunan küçük karelerin toplam sayısını veren ifade hangisidir?",
+"o": [
+"$(4\\times 2)+(3\\times 2)$",
+"$(4+3)^2$",
+"$4^2+3^2$",
+"$4^2\\times 3^2$"
+],
+"c": 2,
+"a": "Büyük karede $4^2$, küçük karede $3^2$ küçük kare vardır; toplamları $4^2+3^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 250 152\"><polygon points=\"32,120 120,120 120,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"142,120 208,120 208,54 142,54\" fill=\"#FF8A1F\" stroke=\"none\"/><line x1=\"10\" y1=\"142\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"142\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"142\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"142\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"142\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"142\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"142\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"142\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"142\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"142\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,120 120,120 120,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"142,120 208,120 208,54 142,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "5-0664",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "$2^3+3^2$ işleminin sonucu kaçtır?",
+"o": [
+"$17$",
+"$15$",
+"$12$",
+"$14$"
+],
+"c": 0,
+"a": "$2^3=2\\times 2\\times 2=8$ ve $3^2=9$'dur. Toplamları $17$ eder."
+},
+{
+"id": "5-0668",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "$30+4\\times 5-2$ ifadesine aşağıdakilerin hangisindeki gibi parantez konursa sonuç DEĞİŞMEZ?",
+"o": [
+"$(30+4)\\times 5-2$",
+"$30+(4\\times 5)-2$",
+"$(30+4)\\times (5-2)$",
+"$30+4\\times (5-2)$"
+],
+"c": 1,
+"a": "Parantezsiz ifadede önce çarpma yapılır. Çarpmayı paranteze almak sırayı değiştirmez; sonuç $48$ kalır."
+},
+{
+"id": "5-0673",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "Ece tablodaki ürünlerden $5$ defter alıp kasaya $100$ TL veriyor. Alacağı para üstünü veren ifade hangisidir?",
+"o": [
+"$100-5\\times 12$",
+"$(100-5)\\times 12$",
+"$100-(5+12)$",
+"$100-12+5$"
+],
+"c": 0,
+"a": "Defterlere $5\\times 12$ TL ödenir. Para üstü $100-5\\times 12$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ürün</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kalem</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Defter</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Silgi</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "5-0674",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "$4\\times(15+3)$ ifadesi aşağıdaki problemlerden hangisinin çözümüdür?",
+"o": [
+"Tanesi 15 TL olan 4 tost ve 3 TL'lik 1 su için kaç TL ödenir?",
+"4 kişinin her biri 15 TL'lik tost ve 3 TL'lik su alırsa toplam kaç TL öder?",
+"4 TL'lik 15 kalem ile 3 TL'lik 1 silgi için kaç TL ödenir?",
+"15 TL'lik 1 tost ve 3 TL'lik 4 su için kaç TL ödenir?"
+],
+"c": 1,
+"a": "Her kişi $15+3$ TL öder; $4$ kişi için $4\\times(15+3)$ olur."
+},
+{
+"id": "5-0689",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "Kareli zemindeki her küçük karenin alanı $1$ br$^2$'dir. Şeklin alanını veren ifade hangisidir?",
+"o": [
+"$(6+5)\\times 2-2^2$",
+"$6\\times 5+2^2$",
+"$6\\times 5-2$",
+"$6\\times 5-2^2$"
+],
+"c": 3,
+"a": "$6\\times 5$'lik dikdörtgenden kenarı $2$ birim olan kare çıkarılır: $6\\times 5-2^2$.",
+"sekil": "<svg viewBox=\"0 0 206 174\"><polygon points=\"32,142 164,142 164,76 120,76 120,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,142 164,142 164,76 120,76 120,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "5-0693",
+"konu": "5.2.2",
+"zorluk": 1,
+"s": "Şekil grafiği bir okulda üç sınıfın topladığı pet şişeleri gösteriyor. 5B'nin 5C'den kaç şişe fazla topladığını veren ifade hangisidir?",
+"o": [
+"$4\\times (5-2)$",
+"$4\\times 5-2$",
+"$4\\times (5+2)$",
+"$5-2$"
+],
+"c": 0,
+"a": "5B $5$, 5C $2$ dairedir. Fark $5-2$ daire olup her daire $4$ şişedir: $4\\times(5-2)$.",
+"sekil": "<svg viewBox=\"0 0 300 108\"><line x1=\"8\" y1=\"6\" x2=\"292\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"14\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">5A</text><circle cx=\"100\" cy=\"18\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"122\" cy=\"18\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"144\" cy=\"18\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"8\" y1=\"30\" x2=\"292\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"14\" y=\"46\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">5B</text><circle cx=\"100\" cy=\"42\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"122\" cy=\"42\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"144\" cy=\"42\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"166\" cy=\"42\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"188\" cy=\"42\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"8\" y1=\"54\" x2=\"292\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"14\" y=\"70\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">5C</text><circle cx=\"100\" cy=\"66\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"122\" cy=\"66\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"8\" y1=\"78\" x2=\"292\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"8\" y1=\"6\" x2=\"8\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"292\" y1=\"6\" x2=\"292\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"84\" y1=\"6\" x2=\"84\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"100\" cy=\"94\" r=\"8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"114\" y=\"98\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">= 4 şişe</text></svg>"
+},
+{
+"id": "5-0633",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Terazi dengededir. Turuncu kutular eş ağırlıktadır ve sayılar kilogramı gösterir. Bir kutu kaç kilogramdır?",
+"o": [
+"$4$",
+"$10$",
+"$6$",
+"$12$"
+],
+"c": 2,
+"a": "İki kefeden birer kutu alınır: $2$ kutu ile $4$ kg, $16$ kg'a denk olur. İki kefeden $4$ kg alınınca $2$ kutu $12$ kg, $1$ kutu $6$ kg olur.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"36\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"102\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"114\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"177\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"189\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"203\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"215\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><rect x=\"229\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"241\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "5-0634",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Terazi dengededir; sayılar kilogramı gösterir. Dengeyi bozmadan iki kefedeki ağırlıkların yarısı alınırsa kefelerde ne kalır?",
+"o": [
+"Solda $2$ kutu ve $12$ kg, sağda $14$ kg",
+"Solda $2$ kutu ve $6$ kg, sağda $28$ kg",
+"Solda $4$ kutu ve $6$ kg, sağda $14$ kg",
+"Solda $2$ kutu ve $6$ kg, sağda $14$ kg"
+],
+"c": 3,
+"a": "Solda $4$ kutu ve iki tane $6$ kg vardır; yarısı $2$ kutu ve $6$ kg'dır. Sağdaki iki $14$ kg'ın yarısı $14$ kg'dır.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"36\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"102\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"114\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"50\" y=\"35\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"51\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"76\" y=\"35\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"51\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text></svg>"
+},
+{
+"id": "5-0638",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "$583-297=\\square-300$ eşitliğinde çıkarma sonuçlarını hesaplamadan $\\square$ yerine yazılacak sayı bulunmak isteniyor. $\\square$ kaçtır?",
+"o": [
+"$883$",
+"$586$",
+"$580$",
+"$286$"
+],
+"c": 1,
+"a": "Çıkan $297$'den $300$'e, yani $3$ artmıştır. Sonucun aynı kalması için eksilen de $3$ artmalıdır: $586$."
+},
+{
+"id": "5-0639",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "$\\square+14=\\triangle+9$ eşitliğinde $\\square$ ve $\\triangle$ birer doğal sayıdır. Buna göre aşağıdakilerden hangisi her zaman doğrudur?",
+"o": [
+"$\\square$, $\\triangle$'den $5$ fazladır.",
+"$\\triangle$, $\\square$'dan $5$ fazladır.",
+"$\\square$ ile $\\triangle$ aynı sayıdır.",
+"$\\triangle$, $\\square$'dan $23$ fazladır."
+],
+"c": 1,
+"a": "İki yandan $9$ çıkarılırsa $\\square+5=\\triangle$ kalır. Buna göre $\\triangle$, $\\square$'dan $5$ fazladır."
+},
+{
+"id": "5-0642",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "$125\\times 47\\times 8$ işlemini çarpanların yerini değiştirerek zihinden yapan biri hangi sonucu bulmalıdır?",
+"o": [
+"$4700$",
+"$1047$",
+"$6251$",
+"$47000$"
+],
+"c": 3,
+"a": "Çarpmada değişme ve birleşme özellikleriyle önce $125\\times 8=1000$ bulunur. $1000\\times 47=47000$."
+},
+{
+"id": "5-0643",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "$(\\square+68)+32=245$ eşitliğinde toplamanın birleşme özelliğinden yararlanılırsa $\\square$ yerine hangi sayı yazılır?",
+"o": [
+"$145$",
+"$209$",
+"$345$",
+"$177$"
+],
+"c": 0,
+"a": "$68+32=100$ olduğundan $\\square+100=245$ olur. İki yandan $100$ çıkarılınca $\\square=145$ bulunur."
+},
+{
+"id": "5-0645",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Şekildeki büyük dikdörtgenin alanı $272$ cm$^2$'dir. Kenar uzunlukları santimetre olduğuna göre $\\square$ yerine hangi sayı yazılmalıdır?",
+"o": [
+"$34$",
+"$4$",
+"$234$",
+"$32$"
+],
+"c": 1,
+"a": "İlk parçanın alanı $8\\times 30=240$ cm$^2$'dir. Kalan $272-240=32$ cm$^2$ olur; $32:8=4$.",
+"sekil": "<svg viewBox=\"0 0 280 107\"><text x=\"52\" y=\"65.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">8</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"135\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"135\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><rect x=\"210\" y=\"24\" width=\"50\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"235\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"235\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">□</text></svg>"
+},
+{
+"id": "5-0646",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "$99\\times 46$ çarpımını kolayca hesaplamak için aşağıdaki işlemlerden hangisi kullanılabilir?",
+"o": [
+"$(100\\times 46)-46$",
+"$(100\\times 46)-1$",
+"$(100\\times 46)+46$",
+"$(100\\times 46)-100$"
+],
+"c": 0,
+"a": "$99\\times 46=(100-1)\\times 46=(100\\times 46)-46=4554$."
+},
+{
+"id": "5-0647",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Şekildeki büyük dikdörtgenin santimetrekare cinsinden alanını bulmak için yazılan aşağıdaki işlemlerden hangisi YANLIŞTIR? (Ölçüler santimetredir.)",
+"o": [
+"$(7\\times 27)+(7\\times 27)$",
+"$(7\\times 60)-(7\\times 6)$",
+"$(7\\times 50)+4$",
+"$(7\\times 50)+(7\\times 4)$"
+],
+"c": 2,
+"a": "Alan $7\\times 54=378$ cm$^2$'dir. $(7\\times 50)+4$ işleminde $4$ de $7$ ile çarpılmalıydı.",
+"sekil": "<svg viewBox=\"0 0 280 107\"><text x=\"52\" y=\"65.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">7</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"135\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"135\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><rect x=\"210\" y=\"24\" width=\"50\" height=\"75\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"235\" y=\"65.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"235\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "5-0649",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "“$(\\square-\\triangle)-\\bigcirc$ ile $\\square-(\\triangle-\\bigcirc)$ aynı sonucu verir.” İşlemlerin doğal sayılarla yapılabildiği durumlar için hangisi doğrudur?",
+"o": [
+"Her zaman: çıkarma işleminde birleşme özelliği vardır.",
+"Hiçbir zaman: parantezin yeri sonucu mutlaka değiştirir.",
+"Bazen: yalnız $\\bigcirc$ sıfır olduğunda sonuçlar eşittir.",
+"Bazen: yalnız $\\triangle$ sıfır olduğunda sonuçlar eşittir."
+],
+"c": 2,
+"a": "İlk ifadede $\\bigcirc$ çıkarılır, ikincisinde sonuca geri eklenmiş olur. Sonuçlar yalnız $\\bigcirc=0$ iken eşittir."
+},
+{
+"id": "5-0650",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Bir öğrenci $14\\times 195$ işlemini şekildeki adımlarla yapıyor. İlk yanlış hangi adımdadır?",
+"o": [
+"1. adım",
+"3. adım",
+"4. adım",
+"2. adım"
+],
+"c": 1,
+"a": "$14\\times 5=70$ olmalıyken $3$. adımda $14+5=19$ yazılmıştır. Doğru sonuç $2800-70=2730$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 106\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"96\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"33\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">14 × 195 = 14 × (200 − 5)</text><text x=\"26\" y=\"45\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"33\" y=\"45\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">(14 × 200) − (14 × 5)</text><text x=\"26\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"33\" y=\"66\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">2800 − 19</text><text x=\"26\" y=\"87\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"33\" y=\"87\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">2781</text></svg>"
+},
+{
+"id": "5-0653",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Uzun kenarı $40$ m olan dikdörtgen bahçenin şekilde sağda gösterilen bölümü ayrılıyor. Kalan bölümün alanını iki yoldan doğru yazan eşitlik hangisidir? (Ölçüler metredir.)",
+"o": [
+"$(25\\times 40)-(25\\times 6)=25\\times 34$",
+"$(25\\times 40)+(25\\times 6)=25\\times 34$",
+"$(25\\times 40)-6=25\\times 34$",
+"$(25\\times 40)-(6\\times 40)=25\\times 34$"
+],
+"c": 0,
+"a": "Tüm alandan ayrılan $25\\times 6$ çıkarılır. Kalan parçanın uzun kenarı $40-6=34$ m olduğundan alanı $25\\times 34$'tür.",
+"sekil": "<svg viewBox=\"0 0 280 132\"><text x=\"52\" y=\"78\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">25</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"135\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">Kalan</text><text x=\"135\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text><rect x=\"210\" y=\"24\" width=\"50\" height=\"100\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"235\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">Ayrılan</text><text x=\"235\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "5-0656",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Bir atölyenin ilk planı tablodadır. İkinci planda aynı sayıda sandalye $8$ günde üretilecektir. İkinci planda her gün kaç sandalye yapılmalıdır?",
+"o": [
+"$43$",
+"$27$",
+"$70$",
+"$560$"
+],
+"c": 2,
+"a": "Gün sayısı yarıya indiği için toplamın aynı kalması için günlük sayı iki katına çıkmalıdır: $2\\times 35=70$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İlk plan</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Gün</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Günlük sandalye</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text></svg>"
+},
+{
+"id": "5-0657",
+"konu": "5.2.1",
+"zorluk": 2,
+"s": "Kareli zeminde her birim $1$ m'dir. Kare biçimindeki telin tamamı bozulup uzun kenarı $11$ m olan bir dikdörtgen yapılıyor. Dikdörtgenin kısa kenarı kaç metredir?",
+"o": [
+"$8$",
+"$5$",
+"$10$",
+"$21$"
+],
+"c": 1,
+"a": "Karenin çevresi $4\\times 8=32$ m'dir. Yarısı $16$ m olur; $16-11=5$ m kısa kenardır.",
+"sekil": "<svg viewBox=\"0 0 250 240\"><polygon points=\"32,208 208,208 208,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"230\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"230\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"230\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"230\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"230\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"230\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"230\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"230\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"230\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"230\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"230\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"230\" x2=\"230\" y2=\"230\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"208\" x2=\"230\" y2=\"208\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,208 208,208 208,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "5-0662",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerin hangisinde işlem önceliğine göre en son yapılan işlem toplamadır?",
+"o": [
+"$20+12:4-5$",
+"$(20+12)\\times 4-5$",
+"$20-12:4+5$",
+"$(20+12):4\\times 5$"
+],
+"c": 2,
+"a": "$20-12:4+5$ ifadesinde önce bölme, sonra çıkarma, en son toplama yapılır."
+},
+{
+"id": "5-0665",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Bir ayrıtında $3$ birim küp bulunan küp biçiminde $2$ eş yapı kuruluyor. Ayrıca $5$ birim küp yan yana diziliyor. Kullanılan birim küp sayısını veren ifade hangisidir?",
+"o": [
+"$2\\times 3^2+5$",
+"$(2\\times 3)^3+5$",
+"$2\\times (3^3+5)$",
+"$2\\times 3^3+5$"
+],
+"c": 3,
+"a": "Bir küpte $3^3$ birim küp vardır. İki küp ve $5$ birim küp için $2\\times 3^3+5$ yazılır."
+},
+{
+"id": "5-0666",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$7^2-2^3\\times(7-4)$ işleminin sonucu kaçtır?",
+"o": [
+"$22$",
+"$25$",
+"$123$",
+"$31$"
+],
+"c": 1,
+"a": "Parantez $3$, kuvvetler $49$ ve $8$'dir. $8\\times 3=24$ ve $49-24=25$."
+},
+{
+"id": "5-0669",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$8+12:4-2=14$ eşitliğinin doğru olması için parantez nereye konmalıdır?",
+"o": [
+"$8+12:(4-2)$",
+"$(8+12):4-2$",
+"$(8+12):(4-2)$",
+"$(8+12:4)-2$"
+],
+"c": 0,
+"a": "$4-2=2$, $12:2=6$ ve $8+6=14$ olur."
+},
+{
+"id": "5-0670",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$5\\times(14-6)+4$ ifadesinde parantez kaldırılırsa sonuç kaç artar?",
+"o": [
+"$24$",
+"$16$",
+"$44$",
+"$68$"
+],
+"c": 0,
+"a": "Parantezli sonuç $5\\times 8+4=44$, parantezsiz sonuç $70-6+4=68$'dir. Artış $68-44=24$."
+},
+{
+"id": "5-0671",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Aşağıdaki ifadelerin hangisinde parantez kaldırılırsa sonuç değişir?",
+"o": [
+"$24+(9-5)$",
+"$(24:6)\\times 2$",
+"$(24\\times 3)-5$",
+"$24-(9+5)$"
+],
+"c": 3,
+"a": "$24-(9+5)=10$ iken $24-9+5=20$'dir. Diğer ifadelerde sıra değişmez."
+},
+{
+"id": "5-0675",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Tablodaki fiyatlarla $3$ tam ve $4$ öğrenci bileti alan bir aile $250$ TL veriyor. Para üstünü veren ifade hangisidir?",
+"o": [
+"$250-(3\\times 40+4\\times 25)$",
+"$3\\times 40+4\\times 25$",
+"$250-3\\times 40+4\\times 25$",
+"$250-(3\\times 25+4\\times 40)$"
+],
+"c": 0,
+"a": "Biletlerin tutarı $3\\times 40+4\\times 25=220$ TL'dir. Bu tutar $250$'den çıkarılır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilet</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Tam</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Öğrenci</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25</text></svg>"
+},
+{
+"id": "5-0676",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Bir markete tablodaki kadar su geliyor. $30$ şişe satıldıktan sonra kalanlar $3$ rafa eşit olarak diziliyor. Bir raftaki şişe sayısını veren ifade hangisidir?",
+"o": [
+"$(6\\times 24-30):3$",
+"$6\\times 24-30:3$",
+"$(6\\times 24):3-30$",
+"$6\\times (24-30:3)$"
+],
+"c": 0,
+"a": "Gelen şişe $6\\times 24$'tür. Satılanlar çıkarılıp kalan $3$'e bölünür: $(6\\times 24-30):3$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilgi</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Koli</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Bir kolideki şişe</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text></svg>"
+},
+{
+"id": "5-0677",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$(90-2\\times 15):4$ ifadesine uygun problem aşağıdakilerden hangisidir?",
+"o": [
+"90 TL ile 15 TL'lik kitap ve 2 TL'lik kalem alınıp kalan 4'e bölünüyor.",
+"90 TL ile 15 TL'lik 2 kitap alınıyor, sonra kalan paraya 4 TL ekleniyor.",
+"90 TL ile 15 TL'lik 2 kitap alınıp kalan para 4 kardeşe paylaştırılıyor.",
+"90 TL ile 2 TL'lik 15 kalem ve 4 TL'lik 1 silgi alınıp kalan para bulunuyor."
+],
+"c": 2,
+"a": "Kitaplara $2\\times 15$ TL ödenir, kalan $90-2\\times 15$ TL $4$'e bölünür."
+},
+{
+"id": "5-0679",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Bir öğrenci $24-16:4\\times 2$ işlemini şekildeki adımlarla yapıyor. İlk yanlış hangi adımdadır?",
+"o": [
+"3. adım",
+"2. adım",
+"1. adım",
+"4. adım"
+],
+"c": 0,
+"a": "$2$. adımdan sonra önce $4\\times 2=8$ yapılmalıydı. $3$. adımda çıkarma öne alınmıştır.",
+"sekil": "<svg viewBox=\"0 0 290 106\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"96\" rx=\"6\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"1.5\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">1.</text><text x=\"33\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">24 − 16 : 4 × 2</text><text x=\"26\" y=\"45\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">2.</text><text x=\"33\" y=\"45\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">24 − 4 × 2</text><text x=\"26\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">3.</text><text x=\"33\" y=\"66\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">20 × 2</text><text x=\"26\" y=\"87\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\" font-weight=\"bold\">4.</text><text x=\"33\" y=\"87\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">40</text></svg>"
+},
+{
+"id": "5-0680",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Elif $3^2+(20-8):2\\times 3$ işleminin sonucunu $11$ bulmuştur. Elif'in yaptığı hata hangisidir?",
+"o": [
+"Çarpmayı bölmeden önce yapmıştır.",
+"Toplamayı bölmeden önce yapmıştır.",
+"Parantezi dikkate almamıştır.",
+"$3^2$ sayısını $6$ olarak hesaplamıştır."
+],
+"c": 0,
+"a": "Elif $12:(2\\times 3)=2$ alıp $9+2=11$ bulmuştur. Doğrusu $12:2\\times 3=18$ ve $9+18=27$'dir."
+},
+{
+"id": "5-0683",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$20\\,\\square\\,8\\,\\triangle\\,2=24$ eşitliğinin doğru olması için $\\square$ ve $\\triangle$ yerine sırasıyla hangi işaretler konmalıdır?",
+"o": [
+"$-$ ve $\\times$",
+"$+$ ve $:$",
+"$+$ ve $-$",
+"$+$ ve $\\times$"
+],
+"c": 1,
+"a": "$20+8:2=20+4=24$ olur."
+},
+{
+"id": "5-0684",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$(\\square+6)\\times 2-5^2=31$ eşitliğinde $\\square$ yerine hangi sayı yazılmalıdır?",
+"o": [
+"$22$",
+"$50$",
+"$28$",
+"$25$"
+],
+"c": 0,
+"a": "Tersten gidilir: $31+25=56$, $56:2=28$, $28-6=22$."
+},
+{
+"id": "5-0685",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "$3$, $4$ ve $6$ yazılı kartların her biri birer kez kullanılarak $\\square\\times(\\square+\\square)$ ifadesi tamamlanıyor. Elde edilebilecek en büyük değer kaçtır?",
+"o": [
+"$36$",
+"$27$",
+"$30$",
+"$42$"
+],
+"c": 3,
+"a": "Seçenekler $3\\times 10=30$, $4\\times 9=36$ ve $6\\times 7=42$'dir. En büyüğü $42$."
+},
+{
+"id": "5-0690",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Kareli zeminde her birim $1$ m'dir. Kare bahçenin içinde iki eş dikdörtgen havuz vardır. Havuzların dışında kalan alanı veren ifade hangisidir?",
+"o": [
+"$4\\times 9-2\\times (5+3)$",
+"$(9^2-2)\\times (5\\times 3)$",
+"$9^2-2\\times (5\\times 3)$",
+"$9^2-5\\times 3$"
+],
+"c": 2,
+"a": "Bahçenin alanı $9^2$, iki havuzun alanı $2\\times(5\\times 3)$'tür. Fark alınır.",
+"sekil": "<svg viewBox=\"0 0 272 262\"><polygon points=\"32,230 230,230 230,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"76,208 186,208 186,142 76,142\" fill=\"#FF8A1F\" stroke=\"none\"/><polygon points=\"76,120 186,120 186,54 76,54\" fill=\"#1FA463\" stroke=\"none\"/><line x1=\"10\" y1=\"252\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"252\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"252\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"252\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"252\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"252\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"252\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"252\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"252\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"252\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"252\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"252\" y1=\"252\" x2=\"252\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"252\" x2=\"252\" y2=\"252\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"230\" x2=\"252\" y2=\"230\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"208\" x2=\"252\" y2=\"208\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"252\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"252\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"252\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"252\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"252\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"252\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"252\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"252\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,230 230,230 230,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,208 186,208 186,142 76,142\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"76,120 186,120 186,54 76,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "5-0691",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Uzun kenarı $23$ m, kısa kenarı $14$ m olan dikdörtgen bahçenin çevresine $3$ sıra tel çekiliyor. Her sırada $2$ m'lik kapı boşluğu bırakılıyor. Kaç metre tel gerekir?",
+"o": [
+"$222$",
+"$220$",
+"$105$",
+"$216$"
+],
+"c": 3,
+"a": "Çevre $2\\times(23+14)=74$ m'dir. Bir sırada $74-2=72$ m, üç sırada $3\\times 72=216$ m tel gerekir."
+},
+{
+"id": "5-0692",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Kareli zeminde her birim $1$ m'dir. Dikdörtgen ve kare biçimli iki bahçenin çevresine ayrı ayrı çit çekilecek. Toplam çit uzunluğunu veren ifade hangisidir?",
+"o": [
+"$2\\times (8+5)+4\\times 6$",
+"$8+5+4\\times 6$",
+"$2\\times 8+5+4\\times 6$",
+"$2\\times (8+5)+6^2$"
+],
+"c": 0,
+"a": "Dikdörtgenin çevresi $2\\times(8+5)$, karenin çevresi $4\\times 6$'dır; ikisi toplanır.",
+"sekil": "<svg viewBox=\"0 0 330 161.2\"><polygon points=\"27.6,133.5 168.8,133.5 168.8,45.3 27.6,45.3\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"186.5,133.5 292.4,133.5 292.4,27.6 186.5,27.6\" fill=\"#FF8A1F\" stroke=\"none\"/><line x1=\"10\" y1=\"151.2\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"27.6\" y1=\"151.2\" x2=\"27.6\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"45.3\" y1=\"151.2\" x2=\"45.3\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"62.9\" y1=\"151.2\" x2=\"62.9\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"80.6\" y1=\"151.2\" x2=\"80.6\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98.2\" y1=\"151.2\" x2=\"98.2\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"115.9\" y1=\"151.2\" x2=\"115.9\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"133.5\" y1=\"151.2\" x2=\"133.5\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"151.2\" y1=\"151.2\" x2=\"151.2\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"168.8\" y1=\"151.2\" x2=\"168.8\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186.5\" y1=\"151.2\" x2=\"186.5\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"204.1\" y1=\"151.2\" x2=\"204.1\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"221.8\" y1=\"151.2\" x2=\"221.8\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"239.4\" y1=\"151.2\" x2=\"239.4\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"257.1\" y1=\"151.2\" x2=\"257.1\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"274.7\" y1=\"151.2\" x2=\"274.7\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"292.4\" y1=\"151.2\" x2=\"292.4\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"310\" y1=\"151.2\" x2=\"310\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"151.2\" x2=\"310\" y2=\"151.2\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"133.5\" x2=\"310\" y2=\"133.5\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"115.9\" x2=\"310\" y2=\"115.9\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98.2\" x2=\"310\" y2=\"98.2\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"80.6\" x2=\"310\" y2=\"80.6\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"62.9\" x2=\"310\" y2=\"62.9\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"45.3\" x2=\"310\" y2=\"45.3\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"27.6\" x2=\"310\" y2=\"27.6\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"310\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"27.6,133.5 168.8,133.5 168.8,45.3 27.6,45.3\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"186.5,133.5 292.4,133.5 292.4,27.6 186.5,27.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "5-0695",
+"konu": "5.2.2",
+"zorluk": 2,
+"s": "Aşağıdakilerden hangisi $6\\times 15-6\\times 5$ ifadesine eşit DEĞİLDİR?",
+"o": [
+"$6\\times 10$",
+"$6\\times (15-5)$",
+"$(6\\times 15-6)\\times 5$",
+"$15\\times 6-5\\times 6$"
+],
+"c": 2,
+"a": "$6\\times 15-6\\times 5=90-30=60$'tır. $(6\\times 15-6)\\times 5=420$ eder."
+},
+{
+"id": "5-0635",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "Şekildeki terazi dengededir. Turuncu kutular eştir ve sayılar kilogramdır. İkinci bir tartımda bu kutulardan $1$ tanesi ile $3$ eş küre birlikte $22$ kg geliyor. $2$ kutu ile $2$ küre birlikte kaç kilogramdır?",
+"o": [
+"$12$",
+"$44$",
+"$29$",
+"$24$"
+],
+"c": 3,
+"a": "$3$ kutu ve $5$ kg, $26$ kg'dır; $3$ kutu $21$, $1$ kutu $7$ kg olur. $3$ küre $22-7=15$, $1$ küre $5$ kg'dır. $(2\\times 7)+(2\\times 5)=24$.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"36\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"102\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"114\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "5-0648",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "$(64\\times 83)+(36\\times 83)+(100\\times 19)$ işleminin sonucu, dağılma özelliğinden yararlanılarak hesaplanırsa kaç olur?",
+"o": [
+"$8419$",
+"$10200$",
+"$18500$",
+"$8319$"
+],
+"c": 1,
+"a": "$(64\\times 83)+(36\\times 83)=100\\times 83$ olur. $(100\\times 83)+(100\\times 19)=100\\times 102=10200$."
+},
+{
+"id": "5-0651",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "$(\\square\\times 4)\\times 5=(43\\times 60)+(57\\times 60)$ eşitliğinde $\\square$ yerine hangi sayı yazılmalıdır?",
+"o": [
+"$1500$",
+"$300$",
+"$600$",
+"$1200$"
+],
+"c": 1,
+"a": "Sağ yan $(43+57)\\times 60=6000$'dir. Sol yan $\\square\\times 20$'dir. $6000:20=300$."
+},
+{
+"id": "5-0652",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "“Bir çarpma işleminde çarpanlardan biri $2$ artırılıp öteki $2$ azaltılırsa çarpım değişmez.” Aşağıdakilerden hangisi bu ifadenin yanlış olduğunu gösteren bir örnektir?",
+"o": [
+"$9\\times 6$ ile $11\\times 4$",
+"$4\\times 6$ ile $6\\times 4$",
+"$9\\times 6$ ile $11\\times 8$",
+"$9\\times 6$ ile $18\\times 3$"
+],
+"c": 0,
+"a": "$9$'a $2$ eklenip $6$'dan $2$ çıkarılınca $54$ yerine $44$ elde edilir; çarpım değişmiştir."
+},
+{
+"id": "5-0654",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "Şekildeki büyük dikdörtgen dört parçaya ayrılmıştır ve alanı $390$ cm$^2$'dir. Ölçüler santimetre olduğuna göre “?” yazan parçanın alanı kaç santimetrekaredir?",
+"o": [
+"$90$",
+"$30$",
+"$60$",
+"$6$"
+],
+"c": 1,
+"a": "Sol kenar $10+5=15$ cm'dir. Üst kenar $390:15=26$, bilinmeyen parça $26-20=6$ cm olur. Aranan alan $5\\times 6=30$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 280 152\"><text x=\"52\" y=\"68\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">10</text><rect x=\"60\" y=\"24\" width=\"120\" height=\"80\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"120\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"120\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"180\" y=\"24\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"210\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><text x=\"210\" y=\"17\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">□</text><text x=\"52\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">5</text><rect x=\"60\" y=\"104\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"120\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\"></text><rect x=\"180\" y=\"104\" width=\"60\" height=\"40\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"210\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "5-0658",
+"konu": "5.2.1",
+"zorluk": 3,
+"s": "Grafikte dört sınıfın topladığı pil sayılarından ikisi verilmiştir. 5A ile 5B'nin toplamı, 5C ile 5D'nin toplamına eşittir. 5C, 5D'den $15$ fazla pil topladığına göre 5C kaç pil toplamıştır?",
+"o": [
+"$80$",
+"$95$",
+"$55$",
+"$40$"
+],
+"c": 2,
+"a": "5A ve 5B toplamı $60+35=95$'tir. $95-15=80$, yarısı $40$ olup 5D'dir. 5C ise $40+15=55$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Toplanan pil</text><rect x=\"36\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"49\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><rect x=\"106\" y=\"83.5\" width=\"26\" height=\"66.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"119\" y=\"80.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><text x=\"189\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">?</text><text x=\"259\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">?</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5A</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5B</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5C</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">5D</text></svg>"
+},
+{
+"id": "5-0667",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "Tablodaki A, B ve C ifadelerinin değerleri küçükten büyüğe nasıl sıralanır?",
+"o": [
+"B < C < A",
+"A < B < C",
+"C < B < A",
+"B < A < C"
+],
+"c": 3,
+"a": "$A=64-36:2=46$, $B=49-8=41$, $C=25+3\\times 8=49$. Buna göre $B<A<C$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ad</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İfade</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4³ − 6² : 2</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(4 + 3)² − 2³</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5² + 3 × 2³</text></svg>"
+},
+{
+"id": "5-0672",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "$48:6+2\\times 5-1$ ifadesine yalnız bir çift parantez konuyor. Aşağıdaki sayılardan hangisi sonuç olarak ELDE EDİLEMEZ?",
+"o": [
+"$49$",
+"$16$",
+"$40$",
+"$29$"
+],
+"c": 2,
+"a": "$49$, $29$ ve $16$ birer parantez çiftiyle bulunur. $40$ için $(48:6+2)\\times(5-1)$, yani iki çift parantez gerekir."
+},
+{
+"id": "5-0678",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "Sinemada tablodaki fiyatlar geçerlidir. $10$ arkadaşın her birine bilet ve birer mısır alınacak. Grup bileti en çok $4$ kişiliktir. En az kaç TL ödenir?",
+"o": [
+"$550$",
+"$560$",
+"$510$",
+"$330$"
+],
+"c": 2,
+"a": "$2$ grup ve $2$ tek bilet $2\\times 120+2\\times 35=310$ TL'dir ve en ucuzudur. Mısırlar $10\\times 20=200$ TL; toplam $510$ TL.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ürün</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Tek bilet</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4'lü grup bileti</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">120</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mısır</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text></svg>"
+},
+{
+"id": "5-0681",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "Can, $\\square+6\\times 5$ işlemini soldan sağa yaparak $70$ sonucunu bulmuştur. Aynı $\\square$ sayısı için işlemin doğru sonucu kaçtır?",
+"o": [
+"$8$",
+"$38$",
+"$40$",
+"$14$"
+],
+"c": 1,
+"a": "Can $(\\square+6)\\times 5=70$ yapmıştır. $70:5=14$, $\\square=8$. Doğru sonuç $8+6\\times 5=38$."
+},
+{
+"id": "5-0682",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "Deniz $50-2\\times(9+3):4$ işleminde parantezi doğru hesaplıyor, sonraki işlemleri ise soldan sağa yapıyor. Deniz'in sonucu doğru sonuçtan kaç fazladır?",
+"o": [
+"$44$",
+"$144$",
+"$100$",
+"$188$"
+],
+"c": 2,
+"a": "Doğru sonuç $50-6=44$'tür. Deniz $48\\times 12:4=144$ bulur. Fark $144-44=100$."
+},
+{
+"id": "5-0686",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "$2$, $3$, $4$ ve $6$ kartları birer kez kullanılarak $\\square\\times\\square-\\square:\\square$ ifadesi tamamlanıyor. Bölme kalansız olmak üzere elde edilebilecek en küçük sonuç kaçtır?",
+"o": [
+"$16$",
+"$9$",
+"$0$",
+"$6$"
+],
+"c": 3,
+"a": "Kalansız bölmeler $6:3$, $6:2$ ve $4:2$'dir. Sonuçlar sırayla $8-2=6$, $12-3=9$, $18-2=16$ olur. En küçüğü $6$."
+},
+{
+"id": "5-0687",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "$5^2\\,\\square\\,5\\,\\square\\,(7-4)\\,\\square\\,2=11$ eşitliğinde boşluklara soldan sağa hangi işaretler yazılmalıdır?",
+"o": [
+"$:$ , $+$ , $\\times$",
+"$-$ , $+$ , $\\times$",
+"$:$ , $+$ , $+$",
+"$:$ , $\\times$ , $+$"
+],
+"c": 0,
+"a": "Parantez $3$, $5^2=25$'tir. $25:5+3\\times 2=5+6=11$."
+},
+{
+"id": "5-0688",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "$3\\times(\\square+2)-2^3$ ifadesinin değeri $30$'dan küçüktür. $\\square$ yerine yazılabilecek en büyük doğal sayı kaçtır?",
+"o": [
+"$12$",
+"$11$",
+"$9$",
+"$10$"
+],
+"c": 3,
+"a": "$2^3=8$ olduğundan $3\\times(\\square+2)<38$ olmalıdır. Parantez en çok $12$ olur; $\\square$ en çok $10$'dur."
+},
+{
+"id": "5-0694",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "Grafik satılan limonata bardaklarını gösteriyor. Salı günü bardağı $8$ TL, diğer iki gün $6$ TL'ye satılmıştır. Pazartesi ve Çarşambanın toplam gelirinin Salı gelirinden kaç TL fazla olduğunu veren ifade hangisidir?",
+"o": [
+"$8\\times (45+55)-6\\times 40$",
+"$6\\times (45+55)-8\\times 40$",
+"$6\\times (45+40)-8\\times 55$",
+"$6\\times 45+55-8\\times 40$"
+],
+"c": 1,
+"a": "Pazartesi ve Çarşamba $45+55$ bardak, tanesi $6$ TL; Salı $40$ bardak, tanesi $8$ TL'dir. İfade $6\\times(45+55)-8\\times 40$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satılan bardak</text><rect x=\"47.7\" y=\"56.7\" width=\"26\" height=\"93.3\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"60.7\" y=\"53.7\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><rect x=\"141\" y=\"67.1\" width=\"26\" height=\"82.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"64.1\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><rect x=\"234.3\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"247.3\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">55</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60.7\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Salı</text><text x=\"247.3\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text></svg>"
+},
+{
+"id": "5-0696",
+"konu": "5.2.2",
+"zorluk": 3,
+"s": "I. $9\\times(14+6)$\nII. $(9\\times 14+9)\\times 6$\nIII. $10\\times 20-20$\nBu ifadelerden hangileri $9\\times 14+9\\times 6$ ifadesine eşittir?",
+"o": [
+"I, II ve III",
+"I ve III",
+"Yalnız I",
+"I ve II"
+],
+"c": 1,
+"a": "Verilen ifade $180$'dir. I $9\\times 20=180$, III $200-20=180$, II ise $810$ eder."
+}
+]

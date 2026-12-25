@@ -3,7 +3,8 @@ import sys,re,os
 from ortak import *
 from playwright.sync_api import sync_playwright
 from PIL import Image
-ad=sys.argv[1]; c=ayar(ad); f=sys.argv[2] if len(sys.argv)>2 else f"{KOK}/{c['DOSYA']}"; h=open(f,encoding='utf-8').read(); D='/tmp/dene'; os.makedirs(D,exist_ok=True); th=open(f'{K}/tema.css',encoding='utf-8').read()
+ad=sys.argv[1]; c=ayar(ad); f=sys.argv[2] if len(sys.argv)>2 else f"{KOK}/{c['DOSYA']}"; h=open(f,encoding='utf-8').read(); D=os.environ.get('DENE','/tmp/dene'); os.makedirs(D,exist_ok=True); th=open(f'{K}/tema.css',encoding='utf-8').read()
+if c['SINIF']<9: th+=':root{--turuncu:#0E93A8;--zemin:#ECF6F8;--kart:#F9FEFF;--kenar:#C4E3E8;--mavi-z:#E4F4F7;--cubuk:#D3EAEE;--metin:#10343B;--metin2:#476970;--baslik:#00525F;--link:#007A91}'
 def kab(g): 
     y=f'{D}/t{g}.html'; open(y,'w',encoding='utf-8').write(f"<!doctype html><html class='mf-sayfa-item{' mf-gece' if g else ''}'><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><style>{th}</style><body class='mf-ic'><main class='mf-ana'><div class='mf-ana-ic'><div class='section'><div class='widget Blog'><article class='mf-yazi'><h1>{c['BASLIK']}</h1><div class='mf-govde'>{h}</div></article></div></div></div></main>"); return 'file://'+y
 with sync_playwright() as p:

@@ -2,7 +2,7 @@
 import re,html
 REL={r'\le':'≤',r'\leq':'≤',r'\ge':'≥',r'\geq':'≥',r'\ne':'≠',r'\neq':'≠',r'\in':'∈',r'\notin':'∉',r'\to':'→',r'\leftarrow':'←',r'\leftrightarrow':'↔',r'\Leftrightarrow':'⇔',r'\Rightarrow':'⇒',r'\sim':'∼',r'\cong':'≅',r'\approx':'≈',r'\equiv':'≡',r'\parallel':'∥',r'\perp':'⊥',r'\subset':'⊂',r'\subseteq':'⊆','=':'=','<':'&lt;','>':'&gt;',':':':'}
 BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘',r'\vee':'∨',r'\wedge':'∧',r'\land':'∧',r'\lor':'∨',r'\lnot':'¬',r'\neg':'¬'}
-ORD={r'\pi':'π',r'\alpha':'α',r'\beta':'β',r'\gamma':'γ',r'\theta':'θ',r'\varphi':'φ',r'\Delta':'Δ',r'\infty':'∞',r'\dots':'…',r'\ldots':'…',r'\cdots':'⋯',r'\square':'□',r'\varnothing':'∅',r'\emptyset':'∅',r'\%':'%'}
+ORD={r'\pi':'π',r'\angle':'∠',r'\ell':'ℓ',r'\bigstar':'★',r'\bigcirc':'○',r'\alpha':'α',r'\beta':'β',r'\gamma':'γ',r'\theta':'θ',r'\varphi':'φ',r'\Delta':'Δ',r'\infty':'∞',r'\dots':'…',r'\ldots':'…',r'\cdots':'⋯',r'\square':'□',r'\varnothing':'∅',r'\emptyset':'∅',r'\%':'%'}
 FN={r'\sin':'sin',r'\cos':'cos',r'\tan':'tan',r'\cot':'cot',r'\log':'log',r'\ln':'ln',r'\arcsin':'arcsin',r'\arccos':'arccos',r'\arctan':'arctan',r'\min':'min',r'\max':'max'}
 BB=dict(R='ℝ',N='ℕ',Z='ℤ',Q='ℚ',C='ℂ')
 TK=re.compile(r"\\text\{[^{}]*\}|\\[A-Za-z]+|\\.|\d+(?:\{,\}\d+)*|\s+|.",re.S)
@@ -100,6 +100,7 @@ class _P:
                 o+=h
             if tur!='bos': on=tur
         return o
+UZ=lambda x:' uz' if len(re.sub('<[^>]+>','',x))>20 else ''   # uzun işlem: ortaokul sayfasında satır atlayabilir
 def mat(t):
     p=_P(t); r=p.liste(None,parca=True)
     if p.i<len(p.t): raise ValueError('kapanmayan: '+t)
@@ -107,8 +108,8 @@ def mat(t):
     r=re.sub('\x03(.)\x04',(lambda m:f'<span class="mfs-pr">{m[1]}</span>') if b else r'\1',r)
     r=re.sub(r' +',' ',r).strip()
     p=[x.strip() for x in r.split('\x05')]; duz=re.sub('<[^>]+>','',r)
-    if len(duz)>24 and len(p)>1: return ' '.join(f'<span class="m">{x}</span>' for x in p)
-    return f'<span class="m">{re.sub(" +"," "," ".join(p))}</span>'
+    if len(duz)>24 and len(p)>1: return ' '.join(f'<span class="m{UZ(x)}">{x}</span>' for x in p)
+    return f'<span class="m{UZ(r)}">{re.sub(" +"," "," ".join(p))}</span>'
 def cev(s):
     p=re.sub(r'\\?"([^"\\]*)\\?"',r'“\1”',s.replace("\\'","'")).split('$'); assert len(p)%2,s
     r='';i=0

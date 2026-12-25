@@ -1,0 +1,577 @@
+[
+{
+"id": "6-0316",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$ olup $k$ doğrusu bu doğruları kesmektedir. Aşağıdaki numaralı açı çiftlerinden hangisi yöndeş açılardır?",
+"o": [
+"$3$ ve $6$",
+"$1$ ve $8$",
+"$1$ ve $5$",
+"$3$ ve $5$"
+],
+"c": 2,
+"a": "Yöndeş açılar iki kesişim noktasında aynı konumda bulunur. $1$ ve $5$ numaralı açıların ikisi de sol üsttedir.",
+"sekil": "<svg viewBox=\"-43.6 0 260 186\"><path d=\"M 95.9 49 A 13 13 0 0 0 78.5 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"76.6\" y=\"43.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><path d=\"M 104.5 61.2 A 13 13 0 0 0 95.9 49\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"112.8\" y=\"50.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><path d=\"M 78.5 61.2 A 13 13 0 0 0 87 73.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"70.2\" y=\"80.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><path d=\"M 87 73.4 A 13 13 0 0 0 104.5 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"106.4\" y=\"86.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><path d=\"M 70.4 119 A 13 13 0 0 0 53 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"51.1\" y=\"113.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><path d=\"M 79 131.2 A 13 13 0 0 0 70.4 119\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"87.3\" y=\"120.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><path d=\"M 53 131.2 A 13 13 0 0 0 61.6 143.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"44.7\" y=\"150.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><path d=\"M 61.6 143.4 A 13 13 0 0 0 79 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"80.9\" y=\"156.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"24\" y1=\"131.2\" x2=\"133.5\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"140.5,131.2 133.5,134.7 133.5,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"133.5\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"140.5,61.2 133.5,64.7 133.5,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"54.8\" y1=\"162\" x2=\"102.7\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"105.1,23.8 106,31.6 99.4,29.2\" fill=\"#141B3F\"/><polygon points=\"52.4,168.6 58.1,163.2 51.5,160.8\" fill=\"#141B3F\"/><text x=\"148.9\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"148.9\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"113.3\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0317",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$ ve $k$ kesendir. $3$ ve $5$ numaralı açılar hangi tür açı çiftidir?",
+"o": [
+"Dış ters açılar",
+"Ters açılar",
+"İç ters açılar",
+"Yöndeş açılar"
+],
+"c": 2,
+"a": "$3$ ve $5$ numaralı açılar doğruların arasında ve kesenin farklı yanlarındadır; bu yüzden iç ters açılardır.",
+"sekil": "<svg viewBox=\"-40 0 260 186\"><path d=\"M 79 61.2 A 13 13 0 0 0 60.5 49.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"80\" y=\"43.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><path d=\"M 60.5 49.4 A 13 13 0 0 0 53 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"44.1\" y=\"51.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><path d=\"M 53 61.2 A 13 13 0 0 0 71.5 73\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"52\" y=\"87.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><path d=\"M 71.5 73 A 13 13 0 0 0 79 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"87.9\" y=\"79.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><path d=\"M 111.6 131.2 A 13 13 0 0 0 93.1 119.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"112.6\" y=\"113.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><path d=\"M 93.1 119.4 A 13 13 0 0 0 85.6 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"76.7\" y=\"121.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><path d=\"M 85.6 131.2 A 13 13 0 0 0 104.1 143\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"84.7\" y=\"157.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><path d=\"M 104.1 143 A 13 13 0 0 0 111.6 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"120.6\" y=\"149.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"24\" y1=\"131.2\" x2=\"140.6\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"147.6,131.2 140.6,134.7 140.6,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"140.6\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"147.6,61.2 140.6,64.7 140.6,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"113\" y1=\"162\" x2=\"51.6\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"48.7,24.1 54.8,28.9 48.5,31.9\" fill=\"#141B3F\"/><polygon points=\"116,168.3 116.2,160.5 109.8,163.5\" fill=\"#141B3F\"/><text x=\"156\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"156\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"54.1\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0318",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$ olduğuna göre $x$ açısı kaç derecedir?",
+"o": [
+"$52^\\circ$",
+"$232^\\circ$",
+"$38^\\circ$",
+"$128^\\circ$"
+],
+"c": 3,
+"a": "Verilen açı ile $x$ dış ters açılardır. Paralel doğrularda dış ters açılar eş olduğundan $x=128^\\circ$'dir.",
+"sekil": "<svg viewBox=\"-29 0 260 186\"><path d=\"M 128.7 51 A 13 13 0 0 0 107.7 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"109.3\" y=\"41.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">128°</text><path d=\"M 58 141.4 A 13 13 0 0 0 79 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"77.4\" y=\"158.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"162.7\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"169.7,131.2 162.7,134.7 162.7,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"162.7\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"169.7,61.2 162.7,64.7 162.7,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"41.9\" y1=\"162\" x2=\"144.8\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"149.1,24.9 147.5,32.6 142,28.2\" fill=\"#141B3F\"/><polygon points=\"37.6,167.5 44.7,164.2 39.2,159.8\" fill=\"#141B3F\"/><text x=\"178.1\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"178.1\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"159.4\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0319",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Birbirine paralel $d$ ve $l$ doğrularını bir $k$ doğrusu kesiyor. $d$ üzerinde oluşan dar açılardan biri $47^\\circ$ olduğuna göre $l$ üzerinde oluşan geniş açılardan biri kaç derecedir?",
+"o": [
+"$47^\\circ$",
+"$313^\\circ$",
+"$133^\\circ$",
+"$43^\\circ$"
+],
+"c": 2,
+"a": "$l$ üzerindeki dar açılar da $47^\\circ$'dir. Geniş açı bunun bütünleridir: $180^\\circ-47^\\circ=133^\\circ$."
+},
+{
+"id": "6-0320",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$ ve $k$ kesendir. $2$ numaralı açının dış ters açısı kaç numaralı açıdır?",
+"o": [
+"$4$",
+"$6$",
+"$7$",
+"$8$"
+],
+"c": 3,
+"a": "Dış ters açılar doğruların dışında ve kesenin farklı yanlarındadır. $2$ numaralı açının dış ters açısı $8$ numaralı açıdır.",
+"sekil": "<svg viewBox=\"-30.5 0 260 202.5\"><path d=\"M 103.4 54.6 A 13 13 0 0 0 88 70.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"81.8\" y=\"53.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><path d=\"M 113.1 63.9 A 13 13 0 0 0 103.4 54.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"118.6\" y=\"52.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><path d=\"M 97.6 79.9 A 13 13 0 0 0 113.1 63.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"119.2\" y=\"89.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><path d=\"M 88 70.6 A 13 13 0 0 0 97.6 79.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"82.5\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><path d=\"M 85.6 131.8 A 13 13 0 0 0 70.1 147.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"64\" y=\"130.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><path d=\"M 95.2 141.1 A 13 13 0 0 0 85.6 131.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"100.7\" y=\"129.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><path d=\"M 79.8 157.2 A 13 13 0 0 0 95.2 141.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"101.4\" y=\"166.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><path d=\"M 70.1 147.9 A 13 13 0 0 0 79.8 157.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"64.6\" y=\"167.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"42.1\" y1=\"155.4\" x2=\"159.2\" y2=\"124\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"166,122.2 160.1,127.4 158.3,120.6\" fill=\"#141B3F\"/><polygon points=\"35.4,157.2 43,158.8 41.2,152\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"87.8\" x2=\"141.1\" y2=\"56.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"147.9,54.6 142,59.8 140.2,53\" fill=\"#141B3F\"/><polygon points=\"17.2,89.6 24.9,91.1 23.1,84.4\" fill=\"#141B3F\"/><line x1=\"74.8\" y1=\"178.5\" x2=\"108.4\" y2=\"33.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"109.9,26.5 111.8,34.1 105,32.5\" fill=\"#141B3F\"/><polygon points=\"73.3,185.3 78.2,179.3 71.4,177.7\" fill=\"#141B3F\"/><text x=\"156.9\" y=\"55.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"175\" y=\"123.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"118\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0321",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$'dir. Oluşan $8$ açı içinde, ölçüsü yazılı açının kendisi DIŞINDA, ona eş kaç açı daha vardır?",
+"o": [
+"$4$",
+"$3$",
+"$7$",
+"$1$"
+],
+"c": 1,
+"a": "Ters açısı, diğer doğrudaki yöndeşi ve yöndeşinin ters açısı ona eştir. Böylece $3$ açı daha bulunur.",
+"sekil": "<svg viewBox=\"-39.2 0 260 186\"><path d=\"M 113.1 61.2 A 13 13 0 0 0 105.8 49.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"122.2\" y=\"51.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">64°</text><line x1=\"24\" y1=\"131.2\" x2=\"142.1\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"149.1,131.2 142.1,134.7 142.1,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"142.1\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"149.1,61.2 142.1,64.7 142.1,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"51\" y1=\"162\" x2=\"115.2\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"118.2,24.1 118.3,31.9 112,28.9\" fill=\"#141B3F\"/><polygon points=\"47.9,168.3 54.1,163.5 47.8,160.5\" fill=\"#141B3F\"/><text x=\"157.5\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"157.5\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"126.9\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0322",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "$d$ ve $l$ doğruları paraleldir. Bunları kesen $k$ doğrusu $d$ doğrusuna diktir. $k$ ile bu iki doğrunun oluşturduğu açılardan kaç tanesi dik açıdır?",
+"o": [
+"$2$",
+"$8$",
+"$4$",
+"$1$"
+],
+"c": 1,
+"a": "$d$ üzerindeki dört açı diktir. $d \\parallel l$ olduğundan yöndeşleri de diktir; toplam $8$ dik açı oluşur."
+},
+{
+"id": "6-0428",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekildeki N harfinde soldaki ve sağdaki düz çizgiler birbirine paraleldir, eğik çizgi bu ikisini keser. $1$ ve $2$ numaralı açılar hangi tür açı çiftidir?",
+"o": [
+"Yöndeş açılar",
+"Dış ters açılar",
+"İç ters açılar",
+"Ters açılar"
+],
+"c": 2,
+"a": "Açıların ikisi de paralel çizgilerin arasındadır, eğik çizginin farklı yanlarındadır ve köşeleri ayrıdır. Bu yüzden iç ters açılardır.",
+"sekil": "<svg viewBox=\"-43 0 260 214\"><line x1=\"24\" y1=\"190\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"150\" y2=\"190\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 24 41 A 19 19 0 0 0 35.4 37.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"34.1\" y=\"56.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><path d=\"M 150 171 A 19 19 0 0 0 138.6 174.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"139.9\" y=\"163.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "6-0429",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "İki paralel doğruyu bir kesen kesiyor. Farklı kesişim noktalarındaki iki açının ikisi de paralel doğruların dışında ve kesenin farklı yanlarındadır. Bu iki açı için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Yöndeş açılardır, ölçüleri eşittir.",
+"Dış ters açılardır, toplamları $180^\\circ$'dir.",
+"Dış ters açılardır, ölçüleri eşittir.",
+"İç ters açılardır, ölçüleri eşittir."
+],
+"c": 2,
+"a": "Paralel doğruların dışında, kesenin farklı yanlarında ve ayrı köşelerde olan açılar dış ters açılardır. Paralel doğrularda dış ters açıların ölçüleri eşittir."
+},
+{
+"id": "6-0430",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$ ve $k$ kesendir. Aşağıdaki açı çiftlerinden üçü aynı türdendir. Türü diğerlerinden FARKLI olan çift hangisidir?",
+"o": [
+"$1$ ile $5$",
+"$2$ ile $6$",
+"$4$ ile $8$",
+"$3$ ile $5$"
+],
+"c": 3,
+"a": "$1$-$5$, $2$-$6$ ve $4$-$8$ çiftleri aynı konumdaki açılardır, yani yöndeştir. $3$ ile $5$ ise iç ters açılardır.",
+"sekil": "<svg viewBox=\"-37.7 0 260 186\"><path d=\"M 116.2 61.2 A 13 13 0 0 0 109.3 49.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"125.5\" y=\"51.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><path d=\"M 109.3 49.7 A 13 13 0 0 0 90.2 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"89.8\" y=\"42.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><path d=\"M 90.2 61.2 A 13 13 0 0 0 97.1 72.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"80.9\" y=\"78.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><path d=\"M 97.1 72.7 A 13 13 0 0 0 116.2 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"116.6\" y=\"87.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><path d=\"M 79 131.2 A 13 13 0 0 0 72.1 119.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"88.3\" y=\"121.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><path d=\"M 72.1 119.7 A 13 13 0 0 0 53 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"52.6\" y=\"112.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><path d=\"M 53 131.2 A 13 13 0 0 0 59.9 142.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"43.7\" y=\"148.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><path d=\"M 59.9 142.7 A 13 13 0 0 0 79 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"79.4\" y=\"157.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"24\" y1=\"131.2\" x2=\"145.2\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"152.2,131.2 145.2,134.7 145.2,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"145.2\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"152.2,61.2 145.2,64.7 145.2,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"49.6\" y1=\"162\" x2=\"119.6\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"122.9,24.2 122.7,32 116.5,28.8\" fill=\"#141B3F\"/><polygon points=\"46.3,168.2 52.7,163.6 46.5,160.4\" fill=\"#141B3F\"/><text x=\"160.6\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"160.6\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"131.8\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0484",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$'dir. $x$ açısının derece cinsinden ölçüsünün birbirinden farklı asal çarpanlarının toplamı kaçtır?",
+"o": [
+"$5$",
+"$22$",
+"$12$",
+"$15$"
+],
+"c": 2,
+"a": "Yazılı açının yöndeşi ile $x$ bir doğru açı oluşturur: $x=180^\\circ-54^\\circ=126^\\circ$. $126=2\\cdot3\\cdot3\\cdot7$ olduğundan $2+3+7=12$ bulunur.",
+"sekil": "<svg viewBox=\"-30.9 0 260 186\"><path d=\"M 129.9 61.2 A 13 13 0 0 0 124.5 50.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"140\" y=\"53.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">54°</text><path d=\"M 73.6 120.7 A 13 13 0 0 0 53 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"54.2\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"158.9\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"165.9,131.2 158.9,134.7 158.9,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"158.9\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"165.9,61.2 158.9,64.7 158.9,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"43.6\" y1=\"162\" x2=\"139.2\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"143.3,24.7 142.1,32.5 136.4,28.3\" fill=\"#141B3F\"/><polygon points=\"39.5,167.7 46.5,164.1 40.8,159.9\" fill=\"#141B3F\"/><text x=\"174.3\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"174.3\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"153.4\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0485",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Şekilde $d \\parallel l$'dir. $k$ keseninin bu doğrularla oluşturduğu $8$ açının ölçüleri bir veri grubu yapılıyor. Bu veri grubunun açıklığı kaçtır?",
+"o": [
+"$142$",
+"$90$",
+"$14$",
+"$104$"
+],
+"c": 3,
+"a": "Sekiz açının dördü $38^\\circ$, dördü $180^\\circ-38^\\circ=142^\\circ$'dir. Açıklık $142-38=104$ olur.",
+"sekil": "<svg viewBox=\"-10.7 0 260 186\"><path d=\"M 174.6 61.2 A 19 19 0 0 0 170.6 49.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"185.9\" y=\"54.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38°</text><line x1=\"24\" y1=\"131.2\" x2=\"197.6\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"204.6,131.2 197.6,134.7 197.6,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"197.6\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"204.6,61.2 197.6,64.7 197.6,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"26.6\" y1=\"162\" x2=\"195\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"200.5,26.1 197.2,33.2 192.9,27.6\" fill=\"#141B3F\"/><polygon points=\"21.1,166.3 28.7,164.8 24.4,159.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"213\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"214.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0584",
+"konu": "6.6.1",
+"zorluk": 1,
+"s": "Birbirine paralel iki doğruyu bir kesen kesiyor. Oluşan $8$ açının ölçülerinin toplamı kaç derecedir?",
+"o": [
+"$180^\\circ$",
+"$720^\\circ$",
+"$360^\\circ$",
+"$1440^\\circ$"
+],
+"c": 1,
+"a": "Her kesişim noktasındaki dört açı bir tam açı oluşturur: $360^\\circ$. İki kesişim noktası olduğundan toplam $720^\\circ$'dir."
+},
+{
+"id": "6-0323",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekildeki $d$ ve $l$ doğruları birbirine paraleldir. $x$ kaç derecedir?",
+"o": [
+"$39^\\circ$",
+"$141^\\circ$",
+"$219^\\circ$",
+"$51^\\circ$"
+],
+"c": 0,
+"a": "Verilen açının $l$ üzerindeki yöndeşi $141^\\circ$'dir. $x$ bunun komşu bütünleridir: $180^\\circ-141^\\circ=39^\\circ$.",
+"sekil": "<svg viewBox=\"-7.2 0 260 258.1\"><path d=\"M 139.9 72.4 A 13 13 0 0 0 124 91\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"115.5\" y=\"71.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">141°</text><path d=\"M 78.9 197.9 A 19 19 0 0 0 88.6 206.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"74.6\" y=\"216.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"59\" y1=\"209.4\" x2=\"206.6\" y2=\"124.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"212.7,120.6 208.4,127.2 204.9,121.1\" fill=\"#141B3F\"/><polygon points=\"52.9,212.9 60.7,212.4 57.2,206.3\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"148.7\" x2=\"171.6\" y2=\"63.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"177.7,60 173.4,66.5 169.9,60.5\" fill=\"#141B3F\"/><polygon points=\"17.9,152.2 25.8,151.8 22.2,145.7\" fill=\"#141B3F\"/><line x1=\"77.8\" y1=\"234.1\" x2=\"152.8\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"155.3,32.3 156,40.1 149.5,37.6\" fill=\"#141B3F\"/><polygon points=\"75.3,240.6 81.1,235.3 74.6,232.8\" fill=\"#141B3F\"/><text x=\"186.7\" y=\"58.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"221.7\" y=\"119.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"165.1\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0324",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d \\parallel l$'dir. $x$ ile $y$ açılarının ölçüleri arasındaki fark kaç derecedir?",
+"o": [
+"$68^\\circ$",
+"$180^\\circ$",
+"$44^\\circ$",
+"$0^\\circ$"
+],
+"c": 2,
+"a": "$x$, verilen açının dış ters açısı olduğundan $112^\\circ$'dir. $y=180^\\circ-112^\\circ=68^\\circ$ ve fark $44^\\circ$'dir.",
+"sekil": "<svg viewBox=\"-42.2 0 260 186\"><path d=\"M 99.2 49.1 A 13 13 0 0 0 81.3 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"79.7\" y=\"43.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">112°</text><path d=\"M 61.1 143.3 A 13 13 0 0 0 79 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"80.5\" y=\"156.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 79 131.2 A 13 13 0 0 0 70.9 119.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"87.6\" y=\"120.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><line x1=\"24\" y1=\"131.2\" x2=\"136.3\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"143.3,131.2 136.3,134.7 136.3,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"136.3\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"143.3,61.2 136.3,64.7 136.3,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"53.6\" y1=\"162\" x2=\"106.7\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"109.3,23.9 110,31.7 103.5,29.1\" fill=\"#141B3F\"/><polygon points=\"50.9,168.5 56.8,163.3 50.3,160.7\" fill=\"#141B3F\"/><text x=\"151.7\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"151.7\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"117.7\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0325",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "$d \\parallel l$ olan iki doğruyu $k$ doğrusu kesiyor. $d$ üzerinde oluşan açılardan biri $108^\\circ$'dir. $l$ üzerinde oluşan dört açıdan kaç tanesi $72^\\circ$'dir?",
+"o": [
+"$4$",
+"$0$",
+"$1$",
+"$2$"
+],
+"c": 3,
+"a": "$d$ üzerinde iki açı $108^\\circ$, iki açı $72^\\circ$'dir. Yöndeşlik nedeniyle $l$ üzerinde de $72^\\circ$'lik açı sayısı $2$'dir."
+},
+{
+"id": "6-0326",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Birbirine paralel iki tren rayını düz bir yol kesiyor. Yolun birinci rayla yaptığı komşu iki açıdan geniş olanı, dar olanının $3$ katıdır. Yolun ikinci rayla yaptığı dar açı ($x$) kaç derecedir?",
+"o": [
+"$45^\\circ$",
+"$135^\\circ$",
+"$90^\\circ$",
+"$60^\\circ$"
+],
+"c": 0,
+"a": "Komşu açılar $180^\\circ$ eder; $1+3=4$ eş parçadır. Dar açı $180^\\circ\\div4=45^\\circ$, yöndeşi de $45^\\circ$'dir.",
+"sekil": "<svg viewBox=\"-21.3 0 260 186\"><path d=\"M 85 131.2 A 19 19 0 0 0 79.4 117.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"95.6\" y=\"123\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"178\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"185,131.2 178,134.7 178,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"178\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"185,61.2 178,64.7 178,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"35.2\" y1=\"162\" x2=\"166.8\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"171.7,25.5 169.3,32.9 164.3,27.9\" fill=\"#141B3F\"/><polygon points=\"30.3,166.9 37.7,164.5 32.7,159.5\" fill=\"#141B3F\"/><text x=\"193.4\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"193.4\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"183.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0327",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Bir otoparkta park çizgileri birbirine paraleldir ve düz kaldırım kenarı hepsini keser. Bir çizginin kaldırımla yaptığı komşu iki açıdan geniş olanı, dar olanından $36^\\circ$ fazladır. Başka bir çizginin kaldırımla yaptığı geniş açı kaç derecedir?",
+"o": [
+"$72^\\circ$",
+"$108^\\circ$",
+"$126^\\circ$",
+"$144^\\circ$"
+],
+"c": 1,
+"a": "Fark çıkınca iki eş parça kalır: $(180^\\circ-36^\\circ)\\div2=72^\\circ$. Geniş açı $108^\\circ$'dir; diğer çizgide de yöndeşi aynıdır."
+},
+{
+"id": "6-0328",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde paralel iki caddeyi ($d$ ve $l$) iki düz sokak ($k$ ve $m$) kesiyor. $x+y$ kaç derecedir?",
+"o": [
+"$125^\\circ$",
+"$195^\\circ$",
+"$235^\\circ$",
+"$165^\\circ$"
+],
+"c": 2,
+"a": "$x=180^\\circ-70^\\circ=110^\\circ$ ve $y=180^\\circ-55^\\circ=125^\\circ$ olur. Toplamları $235^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 287.4 186\"><path d=\"M 104.5 61.2 A 13 13 0 0 0 95.9 49\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"112.8\" y=\"50.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><path d=\"M 70.4 119 A 13 13 0 0 0 53 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"51.1\" y=\"113.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 149.5 50.6 A 13 13 0 0 0 144 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"133.9\" y=\"53.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">55°</text><path d=\"M 219 131.2 A 13 13 0 0 0 198.5 120.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"218\" y=\"112.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><line x1=\"24\" y1=\"131.2\" x2=\"248\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,131.2 248,134.7 248,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"248\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,61.2 248,64.7 248,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"54.8\" y1=\"162\" x2=\"102.7\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"105.1,23.8 106,31.6 99.4,29.2\" fill=\"#141B3F\"/><polygon points=\"52.4,168.6 58.1,163.2 51.5,160.8\" fill=\"#141B3F\"/><line x1=\"227.6\" y1=\"162\" x2=\"135.4\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"131.4,24.7 138.3,28.4 132.6,32.4\" fill=\"#141B3F\"/><polygon points=\"231.6,167.7 230.4,160 224.7,164\" fill=\"#141B3F\"/><text x=\"263.4\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"263.4\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"113.3\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text><text x=\"135.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m</text></svg>"
+},
+{
+"id": "6-0329",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Bir merdivenin basamakları birbirine paraleldir, düz yan kolu hepsini keser. Bir basamakla kol arasındaki komşu iki açıdan küçüğünün ölçüsü, büyüğünün ölçüsünün $\\dfrac{4}{5}$'i kadardır. Başka bir basamakta oluşan küçük açı ($x$) kaç derecedir?",
+"o": [
+"$100^\\circ$",
+"$160^\\circ$",
+"$80^\\circ$",
+"$144^\\circ$"
+],
+"c": 2,
+"a": "Küçük açı $4$, büyük açı $5$ eş parçadır. $180^\\circ\\div9=20^\\circ$ olduğundan küçük açı $80^\\circ$, yöndeşi de $80^\\circ$'dir.",
+"sekil": "<svg viewBox=\"-50.1 0 260 186\"><path d=\"M 79 131.2 A 13 13 0 0 0 68.3 118.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"85.9\" y=\"118.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"120.3\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"127.3,131.2 120.3,134.7 120.3,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"120.3\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"127.3,61.2 120.3,64.7 120.3,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"60.6\" y1=\"162\" x2=\"83.8\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"85,23.5 87.2,31 80.3,29.8\" fill=\"#141B3F\"/><polygon points=\"59.4,168.9 64,162.6 57.1,161.4\" fill=\"#141B3F\"/><text x=\"135.7\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"135.7\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"92.5\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0330",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d \\parallel l$'dir. Can, “Yazılı açı ile $x$ iç ters açılardır. İç ters açıların toplamı $180^\\circ$ olduğundan $x=76^\\circ$ olur.” diyor. Can'ın hatasını hangisi doğru açıklar?",
+"o": [
+"İç ters açılar eştir; $x=104^\\circ$ olur.",
+"Açılar yöndeştir; $x=104^\\circ$ olur.",
+"Açılar dış terstir; $x=104^\\circ$ olur.",
+"Hata yoktur; $x=76^\\circ$ olur."
+],
+"c": 0,
+"a": "İki açı doğruların arasında ve kesenin farklı yanlarındadır, yani iç terstir. Paralel doğrularda iç ters açılar eştir: $x=104^\\circ$.",
+"sekil": "<svg viewBox=\"-47.6 0 260 186\"><path d=\"M 80.3 73.8 A 13 13 0 0 0 96.5 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"99.5\" y=\"85.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">104°</text><path d=\"M 69.1 118.6 A 13 13 0 0 0 53 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"50\" y=\"114.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"125.5\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"132.5,131.2 125.5,134.7 125.5,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"125.5\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"132.5,61.2 125.5,64.7 125.5,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"58.3\" y1=\"162\" x2=\"91.1\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"92.8,23.6 94.5,31.2 87.7,29.6\" fill=\"#141B3F\"/><polygon points=\"56.6,168.8 61.7,162.8 54.9,161.2\" fill=\"#141B3F\"/><text x=\"140.9\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"140.9\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"100.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0331",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Bir $k$ doğrusu $a$, $b$ ve $c$ doğrularını kesiyor. Kesişimlerde $a$ için sağ üstteki açı $73^\\circ$, $b$ için sağ alttaki açı $107^\\circ$, $c$ için sol üstteki açı $73^\\circ$'dir. Bu doğrulardan hangileri birbirine paraleldir?",
+"o": [
+"Hiçbiri",
+"Yalnız $a$ ile $c$",
+"$a$, $b$ ve $c$",
+"Yalnız $a$ ile $b$"
+],
+"c": 3,
+"a": "Sağ üst açılar: $a$ için $73^\\circ$, $b$ için $180^\\circ-107^\\circ=73^\\circ$, $c$ için $180^\\circ-73^\\circ=107^\\circ$. Yöndeşleri eş olan yalnız $a$ ile $b$'dir."
+},
+{
+"id": "6-0431",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $a$, $b$ ve $c$ doğruları birbirine paraleldir, $k$ doğrusu üçünü de kesmektedir. Buna göre $x+y$ kaç derecedir?",
+"o": [
+"$180^\\circ$",
+"$55^\\circ$",
+"$110^\\circ$",
+"$250^\\circ$"
+],
+"c": 2,
+"a": "$a$ üzerindeki $125^\\circ$'lik açının komşusu $55^\\circ$'dir. $x$ bunun yöndeşi, $x$'in ters açısının yöndeşi de $y$'dir; $y=55^\\circ$ olur. $x+y=55^\\circ+55^\\circ=110^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 267.8 236.5\"><line x1=\"24\" y1=\"47.2\" x2=\"234\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"117.2\" x2=\"234\" y2=\"117.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"187.2\" x2=\"234\" y2=\"187.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"62.3\" y1=\"212.5\" x2=\"195.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 185.5 36.6 A 13 13 0 0 0 165 47.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"166\" y=\"28.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">125°</text><path d=\"M 142 117.2 A 13 13 0 0 0 136.5 106.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"152.1\" y=\"109.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 67 187.2 A 13 13 0 0 0 72.5 197.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"56.9\" y=\"203.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><text x=\"243.8\" y=\"47.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">a</text><text x=\"243.8\" y=\"117.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">b</text><text x=\"243.8\" y=\"187.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">c</text><text x=\"204.1\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0432",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Birbirine paralel iki doğruyu bir kesen kesiyor. İç ters konumlu iki dar açının ölçüleri toplamı $124^\\circ$'dir. Bu şekildeki geniş açılardan birinin ölçüsü kaç derecedir?",
+"o": [
+"$56^\\circ$",
+"$62^\\circ$",
+"$124^\\circ$",
+"$118^\\circ$"
+],
+"c": 3,
+"a": "İç ters açılar eş olduğundan her dar açı $124^\\circ \\div 2 = 62^\\circ$'dir. Geniş açı, dar açının bütünleridir: $180^\\circ-62^\\circ=118^\\circ$."
+},
+{
+"id": "6-0433",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "İki doğruyu bir kesen kesiyor ve açılardan ikisi ölçülüyor. Aşağıdaki ölçümlerden hangisi bu iki doğrunun paralel OLMADIĞINI gösterir?",
+"o": [
+"Aynı köşedeki komşu iki açı: $70^\\circ$ ve $110^\\circ$",
+"İç ters iki açı: $70^\\circ$ ve $110^\\circ$",
+"Dış ters iki açı: $115^\\circ$ ve $115^\\circ$",
+"Yöndeş iki açı: $90^\\circ$ ve $90^\\circ$"
+],
+"c": 1,
+"a": "Paralel doğrularda iç ters açılar eş olmalıdır; $70^\\circ$ ile $110^\\circ$ eş değildir. Bir köşedeki komşu açılar ise her durumda bütünlerdir, paralellik hakkında bilgi vermez."
+},
+{
+"id": "6-0434",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekildeki makaslı asansörde platform zemine paraleldir ve kollar düzdür. Bir kolun zeminle yaptığı açı şekilde verilmiştir. Aynı kolun platformla yaptığı $x$ açısı kaç derecedir?",
+"o": [
+"$55^\\circ$",
+"$145^\\circ$",
+"$35^\\circ$",
+"$70^\\circ$"
+],
+"c": 1,
+"a": "Kolun platformla diğer yanda yaptığı açı, verilen $35^\\circ$'lik açının iç tersidir. $x$ onun komşu bütünleridir: $180^\\circ-35^\\circ=145^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 286 181.8\"><line x1=\"24\" y1=\"145.2\" x2=\"262\" y2=\"145.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"33.2\" x2=\"262\" y2=\"33.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"145.2\" x2=\"219\" y2=\"33.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"219\" y1=\"145.2\" x2=\"59\" y2=\"33.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 78 145.2 A 19 19 0 0 0 74.6 134.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"89.5\" y=\"139.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><path d=\"M 208.3 40.7 A 13 13 0 0 0 232 33.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"226.8\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"143\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">platform</text><text x=\"143\" y=\"157.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">zemin</text></svg>"
+},
+{
+"id": "6-0435",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Bir çitte birbirine paralel iki yatay tahtayı çapraz bir çıta kesiyor. Çıta, alt tahtayla $48^\\circ$'lik bir açı yapıyor. Elif bu açının üst tahtadaki yöndeşini, sonra o yöndeş açının komşu bütünlerini, en son da bulduğu bu açının ters açısını işaretliyor. En son işaretlenen açı kaç derecedir?",
+"o": [
+"$132^\\circ$",
+"$48^\\circ$",
+"$96^\\circ$",
+"$42^\\circ$"
+],
+"c": 0,
+"a": "Yöndeş açı $48^\\circ$'dir. Komşu bütünleri $180^\\circ-48^\\circ=132^\\circ$ olur. Ters açılar eş olduğundan son açı da $132^\\circ$'dir."
+},
+{
+"id": "6-0486",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d \\parallel l$'dir. $x$ açısının ölçüsü, yazılı açının ölçüsünden yüzde kaç daha küçüktür?",
+"o": [
+"$108$",
+"$300$",
+"$25$",
+"$75$"
+],
+"c": 3,
+"a": "$x$, yazılı açının yöndeşiyle doğru açı oluşturur: $x=180^\\circ-144^\\circ=36^\\circ$. Fark $108^\\circ$'dir ve $\\dfrac{108}{144}=\\dfrac{3}{4}=\\%75$ olur.",
+"sekil": "<svg viewBox=\"-5.2 0 260 186\"><path d=\"M 173.3 53.6 A 13 13 0 0 0 149.7 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"154.7\" y=\"40.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">144°</text><path d=\"M 85.4 131.2 A 19 19 0 0 0 81.8 120\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"96.8\" y=\"125.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24.4\" y1=\"131.2\" x2=\"204.7\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"211.7,131.2 204.7,134.7 204.7,127.7\" fill=\"#141B3F\"/><polygon points=\"17.4,131.2 24.4,134.7 24.4,127.7\" fill=\"#141B3F\"/><line x1=\"24.4\" y1=\"61.2\" x2=\"204.7\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"211.7,61.2 204.7,64.7 204.7,57.7\" fill=\"#141B3F\"/><polygon points=\"17.4,61.2 24.4,64.7 24.4,57.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"162\" x2=\"205.1\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"210.8,26.3 207.2,33.2 203.1,27.6\" fill=\"#141B3F\"/><polygon points=\"18.3,166.1 26.1,164.8 21.9,159.2\" fill=\"#141B3F\"/><text x=\"220.1\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"220.1\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"225.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0487",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d \\parallel l$'dir. $x$ dar, $y$ geniş açıdır. $y$'nin derece cinsinden ölçüsü $7$'nin katı, $x$'inki ise asal sayıdır. Buna göre $x$ kaç farklı değer alabilir?",
+"o": [
+"$13$",
+"$7$",
+"$5$",
+"$4$"
+],
+"c": 2,
+"a": "$x+y=180^\\circ$'dir. $y=91,98,\\dots,175$ için $180-y$ değerlerinden asal olanlar $89$, $61$, $47$, $19$ ve $5$'tir; $5$ farklı değer vardır.",
+"sekil": "<svg viewBox=\"-36.9 0 260 186\"><path d=\"M 98.5 72.6 A 13 13 0 0 0 117.8 61.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"118\" y=\"87.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">y</text><path d=\"M 79 131.2 A 13 13 0 0 0 72.3 119.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"88.4\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"131.2\" x2=\"146.8\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"153.8,131.2 146.8,134.7 146.8,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"146.8\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"153.8,61.2 146.8,64.7 146.8,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"48.9\" y1=\"162\" x2=\"121.9\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"125.3,24.3 124.9,32.1 118.8,28.7\" fill=\"#141B3F\"/><polygon points=\"45.5,168.1 52,163.7 45.9,160.3\" fill=\"#141B3F\"/><text x=\"162.2\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"162.2\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"134.3\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0585",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $k$ doğrusu $d$ ve $l$ doğrularını kesiyor. $d$ doğrusu, $k$ ile kesiştiği nokta çevresinde döndürülerek $l$'ye paralel yapılacaktır. En az kaç derece döndürülmelidir?",
+"o": [
+"$130^\\circ$",
+"$14^\\circ$",
+"$50^\\circ$",
+"$32^\\circ$"
+],
+"c": 1,
+"a": "$d\\parallel l$ olması için yöndeş açılar eş olmalıdır. $58^\\circ$'lik açı $72^\\circ$ olmalıdır: $72^\\circ-58^\\circ=14^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 284.2 219.9\"><line x1=\"24\" y1=\"166.6\" x2=\"234\" y2=\"166.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.5\" y1=\"195.9\" x2=\"169\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"94\" x2=\"249\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 135 166.6 A 13 13 0 0 0 126 154.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"143\" y=\"155.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">72°</text><path d=\"M 166.4 65.5 A 13 13 0 0 0 157.8 56.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"172.8\" y=\"54.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">58°</text><text x=\"245.2\" y=\"166.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"260.2\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"178.8\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0841",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d$ ve $e$ doğruları paraleldir. $A$ noktası $d$, $B$ ve $C$ noktaları $e$ üzerindedir. Verilen açı ölçülerine göre $BAC$ açısının ölçüsü kaç derecedir?",
+"o": [
+"$63$",
+"$111$",
+"$69$",
+"$117$"
+],
+"c": 2,
+"a": "Paralellikten $ACB$ açısı, $A$'daki $63^\\circ$'lik açıya iç ters açı olarak eştir. $BAC=180-48-63=69$ derecedir.",
+"sekil": "<svg viewBox=\"0 0 272 166.4\"><line x1=\"154.2\" y1=\"33.2\" x2=\"66\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.2\" y1=\"33.2\" x2=\"204.2\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 85 131.2 A 19 19 0 0 0 78.7 117.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"95.2\" y=\"122.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text><path d=\"M 160.1 44.8 A 13 13 0 0 0 167.2 33.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"176.4\" y=\"50.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">63°</text><line x1=\"24\" y1=\"33.2\" x2=\"248\" y2=\"33.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,33.2 248,36.7 248,29.7\" fill=\"#141B3F\"/><polygon points=\"17,33.2 24,36.7 24,29.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"131.2\" x2=\"248\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,131.2 248,134.7 248,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><text x=\"154.2\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"66\" y=\"142.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"204.2\" y=\"142.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"28.2\" y=\"23.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"28.2\" y=\"121.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">e</text></svg>"
+},
+{
+"id": "6-0844",
+"konu": "6.6.1",
+"zorluk": 2,
+"s": "Şekilde $d \\parallel l$ olup $k$ doğrusu bu doğruları kesmektedir. $l$ üzerinde oluşan dar açı ile geniş açının derece cinsinden ölçülerinin en büyük ortak böleni kaçtır?",
+"o": [
+"$6$",
+"$48$",
+"$4$",
+"$12$"
+],
+"c": 3,
+"a": "Paralellikten $l$ üzerindeki dar açı $48^\\circ$, geniş açı $180-48=132$ derecedir. $48=12\\cdot4$ ve $132=12\\cdot11$ olduğundan en büyük ortak bölen $12$'dir.",
+"sekil": "<svg viewBox=\"-24.8 0 260 186\"><path d=\"M 148 61.2 A 19 19 0 0 0 141.7 47.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"158.3\" y=\"52.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text><line x1=\"24\" y1=\"131.2\" x2=\"171\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"178,131.2 171,134.7 171,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"171\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"178,61.2 171,64.7 171,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"38.3\" y1=\"162\" x2=\"156.8\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"161.4,25.2 159.4,32.7 154.2,28.1\" fill=\"#141B3F\"/><polygon points=\"33.6,167.2 40.9,164.3 35.7,159.7\" fill=\"#141B3F\"/><text x=\"186.4\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"186.4\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"172.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>"
+},
+{
+"id": "6-0332",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d \\parallel l$'dir. $APB$ açısının ölçüsü olan $x$ kaç derecedir?",
+"o": [
+"$99^\\circ$",
+"$81^\\circ$",
+"$13^\\circ$",
+"$279^\\circ$"
+],
+"c": 1,
+"a": "Köşeden $d$'ye paralel çizilir. $x$ açısı iki parçaya ayrılır; iç ters açılardan $x=34^\\circ+47^\\circ=81^\\circ$ olur.",
+"sekil": "<svg viewBox=\"0 0 276.2 189.5\"><line x1=\"52\" y1=\"22\" x2=\"156.5\" y2=\"92.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"156.5\" y1=\"92.5\" x2=\"91.6\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 67.8 32.6 A 19 19 0 0 0 71 22\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"87.4\" y=\"36.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">34°</text><path d=\"M 110.6 162 A 19 19 0 0 0 104.6 148.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"121\" y=\"153.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">47°</text><path d=\"M 145.7 85.2 A 13 13 0 0 0 147.6 102\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"130.6\" y=\"99.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"22\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,22 234,25.5 234,18.5\" fill=\"#141B3F\"/><polygon points=\"17,22 24,25.5 24,18.5\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"162\" x2=\"234\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,162 234,165.5 234,158.5\" fill=\"#141B3F\"/><polygon points=\"17,162 24,165.5 24,158.5\" fill=\"#141B3F\"/><circle cx=\"52\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"156.5\" cy=\"92.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"166.5\" y=\"87.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"91.6\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"81.6\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"252.2\" y=\"25.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"252.2\" y=\"165.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text></svg>"
+},
+{
+"id": "6-0333",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d \\parallel l$'dir. $BP$ doğru parçasının $l$ doğrusuyla yaptığı $x$ açısı kaç derecedir?",
+"o": [
+"$113^\\circ$",
+"$67^\\circ$",
+"$85^\\circ$",
+"$57^\\circ$"
+],
+"c": 0,
+"a": "Köşeden $d$'ye paralel çizilir. Alt parça $95^\\circ-28^\\circ=67^\\circ$ olur ve alttaki dar açıya eşittir. $x=180^\\circ-67^\\circ=113^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 276.2 189.5\"><line x1=\"52\" y1=\"22\" x2=\"163.3\" y2=\"81.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.3\" y1=\"81.1\" x2=\"128.9\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 68.8 30.9 A 19 19 0 0 0 71 22\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"87.9\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">28°</text><path d=\"M 134 150 A 13 13 0 0 0 115.9 162\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"114.6\" y=\"144.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 151.8 75 A 13 13 0 0 0 158.2 93.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"138.7\" y=\"93.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">95°</text><line x1=\"24\" y1=\"22\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,22 234,25.5 234,18.5\" fill=\"#141B3F\"/><polygon points=\"17,22 24,25.5 24,18.5\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"162\" x2=\"234\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,162 234,165.5 234,158.5\" fill=\"#141B3F\"/><polygon points=\"17,162 24,165.5 24,158.5\" fill=\"#141B3F\"/><circle cx=\"52\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"163.3\" cy=\"81.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"173.3\" y=\"76.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"128.9\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118.9\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"252.2\" y=\"25.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"252.2\" y=\"165.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text></svg>"
+},
+{
+"id": "6-0334",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d$, $e$ ve $f$ doğruları paraleldir. $k$ ve $m$ doğruları $e$ üzerindeki $P$ noktasında kesişiyor. $x$ açısı kaç derecedir?",
+"o": [
+"$104^\\circ$",
+"$12^\\circ$",
+"$122^\\circ$",
+"$76^\\circ$"
+],
+"c": 3,
+"a": "$P$'de, $e$ ile $k$ arasındaki açı $58^\\circ$, diğer yanda $e$ ile $m$ arasındaki açı $46^\\circ$ olur (yöndeş). $x=180^\\circ-58^\\circ-46^\\circ=76^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 290.2 229.7\"><path d=\"M 192.7 46.6 A 13 13 0 0 0 186.6 35.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"202.5\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">58°</text><path d=\"M 190.4 173 A 19 19 0 0 0 184.6 186.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"174.1\" y=\"178.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">46°</text><path d=\"M 142.9 105.6 A 13 13 0 0 0 127 107.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"133.3\" y=\"94.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"24\" y1=\"46.6\" x2=\"248\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,46.6 248,50.1 248,43.1\" fill=\"#141B3F\"/><polygon points=\"17,46.6 24,50.1 24,43.1\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"116.6\" x2=\"248\" y2=\"116.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,116.6 248,120.1 248,113.1\" fill=\"#141B3F\"/><polygon points=\"17,116.6 24,120.1 24,113.1\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"186.6\" x2=\"248\" y2=\"186.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"255,186.6 248,190.1 248,183.1\" fill=\"#141B3F\"/><polygon points=\"17,186.6 24,190.1 24,183.1\" fill=\"#141B3F\"/><line x1=\"80.4\" y1=\"205.7\" x2=\"191.6\" y2=\"27.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"195.3,21.7 194.6,29.5 188.7,25.7\" fill=\"#141B3F\"/><polygon points=\"76.7,211.6 83.3,207.5 77.4,203.8\" fill=\"#141B3F\"/><line x1=\"218.7\" y1=\"202.2\" x2=\"53.3\" y2=\"31\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"48.5,26 55.8,28.6 50.8,33.5\" fill=\"#141B3F\"/><polygon points=\"223.5,207.3 221.2,199.8 216.2,204.7\" fill=\"#141B3F\"/><text x=\"266.2\" y=\"50.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"266.2\" y=\"120.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">e</text><text x=\"266.2\" y=\"190.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f</text><text x=\"198.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text><text x=\"46.3\" y=\"25.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m</text><text x=\"136\" y=\"134.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">P</text></svg>"
+},
+{
+"id": "6-0335",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d \\parallel l$ olup $A$ ile $B$ noktaları $P$ ve $Q$ köşelerinden geçen kırık bir çizgiyle birleştirilmiştir. $x$ açısı kaç derecedir?",
+"o": [
+"$78^\\circ$",
+"$128^\\circ$",
+"$66^\\circ$",
+"$103^\\circ$"
+],
+"c": 0,
+"a": "İki köşeden $d$'ye paralel çizilir. Orta parçanın yatayla açısı $62^\\circ-25^\\circ=37^\\circ$ olur. $x=37^\\circ+41^\\circ=78^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 276.2 208.4\"><line x1=\"52\" y1=\"22\" x2=\"166.2\" y2=\"75.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"166.2\" y1=\"75.3\" x2=\"99.1\" y2=\"125.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"99.1\" y1=\"125.8\" x2=\"162.5\" y2=\"180.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 69.2 30 A 19 19 0 0 0 71 22\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"88.1\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25°</text><path d=\"M 154.4 69.8 A 13 13 0 0 0 155.8 83.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"140.3\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">62°</text><path d=\"M 108.9 134.3 A 13 13 0 0 0 109.5 118\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"125.1\" y=\"130.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 148.2 168.4 A 19 19 0 0 0 143.5 180.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"132.5\" y=\"173.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">41°</text><line x1=\"24\" y1=\"22\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,22 234,25.5 234,18.5\" fill=\"#141B3F\"/><polygon points=\"17,22 24,25.5 24,18.5\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"180.9\" x2=\"234\" y2=\"180.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"241,180.9 234,184.4 234,177.4\" fill=\"#141B3F\"/><polygon points=\"17,180.9 24,184.4 24,177.4\" fill=\"#141B3F\"/><circle cx=\"52\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"166.2\" cy=\"75.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"176.2\" y=\"70.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"99.1\" cy=\"125.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.1\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Q</text><circle cx=\"162.5\" cy=\"180.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"172.5\" y=\"194.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"252.2\" y=\"25.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"252.2\" y=\"184.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text></svg>"
+},
+{
+"id": "6-0436",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde birbirine paralel iki ayna arasında bir ışın yansıyor. Işın bir aynaya hangi açıyla gelirse o aynadan aynı açıyla ayrılır (açılar ayna ile ışın arasında ölçülür). Buna göre $x$ kaç derecedir?",
+"o": [
+"$35^\\circ$",
+"$110^\\circ$",
+"$55^\\circ$",
+"$70^\\circ$"
+],
+"c": 2,
+"a": "Üst aynada ışın parçaları arasındaki açı $70^\\circ$ ise ayna ile yapılan eş açıların her biri $(180^\\circ-70^\\circ)\\div2=55^\\circ$'dir. Aynalar paralel olduğundan iç ters açılar eştir; alt aynada da $55^\\circ$ oluşur, $x=55^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 300 158\"><line x1=\"24\" y1=\"134\" x2=\"276\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"276\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"32.4\" y1=\"134\" x2=\"110.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"110.8\" y1=\"22\" x2=\"189.2\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.2\" y1=\"134\" x2=\"267.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 103.4 32.6 A 13 13 0 0 0 118.3 32.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"110.8\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><path d=\"M 202.2 134 A 13 13 0 0 0 196.7 123.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"212.3\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text></svg>"
+},
+{
+"id": "6-0437",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d \\parallel l$'dir. $A$ noktası $d$, $B$ noktası $l$ üzerinde, $P$ noktası ise paralel doğruların dışındadır. $APB$ açısının ölçüsü olan $x$ kaç derecedir?",
+"o": [
+"$95^\\circ$",
+"$30^\\circ$",
+"$85^\\circ$",
+"$35^\\circ$"
+],
+"c": 3,
+"a": "$P$'den $d$'ye paralel çizelim. $PB$ bu doğruyla yöndeş açıdan $65^\\circ$, $PA$ ise $30^\\circ$ yapar. İki açı aynı tarafta iç içe olduğundan $x=65^\\circ-30^\\circ=35^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 281.8 200\"><line x1=\"24\" y1=\"92\" x2=\"248\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"176\" x2=\"248\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"22\" x2=\"84.8\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"22\" x2=\"134.2\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 103.8 92 A 19 19 0 0 0 101.2 82.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"120.5\" y=\"86.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30°</text><path d=\"M 147.2 176 A 13 13 0 0 0 139.7 164.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"156.1\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">65°</text><path d=\"M 189.5 31.5 A 19 19 0 0 0 198 39.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"184.4\" y=\"49.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><circle cx=\"206\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"84.8\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"74.8\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"134.2\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"124.2\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"24\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"248\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"248\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"257.8\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"257.8\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text></svg>"
+},
+{
+"id": "6-0488",
+"konu": "6.6.1",
+"zorluk": 3,
+"s": "Şekilde $d \\parallel l$'dir. $k$ ve $m$ kesenlerinin oluşturduğu toplam $16$ açının ölçüleri bir veri grubu yapılıyor. Bu grubun açıklığı $110$ olduğuna göre $x$ kaç derecedir?",
+"o": [
+"$70$",
+"$2$",
+"$145$",
+"$35$"
+],
+"c": 3,
+"a": "$k$'deki ölçüler $68^\\circ$ ve $112^\\circ$'dir; aralarındaki fark $44$'tür. Açıklık $110$ ise en küçük $x$, en büyük $180^\\circ-x$ olmalıdır. $180-110=70$ ve $70:2=35$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 312.6 186\"><path d=\"M 244.2 61.2 A 13 13 0 0 0 236.1 49.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"252.8\" y=\"50.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">68°</text><path d=\"M 159.4 120.3 A 19 19 0 0 0 156 131.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"139.7\" y=\"124.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><line x1=\"33\" y1=\"131.2\" x2=\"273.2\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"280.2,131.2 273.2,134.7 273.2,127.7\" fill=\"#141B3F\"/><polygon points=\"26,131.2 33,134.7 33,127.7\" fill=\"#141B3F\"/><line x1=\"33\" y1=\"61.2\" x2=\"273.2\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"280.2,61.2 273.2,64.7 273.2,57.7\" fill=\"#141B3F\"/><polygon points=\"26,61.2 33,64.7 33,57.7\" fill=\"#141B3F\"/><line x1=\"190.5\" y1=\"162\" x2=\"243.7\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"246.3,23.9 246.9,31.7 240.4,29.1\" fill=\"#141B3F\"/><polygon points=\"187.9,168.5 193.8,163.3 187.3,160.7\" fill=\"#141B3F\"/><line x1=\"218.9\" y1=\"162\" x2=\"31\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"25.3,26.4 33,27.5 29,33.3\" fill=\"#141B3F\"/><polygon points=\"224.7,166 220.9,159.1 216.9,164.9\" fill=\"#141B3F\"/><text x=\"288.6\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"288.6\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"254.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text><text x=\"24\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m</text></svg>"
+}
+]

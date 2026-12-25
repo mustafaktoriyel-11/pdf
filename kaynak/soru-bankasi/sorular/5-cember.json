@@ -1,0 +1,367 @@
+[
+{
+"id": "5-0085",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Çemberin merkezini, çember üzerindeki bir noktaya birleştiren doğru parçasına ne denir?",
+"o": [
+"Çap",
+"Yarıçap",
+"Merkez",
+"Çevre"
+],
+"c": 1,
+"a": "Merkezle çember üzerindeki herhangi bir noktayı birleştiren doğru parçası yarıçaptır."
+},
+{
+"id": "5-0086",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Yarıçapı $6$ cm olan bir çemberin çapı kaç cm'dir?",
+"o": [
+"$3$",
+"$6$",
+"$12$",
+"$36$"
+],
+"c": 2,
+"a": "Çap, yarıçapın iki katıdır. $2\\cdot6=12$ cm olur."
+},
+{
+"id": "5-0087",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Çapı $30$ cm olan yuvarlak bir pizzanın yarıçapı kaç cm'dir?",
+"o": [
+"$15$",
+"$60$",
+"$30$",
+"$10$"
+],
+"c": 0,
+"a": "Yarıçap, çapın yarısıdır. $30\\div2=15$ cm bulunur."
+},
+{
+"id": "5-0088",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Şekilde $O$ merkezli çemberin üzerinde $A$ ve $B$ noktaları vardır. $|OA|=6$ cm ise $|OB|$ kaç cm'dir?",
+"o": [
+"$3$",
+"$6$",
+"$12$",
+"Hesaplanamaz"
+],
+"c": 1,
+"a": "$[OA]$ ve $[OB]$ aynı çemberin yarıçaplarıdır. Aynı çemberin yarıçapları eşit olduğundan $|OB|=6$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"120\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"65\" x2=\"165.3\" y2=\"43.9\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"65\" x2=\"81.7\" y2=\"32.9\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"165.3\" cy=\"43.9\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"81.7\" cy=\"32.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122\" y=\"81\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><text x=\"173.3\" y=\"39.9\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">A</text><text x=\"73.7\" y=\"28.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">B</text><text x=\"144.7\" y=\"70.4\" font-size=\"10\" text-anchor=\"start\" fill=\"#FF8A1F\" font-weight=\"bold\">6 cm</text></svg>"
+},
+{
+"id": "5-0197",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Bir çemberin üç yarıçapının uzunlukları toplamı $27$ cm'dir. Bu çemberin çapı kaç cm'dir?",
+"o": [
+"$9$",
+"$18$",
+"$27$",
+"$54$"
+],
+"c": 1,
+"a": "Bir çemberin bütün yarıçapları eşittir. Yarıçap $27\\div3=9$ cm'dir. Çap, yarıçapın $2$ katıdır; $2\\cdot9=18$ cm."
+},
+{
+"id": "5-0198",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "Şekilde $O$ merkezli çemberin üzerinde $A$, $B$ ve $C$ noktaları vardır. $|OB|+|OC|$ kaç cm'dir?",
+"o": [
+"$14$",
+"$7$",
+"$21$",
+"$49$"
+],
+"c": 0,
+"a": "$[OA]$, $[OB]$ ve $[OC]$ aynı çemberin yarıçaplarıdır; hepsi eşittir. $|OB|=|OC|=7$ cm olduğundan toplam $7+7=14$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 188 186\"><line x1=\"94\" y1=\"92\" x2=\"164\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"92\" x2=\"49\" y2=\"38.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"92\" x2=\"70.1\" y2=\"157.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"92\" r=\"70\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"164\" cy=\"92\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"49\" cy=\"38.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39\" y=\"33.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"70.1\" cy=\"157.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"60.1\" y=\"171.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"129\" y=\"82.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text></svg>"
+},
+{
+"id": "5-0199",
+"konu": "5.3.7",
+"zorluk": 1,
+"s": "$O$ merkezli bir çemberin çapı $12$ cm'dir. $K$, $L$, $M$ ve $N$ noktalarının $O$'ya uzaklıkları sırasıyla $12$ cm, $6$ cm, $18$ cm ve $3$ cm'dir. Bu noktalardan hangisi çemberin üzerindedir?",
+"o": [
+"$L$ noktası",
+"$N$ noktası",
+"$K$ noktası",
+"$M$ noktası"
+],
+"c": 0,
+"a": "Çember üzerindeki her nokta merkeze yarıçap kadar uzaktır. Yarıçap, çapın yarısıdır: $12\\div2=6$ cm. Merkeze $6$ cm uzaklıktaki nokta $L$'dir."
+},
+{
+"id": "5-0089",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. $|AB|=5$ cm'dir ve çemberler $C$ noktasında kesişmektedir. $ABC$ üçgeni kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"İkizkenar üçgen",
+"Çeşitkenar üçgen",
+"Eşkenar üçgen",
+"Dik üçgen"
+],
+"c": 2,
+"a": "$|AC|$ ve $|BC|$ birer yarıçaptır, yani $5$ cm'dir. $|AB|=5$ cm olduğundan üç kenar da eşittir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"95\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"145\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><polygon points=\"95,65 145,65 120,21.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"95\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"120\" cy=\"21.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89\" y=\"79\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">A</text><text x=\"151\" y=\"79\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">B</text><text x=\"120\" y=\"15.7\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">C</text></svg>"
+},
+{
+"id": "5-0090",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. $|AB|=8$ cm'dir ve çemberler $C$ noktasında kesişmektedir. $ABC$ üçgeni kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"Eşkenar üçgen",
+"İkizkenar üçgen",
+"Çeşitkenar üçgen",
+"Dik üçgen"
+],
+"c": 1,
+"a": "$|AC|=|BC|=5$ cm'dir, $|AB|=8$ cm'dir. İki kenar eşit, biri farklı olduğundan üçgen ikizkenardır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><polygon points=\"80,65 160,65 120,35\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"80\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"160\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"120\" cy=\"35\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"74\" y=\"79\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">A</text><text x=\"166\" y=\"79\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">B</text><text x=\"120\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">C</text></svg>"
+},
+{
+"id": "5-0091",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Şekilde merkezleri $A$ ve $B$ olan çemberlerin yarıçapları $4$ cm ve $6$ cm'dir. $|AB|=7$ cm'dir ve çemberler $C$ noktasında kesişmektedir. $ABC$ üçgeni kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"Eşkenar üçgen",
+"Çeşitkenar üçgen",
+"İkizkenar üçgen",
+"Dik üçgen"
+],
+"c": 1,
+"a": "Kenarlar $|AC|=4$ cm, $|BC|=6$ cm ve $|AB|=7$ cm'dir. Üçü de farklı olduğundan çeşitkenar üçgendir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"70\" cy=\"65\" r=\"40\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"140\" cy=\"65\" r=\"60\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><polygon points=\"70,65 140,65 90.7,30.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"140\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"90.7\" cy=\"30.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"64\" y=\"79\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">A</text><text x=\"146\" y=\"79\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">B</text><text x=\"90.7\" y=\"24.8\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">C</text></svg>"
+},
+{
+"id": "5-0092",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Merkezleri $A$ ve $B$ olan iki çember $C$ noktasında kesişiyor. $|AC|=|BC|$ olduğuna göre bu çemberler için ne söylenebilir?",
+"o": [
+"$A$ merkezli çemberin yarıçapı daha büyüktür.",
+"$B$ merkezli çemberin yarıçapı daha büyüktür.",
+"Yarıçapları eşittir.",
+"Yarıçaplarının toplamı $|AB|$'ye eşittir."
+],
+"c": 2,
+"a": "$[AC]$ ve $[BC]$ birer yarıçaptır. Uzunlukları eşit olduğundan iki çemberin yarıçapları eşittir."
+},
+{
+"id": "5-0093",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Kenarları $7$ cm olan bir eşkenar üçgen çizilecektir. $[AB]$ doğru parçası $7$ cm çizildikten sonra $A$ ve $B$ merkezli iki çember çizilerek kesişim noktası $C$ bulunacaktır. Pergel açıklığı kaç cm olmalıdır?",
+"o": [
+"$14$",
+"$5$",
+"$7$",
+"$6$"
+],
+"c": 2,
+"a": "$|AC|=|BC|=|AB|=7$ cm olmalıdır. $|AC|$ ve $|BC|$ yarıçap olduğundan pergel $7$ cm açılır."
+},
+{
+"id": "5-0095",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Bir çemberin merkezinden çember üzerindeki noktalara kaç farklı yarıçap çizilebilir?",
+"o": [
+"$1$",
+"$2$",
+"Sonsuz tane",
+"$4$"
+],
+"c": 2,
+"a": "Çemberin merkezini çember üzerindeki her noktaya birleştirebiliriz. Çember üzerinde sonsuz nokta olduğundan sonsuz yarıçap vardır."
+},
+{
+"id": "5-0098",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Yarıçapı $4$ cm olan çemberin çapı, yarıçapı $3$ cm olan çemberin çapından kaç cm fazladır?",
+"o": [
+"$1$",
+"$4$",
+"$2$",
+"$7$"
+],
+"c": 2,
+"a": "Çaplar $2\\cdot4=8$ cm ve $2\\cdot3=6$ cm'dir. Fark $8-6=2$ cm'dir."
+},
+{
+"id": "5-0200",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Yarıçapları eşit olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ noktasında kesişmektedir. Şekildeki uzunluklara göre $ABC$ üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$15$",
+"$18$",
+"$21$",
+"$12$"
+],
+"c": 2,
+"a": "$|AC|$ ve $|BC|$ yarıçaptır; çemberlerin yarıçapları eşit olduğundan $|BC|=6$ cm'dir. Çevre $9+6+6=21$ cm.",
+"sekil": "<svg viewBox=\"0 0 268.5 172\"><line x1=\"87\" y1=\"85\" x2=\"181.5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"85\" x2=\"134.2\" y2=\"43.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.5\" y1=\"85\" x2=\"134.2\" y2=\"43.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"85\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"181.5\" cy=\"85\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"181.5\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.5\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"134.2\" cy=\"43.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"144.2\" y=\"38.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"134.2\" y=\"96.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9 cm</text><text x=\"99.4\" y=\"57.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text></svg>"
+},
+{
+"id": "5-0201",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "$A$ merkezli çemberin yarıçapı $5$ cm, $B$ merkezli çemberin yarıçapı $6$ cm'dir. Çemberler $C$ noktasında kesişmektedir. $ABC$ üçgeninin çevresi $18$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$11$",
+"$12$",
+"$13$",
+"$7$"
+],
+"c": 3,
+"a": "$C$ her iki çember üzerinde olduğundan $|AC|=5$ cm ve $|BC|=6$ cm'dir. İkisi $11$ cm eder. $|AB|=18-11=7$ cm.",
+"sekil": "<svg viewBox=\"0 0 274.8 197.2\"><line x1=\"87\" y1=\"97.6\" x2=\"175.2\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"97.6\" x2=\"121.2\" y2=\"44.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"175.2\" y1=\"97.6\" x2=\"121.2\" y2=\"44.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"97.6\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"175.2\" cy=\"97.6\" r=\"75.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"175.2\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"185.2\" y=\"111.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"121.2\" cy=\"44.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"111.2\" y=\"39.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "5-0202",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Yarıçapları $7$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ ve $D$ noktalarında kesişmektedir ve $|AB|=7$ cm'dir. $ABC$ ve $ABD$ üçgenlerinin çevreleri toplamı kaç cm'dir?",
+"o": [
+"$42$",
+"$28$",
+"$35$",
+"$21$"
+],
+"c": 0,
+"a": "$ABC$ üçgeninin üç kenarı da $7$ cm'dir; çevresi $21$ cm. $ABD$ de aynıdır. Toplam $21+21=42$ cm.",
+"sekil": "<svg viewBox=\"0 0 224.4 163.6\"><line x1=\"82.8\" y1=\"80.8\" x2=\"141.6\" y2=\"80.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.8\" y1=\"80.8\" x2=\"112.2\" y2=\"29.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"141.6\" y1=\"80.8\" x2=\"112.2\" y2=\"29.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.8\" y1=\"80.8\" x2=\"112.2\" y2=\"131.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"141.6\" y1=\"80.8\" x2=\"112.2\" y2=\"131.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"82.8\" cy=\"80.8\" r=\"58.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"141.6\" cy=\"80.8\" r=\"58.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"82.8\" cy=\"80.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"72.8\" y=\"75.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"141.6\" cy=\"80.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"151.6\" y=\"75.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"112.2\" cy=\"29.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.2\" y=\"24.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"112.2\" cy=\"131.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.2\" y=\"145.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "5-0203",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "$A$ ve $B$ merkezli çemberler $C$ ve $D$ noktalarında kesişmektedir. Şekildeki uzunluklara göre $ACBD$ dörtgeninin çevresi kaç cm'dir?",
+"o": [
+"$30$",
+"$24$",
+"$15$",
+"$36$"
+],
+"c": 0,
+"a": "$D$ de $A$ merkezli çemberin üzerindedir; $|AD|=|AC|=6$ cm. Benzer olarak $|BC|=|BD|=9$ cm. Çevre $6+9+9+6=30$ cm.",
+"sekil": "<svg viewBox=\"0 0 258 197.2\"><line x1=\"74.4\" y1=\"97.6\" x2=\"97.5\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"52.8\" x2=\"158.4\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.4\" y1=\"97.6\" x2=\"97.5\" y2=\"142.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"142.4\" x2=\"74.4\" y2=\"97.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"74.4\" cy=\"97.6\" r=\"50.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"158.4\" cy=\"97.6\" r=\"75.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"74.4\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"64.4\" y=\"92.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"158.4\" cy=\"97.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"168.4\" y=\"92.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"97.5\" cy=\"52.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"47.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"97.5\" cy=\"142.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"156.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"73.4\" y=\"68.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"140.5\" y=\"127\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9 cm</text></svg>"
+},
+{
+"id": "5-0204",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Merkezleri $A$ ve $B$ olan iki çember $C$ noktasında kesişmektedir. $|AC|=|BC|$ ve şekildeki $|AB|$ uzunluğuna göre $ABC$ üçgeninin çevresi $30$ cm'dir. $A$ merkezli çemberin yarıçapı kaç cm'dir?",
+"o": [
+"$6$",
+"$15$",
+"$9$",
+"$18$"
+],
+"c": 2,
+"a": "Çevre $30$ cm ve $|AB|=12$ cm olduğundan $|AC|+|BC|=18$ cm'dir. İkisi eşit olduğundan her biri $9$ cm'dir. $|AC|$ yarıçaptır; yarıçap $9$ cm.",
+"sekil": "<svg viewBox=\"0 0 258 172\"><line x1=\"87\" y1=\"85\" x2=\"171\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"85\" x2=\"129\" y2=\"38\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"85\" x2=\"129\" y2=\"38\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"85\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"171\" cy=\"85\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"171\" cy=\"85\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"129\" cy=\"38\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"139\" y=\"33\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"129\" y=\"96.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12 cm</text></svg>"
+},
+{
+"id": "5-0778",
+"konu": "5.3.7",
+"zorluk": 2,
+"s": "Şekilde yarıçapları $4$ cm olan eş çemberler yan yana birbirine değmekte, dikdörtgenin kenarlarına da dokunmaktadır. Dikdörtgenin çevresi kaç santimetredir?",
+"o": [
+"$32$",
+"$48$",
+"$40$",
+"$64$"
+],
+"c": 3,
+"a": "Çap $8$ cm'dir. Uzun kenar $3\\times 8=24$ cm, kısa kenar $8$ cm olur. Çevre $24+8+24+8=64$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 258 116\"><line x1=\"24\" y1=\"92\" x2=\"234\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"92\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"59\" cy=\"57\" r=\"35\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"129\" cy=\"57\" r=\"35\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"199\" cy=\"57\" r=\"35\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/></svg>"
+},
+{
+"id": "5-0094",
+"konu": "5.3.7",
+"zorluk": 3,
+"s": "$O$ merkezli, yarıçapı $6$ cm olan çemberin üzerinde $A$ ve $B$ noktaları $|AB|=6$ cm olacak biçimde alınmıştır. $OAB$ üçgeni kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"Çeşitkenar üçgen",
+"Dik üçgen",
+"Eşkenar üçgen",
+"Geniş açılı üçgen"
+],
+"c": 2,
+"a": "$|OA|$ ve $|OB|$ yarıçap olduğundan $6$ cm'dir. $|AB|=6$ cm de verildiğinden üç kenar eşittir.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"120\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.6\"/><polygon points=\"120,65 165.3,43.9 124.4,15.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"165.3\" cy=\"43.9\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"124.4\" cy=\"15.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"120\" y=\"81\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">O</text><text x=\"173.3\" y=\"47.9\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">A</text><text x=\"124.4\" y=\"8.2\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">B</text></svg>"
+},
+{
+"id": "5-0096",
+"konu": "5.3.7",
+"zorluk": 3,
+"s": "Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ ve $D$ noktalarında kesişmektedir. $ACBD$ dörtgeninin çevresi kaç cm'dir?",
+"o": [
+"$10$",
+"$20$",
+"$16$",
+"$26$"
+],
+"c": 1,
+"a": "$[AC],[CB],[BD],[DA]$ birer yarıçaptır ve hepsi $5$ cm'dir. Çevre $4\\cdot5=20$ cm olur.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><circle cx=\"90\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><polygon points=\"90,65 120,25 150,65 120,105\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.8\"/><circle cx=\"90\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"150\" cy=\"65\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"120\" cy=\"25\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"120\" cy=\"105\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"69\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">A</text><text x=\"156\" y=\"69\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">B</text><text x=\"120\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">C</text><text x=\"120\" y=\"119\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">D</text></svg>"
+},
+{
+"id": "5-0097",
+"konu": "5.3.7",
+"zorluk": 3,
+"s": "Merkezleri $A$ ve $B$ olan çemberlerin yarıçapları $4$ cm ve $9$ cm'dir. $|AB|=9$ cm'dir ve çemberler $C$ noktasında kesişmektedir. $ABC$ üçgeni kenar uzunluklarına göre hangi türdendir?",
+"o": [
+"İkizkenar üçgen",
+"Eşkenar üçgen",
+"Çeşitkenar üçgen",
+"Dik üçgen"
+],
+"c": 0,
+"a": "$|AC|=4$ cm, $|BC|=9$ cm ve $|AB|=9$ cm'dir. İki kenarı eşit ($|BC|=|AB|$) olduğundan üçgen ikizkenardır."
+},
+{
+"id": "5-0205",
+"konu": "5.3.7",
+"zorluk": 3,
+"s": "Merkezleri $A$ ve $B$ olan iki çember, $C$ ve $D$ noktalarında kesişmektedir. Aşağıdakilerden hangisi her zaman doğrudur?",
+"o": [
+"$|AC|=|BC|$",
+"$|AC|=|AD|$",
+"$|AC|=|AB|$",
+"$|AB|=|CD|$"
+],
+"c": 1,
+"a": "$C$ ve $D$ noktalarının ikisi de $A$ merkezli çemberin üzerindedir. Merkeze eşit uzaklıkta olduklarından $|AC|=|AD|$ olur. Diğer eşitlikler yalnızca bazı çemberlerde doğrudur.",
+"sekil": "<svg viewBox=\"0 0 274.8 222.4\"><line x1=\"87\" y1=\"110.2\" x2=\"162.6\" y2=\"110.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"110.2\" x2=\"99.6\" y2=\"48.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.6\" y1=\"110.2\" x2=\"99.6\" y2=\"48.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"110.2\" x2=\"99.6\" y2=\"171.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.6\" y1=\"110.2\" x2=\"99.6\" y2=\"171.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"110.2\" r=\"63\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"162.6\" cy=\"110.2\" r=\"88.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"110.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"105.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"162.6\" cy=\"110.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"172.6\" y=\"105.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"99.6\" cy=\"48.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.6\" y=\"43.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"99.6\" cy=\"171.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"89.6\" y=\"185.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "5-0206",
+"konu": "5.3.7",
+"zorluk": 3,
+"s": "İki çemberden her biri, diğerinin merkezinden geçmektedir. Çemberlerin merkezleri $A$ ve $B$, kesişim noktaları $C$ ve $D$'dir. $|AC|+|BC|+|AD|+|BD|=36$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$9$",
+"$12$",
+"$18$",
+"$72$"
+],
+"c": 0,
+"a": "$A$ merkezli çember $B$'den, $B$ merkezli çember $A$'dan geçer. Bu yüzden iki yarıçap da $|AB|$'ye eşittir. Verilen dört uzunluk yarıçaptır: $4\\cdot|AB|=36$, $|AB|=9$ cm.",
+"sekil": "<svg viewBox=\"0 0 255.9 184.6\"><line x1=\"93.3\" y1=\"91.3\" x2=\"162.6\" y2=\"91.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.3\" y1=\"91.3\" x2=\"128\" y2=\"31.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.6\" y1=\"91.3\" x2=\"128\" y2=\"31.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.3\" y1=\"91.3\" x2=\"128\" y2=\"151.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.6\" y1=\"91.3\" x2=\"128\" y2=\"151.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"93.3\" cy=\"91.3\" r=\"69.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"162.6\" cy=\"91.3\" r=\"69.3\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"93.3\" cy=\"91.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"83.3\" y=\"86.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"162.6\" cy=\"91.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"172.6\" y=\"86.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"128\" cy=\"31.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"138\" y=\"26.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"128\" cy=\"151.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"138\" y=\"165.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+}
+]

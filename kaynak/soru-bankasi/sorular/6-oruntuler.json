@@ -1,0 +1,602 @@
+[
+{
+"id": "6-0596",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Bir sayı örüntüsünde adım numarası $n$ olmak üzere kural $6n-2$'dir. Bu örüntünün $9.$ adımındaki sayı kaçtır?",
+"o": [
+"$42$",
+"$13$",
+"$52$",
+"$54$"
+],
+"c": 2,
+"a": "Adım numarası yerine $9$ yazılır: $6\\cdot9-2=54-2=52$."
+},
+{
+"id": "6-0597",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Bir sayı örüntüsünün $1.$ adımındaki sayı $58$'dir. Her adımdaki sayı, bir önceki adımdakinden $7$ eksiktir. $5.$ adımdaki sayı kaçtır?",
+"o": [
+"$23$",
+"$35$",
+"$86$",
+"$30$"
+],
+"c": 3,
+"a": "$1.$ adımdan $5.$ adıma $4$ kez $7$ azalır: $58-28=30$."
+},
+{
+"id": "6-0598",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Tablo, sabit artan bir sayı örüntüsünün bazı adımlarını göstermektedir. Soru işaretinin yerine hangi sayı gelmelidir?",
+"o": [
+"$24$",
+"$20$",
+"$34$",
+"$29$"
+],
+"c": 3,
+"a": "Her adımda sayı $3$ artıyor. $4.$ adımdan $8.$ adıma $4$ artış vardır: $17+4\\cdot3=29$.",
+"sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım numarası</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "6-0599",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Adım numarası $n$ olmak üzere kuralı $4n+3$ olan sayı örüntüsünün ilk üç adımı aşağıdakilerden hangisidir?",
+"o": [
+"$3$, $7$, $11$",
+"$4$, $8$, $12$",
+"$7$, $11$, $15$",
+"$7$, $10$, $13$"
+],
+"c": 2,
+"a": "$n$ yerine sırayla $1$, $2$, $3$ yazılır: $4\\cdot1+3=7$, $4\\cdot2+3=11$, $4\\cdot3+3=15$."
+},
+{
+"id": "6-0606",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Şekilde eş kare karolarla yapılan bir örüntünün ilk üç adımı verilmiştir. Örüntü aynı biçimde sürerse $7.$ adımda kaç karo kullanılır?",
+"o": [
+"$15$",
+"$21$",
+"$14$",
+"$9$"
+],
+"c": 0,
+"a": "Karo sayıları $3$, $5$, $7$ olup her adımda $2$ artar. Kural $2n+1$'dir: $2\\cdot7+1=15$.",
+"sekil": "<svg viewBox=\"0 0 293 141.8\"><line x1=\"24\" y1=\"102.4\" x2=\"24\" y2=\"62.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"102.4\" x2=\"64.2\" y2=\"102.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"82.3\" x2=\"64.2\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"62.2\" x2=\"44\" y2=\"62.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"102.4\" x2=\"44\" y2=\"62.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"64.2\" y1=\"102.4\" x2=\"64.2\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.2\" y1=\"102.4\" x2=\"96.2\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.2\" y1=\"102.4\" x2=\"156.6\" y2=\"102.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.2\" y1=\"82.3\" x2=\"156.6\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.2\" y1=\"62.2\" x2=\"116.4\" y2=\"62.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.2\" y1=\"42.2\" x2=\"116.4\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"116.4\" y1=\"102.4\" x2=\"116.4\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136.4\" y1=\"102.4\" x2=\"136.4\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"156.6\" y1=\"102.4\" x2=\"156.6\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"102.4\" x2=\"188.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"102.4\" x2=\"269\" y2=\"102.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"82.3\" x2=\"269\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"62.2\" x2=\"208.8\" y2=\"62.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"42.2\" x2=\"208.8\" y2=\"42.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"188.6\" y1=\"22\" x2=\"208.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"208.8\" y1=\"102.4\" x2=\"208.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"228.8\" y1=\"102.4\" x2=\"228.8\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"249\" y1=\"102.4\" x2=\"249\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"102.4\" x2=\"269\" y2=\"82.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"44\" y=\"117.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"126.5\" y=\"117.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"228.8\" y=\"117.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0607",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Şekilde eş karelerle oluşturulan örüntünün ilk üç adımı verilmiştir. Adım numarası $n$ olduğuna göre bir adımdaki kare sayısını veren kural hangisidir?",
+"o": [
+"$n+4$",
+"$4n+5$",
+"$5n$",
+"$4n+1$"
+],
+"c": 3,
+"a": "Ortadaki kareye her adımda dört kola birer kare eklenir. Sayılar $5$, $9$, $13$ olduğundan kural $4n+1$'dir.",
+"sekil": "<svg viewBox=\"0 0 293 160\"><line x1=\"24\" y1=\"106.4\" x2=\"24\" y2=\"92.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106.4\" x2=\"66.3\" y2=\"106.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"92.4\" x2=\"66.3\" y2=\"92.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38.1\" y1=\"120.6\" x2=\"38.1\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38.1\" y1=\"120.6\" x2=\"52.1\" y2=\"120.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"38.1\" y1=\"78.3\" x2=\"52.1\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52.1\" y1=\"120.6\" x2=\"52.1\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66.3\" y1=\"106.4\" x2=\"66.3\" y2=\"92.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"83.1\" y1=\"92.4\" x2=\"83.1\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"83.1\" y1=\"92.4\" x2=\"153.5\" y2=\"92.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"83.1\" y1=\"78.3\" x2=\"153.5\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.2\" y1=\"92.4\" x2=\"97.2\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.4\" y1=\"120.6\" x2=\"111.4\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.4\" y1=\"120.6\" x2=\"125.4\" y2=\"120.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.4\" y1=\"106.4\" x2=\"125.4\" y2=\"106.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.4\" y1=\"64.3\" x2=\"125.4\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.4\" y1=\"50.1\" x2=\"125.4\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"125.4\" y1=\"120.6\" x2=\"125.4\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"139.5\" y1=\"92.4\" x2=\"139.5\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"153.5\" y1=\"92.4\" x2=\"153.5\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.4\" y1=\"78.3\" x2=\"170.4\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.4\" y1=\"78.3\" x2=\"269\" y2=\"78.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.4\" y1=\"64.3\" x2=\"269\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"184.6\" y1=\"78.3\" x2=\"184.6\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.6\" y1=\"78.3\" x2=\"198.6\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"120.6\" x2=\"212.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"120.6\" x2=\"226.7\" y2=\"120.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"106.4\" x2=\"226.7\" y2=\"106.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"92.4\" x2=\"226.7\" y2=\"92.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"50.1\" x2=\"226.7\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"36.1\" x2=\"226.7\" y2=\"36.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.7\" y1=\"22\" x2=\"226.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"226.7\" y1=\"120.6\" x2=\"226.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"240.9\" y1=\"78.3\" x2=\"240.9\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"254.9\" y1=\"78.3\" x2=\"254.9\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"78.3\" x2=\"269\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"45.1\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"118.4\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"219.7\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0608",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Şekildeki çit örüntüsünde dikey çizgiler direk, yatay çizgiler tahtadır; iki direk arasındaki her tahta ayrı bir parçadır. $4.$ adımda direk ve tahtaların toplam sayısı kaç olur?",
+"o": [
+"$16$",
+"$13$",
+"$10$",
+"$12$"
+],
+"c": 1,
+"a": "Parça sayıları $4$, $7$, $10$ olup her adımda $1$ direk ve $2$ tahta eklenir. $4.$ adımda $10+3=13$ parça olur.",
+"sekil": "<svg viewBox=\"-5.2 0 260 128.6\"><line x1=\"24\" y1=\"89.2\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"66.8\" x2=\"46.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"44.4\" x2=\"46.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"89.2\" x2=\"46.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"89.2\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"66.8\" x2=\"102.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"44.4\" x2=\"102.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"89.2\" x2=\"102.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"66.8\" x2=\"124.8\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"44.4\" x2=\"124.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"124.8\" y1=\"89.2\" x2=\"124.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.4\" y1=\"89.2\" x2=\"158.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.4\" y1=\"66.8\" x2=\"180.8\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.4\" y1=\"44.4\" x2=\"180.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.8\" y1=\"89.2\" x2=\"180.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.8\" y1=\"66.8\" x2=\"203.2\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.8\" y1=\"44.4\" x2=\"203.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"89.2\" x2=\"203.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"66.8\" x2=\"225.6\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"203.2\" y1=\"44.4\" x2=\"225.6\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"225.6\" y1=\"89.2\" x2=\"225.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35.2\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"102.4\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"192\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0620",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Tabloda bir fidanın art arda yapılan ölçümlerdeki boyu verilmiştir. Boy aynı biçimde artarsa $6.$ ölçümde kaç metre olur?",
+"o": [
+"$1{,}5$",
+"$1{,}9$",
+"$2{,}4$",
+"$1{,}65$"
+],
+"c": 3,
+"a": "Her ölçümde $0{,}25$ m artış vardır. $1.$ ölçümden $6.$ ölçüme $5$ artış olur: $0{,}4+5\\cdot0{,}25=1{,}65$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ölçüm</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Boy (m)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,65</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,9</text></svg>"
+},
+{
+"id": "6-0756",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Şekilde dairelerle yapılan bir örüntünün ilk üç adımı verilmiştir. Örüntü aynı biçimde sürerse $16.$ adımda kaç daire olur?",
+"o": [
+"$33$",
+"$48$",
+"$32$",
+"$18$"
+],
+"c": 0,
+"a": "En altta $1$ daire ve her kolda adım numarası kadar daire vardır. $16.$ adımda $1 + 16 + 16 = 33$ daire olur.",
+"sekil": "<svg viewBox=\"0 0 270 109.7\"><circle cx=\"41.5\" cy=\"64.1\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"29.2\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"53.8\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"110.4\" cy=\"64.1\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"98.1\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"85.7\" cy=\"39.5\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"122.7\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"39.5\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"203.9\" cy=\"64.1\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"191.6\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"179.3\" cy=\"39.5\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"166.9\" cy=\"27.2\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"216.2\" cy=\"51.8\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"228.5\" cy=\"39.5\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"240.9\" cy=\"27.2\" r=\"5.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"41.5\" y=\"85.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"110.4\" y=\"85.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"203.9\" y=\"85.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0757",
+"konu": "6.5.2",
+"zorluk": 1,
+"s": "Şekildeki örüntüde adım numarası $n$ olmak üzere kare sayısı $3n+1$ ile bulunur. Bu kuraldaki $3$ sayısı şekilde neyi anlatır?",
+"o": [
+"Şeklin kaçıncı adımda olduğunu",
+"Her yeni adımda eklenen kare sayısını",
+"Her adımda yeri değişmeden kalan ortadaki kareyi",
+"Birinci adımdaki toplam kare sayısını"
+],
+"c": 1,
+"a": "Ortada $1$ kare sabittir. Üç kolun her biri bir adımda $1$ kare uzar; böylece her adımda $3$ kare eklenir.",
+"sekil": "<svg viewBox=\"0 0 272 110.7\"><line x1=\"36.3\" y1=\"71.3\" x2=\"48.6\" y2=\"71.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"59\" x2=\"61\" y2=\"59\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"46.6\" x2=\"61\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"59\" x2=\"24\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"36.3\" y1=\"71.3\" x2=\"36.3\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"48.6\" y1=\"71.3\" x2=\"48.6\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"61\" y1=\"59\" x2=\"61\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"71.3\" x2=\"117.5\" y2=\"71.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"59\" x2=\"117.5\" y2=\"59\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80.6\" y1=\"46.6\" x2=\"142.2\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80.6\" y1=\"34.3\" x2=\"142.2\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80.6\" y1=\"46.6\" x2=\"80.6\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"92.9\" y1=\"46.6\" x2=\"92.9\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"71.3\" x2=\"105.2\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"117.5\" y1=\"71.3\" x2=\"117.5\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.8\" y1=\"46.6\" x2=\"129.8\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"142.2\" y1=\"46.6\" x2=\"142.2\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.7\" y1=\"71.3\" x2=\"211\" y2=\"71.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.7\" y1=\"59\" x2=\"211\" y2=\"59\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.7\" y1=\"46.6\" x2=\"211\" y2=\"46.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"161.8\" y1=\"34.3\" x2=\"248\" y2=\"34.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"161.8\" y1=\"22\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"161.8\" y1=\"34.3\" x2=\"161.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"174.1\" y1=\"34.3\" x2=\"174.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.4\" y1=\"34.3\" x2=\"186.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.7\" y1=\"71.3\" x2=\"198.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"211\" y1=\"71.3\" x2=\"211\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"223.4\" y1=\"34.3\" x2=\"223.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"235.7\" y1=\"34.3\" x2=\"235.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"34.3\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42.5\" y=\"86.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"111.4\" y=\"86.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"204.9\" y=\"86.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0600",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Tablodaki sayı örüntüsünde adım numarası $n$ olduğuna göre örüntünün kuralı aşağıdakilerden hangisidir?",
+"o": [
+"$n+5$",
+"$3n+5$",
+"$5n+8$",
+"$5n+3$"
+],
+"c": 3,
+"a": "Sayılar $5$'er artıyor, bu yüzden $5n$ ile başlanır. $1.$ adımda $5$'ten $8$'e ulaşmak için $3$ eklenir: $5n+3$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım numarası</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">23</text></svg>"
+},
+{
+"id": "6-0601",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Bir bidonda her adımda kalan su miktarı (litre) sırasıyla $47$, $43$, $39$ ve $35$ oluyor. Azalma aynı biçimde sürüyor. Adım numarası $n$ ise kalan su miktarını veren kural hangisidir?",
+"o": [
+"$47-4n$",
+"$51-n$",
+"$4n+43$",
+"$51-4n$"
+],
+"c": 3,
+"a": "Her adımda $4$ litre azalıyor. $1.$ adımdan önceki miktar $47+4=51$ olur. Kural $51-4n$'dir."
+},
+{
+"id": "6-0602",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Sabit artan bir sayı örüntüsünde $3.$ adımdaki sayı $20$, $7.$ adımdaki sayı $44$'tür. Adım numarası $n$ olduğuna göre örüntünün kuralı hangisidir?",
+"o": [
+"$6n+20$",
+"$4n+8$",
+"$n+6$",
+"$6n+2$"
+],
+"c": 3,
+"a": "$3.$ adımdan $7.$ adıma $4$ artışta sayı $24$ büyür; her artış $6$'dır. $6\\cdot3=18$ ve $20-18=2$ olduğundan kural $6n+2$'dir."
+},
+{
+"id": "6-0603",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Grafikteki noktalar, bir sayı örüntüsünün adımlarını ve o adımlardaki sayıları göstermektedir. Adım numarası $n$ olduğuna göre örüntünün kuralı nedir?",
+"o": [
+"$4n$",
+"$3n+4$",
+"$n+3$",
+"$3n+1$"
+],
+"c": 3,
+"a": "Noktalara göre sayılar $4$, $7$, $10$, $13$'tür. Artış $3$, $3\\cdot1$'den $4$'e ulaşmak için $1$ eklenir: $3n+1$.",
+"sekil": "<svg viewBox=\"0 0 292 216\"><path d=\"M26 186V16M74 186V16M122 186V16M170 186V16M218 186V16M266 186V16M26 186H266M26 173.9H266M26 161.7H266M26 149.6H266M26 137.4H266M26 125.3H266M26 113.1H266M26 101H266M26 88.9H266M26 76.7H266M26 64.6H266M26 52.4H266M26 40.3H266M26 28.1H266M26 16H266\" fill=\"none\" stroke=\"#9AA3C7\" stroke-width=\"0.5\"/><line x1=\"74\" y1=\"183.5\" x2=\"74\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"74\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"122\" y1=\"183.5\" x2=\"122\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"122\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"170\" y1=\"183.5\" x2=\"170\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"170\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"218\" y1=\"183.5\" x2=\"218\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"218\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"266\" y1=\"183.5\" x2=\"266\" y2=\"188.5\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"266\" y=\"198\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"23.5\" y1=\"173.9\" x2=\"28.5\" y2=\"173.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"176.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">1</text><line x1=\"23.5\" y1=\"161.7\" x2=\"28.5\" y2=\"161.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"164.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">2</text><line x1=\"23.5\" y1=\"149.6\" x2=\"28.5\" y2=\"149.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"152.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">3</text><line x1=\"23.5\" y1=\"137.4\" x2=\"28.5\" y2=\"137.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"140.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">4</text><line x1=\"23.5\" y1=\"125.3\" x2=\"28.5\" y2=\"125.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"128.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">5</text><line x1=\"23.5\" y1=\"113.1\" x2=\"28.5\" y2=\"113.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"116.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">6</text><line x1=\"23.5\" y1=\"101\" x2=\"28.5\" y2=\"101\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"104\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">7</text><line x1=\"23.5\" y1=\"88.9\" x2=\"28.5\" y2=\"88.9\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"91.9\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">8</text><line x1=\"23.5\" y1=\"76.7\" x2=\"28.5\" y2=\"76.7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"79.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">9</text><line x1=\"23.5\" y1=\"64.6\" x2=\"28.5\" y2=\"64.6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"67.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"23.5\" y1=\"52.4\" x2=\"28.5\" y2=\"52.4\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"55.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">11</text><line x1=\"23.5\" y1=\"40.3\" x2=\"28.5\" y2=\"40.3\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"43.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">12</text><line x1=\"23.5\" y1=\"28.1\" x2=\"28.5\" y2=\"28.1\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"31.1\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">13</text><line x1=\"23.5\" y1=\"16\" x2=\"28.5\" y2=\"16\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"22\" y=\"19\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">14</text><line x1=\"22\" y1=\"186\" x2=\"276\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"190\" x2=\"26\" y2=\"6\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"21\" y=\"197\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><polygon points=\"280,186 273,183 273,189\" fill=\"#141B3F\"/><polygon points=\"26,2 23,9 29,9\" fill=\"#141B3F\"/><text x=\"278\" y=\"210\" font-size=\"11\" text-anchor=\"end\" fill=\"#141B3F\">Adım</text><text x=\"32\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Sayı</text><circle cx=\"74\" cy=\"137.4\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"122\" cy=\"101\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"170\" cy=\"64.6\" r=\"2.8\" fill=\"#141B3F\"/><circle cx=\"218\" cy=\"28.1\" r=\"2.8\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "6-0604",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Tablodaki örüntü aynı biçimde sürüyor. Kerem, adım numarası $n$ olmak üzere $4n+1$ kuralını yazıyor. Yalnız $3.$ adımda deneyip doğru buluyor. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Kural yanlıştır, $1.$ adımda $5$ verir; doğrusu $n+3$'tür.",
+"Kural yanlıştır, $1.$ adımda $5$ verir; doğrusu $3n+4$'tür.",
+"Kural yanlıştır, $1.$ adımda $5$ verir; doğrusu $3n+7$'dir.",
+"Kural doğrudur, çünkü $3.$ adımdaki $13$ sayısını verir."
+],
+"c": 1,
+"a": "$4n+1$ kuralı $1.$ adımda $5$ verir, oysa sayı $7$'dir. Sayılar $3$'er arttığından ve $3\\cdot1+4=7$ olduğundan kural $3n+4$'tür.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım numarası</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text></svg>"
+},
+{
+"id": "6-0605",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Bir örüntü şöyle anlatılıyor: “$1.$ adımda $6$ pul vardır. Sonraki her adımda, bir öncekinden $9$ pul fazla vardır.” Adım numarası $n$ olduğuna göre pul sayısını veren kural hangisidir?",
+"o": [
+"$9n-3$",
+"$n+9$",
+"$9n+6$",
+"$6n+9$"
+],
+"c": 0,
+"a": "Her adımda $9$ arttığı için $9n$ ile başlanır. $1.$ adımda $9$ yerine $6$ olması gerektiğinden $3$ çıkarılır: $9n-3$."
+},
+{
+"id": "6-0609",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Kibrit çöpleriyle yan yana evler yapılıyor; komşu evler bir duvarı ortak kullanıyor. Şekildeki ilk üç adıma göre, adım numarası $n$ olmak üzere kibrit sayısını veren kural hangisidir?",
+"o": [
+"$n+5$",
+"$6n$",
+"$5n+6$",
+"$5n+1$"
+],
+"c": 3,
+"a": "Kibrit sayıları $6$, $11$, $16$'dır; her yeni ev $5$ kibrit ekler. $1.$ adımda $5\\cdot1+1=6$ olduğundan kural $5n+1$'dir.",
+"sekil": "<svg viewBox=\"0 0 293 115\"><line x1=\"24\" y1=\"75.6\" x2=\"24\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"75.6\" x2=\"54.7\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"45\" x2=\"39.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"45\" x2=\"54.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"39.3\" y1=\"22\" x2=\"54.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"54.7\" y1=\"75.6\" x2=\"54.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"75.6\" x2=\"85.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"75.6\" x2=\"115.8\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"45\" x2=\"100.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"45\" x2=\"115.8\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"100.6\" y1=\"22\" x2=\"115.8\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"75.6\" x2=\"115.8\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"75.6\" x2=\"146.5\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"45\" x2=\"131.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"45\" x2=\"146.5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"131.2\" y1=\"22\" x2=\"146.5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"146.5\" y1=\"75.6\" x2=\"146.5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.2\" y1=\"75.6\" x2=\"177.2\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.2\" y1=\"75.6\" x2=\"207.7\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.2\" y1=\"45\" x2=\"192.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.2\" y1=\"45\" x2=\"207.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192.4\" y1=\"22\" x2=\"207.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.7\" y1=\"75.6\" x2=\"207.7\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.7\" y1=\"75.6\" x2=\"238.3\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.7\" y1=\"45\" x2=\"223.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.7\" y1=\"45\" x2=\"238.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"223.1\" y1=\"22\" x2=\"238.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"75.6\" x2=\"238.3\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"75.6\" x2=\"269\" y2=\"75.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"45\" x2=\"253.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"45\" x2=\"269\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"253.7\" y1=\"22\" x2=\"269\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"75.6\" x2=\"269\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"54.7\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"39.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"54.7\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"85.3\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"85.3\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"115.8\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"100.6\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"115.8\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"146.5\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"131.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"146.5\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"177.2\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"177.2\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"207.7\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"207.7\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"238.3\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"223.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"238.3\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"269\" cy=\"75.6\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"253.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"269\" cy=\"45\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"39.3\" y=\"91\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"115.8\" y=\"91\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"223.1\" y=\"91\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0610",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Bir salonda masalar uç uca birleştiriliyor. Şekilde dikdörtgenler masa, çevresindeki kısa çizgiler sandalyedir. Aynı düzen sürerse $12$ masalı adımda kaç sandalye gerekir?",
+"o": [
+"$72$",
+"$50$",
+"$48$",
+"$52$"
+],
+"c": 1,
+"a": "Her masanın iki uzun kenarında toplam $4$ sandalye, sıranın iki ucunda da $2$ sandalye vardır: $4\\cdot12+2=50$.",
+"sekil": "<svg viewBox=\"0 0 293 89.5\"><line x1=\"24\" y1=\"39.6\" x2=\"24\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"31\" y1=\"43.1\" x2=\"31\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"31\" y1=\"43.1\" x2=\"59.1\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"31\" y1=\"29\" x2=\"59.1\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"35.2\" y1=\"50.1\" x2=\"42.3\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"35.2\" y1=\"22\" x2=\"42.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"47.9\" y1=\"50.1\" x2=\"54.9\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"47.9\" y1=\"22\" x2=\"54.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59.1\" y1=\"43.1\" x2=\"59.1\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"66.3\" y1=\"39.6\" x2=\"66.3\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"83.1\" y1=\"39.6\" x2=\"83.1\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"90.2\" y1=\"43.1\" x2=\"90.2\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"90.2\" y1=\"43.1\" x2=\"146.5\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"90.2\" y1=\"29\" x2=\"146.5\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94.4\" y1=\"50.1\" x2=\"101.4\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94.4\" y1=\"22\" x2=\"101.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"107\" y1=\"50.1\" x2=\"114.2\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"107\" y1=\"22\" x2=\"114.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"118.4\" y1=\"43.1\" x2=\"118.4\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122.6\" y1=\"50.1\" x2=\"129.6\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122.6\" y1=\"22\" x2=\"129.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"135.2\" y1=\"50.1\" x2=\"142.3\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"135.2\" y1=\"22\" x2=\"142.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"146.5\" y1=\"43.1\" x2=\"146.5\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"153.5\" y1=\"39.6\" x2=\"153.5\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.4\" y1=\"39.6\" x2=\"170.4\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.4\" y1=\"43.1\" x2=\"177.4\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.4\" y1=\"43.1\" x2=\"262\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.4\" y1=\"29\" x2=\"262\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.6\" y1=\"50.1\" x2=\"188.8\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.6\" y1=\"22\" x2=\"188.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"194.4\" y1=\"50.1\" x2=\"201.4\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"194.4\" y1=\"22\" x2=\"201.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.6\" y1=\"43.1\" x2=\"205.6\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"209.9\" y1=\"50.1\" x2=\"216.9\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"209.9\" y1=\"22\" x2=\"216.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.5\" y1=\"50.1\" x2=\"229.5\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.5\" y1=\"22\" x2=\"229.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"233.9\" y1=\"43.1\" x2=\"233.9\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.1\" y1=\"50.1\" x2=\"245.1\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.1\" y1=\"22\" x2=\"245.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"250.7\" y1=\"50.1\" x2=\"257.7\" y2=\"50.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"250.7\" y1=\"22\" x2=\"257.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"262\" y1=\"43.1\" x2=\"262\" y2=\"29\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"39.6\" x2=\"269\" y2=\"32.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"45.1\" y=\"65.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"118.4\" y=\"65.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"219.7\" y=\"65.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0611",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Bir bahçıvan, yan yana duran çiçek karelerinin çevresine şekildeki gibi eş taş karolar döşüyor. Çarpı işaretli kareler çiçek bölümüdür, karo sayısına katılmaz. Adım numarası $n$ olmak üzere karo sayısını veren kural hangisidir?",
+"o": [
+"$n+2$",
+"$2n+2$",
+"$8n$",
+"$2n+6$"
+],
+"c": 3,
+"a": "Karo sayıları $8$, $10$, $12$'dir: üstte ve altta adım başına birer karo, ayrıca değişmeyen $6$ karo vardır. Kural $2n+6$'dır.",
+"sekil": "<svg viewBox=\"0 0 293 112.5\"><line x1=\"24\" y1=\"73.1\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"73.1\" x2=\"75.1\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"56.2\" x2=\"75.1\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"39.1\" x2=\"75.1\" y2=\"39.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"75.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"41.1\" y1=\"73.1\" x2=\"41.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"73.1\" x2=\"58\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"75.1\" y1=\"73.1\" x2=\"75.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.4\" y1=\"73.1\" x2=\"95.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.4\" y1=\"73.1\" x2=\"163.4\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.4\" y1=\"56.2\" x2=\"163.4\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.4\" y1=\"39.1\" x2=\"163.4\" y2=\"39.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.4\" y1=\"22\" x2=\"163.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.5\" y1=\"73.1\" x2=\"112.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.6\" y1=\"73.1\" x2=\"129.6\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129.6\" y1=\"39.1\" x2=\"129.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"146.5\" y1=\"73.1\" x2=\"146.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"73.1\" x2=\"163.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"73.1\" x2=\"183.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"73.1\" x2=\"269\" y2=\"73.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"56.2\" x2=\"269\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"39.1\" x2=\"269\" y2=\"39.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"183.9\" y1=\"22\" x2=\"269\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"201\" y1=\"73.1\" x2=\"201\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"217.9\" y1=\"73.1\" x2=\"217.9\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"217.9\" y1=\"39.1\" x2=\"217.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"73.1\" x2=\"235\" y2=\"56.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"39.1\" x2=\"235\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"251.9\" y1=\"73.1\" x2=\"251.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"73.1\" x2=\"269\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44.4\" y1=\"52.7\" x2=\"54.7\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"44.4\" y1=\"42.4\" x2=\"54.7\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"52.7\" x2=\"126.1\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"42.4\" x2=\"126.1\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"132.9\" y1=\"52.7\" x2=\"143.1\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"132.9\" y1=\"42.4\" x2=\"143.1\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"204.3\" y1=\"52.7\" x2=\"214.5\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"204.3\" y1=\"42.4\" x2=\"214.5\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"221.4\" y1=\"52.7\" x2=\"231.6\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"221.4\" y1=\"42.4\" x2=\"231.6\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"52.7\" x2=\"248.6\" y2=\"42.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"42.4\" x2=\"248.6\" y2=\"52.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49.5\" y=\"88.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"129.4\" y=\"88.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"226.4\" y=\"88.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0612",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Kibrit çöpleriyle şekildeki örüntü yapılıyor. Her küçük karenin her kenarı bir kibrittir. Örüntü aynı biçimde sürerse $9.$ adımda kaç kibrit kullanılır?",
+"o": [
+"$52$",
+"$51$",
+"$47$",
+"$63$"
+],
+"c": 2,
+"a": "Kibrit sayıları $7$, $12$, $17$'dir. Her adımda $5$ artar, kural $5n+2$'dir: $5\\cdot9+2=47$.",
+"sekil": "<svg viewBox=\"-11.9 0 260 106.2\"><line x1=\"24\" y1=\"66.8\" x2=\"24\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"66.8\" x2=\"46.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"44.4\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"44.4\" x2=\"46.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"46.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"66.8\" x2=\"46.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"44.4\" x2=\"46.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"66.8\" x2=\"73.3\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"66.8\" x2=\"95.7\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"44.4\" x2=\"73.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"44.4\" x2=\"95.7\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73.3\" y1=\"22\" x2=\"95.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.7\" y1=\"66.8\" x2=\"95.7\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.7\" y1=\"66.8\" x2=\"118.1\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.7\" y1=\"44.4\" x2=\"95.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.7\" y1=\"44.4\" x2=\"118.1\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"95.7\" y1=\"22\" x2=\"118.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"118.1\" y1=\"66.8\" x2=\"118.1\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"118.1\" y1=\"44.4\" x2=\"118.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"66.8\" x2=\"145\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"66.8\" x2=\"167.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"44.4\" x2=\"145\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"44.4\" x2=\"167.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"22\" x2=\"167.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.4\" y1=\"66.8\" x2=\"167.4\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.4\" y1=\"66.8\" x2=\"189.8\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.4\" y1=\"44.4\" x2=\"167.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.4\" y1=\"44.4\" x2=\"189.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"167.4\" y1=\"22\" x2=\"189.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.8\" y1=\"66.8\" x2=\"189.8\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.8\" y1=\"66.8\" x2=\"212.2\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.8\" y1=\"44.4\" x2=\"189.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.8\" y1=\"44.4\" x2=\"212.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.8\" y1=\"22\" x2=\"212.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.2\" y1=\"66.8\" x2=\"212.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.2\" y1=\"44.4\" x2=\"212.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"46.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"73.3\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"73.3\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"95.7\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"73.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"95.7\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"95.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"118.1\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"118.1\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"118.1\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"167.4\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"145\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"167.4\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"167.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"189.8\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"189.8\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"189.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"212.2\" cy=\"66.8\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"212.2\" cy=\"44.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"212.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"35.2\" y=\"82.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"95.7\" y=\"82.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"178.6\" y=\"82.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0613",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Eş karelerle tarağa benzeyen bir örüntü oluşturuluyor. İlk üç adımı şekilde verilen örüntü aynı biçimde sürerse $15.$ adımda kaç kare olur?",
+"o": [
+"$59$",
+"$45$",
+"$60$",
+"$63$"
+],
+"c": 0,
+"a": "Kare sayıları $3$, $7$, $11$'dir. Her adımda $4$ artar; kural $4n-1$ olur: $4\\cdot15-1=59$.",
+"sekil": "<svg viewBox=\"0 0 293 124.8\"><line x1=\"24\" y1=\"85.4\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"85.4\" x2=\"45.1\" y2=\"85.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"64.3\" x2=\"45.1\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"43.1\" x2=\"45.1\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"45.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"45.1\" y1=\"85.4\" x2=\"45.1\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.6\" y1=\"85.4\" x2=\"72.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.6\" y1=\"85.4\" x2=\"136\" y2=\"85.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.6\" y1=\"64.3\" x2=\"136\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.6\" y1=\"43.1\" x2=\"93.7\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"72.6\" y1=\"22\" x2=\"93.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"93.7\" y1=\"85.4\" x2=\"93.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.9\" y1=\"85.4\" x2=\"114.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.9\" y1=\"43.1\" x2=\"136\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.9\" y1=\"22\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"85.4\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"85.4\" x2=\"163.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"85.4\" x2=\"269\" y2=\"85.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"64.3\" x2=\"269\" y2=\"64.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"43.1\" x2=\"184.6\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.4\" y1=\"22\" x2=\"184.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"184.6\" y1=\"85.4\" x2=\"184.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.6\" y1=\"85.4\" x2=\"205.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.6\" y1=\"43.1\" x2=\"226.7\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"205.6\" y1=\"22\" x2=\"226.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"226.7\" y1=\"85.4\" x2=\"226.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"247.9\" y1=\"85.4\" x2=\"247.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"247.9\" y1=\"43.1\" x2=\"269\" y2=\"43.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"247.9\" y1=\"22\" x2=\"269\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"85.4\" x2=\"269\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"34.5\" y=\"100.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"104.2\" y=\"100.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"216.2\" y=\"100.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0614",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Şekilde her çokgenin bir köşesinden köşegenler çizilmiş ve çokgen üçgenlere ayrılmıştır. Her adımda kenar sayısı $1$ artıyor. Adım numarası $n$ olduğuna göre üçgen sayısını veren kural hangisidir?",
+"o": [
+"$n+1$",
+"$n+3$",
+"$2n$",
+"$n$"
+],
+"c": 0,
+"a": "Üçgen sayıları sırasıyla $2$, $3$, $4$'tür. Her sayı adım numarasının $1$ fazlasıdır: $n+1$.",
+"sekil": "<svg viewBox=\"0 0 275.9 132.8\"><line x1=\"57.6\" y1=\"22\" x2=\"24\" y2=\"55.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"55.6\" x2=\"57.6\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"57.6\" y1=\"89.2\" x2=\"91.2\" y2=\"55.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.2\" y1=\"55.6\" x2=\"57.6\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"57.6\" y1=\"22\" x2=\"57.6\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"138.8\" y1=\"22\" x2=\"106.9\" y2=\"45.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.9\" y1=\"45.2\" x2=\"119.1\" y2=\"82.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"119.1\" y1=\"82.8\" x2=\"158.5\" y2=\"82.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"158.5\" y1=\"82.8\" x2=\"170.7\" y2=\"45.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"170.7\" y1=\"45.2\" x2=\"138.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"138.8\" y1=\"22\" x2=\"119.1\" y2=\"82.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"138.8\" y1=\"22\" x2=\"158.5\" y2=\"82.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.8\" y1=\"22\" x2=\"193.7\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.7\" y1=\"38.8\" x2=\"193.7\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.7\" y1=\"72.4\" x2=\"222.8\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.8\" y1=\"89.2\" x2=\"251.9\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"251.9\" y1=\"72.4\" x2=\"251.9\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"251.9\" y1=\"38.8\" x2=\"222.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.8\" y1=\"22\" x2=\"193.7\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.8\" y1=\"22\" x2=\"222.8\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"222.8\" y1=\"22\" x2=\"251.9\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"57.6\" y=\"108.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"138.8\" y=\"108.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"222.8\" y=\"108.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0615",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Tabloda bazı çokgenlerin iç açılarının ölçüleri toplamı verilmiştir. Kenar sayısı $1$ artınca değişim aynı biçimde sürdüğüne göre $9$ kenarlı çokgenin iç açılarının toplamı kaç derecedir?",
+"o": [
+"$1440^\\circ$",
+"$1620^\\circ$",
+"$1260^\\circ$",
+"$1080^\\circ$"
+],
+"c": 2,
+"a": "Kenar sayısı $1$ artınca toplam $180^\\circ$ artar; üçgen sayısı kenar sayısından $2$ eksiktir: $7\\cdot180^\\circ=1260^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kenar sayısı</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İç açılar toplamı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">180°</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">360°</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">540°</text></svg>"
+},
+{
+"id": "6-0621",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Adım numarası $n$ olmak üzere birinci örüntünün kuralı $4n+1$, ikincisinin kuralı $6n-1$'dir. $60$'tan küçük sayılardan kaç tanesi iki örüntüde de bulunur?",
+"o": [
+"$4$",
+"$3$",
+"$5$",
+"$14$"
+],
+"c": 2,
+"a": "İlk ortak sayı $5$'tir. Sonraki ortak sayılar $4$ ve $6$'nın en küçük ortak katı $12$ arayla gelir: $5$, $17$, $29$, $41$, $53$."
+},
+{
+"id": "6-0622",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Bir sayı örüntüsünün $1.$ adımı $\\dfrac{1}{6}$'dır ve her adımda $\\dfrac{1}{3}$ artmaktadır. $8.$ adımdaki sayının ondalık gösterimi aşağıdakilerden hangisidir?",
+"o": [
+"$2{,}\\overline{6}$",
+"$2{,}5$",
+"$1{,}\\overline{3}$",
+"$2{,}8\\overline{3}$"
+],
+"c": 1,
+"a": "$7$ artış vardır: $\\dfrac{1}{6}+\\dfrac{7}{3}=\\dfrac{15}{6}=2{,}5$."
+},
+{
+"id": "6-0623",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Adım numarası $n$ olmak üzere kuralı $7n-2$ olan örüntünün ilk beş adımındaki sayılardan bir veri grubu oluşturuluyor. Bu grubun aritmetik ortalaması kaçtır?",
+"o": [
+"$23{,}75$",
+"$21$",
+"$19$",
+"$95$"
+],
+"c": 2,
+"a": "Sayılar $5$, $12$, $19$, $26$, $33$'tür. Toplamları $95$ ve ortalamaları $95\\div5=19$'dur."
+},
+{
+"id": "6-0624",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Şekildeki merdiven örüntüsünde her karenin bir kenarı $5$ cm'dir. Örüntü aynı biçimde sürerse $9.$ adımdaki şeklin çevresi kaç santimetre olur?",
+"o": [
+"$180$",
+"$900$",
+"$90$",
+"$36$"
+],
+"c": 0,
+"a": "Çevredeki birim kenar sayıları $4$, $8$, $12$ diye artar; kural $4n$'dir. $9.$ adımda $36\\cdot5=180$ cm olur.",
+"sekil": "<svg viewBox=\"-3 0 260 128.6\"><line x1=\"24\" y1=\"89.2\" x2=\"24\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"89.2\" x2=\"46.4\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"66.8\" x2=\"46.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"46.4\" y1=\"89.2\" x2=\"46.4\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.2\" y1=\"89.2\" x2=\"82.2\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.2\" y1=\"89.2\" x2=\"127\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.2\" y1=\"66.8\" x2=\"127\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.2\" y1=\"44.4\" x2=\"104.6\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"104.6\" y1=\"89.2\" x2=\"104.6\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"127\" y1=\"89.2\" x2=\"127\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.9\" y1=\"89.2\" x2=\"162.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.9\" y1=\"89.2\" x2=\"230.1\" y2=\"89.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.9\" y1=\"66.8\" x2=\"230.1\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.9\" y1=\"44.4\" x2=\"207.7\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.9\" y1=\"22\" x2=\"185.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"185.3\" y1=\"89.2\" x2=\"185.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"207.7\" y1=\"89.2\" x2=\"207.7\" y2=\"44.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"230.1\" y1=\"89.2\" x2=\"230.1\" y2=\"66.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"35.2\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"104.6\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"196.5\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0625",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Kenarı $4$ cm olan eş kareler yan yana birleştiriliyor; $n.$ adımda $n$ kare vardır. Kaçıncı adımdaki dikdörtgenin çevresi $1{,}2$ m olur?",
+"o": [
+"$14$",
+"$27$",
+"$15$",
+"$7$"
+],
+"c": 0,
+"a": "$1{,}2$ m $=120$ cm'dir. $1.$ adımda çevre $16$ cm, her adımda $8$ cm artar. $(120-16)\\div8=13$ artış, yani $14.$ adım."
+},
+{
+"id": "6-0758",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Şekildeki örüntünün ilk üç adımında sırasıyla $1$, $2$, $3$ daire ile $5$, $7$, $9$ kare vardır ve örüntü aynı biçimde sürüyor. $22.$ adımdaki toplam parça sayısı, $14.$ adımdakinden kaç fazladır?",
+"o": [
+"$8$",
+"$24$",
+"$27$",
+"$16$"
+],
+"c": 1,
+"a": "Her adımda $1$ daire ve $2$ kare, yani $3$ parça eklenir. $14.$ adımdan $22.$ adıma $8$ adım vardır: $8 \\cdot 3 = 24$.",
+"sekil": "<svg viewBox=\"0 0 272 78.2\"><line x1=\"24\" y1=\"38.8\" x2=\"68\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"30\" x2=\"68\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"38.8\" x2=\"24\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"32.8\" y1=\"38.8\" x2=\"32.8\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"41.6\" y1=\"38.8\" x2=\"41.6\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50.5\" y1=\"38.8\" x2=\"50.5\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59.1\" y1=\"38.8\" x2=\"59.1\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"38.8\" x2=\"68\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87.6\" y1=\"38.8\" x2=\"149.2\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87.6\" y1=\"30\" x2=\"149.2\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87.6\" y1=\"38.8\" x2=\"87.6\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"96.4\" y1=\"38.8\" x2=\"96.4\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"38.8\" x2=\"105.2\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114\" y1=\"38.8\" x2=\"114\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122.8\" y1=\"38.8\" x2=\"122.8\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"131.7\" y1=\"38.8\" x2=\"131.7\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"140.3\" y1=\"38.8\" x2=\"140.3\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"149.2\" y1=\"38.8\" x2=\"149.2\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168.8\" y1=\"38.8\" x2=\"248\" y2=\"38.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168.8\" y1=\"30\" x2=\"248\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"168.8\" y1=\"38.8\" x2=\"168.8\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.6\" y1=\"38.8\" x2=\"177.6\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.4\" y1=\"38.8\" x2=\"186.4\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"195.2\" y1=\"38.8\" x2=\"195.2\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"38.8\" x2=\"204\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"212.9\" y1=\"38.8\" x2=\"212.9\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"221.5\" y1=\"38.8\" x2=\"221.5\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"230.4\" y1=\"38.8\" x2=\"230.4\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"239.2\" y1=\"38.8\" x2=\"239.2\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"38.8\" x2=\"248\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"28.3\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"92\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"100.9\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"173.2\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"182.1\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"190.7\" cy=\"25.6\" r=\"3.6\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"46\" y=\"54.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"118.4\" y=\"54.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"208.4\" y=\"54.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0759",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Adım numarası $n$ olmak üzere bir örüntünün kuralı $4n+3$'tür. Örüntünün her adımındaki sayıya $5$ eklenerek yeni bir örüntü oluşturuluyor. Yeni örüntünün kuralı hangisidir?",
+"o": [
+"$4n+5$",
+"$5(4n+3)$",
+"$4n+8$",
+"$9n+3$"
+],
+"c": 2,
+"a": "İlk örüntü $7$, $11$, $15$ diye başlar; yenisi $12$, $16$, $20$ olur. Artış yine $4$'tür, her sayı $5$ büyür: $4n+3+5$, yani $4n+8$."
+},
+{
+"id": "6-0760",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Tabloda sabit artan bir örüntünün ilk üç adımındaki boncuk sayıları verilmiştir. Ece yalnız $1.$ adıma bakıp adım numarası $n$ olmak üzere kuralın $5n$ olduğunu söylüyor. $12.$ adım için Ece'nin bulduğu sayı, gerçek boncuk sayısından kaç fazladır?",
+"o": [
+"$38$",
+"$24$",
+"$22$",
+"$60$"
+],
+"c": 2,
+"a": "Sayı her adımda $3$ artar ve kural $3n+2$'dir. $12.$ adımda $38$ boncuk vardır. Ece $5 \\cdot 12 = 60$ bulur; fark $60 - 38 = 22$'dir.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Boncuk sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text></svg>"
+},
+{
+"id": "6-0761",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Şekildeki örüntünün ilk $6$ adımının her biri, ayrı ayrı ve aynı anda masada duracak biçimde pullarla yapılacaktır. Örüntü aynı biçimde sürdüğüne göre toplam kaç pul gerekir?",
+"o": [
+"$84$",
+"$96$",
+"$36$",
+"$26$"
+],
+"c": 1,
+"a": "Adımlardaki pul sayıları $6$, $10$, $14$, $18$, $22$ ve $26$'dır. Toplamları $96$ olur.",
+"sekil": "<svg viewBox=\"-3 0 260 167.9\"><circle cx=\"30.4\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"45.8\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"30.4\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"30.4\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"45.8\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"45.8\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"111.6\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"127\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"111.6\" cy=\"74.6\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"111.6\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"127\" cy=\"74.6\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"127\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"111.6\" cy=\"59.2\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"111.6\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"127\" cy=\"59.2\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"127\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"74.6\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"74.6\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"59.2\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"59.2\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"90\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"43.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"43.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"105.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"28.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"208.2\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"28.4\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"223.6\" cy=\"120.8\" r=\"6.4\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"38.1\" y=\"143.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"119.3\" y=\"143.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"215.9\" y=\"143.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0840",
+"konu": "6.5.2",
+"zorluk": 2,
+"s": "Tabloda bir örüntüdeki karelerin kenar uzunlukları verilmiştir. Örüntü aynı kuralla sürerse $12$. adımdaki karenin çevresi kaç santimetre olur?",
+"o": [
+"$160$",
+"$148$",
+"$192$",
+"$37$"
+],
+"c": 1,
+"a": "Kenar her adımda $3$ cm artar. $12$. adımda kenar $4+11\\cdot3=37$ cm, çevre $4\\cdot37=148$ cm olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kenar (cm)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "6-0616",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Adım numarası $n$ olmak üzere A örüntüsünün kuralı $6n+1$, B örüntüsünün kuralı $2n+3$'tür. Aynı numaralı adımlarda A'daki sayı, B'deki sayıdan kaçıncı adımda $50$ fazla olur?",
+"o": [
+"$25$",
+"$14$",
+"$13$",
+"$12$"
+],
+"c": 2,
+"a": "Farklar $2$, $6$, $10$ diye $4$'er artar. $50-2=48$ ve $48\\div4=12$ artış gerekir; bu da $1+12=13.$ adımdır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım numarası</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>"
+},
+{
+"id": "6-0617",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Kibrit sayısının kuralı $4n+3$ olan bir örüntüde ($n$ adım numarası) Elif, $1.$ adımdan başlayarak her adımın şeklini ayrı ayrı yapıp masada bırakıyor. $100$ kibritle en çok kaç adımın şeklini tamamlar?",
+"o": [
+"$5$",
+"$14$",
+"$24$",
+"$6$"
+],
+"c": 0,
+"a": "Şekiller $7$, $11$, $15$, $19$, $23$ kibrit ister; toplamları $75$ eder. $6.$ şekil için $27$ kibrit gerekir ama $25$ kalmıştır. Yanıt $5$'tir."
+},
+{
+"id": "6-0618",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Bir süsleme örüntüsünde ortadaki desenli karoların çevresi düz karolarla sarılıyor. Tabloda ilk üç adım verilmiştir. Düz karo sayısı $34$ olan adımda kaç desenli karo vardır?",
+"o": [
+"$42$",
+"$102$",
+"$36$",
+"$12$"
+],
+"c": 2,
+"a": "Düz karolar $2n+10$ kuralıyla artar: $34-10=24$, $24\\div2=12.$ adım. Desenli karo kuralı $3n$ olduğundan $3\\cdot12=36$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Desenli karo</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Düz karo</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text></svg>"
+},
+{
+"id": "6-0619",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Sabit artan bir sayı örüntüsünde $4.$ adımdaki sayı $23$, $9.$ adımdaki sayı $53$'tür. $119$ sayısı bu örüntünün kaçıncı adımındadır?",
+"o": [
+"$19$",
+"$15$",
+"$20$",
+"$11$"
+],
+"c": 2,
+"a": "$5$ artışta sayı $30$ büyür; her artış $6$'dır. $119-53=66$ ve $66\\div6=11$ olduğundan adım $9+11=20$'dir."
+},
+{
+"id": "6-0626",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Adım numarası $n$ olmak üzere bir örüntünün kuralı $4n+3$'tür. Örüntüde $9$ ile kalansız bölünebilen ikinci sayı kaçıncı adımdadır?",
+"o": [
+"$15$",
+"$12$",
+"$6$",
+"$9$"
+],
+"c": 0,
+"a": "Sayılar $7$, $11$, $15$, $19$, $23$, $27$ diye sürer. İlk $27$ ($6.$ adım), sonraki $63$'tür. $(63-3)\\div4=15$."
+},
+{
+"id": "6-0627",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Adım numarası $n$ olmak üzere kuralı $6n+5$ olan örüntüde, asal olmayan ilk sayının birbirinden farklı asal çarpanlarının toplamı kaçtır?",
+"o": [
+"$18$",
+"$35$",
+"$5$",
+"$12$"
+],
+"c": 3,
+"a": "Sayılar $11$, $17$, $23$, $29$, $35$ diye gider. İlk asal olmayan $35=5\\cdot7$'dir; $5+7=12$."
+},
+{
+"id": "6-0762",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Şekildeki örüntü aynı biçimde sürüyor. Kaçıncı adımdaki karo sayısı, $10.$ adımdaki karo sayısının $3$ katıdır?",
+"o": [
+"$69$",
+"$33$",
+"$36$",
+"$30$"
+],
+"c": 1,
+"a": "Karo sayıları $5$, $7$, $9$; kural $2n+3$'tür. $10.$ adımda $23$ karo vardır, $3$ katı $69$ eder. $69-3=66$ ve $66\\div2=33$ olduğundan $33.$ adımdır.",
+"sekil": "<svg viewBox=\"0 0 272 123\"><line x1=\"24\" y1=\"83.6\" x2=\"70.2\" y2=\"83.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"68.2\" x2=\"70.2\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"52.8\" x2=\"39.4\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"54.8\" y1=\"52.8\" x2=\"70.2\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"83.6\" x2=\"24\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"39.4\" y1=\"83.6\" x2=\"39.4\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"54.8\" y1=\"83.6\" x2=\"54.8\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.2\" y1=\"83.6\" x2=\"70.2\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"83.6\" x2=\"151.4\" y2=\"83.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"68.2\" x2=\"151.4\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"52.8\" x2=\"105.2\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"52.8\" x2=\"151.4\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"37.4\" x2=\"105.2\" y2=\"37.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"83.6\" x2=\"89.8\" y2=\"37.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"83.6\" x2=\"105.2\" y2=\"37.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"120.6\" y1=\"83.6\" x2=\"120.6\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"83.6\" x2=\"136\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"151.4\" y1=\"83.6\" x2=\"151.4\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"83.6\" x2=\"248\" y2=\"83.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"68.2\" x2=\"248\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"52.8\" x2=\"186.4\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232.6\" y1=\"52.8\" x2=\"248\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"37.4\" x2=\"186.4\" y2=\"37.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"22\" x2=\"186.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"83.6\" x2=\"171\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.4\" y1=\"83.6\" x2=\"186.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"201.8\" y1=\"83.6\" x2=\"201.8\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"217.2\" y1=\"83.6\" x2=\"217.2\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232.6\" y1=\"83.6\" x2=\"232.6\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"83.6\" x2=\"248\" y2=\"52.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"47.1\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"120.6\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"209.5\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+},
+{
+"id": "6-0763",
+"konu": "6.5.2",
+"zorluk": 3,
+"s": "Şekildeki örüntünün ilk üç adımında sırasıyla $5$, $8$, $11$ kare ile $2$, $3$, $4$ daire vardır. Örüntü aynı biçimde sürerse kare sayısının daire sayısından $25$ fazla olduğu adımda toplam kaç parça bulunur?",
+"o": [
+"$12$",
+"$51$",
+"$55$",
+"$99$"
+],
+"c": 1,
+"a": "Fark $1.$ adımda $3$'tür ve her adımda $2$ artar. $25 - 3 = 22$ ve $22 \\div 2 = 11$ olduğundan adım $12$'dir. Burada $38$ kare ve $13$ daire, toplam $51$ parça vardır.",
+"sekil": "<svg viewBox=\"0 0 272 76.2\"><line x1=\"24\" y1=\"36.8\" x2=\"62.5\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"29.1\" x2=\"62.5\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"36.8\" x2=\"24\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"31.7\" y1=\"36.8\" x2=\"31.7\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"39.4\" y1=\"36.8\" x2=\"39.4\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"47.1\" y1=\"36.8\" x2=\"47.1\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"54.8\" y1=\"36.8\" x2=\"54.8\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"62.5\" y1=\"36.8\" x2=\"62.5\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.1\" y1=\"36.8\" x2=\"143.7\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.1\" y1=\"29.1\" x2=\"143.7\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82.1\" y1=\"36.8\" x2=\"82.1\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.8\" y1=\"36.8\" x2=\"89.8\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"36.8\" x2=\"97.5\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"105.2\" y1=\"36.8\" x2=\"105.2\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"112.9\" y1=\"36.8\" x2=\"112.9\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"120.6\" y1=\"36.8\" x2=\"120.6\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"128.3\" y1=\"36.8\" x2=\"128.3\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"36.8\" x2=\"136\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"143.7\" y1=\"36.8\" x2=\"143.7\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.3\" y1=\"36.8\" x2=\"248\" y2=\"36.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.3\" y1=\"29.1\" x2=\"248\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"163.3\" y1=\"36.8\" x2=\"163.3\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"36.8\" x2=\"171\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178.7\" y1=\"36.8\" x2=\"178.7\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"186.4\" y1=\"36.8\" x2=\"186.4\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"194.1\" y1=\"36.8\" x2=\"194.1\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"201.8\" y1=\"36.8\" x2=\"201.8\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"209.5\" y1=\"36.8\" x2=\"209.5\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"217.2\" y1=\"36.8\" x2=\"217.2\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"224.9\" y1=\"36.8\" x2=\"224.9\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"232.6\" y1=\"36.8\" x2=\"232.6\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"240.3\" y1=\"36.8\" x2=\"240.3\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"36.8\" x2=\"248\" y2=\"29.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"27.8\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"35.5\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"85.9\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"93.6\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"101.3\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"167.1\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"174.8\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"182.5\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"190.3\" cy=\"25.2\" r=\"3.2\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><text x=\"43.2\" y=\"52.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1. adım</text><text x=\"112.9\" y=\"52.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2. adım</text><text x=\"205.7\" y=\"52.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3. adım</text></svg>"
+}
+]

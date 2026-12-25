@@ -1,0 +1,941 @@
+[
+{
+"id": "8-0095",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir torbada $4$ sarı, $6$ yeşil ve $5$ beyaz bilye vardır. Torbadan rastgele bir bilye çekiliyor. Her bilye ayrı bir sonuç sayıldığına göre bu deneyin kaç olası durumu vardır?",
+"o": [
+"$15$",
+"$3$",
+"$5$",
+"$6$"
+],
+"c": 0,
+"a": "Her bir bilye farklı bir sonuç oluşturduğundan olası durum sayısı $4+6+5=15$ bulunur."
+},
+{
+"id": "8-0096",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki çark $8$ eş dilime ayrılmıştır. Çark çevrilip durduğunda sabit gösterge bir dilimi gösterir. Göstergenin belirli bir dilimi gösterme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{1}{7}$",
+"$\\dfrac{1}{8}$"
+],
+"c": 3,
+"a": "Dilimler eş olduğundan her dilimin gelme şansı eşittir ve olasılık $\\dfrac{1}{8}$ olur.",
+"sekil": "<svg viewBox=\"0 0 140 140\"><circle cx=\"70.0\" cy=\"70.0\" r=\"55.0\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"15.0\" y1=\"70.0\" x2=\"125.0\" y2=\"70.0\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"31.1\" y1=\"31.1\" x2=\"108.9\" y2=\"108.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"70.0\" y1=\"15.0\" x2=\"70.0\" y2=\"125.0\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108.9\" y1=\"31.1\" x2=\"31.1\" y2=\"108.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"64.0,3.0 76.0,3.0 70.0,17.0\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/></svg>"
+},
+{
+"id": "8-0098",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Düzgün bir zar atıldığında üst yüze gelen sayının $6$'nın çarpanı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{5}{6}$",
+"$\\dfrac{2}{3}$"
+],
+"c": 3,
+"a": "$6$'nın çarpanları $1,2,3,6$ olduğundan uygun durum $4$, tüm durum $6$'dır. Olasılık $\\dfrac{4}{6}=\\dfrac{2}{3}$ bulunur."
+},
+{
+"id": "8-0099",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir olayın olma olasılığı $\\dfrac{3}{8}$ ise bu olayın olmama olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{8}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{3}{8}$",
+"$\\dfrac{1}{8}$"
+],
+"c": 0,
+"a": "Bir olayın olma ve olmama olasılıklarının toplamı $1$'dir. Olmama olasılığı $1-\\dfrac{3}{8}=\\dfrac{5}{8}$ bulunur."
+},
+{
+"id": "8-0105",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Aşağıdakilerden hangisi bir olayın olasılık değeri OLAMAZ?",
+"o": [
+"$0$",
+"$\\dfrac{3}{7}$",
+"$\\dfrac{5}{4}$",
+"$1$"
+],
+"c": 2,
+"a": "Bir olayın olasılığı $0$ ile $1$ arasındadır ($0$ ve $1$ dahil). $\\dfrac{5}{4}>1$ olduğundan olasılık değeri olamaz."
+},
+{
+"id": "8-0119",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Haftanın günlerinden biri rastgele seçiliyor. Seçilen günün adında \"a\" harfi bulunma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{6}{7}$",
+"$\\dfrac{1}{7}$",
+"$\\dfrac{5}{7}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 0,
+"a": "Pazartesi, Salı, Çarşamba, Cuma, Cumartesi ve Pazar günlerinde \"a\" vardır; yalnız Perşembe'de yoktur. Olasılık $\\dfrac{6}{7}$'dir."
+},
+{
+"id": "8-0120",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir sınıfta nöbet tutacak bir öğrenci $8$ kişi arasından kura ile belirlenecektir. Her öğrencinin seçilme şansı eşit olduğuna göre Mert'in seçilme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{7}$",
+"$\\dfrac{1}{8}$",
+"$\\dfrac{7}{8}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 1,
+"a": "Eşit şansa sahip $n$ durumdan her birinin olasılığı $\\dfrac{1}{n}$'dir. Burada $n=8$ olduğundan olasılık $\\dfrac{1}{8}$'dir."
+},
+{
+"id": "8-0121",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Aşağıdaki olaylardan hangisinin olma olasılığı $1$'dir?",
+"o": [
+"Düzgün bir zar atıldığında $7$ gelmesi",
+"Bir madeni para atıldığında yazı gelmesi",
+"$1,2,3,4$ numaralı kartların bulunduğu torbadan çekilen kartın numarasının $5$'ten küçük olması",
+"Haftanın günlerinden rastgele seçilen günün hafta sonu olması"
+],
+"c": 2,
+"a": "Torbadaki tüm kartların numarası $5$'ten küçüktür; bu kesin olaydır ve olasılığı $1$'dir. Zar için $0$, para için $\\dfrac12$, hafta sonu için $\\dfrac27$ bulunur."
+},
+{
+"id": "8-0122",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir torbada $2$ kırmızı, $5$ mavi, $3$ sarı ve $4$ yeşil top vardır. Torbadan rastgele bir top çekildiğinde gelme olasılığı en az olan renk ile en çok olan renk sırasıyla aşağıdakilerden hangisidir?",
+"o": [
+"Mavi - Kırmızı",
+"Sarı - Yeşil",
+"Kırmızı - Yeşil",
+"Kırmızı - Mavi"
+],
+"c": 3,
+"a": "Top sayısı arttıkça o rengin gelme olasılığı artar. En az kırmızı ($2$), en çok mavi ($5$) top vardır."
+},
+{
+"id": "8-0155",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir kutuda 7 kırmızı kart vardır. Mor kart sayısı kırmızı kart sayısından 5 fazla, yeşil kart sayısı ise mor kart sayısının yarısı kadardır. Kutudan bakmadan bir kart çekilecektir. Bu çekilişin olası durum sayısı kaçtır?",
+"o": [
+"25",
+"31",
+"3",
+"19"
+],
+"c": 0,
+"a": "Mor: $7+5=12$, yeşil: $12:2=6$. Olası durum sayısı kart sayısına eşittir: $7+12+6=25$."
+},
+{
+"id": "8-0156",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki eş dilimli çark çevrilip kendiliğinden durduğunda ok bir renkte kalacaktır. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Mavide durma olasılığı, gride durma olasılığından daha fazladır.",
+"Dört renk olduğu için dört renkte durma olasılıkları eşittir.",
+"Turuncuda durma olasılığı, yeşilde durma olasılığından daha fazladır.",
+"Yeşilde durma olasılığı, gride durma olasılığından daha fazladır."
+],
+"c": 0,
+"a": "Çarkta $3$ mavi, $1$ turuncu, $2$ yeşil ve $2$ gri dilim vardır. Mavi dilim sayısı gri dilim sayısından fazla olduğundan mavide durma olasılığı daha fazladır.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text><rect x=\"170\" y=\"116\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>"
+},
+{
+"id": "8-0203",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir sınıfta $14$ kız ve $12$ erkek öğrenci vardır. Sınıf listesinden bakmadan bir öğrenci seçilecektir. Her öğrenci ayrı bir sonuç olduğuna göre bu seçimin olası durum sayısı kaçtır?",
+"o": [
+"$14$",
+"$168$",
+"$2$",
+"$26$"
+],
+"c": 3,
+"a": "Her öğrenci ayrı bir sonuçtur: $14+12=26$ olası durum vardır."
+},
+{
+"id": "8-0205",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Yüzleri $1$'den $20$'ye kadar numaralanmış, yirmi yüzlü düzgün bir zar atılıyor. Üst yüze $13$ gelme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{20}$",
+"$\\dfrac{1}{19}$",
+"$\\dfrac{1}{13}$",
+"$\\dfrac{13}{20}$"
+],
+"c": 0,
+"a": "Yirmi yüz eş şanslıdır; her birinin gelme olasılığı $\\dfrac{1}{20}$'dir."
+},
+{
+"id": "8-0206",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir çekilişte aynı büyüklükteki, farklı numaralı kuponlardan biri rastgele çekilecektir. Her kuponun çekilme şansı eşittir ve belirli bir kuponun çekilme olasılığı $\\dfrac{1}{24}$ olduğuna göre çekilişte kaç kupon vardır?",
+"o": [
+"$23$",
+"$25$",
+"$1$",
+"$24$"
+],
+"c": 3,
+"a": "Eş şanslı $n$ çıktıda her birinin olasılığı $\\dfrac1n$'dir; $\\dfrac1n=\\dfrac1{24}$ olduğundan $n=24$."
+},
+{
+"id": "8-0208",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Bir torbada yalnız $5$ yeşil bilye vardır. Torbadan bakmadan bir bilye çekildiğinde bilyenin yeşil olma olasılığı kaçtır?",
+"o": [
+"$0$",
+"$\\dfrac{1}{5}$",
+"$5$",
+"$1$"
+],
+"c": 3,
+"a": "Torbada yalnız yeşil bilye olduğundan bu olay kesin olaydır; olasılığı $\\dfrac55=1$'dir."
+},
+{
+"id": "8-0211",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "$1$'den $25$'e kadar ($1$ ve $25$ dahil) numaralanmış $25$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın numarasının tam kare olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{4}$",
+"$\\dfrac{4}{25}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{25}$"
+],
+"c": 2,
+"a": "Tam kareler $1,4,9,16,25$ olup $5$ tanedir. Olasılık $\\dfrac{5}{25}=\\dfrac15$."
+},
+{
+"id": "8-0212",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Tabloda bir futbol takımının sezon boyunca oynadığı $20$ maçın sonuçları verilmiştir. Takımın oynadığı maçlardan rastgele seçilen birinin mağlubiyetle sonuçlanmamış olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{17}{3}$",
+"$\\dfrac{17}{20}$",
+"$\\dfrac{3}{20}$"
+],
+"c": 2,
+"a": "Mağlubiyetle bitmeyen maçlar: $12+5=17$. Olasılık $\\dfrac{17}{20}$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sonuç</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Maç sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Galibiyet</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Beraberlik</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mağlubiyet</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>"
+},
+{
+"id": "8-0292",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki $12$ eş dilimli çark çevrilip duruyor ve ok bir dilimi gösteriyor. Hangi rengin gelme olasılığı $\\dfrac{1}{3}$'tür?",
+"o": [
+"Yeşil",
+"Turuncu",
+"Gri",
+"Mavi"
+],
+"c": 1,
+"a": "$12$ dilimin $\\dfrac{1}{3}$'ü $4$ dilimdir. $4$ dilimi olan renk turuncudur.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 114 26.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 114 26.1 A 68 68 0 0 1 138.9 51 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 138.9 51 A 68 68 0 0 1 148 85 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 138.9 119 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 138.9 119 A 68 68 0 0 1 114 143.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 114 143.9 A 68 68 0 0 1 80 153 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 46 143.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 46 143.9 A 68 68 0 0 1 21.1 119 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 21.1 119 A 68 68 0 0 1 12 85 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 21.1 51 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 21.1 51 A 68 68 0 0 1 46 26.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 46 26.1 A 68 68 0 0 1 80 17 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text><rect x=\"170\" y=\"116\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>"
+},
+{
+"id": "8-0293",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki kareli tahta $20$ eş kareden oluşuyor. Rastgele seçilen bir birim karenin boyalı bölgede olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{10}$",
+"$\\dfrac{7}{10}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{3}{7}$"
+],
+"c": 0,
+"a": "Boyalı bölge $6$ birim karedir. Olasılık $\\dfrac{6}{20}=\\dfrac{3}{10}$ olur.",
+"sekil": "<svg viewBox=\"0 0 140 108\"><polygon points=\"32,98 98,98 98,76 54,76 54,10 32,10\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"98\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"98\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"98\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"98\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"98\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"98\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"120\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"120\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"120\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"120\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,98 98,98 98,76 54,76 54,10 32,10\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>"
+},
+{
+"id": "8-0387",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki $8$ eş dilimli çark çevrilip durduğunda okun gri OLMAYAN bir dilimi gösterme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{8}$",
+"$\\dfrac{5}{3}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{3}{8}$"
+],
+"c": 0,
+"a": "$8$ dilimin $3$'ü gridir, $5$'i gri değildir. Olasılık $\\dfrac{5}{8}$'dir.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"116\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text></svg>"
+},
+{
+"id": "8-0390",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "PAPATYA kelimesinin her harfi ayrı bir özdeş karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele bir kart çekiliyor. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"A gelme olasılığı, P gelme olasılığından fazladır.",
+"Y gelmesi imkânsız olaydır.",
+"A gelme olasılığı $\\dfrac{1}{2}$'den fazladır.",
+"P gelme olasılığı, T gelme olasılığına eşittir."
+],
+"c": 0,
+"a": "$7$ kartın $3$'ünde A, $2$'sinde P vardır. $\\dfrac{3}{7}>\\dfrac{2}{7}$ olduğundan A gelme olasılığı daha fazladır."
+},
+{
+"id": "8-0416",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "$1$'den $24$'e kadar ($1$ ve $24$ dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Karttaki sayının $20$'nin pozitif bir çarpanı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{24}$",
+"$\\dfrac{1}{12}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{5}{24}$"
+],
+"c": 2,
+"a": "$20$'nin çarpanları $1$, $2$, $4$, $5$, $10$ ve $20$'dir. Olasılık $\\dfrac{6}{24}=\\dfrac{1}{4}$ olur."
+},
+{
+"id": "8-0518",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Şekildeki $8$ eş dilimli çarkın her diliminde bir harf yazılıdır. Çark çevrilip durduğunda okun E harfli bir dilimi gösterme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{8}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{3}{8}$"
+],
+"c": 3,
+"a": "$8$ eş dilimin $3$'ünde E yazılıdır. Olasılık $\\dfrac{3}{8}$ olur.",
+"sekil": "<svg viewBox=\"0 0 160 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><text x=\"97.6\" y=\"46.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"122.5\" y=\"71.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"122.5\" y=\"106.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"97.6\" y=\"131.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"62.4\" y=\"131.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"37.5\" y=\"106.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">E</text><text x=\"37.5\" y=\"71.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"62.4\" y=\"46.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">S</text></svg>"
+},
+{
+"id": "8-0616",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Tabloda bir torbadaki topların sayıları verilmiştir. Torbadan $2$ mor top çıkarıldıktan sonra rastgele bir top çekiliyor. Çekilen topun mor olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{12}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{7}{10}$",
+"$\\dfrac{7}{12}$"
+],
+"c": 1,
+"a": "$5$ mor, $5$ sarı olmak üzere $10$ top kalır. Olasılık $\\dfrac{5}{10}=\\dfrac{1}{2}$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Top sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sarı</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mor</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "8-0709",
+"konu": "8.5.1",
+"zorluk": 1,
+"s": "Nisan ayı $30$ gündür. Bu ayın günlerinden biri rastgele seçiliyor. Seçilen günün tarih sayısında $2$ rakamının bulunma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{13}{30}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{10}$"
+],
+"c": 1,
+"a": "$2$ rakamı bulunan günler $2$, $12$ ve $20$'den $29$'a kadar olanlardır; toplam $12$ gün. Olasılık $\\dfrac{12}{30}=\\dfrac{2}{5}$ olur."
+},
+{
+"id": "8-0097",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada $2$ kırmızı ve $7$ mavi bilye vardır. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Kırmızı bilye çekme olasılığı, mavi bilye çekme olasılığından daha fazladır.",
+"İki rengin çekilme olasılığı eşittir.",
+"Mavi bilye çekme olasılığı, kırmızı bilye çekme olasılığından daha fazladır.",
+"Mavi bilye çekmek imkânsızdır."
+],
+"c": 2,
+"a": "Mavi bilye sayısı kırmızıdan fazla olduğundan mavi bilye çekme olasılığı daha büyüktür ($\\dfrac{7}{9}>\\dfrac{2}{9}$)."
+},
+{
+"id": "8-0100",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "$1$'den $20$'ye kadar ($1$ ve $20$ dahil) numaralanmış $20$ özdeş kart bir kutuya konuyor. Kutudan rastgele çekilen kartın numarasının $4$'ün katı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{5}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{3}{10}$"
+],
+"c": 1,
+"a": "$4$'ün katları $4,8,12,16,20$ olup $5$ tanedir. Olasılık $\\dfrac{5}{20}=\\dfrac{1}{4}$ bulunur."
+},
+{
+"id": "8-0101",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Aşağıdaki olaylardan hangisinin olma olasılığı $0$'dır?",
+"o": [
+"Düzgün bir zar atıldığında $6$'dan küçük gelmesi",
+"Düzgün bir zar atıldığında çift sayı gelmesi",
+"Düzgün bir zar atıldığında $7$ gelmesi",
+"Düzgün bir zar atıldığında $1$ veya $6$ gelmesi"
+],
+"c": 2,
+"a": "Zarın yüzlerinde yalnızca $1,2,3,4,5,6$ vardır. $7$ gelmesi imkânsız olduğundan olasılığı $0$'dır; diğer olayların olasılığı sıfırdan büyüktür."
+},
+{
+"id": "8-0102",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Aşağıdaki torbalardan hangisinden rastgele bir top çekildiğinde kırmızı top gelme olasılığı $\\dfrac{1}{2}$ olur?",
+"o": [
+"$3$ kırmızı, $3$ mavi",
+"$2$ kırmızı, $6$ mavi",
+"$4$ kırmızı, $5$ mavi",
+"$1$ kırmızı, $3$ mavi"
+],
+"c": 0,
+"a": "Olasılığın $\\dfrac{1}{2}$ olması için kırmızı top sayısı toplamın yarısı olmalıdır. Yalnızca $3$ kırmızı, $3$ mavi torbasında $\\dfrac{3}{6}=\\dfrac{1}{2}$ olur."
+},
+{
+"id": "8-0104",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "$40$ öğrencinin bulunduğu bir sınıfta $18$ kız öğrenci vardır. Sınıftan rastgele seçilen bir öğrencinin erkek olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{9}{20}$",
+"$\\dfrac{9}{11}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{11}{20}$"
+],
+"c": 3,
+"a": "Erkek öğrenci sayısı $40-18=22$'dir. Olasılık $\\dfrac{22}{40}=\\dfrac{11}{20}$ bulunur."
+},
+{
+"id": "8-0106",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir çarkın $5$ eş diliminden $2$ tanesi mavi, $1$ tanesi sarı ve $2$ tanesi kırmızıdır. Çark çevrildiğinde ok bir dilimde duruyor. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Okun sarıda durma olasılığı en büyüktür.",
+"Okun mavi ile kırmızıda durma olasılıkları eşittir.",
+"Okun mavide durma olasılığı sarıdan daha azdır.",
+"Üç rengin olasılığı da eşittir."
+],
+"c": 1,
+"a": "Mavi ve kırmızı dilimlerin her biri $2$ eş dilimdir; olasılıkları $\\dfrac{2}{5}$ ile eşittir. Sarı dilim $1$ tane olduğundan olasılığı $\\dfrac{1}{5}$'tir."
+},
+{
+"id": "8-0123",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Şekildeki çark $12$ eş dilime ayrılmıştır. Çark çevrilip durduğunda ok bir dilimi göstermektedir. Buna göre aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Okun mavi dilimde durma olasılığı ile turuncu dilimde durma olasılığı eşittir.",
+"Okun yeşil dilimde durma olasılığı, gri dilimde durma olasılığının $2$ katıdır.",
+"Okun gri dilimde durma olasılığı $\\dfrac{1}{4}$'tür.",
+"Okun yeşil dilimde durma olasılığı, mavi dilimde durma olasılığından fazladır."
+],
+"c": 0,
+"a": "Mavi ve turuncu dilimlerin her birinden $4$ tane vardır, olasılıkları $\\dfrac{4}{12}$ ile eşittir. Yeşil $\\dfrac{3}{12}$, gri $\\dfrac{1}{12}$'dir; diğer ifadeler yanlıştır.",
+"sekil": "<svg viewBox=\"0 0 240 130\"><path d=\"M 62 65 L 62 11 A 54 54 0 0 1 89 18.2 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 89 18.2 A 54 54 0 0 1 108.8 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 108.8 38 A 54 54 0 0 1 116 65 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 116 65 A 54 54 0 0 1 108.8 92 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 108.8 92 A 54 54 0 0 1 89 111.8 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 89 111.8 A 54 54 0 0 1 62 119 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 62 119 A 54 54 0 0 1 35 111.8 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 35 111.8 A 54 54 0 0 1 15.2 92 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 15.2 92 A 54 54 0 0 1 8 65 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 8 65 A 54 54 0 0 1 15.2 38 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 15.2 38 A 54 54 0 0 1 35 18.2 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 62 65 L 35 18.2 A 54 54 0 0 1 62 11 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"57,4 67,4 62,14\" fill=\"#141B3F\" stroke=\"#141B3F\" stroke-width=\"1\"/><rect x=\"135\" y=\"30\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"39\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"135\" y=\"50\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"59\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"135\" y=\"70\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text><rect x=\"135\" y=\"90\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"99\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>"
+},
+{
+"id": "8-0124",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada $3$ kırmızı ve $5$ mavi top vardır. Torbaya kaç kırmızı top eklenirse torbadan rastgele çekilen bir topun kırmızı olma olasılığı $\\dfrac{1}{2}$ olur?",
+"o": [
+"$3$",
+"$2$",
+"$1$",
+"$4$"
+],
+"c": 1,
+"a": "$x$ top eklenirse olasılık $\\dfrac{3+x}{8+x}=\\dfrac12$ olur. Buradan $6+2x=8+x$ ve $x=2$ bulunur."
+},
+{
+"id": "8-0125",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "$1$'den $30$'a kadar ($1$ ve $30$ dahil) numaralanmış $30$ özdeş kart bir kutuya konuluyor. Kutudan rastgele çekilen kartın numarasının asal sayı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{11}{30}$",
+"$\\dfrac{3}{10}$",
+"$\\dfrac{1}{3}$",
+"$\\dfrac{1}{2}$"
+],
+"c": 2,
+"a": "$30$'a kadar asal sayılar $2,3,5,7,11,13,17,19,23,29$ olup $10$ tanedir. Olasılık $\\dfrac{10}{30}=\\dfrac13$'tür."
+},
+{
+"id": "8-0126",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Ali, \"Zar atıldığında $6$ gelir ya da gelmez; iki durum olduğu için $6$ gelme olasılığı $\\dfrac{1}{2}$'dir.\" demiştir. Ali'nin bu düşüncesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Ali haklıdır; iki durumdan biri gerçekleşeceği için olasılık $\\dfrac{1}{2}$'dir.",
+"Doğru değer $\\dfrac{5}{6}$'dır; çünkü $6$ dışındaki durumlar $5$ tanedir.",
+"Doğru değer $\\dfrac{1}{5}$'tir; çünkü $6$ dışındaki durumlar $5$ tanedir.",
+"Bu iki durum eşit şanslı değildir; $6$ gelme olasılığı $6$ eşit şanslı durumdan biri olduğu için $\\dfrac{1}{6}$'dır."
+],
+"c": 3,
+"a": "Olasılığı $\\dfrac1n$ olarak bulmak için $n$ durumun eşit şansa sahip olması gerekir. \"$6$ gelir\" ve \"gelmez\" eşit şanslı değildir; eşit şanslı olan zarın $6$ yüzüdür."
+},
+{
+"id": "8-0127",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "MATEMATİK kelimesindeki her harf ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta ünlü harf bulunma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{4}{9}$",
+"$\\dfrac{5}{9}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{4}{5}$"
+],
+"c": 0,
+"a": "Kelimede $9$ harf vardır; ünlü harfler A, E, A, İ olmak üzere $4$ tanedir. Olasılık $\\dfrac{4}{9}$'dur."
+},
+{
+"id": "8-0128",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada $24$ top vardır. Torbadan rastgele çekilen bir topun kırmızı olmama olasılığı $\\dfrac{5}{8}$'dir. Buna göre torbada kaç kırmızı top vardır?",
+"o": [
+"$15$",
+"$9$",
+"$5$",
+"$3$"
+],
+"c": 1,
+"a": "Kırmızı olma olasılığı $1-\\dfrac58=\\dfrac38$'dir. Kırmızı top sayısı $24\\cdot\\dfrac38=9$ bulunur."
+},
+{
+"id": "8-0157",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada yalnız renkleri farklı $8$ kırmızı, $5$ mavi ve $2$ yeşil top vardır. Torbadan rastgele bir top çekildiğinde üç rengin de gelme olasılığı eşit olsun isteniyor. Hiç top çıkarılmadan torbaya en az kaç top eklenmelidir?",
+"o": [
+"$6$",
+"$3$",
+"$24$",
+"$9$"
+],
+"c": 3,
+"a": "Üç renkten de eşit sayıda top olmalıdır. Kırmızı $8$ olduğundan $8-5=3$ mavi ve $8-2=6$ yeşil eklenir; toplam $3+6=9$ top."
+},
+{
+"id": "8-0204",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada $9$ sarı, $5$ yeşil, $9$ mor ve $4$ beyaz top vardır. Torbadan rastgele bir top çekiliyor. Aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Dört renk olduğundan her rengin gelme olasılığı eşittir.",
+"Sarı gelme olasılığı ile mor gelme olasılığı eşittir.",
+"Mor gelme olasılığı, diğer renklerin her birinin gelme olasılığından fazladır.",
+"Beyaz gelme olasılığı, yeşil gelme olasılığından fazladır."
+],
+"c": 1,
+"a": "Olasılıklar top sayılarıyla orantılıdır. Sarı ve mor topların sayıları eşit olduğundan olasılıkları eşittir; beyaz ($4$) yeşilden ($5$) azdır; mor, sarıdan fazla değildir."
+},
+{
+"id": "8-0207",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Aşağıdaki deneylerin hangisinde sonuçlar eş şanslı DEĞİLDİR?",
+"o": [
+"Yarısı mavi, dörtte biri sarı, dörtte biri yeşil olan çarkta okun durduğu rengin gözlenmesi.",
+"Düzgün bir zar atılıp üst yüze gelen sayının gözlenmesi.",
+"$1$'den $10$'a kadar numaralı $10$ özdeş karttan birinin çekilip numarasının gözlenmesi.",
+"İçinde $2$ kırmızı ve $2$ mavi özdeş top bulunan torbadan çekilen topun renginin gözlenmesi."
+],
+"c": 0,
+"a": "Çarkta mavinin olasılığı $\\dfrac12$, sarı ve yeşilin her birininki $\\dfrac14$'tür; sonuçlar eş şanslı değildir. Diğerlerinde her sonucun şansı eşittir."
+},
+{
+"id": "8-0209",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir olayın olma olasılığı, olmama olasılığının $4$ katıdır. Bu olayın olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{4}{5}$",
+"$\\dfrac{1}{5}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{1}{4}$"
+],
+"c": 0,
+"a": "Olmama olasılığı $1$ pay ise olma olasılığı $4$ paydır. Toplam $5$ pay $1$'e eşit olduğundan bir pay $\\dfrac15$, olma olasılığı $\\dfrac45$'tir."
+},
+{
+"id": "8-0210",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir olayın olasılığı $\\dfrac{x}{12}$'dir. Bu olay ne imkânsız ne de kesin bir olay olduğuna göre $x$'in alabileceği tam sayı değerlerinin sayısı kaçtır?",
+"o": [
+"$13$",
+"$12$",
+"$11$",
+"$10$"
+],
+"c": 2,
+"a": "$0<\\dfrac{x}{12}<1$ olmalıdır; $x=1,2,\\dots,11$ olur, yani $11$ değer."
+},
+{
+"id": "8-0213",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir sınıfta $12$ kız ve $8$ erkek öğrenci vardır. Kızların $5$'i, erkeklerin $3$'ü gözlük kullanmaktadır. Sınıftan rastgele seçilen bir öğrencinin gözlük kullanmama olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{2}$",
+"$\\dfrac{7}{20}$",
+"$\\dfrac{2}{5}$",
+"$\\dfrac{3}{5}$"
+],
+"c": 3,
+"a": "Gözlük kullanmayanlar: $(12-5)+(8-3)=12$ öğrenci, toplam $20$. Olasılık $\\dfrac{12}{20}=\\dfrac35$."
+},
+{
+"id": "8-0214",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "İki basamaklı her doğal sayı ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta yazan sayının rakamları toplamının $9$ olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{4}{45}$",
+"$\\dfrac{1}{11}$",
+"$\\dfrac{1}{10}$",
+"$\\dfrac{1}{9}$"
+],
+"c": 2,
+"a": "İki basamaklı $90$ sayı vardır. Rakam toplamı $9$ olanlar: $18,27,36,45,54,63,72,81,90$; $9$ tanedir. Olasılık $\\dfrac{9}{90}=\\dfrac1{10}$."
+},
+{
+"id": "8-0215",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir sınıfta kız öğrenci sayısı erkek öğrenci sayısından $4$ fazladır. Sınıftan rastgele seçilen bir öğrencinin kız olma olasılığı $\\dfrac{7}{12}$ olduğuna göre sınıfta kaç öğrenci vardır?",
+"o": [
+"$14$",
+"$10$",
+"$12$",
+"$24$"
+],
+"c": 3,
+"a": "Erkek olma olasılığı $1-\\dfrac7{12}=\\dfrac5{12}$'dir. Kızlarla erkeklerin farkı sınıfın $\\dfrac2{12}=\\dfrac16$'sıdır ve $4$ kişidir. Sınıfta $4\\cdot6=24$ öğrenci vardır."
+},
+{
+"id": "8-0216",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir torbada $4$ sarı ve $8$ mavi top vardır. Torbaya $6$ sarı top eklenirse rastgele çekilen bir topun sarı olma olasılığı ne kadar artar?",
+"o": [
+"$\\dfrac{2}{9}$",
+"$\\dfrac{1}{2}$",
+"$\\dfrac{5}{9}$",
+"$\\dfrac{1}{3}$"
+],
+"c": 0,
+"a": "Önce $\\dfrac4{12}=\\dfrac13$; sonra $\\dfrac{10}{18}=\\dfrac59$. Artış $\\dfrac59-\\dfrac13=\\dfrac29$."
+},
+{
+"id": "8-0218",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Grafikte bir okuldaki dört $8$. sınıf şubesinin öğrenci sayıları gösterilmiştir. Bu öğrenciler arasından rastgele seçilen bir öğrencinin $8$/B şubesinde olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{4}$",
+"$\\dfrac{3}{10}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{3}{7}$"
+],
+"c": 1,
+"a": "Toplam $100$ öğrenci vardır; $8$/B'de $30$ öğrenci var. Olasılık $\\dfrac{30}{100}=\\dfrac3{10}$.",
+"sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Şubelerin öğrenci sayısı</text><rect x=\"36\" y=\"58.8\" width=\"26\" height=\"91.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"49\" y=\"55.8\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><rect x=\"106\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"119\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><rect x=\"176\" y=\"51.2\" width=\"26\" height=\"98.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"189\" y=\"48.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">26</text><rect x=\"246\" y=\"74\" width=\"26\" height=\"76\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"259\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"49\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/A</text><text x=\"119\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/B</text><text x=\"189\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/C</text><text x=\"259\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/D</text></svg>"
+},
+{
+"id": "8-0294",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Tabloda bir kutudaki kalemlerin renklerine göre sayıları verilmiştir. Kutudan rastgele alınan bir kalemin mavi olma olasılığı $\\dfrac{2}{5}$ olduğuna göre kutuda kaç mavi kalem vardır?",
+"o": [
+"$9$",
+"$6$",
+"$25$",
+"$10$"
+],
+"c": 3,
+"a": "Mavi olmayan $15$ kalem, tüm kalemlerin $\\dfrac{3}{5}$'idir. Toplam $25$, mavi $25-15=10$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kırmızı</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Siyah</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Mavi</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "8-0295",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "$1$'den $30$'a kadar numaralanmış kartlardan üzerinde $3$'ün katı yazanların tümü çıkarılıyor. Kalan kartlardan rastgele biri çekildiğinde üzerindeki sayının $4$'ün katı olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{7}{20}$",
+"$\\dfrac{1}{4}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{7}{30}$"
+],
+"c": 1,
+"a": "$10$ kart çıkınca $20$ kart kalır. Kalan $4$'ün katları $4$, $8$, $16$, $20$, $28$'dir: $\\dfrac{5}{20}=\\dfrac14$."
+},
+{
+"id": "8-0388",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "$1$'den $40$'a kadar ($1$ ve $40$ dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Çekilen karttaki sayının rakamları arasında $3$ bulunma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{4}$",
+"$\\dfrac{7}{20}$",
+"$\\dfrac{13}{40}$",
+"$\\dfrac{1}{10}$"
+],
+"c": 2,
+"a": "Uygun sayılar $3$, $13$, $23$ ve $30$'dan $39$'a kadar olan $10$ sayıdır: toplam $13$. Olasılık $\\dfrac{13}{40}$'tır."
+},
+{
+"id": "8-0389",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir çekilişte $40$ eş bilet vardır. Tabloda hediye kazandıran biletlerin sayıları verilmiştir; kalan biletler boştur. Rastgele çekilen bir biletin hediye kazandırma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{3}{5}$",
+"$\\dfrac{3}{8}$",
+"$\\dfrac{5}{8}$",
+"$\\dfrac{1}{4}$"
+],
+"c": 1,
+"a": "Hediyeli bilet sayısı $4+10+1=15$'tir. Olasılık $\\dfrac{15}{40}=\\dfrac{3}{8}$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hediye</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilet sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kitap</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kalem</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Top</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text></svg>"
+},
+{
+"id": "8-0417",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir kutudaki özdeş kartların üzerinde $4$, $9$, $10$, $14$, $15$, $21$, $25$ ve $26$ sayıları yazılıdır. Rastgele çekilen karttaki sayının $35$ ile aralarında asal olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{8}$",
+"$\\dfrac{3}{4}$",
+"$1$",
+"$\\dfrac{3}{8}$"
+],
+"c": 3,
+"a": "$35=5\\cdot7$'dir. $5$'e de $7$'ye de bölünmeyen sayılar $4$, $9$ ve $26$'dır. Olasılık $\\dfrac{3}{8}$ olur."
+},
+{
+"id": "8-0519",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Tabloda bir kutudaki düğmelerin renk ve delik sayısına göre dağılımı verilmiştir. Yalnız $4$ delikli düğmeler ayrılıp içlerinden biri rastgele seçiliyor. Seçilen düğmenin siyah olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{8}{15}$",
+"$\\dfrac{4}{7}$",
+"$\\dfrac{7}{15}$",
+"$\\dfrac{4}{15}$"
+],
+"c": 1,
+"a": "$4$ delikli $6+8=14$ düğme vardır ve $8$'i siyahtır. Olasılık $\\dfrac{8}{14}=\\dfrac{4}{7}$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Renk</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">2 delikli</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">4 delikli</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Beyaz</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Siyah</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>"
+},
+{
+"id": "8-0617",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Şekildeki $12$ eş dilimli çarkta $3$ dilim mavi, diğerleri gridir. Çark çevrildiğinde mavi gelme olasılığının gri gelme olasılığının $2$ katı olması için kaç gri dilim maviye boyanmalıdır?",
+"o": [
+"$5$",
+"$15$",
+"$6$",
+"$3$"
+],
+"c": 0,
+"a": "$k$ dilim boyanırsa mavi $3+k$, gri $9-k$ olur. Toplam $12$ dilim $2:1$ paylaşılınca mavi $8$, gri $4$ olur; $8-3=5$ dilim boyanmalıdır.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 114 26.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 114 26.1 A 68 68 0 0 1 138.9 51 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 138.9 51 A 68 68 0 0 1 148 85 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 138.9 119 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 138.9 119 A 68 68 0 0 1 114 143.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 114 143.9 A 68 68 0 0 1 80 153 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 46 143.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 46 143.9 A 68 68 0 0 1 21.1 119 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 21.1 119 A 68 68 0 0 1 12 85 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 21.1 51 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 21.1 51 A 68 68 0 0 1 46 26.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 46 26.1 A 68 68 0 0 1 80 17 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>"
+},
+{
+"id": "8-0710",
+"konu": "8.5.1",
+"zorluk": 2,
+"s": "Bir bilgi yarışmasında $40$ özdeş soru kartından rastgele biri çekildiğinde tarih sorusu gelme olasılığı $\\dfrac{3}{8}$'dir. İlk yarışmacı bir tarih kartı çekiyor ve kart geri konmuyor. Sıradaki yarışmacının tarih sorusu çekme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{13}$",
+"$\\dfrac{7}{20}$",
+"$\\dfrac{14}{39}$",
+"$\\dfrac{3}{8}$"
+],
+"c": 2,
+"a": "Başta $40\\cdot\\dfrac{3}{8}=15$ tarih kartı vardır. Bir tarih kartı çıkınca $14$ tarih kartı ve toplam $39$ kart kalır: $\\dfrac{14}{39}$."
+},
+{
+"id": "8-0103",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbada $3$ kırmızı ve birkaç mavi top vardır. Torbadan rastgele bir top çekildiğinde kırmızı gelme olasılığı $\\dfrac{1}{4}$ olduğuna göre torbada kaç mavi top vardır?",
+"o": [
+"$12$",
+"$9$",
+"$6$",
+"$4$"
+],
+"c": 1,
+"a": "Toplam top sayısı $t$ ise $\\dfrac{3}{t}=\\dfrac{1}{4}$ olduğundan $t=12$ bulunur. Mavi top sayısı $12-3=9$ olur."
+},
+{
+"id": "8-0129",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "A torbasında $3$ kırmızı, $5$ mavi; B torbasında $5$ kırmızı, $7$ mavi; C torbasında $6$ kırmızı, $10$ mavi top vardır. Her torbadan rastgele bir top çekildiğinde aşağıdakilerden hangisi doğrudur?",
+"o": [
+"A torbasında kırmızı gelme olasılığı, B torbasında olandan fazladır.",
+"B torbasında kırmızı gelme olasılığı, C torbasında olandan azdır.",
+"A ve C torbalarında kırmızı gelme olasılıkları eşittir.",
+"C torbasında kırmızı gelme olasılığı, A torbasında olandan fazladır."
+],
+"c": 2,
+"a": "Kırmızı gelme olasılıkları A'da $\\dfrac38$, B'de $\\dfrac5{12}$, C'de $\\dfrac6{16}=\\dfrac38$'dir. Buna göre A ile C eşit, B ise daha büyüktür."
+},
+{
+"id": "8-0130",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbadaki kırmızı top sayısı mavi top sayısının $2$ katıdır. Torbada ayrıca $6$ yeşil top vardır ve rastgele çekilen bir topun mavi olma olasılığı $\\dfrac{1}{5}$'tir. Buna göre torbadan rastgele bir top çekildiğinde kırmızı gelme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{5}$",
+"$\\dfrac{3}{5}$",
+"$\\dfrac{2}{3}$",
+"$\\dfrac{2}{5}$"
+],
+"c": 3,
+"a": "Mavi $x$, kırmızı $2x$ ise $\\dfrac{x}{3x+6}=\\dfrac15$ olup $x=3$ bulunur. Toplam $15$ top, kırmızı $6$ tane olduğundan olasılık $\\dfrac{6}{15}=\\dfrac25$'tir."
+},
+{
+"id": "8-0158",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?",
+"o": [
+"11",
+"10",
+"8",
+"9"
+],
+"c": 3,
+"a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır."
+},
+{
+"id": "8-0217",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbada $6$ kırmızı ve $10$ mavi top vardır. Torbaya $4$ kırmızı top eklenip torbadan bir miktar mavi top çıkarılıyor. Rastgele çekilen bir topun kırmızı olma olasılığı $\\dfrac{2}{3}$ olduğuna göre kaç mavi top çıkarılmıştır?",
+"o": [
+"$10$",
+"$5$",
+"$1$",
+"$7$"
+],
+"c": 1,
+"a": "Kırmızı $10$, kalan mavi $10-x$: $\\dfrac{10}{20-x}=\\dfrac23$ ise $20-x=15$, $x=5$."
+},
+{
+"id": "8-0219",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Grafikte bir yarışmaya katılanların branşlara göre dağılımı merkez açılarıyla gösterilmiştir. Sosyal diliminin açısı yazılmamıştır. Fen branşındakilerin tamamı yarışmadan çekilirse kalan katılımcılardan rastgele seçilen birinin Sosyal branşında olma olasılığı kaç olur?",
+"o": [
+"$\\dfrac{4}{7}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{3}{11}$",
+"$\\dfrac{3}{14}$"
+],
+"c": 3,
+"a": "Sosyal: $360-(120+80+100)=60^\\circ$. Fen çekilince kalanlar $360-80=280^\\circ$'lik bölüme karşılık gelir. Olasılık $\\dfrac{60}{280}=\\dfrac{3}{14}$.",
+"sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 128.7 106 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Matematik 120°</text><path d=\"M 75 75 L 128.7 106 A 62 62 0 0 1 53.8 133.3 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Fen 80°</text><path d=\"M 75 75 L 53.8 133.3 A 62 62 0 0 1 21.3 44 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Türkçe 100°</text><path d=\"M 75 75 L 21.3 44 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Sosyal</text></svg>"
+},
+{
+"id": "8-0220",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "A çarkı $8$ eş dilime ayrılmış ve dilimlerden $3$'ü maviye boyanmıştır. B çarkı $12$ eş dilime ayrılmıştır. Her çarkta ok bir dilimde durmaktadır. B çarkından mavi gelme olasılığının A çarkındakinden büyük olması için B çarkında en az kaç dilim maviye boyanmalıdır?",
+"o": [
+"$5$",
+"$4$",
+"$3$",
+"$6$"
+],
+"c": 0,
+"a": "$\\dfrac{k}{12}>\\dfrac38$ ise $k>4{,}5$ olmalıdır. $k=4$ iken $\\dfrac13<\\dfrac38$; en küçük değer $5$."
+},
+{
+"id": "8-0252",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Üzerinde $1$'den $30$'a kadar ($1$ ve $30$ dahil) birer sayı yazan $30$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayı $n$ ise $\\sqrt{12n}$ ifadesinin bir doğal sayıya eşit olma olasılığı kaçtır?",
+"o": [
+"$\\dfrac{1}{6}$",
+"$\\dfrac{1}{10}$",
+"$\\dfrac{1}{30}$",
+"$\\dfrac{1}{15}$"
+],
+"c": 1,
+"a": "$\\sqrt{12n}=2\\sqrt{3n}$; bu ifadenin doğal sayı olması için $3n$ tam kare olmalıdır. $n=3k^2$ biçimindeki sayılar: $3,\\ 12,\\ 27$. Olasılık $\\dfrac{3}{30}=\\dfrac{1}{10}$."
+},
+{
+"id": "8-0253",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbadaki top sayısı, $20$'den büyük olan ve hem $4$'e hem $6$'ya kalansız bölünebilen en küçük sayıdır. Torbadan rastgele çekilen topun kırmızı olma olasılığı $\\dfrac{5}{8}$, diğer toplar yeşildir. Torbaya $12$ yeşil top daha eklenirse rastgele çekilen topun kırmızı olma olasılığı kaç olur?",
+"o": [
+"$\\dfrac{5}{9}$",
+"$\\dfrac{3}{4}$",
+"$\\dfrac{7}{12}$",
+"$\\dfrac{5}{12}$"
+],
+"c": 3,
+"a": "$4$ ve $6$'nın ortak katları $12,\\ 24,\\ \\ldots$ olduğundan $20$'den büyük en küçük olan $24$'tür. Kırmızı top: $24\\cdot\\dfrac58=15$, yeşil top: $9$. $12$ yeşil eklenince toplam $36$ top olur ve kırmızı sayısı $15$ kalır: $\\dfrac{15}{36}=\\dfrac{5}{12}$."
+},
+{
+"id": "8-0309",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "$1$'den $30$'a kadar numaralanmış kartlardan biri çekiliyor, üzerindeki sayı $n$'dir. $\\sqrt{n}$'nin, $a$ ve $b$ $1$'den büyük doğal sayılar ve $\\sqrt{b}$ irrasyonel olmak üzere $a\\sqrt{b}$ biçiminde yazılabilme olasılığı kaçtır?",
+"o": [
+"$\\dfrac{5}{6}$",
+"$\\dfrac{1}{6}$",
+"$\\dfrac{7}{30}$",
+"$\\dfrac{11}{30}$"
+],
+"c": 2,
+"a": "Uygun sayılar $8$, $12$, $18$, $20$, $24$, $27$ ve $28$'dir. Örneğin $\\sqrt{18}=3\\sqrt2$. Olasılık $\\dfrac{7}{30}$."
+},
+{
+"id": "8-0391",
+"konu": "8.5.1",
+"zorluk": 3,
+"s": "Bir torbada $9$ beyaz ve $15$ siyah bilye vardır. Torbadan eşit sayıda beyaz ve siyah bilye çıkarılıyor. Kalan bilyelerden rastgele çekilen birinin beyaz olma olasılığı $\\dfrac{1}{4}$ oluyor. Her renkten kaçar bilye çıkarılmıştır?",
+"o": [
+"$3$",
+"$4$",
+"$12$",
+"$6$"
+],
+"c": 3,
+"a": "Her renkten $x$ bilye çıkarılsın: $\\dfrac{9-x}{24-2x}=\\dfrac{1}{4}$. Buradan $36-4x=24-2x$ ve $x=6$ bulunur."
+}
+]

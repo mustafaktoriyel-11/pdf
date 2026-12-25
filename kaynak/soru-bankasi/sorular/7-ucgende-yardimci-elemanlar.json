@@ -1,0 +1,832 @@
+[
+{
+"id": "7-0320",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Kareli zemindeki ABC üçgeninde çizilen [AD] doğru parçası üçgenin hangi elemanıdır?",
+"o": [
+"[BC] kenarına ait yükseklik",
+"A açısının açıortayı",
+"[BC] kenarına ait kenarortay",
+"[AB] kenarına ait kenarortay"
+],
+"c": 2,
+"a": "D noktası [BC]'yi $4$ birimlik iki eş parçaya ayırır. Köşeyi karşı kenarın orta noktasına birleştiren parça kenarortaydır.",
+"sekil": "<svg viewBox=\"0 0 250 174\"><polygon points=\"76,32 32,142 208,142\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"76,32 32,142 208,142\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"76\" y1=\"32\" x2=\"120\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"76\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"32\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"208\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"213\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"120\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0321",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Kareli zemindeki ABC üçgeninde [BH] doğru parçası çizilmiş, H noktası CA doğrusu üzerinde işaretlenmiştir. [BH] üçgenin hangi elemanıdır?",
+"o": [
+"[AC] kenarına ait kenarortay",
+"B açısının açıortayı",
+"[AB] kenarına ait yükseklik",
+"[AC] kenarına ait yükseklik"
+],
+"c": 3,
+"a": "[BH], B köşesinden karşı kenar [AC]'nin uzantısına dik inmiştir. Bu, [AC] kenarına ait yüksekliktir.",
+"sekil": "<svg viewBox=\"0 0 206 174\"><polygon points=\"98,142 164,142 54,54\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"98,142 164,142 54,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"32\" y1=\"142\" x2=\"98\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"106\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><line x1=\"54\" y1=\"54\" x2=\"54\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"62\" y=\"152\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"98\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"54\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"54\" cy=\"142\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"137\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "7-0322",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Şekildeki ABC üçgeninde D noktası [BC] üzerindedir. Verilen ölçülere göre [AD] için hangisi doğrudur?",
+"o": [
+"Açıortaydır ama kenarortay değildir.",
+"Hem açıortay hem kenarortaydır.",
+"Ne açıortay ne kenarortaydır.",
+"Kenarortaydır ama açıortay değildir."
+],
+"c": 0,
+"a": "[AD], A açısını $35^\\circ$'lik iki eş açıya ayırdığı için açıortaydır. $|BD|=5$ cm ve $|DC|=7$ cm eşit olmadığından D orta nokta değildir; [AD] kenarortay değildir.",
+"sekil": "<svg viewBox=\"0 0 216 168.9\"><line x1=\"67.8\" y1=\"22\" x2=\"24\" y2=\"132.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"132.3\" x2=\"192\" y2=\"132.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"132.3\" x2=\"67.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"67.8\" y1=\"22\" x2=\"94\" y2=\"132.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"67.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"57.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"132.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"146.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"132.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"146.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"132.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"146.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"62.5\" y=\"76.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><text x=\"98.2\" y=\"67.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35°</text><text x=\"59\" y=\"144.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"143\" y=\"144.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text></svg>"
+},
+{
+"id": "7-0323",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Hangi tür üçgende yüksekliklerden ikisi, üçgenin kendi kenarlarıyla çakışır?",
+"o": [
+"Dar açılı üçgen",
+"Eşkenar üçgen",
+"Geniş açılı üçgen",
+"Dik üçgen"
+],
+"c": 3,
+"a": "Dik üçgende dik kenarlar birbirine diktir; her biri diğerine ait yüksekliktir."
+},
+{
+"id": "7-0330",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "ABC üçgeninde [AD] kenarortaydır. $|AB|=13$ cm ve $|AC|=9$ cm olduğuna göre ABD üçgeninin çevresi, ACD üçgeninin çevresinden kaç cm fazladır?",
+"o": [
+"$22$",
+"$4$",
+"$2$",
+"$11$"
+],
+"c": 1,
+"a": "$|BD|=|DC|$ ve [AD] ortaktır. Çevre farkı $13-9=4$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 188\"><line x1=\"181.9\" y1=\"22\" x2=\"24\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"164\" x2=\"220\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"164\" x2=\"181.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.9\" y1=\"22\" x2=\"122\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"181.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"191.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"164\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"164\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"164\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0337",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "$|AB|=|AC|$ olan ABC üçgeninde [AH] yüksekliktir. $m(\\widehat{BAC})=48^\\circ$ olduğuna göre $m(\\widehat{BAH})$ kaç derecedir?",
+"o": [
+"$24$",
+"$42$",
+"$66$",
+"$48$"
+],
+"c": 0,
+"a": "İkizkenar üçgende tabana ait yükseklik aynı zamanda açıortaydır: $48\\div2=24^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 222.6 242\"><line x1=\"111.2\" y1=\"22\" x2=\"24\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"218\" x2=\"198.6\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"198.6\" y1=\"218\" x2=\"111.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"111.2\" y1=\"22\" x2=\"111.2\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"111.2,210 119.2,210 119.2,218\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"111.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"198.6\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"208.6\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"111.2\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.2\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "7-0340",
+"konu": "7.5.2",
+"zorluk": 1,
+"s": "Şekildeki ABC üçgeninde [AB]'nin orta dikmesi inşa edilmiş ve [AB]'yi M'de kestiği görülmüştür. [AB] kenarına ait kenarortayı tamamlamak için ne yapılmalıdır?",
+"o": [
+"C köşesi M noktasıyla birleştirilir.",
+"M'den [BC]'ye paralel bir doğru çizilir.",
+"C köşesinden [AB]'ye dikme inilir.",
+"A köşesi M noktasıyla birleştirilir."
+],
+"c": 0,
+"a": "Kenarortay, bir köşeyi karşı kenarın orta noktasına birleştirir. [AB]'nin karşısındaki köşe C'dir.",
+"sekil": "<svg viewBox=\"0 0 244 199.3\"><line x1=\"173\" y1=\"22\" x2=\"24\" y2=\"175.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"175.3\" x2=\"220\" y2=\"175.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"175.3\" x2=\"173\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"149.6\" y1=\"148.3\" x2=\"47.4\" y2=\"49\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"92.9,104.3 98.6,109.9 104.2,104.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"173\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"183\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"175.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"189.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"175.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"189.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"149.6\" cy=\"148.3\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"47.4\" cy=\"49\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"98.5\" cy=\"98.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"88.5\" y=\"93.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text></svg>"
+},
+{
+"id": "7-0341",
+"konu": "7.5.2",
+"zorluk": 1,
+"s": "Şekilde [BC]'nin orta dikmesi inşa edilmiştir; bu doğru [BC]'yi M'de, [AB]'yi K'de kesiyor. Aşağıdaki doğru parçalarından hangisi çizilirse ABC üçgeninin bir kenarortayı elde edilir?",
+"o": [
+"[KM]",
+"[AK]",
+"[KC]",
+"[AM]"
+],
+"c": 3,
+"a": "M, [BC]'nin orta noktasıdır. Karşı köşe A ile M birleştirilince kenarortay oluşur.",
+"sekil": "<svg viewBox=\"0 0 244 203.4\"><line x1=\"160.8\" y1=\"22\" x2=\"24\" y2=\"138.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"138.5\" x2=\"220\" y2=\"138.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"138.5\" x2=\"160.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22.4\" x2=\"122\" y2=\"179.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"130,138.5 130,130.5 122,130.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"160.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"170.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"138.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"152.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"138.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"152.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"22.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"122\" cy=\"179.4\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"122\" cy=\"138.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"152.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"122\" cy=\"55\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>"
+},
+{
+"id": "7-0343",
+"konu": "7.5.2",
+"zorluk": 1,
+"s": "ABC üçgeninde $|BC|=14$ cm'dir. [BC]'nin orta dikmesini çizmek için B ve C merkezli eş yarıçaplı yayların iki noktada kesişmesi gerekir. Yarıçap cm cinsinden bir tam sayı olduğuna göre en az kaç cm olmalıdır?",
+"o": [
+"$8$",
+"$14$",
+"$15$",
+"$7$"
+],
+"c": 0,
+"a": "Yarıçap $14\\div2=7$ cm'den büyük olmalıdır. En küçük tam sayı $8$'dir."
+},
+{
+"id": "7-0414",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "ABC üçgeninde K, L, M noktaları [BC] üzerindedir; $|BC|=14$ cm ve $m(\\widehat{BAC})=64^\\circ$'dir. Tablodaki bilgilere göre açıortay ve kenarortay hangileridir?",
+"o": [
+"Açıortay [AK], kenarortay [AK]",
+"Açıortay [AL], kenarortay [AK]",
+"Açıortay [AL], kenarortay [AL]",
+"Açıortay [AK], kenarortay [AL]"
+],
+"c": 1,
+"a": "$m(\\widehat{BAL})=32^\\circ$, $64^\\circ$'nin yarısı olduğundan [AL] açıortaydır. $|BK|=7$ cm, $14$ cm'nin yarısı olduğundan [AK] kenarortaydır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Parça</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'ye uzaklık</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'daki açı</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">[AK]</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">|BK| = 7 cm</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m(BAK) = 38°</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">[AL]</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">|BL| = 6 cm</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m(BAL) = 32°</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">[AM]</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">|BM| = 4 cm</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">m(BAM) = 21°</text></svg>"
+},
+{
+"id": "7-0415",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Şekildeki ABC üçgeninde B açısı geniş açıdır. Bu üçgende hangi köşeye ait yükseklik üçgenin iç bölgesinden geçer?",
+"o": [
+"Yalnız B",
+"Yalnız A",
+"A, B ve C",
+"Yalnız C"
+],
+"c": 0,
+"a": "Geniş açılı üçgende dar açılı köşelerden (A ve C) çizilen yükseklikler karşı kenarın uzantısına iner. Yalnız geniş açının köşesi B'den çizilen yükseklik içeridedir.",
+"sekil": "<svg viewBox=\"-4.5 0 260 130.9\"><line x1=\"24\" y1=\"22\" x2=\"73\" y2=\"106.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73\" y1=\"106.9\" x2=\"227\" y2=\"106.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"227\" y1=\"106.9\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"73\" cy=\"106.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"63\" y=\"120.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"227\" cy=\"106.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"237\" y=\"120.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0417",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Şekildeki ABC üçgeninde [AN] açıortaydır. Verilenlere göre $m(\\widehat{BAC})$ kaç derecedir?",
+"o": [
+"$70$",
+"$97$",
+"$49$",
+"$35$"
+],
+"c": 0,
+"a": "$m(\\widehat{ANB})=180-83=97^\\circ$. ABN üçgeninde $m(\\widehat{BAN})=180-48-97=35^\\circ$. Açıortay olduğundan $m(\\widehat{BAC})=70^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 272 202.4\"><line x1=\"164.8\" y1=\"22\" x2=\"24\" y2=\"178.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"178.4\" x2=\"248\" y2=\"178.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"178.4\" x2=\"164.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164.8\" y1=\"22\" x2=\"145.6\" y2=\"178.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43 178.4 A 19 19 0 0 0 36.7 164.3\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"53.2\" y=\"169.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text><path d=\"M 158.6 178.4 A 13 13 0 0 0 147.2 165.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"165.1\" y=\"165.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">83°</text><circle cx=\"164.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"178.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"192.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"178.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"192.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"145.6\" cy=\"178.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"155.6\" y=\"192.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0423",
+"konu": "7.5.2",
+"zorluk": 1,
+"s": "$|AB|\\neq|AC|$ olan ABC üçgeninde pergel ve cetvelle [BC]'nin orta dikmesi inşa ediliyor. Bu inşadan aşağıdakilerden hangisi elde edilir?",
+"o": [
+"BAC açısının açıortayı",
+"A'ya ait yükseklik",
+"A'ya ait kenarortayın [BC] üzerindeki uç noktası",
+"A'ya ait kenarortayın tamamı"
+],
+"c": 2,
+"a": "Orta dikme [BC]'yi orta noktasında keser. $|AB|\\neq|AC|$ olduğundan A'dan geçmez. Kenarortay için bu orta nokta A ile birleştirilmelidir.",
+"sekil": "<svg viewBox=\"0 0 272 200\"><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"248\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"148\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"22\" x2=\"136\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"136,140 144,140 144,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><line x1=\"80\" y1=\"153\" x2=\"80\" y2=\"143\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"153\" x2=\"192\" y2=\"143\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "7-0623",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "ABC üçgeninde [AD] kenarortaydır. $|AB|=7$ cm, $|AC|=5$ cm ve $|BD|=(x+3)$ cm olduğuna göre ABC üçgeninin çevresi kaç santimetredir?",
+"o": [
+"$x+15$",
+"$2x+18$",
+"$2x+15$",
+"$20x$"
+],
+"c": 1,
+"a": "Kenarortayda D, $[BC]$'nin orta noktasıdır; $|BC|$ uzunluğu $2x+6$ cm olur. Çevre $7+5+2x+6$, yani $2x+18$ cm'dir.",
+"sekil": "<svg viewBox=\"-8 0 260 144\"><line x1=\"24\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"145.8\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145.8\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145.8\" y1=\"22\" x2=\"122\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"73\" y1=\"125\" x2=\"73\" y2=\"115\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"171\" y1=\"125\" x2=\"171\" y2=\"115\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"145.8\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"155.8\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0736",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "Şekildeki ABC üçgeninde [AD], [BC] kenarına ait kenarortaydır. $|BC|=18$ cm ve $|BD|$ uzunluğunun $|AB|$ uzunluğuna oranı $\\dfrac34$ olduğuna göre $|AB|$ kaç santimetredir?",
+"o": [
+"$24$",
+"$12$",
+"$9$",
+"$6{,}75$"
+],
+"c": 1,
+"a": "Kenarortay [BC]'yi ortalar: $|BD|=9$ cm. $\\dfrac{9}{|AB|}=\\dfrac34$ olduğundan $|AB|=12$ cm.",
+"sekil": "<svg viewBox=\"0 0 300 198.7\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"174.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"174.7\" x2=\"276\" y2=\"174.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"276\" y1=\"174.7\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"150\" y2=\"174.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"179.7\" x2=\"87\" y2=\"169.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"213\" y1=\"179.7\" x2=\"213\" y2=\"169.7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"174.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"188.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"276\" cy=\"174.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"286\" y=\"188.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"150\" cy=\"174.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"188.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0819",
+"konu": "7.5.1",
+"zorluk": 1,
+"s": "ABC üçgeninde [AH], [BC] kenarına ait yüksekliktir. D, E ve F; [BC] üzerinde H'den farklı noktalardır. A'yı bu noktalara birleştiren parçaların uzunlukları (cm) tablodadır. $|AH|$ santimetre olarak aşağıdakilerden hangisi olabilir?",
+"o": [
+"$7\\dfrac{3}{14}$",
+"$7\\dfrac{2}{7}$",
+"$7{,}\\overline{2}$",
+"$7{,}1\\overline{8}$"
+],
+"c": 3,
+"a": "A'dan BC doğrusuna inen en kısa parça yüksekliktir; $|AH|$ üç uzunluktan da küçüktür. En küçüğü $\\dfrac{36}{5}=7{,}2$'dir. Seçeneklerden yalnız $7{,}1\\overline{8}$, $7{,}2$'den küçüktür.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Parça</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzunluk (cm)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AD</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36/5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AE</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7,25</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AF</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22/3</text></svg>"
+},
+{
+"id": "7-0324",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "İki açısı $25^\\circ$ ve $40^\\circ$ olan bir üçgenin yüksekliklerinden kaç tanesi, uç noktaları dışında tamamen üçgenin dışında kalır?",
+"o": [
+"$2$",
+"$3$",
+"$1$",
+"$0$"
+],
+"c": 0,
+"a": "Üçüncü açı $115^\\circ$'dir. Dar açılı köşelerden çizilen iki yükseklik dışarıda, geniş açılı köşeden çizilen içeride kalır."
+},
+{
+"id": "7-0325",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Kareli zemindeki ABC üçgeninde C köşesinden [AB] kenarına ait yükseklik çiziliyor. Bu yüksekliğin AB doğrusunu kestiği nokta hangisidir?",
+"o": [
+"L",
+"K",
+"B",
+"A"
+],
+"c": 1,
+"a": "AB doğrusu karelerin köşegenlerindedir. C'den ona dik yön öteki köşegendir: $3$ sağa, $3$ aşağı gidilince K'ye varılır.",
+"sekil": "<svg viewBox=\"0 0 206 196\"><polygon points=\"120,76 164,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"186\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"186\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"186\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"186\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"186\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"186\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"186\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"186\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"186\" x2=\"186\" y2=\"186\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"164\" x2=\"186\" y2=\"164\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"120,76 164,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"10\" y1=\"186\" x2=\"120\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"128\" y=\"86\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\"></text><circle cx=\"120\" cy=\"76\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"125\" y=\"71\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"32\" cy=\"32\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"98\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"103\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"32\" cy=\"164\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"37\" y=\"159\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>"
+},
+{
+"id": "7-0326",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde [AH] yükseklik, [AN] açıortaydır. $m(\\widehat{B})=70^\\circ$ ve $m(\\widehat{C})=40^\\circ$ olduğuna göre $m(\\widehat{HAN})$ kaç derecedir?",
+"o": [
+"$20$",
+"$30$",
+"$35$",
+"$15$"
+],
+"c": 3,
+"a": "$m(\\widehat{A})=70^\\circ$, $m(\\widehat{BAN})=35^\\circ$. ABH üçgeninde $m(\\widehat{BAH})=20^\\circ$. $m(\\widehat{HAN})=35-20=15^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 172\"><line x1=\"69.9\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"220\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"148\" x2=\"69.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"69.9\" y1=\"22\" x2=\"69.9\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"69.9\" y1=\"22\" x2=\"103.7\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"69.9,140 77.9,140 77.9,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"69.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"59.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"69.9\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"59.9\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"103.7\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"113.7\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0327",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde B ve C açılarının açıortayları I noktasında kesişiyor. $m(\\widehat{A})=64^\\circ$ olduğuna göre $m(\\widehat{BIC})$ kaç derecedir?",
+"o": [
+"$58$",
+"$148$",
+"$122$",
+"$64$"
+],
+"c": 2,
+"a": "$m(\\widehat{B})+m(\\widehat{C})=116^\\circ$; yarıları toplamı $58^\\circ$'dir. $m(\\widehat{BIC})=180-58=122^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 198.6\"><line x1=\"91.9\" y1=\"22\" x2=\"24\" y2=\"174.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"174.6\" x2=\"220\" y2=\"174.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"174.6\" x2=\"91.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"174.6\" x2=\"105.9\" y2=\"121.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"174.6\" x2=\"105.9\" y2=\"121.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"91.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"81.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"174.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"188.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"174.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"188.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"105.9\" cy=\"121.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"95.9\" y=\"135.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">I</text><text x=\"96.4\" y=\"53.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">64°</text></svg>"
+},
+{
+"id": "7-0328",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekilde ABC geniş açılı üçgeninde [AH], CB kenarının uzantısına ait yüksekliktir. $m(\\widehat{ABC})=125^\\circ$ ve $m(\\widehat{BAC})=20^\\circ$ olduğuna göre $m(\\widehat{HAC})$ kaç derecedir?",
+"o": [
+"$55$",
+"$70$",
+"$35$",
+"$15$"
+],
+"c": 0,
+"a": "$m(\\widehat{ABH})=55^\\circ$ olduğundan $m(\\widehat{HAB})=35^\\circ$. $m(\\widehat{HAC})=35+20=55^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 244 183.2\"><line x1=\"24\" y1=\"22\" x2=\"120\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"159.2\" x2=\"220\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"159.2\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"159.2\" x2=\"120\" y2=\"159.2\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"24,151.2 32,151.2 32,159.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"120\" cy=\"159.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"130\" y=\"173.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"159.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"173.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"159.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"173.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><text x=\"130.8\" y=\"138.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">125°</text><text x=\"59.3\" y=\"57.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20°</text></svg>"
+},
+{
+"id": "7-0331",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde [AD] kenarortay, [AH] yüksekliktir. $|BC|=16$ cm ve $|AH|=7$ cm olduğuna göre ABD üçgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$14$",
+"$28$",
+"$112$",
+"$56$"
+],
+"c": 1,
+"a": "$|BD|=8$ cm ve ABD'nin bu tabana ait yüksekliği [AH]'dir. Alan $8\\cdot7\\div2=28$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 244 131.7\"><line x1=\"85.3\" y1=\"22\" x2=\"24\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"107.7\" x2=\"220\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"107.7\" x2=\"85.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"22\" x2=\"122\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"85.3\" y1=\"22\" x2=\"85.3\" y2=\"107.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"85.3,99.7 77.3,99.7 77.3,107.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"85.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"75.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"85.3\" cy=\"107.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"75.3\" y=\"121.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "7-0332",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde [AD] kenarortaydır. ABD üçgeninin çevresi $30$ cm, ACD üçgeninin çevresi $25$ cm ve $|AB|=12$ cm olduğuna göre $|AC|$ kaç cm'dir?",
+"o": [
+"$7$",
+"$5$",
+"$17$",
+"$9{,}5$"
+],
+"c": 0,
+"a": "[AD] ortak ve $|BD|=|DC|$ olduğundan çevre farkı $|AB|-|AC|$'dir: $30-25=5$ cm. $|AC|=12-5=7$ cm.",
+"sekil": "<svg viewBox=\"0 0 244 130\"><line x1=\"169.5\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"220\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"106\" x2=\"169.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.5\" y1=\"22\" x2=\"122\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"169.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"179.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0334",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde $|BC|=20$ cm, $|AB|=10$ cm ve [BC] kenarına ait yükseklik $6$ cm'dir. [AB] kenarına ait yükseklik kaç cm'dir?",
+"o": [
+"$24$",
+"$6$",
+"$3$",
+"$12$"
+],
+"c": 3,
+"a": "Alan $20\\cdot6\\div2=60$ cm$^2$. Alanın iki katı $120$ cm$^2$ olduğundan [AB]'ye ait yükseklik $120\\div10=12$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 244 149.9\"><line x1=\"102.4\" y1=\"57.3\" x2=\"24\" y2=\"116.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"116.1\" x2=\"220\" y2=\"116.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"116.1\" x2=\"102.4\" y2=\"57.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"57.3\" x2=\"102.4\" y2=\"116.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"116.1\" x2=\"149.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"102.4\" y1=\"57.3\" x2=\"149.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"102.4,108.1 110.4,108.1 110.4,116.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"154.2,28.4 147.8,33.2 143,26.8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"102.4\" cy=\"57.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"92.4\" y=\"52.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"116.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"130.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"116.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"130.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"102.4\" cy=\"116.1\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"149.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"122\" y=\"125.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20 cm</text></svg>"
+},
+{
+"id": "7-0335",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Bir ABC üçgeninde $|AB|=14$ cm, $|BC|=9$ cm ve $|CA|=11$ cm'dir. Bu üçgenin en uzun yüksekliği hangi kenara aittir?",
+"o": [
+"[CA]",
+"Üç yükseklik de eşittir.",
+"[AB]",
+"[BC]"
+],
+"c": 3,
+"a": "Her kenar ile ona ait yüksekliğin çarpımı alanın iki katıdır. Çarpım sabit olduğundan en kısa kenarın yüksekliği en uzundur."
+},
+{
+"id": "7-0338",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde A köşesinden çizilen kenarortay aynı zamanda yüksekliktir. $|AB|=11$ cm ve $|BC|=8$ cm olduğuna göre üçgenin çevresi kaç cm'dir?",
+"o": [
+"$19$",
+"$23$",
+"$30$",
+"$27$"
+],
+"c": 2,
+"a": "Kenarortay yükseklikse o kenarın orta dikmesidir ve A, B ile C'ye eşit uzaklıktadır: $|AC|=11$. Çevre $11+11+8=30$ cm."
+},
+{
+"id": "7-0342",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "Bir ABC üçgeninde yalnız pergel ve cetvel kullanılarak B köşesine ait kenarortay çizilecektir. İlk inşada eş yarıçaplı yayların merkezleri hangi noktalar olmalıdır?",
+"o": [
+"A ve B",
+"A ve C",
+"Yalnız B",
+"B ve C"
+],
+"c": 1,
+"a": "B'ye ait kenarortay karşı kenar [AC]'nin orta noktasına gider. Bu nokta [AC]'nin orta dikmesiyle bulunur; merkezler A ve C'dir.",
+"sekil": "<svg viewBox=\"0 0 244 144\"><line x1=\"110.4\" y1=\"22\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"110.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"110.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"100.4\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "7-0344",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "$|BC|=10$ cm olan ABC üçgeninde A'ya ait kenarortay için: 1) B merkezli, $6$ cm yarıçaplı yaylar çizildi. 2) C merkezli, $6$ cm yarıçaplı yaylarla iki kesişim bulundu. 3) Kesişimler birleştirilip [BC] ile M noktası bulundu. 4) M, B ile birleştirildi. Hatalı adım hangisidir?",
+"o": [
+"3. adım",
+"4. adım",
+"2. adım",
+"1. adım"
+],
+"c": 1,
+"a": "$6$ cm, kenarın yarısından büyüktür; ilk üç adım doğrudur. Kenarortay için M, karşı köşe A ile birleştirilmelidir."
+},
+{
+"id": "7-0345",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "Kenarları $9$ cm, $13$ cm ve $16$ cm olan bir üçgenin üç kenarortayı da inşa edilecektir. Pergel açıklığı hiç değiştirilmeden üç kenarın orta dikmesi çizilecekse açıklık tam sayı olarak en az kaç cm olmalıdır?",
+"o": [
+"$5$",
+"$8$",
+"$9$",
+"$17$"
+],
+"c": 2,
+"a": "Açıklık her kenarın yarısından büyük olmalıdır. En uzun kenarın yarısı $8$ cm'dir; en küçük tam sayı $9$'dur."
+},
+{
+"id": "7-0346",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "$|AB|=|AC|=10$ cm ve $|BC|=7$ cm olan üçgende hangi kenarın orta dikmesi, aynı zamanda o kenara ait kenarortayı da üzerinde taşır?",
+"o": [
+"Her üç kenarın da",
+"[AB]",
+"[BC]",
+"[AC]"
+],
+"c": 2,
+"a": "Orta dikmenin karşı köşeden geçmesi için o köşe kenarın uçlarına eşit uzaklıkta olmalıdır. Yalnız A, B ve C'ye eşit uzaklıktadır.",
+"sekil": "<svg viewBox=\"0 0 183 242\"><line x1=\"91.5\" y1=\"22\" x2=\"24\" y2=\"202.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"202.6\" x2=\"159\" y2=\"202.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"202.6\" x2=\"91.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"91.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"202.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"216.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"159\" cy=\"202.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"169\" y=\"216.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"37.9\" y=\"104.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"145.1\" y=\"104.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"91.5\" y=\"218\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text></svg>"
+},
+{
+"id": "7-0348",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "ABC üçgeninde [BC]'nin orta dikmesiyle M noktası bulunup [AM] çizilmiştir. Orta dikme üzerindeki P için $|PB|=10$ cm ve PBC üçgeninin çevresi $32$ cm'dir. $|AB|=11$ cm, $|AM|=8$ cm olduğuna göre ABM üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$30$",
+"$29$",
+"$31$",
+"$25$"
+],
+"c": 3,
+"a": "$|PC|=|PB|=10$, $|BC|=32-20=12$ cm, $|BM|=6$ cm. Çevre $11+8+6=25$ cm.",
+"sekil": "<svg viewBox=\"0 0 228.9 242\"><line x1=\"140.9\" y1=\"70.2\" x2=\"24\" y2=\"187.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"187.9\" x2=\"204.9\" y2=\"187.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"204.9\" y1=\"187.9\" x2=\"140.9\" y2=\"70.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"140.9\" y1=\"70.2\" x2=\"114.4\" y2=\"187.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.4\" y1=\"218\" x2=\"114.4\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.4\" y1=\"67.2\" x2=\"24\" y2=\"187.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"114.4\" y1=\"67.2\" x2=\"204.9\" y2=\"187.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"122.4,187.9 122.4,179.9 114.4,179.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"140.9\" cy=\"70.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"150.9\" y=\"65.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"187.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"201.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"204.9\" cy=\"187.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"214.9\" y=\"201.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"114.4\" cy=\"187.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104.4\" y=\"201.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"114.4\" cy=\"67.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104.4\" y=\"62.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"114.4\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"114.4\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "7-0416",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "A açısı dik olan ABC üçgeninde $|AB|=9$ cm, $|AC|=12$ cm ve $|BC|=15$ cm'dir. Bu üçgenin üç yüksekliğinin uzunlukları toplamı kaç cm'dir?",
+"o": [
+"$21$",
+"$7{,}2$",
+"$28{,}2$",
+"$36$"
+],
+"c": 2,
+"a": "Dik kenarlar birbirinin yüksekliğidir: $9$ ve $12$ cm. Alan $9\\cdot12\\div2=54$ cm$^2$'dir. [BC]'ye ait yükseklik $54\\cdot2\\div15=7{,}2$ cm; toplam $28{,}2$ cm'dir.",
+"sekil": "<svg viewBox=\"-22 0 260 172\"><line x1=\"24\" y1=\"148\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"192\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"148\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"24,140 32,140 32,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "7-0418",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde [AH] yükseklik, [BD] açıortaydır; bu iki doğru parçası P noktasında kesişiyor. $m(\\widehat{ABC})=56^\\circ$ olduğuna göre $m(\\widehat{APB})$ kaç derecedir?",
+"o": [
+"$62$",
+"$152$",
+"$118$",
+"$146$"
+],
+"c": 2,
+"a": "$m(\\widehat{PBH})=56\\div2=28^\\circ$ ve $m(\\widehat{PHB})=90^\\circ$ olduğundan $m(\\widehat{BPH})=62^\\circ$'dir. A, P, H doğrusal olduğundan $m(\\widehat{APB})=180-62=118^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 272 170.5\"><line x1=\"108\" y1=\"22\" x2=\"24\" y2=\"146.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"146.5\" x2=\"248\" y2=\"146.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"146.5\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"108\" y2=\"146.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"146.5\" x2=\"164.2\" y2=\"72\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"108,138.5 116,138.5 116,146.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"146.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"160.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"146.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"160.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"108\" cy=\"146.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"160.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"164.2\" cy=\"72\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174.2\" y=\"67\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"108\" cy=\"101.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"96.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>"
+},
+{
+"id": "7-0419",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde [AH] yükseklik, [AN] açıortaydır. $m(\\widehat{HAN})=12^\\circ$ olduğuna göre $m(\\widehat{ABC})$ kaç derecedir?",
+"o": [
+"$62$",
+"$14$",
+"$80$",
+"$50$"
+],
+"c": 0,
+"a": "AHC üçgeninde $m(\\widehat{HAC})=52^\\circ$, buradan $m(\\widehat{NAC})=52-12=40^\\circ$. $m(\\widehat{BAC})=80^\\circ$ olur. $m(\\widehat{ABC})=180-80-38=62^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 272 169.6\"><line x1=\"89.7\" y1=\"22\" x2=\"24\" y2=\"145.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"145.6\" x2=\"248\" y2=\"145.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"145.6\" x2=\"89.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.7\" y1=\"22\" x2=\"89.7\" y2=\"145.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.7\" y1=\"22\" x2=\"116\" y2=\"145.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"89.7,137.6 81.7,137.6 81.7,145.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><path d=\"M 233 134 A 19 19 0 0 0 229 145.6\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"217.7\" y=\"139.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">38°</text><circle cx=\"89.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"79.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"145.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"159.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"145.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"159.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"89.7\" cy=\"145.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"79.7\" y=\"159.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"116\" cy=\"145.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"126\" y=\"159.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0420",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde [AD] kenarortaydır. E noktası [AD] üzerindedir ve $|AE|=3\\cdot|ED|$'dir. ABC üçgeninin alanı $48$ cm$^2$ olduğuna göre BEC üçgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$6$",
+"$36$",
+"$12$",
+"$16$"
+],
+"c": 2,
+"a": "ABD ve ADC üçgenlerinin her biri $24$ cm$^2$'dir. $|ED|$, $|AD|$'nin dörtte biri olduğundan BDE ve EDC $6$'şar cm$^2$'dir. BEC $12$ cm$^2$ olur.",
+"sekil": "<svg viewBox=\"0 0 272 186\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"248\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"162\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"136\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"125.5\" y2=\"127\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"125.5\" y1=\"127\" x2=\"248\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"78\" y1=\"167\" x2=\"78\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"82\" y1=\"167\" x2=\"82\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"190\" y1=\"167\" x2=\"190\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"194\" y1=\"167\" x2=\"194\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"125.5\" cy=\"127\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"135.5\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>"
+},
+{
+"id": "7-0421",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "ABC üçgeninde [AD] kenarortaydır. ABD üçgeninin çevresi $32$ cm, ADC üçgeninin çevresi $28$ cm, ABC üçgeninin çevresi $44$ cm'dir. $|AD|$ kaç cm'dir?",
+"o": [
+"$16$",
+"$4$",
+"$8$",
+"$30$"
+],
+"c": 2,
+"a": "İki küçük üçgenin çevreleri toplamında ABC'nin çevresi bir kez, [AD] ise iki kez sayılır: $32+28-44=16$. $|AD|=8$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 272 172\"><line x1=\"164\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"248\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"148\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"136\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"153\" x2=\"80\" y2=\"143\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"153\" x2=\"192\" y2=\"143\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"126\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0424",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "$|BC|=18$ cm olan ABC üçgeninde Ali [BC]'nin orta dikmesiyle bulduğu noktayı A ile birleştiriyor. Ece ise BAC açısının açıortayını inşa ediyor ve açıortay [BC]'yi N'de kesiyor. $|BN|=7$ cm'dir. A'ya ait kenarortayın [BC]'deki ucu N'den kaç cm uzaktadır?",
+"o": [
+"$9$",
+"$4$",
+"$11$",
+"$2$"
+],
+"c": 3,
+"a": "Kenarortayı Ali çizmiştir; ucu [BC]'nin orta noktası M'dir. $|BM|=9$ cm ve $|BN|=7$ cm olduğundan $|MN|=2$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 300 172\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"276\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"276\" y1=\"148\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"122\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"276\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"286\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "7-0567",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "ABC üçgeninde $|BC|=8{,}6$ cm'dir. $[BC]$'ye ait kenarortayı çizmek için B ve C merkezli, eş yarıçaplı yaylar iki noktada kesiştirilip $[BC]$'nin orta noktası bulunacaktır. Pergel açıklığı kaç cm olabilir?",
+"o": [
+"$\\dfrac92$",
+"$4{,}09$",
+"$\\dfrac{17}4$",
+"$4{,}3$"
+],
+"c": 0,
+"a": "Yayların iki noktada kesişmesi için açıklık $8{,}6\\div2=4{,}3$ cm'den büyük olmalıdır. $\\dfrac92=4{,}5$ bu koşulu sağlar.",
+"sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0625",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "Pergel ve cetvelle ABC üçgeninde [AC]'nin orta dikmesi çizilerek orta noktası M bulunuyor ve B ile M birleştiriliyor. $|AB|=(2x+3)$ cm, $|BC|=(x+1)$ cm'dir. ABM üçgeninin çevresi BMC'ninkinden kaç cm fazladır?",
+"o": [
+"$3x+4$",
+"$x+4$",
+"$x+2$",
+"$0$"
+],
+"c": 2,
+"a": "$[BM]$ ortaktır ve $|AM|=|MC|$ olur. Çevrelerin farkı $(2x+3)-(x+1)$, yani $x+2$ cm'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 158\"><line x1=\"24\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"134\" x2=\"178\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"22\" x2=\"129\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.5\" y1=\"139\" x2=\"76.5\" y2=\"129\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"181.5\" y1=\"139\" x2=\"181.5\" y2=\"129\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"178\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"129\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"119\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text></svg>"
+},
+{
+"id": "7-0681",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde $[AD]$ kenarortaydır. $|BD|=(2x+1)$ cm ve $|DC|=(x+5)$ cm olduğuna göre $|BC|$ kaç santimetredir?",
+"o": [
+"$9$",
+"$4$",
+"$18$",
+"$26$"
+],
+"c": 2,
+"a": "Kenarortay karşı kenarı iki eş parçaya ayırır: $2x+1=x+5$, $x=4$. $|BC|=9+9=18$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 272 200\"><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"176\" x2=\"248\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"176\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"136\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0682",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde $[AD]$ açıortaydır. $m(\\widehat{BAD})=(2x-3)^\\circ$, $m(\\widehat{DAC})=(x+14)^\\circ$ ve $m(\\widehat{ABC})=50^\\circ$ olduğuna göre $m(\\widehat{ACB})$ kaç derecedir?",
+"o": [
+"$17$",
+"$99$",
+"$68$",
+"$62$"
+],
+"c": 2,
+"a": "$2x-3=x+14$ ise $x=17$; her yarı $31^\\circ$, A açısı $62^\\circ$'dir. $m(\\widehat{C})=180^\\circ-50^\\circ-62^\\circ=68^\\circ$.",
+"sekil": "<svg viewBox=\"-8 0 260 203.7\"><line x1=\"156.3\" y1=\"22\" x2=\"24\" y2=\"179.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"179.7\" x2=\"220\" y2=\"179.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"179.7\" x2=\"156.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"156.3\" y1=\"22\" x2=\"131.3\" y2=\"179.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"179.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"193.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"179.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"193.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"156.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"166.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"131.3\" cy=\"179.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"121.3\" y=\"193.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0737",
+"konu": "7.5.2",
+"zorluk": 2,
+"s": "ABC üçgeninde A köşesinden çıkan kenarortay çizilecektir. $|BC|=7{,}5$ cm'dir. B ve C merkezli, eş yarıçaplı yayların iki noktada kesişmesi için pergel açıklığı aşağıdakilerden hangisi olabilir?",
+"o": [
+"$3{,}7$ cm",
+"$3{,}75$ cm",
+"$3\\dfrac45$ cm",
+"$\\dfrac{11}{3}$ cm"
+],
+"c": 2,
+"a": "Açıklık $7{,}5\\div2=3{,}75$ cm'den büyük olmalıdır. Yalnız $3\\dfrac45=3{,}8$ bu koşulu sağlar.",
+"sekil": "<svg viewBox=\"-1 0 260 172\"><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"234\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"148\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0821",
+"konu": "7.5.1",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde [AH] yükseklik, [AM] kenarortaydır. B noktasının AH doğrusuna göre yansıması, [BC] üzerindeki B' noktasıdır. $|BC|=22$ cm ve $|B'C|=8$ cm olduğuna göre $|HM|$ kaç cm'dir?",
+"o": [
+"$3$",
+"$15$",
+"$7$",
+"$4$"
+],
+"c": 3,
+"a": "$|BB'|=22-8=14$ cm'dir. Yansımada uzaklık korunduğundan $|BH|=|HB'|=7$ cm olur. M orta nokta olduğundan $|BM|=11$ cm ve $|HM|=11-7=4$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 279 172\"><line x1=\"97.5\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"255\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"148\" x2=\"97.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"22\" x2=\"97.5\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"22\" x2=\"139.5\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"97.5,140 105.5,140 105.5,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"97.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"97.5\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"139.5\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"149.5\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"171\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"255\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"265\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "7-0329",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "Dar açılı ABC üçgeninde [BE] ve [CF] yükseklikleri H noktasında kesişiyor. $m(\\widehat{A})=52^\\circ$ olduğuna göre $m(\\widehat{BHC})$ kaç derecedir?",
+"o": [
+"$142$",
+"$128$",
+"$38$",
+"$52$"
+],
+"c": 1,
+"a": "ABE üçgeninde $m(\\widehat{ABE})=38^\\circ$. BFH dik üçgeninde $m(\\widehat{BHF})=52^\\circ$. F, H, C doğrusal olduğundan $m(\\widehat{BHC})=128^\\circ$.",
+"sekil": "<svg viewBox=\"0 0 239.5 242\"><line x1=\"128.2\" y1=\"22\" x2=\"24\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"218\" x2=\"215.5\" y2=\"218\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"215.5\" y1=\"218\" x2=\"128.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"218\" x2=\"183.7\" y2=\"146.9\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"215.5\" y1=\"218\" x2=\"66.1\" y2=\"138.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"176.4,150.1 179.7,157.4 187,154.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"73.2,142.4 69.5,149.4 62.4,145.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"128.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"138.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"215.5\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"225.5\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"183.7\" cy=\"146.9\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"193.7\" y=\"160.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"66.1\" cy=\"138.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"56.1\" y=\"152.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text><circle cx=\"128.2\" cy=\"171.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"138.2\" y=\"185.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><text x=\"127.2\" y=\"50.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">52°</text></svg>"
+},
+{
+"id": "7-0333",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "ABC üçgeninde [AD] kenarortaydır. E noktası [AD]'nin, F noktası [EC]'nin orta noktasıdır. DFC üçgeninin alanı $7$ cm$^2$ olduğuna göre ABC üçgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$42$",
+"$28$",
+"$56$",
+"$14$"
+],
+"c": 2,
+"a": "Kenarortay alanı iki eşit parçaya ayırır. DEC $=14$, ADC $=28$, ABC $=56$ cm$^2$.",
+"sekil": "<svg viewBox=\"0 0 244 200\"><line x1=\"94\" y1=\"22\" x2=\"24\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"176\" x2=\"220\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"176\" x2=\"94\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"122\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"99\" x2=\"220\" y2=\"176\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"176\" x2=\"164\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"176\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"108\" cy=\"99\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"98\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"164\" cy=\"137.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"151.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">F</text></svg>"
+},
+{
+"id": "7-0336",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "ABC üçgeninde $|BC|=21$ cm, [BC]'ye ait yükseklik $8$ cm ve [AC]'ye ait yükseklik $16{,}8$ cm'dir. Üçgenin çevresi $48$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+"o": [
+"$10$",
+"$10{,}2$",
+"$22$",
+"$17$"
+],
+"c": 3,
+"a": "Alan $21\\cdot8\\div2=84$ cm$^2$. Alanın iki katı $168$ olduğundan $|AC|=168\\div16{,}8=10$ cm. $|AB|=48-21-10=17$ cm."
+},
+{
+"id": "7-0339",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "$|AB|=|AC|$ ve $|BC|\\neq|AB|$ olan ABC üçgeni için: I. A'dan çizilen açıortay, [BC]'yi iki eş parçaya ayırır. II. B'den çizilen yükseklik, [AC]'yi iki eş parçaya ayırır. III. A'dan çizilen yükseklik, üçgeni eş alanlı iki parçaya ayırır. Bu ifadelerden hangileri doğrudur?",
+"o": [
+"I, II ve III",
+"Yalnız I",
+"I ve III",
+"I ve II"
+],
+"c": 2,
+"a": "Tepeden inen açıortay, yükseklik ve kenarortay çakışır; I ve III doğrudur. II için $|BA|=|BC|$ gerekirdi; verilene göre yanlıştır."
+},
+{
+"id": "7-0347",
+"konu": "7.5.2",
+"zorluk": 3,
+"s": "ABC üçgeninde $m(\\widehat{A})=50^\\circ$ ve $m(\\widehat{B})=80^\\circ$'dir. Hangi kenarın orta dikmesi inşa edildiğinde bu doğru karşı köşeden de geçer ve kenarortayı verir?",
+"o": [
+"[BC]",
+"[AB]",
+"Hiçbir kenarın",
+"[AC]"
+],
+"c": 3,
+"a": "$m(\\widehat{C})=50^\\circ$, yani A ve C açıları eştir; $|BA|=|BC|$. B, [AC]'nin uçlarına eşit uzaklıkta olduğundan [AC]'nin orta dikmesindedir.",
+"sekil": "<svg viewBox=\"0 0 244 162.8\"><line x1=\"24\" y1=\"138.8\" x2=\"122\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"22\" x2=\"220\" y2=\"138.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"138.8\" x2=\"24\" y2=\"138.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"138.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"152.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"122\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"138.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"152.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"55.9\" y=\"123.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50°</text><text x=\"122\" y=\"53.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80°</text></svg>"
+},
+{
+"id": "7-0349",
+"konu": "7.5.2",
+"zorluk": 3,
+"s": "[BC]'nin orta dikmesiyle M bulunup ABC üçgeninin [AM] kenarortayı çizilmiştir. [BC]'ye ait yükseklik $9$ cm, ABM üçgeninin alanı $36$ cm$^2$'dir. Orta dikme üzerindeki P noktası için $|PB|=17$ cm olduğuna göre PBC üçgeninin çevresi kaç cm'dir?",
+"o": [
+"$33$",
+"$50$",
+"$66$",
+"$42$"
+],
+"c": 1,
+"a": "$|BM|=36\\cdot2\\div9=8$, $|BC|=16$ cm. $|PC|=|PB|=17$ cm. Çevre $17+17+16=50$ cm.",
+"sekil": "<svg viewBox=\"0 0 213.1 242\"><line x1=\"65.3\" y1=\"104.5\" x2=\"24\" y2=\"197.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"197.4\" x2=\"189.1\" y2=\"197.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"189.1\" y1=\"197.4\" x2=\"65.3\" y2=\"104.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"65.3\" y1=\"104.5\" x2=\"106.5\" y2=\"197.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.5\" y1=\"218\" x2=\"106.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.5\" y1=\"42.6\" x2=\"24\" y2=\"197.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"106.5\" y1=\"42.6\" x2=\"189.1\" y2=\"197.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"114.5,197.4 114.5,189.4 106.5,189.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"65.3\" cy=\"104.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"55.3\" y=\"99.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"197.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"211.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"189.1\" cy=\"197.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"199.1\" y=\"211.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"106.5\" cy=\"197.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"116.5\" y=\"211.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"106.5\" cy=\"42.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"116.5\" y=\"37.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"106.5\" cy=\"218\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"106.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/></svg>"
+},
+{
+"id": "7-0422",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "ABC üçgeninde $|AB|=12$ cm, $|AC|=9$ cm ve [AB] kenarına ait yükseklik $6$ cm'dir. [AD] kenarortay ise D noktasının AC doğrusuna uzaklığı kaç cm'dir?",
+"o": [
+"$8$",
+"$2$",
+"$4$",
+"$3$"
+],
+"c": 2,
+"a": "ABC'nin alanı $12\\cdot6\\div2=36$ cm$^2$'dir. Kenarortay alanı ikiye böler: ADC $18$ cm$^2$. Aranan uzaklık $18\\cdot2\\div9=4$ cm'dir.",
+"sekil": "<svg viewBox=\"-22 0 260 130\"><line x1=\"24\" y1=\"106\" x2=\"192\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"106\" x2=\"117.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"117.9\" y1=\"22\" x2=\"24\" y2=\"106\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"106\" x2=\"155\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"177.2\" y1=\"81.7\" x2=\"169.7\" y2=\"88.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"140.2\" y1=\"39.7\" x2=\"132.7\" y2=\"46.3\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"117.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"107.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"155\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"165\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0425",
+"konu": "7.5.2",
+"zorluk": 3,
+"s": "Alanı $60$ cm$^2$ olan ABC üçgeninde [BC]'nin orta dikmesiyle M noktası bulunup [AM] çiziliyor. B noktasının AM doğrusuna uzaklığı $5$ cm olduğuna göre $|AM|$ kaç cm'dir?",
+"o": [
+"$12$",
+"$6$",
+"$75$",
+"$24$"
+],
+"c": 0,
+"a": "[AM] kenarortaydır, ABM'nin alanı $30$ cm$^2$ olur. B'nin AM'ye uzaklığı, [AM] tabanına ait yüksekliktir: $|AM|=30\\cdot2\\div5=12$ cm.",
+"sekil": "<svg viewBox=\"0 0 272 186\"><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"162\" x2=\"248\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"162\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"136\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"167\" x2=\"80\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"167\" x2=\"192\" y2=\"157\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"80\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"70\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"136\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"146\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text></svg>"
+},
+{
+"id": "7-0461",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır; H ve D noktaları [BC] üzerindedir. $|BC|=15$ cm, $|BH|$ uzunluğunun $|HC|$ uzunluğuna oranı $\\dfrac23$ ve ABC'nin alanı $60$ cm$^2$'dir. AHD üçgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$24$",
+"$6$",
+"$30$",
+"$12$"
+],
+"c": 1,
+"a": "$|BH|=6$ cm, $|BD|=7{,}5$ cm olduğundan $|HD|=1{,}5$ cm'dir. $|AH|=60\\cdot2\\div15=8$ cm. AHD'nin alanı $1{,}5\\cdot8\\div2=6$ cm$^2$."
+},
+{
+"id": "7-0566",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "Şekildeki ABC üçgeninde A, B ve C açılarının ölçüleri sırasıyla $4$, $2$ ve $3$ sayılarıyla orantılıdır. $[AH]$ yükseklik olduğuna göre $m(\\widehat{BAH})$ kaç derecedir?",
+"o": [
+"$30$",
+"$50$",
+"$10$",
+"$40$"
+],
+"c": 1,
+"a": "$180\\div9=20$; açılar $80^\\circ$, $40^\\circ$, $60^\\circ$'dir. ABH dik üçgeninde $m(\\widehat{BAH})=90-40=50^\\circ$.",
+"sekil": "<svg viewBox=\"-1 0 260 164.7\"><line x1=\"24\" y1=\"140.7\" x2=\"234\" y2=\"140.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"140.7\" x2=\"165.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.5\" y1=\"22\" x2=\"24\" y2=\"140.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.5\" y1=\"22\" x2=\"165.5\" y2=\"140.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"165.5,132.7 173.5,132.7 173.5,140.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"140.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"154.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"140.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"154.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"165.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"175.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"165.5\" cy=\"140.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"175.5\" y=\"154.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text></svg>"
+},
+{
+"id": "7-0624",
+"konu": "7.5.1",
+"zorluk": 3,
+"s": "ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır. $|AH|=8$ cm, $|BH|=(x+5)$ cm ve $|HC|=(x-1)$ cm'dir. H noktası [BC] üzerinde olduğuna göre ABD üçgeninin alanı kaç santimetrekaredir? ($x>1$)",
+"o": [
+"$8x+16$",
+"$4x+8$",
+"$4x+12$",
+"$4x+20$"
+],
+"c": 1,
+"a": "$|BC|$ uzunluğu $2x+4$ cm'dir; kenarortay olduğu için $|BD|$ uzunluğu $x+2$ cm olur. ABD'nin alanı $8(x+2)\\div2$, yani $4x+8$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"-8 0 260 172\"><line x1=\"24\" y1=\"148\" x2=\"220\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"148\" x2=\"171\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"22\" x2=\"122\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171\" y1=\"22\" x2=\"171\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"171,140 179,140 179,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"171\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"171\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"122\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"112\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0685",
+"konu": "7.5.2",
+"zorluk": 3,
+"s": "ABC üçgeninde $[BC]$'nin orta dikmesi pergel ve cetvelle çizilip $[BC]$'yi kestiği D noktası A ile birleştiriliyor. $|BD|=(3x-1)$, $|DC|=(x+9)$, $|AB|=(2x+6)$ ve $|AC|=24$ cm'dir. ABC'nin çevresi kaç cm'dir?",
+"o": [
+"$100$",
+"$68$",
+"$48$",
+"$54$"
+],
+"c": 1,
+"a": "D orta noktadır: $3x-1=x+9$, $x=5$. $|BC|=28$ ve $|AB|=16$ cm; çevre $16+28+24=68$ cm'dir.",
+"sekil": "<svg viewBox=\"-8 0 260 141.8\"><line x1=\"82\" y1=\"22\" x2=\"24\" y2=\"117.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"117.8\" x2=\"220\" y2=\"117.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"117.8\" x2=\"82\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"22\" x2=\"122\" y2=\"117.8\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"82\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"72\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"117.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"131.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"117.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"131.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"122\" cy=\"117.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"132\" y=\"131.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0824",
+"konu": "7.5.2",
+"zorluk": 3,
+"s": "ABC üçgeninde pergel ve cetvelle [AC]'nin orta dikmesi $d$ çiziliyor; $d$, [AC]'yi K'de, [BC]'yi P'de kesiyor. Sonra [BK] çiziliyor. ABC üçgeninin alanı $64$ cm$^2$, ABP üçgeninin alanı $20$ cm$^2$'dir. ABPK dörtgeninin alanı kaç cm$^2$'dir?",
+"o": [
+"$42$",
+"$22$",
+"$54$",
+"$32$"
+],
+"c": 0,
+"a": "APC'nin alanı $64-20=44$ cm$^2$'dir. K, [AC]'nin orta noktası olduğundan [PK] kenarortaydır; APK ve PKC'nin alanları $22$'şer cm$^2$ olur. ABPK'nin alanı $20+22=42$ cm$^2$'dir.",
+"sekil": "<svg viewBox=\"0 0 272 197.6\"><line x1=\"67.3\" y1=\"22\" x2=\"24\" y2=\"173.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"173.6\" x2=\"248\" y2=\"173.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"173.6\" x2=\"67.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"173.6\" x2=\"157.6\" y2=\"97.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"173.6\" x2=\"176.7\" y2=\"75.1\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"151.4,92.6 146.3,98.7 152.4,103.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"67.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"57.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"157.6\" cy=\"97.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"167.6\" y=\"92.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><text x=\"183.7\" y=\"72.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>"
+}
+]

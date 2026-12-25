@@ -1,0 +1,238 @@
+[
+{
+"id": "5-0753",
+"konu": "5.6.1",
+"zorluk": 1,
+"s": "Şekildeki eş dilimli çark bir kez çevriliyor. Aşağıdaki olaylardan hangisi imkânsızdır?",
+"o": [
+"$1$ gelmesi",
+"$5$'ten küçük sayı gelmesi",
+"$5$ gelmesi",
+"Çift sayı gelmesi"
+],
+"c": 2,
+"a": "Çarkta $1$, $2$, $3$ ve $4$ vardır. $5$ yazan dilim olmadığı için $5$ gelemez.",
+"sekil": "<svg viewBox=\"0 0 160 160\"><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><text x=\"80\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"126\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"80\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"34\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>"
+},
+{
+"id": "5-0754",
+"konu": "5.6.1",
+"zorluk": 1,
+"s": "Şekildeki torbadan bakmadan bir top çekiliyor. Aşağıdaki olaylardan hangisi kesindir?",
+"o": [
+"Topun turuncu ya da yeşil olması",
+"Topun gri olması",
+"Topun turuncu olması",
+"Topun yeşil olmaması"
+],
+"c": 0,
+"a": "Torbadaki her top turuncu ya da yeşildir; bu olay her çekilişte gerçekleşir.",
+"sekil": "<svg viewBox=\"0 0 300 112\"><path d=\"M 112 8 L 104 22 L 104 78 A 10 10 0 0 0 114 88 L 186 88 A 10 10 0 0 0 196 78 L 196 22 L 188 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"140\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"160\" cy=\"76\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"180\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"120\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"140\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"160\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Torba</text></svg>"
+},
+{
+"id": "5-0755",
+"konu": "5.6.1",
+"zorluk": 1,
+"s": "Aşağıdaki sayılardan hangisi bir olayın olasılığı olarak yazılAMAZ?",
+"o": [
+"$\\%100$",
+"$\\dfrac{1}{8}$",
+"$0$",
+"$1{,}2$"
+],
+"c": 3,
+"a": "Olasılık $0$ ile $1$ arasındadır. $1{,}2$, $1$'den büyük olduğu için olasılık olamaz."
+},
+{
+"id": "5-0757",
+"konu": "5.6.1",
+"zorluk": 1,
+"s": "“Salı gününden sonraki günün çarşamba olması” olayı spektrumda hangi noktayla gösterilir?",
+"o": [
+"L",
+"K",
+"M",
+"N"
+],
+"c": 3,
+"a": "Salıdan sonra her zaman çarşamba gelir; olay kesindir ve $1$'deki noktayla gösterilir.",
+"sekil": "<svg viewBox=\"0 0 300 80\"><line x1=\"20\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"20\" y1=\"34\" x2=\"20\" y2=\"46\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"85\" y1=\"36\" x2=\"85\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"36\" x2=\"215\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"280\" y1=\"34\" x2=\"280\" y2=\"46\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"20\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"280\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"6\" y=\"75\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">imkânsız</text><text x=\"294\" y=\"75\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">kesin</text><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"85\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"150\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"280\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text></svg>"
+},
+{
+"id": "5-0787",
+"konu": "5.6.2",
+"zorluk": 1,
+"s": "$8$ eş dilimli şekildeki çark bir kez çevriliyor. Aşağıdakilerden hangisi imkânsız olmayan, az olasılıklı bir olaydır?",
+"o": [
+"Turuncu gelmesi",
+"Beyaz gelmesi",
+"Yeşil ya da gri gelmesi",
+"Turuncu, yeşil ya da gri gelmesi"
+],
+"c": 2,
+"a": "Yeşil ve gri dilimler toplam $3$ tanedir; bu, $8$ dilimin yarısından azdır. Turuncu çok olasılıklı, beyaz imkânsız, üç renkten birinin gelmesi kesindir.",
+"sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 54 22.2 A 68 68 0 0 1 106 22.2 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 106 22.2 A 68 68 0 0 1 142.8 59 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 142.8 59 A 68 68 0 0 1 142.8 111 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 142.8 111 A 68 68 0 0 1 106 147.8 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 106 147.8 A 68 68 0 0 1 54 147.8 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 54 147.8 A 68 68 0 0 1 17.2 111 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 17.2 111 A 68 68 0 0 1 17.2 59 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 17.2 59 A 68 68 0 0 1 54 22.2 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>"
+},
+{
+"id": "5-0788",
+"konu": "5.6.2",
+"zorluk": 1,
+"s": "Bir hava durumu uygulamasının yarın için verdiği olasılıklar tabloda gösterilmiştir. Bu tahminlere göre aşağıdakilerden hangisi kesin olmayan, çok olasılıklı bir olaydır?",
+"o": [
+"Yağmur yağması",
+"Sis olması",
+"Kar yağması",
+"Havanın bulutlu olması"
+],
+"c": 1,
+"a": "Çok olasılıklı olayın olasılığı $\\%50$'den büyüktür ama kesin değildir. Buna uyan $\\%65$ ile sistir. $\\%100$ kesin, $\\%0$ imkânsız olayı gösterir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Olay</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Olasılık</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yağmur</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%40</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sis</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%65</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Bulut</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%100</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kar</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">%0</text></svg>"
+},
+{
+"id": "5-0756",
+"konu": "5.6.1",
+"zorluk": 2,
+"s": "Şekildeki eş dilimli çark bir kez çevriliyor. Hangi olayın olasılığı $\\%100$'dür?",
+"o": [
+"Çift sayı gelmesi",
+"$6$'nın katı gelmesi",
+"$3$'ün katı gelmesi",
+"$12$'den küçük sayı gelmesi"
+],
+"c": 2,
+"a": "$3$, $6$, $9$ ve $12$ sayılarının hepsi $3$'ün katıdır; olay kesindir.",
+"sekil": "<svg viewBox=\"0 0 160 160\"><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><text x=\"80\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"126\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"80\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"34\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "5-0758",
+"konu": "5.6.1",
+"zorluk": 2,
+"s": "Bir olayın olasılığını Ali $\\%45$, Bora $0{,}8$, Can $\\dfrac{3}{5}$ olarak tahmin ediyor. Tahminlerin küçükten büyüğe sıralanışı hangisidir?",
+"o": [
+"Bora, Can, Ali",
+"Bora, Ali, Can",
+"Can, Ali, Bora",
+"Ali, Can, Bora"
+],
+"c": 3,
+"a": "Yüzde olarak Ali $\\%45$, Bora $\\%80$, Can $\\%60$ tahmin etmiştir: Ali, Can, Bora."
+},
+{
+"id": "5-0759",
+"konu": "5.6.1",
+"zorluk": 2,
+"s": "Spektrumda üç olay gösterilmiştir. Kesine en yakın olayı gösteren nokta ve bu olayın olasılığı hangisidir?",
+"o": [
+"L, $\\%60$",
+"K, $\\%10$",
+"M, $\\%9$",
+"M, $\\%90$"
+],
+"c": 3,
+"a": "$1$'e en yakın nokta M'dir. M, $10$ eş aralığın $9$'uncusundadır: $0{,}9=\\%90$.",
+"sekil": "<svg viewBox=\"0 0 300 80\"><line x1=\"20\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"20\" y1=\"34\" x2=\"20\" y2=\"46\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"36\" x2=\"46\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"72\" y1=\"36\" x2=\"72\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98\" y1=\"36\" x2=\"98\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"124\" y1=\"36\" x2=\"124\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"176\" y1=\"36\" x2=\"176\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"202\" y1=\"36\" x2=\"202\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"228\" y1=\"36\" x2=\"228\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"254\" y1=\"36\" x2=\"254\" y2=\"44\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"280\" y1=\"34\" x2=\"280\" y2=\"46\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"20\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><text x=\"280\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"6\" y=\"75\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">imkânsız</text><text x=\"294\" y=\"75\" font-size=\"10\" text-anchor=\"end\" fill=\"#141B3F\">kesin</text><circle cx=\"46\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"176\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text><circle cx=\"254\" cy=\"40\" r=\"4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"27\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text></svg>"
+},
+{
+"id": "5-0760",
+"konu": "5.6.1",
+"zorluk": 2,
+"s": "Şekildeki torbadan bakmadan bir top çekilecek. Hangi değişiklik yapılırsa turuncu top çekilmesi kesin olur?",
+"o": [
+"$10$ turuncu top eklemek",
+"$3$ beyaz topu çıkarmak",
+"$2$ turuncu top eklemek",
+"Beyaz topların hepsini çıkarmak"
+],
+"c": 3,
+"a": "Kesin olması için torbada turuncu olmayan top kalmamalıdır.",
+"sekil": "<svg viewBox=\"0 0 300 112\"><path d=\"M 112 8 L 104 22 L 104 78 A 10 10 0 0 0 114 88 L 186 88 A 10 10 0 0 0 196 78 L 196 22 L 188 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"140\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"120\" cy=\"55\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"140\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Torba</text></svg>"
+},
+{
+"id": "5-0789",
+"konu": "5.6.2",
+"zorluk": 2,
+"s": "Bir çekilişte biletler bir kutuya atılacak ve tek bir bilet çekilecektir. Ela'nın $3$ bileti vardır. Aşağıdaki değişikliklerden hangisi Ela'nın kazanma olasılığını artırır?",
+"o": [
+"Ela'nın biletlerinden birinin kutudan çıkarılması",
+"Başkalarına ait $10$ biletin kutuya eklenmesi",
+"Çekilişin bir gün sonraya bırakılması",
+"Başkalarına ait $10$ biletin kutudan çıkarılması"
+],
+"c": 3,
+"a": "Başkalarının biletleri azalınca Ela'nın $3$ bileti kutunun daha büyük bir kısmını oluşturur. Diğer değişiklikler olasılığı azaltır ya da değiştirmez."
+},
+{
+"id": "5-0790",
+"konu": "5.6.2",
+"zorluk": 2,
+"s": "Tabloda bir okul servisinin $30$ gün boyunca geliş durumu verilmiştir. Bu gözlemlere dayanarak aşağıdaki yorumlardan hangisi yapılabilir?",
+"o": [
+"Servisin yağışsız günde geç kalması, yağışlı güne göre daha olasılıklıdır.",
+"Yağışsız günde servisin geç kalması imkânsızdır.",
+"Yağışlı günde servisin geç kalması kesindir.",
+"Yağışlı günde servisin geç kalması çok olasılıklıdır."
+],
+"c": 3,
+"a": "Yağışlı $10$ günün $7$'sinde servis geç kalmıştır; bu, yarıdan fazladır. Yağışsız $20$ günün yalnız $2$'sinde geç kalmıştır. Geç kalma görüldüğü için imkânsız, her yağışlı günde olmadığı için kesin denemez.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hava</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Zamanında</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Geç</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yağışlı</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yağışsız</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text></svg>"
+},
+{
+"id": "5-0791",
+"konu": "5.6.2",
+"zorluk": 2,
+"s": "Şekildeki torbadan bakmadan bir top çekilecektir. Turuncu top çekme olayı şu anda az olasılıklıdır. Aşağıdaki değişikliklerden hangisi bu olayı çok olasılıklı yapar?",
+"o": [
+"$5$ yeşil topu çıkarmak",
+"$4$ turuncu top eklemek",
+"$4$ yeşil topu çıkarmak",
+"$3$ turuncu top eklemek"
+],
+"c": 0,
+"a": "Torbada $2$ turuncu, $6$ yeşil top vardır. Çok olasılıklı olması için turuncular yeşillerden fazla olmalıdır. $5$ yeşil çıkınca $2$ turuncu, $1$ yeşil kalır.",
+"sekil": "<svg viewBox=\"0 0 300 112\"><path d=\"M 112 8 L 104 22 L 104 78 A 10 10 0 0 0 114 88 L 186 88 A 10 10 0 0 0 196 78 L 196 22 L 188 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"140\" cy=\"76\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"160\" cy=\"76\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"180\" cy=\"76\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"120\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"140\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"160\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"180\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Torba</text></svg>"
+},
+{
+"id": "5-0761",
+"konu": "5.6.1",
+"zorluk": 3,
+"s": "Şekildeki torbadan bakmadan bir top çekiliyor. Hangi değişiklikten sonra yeşil top çekme olasılığı, yeşil top çekmeme olasılığından büyük olur?",
+"o": [
+"$2$ yeşil top eklemek",
+"$1$ turuncu topu yeşil topla değiştirmek",
+"$2$ turuncu topu çıkarmak",
+"$3$ yeşil top eklemek"
+],
+"c": 3,
+"a": "$3$ yeşil eklenirse $6$ yeşil, $5$ başka renkte top olur. Diğer değişikliklerde iki grubun sayısı eşit kalır.",
+"sekil": "<svg viewBox=\"0 0 300 112\"><path d=\"M 112 8 L 104 22 L 104 78 A 10 10 0 0 0 114 88 L 186 88 A 10 10 0 0 0 196 78 L 196 22 L 188 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"140\" cy=\"76\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"160\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"180\" cy=\"76\" r=\"9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">G</text><circle cx=\"120\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"120\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"140\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"140\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"160\" cy=\"55\" r=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"160\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Y</text><circle cx=\"180\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"180\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Torba</text></svg>"
+},
+{
+"id": "5-0762",
+"konu": "5.6.1",
+"zorluk": 3,
+"s": "İki torbanın her birinden bakmadan birer top çekilecektir. Aşağıdaki yorumlardan hangisi YANLIŞTIR?",
+"o": [
+"İki torbada da beyaz top çekmek imkânsız değildir.",
+"B'de turuncu top daha çok olduğundan B'de turuncu gelme olasılığı daha büyüktür.",
+"A'da turuncu top çekme olasılığı $\\%50$'den büyüktür.",
+"B'de turuncu top çekme olasılığı $\\dfrac{1}{2}$'den küçüktür."
+],
+"c": 1,
+"a": "A'da topların çoğu turuncu, B'de ise azı turuncudur. Top sayısına değil, torbadaki paya bakılmalıdır.",
+"sekil": "<svg viewBox=\"0 0 300 112\"><path d=\"M 39.5 8 L 31.5 22 L 31.5 78 A 10 10 0 0 0 41.5 88 L 113.5 88 A 10 10 0 0 0 123.5 78 L 123.5 22 L 115.5 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"47.5\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"67.5\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"67.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"87.5\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"87.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"107.5\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"107.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"77.5\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><path d=\"M 184.5 8 L 176.5 22 L 176.5 78 A 10 10 0 0 0 186.5 88 L 258.5 88 A 10 10 0 0 0 268.5 78 L 268.5 22 L 260.5 8\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.6\"/><circle cx=\"192.5\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"192.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"212.5\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"232.5\" cy=\"76\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"252.5\" cy=\"76\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252.5\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"192.5\" cy=\"55\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"192.5\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"212.5\" cy=\"55\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.5\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"232.5\" cy=\"55\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232.5\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"252.5\" cy=\"55\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252.5\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192.5\" cy=\"34\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"192.5\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"212.5\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"212.5\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"232.5\" cy=\"34\" r=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"232.5\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">T</text><circle cx=\"252.5\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"252.5\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><text x=\"222.5\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>"
+},
+{
+"id": "5-0792",
+"konu": "5.6.2",
+"zorluk": 3,
+"s": "Bir torbadan top çekilirken yeşil gelmesi çok olasılıklı, turuncu gelmesi az olasılıklı olsun. Beyaz gelmesi imkânsız olmasın, ama turuncu gelmesinden daha az olasılıklı olsun. Hangi torba bu koşulların hepsini sağlar?",
+"o": [
+"$2$ turuncu, $7$ yeşil, $2$ beyaz top",
+"$3$ turuncu, $5$ yeşil, $2$ beyaz top",
+"$4$ turuncu, $7$ yeşil top",
+"$3$ turuncu, $7$ yeşil, $2$ beyaz top"
+],
+"c": 3,
+"a": "Doğru torbada $12$ toptan $7$'si yeşildir; yarıdan fazladır. $3$ turuncu yarıdan azdır. $2$ beyaz top vardır ve sayısı turunculardan azdır."
+}
+]

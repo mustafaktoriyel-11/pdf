@@ -1,0 +1,838 @@
+[
+{
+"id": "6-0540",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir sayı $x$ ile gösteriliyor. “Bu sayının $6$ fazlasının $3$ katı” sözünü anlatan ifade hangisidir?",
+"o": [
+"$3x+6$",
+"$x+18$",
+"$3(x+6)$",
+"$\\dfrac{x+6}{3}$"
+],
+"c": 2,
+"a": "Önce sayının $6$ fazlası bulunur: $x+6$. Sonra bu toplamın tamamı $3$ ile çarpılır: $3(x+6)$."
+},
+{
+"id": "6-0541",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$\\dfrac{y}{5}-2$ ifadesinin sözle söylenişi aşağıdakilerden hangisidir?",
+"o": [
+"$y$ sayısının $5$ katının $2$ eksiği",
+"$2$ sayısından $y$'nin beşte birinin çıkarılması",
+"$y$ sayısının beşte birinin $2$ eksiği",
+"$y$ sayısının $2$ eksiğinin beşte biri"
+],
+"c": 2,
+"a": "İfadede önce $y$ sayısı $5$'e bölünür, sonra sonuçtan $2$ çıkarılır. Bu, $y$'nin beşte birinin $2$ eksiğidir."
+},
+{
+"id": "6-0542",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Tabloda bir otoparkın ücretleri verilmiştir. Bu otoparka farklı sürelerle park eden araçlar düşünüldüğünde aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Yalnız park süresi değişir; toplam ücret her araçta aynıdır.",
+"Park süresi ve saatlik ücret değişir; toplam ücret değişmez.",
+"Giriş ücreti ve toplam ücret değişir; park süresi değişmez.",
+"Park süresi ve toplam ücret değişir; giriş ve saatlik ücret değişmez."
+],
+"c": 3,
+"a": "Her araç aynı giriş ücretini ve aynı saatlik ücreti öder. Süre araçtan araca değişebilir; süreye bağlı olan toplam ücret de değişir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ücret türü</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tutar</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Giriş</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40 TL</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Her saat</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15 TL</text></svg>"
+},
+{
+"id": "6-0543",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Aşağıdaki durumlardan hangisinde istenen nicelik $60-4n$ ifadesiyle bulunur?",
+"o": [
+"$4$ TL'lik $n$ silgi ve $60$ TL'lik çanta alınıyor; kaç TL ödenir?",
+"$60$ cevizden $4$'ü ayrılıp kalanı $n$ kişiye paylaştırılıyor; kişi başı kaç ceviz düşer?",
+"$60$ m ipten $4$ m'lik $n$ parça kesiliyor; kalan ip kaç metredir?",
+"$60$ TL'si olan biri her hafta $4$ TL ekliyor; $n$ hafta sonra kaç TL'si olur?"
+],
+"c": 2,
+"a": "$n$ parça $4n$ metre eder. $60$ metreden kesilen $4n$ metre çıkarılınca kalan $60-4n$ metredir."
+},
+{
+"id": "6-0544",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$m+m+m+m+m+2$ ifadesi, $m$ yerine hangi sayı yazılırsa yazılsın aşağıdakilerden hangisiyle aynı değeri verir?",
+"o": [
+"$5(m+2)$",
+"$m+7$",
+"$7m$",
+"$5m+2$"
+],
+"c": 3,
+"a": "Beş tane $m$'nin toplamı $5m$'dir. Bu toplama ayrıca bir kez $2$ eklenir: $5m+2$."
+},
+{
+"id": "6-0545",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$n=6$ için değeri $20$ olan ifade aşağıdakilerden hangisidir?",
+"o": [
+"$2n+4$",
+"$3n+2$",
+"$3n-16$",
+"$3(n+2)$"
+],
+"c": 1,
+"a": "$n=6$ için $3\\cdot6+2=20$ olur. Diğer ifadelerin değerleri sırasıyla $24$, $16$ ve $2$'dir."
+},
+{
+"id": "6-0546",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir manavda $1$ kg elma $e$ TL, $1$ kg armut $a$ TL'dir. $3e+2a$ ifadesi neyi anlatır?",
+"o": [
+"$2$ kg elma ile $3$ kg armuda ödenen toplam parayı",
+"$3$ kg elma ile $2$ kg armuda ödenen toplam parayı",
+"$3$ elma ile $2$ armudun toplam meyve sayısını",
+"Alınan elma ve armudun toplam kütlesini"
+],
+"c": 1,
+"a": "$e$ bir kilogram elmanın fiyatı olduğundan $3e$, $3$ kg elmanın parasıdır. $2a$ da $2$ kg armudun parasıdır. Toplamları ödenen paradır."
+},
+{
+"id": "6-0547",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$x=6$ için $9+4x$ ifadesinin değeri kaçtır?",
+"o": [
+"$33$",
+"$78$",
+"$19$",
+"$55$"
+],
+"c": 0,
+"a": "$4x$, $4\\cdot6=24$ demektir. $9+24=33$ olur."
+},
+{
+"id": "6-0548",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$x=36$ için $\\dfrac{x}{4}+7$ ifadesinin değeri kaçtır?",
+"o": [
+"$9$",
+"$39$",
+"$16$",
+"$151$"
+],
+"c": 2,
+"a": "$36\\div4=9$ ve $9+7=16$ olur."
+},
+{
+"id": "6-0549",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$x=2{,}5$ için $6x-4$ ifadesinin değeri kaçtır?",
+"o": [
+"$8{,}5$",
+"$4{,}5$",
+"$15$",
+"$11$"
+],
+"c": 3,
+"a": "$6\\cdot2{,}5=15$ ve $15-4=11$ olur."
+},
+{
+"id": "6-0550",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir tiyatroda tablodaki fiyatlarla bilet satılıyor. $m$ yetişkin ve $n$ öğrenci bileti için $9m+5n$ TL ödeniyor. $m=4$ ve $n=3$ için kaç TL ödenir?",
+"o": [
+"$51$",
+"$47$",
+"$21$",
+"$123$"
+],
+"c": 0,
+"a": "$9\\cdot4=36$ ve $5\\cdot3=15$ olur. Toplam $36+15=51$ TL'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilet</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yetişkin</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Öğrenci</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text></svg>"
+},
+{
+"id": "6-0551",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Tabloda her satırdaki ifadenin $x=8$ için değeri yazılmıştır. Hangi satırdaki değer YANLIŞTIR?",
+"o": [
+"K",
+"M",
+"N",
+"L"
+],
+"c": 1,
+"a": "M satırında $2\\cdot(8+4)=24$ olmalıdır. Diğer satırlar: $24-5=19$, $4+6=10$ ve $40-32=8$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satır</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İfade</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x = 8 için</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3x − 5</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x ÷ 2 + 6</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"51.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"145\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2 · (x + 4)</text><text x=\"238.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"51.7\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"145\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40 − 4x</text><text x=\"238.3\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>"
+},
+{
+"id": "6-0574",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$4n+2$ ifadesinin değeri, $n$ yerine aşağıdaki sayılardan hangisi yazılırsa $3$ ile kalansız bölünür?",
+"o": [
+"$6$",
+"$11$",
+"$9$",
+"$7$"
+],
+"c": 3,
+"a": "$n=7$ için $4\\cdot7+2=30$ olur ve $3+0=3$ olduğundan $30$, $3$ ile bölünür. Diğer sonuçlar $26$, $38$ ve $46$'dır."
+},
+{
+"id": "6-0575",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir kitaplıkta $a$ raf sayısı olmak üzere $8a+4$ kitap vardır. Kitapların $\\%50$'si romandır. $a=6$ için kaç roman vardır?",
+"o": [
+"$2$",
+"$52$",
+"$28$",
+"$26$"
+],
+"c": 3,
+"a": "$a=6$ için $8\\cdot6+4=52$ kitap vardır. $\\%50$'si yarısı demektir: $52\\div2=26$."
+},
+{
+"id": "6-0694",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir çiftlikte $t$ tane tavuk ve $k$ tane koyun vardır. Bu hayvanların toplam ayak sayısını veren ifade hangisidir?",
+"o": [
+"$2t+4k$",
+"$6(t+k)$",
+"$4t+2k$",
+"$t+k$"
+],
+"c": 0,
+"a": "Bir tavuğun $2$, bir koyunun $4$ ayağı vardır. Toplam ayak sayısı $2t+4k$ olur."
+},
+{
+"id": "6-0695",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Bir okul, $28$ öğrencinin her birine tablodaki defter ve kalemden birer tane alıyor. Toplam tutarı TL olarak veren ifade hangisidir?",
+"o": [
+"$28+d+12$",
+"$28(d+12)$",
+"$d+28\\cdot12$",
+"$28d+12$"
+],
+"c": 1,
+"a": "Bir öğrenci için $d+12$ TL harcanır. $28$ öğrenci için tutar $28(d+12)$ TL olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Eşya</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Defter</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kalem</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "6-0700",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "$n$ bir doğal sayıdır. Aşağıdaki ifadelerden hangisinin değeri, $n$ yerine hangi doğal sayı yazılırsa yazılsın $6$'nın katı olur?",
+"o": [
+"$6n+3$",
+"$\\dfrac{n}{6}$",
+"$n+6$",
+"$6n$"
+],
+"c": 3,
+"a": "$6n$, $6$ ile bir doğal sayının çarpımıdır; bu yüzden her zaman $6$'nın katıdır. Diğerleri için $n$ yerine $1$ yazmak yeter."
+},
+{
+"id": "6-0701",
+"konu": "6.5.1",
+"zorluk": 1,
+"s": "Şekildeki eşkenar dörtgende $x$ yerine $5$ yazıldığında bu eşkenar dörtgenin çevresi kaç santimetre olur?",
+"o": [
+"$36$",
+"$18$",
+"$24$",
+"$81$"
+],
+"c": 0,
+"a": "Bir kenar $5+4=9$ cm'dir. Eşkenar dörtgenin dört kenarı eş olduğundan çevre $4\\cdot9=36$ cm olur.",
+"sekil": "<svg viewBox=\"-11.5 0 260 169.1\"><line x1=\"24\" y1=\"131.1\" x2=\"150\" y2=\"131.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"131.1\" x2=\"213\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"213\" y1=\"22\" x2=\"87\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"22\" x2=\"24\" y2=\"131.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87\" y1=\"136.1\" x2=\"87\" y2=\"126.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"185.8\" y1=\"79.1\" x2=\"177.2\" y2=\"74.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"17\" x2=\"150\" y2=\"27\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"51.2\" y1=\"74.1\" x2=\"59.8\" y2=\"79.1\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"131.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"145.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"150\" cy=\"131.1\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"160\" y=\"145.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"213\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"223\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"87\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"77\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"87\" y=\"145.1\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">(x + 4) cm</text></svg>"
+},
+{
+"id": "6-0552",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir sandığa kütleleri eşit toplar konuyor. Tabloda top sayısı $t$ ile sandığın toplarla birlikte kütlesi verilmiştir. Bu kütleyi (kg) veren ifade hangisidir?",
+"o": [
+"$17t$",
+"$t+5$",
+"$5t+12$",
+"$16t+1$"
+],
+"c": 2,
+"a": "Top sayısı $1$ artınca kütle $5$ kg artıyor. $5\\cdot1+12=17$, $5\\cdot2+12=22$, $5\\cdot3+12=27$ olduğundan ifade $5t+12$'dir; $12$ kg boş sandığın kütlesidir.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Top sayısı (t)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kütle (kg)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">27</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">32</text></svg>"
+},
+{
+"id": "6-0553",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir sayı makinesine giren sayılar ile çıkan sayılar aynı kurala göre tabloda verilmiştir. Soru işaretinin yerine kaç gelmelidir?",
+"o": [
+"$17$",
+"$18$",
+"$26$",
+"$27$"
+],
+"c": 2,
+"a": "Kural, girenin $3$ katının $1$ eksiğidir: $3\\cdot2-1=5$, $3\\cdot3-1=8$, $3\\cdot5-1=14$. $9$ için $3\\cdot9-1=26$.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Giren</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çıkan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>"
+},
+{
+"id": "6-0554",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Tabloda $n$ hafta sonunda bir kumbarada biriken para verilmiştir. Tablo aşağıdaki durumlardan hangisine aittir?",
+"o": [
+"Kumbarada $25$ TL varken her hafta $10$ TL eklenmesi",
+"Boş kumbaraya her hafta $35$ TL atılması",
+"Kumbarada $35$ TL varken her hafta $10$ TL eklenmesi",
+"Kumbarada $10$ TL varken her hafta $25$ TL eklenmesi"
+],
+"c": 0,
+"a": "Para her hafta $10$ TL artıyor. İlk hafta sonunda $35$ TL olduğuna göre başlangıçta $35-10=25$ TL vardır.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hafta (n)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Para (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">35</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">55</text></svg>"
+},
+{
+"id": "6-0555",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Yanan bir mumun boyu saat başlarında ölçülmüştür. Geçen süre $s$ saat olduğuna göre mumun santimetre cinsinden boyunu veren ifade hangisidir?",
+"o": [
+"$27-3s$",
+"$28-s$",
+"$27s$",
+"$30-3s$"
+],
+"c": 3,
+"a": "Mum her saatte $3$ cm kısalıyor. Başlangıç boyu $27+3=30$ cm olduğundan $s$ saat sonraki boy $30-3s$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Süre (s saat)</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Boy (cm)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">27</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">21</text></svg>"
+},
+{
+"id": "6-0556",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Tabloda $x$ sayıları ile aynı kuralla bulunan sonuçlar verilmiştir. Sonuç $43$ ise $x$ kaçtır?",
+"o": [
+"$9$",
+"$10$",
+"$40$",
+"$28$"
+],
+"c": 1,
+"a": "Kural, $x$'in $4$ katının $3$ fazlasıdır. Ters işlemle $43-3=40$ ve $40\\div4=10$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">x</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sonuç</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">19</text></svg>"
+},
+{
+"id": "6-0557",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Tablonun her satırında bir ifadenin $n=1$, $3$ ve $5$ için değerleri yazılıdır. Hangi satır $2(n+3)$ ifadesine aittir?",
+"o": [
+"K",
+"L",
+"N",
+"M"
+],
+"c": 0,
+"a": "$n=1$ için $2\\cdot4=8$, $n=3$ için $2\\cdot6=12$, $n=5$ için $2\\cdot8=16$ olur. Bu değerler K satırındadır.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satır</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n = 1</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n = 3</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">n = 5</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">16</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">13</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"40\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">N</text><text x=\"110\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"250\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text></svg>"
+},
+{
+"id": "6-0558",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "İki arkadaş $k$ km süren bir taksi yolculuğunun ücretini eşit paylaşıyor. Ücretler tabloda verilmiştir. Bir kişinin ödediği parayı (TL) veren ifade hangisidir?",
+"o": [
+"$18k+\\dfrac{30}{2}$",
+"$\\dfrac{30k+18}{2}$",
+"$\\dfrac{(30+18)k}{2}$",
+"$\\dfrac{30+18k}{2}$"
+],
+"c": 3,
+"a": "Toplam ücret, açılış ile $k$ km'nin ücretidir: $30+18k$. İki kişi eşit paylaştığı için bu toplam $2$'ye bölünür.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ücret türü</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tutar</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Açılış</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30 TL</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Her km</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18 TL</text></svg>"
+},
+{
+"id": "6-0559",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Deniz'in $200$ TL'si vardır. Tablodaki fiyatlarla $3$ defter ve $1$ kalem alıyor. Deniz'in kalan parasını (TL) veren ifade hangisidir?",
+"o": [
+"$200-3d-25$",
+"$200-3d+25$",
+"$3d+25$",
+"$200-3(d+25)$"
+],
+"c": 0,
+"a": "$3$ defter $3d$ TL, kalem $25$ TL'dir. İkisi de $200$ TL'den çıkarılır: $200-3d-25$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ürün</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">1 tanesinin fiyatı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Defter</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d TL</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kalem</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25 TL</text></svg>"
+},
+{
+"id": "6-0560",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Elif şimdi $y$ yaşındadır ve ablası Elif'ten $6$ yaş büyüktür. $4$ yıl sonra ikisinin yaşları toplamını veren ifade hangisidir?",
+"o": [
+"$(y+4)+(y+14)$",
+"$(y+4)+(y+6)$",
+"$(y+4)+(6y+4)$",
+"$(y+4)+(y+10)$"
+],
+"c": 3,
+"a": "Elif $4$ yıl sonra $y+4$ yaşında olur. Yaş farkı değişmediğinden ablası $y+4+6$, yani $y+10$ yaşında olur."
+},
+{
+"id": "6-0561",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Kerem'in bilye sayısı, Arda'nın bilye sayısının $3$ katından $5$ fazladır. Kerem'in $b$ bilyesi olduğuna göre Arda'nın bilye sayısını veren ifade hangisidir?",
+"o": [
+"$\\dfrac{b}{3}-5$",
+"$\\dfrac{b-5}{3}$",
+"$3b+5$",
+"$\\dfrac{b+5}{3}$"
+],
+"c": 1,
+"a": "Kerem'in bilyesi için Arda'nınki $3$ ile çarpılıp $5$ eklenir. Geri dönerken önce $5$ çıkarılır, sonra $3$'e bölünür."
+},
+{
+"id": "6-0562",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "$150$ cm'lik bir telden, şekildeki gibi birbirinden ayrı $3$ eş kare yapılıyor. Karenin bir kenarı $a$ cm olduğuna göre artan telin uzunluğu (cm) hangi ifadedir?",
+"o": [
+"$150-12a$",
+"$150-3a$",
+"$150-4a$",
+"$150-10a$"
+],
+"c": 0,
+"a": "Bir kare için $4$ kenar, ayrı üç kare için $12$ kenar gerekir. Kullanılan tel $12a$ cm, artan tel $150-12a$ cm'dir.",
+"sekil": "<svg viewBox=\"0 0 272 116\"><line x1=\"24\" y1=\"78\" x2=\"80\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"78\" x2=\"80\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"78\" x2=\"164\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"78\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"22\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"22\" x2=\"108\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"78\" x2=\"248\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"78\" x2=\"248\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"22\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"22\" x2=\"192\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"52\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">a cm</text></svg>"
+},
+{
+"id": "6-0563",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir pastanede pişen $n$ kurabiyeden birkaçı tadımlık ayrılıyor, kalanı eş kutulara artmadan yerleştiriliyor. Dolan kutu sayısı $\\dfrac{n-6}{8}$ ise ifadedeki $8$ neyi anlatır?",
+"o": [
+"Dolan kutu sayısını",
+"Bir kutuya konan kurabiye sayısını",
+"Kutulara konan toplam kurabiye sayısını",
+"Tadımlık ayrılan kurabiye sayısını"
+],
+"c": 1,
+"a": "$n-6$ kutulara konan kurabiye sayısıdır. Bu sayı $8$'e bölünerek kutu sayısı bulunduğuna göre her kutuda $8$ kurabiye vardır."
+},
+{
+"id": "6-0564",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Ece, “$x$ yerine hangi doğal sayı yazılırsa yazılsın $5x$ ifadesinin değeri $x+12$'ninkinden büyük olur.” diyor. Aşağıdaki değerlerden hangisi Ece'nin yanıldığını gösterir?",
+"o": [
+"$x=10$",
+"$x=2$",
+"$x=4$",
+"$x=6$"
+],
+"c": 1,
+"a": "$x=2$ için $5x=10$, $x+12=14$ olur; $5x$ daha küçüktür. Diğer üç değerde $5x$ daha büyük çıkar."
+},
+{
+"id": "6-0565",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Nil, şekildeki dikdörtgen bahçenin çevresini $2(a+b)$ ifadesiyle hesaplıyor. Aşağıdakilerden hangisi $a$ ve $b$ ne olursa olsun Nil'in sonucuyla aynı sonucu verir?",
+"o": [
+"$2\\cdot a\\cdot b$",
+"$a+a+b+b$",
+"$2a+b$",
+"$a+b+2$"
+],
+"c": 1,
+"a": "Dikdörtgenin karşılıklı kenarları eştir. Çevrede iki tane $a$ ve iki tane $b$ uzunluğu vardır: $a+a+b+b$.",
+"sekil": "<svg viewBox=\"0 0 266.4 172\"><line x1=\"24\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"134\" x2=\"220\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"122\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">a m</text><text x=\"242.4\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">b m</text></svg>"
+},
+{
+"id": "6-0566",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Arda, $x=5$ için $3(x+4)$ ifadesinin değerini $3\\cdot5+4=19$ biçiminde hesaplıyor. Bu çözümle ilgili hangisi doğrudur?",
+"o": [
+"$3x$, $35$ diye okunmalıydı; sonuç $39$'dur.",
+"Önce $3$ ile $4$ toplanmalıydı; sonuç $35$'tir.",
+"$3$ ile toplamın tamamı çarpılmalıydı; sonuç $27$'dir.",
+"Çözümde hata yoktur; sonuç $19$'dur."
+],
+"c": 2,
+"a": "Önce parantez içi yapılır: $5+4=9$. Sonra $3\\cdot9=27$ bulunur."
+},
+{
+"id": "6-0567",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Sude, $\\dfrac{x+8}{2}$ ile $\\dfrac{x}{2}+8$ ifadelerinin hep aynı değeri verdiğini düşünüyor. $x=10$ için bu iki ifadenin değerleri arasındaki fark kaçtır?",
+"o": [
+"$4$",
+"$1$",
+"$9$",
+"$0$"
+],
+"c": 0,
+"a": "Birinci ifade $18\\div2=9$, ikinci ifade $5+8=13$ olur. Fark $13-9=4$'tür; yani ifadeler aynı değildir."
+},
+{
+"id": "6-0576",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Tabloda Kaan'ın üç günde okuduğu sayfa sayıları $x$'e bağlı verilmiştir. $x=11$ için günlük ortalama kaç sayfadır?",
+"o": [
+"$48$",
+"$12$",
+"$16$",
+"$15$"
+],
+"c": 2,
+"a": "Sayfa sayıları $11$, $15$ ve $22$'dir. Toplam $48$, ortalama $48\\div3=16$ olur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Gün</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayfa sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Pazartesi</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Salı</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x + 4</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Çarşamba</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x</text></svg>"
+},
+{
+"id": "6-0577",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Üç yarışmacının puanları $p$, $p+3$ ve $p+9$'dur. Bu puanların aritmetik ortalaması $20$ olduğuna göre $p$ kaçtır?",
+"o": [
+"$8$",
+"$16$",
+"$17$",
+"$24$"
+],
+"c": 1,
+"a": "Puanlar $p$'den $0$, $3$ ve $9$ fazladır. Bu fazlalıkların ortalaması $12\\div3=4$'tür. Ortalama $p$'den $4$ fazla olduğundan $p=16$."
+},
+{
+"id": "6-0578",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "$2$ m uzunluğundaki bir kurdeleden her biri $t$ cm olan $6$ parça kesiliyor. $t=24$ için kaç santimetre kurdele artar?",
+"o": [
+"$56$",
+"$144$",
+"$1856$",
+"$176$"
+],
+"c": 0,
+"a": "$2$ m $=200$ cm'dir. $6$ parça $6\\cdot24=144$ cm eder. Artan $200-144=56$ cm'dir."
+},
+{
+"id": "6-0579",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir kutuda $3k+3$ boncuk vardır ve boncukların $\\dfrac{2}{3}$'si kırmızıdır. $k=15$ için kırmızı OLMAYAN kaç boncuk vardır?",
+"o": [
+"$16$",
+"$32$",
+"$18$",
+"$48$"
+],
+"c": 0,
+"a": "$k=15$ için $3\\cdot15+3=48$ boncuk vardır. Kırmızı olmayanlar $\\dfrac{1}{3}$'ü kadardır: $48\\div3=16$."
+},
+{
+"id": "6-0580",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Şekildeki üçgenin iki açısı $x$ cinsinden yazılmıştır. $x$ kaçtır?",
+"o": [
+"$65$",
+"$80$",
+"$45$",
+"$55$"
+],
+"c": 2,
+"a": "Bilinmeyen iki açının toplamı $180^\\circ-70^\\circ=110^\\circ$'dir. Fazlalık çıkarılıp ikiye bölünür: $110-20=90$, $90\\div2=45$.",
+"sekil": "<svg viewBox=\"-8 0 260 179.7\"><line x1=\"24\" y1=\"155.7\" x2=\"220\" y2=\"155.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"155.7\" x2=\"86.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"86.3\" y1=\"22\" x2=\"24\" y2=\"155.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 37 155.7 A 13 13 0 0 0 29.5 143.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"45.9\" y=\"145.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><path d=\"M 206.6 142.3 A 19 19 0 0 0 201 155.7\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"190.4\" y=\"147.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x°</text><path d=\"M 80.8 33.8 A 13 13 0 0 0 95.5 31.2\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"90.8\" y=\"51.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70°</text><circle cx=\"24\" cy=\"155.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"169.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"155.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"169.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"86.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"76.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><text x=\"68.8\" y=\"145.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x+20°</text></svg>"
+},
+{
+"id": "6-0581",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Şekildeki dikdörtgenin kısa kenarı $x$ cm, uzun kenarı $x+5$ cm'dir. Çevresi $42$ cm olduğuna göre $x$ kaçtır?",
+"o": [
+"$16$",
+"$13$",
+"$8$",
+"$21$"
+],
+"c": 2,
+"a": "İki uzun kenardaki fazlalık $5+5=10$ cm'dir. $42-10=32$ cm dört eş parçaya bölünür: $x=8$.",
+"sekil": "<svg viewBox=\"-1 0 260 172\"><line x1=\"24\" y1=\"134\" x2=\"206\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"134\" x2=\"206\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"115\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x+5 cm</text><text x=\"234\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x cm</text></svg>"
+},
+{
+"id": "6-0696",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Mert pazartesi günü $p$ sayfa kitap okuyor. Salı günü pazartesinin $2$ katı, çarşamba günü salıdan $15$ sayfa az okuyor. Üç günde okuduğu toplam sayfa sayısını veren ifade hangisidir?",
+"o": [
+"$p+2p+(2p+15)$",
+"$p+2p+(2p-15)$",
+"$p+2p+(p-15)$",
+"$p+(p+2)+(p+2-15)$"
+],
+"c": 1,
+"a": "Pazartesi $p$, salı $2p$, çarşamba $2p-15$ sayfa okunur. Toplam $p+2p+(2p-15)$ olur."
+},
+{
+"id": "6-0697",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "$7$ masanın her birinde $x$ sandalye ve $3$ tabure vardır. Toplam oturma yeri $7(x+3)$ ifadesiyle bulunuyor. Her masaya $2$ sandalye daha konursa toplam oturma yeri kaç artar?",
+"o": [
+"$9$",
+"$14$",
+"$2$",
+"$35$"
+],
+"c": 1,
+"a": "Her masada $2$ oturma yeri artar. $7$ masada toplam artış $7\\cdot2=14$ olur."
+},
+{
+"id": "6-0698",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "$a$ cm uzunluğundaki bir tahtadan, her biri $b$ cm olan $6$ parça kesiliyor. $a$ yerine $200$, $b$ yerine $27$ yazıldığında kalan parçanın uzunluğunu veren ifadenin değeri kaç olur?",
+"o": [
+"$5\\,238$",
+"$38$",
+"$162$",
+"$173$"
+],
+"c": 1,
+"a": "Kalanı veren ifade $a-6b$ biçimindedir. $200-6\\cdot27=200-162=38$ cm kalır."
+},
+{
+"id": "6-0702",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Şekildeki üçgenin iki açısının ölçüsü derece olarak $x$ ve $2x$'tir. $x$ yerine $35$ yazılırsa üçüncü açı kaç derece olur?",
+"o": [
+"$110$",
+"$145$",
+"$75$",
+"$105$"
+],
+"c": 2,
+"a": "Verilen açılar $35^\\circ$ ve $2\\cdot35=70$ derecedir. Üçgenin iç açıları toplamı $180^\\circ$ olduğundan üçüncü açı $180-35-70=75$ derecedir.",
+"sekil": "<svg viewBox=\"-8 0 260 155.4\"><line x1=\"24\" y1=\"131.4\" x2=\"220\" y2=\"131.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"131.4\" x2=\"180.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"180.2\" y1=\"22\" x2=\"24\" y2=\"131.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 43 131.4 A 19 19 0 0 0 39.6 120.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"59.3\" y=\"124.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><path d=\"M 215.6 119.2 A 13 13 0 0 0 207 131.4\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"198.7\" y=\"120.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x</text><circle cx=\"24\" cy=\"131.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"145.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"131.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"145.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"180.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"190.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>"
+},
+{
+"id": "6-0703",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir veri grubu $k$, $k+4$, $k+11$, $2k$ ve $20$ sayılarından oluşuyor. $k$ yerine $15$ yazıldığında bu veri grubunun ortancası kaç olur?",
+"o": [
+"$22$",
+"$26$",
+"$15$",
+"$20$"
+],
+"c": 3,
+"a": "Sayılar $15$, $19$, $26$, $30$ ve $20$ olur. Küçükten büyüğe $15$, $19$, $20$, $26$, $30$ diye sıralanınca ortadaki sayı $20$'dir."
+},
+{
+"id": "6-0704",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir atlet, uzunluğu $k$ kilometre olan parkurda $3$ tur koşuyor, ardından $250$ m yürüyor. Atletin aldığı toplam yolu metre olarak veren ifade hangisidir?",
+"o": [
+"$1000k+250$",
+"$300k+250$",
+"$3000k+250$",
+"$3k+250$"
+],
+"c": 2,
+"a": "$k$ kilometre $1000k$ metredir. $3$ tur $3\\cdot1000k$, yani $3000k$ metre eder. Yürünen $250$ m eklenince $3000k+250$ olur."
+},
+{
+"id": "6-0705",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "Bir sınıfta yapılan ankette her öğrenci bir spor seçmiştir. Sonuçlar tablodadır. Futbolun göreli sıklığını veren ifade hangisidir?",
+"o": [
+"$\\dfrac{f}{18}$",
+"$\\dfrac{f}{f+18}$",
+"$\\dfrac{f+18}{f}$",
+"$\\dfrac{18}{f+18}$"
+],
+"c": 1,
+"a": "Toplam öğrenci sayısı $f+7+11$, yani $f+18$'dir. Göreli sıklık, futbolu seçenlerin toplama bölümüdür: $\\dfrac{f}{f+18}$.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Spor</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Futbol</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">f</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Voleybol</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yüzme</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11</text></svg>"
+},
+{
+"id": "6-0706",
+"konu": "6.5.1",
+"zorluk": 2,
+"s": "$7n+3$ ifadesinde $n$ yerine $1$'den $12$'ye kadar ($1$ ve $12$ dâhil) bütün doğal sayılar sırayla yazılıyor. Bulunan değerlerden kaç tanesi $5$ ile kalansız bölünür?",
+"o": [
+"$2$",
+"$4$",
+"$1$",
+"$3$"
+],
+"c": 3,
+"a": "Değerler $10$'dan başlayıp $7$'şer artar. Birler basamağı $0$ ya da $5$ olanlar $n$ yerine $1$, $6$ ve $11$ yazılınca çıkan $10$, $45$ ve $80$'dir. $3$ tanedir."
+},
+{
+"id": "6-0568",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "$4(x+3)-6$ ifadesinin değeri $50$ olduğuna göre $x$ kaçtır?",
+"o": [
+"$17$",
+"$14$",
+"$8$",
+"$11$"
+],
+"c": 3,
+"a": "Ters işlemle sondan başlanır: $50+6=56$, $56\\div4=14$, $14-3=11$."
+},
+{
+"id": "6-0569",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Bir bisiklet iki tarifeyle kiralanıyor. En az kaç tam saatlik kiralamada B tarifesi A tarifesinden daha pahalı olur?",
+"o": [
+"$6$",
+"$5$",
+"$4$",
+"$3$"
+],
+"c": 0,
+"a": "$5$ saatte A: $60+50=110$, B: $20+90=110$ TL'dir. $6$ saatte A $120$, B $128$ TL olur. B ilk kez $6$ saatte daha pahalıdır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tarife</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Başlangıç (TL)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Saati (TL)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">60</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text></svg>"
+},
+{
+"id": "6-0570",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "İki bidonda toplam $90$ L su vardır ve birinci bidonda $a$ L bulunur. Birinciden ikinciye her dakika $3$ L su aktarılıyor. $5$ dakika sonra ikinci bidonda kaç litre su olur? ($a$ en az $15$'tir.)",
+"o": [
+"$(90-a)-15$",
+"$(90-a)+15$",
+"$a-15$",
+"$(90-a)+3$"
+],
+"c": 1,
+"a": "Başta ikinci bidonda $90-a$ litre vardır. $5$ dakikada $3\\cdot5=15$ L su eklenir: $(90-a)+15$."
+},
+{
+"id": "6-0571",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Can'ın yaşı Ada'nın yaşının $2$ katıdır. Ece, Can'dan $5$ yaş küçüktür. Ece $19$ yaşında olduğuna göre Ada kaç yaşındadır?",
+"o": [
+"$43$",
+"$12$",
+"$7$",
+"$24$"
+],
+"c": 1,
+"a": "Ece Can'dan $5$ yaş küçük olduğundan Can $19+5=24$ yaşındadır. Ada, Can'ın yarısı yaşındadır: $24\\div2=12$."
+},
+{
+"id": "6-0572",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Şekildeki kartonun bütün köşeleri diktir. Kartonun santimetre cinsinden çevresini veren ifade hangisidir?",
+"o": [
+"$2x+23$",
+"$2(x+10)$",
+"$10x$",
+"$x+17$"
+],
+"c": 1,
+"a": "Üstteki iki yatay parçanın toplamı alt kenar kadar ($10$), sağdaki iki dikey parçanın toplamı sol kenar kadardır ($x$). Çevre $2(x+10)$ olur.",
+"sekil": "<svg viewBox=\"-26.9 0 260 186\"><line x1=\"42.2\" y1=\"148\" x2=\"182.2\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"182.2\" y1=\"148\" x2=\"182.2\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"182.2\" y1=\"78\" x2=\"98.2\" y2=\"78\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"98.2\" y1=\"78\" x2=\"98.2\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"98.2\" y1=\"36\" x2=\"42.2\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"42.2\" y1=\"36\" x2=\"42.2\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"42.2,140 50.2,140 50.2,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"174.2,148 174.2,140 182.2,140\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"182.2,86 174.2,86 174.2,78\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"106.2,78 106.2,70 98.2,70\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"98.2,44 90.2,44 90.2,36\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"50.2,36 50.2,44 42.2,44\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><text x=\"112.2\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 cm</text><text x=\"24\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x cm</text><text x=\"70.2\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"120.6\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text></svg>"
+},
+{
+"id": "6-0573",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Bir müzeye giden $12$ kişilik grup, biletlere toplam $880$ TL ödüyor. Fiyatlar tablodaki gibidir. Grupta kaç yetişkin vardır?",
+"o": [
+"$7$",
+"$6$",
+"$5$",
+"$9$"
+],
+"c": 0,
+"a": "$12$ kişinin hepsi çocuk olsa $600$ TL ödenirdi. Aradaki $280$ TL'lik fark, her yetişkin için $40$ TL fazladan gelir: $280\\div40=7$.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilet</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Yetişkin</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Çocuk</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text></svg>"
+},
+{
+"id": "6-0582",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "$x$, hem $6$'nın hem $8$'in katı olan iki basamaklı en büyük doğal sayıdır. Buna göre $\\dfrac{x}{6}+\\dfrac{x}{8}$ ifadesinin değeri kaçtır?",
+"o": [
+"$28$",
+"$14$",
+"$7$",
+"$12$"
+],
+"c": 0,
+"a": "$6$ ve $8$'in ortak katları $24$'ün katlarıdır. İki basamaklı en büyüğü $96$'dır. $96\\div6+96\\div8=16+12=28$."
+},
+{
+"id": "6-0583",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Bir mağazada gömleğin fiyatı $g$ TL'dir. İki gömlek alana ikincisi $\\%50$ indirimli veriliyor ve siparişe bir kez kargo ücreti ekleniyor. $g=180$ için iki gömlek siparişi kaç TL tutar?",
+"o": [
+"$400$",
+"$310$",
+"$290$",
+"$220$"
+],
+"c": 1,
+"a": "Birinci gömlek $180$ TL, ikinci gömlek $90$ TL'dir. Kargo ile toplam $180+90+40=310$ TL olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ücret</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tutar (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 gömlek</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">g</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Kargo</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text></svg>"
+},
+{
+"id": "6-0699",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Bir mağazada tanesi $f$ TL olan tişörtlerden $3$ tane alana her tişörtte $15$ TL indirim yapılıyor. Cem $3$ tişört alıp $500$ TL veriyor. Para üstünü TL olarak veren ifade hangisidir?",
+"o": [
+"$3(f-15)-500$",
+"$500-3f-15$",
+"$500-(f-3\\cdot15)$",
+"$500-3(f-15)$"
+],
+"c": 3,
+"a": "İndirimli bir tişört $f-15$ TL, üçü $3(f-15)$ TL'dir. Para üstü $500-3(f-15)$ olur."
+},
+{
+"id": "6-0707",
+"konu": "6.5.1",
+"zorluk": 3,
+"s": "Fiyatı $c$ TL olan bir cekette $\\%25$ indirim yapılıyor. İndirimli fiyata ayrıca $30$ TL kargo ücreti ekleniyor. Ödenecek tutarı TL olarak veren ifade hangisidir?",
+"o": [
+"$\\dfrac{3(c+30)}{4}$",
+"$\\dfrac{c}{4}+30$",
+"$c-25+30$",
+"$\\dfrac{3c}{4}+30$"
+],
+"c": 3,
+"a": "$\\%25$, çeyrek demektir. İndirimden sonra fiyatın dörtte üçü, yani $\\dfrac{3c}{4}$ TL ödenir. Kargo eklenince $\\dfrac{3c}{4}+30$ olur."
+}
+]

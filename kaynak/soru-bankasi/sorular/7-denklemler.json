@@ -1,0 +1,673 @@
+[
+{
+"id": "7-0630",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$200$ cm'lik bir kurdeleden her biri $x$ cm olan $5$ eş parça kesilince geriye $35$ cm kurdele kalıyor. Bu duruma uygun denklem hangisidir?",
+"o": [
+"$5x-35=200$",
+"$5x+35=200$",
+"$x+5\\cdot 35=200$",
+"$5(x+35)=200$"
+],
+"c": 1,
+"a": "Kesilen parçalar $5x$ cm'dir. Kesilenler ile artan kurdele toplamı $200$ cm ettiğinden $5x+35=200$ olur."
+},
+{
+"id": "7-0631",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Boyu $40$ cm olan bir fidan her ay $6$ cm uzuyor. Bu fidanın boyunun $n$ ay sonra $94$ cm olduğunu anlatan denklem hangisidir?",
+"o": [
+"$(40+6)n=94$",
+"$40n+6=94$",
+"$6n=94$",
+"$40+6n=94$"
+],
+"c": 3,
+"a": "$n$ ayda fidan $6n$ cm uzar. Başlangıçtaki $40$ cm ile birlikte boyu $40+6n$ cm olur; bu da $94$ cm'dir."
+},
+{
+"id": "7-0633",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Terazi dengededir. $x$ yazılı kutular özdeştir, sayılar kilogram cinsinden kütleyi gösterir. Aşağıdaki işlemlerden hangisi yapılırsa denge kesinlikle korunur?",
+"o": [
+"Soldan $4$ kg'lik kutuyu, sağdan $x$ kutusunu almak",
+"İki kefeden birer $x$ kutusu almak",
+"Yalnız sol kefeden $4$ kg'lik kutuyu almak",
+"Soldan bir $x$ kutusu, sağdan $10$ kg'lik kutuyu almak"
+],
+"c": 1,
+"a": "Eşitliğin iki yanından aynı nicelik çıkarılırsa eşitlik korunur. Özdeş $x$ kutularından birer tane almak iki kefeden eşit kütle almaktır.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"36\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"102\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"114\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text></svg>"
+},
+{
+"id": "7-0637",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$8x-4=5x+17$ denkleminin çözümü kaçtır?",
+"o": [
+"$18$",
+"$\\dfrac{21}{13}$",
+"$\\dfrac{13}{3}$",
+"$7$"
+],
+"c": 3,
+"a": "$8x-5x=17+4$, yani $3x=21$ olur. Buradan $x=7$ bulunur."
+},
+{
+"id": "7-0638",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$3(x-2)=x-14$ denkleminin çözümü kaçtır?",
+"o": [
+"$-10$",
+"$-4$",
+"$4$",
+"$-6$"
+],
+"c": 1,
+"a": "$3x-6=x-14$ olur. $2x=-8$ olduğundan $x=-4$ bulunur."
+},
+{
+"id": "7-0641",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "İki kavanozda toplam $74$ bilye vardır. Birinci kavanozda ikinciden $12$ bilye fazladır. İkinci kavanozda kaç bilye vardır?",
+"o": [
+"$31$",
+"$25$",
+"$37$",
+"$43$"
+],
+"c": 0,
+"a": "İkinci kavanozda $x$ bilye varsa $x+x+12=74$ olur. $2x=62$, $x=31$ bulunur."
+},
+{
+"id": "7-0647",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Bir öğrenci $6x-7=2x+9$ denklemini tablodaki adımlarla çözüyor. İlk hata hangi adımda yapılmıştır?",
+"o": [
+"1. adımda",
+"2. adımda",
+"3. adımda",
+"4. adımda"
+],
+"c": 0,
+"a": "$-7$ öbür yana geçerken $+7$ olmalıdır: $6x-2x=9+7$. Sonraki adımlar bu hatalı satıra göre doğru yapılmıştır.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İşlem</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6x − 2x = 9 − 7</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4x = 2</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x = 2 : 4</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x = 0,5</text></svg>"
+},
+{
+"id": "7-0650",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Aşağıdaki eşitliklerden hangisi $x$'in her değeri için doğrudur?",
+"o": [
+"$4(x+3)=x+12$",
+"$4(x+3)=4x+3$",
+"$4(x+3)=4x+12$",
+"$4(x+3)=4x+7$"
+],
+"c": 2,
+"a": "$4(x+3)$ açılınca $4x+12$ olur. İki yan aynı ifade olduğundan eşitlik her $x$ için doğrudur."
+},
+{
+"id": "7-0653",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Şekildeki ABCD dikdörtgeninde $|AB|=(x+4)$ cm ve $|BC|=x$ cm'dir. Dikdörtgenin çevresi $32$ cm olduğuna göre $|AB|$ kaç santimetredir?",
+"o": [
+"$6$",
+"$11$",
+"$10$",
+"$18$"
+],
+"c": 2,
+"a": "$2(x+4+x)=32$ olur. $4x+8=32$, $x=6$ ve $|AB|=10$ cm'dir.",
+"sekil": "<svg viewBox=\"-1 0 260 172\"><line x1=\"24\" y1=\"148\" x2=\"234\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"148\" x2=\"234\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"226,148 226,140 234,140\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"234\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"234\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>"
+},
+{
+"id": "7-0656",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Bir yük asansörü en çok $450$ kg taşıyabiliyor. Kütlesi $70$ kg olan bir görevli, yanına $x$ kg yük alarak asansöre biniyor. Asansörün taşıma sınırının aşılmadığını hangi eşitsizlik gösterir?",
+"o": [
+"$x+70<450$",
+"$x+70\\ge 450$",
+"$x+70\\le 450$",
+"$x-70\\le 450$"
+],
+"c": 2,
+"a": "Taşınan toplam kütle $x+70$ kg'dir ve $450$ kg'yi aşamaz; $450$ kg olabilir. Bu yüzden $x+70\\le 450$ yazılır."
+},
+{
+"id": "7-0657",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Elif bu hafta en az $200$ dakika yürümek istiyor. Hafta içinde $5$ gün, her gün $t$ dakika; hafta sonunda da bir kez $35$ dakika yürüyecek. Hedefe ulaşmasını hangi eşitsizlik anlatır?",
+"o": [
+"$5t+35\\le 200$",
+"$5(t+35)\\ge 200$",
+"$5t+35>200$",
+"$5t+35\\ge 200$"
+],
+"c": 3,
+"a": "Toplam süre $5t+35$ dakikadır. En az $200$ dakika olması için $5t+35\\ge 200$ gerekir."
+},
+{
+"id": "7-0660",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$-4x>28$ eşitsizliğinin çözümü hangisidir?",
+"o": [
+"$x<-7$",
+"$x>32$",
+"$x>-7$",
+"$x<7$"
+],
+"c": 0,
+"a": "İki yan $-4$'e bölünürken yön değişir: $x<-7$."
+},
+{
+"id": "7-0661",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$7x-3\\ge 4x+12$ eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+"o": [
+"$6$",
+"$5$",
+"$15$",
+"$3$"
+],
+"c": 1,
+"a": "$3x\\ge 15$, yani $x\\ge 5$'tir. $5$ de sağladığından en küçük tam sayı $5$'tir."
+},
+{
+"id": "7-0664",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Bir taşıma dronunda $2$ kg'lik bir kasaya her biri $1{,}5$ kg olan paketler konuyor. Kasa ile paketlerin toplam kütlesi en çok $14$ kg olabildiğine göre kasaya en çok kaç paket konabilir?",
+"o": [
+"$8$",
+"$12$",
+"$9$",
+"$10$"
+],
+"c": 0,
+"a": "$2+1{,}5n\\le 14$ olduğundan $n\\le 8$ olur. En çok $8$ paket konabilir."
+},
+{
+"id": "7-0670",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "$2x+3=11$ denkleminin çözümü $4$'tür. Ali, “$4$ sayısı $2x+3<11$ eşitsizliğini de sağlar.” diyor. Ali'nin söylediği için hangisi doğrudur?",
+"o": [
+"Yanlıştır; eşitsizliğin hiçbir çözümü yoktur.",
+"Doğrudur; denklemi sağlayan eşitsizliği de sağlar.",
+"Yanlıştır; çözümler $4$'ten büyük sayılardır.",
+"Yanlıştır; $x=4$ için $11<11$ olmaz."
+],
+"c": 3,
+"a": "$x=4$ için sol yan $11$ olur ve $11<11$ yanlıştır. Çözümler $x<4$ olan sayılardır."
+},
+{
+"id": "7-0796",
+"konu": "7.7.2",
+"zorluk": 1,
+"s": "Bir sayının $4$ katının $9$ fazlası, aynı sayının $6$ katının $5$ eksiğine eşittir. Bu sayı kaçtır?",
+"o": [
+"$7$",
+"$1{,}4$",
+"$2$",
+"$14$"
+],
+"c": 0,
+"a": "$4x+9=6x-5$ olur. Buradan $14=2x$ ve $x=7$ bulunur."
+},
+{
+"id": "7-0632",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "A bidonunda $x$ litre, B bidonunda A'dakinin $2$ katından $3$ litre fazla su vardır. A'dan B'ye $4$ litre su aktarılınca B'deki su, A'da kalanın $3$ katı oluyor. Uygun denklem hangisidir?",
+"o": [
+"$2x+7=3x$",
+"$2x+3=3(x-4)$",
+"$2x+7=3(x-4)$",
+"$2x+7=3x-4$"
+],
+"c": 2,
+"a": "Aktarmadan sonra A'da $x-4$, B'de $2x+3+4=2x+7$ litre su olur. B'deki su A'dakinin $3$ katı olduğundan $2x+7=3(x-4)$ yazılır."
+},
+{
+"id": "7-0634",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Terazi dengededir. $x$ yazılı kutular özdeştir, sayılar kilogram cinsinden kütleyi gösterir. Aşağıdakilerden hangisi yapılırsa denge BOZULUR?",
+"o": [
+"İki kefeye $5$ kg'lik birer kutu koymak",
+"İki kefeden $2$ kg'lik kutuları almak",
+"Soldan bir $x$ kutusu, sağdan $2$ kg'lik kutuyu almak",
+"İki kefeden ikişer $x$ kutusu almak"
+],
+"c": 2,
+"a": "Terazi $5x+2=2x+14$ eşitliğini gösterir; buradan $x=4$ bulunur. Soldan $4$ kg, sağdan $2$ kg alınırsa kefeler eşit kalmaz.",
+"sekil": "<svg viewBox=\"0 0 290 136\"><line x1=\"45\" y1=\"96\" x2=\"245\" y2=\"96\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><polygon points=\"145,96 130,128 160,128\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"128\" x2=\"180\" y2=\"128\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"75\" y1=\"96\" x2=\"75\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"17\" y1=\"86\" x2=\"133\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"36\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"50\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"76\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"102\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"114\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"50\" y=\"35\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"62\" y=\"51\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"76\" y=\"35\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"88\" y=\"51\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"215\" y1=\"96\" x2=\"215\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"157\" y1=\"86\" x2=\"273\" y2=\"86\" stroke=\"#141B3F\" stroke-width=\"2.5\"/><rect x=\"164\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"176\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"190\" y=\"60\" width=\"24\" height=\"24\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"202\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x</text><rect x=\"216\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"228\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"242\" y=\"60\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><text x=\"254\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text></svg>"
+},
+{
+"id": "7-0635",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$\\dfrac{2x}{5}-3=7$ denkleminde iki yana sırayla aynı işlemler uygulanarak $x$ yalnız bırakılacaktır. Hangi işlem sırası bunu doğru yapar?",
+"o": [
+"$3$ ekle, $5$'e böl, $2$ ile çarp",
+"$3$ çıkar, $5$ ile çarp, $2$'ye böl",
+"$3$ ekle, $5$ ile çarp, $2$'ye böl",
+"$5$ ile çarp, $3$ ekle, $2$'ye böl"
+],
+"c": 2,
+"a": "İki yana $3$ eklenince $\\dfrac{2x}{5}=10$, $5$ ile çarpılınca $2x=50$, $2$'ye bölününce $x=25$ olur."
+},
+{
+"id": "7-0636",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$3x+5=17$ eşitliği veriliyor. $x$'i bulmadan, eşitliğin iki yanında aynı işlemler yapılarak $6x+15$ ifadesinin değeri aranıyor. Bu değer kaçtır?",
+"o": [
+"$39$",
+"$27$",
+"$34$",
+"$49$"
+],
+"c": 0,
+"a": "İki yan $2$ ile çarpılırsa $6x+10=34$ olur. İki yana $5$ eklenirse $6x+15=39$ bulunur."
+},
+{
+"id": "7-0639",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$\\dfrac{x}{3}+2=\\dfrac{x}{2}-1$ denklemini sağlayan $x$ değeri kaçtır?",
+"o": [
+"$18$",
+"$3$",
+"$6$",
+"$13$"
+],
+"c": 0,
+"a": "İki yan $6$ ile çarpılırsa $2x+12=3x-6$ olur. Buradan $x=18$ bulunur."
+},
+{
+"id": "7-0640",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$0{,}4(x+5)=0{,}9x-2{,}5$ denkleminin çözümü kaçtır?",
+"o": [
+"$2{,}25$",
+"$15$",
+"$9$",
+"$-1$"
+],
+"c": 2,
+"a": "$0{,}4x+2=0{,}9x-2{,}5$ olur. $4{,}5=0{,}5x$ olduğundan $x=9$ bulunur."
+},
+{
+"id": "7-0642",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "İki depoya, tabloda verilen başlangıç miktarlarının üzerine aynı anda su akıtılmaya başlanıyor; her musluk hep aynı hızla akıyor. Depolardaki su miktarları eşit olduğunda her birinde kaç litre su olur?",
+"o": [
+"$40$",
+"$100$",
+"$110$",
+"$80$"
+],
+"c": 2,
+"a": "$t$ dakika sonra $30+2t=10+2{,}5t$ olur. $t=40$ bulunur; her depoda $30+80=110$ litre su olur.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Depo</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Başlangıç (L)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Dakikada (L)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,5</text></svg>"
+},
+{
+"id": "7-0643",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$90$ fidan üç sıraya dikiliyor. İkinci sıraya birincinin $2$ katı, üçüncü sıraya ikinciden $10$ fazla fidan dikiliyor. Üçüncü sıraya kaç fidan dikilmiştir?",
+"o": [
+"$42$",
+"$46$",
+"$30$",
+"$16$"
+],
+"c": 0,
+"a": "Birinci sırada $x$ fidan varsa $x+2x+(2x+10)=90$ olur. $x=16$ ve üçüncü sıra $42$ fidandır."
+},
+{
+"id": "7-0644",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$20$ soruluk bir yarışmada her doğru cevap $5$ puan kazandırıyor, her yanlış cevap $3$ puan sildiriyor. Bütün soruları cevaplayan bir yarışmacı $52$ puan aldığına göre kaç doğru cevabı vardır?",
+"o": [
+"$6$",
+"$4$",
+"$14$",
+"$11$"
+],
+"c": 2,
+"a": "Doğru sayısı $d$ ise $5d-3(20-d)=52$ olur. $8d=112$ olduğundan $d=14$ bulunur."
+},
+{
+"id": "7-0648",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir öğrenci $3(2x-1)-(x-4)=21$ denklemini tablodaki adımlarla çözüyor. İlk hatanın yapıldığı adım ve denklemin doğru çözümü hangisidir?",
+"o": [
+"2. adım; $x=4$",
+"3. adım; $x=\\dfrac{14}{5}$",
+"1. adım; $x=\\dfrac{28}{5}$",
+"1. adım; $x=4$"
+],
+"c": 3,
+"a": "$-(x-4)=-x+4$ olduğundan 1. adım yanlıştır. Doğrusu $5x+1=21$ ve $x=4$'tür.",
+"sekil": "<svg viewBox=\"0 0 290 110\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İşlem</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6x − 3 − x − 4 = 21</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5x − 7 = 21</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5x = 28</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x = 28 : 5</text></svg>"
+},
+{
+"id": "7-0649",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir öğrenci $\\dfrac{x}{2}-\\dfrac{x-1}{3}=4$ denklemini tablodaki adımlarla çözüyor. Bu çözüm için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"1. adımda $-2$ yerine $+2$ olmalıdır; $x=22$.",
+"3. adımda $x=24-2$ olmalıdır; $x=22$.",
+"Bütün adımlar doğrudur; $x=26$.",
+"1. adımda $24$ yerine $4$ olmalıdır; $x=6$."
+],
+"c": 0,
+"a": "$6$ ile çarpılınca $3x-2(x-1)=24$, yani $3x-2x+2=24$ olur. Buradan $x=22$ bulunur.",
+"sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adım</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">İşlem</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3x − 2x − 2 = 24</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x − 2 = 24</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x = 26</text></svg>"
+},
+{
+"id": "7-0651",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$5(x-2)+3=5x-\\square$ eşitliği $x$'in her değeri için doğru ise $\\square$ yerine hangi sayı yazılmalıdır?",
+"o": [
+"$10$",
+"$7$",
+"$13$",
+"$-1$"
+],
+"c": 1,
+"a": "Sol yan $5x-10+3=5x-7$ olur. Her $x$ için eşitlik istendiğinden $\\square=7$'dir."
+},
+{
+"id": "7-0654",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Şekilde A, O ve D noktaları aynı doğru üzerindedir. Açı ölçüleri derece cinsinden yazılmıştır. Bu açıların en büyüğü kaç derecedir?",
+"o": [
+"$58$",
+"$168$",
+"$29$",
+"$78$"
+],
+"c": 3,
+"a": "$2x+(x+15)+(3x-9)=180$ olduğundan $x=29$. Açılar $58^\\circ$, $44^\\circ$ ve $78^\\circ$'dir.",
+"sekil": "<svg viewBox=\"0 0 272 155.5\"><line x1=\"24\" y1=\"131.5\" x2=\"248\" y2=\"131.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"131.5\" x2=\"195.3\" y2=\"36.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"131.5\" x2=\"112.7\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 149 131.5 A 13 13 0 0 0 142.9 120.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"158.7\" y=\"122.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><path d=\"M 146.1 115.4 A 19 19 0 0 0 132.1 113\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"141.6\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><path d=\"M 133.3 118.8 A 13 13 0 0 0 123 131.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"115.8\" y=\"119.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\"></text><circle cx=\"136\" cy=\"131.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"126\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text><circle cx=\"248\" cy=\"131.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"195.3\" cy=\"36.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"205.3\" y=\"31.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"112.7\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"102.7\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"24\" cy=\"131.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"185\" y=\"108.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2x</text><text x=\"149.4\" y=\"59.9\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">x+15</text><text x=\"92.5\" y=\"100.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3x−9</text></svg>"
+},
+{
+"id": "7-0655",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Şekildeki ABC üçgeninde $|AB|=|AC|=(2x+1)$ cm ve $|BC|=(x+4)$ cm'dir. Üçgenin çevresi $41$ cm olduğuna göre $|AB|$ kaç santimetredir?",
+"o": [
+"$15$",
+"$7$",
+"$25$",
+"$11$"
+],
+"c": 0,
+"a": "$2(2x+1)+(x+4)=41$ olur. $5x+6=41$, $x=7$ ve $|AB|=15$ cm'dir.",
+"sekil": "<svg viewBox=\"-29 0 260 241.4\"><line x1=\"101\" y1=\"22\" x2=\"24\" y2=\"217.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"217.4\" x2=\"178\" y2=\"217.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"178\" y1=\"217.4\" x2=\"101\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"57.8\" y1=\"117.9\" x2=\"67.2\" y2=\"121.5\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"134.8\" y1=\"121.5\" x2=\"144.2\" y2=\"117.9\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"217.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"231.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"178\" cy=\"217.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"188\" y=\"231.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"101\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"111\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>"
+},
+{
+"id": "7-0658",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir $x$ sayısının $3$ katının $7$ eksiği, aynı sayının $4$ fazlasının $2$ katından büyüktür. Bu durum hangi eşitsizlikle yazılır?",
+"o": [
+"$3x-7>2(x+4)$",
+"$3(x-7)>2(x+4)$",
+"$3x-7\\ge 2(x+4)$",
+"$3x-7>2x+4$"
+],
+"c": 0,
+"a": "Sol nicelik $3x-7$, sağ nicelik $2(x+4)$'tür. 'Büyüktür' sözü $>$ ile yazılır."
+},
+{
+"id": "7-0659",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir araç en çok $1200$ kg yük taşıyor. Araca tablodaki büyük kolilerden $18$ tane yüklendikten sonra $k$ tane de küçük koli yüklenecek. Sınırın aşılmaması koşulu hangisidir?",
+"o": [
+"$18\\cdot 40+15k<1200$",
+"$18\\cdot 40+15k\\ge 1200$",
+"$18+15k\\le 1200$",
+"$18\\cdot 40+15k\\le 1200$"
+],
+"c": 3,
+"a": "Büyük koliler $18\\cdot 40$ kg, küçük koliler $15k$ kg'dir. Toplam en çok $1200$ kg olabilir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Koli</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kütle (kg)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Büyük</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">40</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Küçük</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text></svg>"
+},
+{
+"id": "7-0662",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$2(3-x)>x+18$ eşitsizliğinin çözümü hangisidir?",
+"o": [
+"$x<-6$",
+"$x<-8$",
+"$x>-4$",
+"$x<-4$"
+],
+"c": 3,
+"a": "$6-2x>x+18$ olur. $-3x>12$ ve yön değiştirilerek $x<-4$ bulunur."
+},
+{
+"id": "7-0663",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$7-\\dfrac{x}{2}\\le\\dfrac{x}{4}+1$ eşitsizliğinin çözümü hangisidir?",
+"o": [
+"$x\\ge 2$",
+"$x\\ge 24$",
+"$x\\ge 8$",
+"$x\\le 8$"
+],
+"c": 2,
+"a": "$4$ ile çarpılırsa $28-2x\\le x+4$, yani $-3x\\le -24$ olur. Yön değişir: $x\\ge 8$."
+},
+{
+"id": "7-0665",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir öğrencinin ilk üç sınav puanı $78$, $91$ ve $82$'dir. Dört sınavın aritmetik ortalamasının en az $85$ olması için dördüncü sınavdan en az kaç almalıdır? (Puanlar tam sayıdır.)",
+"o": [
+"$4$",
+"$89$",
+"$85$",
+"$90$"
+],
+"c": 1,
+"a": "$\\dfrac{78+91+82+x}{4}\\ge 85$ ise $251+x\\ge 340$ olur. $x\\ge 89$'dur."
+},
+{
+"id": "7-0666",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Bir oyun salonunda giriş ücreti $65$ TL'dir ve her oyun için ayrıca $18$ TL ödenir. $400$ TL'si olan Arda giriş yaptıktan sonra en çok kaç oyun oynayabilir?",
+"o": [
+"$22$",
+"$18$",
+"$19$",
+"$25$"
+],
+"c": 1,
+"a": "$65+18n\\le 400$ olduğundan $18n\\le 335$ olur. $n$ tam sayı olduğu için en çok $18$'dir."
+},
+{
+"id": "7-0667",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "$900$ L su bulunan bir depodan dakikada hep $35$ L su kullanılıyor. Depoda $200$ L'den az su kalınca uyarı ışığı yanıyor. Işığın yandığı ilk tam dakika sonu kaçıncıdır?",
+"o": [
+"$26$",
+"$21$",
+"$32$",
+"$20$"
+],
+"c": 1,
+"a": "$900-35t<200$ ise $t>20$ olur. İlk tam dakika $21.$ dakikadır."
+},
+{
+"id": "7-0671",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "Zeynep, “$-2x\\le 10$ eşitsizliğinde $-2$'ye bölünce yön değişir, sınır da dahil olmaktan çıkar; çözüm $x>-5$ olur.” diyor. Bu iddia için hangisi doğrudur?",
+"o": [
+"Yön değişmez, sınır dahildir; $x\\le -5$.",
+"Yön değişir, sınır dahildir; $x\\ge 5$.",
+"İddia tümüyle doğrudur; $x>-5$.",
+"Yön değişir ama sınır dahil kalır; $x\\ge -5$."
+],
+"c": 3,
+"a": "Negatif sayıya bölmek yönü çevirir: $\\le$ yerine $\\ge$ gelir, eşitlik kalkmaz. $x\\ge -5$; $x=-5$ için $10\\le 10$ doğrudur."
+},
+{
+"id": "7-0797",
+"konu": "7.7.2",
+"zorluk": 2,
+"s": "A deposunda $78$ L, B deposunda $18$ L su vardır. Depoların her birine dakikada $2$ L su ekleniyor. Kaç dakika sonra A deposundaki su miktarı, B deposundakinin $3$ katı olur?",
+"o": [
+"$12$",
+"$15$",
+"$4$",
+"$6$"
+],
+"c": 3,
+"a": "$t$ dakika sonra $78+2t=3(18+2t)$ olur. $78+2t=54+6t$ ise $4t=24$, $t=6$ bulunur."
+},
+{
+"id": "7-0645",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "Bir bisikletçi birinci gün yolun $\\dfrac14$'ünden $6$ km fazlasını, ikinci gün kalan yolun yarısından $3$ km fazlasını gidiyor. Geriye $12$ km kaldığına göre yolun tamamı kaç kilometredir?",
+"o": [
+"$44$",
+"$36$",
+"$48$",
+"$30$"
+],
+"c": 2,
+"a": "İkinci günün başında $k$ km kaldıysa $\\dfrac{k}{2}-3=12$, $k=30$. Yol $x$ ise $\\dfrac{3x}{4}-6=30$ ve $x=48$ bulunur."
+},
+{
+"id": "7-0646",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "Bir gösteride tablodaki fiyatlarla toplam $120$ bilet satılıyor. Öğrenci biletlerinden gelen para, tam biletlerden gelen paradan $800$ TL fazladır. Toplam bilet geliri kaç TL'dir?",
+"o": [
+"$7800$",
+"$3200$",
+"$7200$",
+"$8400$"
+],
+"c": 2,
+"a": "Tam bilet sayısı $t$ ise $50(120-t)-80t=800$ olur; $t=40$. Gelir $40\\cdot 80+80\\cdot 50=7200$ TL'dir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bilet</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat (TL)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Tam</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">80</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Öğrenci</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text></svg>"
+},
+{
+"id": "7-0652",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "$4(x+1)-x=k\\cdot x+10$ eşitliğini sağlayan hiçbir $x$ değeri yoktur ($k$ bir sayıdır). Aynı $k$ sayısı için $5(x-k)=2x+4k$ denklemini sağlayan $x$ kaçtır?",
+"o": [
+"$15$",
+"$9$",
+"$12$",
+"$5$"
+],
+"c": 1,
+"a": "Sol yan $3x+4$'tür. $k=3$ olursa $4=10$ çelişkisi çıkar, çözüm olmaz. Sonra $5(x-3)=2x+12$, $3x=27$, $x=9$."
+},
+{
+"id": "7-0668",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "İki yazıcının hazırlık süreleri ve bir sayfayı basma süreleri tabloda verilmiştir. En az kaç sayfalık bir işi A yazıcısı, B yazıcısından daha kısa sürede tamamlar?",
+"o": [
+"$36$",
+"$56$",
+"$35$",
+"$8$"
+],
+"c": 0,
+"a": "$90+4n<20+6n$ ise $70<2n$, yani $n>35$ olur. En az $36$ sayfa gerekir.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yazıcı</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hazırlık (sn)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayfa başı (sn)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>"
+},
+{
+"id": "7-0669",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "Dikdörtgen bir bahçenin uzun kenarı kısa kenarından $11$ m fazladır. $3$ m'lik giriş boş bırakılarak çevresine en çok $140$ m tel çekiliyor. Kenarlar metre olarak tam sayı ise bahçenin alanı en çok kaç m$^2$ olur?",
+"o": [
+"$1160$",
+"$1302$",
+"$1230$",
+"$1092$"
+],
+"c": 2,
+"a": "Kısa kenar $k$ ise $4k+22-3\\le 140$, $k\\le 30{,}25$ olur. $k=30$, uzun kenar $41$, alan $1230$ m$^2$'dir."
+},
+{
+"id": "7-0672",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "İki depodaki su tablodaki gibi hep aynı hızla boşaltılıyor. Boşaltma aynı anda başlıyor. M deposunda K deposundakinden en az $35$ L fazla su olduğu ilk tam dakika kaçıncı dakikadır?",
+"o": [
+"$17$",
+"$24$",
+"$32$",
+"$31$"
+],
+"c": 3,
+"a": "$(380-7t)-(500-12t)\\ge 35$ ise $5t\\ge 155$, $t\\ge 31$ olur. O anda iki depoda da su vardır.",
+"sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Depo</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Su (L)</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Dakikada (L)</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">500</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">380</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text></svg>"
+},
+{
+"id": "7-0673",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "I. $4x-1=19$ denkleminin çözümü $x=5$'tir. II. $19<4x-1$ eşitsizliğinin çözümü $x>5$'tir. III. $1-4x<-19$ eşitsizliğinin çözümü $x<5$'tir. Bu ifadelerden hangileri doğrudur?",
+"o": [
+"I ve II",
+"I ve III",
+"Yalnız I",
+"I, II ve III"
+],
+"c": 0,
+"a": "$4x=20$ olduğundan I doğrudur. $20<4x$ ise $x>5$, II doğrudur. $-4x<-20$ ise $x>5$ olur, III yanlıştır."
+},
+{
+"id": "7-0798",
+"konu": "7.7.2",
+"zorluk": 3,
+"s": "Bir kumbarada yalnız $5$ TL'lik ve $10$ TL'lik olmak üzere toplam $24$ banknot vardır. Paraların toplamı $180$ TL'den az olduğuna göre $5$ TL'lik banknot sayısı en az kaçtır?",
+"o": [
+"$12$",
+"$11$",
+"$13$",
+"$19$"
+],
+"c": 2,
+"a": "$10$ TL'lik sayısı $k$ ise $10k+5(24-k)<180$, yani $5k<60$ ve $k<12$ olur. $k$ en çok $11$, $5$ TL'lik sayısı en az $13$'tür."
+}
+]
