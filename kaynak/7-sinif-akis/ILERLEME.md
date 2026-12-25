@@ -3,3 +3,4 @@
 - geometrik-nicelikler-1: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - istatistik: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - donusum: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
+- geometrik-sekiller: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
