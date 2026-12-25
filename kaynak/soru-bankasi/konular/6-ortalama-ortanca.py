@@ -1,6 +1,6 @@
 KONU='6.2.3'; SINIF=6; SIRA=25; TARIH='2026/12'
 BASLIK='6. Sınıf Ortalama, Ortanca ve Tepe Değer Soruları ve Çözümleri'
-ADRES='6 Sinif Ortalama Ortanca Tepe Deger Sorulari'
+ADRES='6 Sinif Ortalama Ortanca Sorulari'
 ETIKET=['6. Sınıf', 'Soru Bankası']
 KART=('Ortalama, ortanca ve tepe değer: 53 soru','6 test, kolaydan zora, çözümlü')
 KONU_ADI='ortalama, ortanca ve tepe değer'

@@ -1,6 +1,6 @@
 KONU='7.5.1'; SINIF=7; SIRA=46; TARIH='2026/12'
 BASLIK='7. Sınıf Kenarortay, Açıortay ve Yükseklik Soruları ve Çözümleri'
-ADRES='7 Sinif Kenarortay Aciortay Yukseklik Sorulari'
+ADRES='7 Sinif Yardimci Elemanlar Sorulari'
 ETIKET=['7. Sınıf', 'Soru Bankası']
 KART=('Kenarortay, açıortay ve yükseklik: 56 soru','6 test, kolaydan zora, çözümlü')
 KONU_ADI='kenarortay, açıortay ve yükseklik'

@@ -1,6 +1,6 @@
 KONU='7.8.3'; SINIF=7; SIRA=53; TARIH='2026/12'
 BASLIK='7. Sınıf Yamuk ve Eşkenar Dörtgenin Alanı Soruları ve Çözümleri'
-ADRES='7 Sinif Yamuk Eskenar Dortgen Alani Sorulari'
+ADRES='7 Sinif Yamuk Eskenar Dortgen Sorulari'
 ETIKET=['7. Sınıf', 'Soru Bankası']
 KART=('Yamuk ve eşkenar dörtgenin alanı: 26 soru','3 test, kolaydan zora, çözümlü')
 KONU_ADI='yamuk ve eşkenar dörtgenin alanı'

@@ -1,6 +1,6 @@
 KONU='6.7.2'; SINIF=6; SIRA=34; TARIH='2026/12'
 BASLIK='6. Sınıf Paralelkenar ve Üçgenin Alanı Soruları ve Çözümleri'
-ADRES='6 Sinif Paralelkenar ve Ucgen Alani Sorulari'
+ADRES='6 Sinif Paralelkenar Ucgen Sorulari'
 ETIKET=['6. Sınıf', 'Soru Bankası']
 KART=('Paralelkenar ve üçgenin alanı: 60 soru','6 test, kolaydan zora, çözümlü')
 KONU_ADI='paralelkenar ve üçgenin alanı'

@@ -1,6 +1,6 @@
 KONU='7.1.4'; SINIF=7; SIRA=38; TARIH='2026/12'
 BASLIK='7. Sınıf Rasyonel Sayılarla İşlemler Soruları ve Çözümleri'
-ADRES='7 Sinif Rasyonel Sayilarla Islemler Sorulari'
+ADRES='7 Sinif Rasyonel Islemler Sorulari'
 ETIKET=['7. Sınıf', 'Soru Bankası']
 KART=('Rasyonel sayılarla işlemler: 37 soru','4 test, kolaydan zora, çözümlü')
 KONU_ADI='rasyonel sayılarla işlemler'
