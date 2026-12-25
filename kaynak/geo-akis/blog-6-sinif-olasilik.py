@@ -163,7 +163,7 @@ for i,n in enumerate([5,3,7,4]):
     o+=''.join(f'<circle cx="{x}" cy="{172-j*25}" r="11" fill="{K if i%2==0 else "#4fb3c4"}"/>' for j in range(n))+tx(x,222,str(i+1),26,KK)
 open(f'{KOK}kaynak/gorsel/cizim/{AD}.svg','w',encoding='utf-8').write(f'<svg viewBox="0 0 350 236" width="420" height="283" font-family="R">{o}</svg>')
 j=KOK+'kaynak/gorsel/konular.json'
-kayit={"ad":AD,"etiket":"6. Sınıf · Matematik","baslik":"Deneysel Olasılık","alt":"<b>Konu Özeti</b> + 20 Yeni Nesil Soru","formul":"göreli sıklık: 4/25 = %16","tema":"lgs"}
+kayit={"ad":AD,"etiket":"6. Sınıf · Matematik","baslik":"Deneysel Olasılık","alt":"<b>Konu Özeti</b> + 20 Yeni Nesil Soru","formul":"göreli sıklık = olay ÷ tekrar","tema":"lgs"}
 with open('/home/claude/is/konular.lock','a') as kilit:
     fcntl.flock(kilit,fcntl.LOCK_EX)
     L=json.load(open(j,encoding='utf-8'))
