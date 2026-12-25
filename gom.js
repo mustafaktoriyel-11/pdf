@@ -214,9 +214,10 @@
     return ul;
   }
   function yeniPdfler(){
-    if(!anaSayfa()||document.getElementById('mf-ypdf'))return;
+    var lgs=location.pathname==='/p/lgs.html';
+    if((!anaSayfa()&&!lgs)||document.getElementById('mf-ypdf'))return;
     /* Yer: temada #mf-yeni-pdf varsa orası; MF temasında "Sınıfına göre konular"ın altı; yoksa yazı listesinin üstü. */
-    var yer=document.getElementById('mf-yeni-pdf'),sonra=yer?null:document.getElementById('mf-siniflar'),
+    var yer=document.getElementById('mf-yeni-pdf'),sonra=yer?null:document.getElementById(lgs?'mf-lgs-siniflar':'mf-siniflar'),
         once=yer||sonra?null:(document.querySelector('.blog-posts')||document.querySelector('#Blog1')||document.querySelector('main'));
     if(!yer&&!sonra&&!once)return;
     stil();
@@ -224,13 +225,14 @@
       var L=yeniKutular(ayni(liste));if(!L.length)return;
       var kut=el('section','mf-ypdf'+(sonra?'':' mf-ypdf-tek'));kut.id='mf-ypdf';kut.setAttribute('aria-labelledby','mf-ypdf-h');
       var bas=el('div','mf-baslik-satir'),h=el('h2','','Son eklenenler');h.id='mf-ypdf-h';bas.appendChild(h);
-      var tum=el('a','','Tümü');tum.href=TABAN;bas.appendChild(tum);kut.appendChild(bas);
+      var tum=el('a','','Tümü');tum.href=TABAN+(lgs?'?s=LGS':'');bas.appendChild(tum);kut.appendChild(bas);
       var ul=kutuListesi(L);
       kut.appendChild(ul);
       if(yer){yer.textContent='';yer.appendChild(kut);}
       else if(sonra){sonra.parentNode.insertBefore(kut,sonra.nextSibling);
         /* MF teması: ana sayfadaki Blogger "Son eklenenler" listesi gizlenir (yalnız PDF listesi yüklenince). */
-        var bl=document.getElementById('icerik');if(bl)bl.style.display='none';}
+        var bl=document.getElementById('icerik');if(bl)bl.style.display='none';
+        var eski=lgs&&document.getElementById('mf-lgs-liste');if(eski)eski.parentNode.style.display='none';}
       else once.parentNode.insertBefore(kut,once);
     }).catch(function(){});
   }
@@ -288,13 +290,34 @@
       });
     }).catch(function(){});
   }
-  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): liste.json'dan sayılır; tema güncellemesi gerekmez. */
+  /* Soru bankası yazılarındaki soru sayısı, yayındaki yazılardan sayılır: her yazı "... N çözümlü soru" diye başlar.
+     Yeni yazı yayımlandıkça toplam kendiliğinden artar. */
+  function bankaSorulari(){
+    var oo=ortaSayfa(),top=0;
+    function al(bas){
+      return fetch('/feeds/posts/summary/-/'+encodeURIComponent('Soru Bankası')+'?alt=json&max-results=150&start-index='+bas)
+      .then(function(r){if(!r.ok)throw new Error('feed');return r.json();})
+      .then(function(j){
+        var E=j.feed.entry||[],hepsi=+((j.feed.openSearch$totalResults||{}).$t||0);
+        E.forEach(function(e){
+          var o=(e.category||[]).some(function(c){return c.term==='LGS'||/^[5-8]\. Sınıf$/.test(c.term);});
+          var m=/([\d.]+) çözümlü soru/.exec(e.summary?e.summary.$t:'');
+          if(m&&o===oo)top+=+m[1].replace(/\./g,'');
+        });
+        return E.length&&bas+E.length<=hepsi?al(bas+E.length):top;
+      });
+    }
+    return al(1);
+  }
+  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): PDF'ler liste.json'dan, çevrim içi sorular soru bankasından sayılır. */
   function sayilar(){
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
+    function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
     yukle().then(function(liste){
       var n={ozet:0,test:0,soru:0};
       ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
-      [].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});
+      yaz(n);
+      return bankaSorulari().then(function(s){n.soru+=s;yaz(n);});
     }).catch(function(){});
   }
   function basla(){
