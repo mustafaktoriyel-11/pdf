@@ -320,15 +320,15 @@
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
     /* Temadaki eski sayı görünmesin: son hesaplanan toplam (ilk ziyarette aşağıdaki değer) hemen yazılır,
        sonra güncel toplam hesaplanıp onun yerine geçer. */
-    /* Ortaokul sayfasında yalnız ortaokul soruları, ana sayfada bütün soruların toplamı yazar. */
-    var oo=ortaSayfa(),ad='mf-soru-'+(oo?'oo':'toplam'),son=0;
+    /* İki ana sayfada da (lise ve ortaokul) bütün soruların toplamı yazar. */
+    var oo=ortaSayfa(),ad='mf-soru-toplam',son=0;
     try{son=+localStorage.getItem(ad)||0;}catch(e){}
-    yaz({soru:son||(oo?1875:7530)});
-    var bankadan=bankaSorulari(!oo);bankadan.catch(function(){});
+    yaz({soru:son||7530});
+    var bankadan=bankaSorulari(true);bankadan.catch(function(){});
     yukle().then(function(liste){
       var n={ozet:0,test:0},soru=0;
       ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
-      (oo?ayni(liste):liste).forEach(function(p){if(p.tur!=='Konu özeti')soru+=p.soru||0;});
+      liste.forEach(function(p){if(p.tur!=='Konu özeti')soru+=p.soru||0;});
       yaz(n);
       return bankadan.then(function(s){yaz({soru:soru+s});try{localStorage.setItem(ad,soru+s);}catch(e){}});
     }).catch(function(){});
