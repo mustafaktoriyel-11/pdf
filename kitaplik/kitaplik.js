@@ -1,6 +1,16 @@
 /* Soru bankası kitaplığı. Sayfadaki bağlantılar (a.kk) kalır; dolap görünümü bunlardan kurulur. Betik çalışmazsa kitap ızgarası görünür. */
 (function(){
 var TABAN='https://pdf.mustafaktoriyel.com/kitaplik/';
+/* kısa sesler: yalnız dokununca çalar; çalamazsa sayfa aynen işler */
+var ses=null,ham={},cozulen={};
+['ac','kapak','kapa'].forEach(function(ad){if(window.fetch)ham[ad]=fetch(TABAN+ad+'.mp3').then(function(r){return r.ok?r.arrayBuffer():null}).catch(function(){return null});});
+function cal(ad,gecikme){
+ try{var C=window.AudioContext||window.webkitAudioContext;if(!C||!ham[ad])return;if(!ses)ses=new C();if(ses.state!=='running')ses.resume();
+  var an=ses.currentTime+(gecikme||0);
+  if(!cozulen[ad])cozulen[ad]=ham[ad].then(function(b){return b&&new Promise(function(t,h){ses.decodeAudioData(b.slice(0),t,h)})});
+  cozulen[ad].then(function(b){if(!b)return;var k=ses.createBufferSource();k.buffer=b;k.connect(ses.destination);k.start(Math.max(an,ses.currentTime));}).catch(function(){});
+ }catch(e){}
+}
 function kur(kok){
  if(kok.getAttribute('data-hazir'))return;kok.setAttribute('data-hazir','1');
  var raf=kok.querySelector('.kt-raf'),kk=[].slice.call(kok.querySelectorAll('a.kk'));if(!raf||!kk.length||!document.body.animate)return;
@@ -48,11 +58,11 @@ function kur(kok){
   requestAnimationFrame(function(){requestAnimationFrame(function(){hepsi.forEach(function(a){a.play();});
    if(acilis)setTimeout(function(){ac.classList.remove('ucus');},toplam*.28);else ac.classList.add('ucus');});});
  }
- d.addEventListener('click',function(){if(oynuyor)return;if(az()){goster(true);return;}oynuyor=true;ucur(true);});
+ d.addEventListener('click',function(){if(oynuyor)return;if(az()){goster(true);return;}oynuyor=true;cal('ac');ucur(true);});
  kapa.addEventListener('click',function(){if(oynuyor)return;if(az()){goster(false);return;}oynuyor=true;
   d.style.cssText='display:block;position:absolute;visibility:hidden;margin:0;width:'+ac.offsetWidth+'px';var kisalma=ac.offsetHeight-d.offsetHeight;d.style.cssText='display:none';
   var sinir=Math.max(0,document.documentElement.scrollHeight-kisalma-innerHeight);
-  if(scrollY>sinir+1){scrollTo({top:sinir,behavior:'smooth'});setTimeout(function(){ucur(false);},420);}else ucur(false);});
+  if(scrollY>sinir+1){scrollTo({top:sinir,behavior:'smooth'});cal('kapa',.42);setTimeout(function(){ucur(false);},420);}else{cal('kapa');ucur(false);}});
  /* kitaba dokununca: ortaya gelir, kapağı açılır, sayfaya gider */
  kk.forEach(function(a){a.addEventListener('click',function(e){
   if(e.ctrlKey||e.metaKey||e.shiftKey||az())return;e.preventDefault();if(mesgul||oynuyor)return;mesgul=true;
@@ -64,6 +74,7 @@ function kur(kok){
   document.body.appendChild(o);document.body.appendChild(k);a.style.visibility='hidden';void k.offsetWidth;
   var s=Math.min(2,innerWidth*.58/r.width);o.style.opacity=1;
   k.style.transform='translate('+(innerWidth/2-r.width*s/2-r.left)+'px,'+((innerHeight-r.height*s)/2-r.top)+'px) scale('+s+')';
+  cal('kapak',.43);
   setTimeout(function(){k.classList.add('ac');},430);
   function sil(){o.remove();k.remove();a.style.visibility='';mesgul=false;}
   setTimeout(function(){location.href=a.href;setTimeout(sil,900);},1250);
