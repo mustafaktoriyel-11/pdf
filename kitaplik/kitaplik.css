@@ -45,3 +45,6 @@ html.mf-oo.mf-gece .mf-kitaplik{--kt-zemin:#0E323B;--kt-kenar:#1D505B;--kt-yazi:
 .mf-kitaplik .ks-sira{border-bottom:7px solid var(--kt-raf)}
 .mf-kitaplik .kt-hucre::after{background:var(--kt-raf);height:7px;bottom:-6px}
 .mf-kitaplik .ks-kapa{border:0;background:var(--kt-dugme);color:#fff}
+/* Temanın düğme kuralları (dokununca turuncu ya da koyu turkuaz) kitaplığa karışmasın */
+.mf-kitaplik .ks-dolap{background:var(--kt-zemin)!important}
+.mf-kitaplik .ks-kapa{background:var(--kt-dugme)!important;color:#fff!important}
