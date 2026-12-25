@@ -17,6 +17,9 @@ for f in glob.glob('kaynak/soru-bankasi/konular/*.py'):
     c=runpy.run_path(f); ad=os.path.basename(f)[:-3]
     if os.path.exists('blogger/yazilar/'+ad.replace('-','-sinif-',1)+'-sorulari.html'): BANKA.setdefault(c['SINIF'],[]).append(([c.get('SIRA',0)]+[int(x) for x in c['KONU'].split('.')],ad,(c['TARIH']+'/'+c['ADRES'].lower().replace(' ','-'),ad)+tuple(c['KART'])))
 BANKA={n:[x[2] for x in sorted(l)] for n,l in BANKA.items()}
+# Yazı kartlarındaki görsel: yazı adresi -> kitap kapağı (gom.js okur)
+import json
+open('kitaplik/kapaklar.json','w',encoding='utf-8').write(json.dumps({f'/{x[0]}.html':x[1] for l in BANKA.values() for x in l},separators=(',',':'),sort_keys=True))
 # Soru bankası kitaplığı: görünüm kitaplik/ klasöründen (pdf.mustafaktoriyel.com), sayfada yalnız bağlantılar durur
 KT='https://pdf.mustafaktoriyel.com/kitaplik/'; KV='1'
 def kitaplik(n):

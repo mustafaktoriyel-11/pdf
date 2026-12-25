@@ -21,6 +21,8 @@
   +'.mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#E2E8FF,#EEF1FD);padding:14px 0 0;align-items:flex-start}html.mf-gece .mf-kart-g.mf-kart-pdf{background:linear-gradient(135deg,#222B63,#1A2150)}'
   +'.mf-kart-g img.mf-kart-kapak{width:62%;max-width:190px;height:auto;aspect-ratio:497/702;object-fit:cover;object-position:top;border-radius:8px 8px 0 0;box-shadow:0 4px 14px rgba(20,27,63,.22)}'
   +'@media(max-width:720px){.mf-kart-g.mf-kart-pdf{padding:8px 0 0}.mf-kart-g img.mf-kart-kapak{width:70%}}'
+  +'a.mf-kart-g.mf-kart-pdf.mf-kart-ktp{display:flex;align-items:center;justify-content:center;padding:0}'
+  +'a.mf-kart-g.mf-kart-ktp img.mf-kart-kapak{width:auto;max-width:92%;height:92%;aspect-ratio:auto;object-fit:contain;border-radius:0;box-shadow:none;background:none}'
   +'.mf-pdf-alt{font-size:13px;color:var(--y2)}'
   +'.mf-pdf-dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}'
   +'.mf-pdf-d{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #1E3BD6;font:700 14px Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#1E3BD6;color:#fff;box-sizing:border-box}'
@@ -279,20 +281,23 @@
     var g=document.querySelectorAll('a.mf-kart-g');if(!g.length)return;
     var bos=[].filter.call(g,function(a){return a.querySelector('.mf-bos')&&!a.querySelector('img');});if(!bos.length)return;
     stil();
-    yukle().then(function(liste){
-      var Y={};
+    /* Soru bankası yazılarının görseli kitaplıktaki cilt kapağıdır. */
+    var kitap=fetch(TABAN+'kitaplik/kapaklar.json').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});
+    Promise.all([yukle(),kitap]).then(function(v){
+      var liste=v[0],Y={};
+      Object.keys(v[1]).forEach(function(y){Y[y]={kapak:'kitaplik/k/'+v[1][y]+'.webp',kitap:1};});
       liste.forEach(function(p){if(!p.yazi||!p.kapak)return;if(!Y[p.yazi]||(Y[p.yazi].tur!=='Konu özeti'&&p.tur==='Konu özeti'))Y[p.yazi]=p;});
       bos.forEach(function(a){
         var y;try{y=new URL(a.href,location.href).pathname;}catch(e){return;}
         var p=Y[y];if(!p)return;
         var im=new Image();im.src=TABAN+p.kapak;im.alt='';im.loading='lazy';im.className='mf-kart-kapak';
-        var b=a.querySelector('.mf-bos');b.parentNode.replaceChild(im,b);a.classList.add('mf-kart-pdf');
+        var b=a.querySelector('.mf-bos');b.parentNode.replaceChild(im,b);a.classList.add('mf-kart-pdf');if(p.kitap)a.classList.add('mf-kart-ktp');
       });
     }).catch(function(){});
   }
   /* Soru bankası yazılarındaki soru sayısı, yayındaki yazılardan sayılır: her yazı "... N çözümlü soru" diye başlar.
      Yeni yazı yayımlandıkça toplam kendiliğinden artar. */
-  function bankaSorulari(){
+  function bankaSorulari(hepsiBirden){
     var oo=ortaSayfa(),top=0;
     function al(bas){
       return fetch('/feeds/posts/summary/-/'+encodeURIComponent('Soru Bankası')+'?alt=json&max-results=150&start-index='+bas)
@@ -302,7 +307,7 @@
         E.forEach(function(e){
           var o=(e.category||[]).some(function(c){return c.term==='LGS'||/^[5-8]\. Sınıf$/.test(c.term);});
           var m=/([\d.]+) çözümlü soru/.exec(e.summary?e.summary.$t:'');
-          if(m&&o===oo)top+=+m[1].replace(/\./g,'');
+          if(m&&(hepsiBirden||o===oo))top+=+m[1].replace(/\./g,'');
         });
         return E.length&&bas+E.length<=hepsi?al(bas+E.length):top;
       });
@@ -313,11 +318,19 @@
   function sayilar(){
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
+    /* Temadaki eski sayı görünmesin: son hesaplanan toplam (ilk ziyarette aşağıdaki değer) hemen yazılır,
+       sonra güncel toplam hesaplanıp onun yerine geçer. */
+    /* İki ana sayfada da (lise ve ortaokul) bütün soruların toplamı yazar. */
+    var oo=ortaSayfa(),ad='mf-soru-toplam',son=0;
+    try{son=+localStorage.getItem(ad)||0;}catch(e){}
+    yaz({soru:son||7530});
+    var bankadan=bankaSorulari(true);bankadan.catch(function(){});
     yukle().then(function(liste){
-      var n={ozet:0,test:0,soru:0};
-      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
+      var n={ozet:0,test:0},soru=0;
+      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
+      liste.forEach(function(p){if(p.tur!=='Konu özeti')soru+=p.soru||0;});
       yaz(n);
-      return bankaSorulari().then(function(s){n.soru+=s;yaz(n);});
+      return bankadan.then(function(s){yaz({soru:soru+s});try{localStorage.setItem(ad,soru+s);}catch(e){}});
     }).catch(function(){});
   }
   function basla(){
