@@ -1,0 +1,666 @@
+<p>8. sınıf olasılık konusundan 66 çözümlü soru, 7 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="8-olasilik" data-zor="Kolay,Kolay,Kolay,Orta,Orta,Orta,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Olasılık, istenen durum sayısının olası bütün durum sayısına bölümüdür.</li>
+<li>Olasılık <span class="m">0</span> ile <span class="m">1</span> arasındadır. İmkânsız olayınki <span class="m">0,</span> kesin olayınki <span class="m">1’dir.</span></li>
+<li>Bu bölme yalnız çıktılar eşit olasılıklıyken yapılır.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s8-0095" data-t="0" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir torbada <span class="m">4</span> sarı, <span class="m">6</span> yeşil ve <span class="m">5</span> beyaz bilye vardır. Torbadan rastgele bir bilye çekiliyor. Her bilye ayrı bir sonuç sayıldığına göre bu deneyin kaç olası durumu vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her bir bilye farklı bir sonuç oluşturduğundan olası durum sayısı <span class="m">4 + 6 + 5 = 15</span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0098" data-t="0" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Düzgün bir zar atıldığında üst yüze gelen sayının <span class="m">6'nın</span> çarpanı olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>2</span><span>3</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6'nın</span> çarpanları <span class="m">1, 2, 3, 6</span> olduğundan uygun durum <span class="m">4,</span> tüm durum <span class="m">6'dır.</span> Olasılık <span class="m"><span class="mfs-k"><span>4</span><span>6</span></span> = <span class="mfs-k"><span>2</span><span>3</span></span></span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0099" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir olayın olma olasılığı <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span> ise bu olayın olmama olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir olayın olma ve olmama olasılıklarının toplamı <span class="m">1'dir.</span> Olmama olasılığı <span class="m">1 − <span class="mfs-k"><span>3</span><span>8</span></span> = <span class="mfs-k"><span>5</span><span>8</span></span></span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0105" data-t="0" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Aşağıdakilerden hangisi bir olayın olasılık değeri OLAMAZ?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir olayın olasılığı <span class="m">0</span> ile <span class="m">1</span> arasındadır (<span class="m">0</span> ve <span class="m">1</span> dahil). <span class="m"><span class="mfs-k"><span>5</span><span>4</span></span> &gt; 1</span> olduğundan olasılık değeri olamaz. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0119" data-t="0" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Haftanın günlerinden biri rastgele seçiliyor. Seçilen günün adında “a” harfi bulunma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>6</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Pazartesi, Salı, Çarşamba, Cuma, Cumartesi ve Pazar günlerinde “a” vardır; yalnız Perşembe'de yoktur. Olasılık <span class="m"><span class="mfs-k"><span>6</span><span>7</span></span>'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0120" data-t="0" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir sınıfta nöbet tutacak bir öğrenci <span class="m">8</span> kişi arasından kura ile belirlenecektir. Her öğrencinin seçilme şansı eşit olduğuna göre Mert'in seçilme olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>7</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eşit şansa sahip <span class="m"><i>n</i></span> durumdan her birinin olasılığı <span class="m"><span class="mfs-k"><span>1</span><span><i>n</i></span></span>'dir.</span> Burada <span class="m"><i>n</i> = 8</span> olduğundan olasılık <span class="m"><span class="mfs-k"><span>1</span><span>8</span></span>'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0121" data-t="0" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Aşağıdaki olaylardan hangisinin olma olasılığı <span class="m">1'dir?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Düzgün bir zar atıldığında <span class="m">7</span> gelmesi</span></button><button type="button" class="mfs-b"><b>B</b><span>Bir madeni para atıldığında yazı gelmesi</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1, 2, 3, 4</span> numaralı kartların bulunduğu torbadan çekilen kartın numarasının <span class="m">5'ten</span> küçük olması</span></button><button type="button" class="mfs-b"><b>D</b><span>Haftanın günlerinden rastgele seçilen günün hafta sonu olması</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Torbadaki tüm kartların numarası <span class="m">5'ten</span> küçüktür; bu kesin olaydır ve olasılığı <span class="m">1'dir.</span> Zar için <span class="m">0,</span> para için <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span>,</span> hafta sonu için <span class="m"><span class="mfs-k"><span>2</span><span>7</span></span></span> bulunur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0096" data-t="0" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki çark <span class="m">8</span> eş dilime ayrılmıştır. Çark çevrilip durduğunda sabit gösterge bir dilimi gösterir. Göstergenin belirli bir dilimi gösterme olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:203px" viewBox="0 0 140 140"><circle cx="70.0" cy="70.0" r="55.0" fill="none" stroke="var(--baslik)" stroke-width="1.5"/><line x1="15.0" y1="70.0" x2="125.0" y2="70.0" stroke="var(--baslik)" stroke-width="1.5"/><line x1="31.1" y1="31.1" x2="108.9" y2="108.9" stroke="var(--baslik)" stroke-width="1.5"/><line x1="70.0" y1="15.0" x2="70.0" y2="125.0" stroke="var(--baslik)" stroke-width="1.5"/><line x1="108.9" y1="31.1" x2="31.1" y2="108.9" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="64.0,3.0 76.0,3.0 70.0,17.0" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dilimler eş olduğundan her dilimin gelme şansı eşittir ve olasılık <span class="m"><span class="mfs-k"><span>1</span><span>8</span></span></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0122" data-t="0" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir torbada <span class="m">2</span> kırmızı, <span class="m">5</span> mavi, <span class="m">3</span> sarı ve <span class="m">4</span> yeşil top vardır. Torbadan rastgele bir top çekildiğinde gelme olasılığı en az olan renk ile en çok olan renk sırasıyla aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Mavi - Kırmızı</span></button><button type="button" class="mfs-b"><b>B</b><span>Sarı - Yeşil</span></button><button type="button" class="mfs-b"><b>C</b><span>Kırmızı - Yeşil</span></button><button type="button" class="mfs-b"><b>D</b><span>Kırmızı - Mavi</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Top sayısı arttıkça o rengin gelme olasılığı artar. En az kırmızı (<span class="m">2),</span> en çok mavi (<span class="m">5)</span> top vardır. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s8-0155" data-t="1" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir kutuda 7 kırmızı kart vardır. Mor kart sayısı kırmızı kart sayısından 5 fazla, yeşil kart sayısı ise mor kart sayısının yarısı kadardır. Kutudan bakmadan bir kart çekilecektir. Bu çekilişin olası durum sayısı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>25</span></button><button type="button" class="mfs-b"><b>B</b><span>31</span></button><button type="button" class="mfs-b"><b>C</b><span>3</span></button><button type="button" class="mfs-b"><b>D</b><span>19</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mor: <span class="m">7 + 5 = 12,</span> yeşil: <span class="m">12 : 2 = 6.</span> Olası durum sayısı kart sayısına eşittir: <span class="m">7 + 12 + 6 = 25.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0203" data-t="1" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir sınıfta <span class="m">14</span> kız ve <span class="m">12</span> erkek öğrenci vardır. Sınıf listesinden bakmadan bir öğrenci seçilecektir. Her öğrenci ayrı bir sonuç olduğuna göre bu seçimin olası durum sayısı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">168</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">26</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her öğrenci ayrı bir sonuçtur: <span class="m">14 + 12 = 26</span> olası durum vardır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0205" data-t="1" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Yüzleri <span class="m">1'den</span> <span class="m">20'ye</span> kadar numaralanmış, yirmi yüzlü düzgün bir zar atılıyor. Üst yüze <span class="m">13</span> gelme olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>19</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>13</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>13</span><span>20</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yirmi yüz eş şanslıdır; her birinin gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>20</span></span>'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0156" data-t="1" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekildeki eş dilimli çark çevrilip kendiliğinden durduğunda ok bir renkte kalacaktır. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="0 0 260 160"><path d="M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><polygon points="74,4 86,4 80,20" fill="var(--baslik)"/><rect x="170" y="50" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="59" font-size="11" text-anchor="start" fill="var(--baslik)">Mavi</text><rect x="170" y="72" width="10" height="10" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="81" font-size="11" text-anchor="start" fill="var(--baslik)">Turuncu</text><rect x="170" y="94" width="10" height="10" fill="var(--dg)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="103" font-size="11" text-anchor="start" fill="var(--baslik)">Yeşil</text><rect x="170" y="116" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="125" font-size="11" text-anchor="start" fill="var(--baslik)">Gri</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Mavide durma olasılığı, gride durma olasılığından daha fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Dört renk olduğu için dört renkte durma olasılıkları eşittir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Turuncuda durma olasılığı, yeşilde durma olasılığından daha fazladır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Yeşilde durma olasılığı, gride durma olasılığından daha fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarkta <span class="m">3</span> mavi, <span class="m">1</span> turuncu, <span class="m">2</span> yeşil ve <span class="m">2</span> gri dilim vardır. Mavi dilim sayısı gri dilim sayısından fazla olduğundan mavide durma olasılığı daha fazladır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0206" data-t="1" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir çekilişte aynı büyüklükteki, farklı numaralı kuponlardan biri rastgele çekilecektir. Her kuponun çekilme şansı eşittir ve belirli bir kuponun çekilme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>24</span></span></span> olduğuna göre çekilişte kaç kupon vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">23</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eş şanslı <span class="m"><i>n</i></span> çıktıda her birinin olasılığı <span class="m"><span class="mfs-k"><span>1</span><span><i>n</i></span></span>'dir;</span> <span class="m"><span class="mfs-k"><span>1</span><span><i>n</i></span></span> = <span class="mfs-k"><span>1</span><span>24</span></span></span> olduğundan <span class="m"><i>n</i> = 24.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0212" data-t="1" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Tabloda bir futbol takımının sezon boyunca oynadığı <span class="m">20</span> maçın sonuçları verilmiştir. Takımın oynadığı maçlardan rastgele seçilen birinin mağlubiyetle sonuçlanmamış olma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sonuç</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Maç sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Galibiyet</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Beraberlik</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Mağlubiyet</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>17</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>17</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>20</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mağlubiyetle bitmeyen maçlar: <span class="m">12 + 5 = 17.</span> Olasılık <span class="m"><span class="mfs-k"><span>17</span><span>20</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0208" data-t="1" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir torbada yalnız <span class="m">5</span> yeşil bilye vardır. Torbadan bakmadan bir bilye çekildiğinde bilyenin yeşil olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Torbada yalnız yeşil bilye olduğundan bu olay kesin olaydır; olasılığı <span class="m"><span class="mfs-k"><span>5</span><span>5</span></span> = 1'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0292" data-t="1" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki <span class="m">12</span> eş dilimli çark çevrilip duruyor ve ok bir dilimi gösteriyor. Hangi rengin gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>3</span></span>'tür?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="0 0 260 160"><path d="M 80 85 L 80 17 A 68 68 0 0 1 114 26.1 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 114 26.1 A 68 68 0 0 1 138.9 51 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 138.9 51 A 68 68 0 0 1 148 85 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 148 85 A 68 68 0 0 1 138.9 119 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 138.9 119 A 68 68 0 0 1 114 143.9 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 114 143.9 A 68 68 0 0 1 80 153 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 80 153 A 68 68 0 0 1 46 143.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 46 143.9 A 68 68 0 0 1 21.1 119 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 21.1 119 A 68 68 0 0 1 12 85 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 12 85 A 68 68 0 0 1 21.1 51 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 21.1 51 A 68 68 0 0 1 46 26.1 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 46 26.1 A 68 68 0 0 1 80 17 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><polygon points="74,4 86,4 80,20" fill="var(--baslik)"/><rect x="170" y="50" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="59" font-size="11" text-anchor="start" fill="var(--baslik)">Mavi</text><rect x="170" y="72" width="10" height="10" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="81" font-size="11" text-anchor="start" fill="var(--baslik)">Turuncu</text><rect x="170" y="94" width="10" height="10" fill="var(--dg)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="103" font-size="11" text-anchor="start" fill="var(--baslik)">Yeşil</text><rect x="170" y="116" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="125" font-size="11" text-anchor="start" fill="var(--baslik)">Gri</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yeşil</span></button><button type="button" class="mfs-b"><b>B</b><span>Turuncu</span></button><button type="button" class="mfs-b"><b>C</b><span>Gri</span></button><button type="button" class="mfs-b"><b>D</b><span>Mavi</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12</span> dilimin <span class="m"><span class="mfs-k"><span>1</span><span>3</span></span>'ü</span> <span class="m">4</span> dilimdir. <span class="m">4</span> dilimi olan renk turuncudur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0211" data-t="1" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">25'e</span> kadar (<span class="m">1</span> ve <span class="m">25</span> dahil) numaralanmış <span class="m">25</span> özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın numarasının tam kare olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>4</span><span>25</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>25</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tam kareler <span class="m">1, 4, 9, 16, 25</span> olup <span class="m">5</span> tanedir. Olasılık <span class="m"><span class="mfs-k"><span>5</span><span>25</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Kolay</span></h3>
+<section class="mfs-q" id="s8-0390" data-t="2" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">PAPATYA kelimesinin her harfi ayrı bir özdeş karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele bir kart çekiliyor. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>A gelme olasılığı, P gelme olasılığından fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Y gelmesi imkânsız olaydır.</span></button><button type="button" class="mfs-b"><b>C</b><span>A gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span>'den</span> fazladır.</span></button><button type="button" class="mfs-b"><b>D</b><span>P gelme olasılığı, T gelme olasılığına eşittir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">7</span> kartın <span class="m">3'ünde</span> A, <span class="m">2'sinde</span> P vardır. <span class="m"><span class="mfs-k"><span>3</span><span>7</span></span> &gt; <span class="mfs-k"><span>2</span><span>7</span></span></span> olduğundan A gelme olasılığı daha fazladır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0416" data-t="2" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">24'e</span> kadar (<span class="m">1</span> ve <span class="m">24</span> dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Karttaki sayının <span class="m">20'nin</span> pozitif bir çarpanı olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>24</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>12</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>24</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">20'nin</span> çarpanları <span class="m">1,</span> <span class="m">2,</span> <span class="m">4,</span> <span class="m">5,</span> <span class="m">10</span> ve <span class="m">20'dir.</span> Olasılık <span class="m"><span class="mfs-k"><span>6</span><span>24</span></span> = <span class="mfs-k"><span>1</span><span>4</span></span></span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0293" data-t="2" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekildeki kareli tahta <span class="m">20</span> eş kareden oluşuyor. Rastgele seçilen bir birim karenin boyalı bölgede olma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:203px" viewBox="0 0 140 108"><polygon points="32,98 98,98 98,76 54,76 54,10 32,10" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="98" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="98" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="98" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="98" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="98" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="98" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="120" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="120" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="120" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="120" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,98 98,98 98,76 54,76 54,10 32,10" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>7</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Boyalı bölge <span class="m">6</span> birim karedir. Olasılık <span class="m"><span class="mfs-k"><span>6</span><span>20</span></span> = <span class="mfs-k"><span>3</span><span>10</span></span></span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0709" data-t="2" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Nisan ayı <span class="m">30</span> gündür. Bu ayın günlerinden biri rastgele seçiliyor. Seçilen günün tarih sayısında <span class="m">2</span> rakamının bulunma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>13</span><span>30</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>10</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2</span> rakamı bulunan günler <span class="m">2,</span> <span class="m">12</span> ve <span class="m">20'den</span> <span class="m">29'a</span> kadar olanlardır; toplam <span class="m">12</span> gün. Olasılık <span class="m"><span class="mfs-k"><span>12</span><span>30</span></span> = <span class="mfs-k"><span>2</span><span>5</span></span></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0387" data-t="2" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki <span class="m">8</span> eş dilimli çark çevrilip durduğunda okun gri OLMAYAN bir dilimi gösterme olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="0 0 260 160"><path d="M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><polygon points="74,4 86,4 80,20" fill="var(--baslik)"/><rect x="170" y="50" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="59" font-size="11" text-anchor="start" fill="var(--baslik)">Gri</text><rect x="170" y="72" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="81" font-size="11" text-anchor="start" fill="var(--baslik)">Mavi</text><rect x="170" y="94" width="10" height="10" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="103" font-size="11" text-anchor="start" fill="var(--baslik)">Turuncu</text><rect x="170" y="116" width="10" height="10" fill="var(--dg)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="125" font-size="11" text-anchor="start" fill="var(--baslik)">Yeşil</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>5</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">8</span> dilimin <span class="m">3'ü</span> gridir, <span class="m">5'i</span> gri değildir. Olasılık <span class="m"><span class="mfs-k"><span>5</span><span>8</span></span>'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0097" data-t="2" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir torbada <span class="m">2</span> kırmızı ve <span class="m">7</span> mavi bilye vardır. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Kırmızı bilye çekme olasılığı, mavi bilye çekme olasılığından daha fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span>İki rengin çekilme olasılığı eşittir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Mavi bilye çekme olasılığı, kırmızı bilye çekme olasılığından daha fazladır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Mavi bilye çekmek imkânsızdır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi bilye sayısı kırmızıdan fazla olduğundan mavi bilye çekme olasılığı daha büyüktür (<span class="m"><span class="mfs-k"><span>7</span><span>9</span></span> &gt; <span class="mfs-k"><span>2</span><span>9</span></span>).</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0518" data-t="2" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekildeki <span class="m">8</span> eş dilimli çarkın her diliminde bir harf yazılıdır. Çark çevrilip durduğunda okun E harfli bir dilimi gösterme olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:232px" viewBox="0 0 160 160"><path d="M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><polygon points="74,4 86,4 80,20" fill="var(--baslik)"/><text x="97.6" y="46.5" font-size="13" text-anchor="middle" fill="var(--baslik)">K</text><text x="122.5" y="71.4" font-size="13" text-anchor="middle" fill="var(--baslik)">E</text><text x="122.5" y="106.6" font-size="13" text-anchor="middle" fill="var(--baslik)">L</text><text x="97.6" y="131.5" font-size="13" text-anchor="middle" fill="var(--baslik)">E</text><text x="62.4" y="131.5" font-size="13" text-anchor="middle" fill="var(--baslik)">B</text><text x="37.5" y="106.6" font-size="13" text-anchor="middle" fill="var(--baslik)">E</text><text x="37.5" y="71.4" font-size="13" text-anchor="middle" fill="var(--baslik)">K</text><text x="62.4" y="46.5" font-size="13" text-anchor="middle" fill="var(--baslik)">S</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">8</span> eş dilimin <span class="m">3'ünde</span> E yazılıdır. Olasılık <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0100" data-t="2" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">20'ye</span> kadar (<span class="m">1</span> ve <span class="m">20</span> dahil) numaralanmış <span class="m">20</span> özdeş kart bir kutuya konuyor. Kutudan rastgele çekilen kartın numarasının <span class="m">4'ün</span> katı olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>10</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4'ün</span> katları <span class="m">4, 8, 12, 16, 20</span> olup <span class="m">5</span> tanedir. Olasılık <span class="m"><span class="mfs-k"><span>5</span><span>20</span></span> = <span class="mfs-k"><span>1</span><span>4</span></span></span> bulunur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0616" data-t="2" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Tabloda bir torbadaki topların sayıları verilmiştir. Torbadan <span class="m">2</span> mor top çıkarıldıktan sonra rastgele bir top çekiliyor. Çekilen topun mor olma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Renk</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Top sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Sarı</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Mor</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>12</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>7</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>7</span><span>12</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5</span> mor, <span class="m">5</span> sarı olmak üzere <span class="m">10</span> top kalır. Olasılık <span class="m"><span class="mfs-k"><span>5</span><span>10</span></span> = <span class="mfs-k"><span>1</span><span>2</span></span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0101" data-t="2" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Aşağıdaki olaylardan hangisinin olma olasılığı <span class="m">0'dır?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Düzgün bir zar atıldığında <span class="m">6'dan</span> küçük gelmesi</span></button><button type="button" class="mfs-b"><b>B</b><span>Düzgün bir zar atıldığında çift sayı gelmesi</span></button><button type="button" class="mfs-b"><b>C</b><span>Düzgün bir zar atıldığında <span class="m">7</span> gelmesi</span></button><button type="button" class="mfs-b"><b>D</b><span>Düzgün bir zar atıldığında <span class="m">1</span> veya <span class="m">6</span> gelmesi</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Zarın yüzlerinde yalnızca <span class="m">1, 2, 3, 4, 5, 6</span> vardır. <span class="m">7</span> gelmesi imkânsız olduğundan olasılığı <span class="m">0'dır;</span> diğer olayların olasılığı sıfırdan büyüktür. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0102" data-t="3" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Aşağıdaki torbalardan hangisinden rastgele bir top çekildiğinde kırmızı top gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span> olur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span> kırmızı, <span class="m">3</span> mavi</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span> kırmızı, <span class="m">6</span> mavi</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span> kırmızı, <span class="m">5</span> mavi</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span> kırmızı, <span class="m">3</span> mavi</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Olasılığın <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span> olması için kırmızı top sayısı toplamın yarısı olmalıdır. Yalnızca <span class="m">3</span> kırmızı, <span class="m">3</span> mavi torbasında <span class="m"><span class="mfs-k"><span>3</span><span>6</span></span> = <span class="mfs-k"><span>1</span><span>2</span></span></span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0104" data-t="3" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">40</span> öğrencinin bulunduğu bir sınıfta <span class="m">18</span> kız öğrenci vardır. Sınıftan rastgele seçilen bir öğrencinin erkek olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>9</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>9</span><span>11</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>11</span><span>20</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Erkek öğrenci sayısı <span class="m">40 − 18 = 22'dir.</span> Olasılık <span class="m"><span class="mfs-k"><span>22</span><span>40</span></span> = <span class="mfs-k"><span>11</span><span>20</span></span></span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0106" data-t="3" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir çarkın <span class="m">5</span> eş diliminden <span class="m">2</span> tanesi mavi, <span class="m">1</span> tanesi sarı ve <span class="m">2</span> tanesi kırmızıdır. Çark çevrildiğinde ok bir dilimde duruyor. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Okun sarıda durma olasılığı en büyüktür.</span></button><button type="button" class="mfs-b"><b>B</b><span>Okun mavi ile kırmızıda durma olasılıkları eşittir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Okun mavide durma olasılığı sarıdan daha azdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Üç rengin olasılığı da eşittir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi ve kırmızı dilimlerin her biri <span class="m">2</span> eş dilimdir; olasılıkları <span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span> ile eşittir. Sarı dilim <span class="m">1</span> tane olduğundan olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>5</span></span>'tir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0124" data-t="3" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir torbada <span class="m">3</span> kırmızı ve <span class="m">5</span> mavi top vardır. Torbaya kaç kırmızı top eklenirse torbadan rastgele çekilen bir topun kırmızı olma olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span> olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>x</i></span> top eklenirse olasılık <span class="m"><span class="mfs-k"><span>3 + <i>x</i></span><span>8 + <i>x</i></span></span> = <span class="mfs-k"><span>1</span><span>2</span></span></span> olur. Buradan <span class="m">6 + 2<i>x</i> = 8 + <i>x</i></span> ve <span class="m"><i>x</i> = 2</span> bulunur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0125" data-t="3" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">30'a</span> kadar (<span class="m">1</span> ve <span class="m">30</span> dahil) numaralanmış <span class="m">30</span> özdeş kart bir kutuya konuluyor. Kutudan rastgele çekilen kartın numarasının asal sayı olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>11</span><span>30</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">30'a</span> kadar asal sayılar <span class="m uz">2, 3, 5, 7, 11, 13, 17, 19, 23, 29</span> olup <span class="m">10</span> tanedir. Olasılık <span class="m"><span class="mfs-k"><span>10</span><span>30</span></span> = <span class="mfs-k"><span>1</span><span>3</span></span>'tür.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0126" data-t="3" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Ali, "Zar atıldığında <span class="m">6</span> gelir ya da gelmez; iki durum olduğu için <span class="m">6</span> gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span>'dir.</span>" demiştir. Ali'nin bu düşüncesi ile ilgili aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ali haklıdır; iki durumdan biri gerçekleşeceği için olasılık <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span>'dir.</span></span></button><button type="button" class="mfs-b"><b>B</b><span>Doğru değer <span class="m"><span class="mfs-k"><span>5</span><span>6</span></span>'dır;</span> çünkü <span class="m">6</span> dışındaki durumlar <span class="m">5</span> tanedir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Doğru değer <span class="m"><span class="mfs-k"><span>1</span><span>5</span></span>'tir;</span> çünkü <span class="m">6</span> dışındaki durumlar <span class="m">5</span> tanedir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Bu iki durum eşit şanslı değildir; <span class="m">6</span> gelme olasılığı <span class="m">6</span> eşit şanslı durumdan biri olduğu için <span class="m"><span class="mfs-k"><span>1</span><span>6</span></span>'dır.</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Olasılığı <span class="m"><span class="mfs-k"><span>1</span><span><i>n</i></span></span></span> olarak bulmak için <span class="m"><i>n</i></span> durumun eşit şansa sahip olması gerekir. “<span class="m">6</span> gelir” ve “gelmez” eşit şanslı değildir; eşit şanslı olan zarın <span class="m">6</span> yüzüdür. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0127" data-t="3" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">MATEMATİK kelimesindeki her harf ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta ünlü harf bulunma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>4</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kelimede <span class="m">9</span> harf vardır; ünlü harfler A, E, A, İ olmak üzere <span class="m">4</span> tanedir. Olasılık <span class="m"><span class="mfs-k"><span>4</span><span>9</span></span>'dur.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0123" data-t="3" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki çark <span class="m">12</span> eş dilime ayrılmıştır. Çark çevrilip durduğunda ok bir dilimi göstermektedir. Buna göre aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><path d="M 62 65 L 62 11 A 54 54 0 0 1 89 18.2 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 89 18.2 A 54 54 0 0 1 108.8 38 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 108.8 38 A 54 54 0 0 1 116 65 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 116 65 A 54 54 0 0 1 108.8 92 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 108.8 92 A 54 54 0 0 1 89 111.8 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 89 111.8 A 54 54 0 0 1 62 119 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 62 119 A 54 54 0 0 1 35 111.8 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 35 111.8 A 54 54 0 0 1 15.2 92 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 15.2 92 A 54 54 0 0 1 8 65 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 8 65 A 54 54 0 0 1 15.2 38 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 15.2 38 A 54 54 0 0 1 35 18.2 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.5"/><path d="M 62 65 L 35 18.2 A 54 54 0 0 1 62 11 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.5"/><polygon points="57,4 67,4 62,14" fill="var(--baslik)" stroke="var(--baslik)" stroke-width="1"/><rect x="135" y="30" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="1"/><text x="150" y="39" font-size="10" text-anchor="start" fill="var(--baslik)">Mavi</text><rect x="135" y="50" width="10" height="10" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1"/><text x="150" y="59" font-size="10" text-anchor="start" fill="var(--baslik)">Turuncu</text><rect x="135" y="70" width="10" height="10" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1"/><text x="150" y="79" font-size="10" text-anchor="start" fill="var(--baslik)">Yeşil</text><rect x="135" y="90" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1"/><text x="150" y="99" font-size="10" text-anchor="start" fill="var(--baslik)">Gri</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Okun mavi dilimde durma olasılığı ile turuncu dilimde durma olasılığı eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Okun yeşil dilimde durma olasılığı, gri dilimde durma olasılığının <span class="m">2</span> katıdır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Okun gri dilimde durma olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>4</span></span>'tür.</span></span></button><button type="button" class="mfs-b"><b>D</b><span>Okun yeşil dilimde durma olasılığı, mavi dilimde durma olasılığından fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi ve turuncu dilimlerin her birinden <span class="m">4</span> tane vardır, olasılıkları <span class="m"><span class="mfs-k"><span>4</span><span>12</span></span></span> ile eşittir. Yeşil <span class="m"><span class="mfs-k"><span>3</span><span>12</span></span>,</span> gri <span class="m"><span class="mfs-k"><span>1</span><span>12</span></span>'dir;</span> diğer ifadeler yanlıştır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0128" data-t="3" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir torbada <span class="m">24</span> top vardır. Torbadan rastgele çekilen bir topun kırmızı olmama olasılığı <span class="m"><span class="mfs-k"><span>5</span><span>8</span></span>'dir.</span> Buna göre torbada kaç kırmızı top vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kırmızı olma olasılığı <span class="m">1 − <span class="mfs-k"><span>5</span><span>8</span></span> = <span class="mfs-k"><span>3</span><span>8</span></span>'dir.</span> Kırmızı top sayısı <span class="m">24 · <span class="mfs-k"><span>3</span><span>8</span></span> = 9</span> bulunur. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0157" data-t="4" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir torbada yalnız renkleri farklı <span class="m">8</span> kırmızı, <span class="m">5</span> mavi ve <span class="m">2</span> yeşil top vardır. Torbadan rastgele bir top çekildiğinde üç rengin de gelme olasılığı eşit olsun isteniyor. Hiç top çıkarılmadan torbaya en az kaç top eklenmelidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üç renkten de eşit sayıda top olmalıdır. Kırmızı <span class="m">8</span> olduğundan <span class="m">8 − 5 = 3</span> mavi ve <span class="m">8 − 2 = 6</span> yeşil eklenir; toplam <span class="m">3 + 6 = 9</span> top. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0204" data-t="4" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir torbada <span class="m">9</span> sarı, <span class="m">5</span> yeşil, <span class="m">9</span> mor ve <span class="m">4</span> beyaz top vardır. Torbadan rastgele bir top çekiliyor. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dört renk olduğundan her rengin gelme olasılığı eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Sarı gelme olasılığı ile mor gelme olasılığı eşittir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Mor gelme olasılığı, diğer renklerin her birinin gelme olasılığından fazladır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Beyaz gelme olasılığı, yeşil gelme olasılığından fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Olasılıklar top sayılarıyla orantılıdır. Sarı ve mor topların sayıları eşit olduğundan olasılıkları eşittir; beyaz (<span class="m">4)</span> yeşilden (<span class="m">5)</span> azdır; mor, sarıdan fazla değildir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0207" data-t="4" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Aşağıdaki deneylerin hangisinde sonuçlar eş şanslı DEĞİLDİR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yarısı mavi, dörtte biri sarı, dörtte biri yeşil olan çarkta okun durduğu rengin gözlenmesi.</span></button><button type="button" class="mfs-b"><b>B</b><span>Düzgün bir zar atılıp üst yüze gelen sayının gözlenmesi.</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1'den</span> <span class="m">10'a</span> kadar numaralı <span class="m">10</span> özdeş karttan birinin çekilip numarasının gözlenmesi.</span></button><button type="button" class="mfs-b"><b>D</b><span>İçinde <span class="m">2</span> kırmızı ve <span class="m">2</span> mavi özdeş top bulunan torbadan çekilen topun renginin gözlenmesi.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarkta mavinin olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>2</span></span>,</span> sarı ve yeşilin her birininki <span class="m"><span class="mfs-k"><span>1</span><span>4</span></span>'tür;</span> sonuçlar eş şanslı değildir. Diğerlerinde her sonucun şansı eşittir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0209" data-t="4" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir olayın olma olasılığı, olmama olasılığının <span class="m">4</span> katıdır. Bu olayın olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Olmama olasılığı <span class="m">1</span> pay ise olma olasılığı <span class="m">4</span> paydır. Toplam <span class="m">5</span> pay <span class="m">1'e</span> eşit olduğundan bir pay <span class="m"><span class="mfs-k"><span>1</span><span>5</span></span>,</span> olma olasılığı <span class="m"><span class="mfs-k"><span>4</span><span>5</span></span>'tir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0210" data-t="4" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir olayın olasılığı <span class="m"><span class="mfs-k"><span><i>x</i></span><span>12</span></span>'dir.</span> Bu olay ne imkânsız ne de kesin bir olay olduğuna göre <span class="m"><i>x</i>'in</span> alabileceği tam sayı değerlerinin sayısı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">11</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">0 &lt; <span class="mfs-k"><span><i>x</i></span><span>12</span></span> &lt; 1</span> olmalıdır; <span class="m"><i>x</i> = 1, 2, …, 11</span> olur, yani <span class="m">11</span> değer. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0213" data-t="4" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir sınıfta <span class="m">12</span> kız ve <span class="m">8</span> erkek öğrenci vardır. Kızların <span class="m">5'i,</span> erkeklerin <span class="m">3'ü</span> gözlük kullanmaktadır. Sınıftan rastgele seçilen bir öğrencinin gözlük kullanmama olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Gözlük kullanmayanlar: <span class="m uz">(12 − 5) + (8 − 3) = 12</span> öğrenci, toplam <span class="m">20.</span> Olasılık <span class="m"><span class="mfs-k"><span>12</span><span>20</span></span> = <span class="mfs-k"><span>3</span><span>5</span></span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0214" data-t="4" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">İki basamaklı her doğal sayı ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta yazan sayının rakamları toplamının <span class="m">9</span> olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>45</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>11</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>9</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki basamaklı <span class="m">90</span> sayı vardır. Rakam toplamı <span class="m">9</span> olanlar: <span class="m uz">18, 27, 36, 45, 54, 63, 72, 81, 90;</span> <span class="m">9</span> tanedir. Olasılık <span class="m"><span class="mfs-k"><span>9</span><span>90</span></span> = <span class="mfs-k"><span>1</span><span>10</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0215" data-t="4" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir sınıfta kız öğrenci sayısı erkek öğrenci sayısından <span class="m">4</span> fazladır. Sınıftan rastgele seçilen bir öğrencinin kız olma olasılığı <span class="m"><span class="mfs-k"><span>7</span><span>12</span></span></span> olduğuna göre sınıfta kaç öğrenci vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Erkek olma olasılığı <span class="m">1 − <span class="mfs-k"><span>7</span><span>12</span></span> = <span class="mfs-k"><span>5</span><span>12</span></span>'dir.</span> Kızlarla erkeklerin farkı sınıfın <span class="m"><span class="mfs-k"><span>2</span><span>12</span></span> = <span class="mfs-k"><span>1</span><span>6</span></span>'sıdır</span> ve <span class="m">4</span> kişidir. Sınıfta <span class="m">4 · 6 = 24</span> öğrenci vardır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0218" data-t="4" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Grafikte bir okuldaki dört <span class="m">8.</span> sınıf şubesinin öğrenci sayıları gösterilmiştir. Bu öğrenciler arasından rastgele seçilen bir öğrencinin <span class="m">8</span>/B şubesinde olma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Şubelerin öğrenci sayısı</text><rect x="36" y="58.8" width="26" height="91.2" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="49" y="55.8" font-size="9" text-anchor="middle" fill="var(--baslik)">24</text><rect x="106" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="119" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">30</text><rect x="176" y="51.2" width="26" height="98.8" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="189" y="48.2" font-size="9" text-anchor="middle" fill="var(--baslik)">26</text><rect x="246" y="74" width="26" height="76" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="259" y="71" font-size="9" text-anchor="middle" fill="var(--baslik)">20</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="49" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">8/A</text><text x="119" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">8/B</text><text x="189" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">8/C</text><text x="259" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">8/D</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>7</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">100</span> öğrenci vardır; <span class="m">8</span>/B'de <span class="m">30</span> öğrenci var. Olasılık <span class="m"><span class="mfs-k"><span>30</span><span>100</span></span> = <span class="mfs-k"><span>3</span><span>10</span></span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0216" data-t="4" data-c="0">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir torbada <span class="m">4</span> sarı ve <span class="m">8</span> mavi top vardır. Torbaya <span class="m">6</span> sarı top eklenirse rastgele çekilen bir topun sarı olma olasılığı ne kadar artar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>2</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Önce <span class="m"><span class="mfs-k"><span>4</span><span>12</span></span> = <span class="mfs-k"><span>1</span><span>3</span></span>;</span> sonra <span class="m"><span class="mfs-k"><span>10</span><span>18</span></span> = <span class="mfs-k"><span>5</span><span>9</span></span>.</span> Artış <span class="m"><span class="mfs-k"><span>5</span><span>9</span></span> − <span class="mfs-k"><span>1</span><span>3</span></span> = <span class="mfs-k"><span>2</span><span>9</span></span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0295" data-t="5" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">30'a</span> kadar numaralanmış kartlardan üzerinde <span class="m">3'ün</span> katı yazanların tümü çıkarılıyor. Kalan kartlardan rastgele biri çekildiğinde üzerindeki sayının <span class="m">4'ün</span> katı olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>7</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>7</span><span>30</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">10</span> kart çıkınca <span class="m">20</span> kart kalır. Kalan <span class="m">4'ün</span> katları <span class="m">4,</span> <span class="m">8,</span> <span class="m">16,</span> <span class="m">20,</span> <span class="m">28'dir:</span> <span class="m"><span class="mfs-k"><span>5</span><span>20</span></span> = <span class="mfs-k"><span>1</span><span>4</span></span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0294" data-t="5" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tabloda bir kutudaki kalemlerin renklerine göre sayıları verilmiştir. Kutudan rastgele alınan bir kalemin mavi olma olasılığı <span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span> olduğuna göre kutuda kaç mavi kalem vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Renk</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sayı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Kırmızı</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Siyah</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Mavi</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">?</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi olmayan <span class="m">15</span> kalem, tüm kalemlerin <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span>'idir.</span> Toplam <span class="m">25,</span> mavi <span class="m">25 − 15 = 10</span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0388" data-t="5" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">40'a</span> kadar (<span class="m">1</span> ve <span class="m">40</span> dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Çekilen karttaki sayının rakamları arasında <span class="m">3</span> bulunma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>13</span><span>40</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>10</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uygun sayılar <span class="m">3,</span> <span class="m">13,</span> <span class="m">23</span> ve <span class="m">30'dan</span> <span class="m">39'a</span> kadar olan <span class="m">10</span> sayıdır: toplam <span class="m">13.</span> Olasılık <span class="m"><span class="mfs-k"><span>13</span><span>40</span></span>'tır.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0389" data-t="5" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir çekilişte <span class="m">40</span> eş bilet vardır. Tabloda hediye kazandıran biletlerin sayıları verilmiştir; kalan biletler boştur. Rastgele çekilen bir biletin hediye kazandırma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Hediye</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bilet sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Kitap</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Kalem</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">10</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Top</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">1</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hediyeli bilet sayısı <span class="m">4 + 10 + 1 = 15'tir.</span> Olasılık <span class="m"><span class="mfs-k"><span>15</span><span>40</span></span> = <span class="mfs-k"><span>3</span><span>8</span></span></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0417" data-t="5" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir kutudaki özdeş kartların üzerinde <span class="m">4,</span> <span class="m">9,</span> <span class="m">10,</span> <span class="m">14,</span> <span class="m">15,</span> <span class="m">21,</span> <span class="m">25</span> ve <span class="m">26</span> sayıları yazılıdır. Rastgele çekilen karttaki sayının <span class="m">35</span> ile aralarında asal olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">35 = 5 · 7'dir.</span> <span class="m">5'e</span> de <span class="m">7'ye</span> de bölünmeyen sayılar <span class="m">4,</span> <span class="m">9</span> ve <span class="m">26'dır.</span> Olasılık <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0519" data-t="5" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Tabloda bir kutudaki düğmelerin renk ve delik sayısına göre dağılımı verilmiştir. Yalnız <span class="m">4</span> delikli düğmeler ayrılıp içlerinden biri rastgele seçiliyor. Seçilen düğmenin siyah olma olasılığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Renk</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">2 delikli</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">4 delikli</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Beyaz</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Siyah</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>8</span><span>15</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>4</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>7</span><span>15</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>4</span><span>15</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4</span> delikli <span class="m">6 + 8 = 14</span> düğme vardır ve <span class="m">8'i</span> siyahtır. Olasılık <span class="m"><span class="mfs-k"><span>8</span><span>14</span></span> = <span class="mfs-k"><span>4</span><span>7</span></span></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0710" data-t="5" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir bilgi yarışmasında <span class="m">40</span> özdeş soru kartından rastgele biri çekildiğinde tarih sorusu gelme olasılığı <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span>'dir.</span> İlk yarışmacı bir tarih kartı çekiyor ve kart geri konmuyor. Sıradaki yarışmacının tarih sorusu çekme olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>13</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>14</span><span>39</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Başta <span class="m">40 · <span class="mfs-k"><span>3</span><span>8</span></span> = 15</span> tarih kartı vardır. Bir tarih kartı çıkınca <span class="m">14</span> tarih kartı ve toplam <span class="m">39</span> kart kalır: <span class="m"><span class="mfs-k"><span>14</span><span>39</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0617" data-t="5" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki <span class="m">12</span> eş dilimli çarkta <span class="m">3</span> dilim mavi, diğerleri gridir. Çark çevrildiğinde mavi gelme olasılığının gri gelme olasılığının <span class="m">2</span> katı olması için kaç gri dilim maviye boyanmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="0 0 260 160"><path d="M 80 85 L 80 17 A 68 68 0 0 1 114 26.1 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 114 26.1 A 68 68 0 0 1 138.9 51 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 138.9 51 A 68 68 0 0 1 148 85 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 148 85 A 68 68 0 0 1 138.9 119 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 138.9 119 A 68 68 0 0 1 114 143.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 114 143.9 A 68 68 0 0 1 80 153 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 80 153 A 68 68 0 0 1 46 143.9 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 46 143.9 A 68 68 0 0 1 21.1 119 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 21.1 119 A 68 68 0 0 1 12 85 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 12 85 A 68 68 0 0 1 21.1 51 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 21.1 51 A 68 68 0 0 1 46 26.1 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><path d="M 80 85 L 46 26.1 A 68 68 0 0 1 80 17 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><polygon points="74,4 86,4 80,20" fill="var(--baslik)"/><rect x="170" y="50" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="59" font-size="11" text-anchor="start" fill="var(--baslik)">Mavi</text><rect x="170" y="72" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="0.8"/><text x="185" y="81" font-size="11" text-anchor="start" fill="var(--baslik)">Gri</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>k</i></span> dilim boyanırsa mavi <span class="m">3 + <i>k</i>,</span> gri <span class="m">9 − <i>k</i></span> olur. Toplam <span class="m">12</span> dilim <span class="m">2 : 1</span> paylaşılınca mavi <span class="m">8,</span> gri <span class="m">4</span> olur; <span class="m">8 − 3 = 5</span> dilim boyanmalıdır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0103" data-t="5" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir torbada <span class="m">3</span> kırmızı ve birkaç mavi top vardır. Torbadan rastgele bir top çekildiğinde kırmızı gelme olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span> olduğuna göre torbada kaç mavi top vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam top sayısı <span class="m"><i>t</i></span> ise <span class="m"><span class="mfs-k"><span>3</span><span><i>t</i></span></span> = <span class="mfs-k"><span>1</span><span>4</span></span></span> olduğundan <span class="m"><i>t</i> = 12</span> bulunur. Mavi top sayısı <span class="m">12 − 3 = 9</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 7 <span>Zor</span></h3>
+<section class="mfs-q" id="s8-0129" data-t="6" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">A torbasında <span class="m">3</span> kırmızı, <span class="m">5</span> mavi; B torbasında <span class="m">5</span> kırmızı, <span class="m">7</span> mavi; C torbasında <span class="m">6</span> kırmızı, <span class="m">10</span> mavi top vardır. Her torbadan rastgele bir top çekildiğinde aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>A torbasında kırmızı gelme olasılığı, B torbasında olandan fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span>B torbasında kırmızı gelme olasılığı, C torbasında olandan azdır.</span></button><button type="button" class="mfs-b"><b>C</b><span>A ve C torbalarında kırmızı gelme olasılıkları eşittir.</span></button><button type="button" class="mfs-b"><b>D</b><span>C torbasında kırmızı gelme olasılığı, A torbasında olandan fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kırmızı gelme olasılıkları A'da <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span>,</span> B'de <span class="m"><span class="mfs-k"><span>5</span><span>12</span></span>,</span> C'de <span class="m"><span class="mfs-k"><span>6</span><span>16</span></span> = <span class="mfs-k"><span>3</span><span>8</span></span>'dir.</span> Buna göre A ile C eşit, B ise daha büyüktür. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0130" data-t="6" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir torbadaki kırmızı top sayısı mavi top sayısının <span class="m">2</span> katıdır. Torbada ayrıca <span class="m">6</span> yeşil top vardır ve rastgele çekilen bir topun mavi olma olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>5</span></span>'tir.</span> Buna göre torbadan rastgele bir top çekildiğinde kırmızı gelme olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>2</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi <span class="m"><i>x</i>,</span> kırmızı <span class="m">2<i>x</i></span> ise <span class="m"><span class="mfs-k"><span><i>x</i></span><span>3<i>x</i> + 6</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span></span> olup <span class="m"><i>x</i> = 3</span> bulunur. Toplam <span class="m">15</span> top, kırmızı <span class="m">6</span> tane olduğundan olasılık <span class="m"><span class="mfs-k"><span>6</span><span>15</span></span> = <span class="mfs-k"><span>2</span><span>5</span></span>'tir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0158" data-t="6" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>11</span></button><button type="button" class="mfs-b"><b>B</b><span>10</span></button><button type="button" class="mfs-b"><b>C</b><span>8</span></button><button type="button" class="mfs-b"><b>D</b><span>9</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı <span class="m">12 − 1 − 2 = 9</span> olur; <span class="m">9 &gt; 2 &gt; 1</span> koşulu sağlanır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0217" data-t="6" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir torbada <span class="m">6</span> kırmızı ve <span class="m">10</span> mavi top vardır. Torbaya <span class="m">4</span> kırmızı top eklenip torbadan bir miktar mavi top çıkarılıyor. Rastgele çekilen bir topun kırmızı olma olasılığı <span class="m"><span class="mfs-k"><span>2</span><span>3</span></span></span> olduğuna göre kaç mavi top çıkarılmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kırmızı <span class="m">10,</span> kalan mavi <span class="m">10 − <i>x</i>:</span> <span class="m"><span class="mfs-k"><span>10</span><span>20 − <i>x</i></span></span> = <span class="mfs-k"><span>2</span><span>3</span></span></span> ise <span class="m">20 − <i>x</i> = 15,</span> <span class="m"><i>x</i> = 5.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0220" data-t="6" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">A çarkı <span class="m">8</span> eş dilime ayrılmış ve dilimlerden <span class="m">3'ü</span> maviye boyanmıştır. B çarkı <span class="m">12</span> eş dilime ayrılmıştır. Her çarkta ok bir dilimde durmaktadır. B çarkından mavi gelme olasılığının A çarkındakinden büyük olması için B çarkında en az kaç dilim maviye boyanmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span><i>k</i></span><span>12</span></span> &gt; <span class="mfs-k"><span>3</span><span>8</span></span></span> ise <span class="m"><i>k</i> &gt; 4,5</span> olmalıdır. <span class="m"><i>k</i> = 4</span> iken <span class="m"><span class="mfs-k"><span>1</span><span>3</span></span> &lt; <span class="mfs-k"><span>3</span><span>8</span></span>;</span> en küçük değer <span class="m">5.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0252" data-t="6" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Üzerinde <span class="m">1'den</span> <span class="m">30'a</span> kadar (<span class="m">1</span> ve <span class="m">30</span> dahil) birer sayı yazan <span class="m">30</span> özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayı <span class="m"><i>n</i></span> ise <span class="m"><span class="mfs-kk"><b>√</b><span>12<i>n</i></span></span></span> ifadesinin bir doğal sayıya eşit olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>30</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>15</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-kk"><b>√</b><span>12<i>n</i></span></span> = 2<span class="mfs-kk"><b>√</b><span>3<i>n</i></span></span>;</span> bu ifadenin doğal sayı olması için <span class="m">3<i>n</i></span> tam kare olmalıdır. <span class="m"><i>n</i> = 3<i>k</i><sup>2</sup></span> biçimindeki sayılar: <span class="m">3, 12, 27.</span> Olasılık <span class="m"><span class="mfs-k"><span>3</span><span>30</span></span> = <span class="mfs-k"><span>1</span><span>10</span></span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0253" data-t="6" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir torbadaki top sayısı, <span class="m">20'den</span> büyük olan ve hem <span class="m">4'e</span> hem <span class="m">6'ya</span> kalansız bölünebilen en küçük sayıdır. Torbadan rastgele çekilen topun kırmızı olma olasılığı <span class="m"><span class="mfs-k"><span>5</span><span>8</span></span>,</span> diğer toplar yeşildir. Torbaya <span class="m">12</span> yeşil top daha eklenirse rastgele çekilen topun kırmızı olma olasılığı kaç olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>7</span><span>12</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>12</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4</span> ve <span class="m">6'nın</span> ortak katları <span class="m">12, 24, …</span> olduğundan <span class="m">20'den</span> büyük en küçük olan <span class="m">24'tür.</span> Kırmızı top: <span class="m">24 · <span class="mfs-k"><span>5</span><span>8</span></span> = 15,</span> yeşil top: <span class="m">9.</span> <span class="m">12</span> yeşil eklenince toplam <span class="m">36</span> top olur ve kırmızı sayısı <span class="m">15</span> kalır: <span class="m"><span class="mfs-k"><span>15</span><span>36</span></span> = <span class="mfs-k"><span>5</span><span>12</span></span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0309" data-t="6" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">1'den</span> <span class="m">30'a</span> kadar numaralanmış kartlardan biri çekiliyor, üzerindeki sayı <span class="m"><i>n</i>'dir.</span> <span class="m"><span class="mfs-kk"><b>√</b><span><i>n</i></span></span>'nin,</span> <span class="m"><i>a</i></span> ve <span class="m"><i>b</i></span> <span class="m">1'den</span> büyük doğal sayılar ve <span class="m"><span class="mfs-kk"><b>√</b><span><i>b</i></span></span></span> irrasyonel olmak üzere <span class="m"><i>a</i><span class="mfs-kk"><b>√</b><span><i>b</i></span></span></span> biçiminde yazılabilme olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>7</span><span>30</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>11</span><span>30</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uygun sayılar <span class="m">8,</span> <span class="m">12,</span> <span class="m">18,</span> <span class="m">20,</span> <span class="m">24,</span> <span class="m">27</span> ve <span class="m">28'dir.</span> Örneğin <span class="m"><span class="mfs-kk"><b>√</b><span>18</span></span> = 3<span class="mfs-kk"><b>√</b><span>2</span></span>.</span> Olasılık <span class="m"><span class="mfs-k"><span>7</span><span>30</span></span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0219" data-t="6" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Grafikte bir yarışmaya katılanların branşlara göre dağılımı merkez açılarıyla gösterilmiştir. Sosyal diliminin açısı yazılmamıştır. Fen branşındakilerin tamamı yarışmadan çekilirse kalan katılımcılardan rastgele seçilen birinin Sosyal branşında olma olasılığı kaç olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 150"><path d="M 75 75 L 75 13 A 62 62 0 0 1 128.7 106 Z" fill="var(--link)" stroke="var(--baslik)" stroke-width="1.2"/><rect x="155" y="34" width="10" height="10" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="170" y="43" font-size="11" text-anchor="start" fill="var(--baslik)">Matematik 120°</text><path d="M 75 75 L 128.7 106 A 62 62 0 0 1 53.8 133.3 Z" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><rect x="155" y="56" width="10" height="10" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><text x="170" y="65" font-size="11" text-anchor="start" fill="var(--baslik)">Fen 80°</text><path d="M 75 75 L 53.8 133.3 A 62 62 0 0 1 21.3 44 Z" fill="var(--dg)" stroke="var(--baslik)" stroke-width="1.2"/><rect x="155" y="78" width="10" height="10" fill="var(--dg)" stroke="var(--baslik)" stroke-width="0.8"/><text x="170" y="87" font-size="11" text-anchor="start" fill="var(--baslik)">Türkçe 100°</text><path d="M 75 75 L 21.3 44 A 62 62 0 0 1 75 13 Z" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><rect x="155" y="100" width="10" height="10" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="0.8"/><text x="170" y="109" font-size="11" text-anchor="start" fill="var(--baslik)">Sosyal</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>3</span><span>11</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>3</span><span>14</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sosyal: <span class="m uz">360 − (120 + 80 + 100)</span> <span class="m">= 60°.</span> Fen çekilince kalanlar <span class="m">360 − 80 = 280°'lik</span> bölüme karşılık gelir. Olasılık <span class="m"><span class="mfs-k"><span>60</span><span>280</span></span> = <span class="mfs-k"><span>3</span><span>14</span></span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0391" data-t="6" data-c="3">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir torbada <span class="m">9</span> beyaz ve <span class="m">15</span> siyah bilye vardır. Torbadan eşit sayıda beyaz ve siyah bilye çıkarılıyor. Kalan bilyelerden rastgele çekilen birinin beyaz olma olasılığı <span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span> oluyor. Her renkten kaçar bilye çıkarılmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her renkten <span class="m"><i>x</i></span> bilye çıkarılsın: <span class="m"><span class="mfs-k"><span>9 − <i>x</i></span><span>24 − 2<i>x</i></span></span> = <span class="mfs-k"><span>1</span><span>4</span></span>.</span> Buradan <span class="m">36 − 4<i>x</i> = 24 − 2<i>x</i></span> ve <span class="m"><i>x</i> = 6</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">66 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/lgs-olasilik-olasi-durumlari-say.html">olasılık konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/8-sinif-matematik.html">8. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
