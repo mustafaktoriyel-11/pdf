@@ -297,7 +297,7 @@
   }
   /* Soru bankası yazılarındaki soru sayısı, yayındaki yazılardan sayılır: her yazı "... N çözümlü soru" diye başlar.
      Yeni yazı yayımlandıkça toplam kendiliğinden artar. */
-  function bankaSorulari(){
+  function bankaSorulari(hepsiBirden){
     var oo=ortaSayfa(),top=0;
     function al(bas){
       return fetch('/feeds/posts/summary/-/'+encodeURIComponent('Soru Bankası')+'?alt=json&max-results=150&start-index='+bas)
@@ -307,7 +307,7 @@
         E.forEach(function(e){
           var o=(e.category||[]).some(function(c){return c.term==='LGS'||/^[5-8]\. Sınıf$/.test(c.term);});
           var m=/([\d.]+) çözümlü soru/.exec(e.summary?e.summary.$t:'');
-          if(m&&o===oo)top+=+m[1].replace(/\./g,'');
+          if(m&&(hepsiBirden||o===oo))top+=+m[1].replace(/\./g,'');
         });
         return E.length&&bas+E.length<=hepsi?al(bas+E.length):top;
       });
@@ -320,13 +320,15 @@
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
     /* Temadaki eski sayı görünmesin: son hesaplanan toplam (ilk ziyarette aşağıdaki değer) hemen yazılır,
        sonra güncel toplam hesaplanıp onun yerine geçer. */
-    var oo=ortaSayfa(),ad='mf-soru-'+(oo?'oo':'lise'),son=0;
+    /* Ortaokul sayfasında yalnız ortaokul soruları, ana sayfada bütün soruların toplamı yazar. */
+    var oo=ortaSayfa(),ad='mf-soru-'+(oo?'oo':'toplam'),son=0;
     try{son=+localStorage.getItem(ad)||0;}catch(e){}
-    yaz({soru:son||(oo?1875:5655)});
-    var bankadan=bankaSorulari();bankadan.catch(function(){});
+    yaz({soru:son||(oo?1875:7530)});
+    var bankadan=bankaSorulari(!oo);bankadan.catch(function(){});
     yukle().then(function(liste){
       var n={ozet:0,test:0},soru=0;
-      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;soru+=p.soru||0;}});
+      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
+      (oo?ayni(liste):liste).forEach(function(p){if(p.tur!=='Konu özeti')soru+=p.soru||0;});
       yaz(n);
       return bankadan.then(function(s){yaz({soru:soru+s});try{localStorage.setItem(ad,soru+s);}catch(e){}});
     }).catch(function(){});
