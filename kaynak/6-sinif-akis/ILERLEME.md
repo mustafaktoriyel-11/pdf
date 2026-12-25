@@ -7,3 +7,4 @@
 - Kesirler ve Ondalık Gösterim: paket bitti, denetim geçti (20/20). Kusur: testte sütun altlarında ve 11-13. sorular arasında boşluk.
 - Cebirsel İfadeler ve Örüntüler: paket bitti, denetim geçti (20/20; 5 soru tekrar nedeniyle değişti). Kusur: özet 3'teki sayı makinesi 5. sınıf testindekine benziyor.
 - Alan ve Çemberin Uzunluğu: paket bitti; ilk denetçinin kör çözümü kanıtsız sayıldı, ayrı kör çözücü 20/20.
+- Geometrik Şekiller: paket bitti, denetim geçti (20/20; 3 soru tekrar, 3 şekil hatası düzeltildi). Kusur: test 2, 18, 19 özetteki sorulara yakın.
