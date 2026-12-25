@@ -26,6 +26,8 @@ SIRA = {
          'Dönüşüm Geometrisi','Geometrik Cisimler'],
  '5. Sınıf': ['Geometrik Şekiller','Doğal Sayılar','Çevre ve Alan','Kesirler ve Yüzde','İstatistiksel Araştırma',
               'Cebirsel Düşünme','Veriden Olasılığa'],
+ '6. Sınıf': ['Çarpanlar ve Katlar','Deneysel Olasılık','Kesirler ve Ondalık Gösterim','İstatistiksel Araştırma',
+              'Geometrik Şekiller','Cebirsel İfadeler ve Örüntüler','Alan ve Çemberin Uzunluğu'],
 }
 
 YAZILI = r'(?:(\d+)\.\s*Dönem\s+)?(\d+)\.\s*Yazılı'

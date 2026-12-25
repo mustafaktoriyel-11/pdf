@@ -4,7 +4,7 @@
   var izgara=document.getElementById('izgara'),bos=document.getElementById('bos'),hata=document.getElementById('hata'),
       ara=document.getElementById('ara'),durum=document.getElementById('durum'),cipler=document.getElementById('cipler');
   var liste=[],filtre='';
-  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf'};
+  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf','6. Sınıf':'6. Sınıf'};
   /* Ortaokul: LGS (8. sınıf) ve sınıf adıyla kayıtlı konular. ?s=LGS hepsini, ?s=5. Sınıf yalnız o sınıfı gösterir. */
   function orta(s){return s==='LGS'||/^[5-8]\. Sınıf$/.test(s);}
   function tr(s){return String(s||'').toLocaleLowerCase('tr');}
