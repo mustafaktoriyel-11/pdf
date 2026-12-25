@@ -39,9 +39,8 @@ Betikler kota harcamaz. Soru listelerini (`/tmp/dene/*.txt`) ana modele okutma.
 ## Blogger yazı açma sınırı
 24 Aralık'ta 6. yazıda 429 (`rateLimitExceeded`) geldi; aynı gün başka oturum da yazı açıyordu. 25 Aralık’ta görüldü: sınır art arda 5’ten çok yazıda çıkıyor; 7-8 dk arayla 4’erli gruplar sorunsuz (`sur.py` böyle yapar). 429 gelirse zorlama: açılanlar kalır, ertesi gün aynı `yayin.py ... --yayinla` komutu açılmış olanları `ATLANDI` diye geçer. O arada sınıf sayfasında ölü kart kalmasın diye açılamayanın `blogger/yazilar/` HTML'ini sil, komutu yalnız açılanlarla çalıştır.
 
-### Bekleyen 13 yazı (25 Aralık 2026)
-Konu dosyaları doldurulmuş ve `dene.py` ile denetlenmiş durumda; yeniden hazırlama, yalnız yayınla (HTML'i `yayin.py` üretir):
-`python3 yayin.py 11-korelasyon-yorumlari 11-logaritmik-fonksiyonlar 11-ustel-logaritmik-problemler 11-bileske-fonksiyon-1 11-bileske-fonksiyon-2 11-fonksiyonlarda-dort-islem-1 11-fonksiyonlarda-dort-islem-2 12-cemberin-analitigi 12-turevin-uygulamalari-1 12-turevin-uygulamalari-2 12-belirsiz-integral 12-belirli-integral-1 12-belirli-integral-2` (önce böyle, sonra `--yayinla`).
+### Bekleyen 13 lise yazısı
+25 Aralık 2026'da tamamı yayınlandı.
 
 ## Modülde de düzeltilecekler (odak deposu, bu işten ayrı)
 - 9-0127, 9-0111, 9-0074, 9-0585: "hangi aralıkta" kökünde birden çok doğru şık var; yeni kökler konu dosyalarındaki `DUZELT`'te.
