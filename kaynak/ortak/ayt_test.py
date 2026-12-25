@@ -201,6 +201,7 @@ class Test:
 CSS = '''
 body{width:185.6mm}
 .baslik-kutusu{margin:0 2px 0 0}
+.baslik-kutusu:not(.kisa){height:auto;min-height:116px;padding-top:6px;padding-bottom:6px}
 .baslik-kutusu .alt span{display:block;white-space:nowrap}
 .baslik-kutusu.uzun{height:auto;min-height:116px;padding-top:6px;padding-bottom:6px}
 .baslik-kutusu.uzun h1{font-size:17.5px;line-height:23px}
@@ -259,7 +260,7 @@ function tasar(el){if(el.scrollWidth>el.clientWidth+1)return true;
   return [].some.call(el.children,function(c){return c.scrollWidth>c.clientWidth+1})}
 sorular.forEach(function(s){var k=s.querySelector('.siklar');
   ['b3','b2','b1'].some(function(c){if(!tasar(k))return true;k.className='siklar '+c;return false})});
-var TAM=975,i=0,ilk=true;
+var TAM=958,i=0,ilk=true;
 while(i<sorular.length){
   var H=TAM-(ilk?bas.getBoundingClientRect().height:0);
   var sayfa=document.createElement('div');sayfa.className='sayfa'+(ilk?'':' yeni');sayfa.style.height=H+'px';kok.appendChild(sayfa);
