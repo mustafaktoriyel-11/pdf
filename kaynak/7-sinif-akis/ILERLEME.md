@@ -5,3 +5,4 @@
 - donusum: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - geometrik-sekiller: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - oran-oranti: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
+- olasilik: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
