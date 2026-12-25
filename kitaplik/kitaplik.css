@@ -32,3 +32,16 @@
 .mf-kitaplik-ac .kapak{position:absolute;top:0;right:0;bottom:0;left:0;transform-origin:left center;transition:transform .7s cubic-bezier(.5,.05,.3,1)}
 .mf-kitaplik-ac .kapak img{position:absolute}
 .mf-kitaplik-ac.ac .kapak{transform:perspective(900px) rotateY(-72deg)}
+
+/* Sitenin görünümü: açık kart, renkli raf, site yazı tipi. Ortaokul turkuaz (html.mf-oo), lise lacivert. */
+.mf-kitaplik{--kt-zemin:#EEF1FD;--kt-kenar:#DCE2FF;--kt-yazi:#141B3F;--kt-raf:#16207A;--kt-dugme:#1E3BD6}
+html.mf-oo .mf-kitaplik{--kt-zemin:#E4F4F7;--kt-kenar:#C4E3E8;--kt-yazi:#00525F;--kt-raf:#007A91;--kt-dugme:#007A91}
+html.mf-gece .mf-kitaplik{--kt-zemin:#1A2150;--kt-kenar:#2A3370;--kt-yazi:#E6EAFB;--kt-raf:#5A6FE0;--kt-dugme:#2346F5}
+html.mf-oo.mf-gece .mf-kitaplik{--kt-zemin:#0E323B;--kt-kenar:#1D505B;--kt-yazi:#E2F4F6;--kt-raf:#0E93A8;--kt-dugme:#007A91}
+.mf-kitaplik>.kt-raf{background:var(--kt-zemin)}
+.mf-kitaplik .ks-dolap,.mf-kitaplik .ks-zemin,.mf-kitaplik .ks-acik.duragan{background:var(--kt-zemin);box-shadow:inset 0 0 0 1.5px var(--kt-kenar)}
+.mf-kitaplik .ks-bas,.mf-kitaplik .ks-bas b{color:var(--kt-yazi);font-family:Roboto,sans-serif}
+.mf-kitaplik .ks-bas b{font-weight:900;font-size:17px}
+.mf-kitaplik .ks-sira{border-bottom:7px solid var(--kt-raf)}
+.mf-kitaplik .kt-hucre::after{background:var(--kt-raf);height:7px;bottom:-6px}
+.mf-kitaplik .ks-kapa{border:0;background:var(--kt-dugme);color:#fff}
