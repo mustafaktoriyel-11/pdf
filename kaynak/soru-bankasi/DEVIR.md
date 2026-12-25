@@ -80,11 +80,11 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 | 16 | 9.6.1 veri-dagilimi 100 (iki sayfa) · 9.6.2 veri-yorumlari 14 (9.6.1'e ekle) | yayında, 25 Aralık |
 | 17 | 10.2.1 + 10.2.2 kategorik-veri 34+20 · 10.4.6 fonksiyon-problemleri 49 · 10.5.1 sayma 59 | yayında, 25 Aralık |
 | 18 | 10.5.2 algoritma 38 · 10.6.1 noktalar-arasi-uzaklik 52 · 10.6.2 dogru-denklemi 34 · 10.7.1 kosullu-olasilik 30 | yayında, 25 Aralık |
-| 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | serpme yayında; korelasyon + logaritmik **hazır, yayın bekliyor** (429) |
-| 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | **hazır, yayın bekliyor** |
-| 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | **hazır, yayın bekliyor** |
-| 22 | 12.5.3 turevin-uygulamalari 92 (iki sayfa) · 12.6.1 belirsiz-integral 62 | **hazır, yayın bekliyor** |
-| 23 | 12.6.2 belirli-integral 110 (iki sayfa) | **hazır, yayın bekliyor** |
+| 19 | 11.1.1 serpme-diyagrami 53 · 11.1.2 korelasyon-yorumlari 40 · 11.4.3 logaritmik-fonksiyonlar 56 | yayında, 25 Aralık |
+| 20 | 11.4.4 ustel-logaritmik-problemler 61 · 11.5.1 bileske-fonksiyon 79 (iki sayfa) | yayında, 25 Aralık |
+| 21 | 11.5.2 fonksiyonlarda-dort-islem 73 (iki sayfa) · 12.7.1 cemberin-analitigi 32 | yayında, 25 Aralık |
+| 22 | 12.5.3 turevin-uygulamalari 92 (iki sayfa) · 12.6.1 belirsiz-integral 62 | yayında, 25 Aralık |
+| 23 | 12.6.2 belirli-integral 110 (iki sayfa) | yayında, 25 Aralık |
 
 Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
 
