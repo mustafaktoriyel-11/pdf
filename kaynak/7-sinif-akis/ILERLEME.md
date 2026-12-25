@@ -7,3 +7,4 @@
 - oran-oranti: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - olasilik: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - cebirsel-dusunme: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
+- geometrik-nicelikler-2: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
