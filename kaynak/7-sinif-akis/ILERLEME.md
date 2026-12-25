@@ -8,3 +8,4 @@
 - olasilik: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - cebirsel-dusunme: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
 - geometrik-nicelikler-2: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20.
+- YAYINDA (25 Ara 2026): 9 konunun PDF'leri sitede, 9 yazı Blogger'da, 7. sınıf sayfası bağlı.
