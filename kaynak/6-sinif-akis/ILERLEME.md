@@ -6,3 +6,4 @@
 - Deneysel Olasılık: paket bitti, denetim geçti (20/20; 15 ve 18 değişti, ana oturum yeniden çözdü). Kusur: yazının iki şekli özetteki modellere benziyor.
 - Kesirler ve Ondalık Gösterim: paket bitti, denetim geçti (20/20). Kusur: testte sütun altlarında ve 11-13. sorular arasında boşluk.
 - Cebirsel İfadeler ve Örüntüler: paket bitti, denetim geçti (20/20; 5 soru tekrar nedeniyle değişti). Kusur: özet 3'teki sayı makinesi 5. sınıf testindekine benziyor.
+- Alan ve Çemberin Uzunluğu: paket bitti; ilk denetçinin kör çözümü kanıtsız sayıldı, ayrı kör çözücü 20/20.
