@@ -1,0 +1,575 @@
+<p>8. sınıf çarpanlar ve katlar konusundan 55 çözümlü soru, 6 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="8-carpanlar-ve-katlar" data-zor="Kolay,Kolay,Orta,Orta,Orta,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>EBOB için ortak asal çarpanların en küçük üslüleri çarpılır.</li>
+<li>EKOK için bütün asal çarpanların en büyük üslüleri çarpılır.</li>
+<li>Bütünü eş parçalara ayırma sorularında genellikle EBOB, yeniden buluşma ve küçük parçalardan bütün kurma sorularında EKOK kullanılır.</li>
+<li>Aralarında asal iki sayının EBOB’u <span class="m">1,</span> EKOK’u çarpımlarıdır.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s8-0001" data-t="0" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">48</span> ve <span class="m">72</span> sayılarının en büyük ortak böleni (EBOB) kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">144</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">48 = 2<sup>4</sup> · 3</span> ve <span class="m">72 = 2<sup>3</sup> · 3<sup>2</sup></span> olduğundan ortak asal çarpanların en küçük kuvvetleri çarpılır: <span class="m">2<sup>3</sup> · 3 = 24.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0004" data-t="0" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(21, 40)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(22, 33)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(26, 39)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(34, 51)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aralarında asal sayıların EBOB'u <span class="m">1</span> olur. <span class="m">EBOB(21, 40) = 1;</span> diğer çiftlerin EBOB'ları sırasıyla <span class="m">11,</span> <span class="m">13</span> ve <span class="m">17'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0005" data-t="0" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">462</span> sayısının farklı asal çarpanlarının toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">23</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">462 = 2 · 3 · 7 · 11</span> olduğundan farklı asal çarpanlar <span class="m">2,</span> <span class="m">3,</span> <span class="m">7</span> ve <span class="m">11'dir.</span> Toplam <span class="m">2 + 3 + 7 + 11 = 23</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0012" data-t="0" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">100'den</span> küçük pozitif tam sayılardan kaç tanesi <span class="m">12'nin</span> katıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12 · 8</span> <span class="m">= 96</span> <span class="m">&lt; 100</span> <span class="m">&lt; 108</span> <span class="m">= 12 · 9</span> olduğundan <span class="m">12, 24, …, 96</span> olmak üzere <span class="m">8</span> tane vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0051" data-t="0" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">150</span> sayısı asal çarpanlarının çarpımı biçiminde <span class="m">2<sup><i>a</i></sup> · 3<sup><i>b</i></sup> · 5<sup><i>c</i></sup></span> olarak yazılıyor. Buna göre <span class="m"><i>a</i> + <i>b</i> + <i>c</i></span> toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">150 = 2 · 3 · 5<sup>2</sup></span> olduğundan <span class="m"><i>a</i> = 1,</span> <span class="m"><i>b</i> = 1,</span> <span class="m"><i>c</i> = 2</span> ve toplam <span class="m">4</span> bulunur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0054" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir okulda <span class="m">60</span> kız ve <span class="m">84</span> erkek öğrenci, her grupta kız sayısı aynı ve erkek sayısı aynı olacak biçimde, kimse açıkta kalmadan en fazla kaç gruba ayrılabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">420</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Grup sayısı <span class="m">60</span> ve <span class="m">84'ün</span> ortak böleni olmalıdır. En fazla grup için <span class="m">EBOB(60, 84) = 12</span> alınır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0058" data-t="0" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Hem <span class="m">12</span> hem de <span class="m">18</span> ile tam bölünebilen en küçük üç basamaklı doğal sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">100</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">108</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">104</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">144</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortak katlar <span class="m">EKOK(12, 18) = 36'nın</span> katlarıdır. <span class="m">36 · 3 = 108</span> ilk üç basamaklı kattır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0059" data-t="0" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">45</span> sayısının pozitif tam sayı çarpanlarının toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">78</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">63</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">45</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">48</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">45'in</span> çarpanları <span class="m">1, 3, 5, 9, 15, 45</span> sayılarıdır. Toplamları <span class="m">78</span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0063" data-t="0" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Aşağıdakilerden hangisi her zaman doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ardışık iki pozitif tam sayı aralarında asaldır.</span></button><button type="button" class="mfs-b"><b>B</b><span>İki asal sayının toplamı asaldır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Aralarında asal iki sayıdan en az biri asaldır.</span></button><button type="button" class="mfs-b"><b>D</b><span>İki çift sayı aralarında asal olabilir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ardışık <span class="m"><i>n</i></span> ve <span class="m"><i>n</i> + 1</span> sayılarının ortak böleni <span class="m">1</span> olduğundan aralarında asaldır. <span class="m">(8, 9)</span> çiftinde ikisi de asal olmadığı gibi <span class="m">3 + 5 = 8</span> asal değildir; çift sayıların ortak böleni en az <span class="m">2'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s8-0131" data-t="1" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir doğal sayının pozitif bölenleri küçükten büyüğe <span class="m uz">1, 2, 3, 4, A, 9, 12, B, 36</span> biçiminde sıralanmıştır. Buna göre <span class="m">A + B</span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>23</span></button><button type="button" class="mfs-b"><b>B</b><span>24</span></button><button type="button" class="mfs-b"><b>C</b><span>30</span></button><button type="button" class="mfs-b"><b>D</b><span>21</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bölenler çiftler hâlinde çarpımı <span class="m">36</span> olacak biçimde eşleşir: <span class="m">4 · 9 = 36</span> ve <span class="m">6 · 6 = 36</span> olduğundan <span class="m">A = 6;</span> <span class="m">2 · 18 = 36</span> olduğundan <span class="m">B = 18.</span> <span class="m">A + B = 24.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0159" data-t="1" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir çarpan ağacında <span class="m">1260</span> sayısı <span class="m">36</span> ile <span class="m"><i>a</i></span> sayılarının çarpımı olarak yazılmıştır. <span class="m">36</span> sayısı da <span class="m">4</span> ile <span class="m"><i>b</i></span> sayılarının çarpımına ayrılmıştır. Buna göre <span class="m"><i>a</i> + <i>b</i></span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">67</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">324</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>a</i> = 1260 ÷ 36 = 35</span> ve <span class="m"><i>b</i> = 36 ÷ 4 = 9</span> bulunur. <span class="m uz"><i>a</i> + <i>b</i> = 35 + 9 = 44.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0163" data-t="1" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">A = 2<sup>3</sup> · 3<sup>2</sup> · 5</span> ve <span class="m">B = 2<sup>2</sup> · 3<sup>4</sup> · 7</span> olduğuna göre <span class="m">A</span> ile <span class="m">B</span> sayılarının EBOB'u kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1260</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">648</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>EBOB için ortak asal çarpanların küçük üslüleri alınır: <span class="m">2<sup>2</sup> · 3<sup>2</sup> = 36.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0167" data-t="1" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Aralarında asal iki doğal sayının EKOK'u <span class="m">210'dur.</span> Sayılardan biri <span class="m">14</span> ise diğeri kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">196</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">224</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aralarında asal sayıların EKOK'u çarpımlarına eşittir. <span class="m">14 · <i>x</i> = 210</span> ise <span class="m"><i>x</i> = 15.</span> (<span class="m">14</span> ve <span class="m">15</span> aralarında asaldır.) <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0276" data-t="1" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir koleksiyoncu pullarını <span class="m">8'erli</span> grupladığında da <span class="m">14'erli</span> grupladığında da hiç pul artmıyor. Pul sayısı <span class="m">100'den</span> fazla ve <span class="m">150'den</span> az olduğuna göre kaç pulu vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">128</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">56</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">112</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">140</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Pul sayısı <span class="m">8</span> ile <span class="m">14'ün</span> ortak katıdır. EKOK <span class="m">56</span> olduğundan aralıktaki tek ortak kat <span class="m">112'dir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0366" data-t="1" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kenar uzunlukları santimetre cinsinden doğal sayı ve alanı <span class="m">54</span> cm<span class="m"><sup>2</sup></span> olan, birbirine eş olmayan kaç farklı dikdörtgen çizilebilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">54</span> <span class="m">= 1 · 54</span> <span class="m">= 2 · 27</span> <span class="m">= 3 · 18</span> <span class="m">= 6 · 9</span> olduğundan <span class="m">4</span> farklı dikdörtgen çizilebilir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0510" data-t="1" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kenarları <span class="m">16</span> cm ve <span class="m">24</span> cm olan dikdörtgen biçimli eş kartlar, döndürülmeden ve boşluksuz yan yana dizilerek bir kare oluşturulacaktır. Bunun için en az kaç kart gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">384</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin kenarı en az EKOK<span class="m">(16, 24) = 48</span> cm'dir. <span class="m">48 : 16 = 3</span> ve <span class="m">48 : 24 = 2</span> olduğundan <span class="m">3 · 2 = 6</span> kart gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0608" data-t="1" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">İki oyuncak robot aynı noktadan aynı yöne yürüyor ve kumda iz bırakıyor. Birinin adımı <span class="m">45</span> cm, diğerinin <span class="m">60</span> cm'dir. <span class="m">900</span> cm'lik yolda, başlangıç dışında kaç yerde iki robotun izi üst üste gelir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İzler <span class="m">45</span> ile <span class="m">60'ın</span> EKOK'u olan <span class="m">180</span> cm'de bir çakışır. <span class="m">900 ÷ 180 = 5.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0702" data-t="1" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir oyuncak tasarımcısı, <span class="m">24</span> dişli bir çarkın yanına, diş sayısı <span class="m">24</span> ile aralarında asal olan ikinci bir çark takmak istiyor. İkinci çarkın diş sayısı aşağıdakilerden hangisi olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">32</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">27</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">39</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aralarında asal sayıların <span class="m">1'den</span> başka ortak pozitif böleni yoktur. <span class="m">24 = 2<sup>3</sup> · 3</span> olduğundan diş sayısı <span class="m">2'ye</span> ve <span class="m">3'e</span> bölünmemelidir. <span class="m">35 = 5 · 7</span> bu koşulu sağlar. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0002" data-t="2" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir durakta A hattı <span class="m">12</span> dakikada bir, B hattı <span class="m">18</span> dakikada bir hareket etmektedir. İkisi saat 08.00'de birlikte hareket ettiğine göre bir sonraki birlikte hareket saati kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>08.30</span></button><button type="button" class="mfs-b"><b>B</b><span>08.06</span></button><button type="button" class="mfs-b"><b>C</b><span>09.00</span></button><button type="button" class="mfs-b"><b>D</b><span>08.36</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12</span> ve <span class="m">18'in</span> EKOK'u <span class="m">36</span> olduğundan iki hat <span class="m">36</span> dakika sonra, yani 08.36'da yeniden birlikte hareket eder. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0003" data-t="2" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Uzunlukları <span class="m">84</span> cm ve <span class="m">126</span> cm olan iki ip, hiç artmayacak ve parça boyları eşit olacak biçimde kesiliyor. Parça boyu en büyük olacaksa toplam kaç parça elde edilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">42</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Parça boyu <span class="m">EBOB(84, 126) = 42</span> cm olur. Parça sayısı <span class="m">84 ÷ 42 + 126 ÷ 42</span> <span class="m">= 2 + 3</span> <span class="m">= 5</span> bulunur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0006" data-t="2" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">72</span> sayısının pozitif tam bölenlerinin sayısı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">72 = 2<sup>3</sup> · 3<sup>2</sup></span> olduğundan bölen sayısı <span class="m">(3 + 1)(2 + 1) = 12</span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0010" data-t="2" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">2<sup><i>a</i></sup> · 3</span> biçimindeki bir doğal sayının tam <span class="m">12</span> pozitif böleni vardır. Buna göre <span class="m"><i>a</i></span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bölen sayısı <span class="m">(<i>a</i> + 1)(1 + 1) = 12</span> olmalıdır. Buradan <span class="m"><i>a</i> + 1 = 6</span> ve <span class="m"><i>a</i> = 5</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0052" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">36</span> ve <span class="m">48</span> sayılarını birlikte tam bölen kaç farklı pozitif tam sayı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortak bölenler EBOB olan <span class="m">12'nin</span> bölenleridir: <span class="m">1, 2, 3, 4, 6, 12.</span> Toplam <span class="m">6</span> tanedir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0053" data-t="2" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">İki koşucu aynı çizgiden aynı anda ve aynı yöne doğru pistte koşmaya başlıyor. Biri bir turu <span class="m">40</span> saniyede, diğeri <span class="m">60</span> saniyede tamamlıyor. İkisi çizgide ilk kez yeniden yan yana kaç dakika sonra bulunur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">EKOK(40, 60) = 120</span> saniyedir. <span class="m">120 ÷ 60 = 2</span> dakika sonra çizgide yeniden buluşurlar. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0055" data-t="2" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m">10</span> ile <span class="m">20</span> arasındaki (<span class="m">10</span> ve <span class="m">20</span> dahil) kaç doğal sayı <span class="m">24</span> ile aralarında asaldır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">24 = 2<sup>3</sup> · 3</span> olduğundan <span class="m">2</span> ve <span class="m">3</span> ile bölünmeyen sayılar aranır: <span class="m">11, 13, 17, 19.</span> Toplam <span class="m">4</span> sayı vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0056" data-t="2" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">İki doğal sayının çarpımı <span class="m">1200,</span> EBOB'u <span class="m">10'dur.</span> Bu sayıların EKOK'u kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1190</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">120</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">EBOB · EKOK =</span> sayıların çarpımı olduğundan <span class="m">10 · EKOK = 1200</span> ve <span class="m">EKOK = 120</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0057" data-t="2" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Üç arkadaş okul kütüphanesinde sırasıyla <span class="m">4,</span> <span class="m">6</span> ve <span class="m">9</span> günde bir nöbet tutuyor. Pazartesi günü üçü birlikte nöbet tuttuğuna göre bir sonraki birlikte nöbetleri hangi güne denk gelir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Pazartesi</span></button><button type="button" class="mfs-b"><b>B</b><span>Çarşamba</span></button><button type="button" class="mfs-b"><b>C</b><span>Salı</span></button><button type="button" class="mfs-b"><b>D</b><span>Perşembe</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">EKOK(4, 6, 9) = 36</span> gündür. <span class="m">36 = 5 · 7 + 1</span> olduğundan Pazartesi'den <span class="m">1</span> gün sonrası, yani Salı olur. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0062" data-t="3" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir terminalden <span class="m">15</span> dakikada bir ve <span class="m">20</span> dakikada bir iki hat otobüsü kalkıyor. İki otobüs saat <span class="m">09.00'da</span> birlikte kalktığına göre <span class="m">09.00</span> ile <span class="m">12.00</span> arasında (<span class="m">09.00</span> ve <span class="m">12.00</span> dahil) kaç kez birlikte kalkarlar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">EKOK(15, 20) = 60</span> dakikadır. Birlikte kalkış saatleri <span class="m">09.00,</span> <span class="m">10.00,</span> <span class="m">11.00</span> ve <span class="m">12.00</span> olduğundan <span class="m">4</span> kez kalkarlar. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0132" data-t="3" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Birbirini döndüren iki dişli çarktan birinde <span class="m">12,</span> diğerinde <span class="m">18</span> diş vardır. Başlangıçta iki çarktan birer diş işaretleniyor ve bu dişler birbirine değiyor. İşaretli dişler ilk kez yeniden birbirine değdiğinde <span class="m">18</span> dişli çark kaç tur atmış olur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>2 tur</span></button><button type="button" class="mfs-b"><b>B</b><span>3 tur</span></button><button type="button" class="mfs-b"><b>C</b><span>6 tur</span></button><button type="button" class="mfs-b"><b>D</b><span>36 tur</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İşaretli dişler yeniden karşılaşana kadar geçen diş sayısı <span class="m">12</span> ve <span class="m">18'in</span> ortak katı olmalı; ilk kez için en küçüğü <span class="m">36'dır.</span> <span class="m">18</span> dişli çark <span class="m">36 ÷ 18 = 2</span> tur atar. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0133" data-t="3" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m"><i>a</i></span> iki basamaklı bir doğal sayı ve <span class="m"><i>a</i> &lt; 50'dir.</span> <span class="m"><i>a</i></span> ile <span class="m">10</span> aralarında asaldır, <span class="m"><i>a</i></span> ile <span class="m">21</span> ise aralarında asal DEĞİLDİR. Bu koşullara uyan kaç farklı <span class="m"><i>a</i></span> sayısı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">10 = 2 · 5</span> olduğundan <span class="m"><i>a</i>,</span> <span class="m">2'ye</span> ve <span class="m">5'e</span> bölünmez. <span class="m">21 = 3 · 7</span> olduğundan <span class="m"><i>a</i>,</span> <span class="m">3'e</span> ya da <span class="m">7'ye</span> bölünür. Bu sayılar <span class="m">21, 27, 33, 39, 49'dur;</span> <span class="m">5</span> tanedir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0160" data-t="3" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">12 · 18 · 20</span> çarpımı asal çarpanlarına ayrılıp <span class="m">2<sup><i>a</i></sup> · 3<sup><i>b</i></sup> · 5<sup><i>c</i></sup></span> biçiminde yazılıyor. Buna göre <span class="m"><i>a</i> + <i>b</i> + <i>c</i></span> toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12 = 2<sup>2</sup> · 3,</span> <span class="m">18 = 2 · 3<sup>2</sup>,</span> <span class="m">20 = 2<sup>2</sup> · 5.</span> Çarpımda <span class="m">2<sup>5</sup> · 3<sup>3</sup> · 5<sup>1</sup></span> olur. <span class="m"><i>a</i> + <i>b</i> + <i>c</i></span> <span class="m">= 5 + 3 + 1</span> <span class="m">= 9.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0161" data-t="3" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Çarpımları <span class="m">144</span> ve toplamları <span class="m">30</span> olan iki pozitif tam sayının farkı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarpımı <span class="m">144</span> olan çiftler arasında <span class="m">(4, 36),</span> <span class="m">(6, 24),</span> <span class="m">(8, 18)</span> ve <span class="m">(9, 16)</span> vardır; toplamları <span class="m">40,</span> <span class="m">30,</span> <span class="m">26</span> ve <span class="m">25'tir.</span> Toplamı <span class="m">30</span> olan çift <span class="m">(6, 24)</span> olduğundan fark <span class="m">24 − 6 = 18'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0165" data-t="3" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir yol <span class="m">A'dan</span> <span class="m">B'ye</span> <span class="m">156</span> m, <span class="m">B'den</span> <span class="m">C'ye</span> <span class="m">234</span> m uzunluğundadır. <span class="m">A,</span> <span class="m">B</span> ve <span class="m">C</span> noktalarına birer direk gelecek ve ardışık direklerin arası yol boyunca hep eşit olacaktır. Bu iş için en az kaç direk gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">11</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En az direk için aralık en büyük olmalıdır: EBOB<span class="m">(156, 234) = 78</span> m. Aralık sayısı <span class="m">156 : 78 + 234 : 78</span> <span class="m">= 2 + 3</span> <span class="m">= 5'tir.</span> Direk sayısı aralık sayısından <span class="m">1</span> fazladır: <span class="m">6.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0243" data-t="3" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Üzerinde <span class="m">1'den</span> <span class="m">30'a</span> kadar birer sayı yazan <span class="m">30</span> özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayının <span class="m">30</span> ile aralarında asal olma olasılığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>15</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>30</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>11</span><span>30</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">30 = 2 · 3 · 5</span> olduğundan <span class="m">2,</span> <span class="m">3</span> ya da <span class="m">5'e</span> bölünmeyen sayılar aranır: <span class="m uz">1, 7, 11, 13, 17, 19, 23, 29</span> (<span class="m">8</span> sayı). Olasılık <span class="m"><span class="mfs-k"><span>8</span><span>30</span></span> = <span class="mfs-k"><span>4</span><span>15</span></span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0164" data-t="3" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda <span class="m">72</span> ve <span class="m">60</span> sayılarının EKOK'unu bulmak için yapılan asal çarpan algoritmasının ilk satırları verilmiştir. Algoritma iki sayı da <span class="m">1</span> olana dek aynı biçimde sürdürülüyor. Buna göre bulunan EKOK kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sayı 1</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sayı 2</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bölen</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">72</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">60</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">36</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">30</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">18</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">15</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">?</text><text x="51.7" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="145" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="238.3" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">360</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">180</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">540</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6 ÷ ? = 3</span> olduğundan <span class="m">? = 2.</span> Bölenler sırasıyla <span class="m">2, 2, 3, 2, 3, 5</span> olur (son iki satır: <span class="m">3 ÷ 3 = 1,</span> <span class="m">5 ÷ 5 = 1).</span> EKOK <span class="m uz">= 2 · 2 · 3 · 2 · 3 · 5</span> <span class="m">= 360.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0244" data-t="3" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">12<sup>3</sup></span> ve <span class="m">18<sup>2</sup></span> sayılarının en büyük ortak böleni kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>324</span></button><button type="button" class="mfs-b"><b>B</b><span>36</span></button><button type="button" class="mfs-b"><b>C</b><span>5184</span></button><button type="button" class="mfs-b"><b>D</b><span>108</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12<sup>3</sup></span> <span class="m">= (2<sup>2</sup> · 3)<sup>3</sup></span> <span class="m">= 2<sup>6</sup> · 3<sup>3</sup></span> ve <span class="m">18<sup>2</sup></span> <span class="m">= (2 · 3<sup>2</sup>)<sup>2</sup></span> <span class="m">= 2<sup>2</sup> · 3<sup>4</sup>.</span> EBOB için ortak asal çarpanların küçük üsleri alınır: <span class="m uz">2<sup>2</sup> · 3<sup>3</sup> = 4 · 27 = 108.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s8-0277" data-t="4" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir mağazanın açılışında gelen her <span class="m">12.</span> müşteriye kalem, her <span class="m">15.</span> müşteriye defter hediye ediliyor. İlk <span class="m">200</span> müşteriden kaç tanesi hem kalem hem defter almıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">66</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">29</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İkisini birden alanların sırası <span class="m">12</span> ile <span class="m">15'in</span> ortak katıdır. EKOK <span class="m">60</span> olduğundan <span class="m">60.,</span> <span class="m">120.</span> ve <span class="m">180.</span> müşteriler, yani <span class="m">3</span> kişi. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0367" data-t="4" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m"><i>a</i>,</span> <span class="m"><i>b</i></span> ve <span class="m"><i>c</i></span> birbirinden farklı asal sayılardır. <span class="m">1400 = <i>a</i><sup>3</sup> · <i>b</i><sup>2</sup> · <i>c</i></span> olduğuna göre <span class="m"><i>a</i> + <i>b</i> · <i>c</i></span> işleminin sonucu kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">19</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">37</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">17</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">49</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1400 = 2<sup>3</sup> · 5<sup>2</sup> · 7</span> olduğundan <span class="m"><i>a</i> = 2,</span> <span class="m"><i>b</i> = 5,</span> <span class="m"><i>c</i> = 7'dir.</span> <span class="m"><i>a</i> + <i>b</i> · <i>c</i></span> <span class="m">= 2 + 35</span> <span class="m">= 37.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0368" data-t="4" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kalınlığı <span class="m">18</span> mm olan dergiler bir yığın, kalınlığı <span class="m">24</span> mm olan ansiklopediler ayrı bir yığın yapılacak şekilde üst üste konuyor. İki yığının yüksekliği eşit ve <span class="m">30</span> cm'den fazla olacaktır. Bu iş için toplam en az kaç yayın gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">42</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">18</span> ile <span class="m">24'ün</span> EKOK'u <span class="m">72'dir.</span> <span class="m">300</span> mm'den büyük en küçük kat <span class="m">360</span> mm'dir. <span class="m">360 ÷ 18 = 20,</span> <span class="m">360 ÷ 24 = 15;</span> toplam <span class="m">35.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0370" data-t="4" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Üzerlerinde <span class="m">14,</span> <span class="m">15,</span> <span class="m">27</span> ve <span class="m">35</span> yazan dört karttan ikisi seçilecektir. Kartlardaki sayılar aralarında asal olacak biçimde kaç farklı kart ikilisi seçilebilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aralarında asal ikililer: <span class="m">14</span> ile <span class="m">15,</span> <span class="m">14</span> ile <span class="m">27,</span> <span class="m">27</span> ile <span class="m">35.</span> Diğer ikililerin <span class="m">1'den</span> büyük ortak böleni vardır. Sonuç <span class="m">3'tür.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0511" data-t="4" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir öğretmen <span class="m">178</span> cevizi ve <span class="m">125</span> fındığı öğrencilerine paylaştırıyor. Her öğrenci eşit sayıda ceviz ve eşit sayıda fındık alınca <span class="m">10</span> ceviz ile <span class="m">5</span> fındık artıyor. Öğrenci sayısı en fazla kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dağıtılan ceviz <span class="m">168,</span> fındık <span class="m">120</span> tanedir. EBOB<span class="m">(168, 120) = 24'tür</span> ve <span class="m">24,</span> artan sayılardan büyüktür. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0703" data-t="4" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">240</span> cm'lik bir şeritte başlangıç noktasından (<span class="m">0</span> cm) itibaren her <span class="m">8</span> cm'de bir ve yine <span class="m">0'dan</span> itibaren her <span class="m">14</span> cm'de bir işaret konacaktır. Aynı yere gelen iki işaret tek işaret sayılıyor. Şerit üzerinde kaç farklı yer işaretlenmiş olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">43</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">49</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">39</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">8</span> cm'lik işaretler <span class="m">31</span> tane, <span class="m">14</span> cm'lik işaretler <span class="m">18</span> tanedir. EKOK<span class="m">(8, 14) = 56</span> olduğundan <span class="m">0, 56, 112, 168</span> ve <span class="m">224'te</span> çakışırlar. <span class="m">31 + 18 − 5 = 44</span> yer işaretlenir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0007" data-t="4" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">İki doğal sayının EBOB'u <span class="m">6,</span> EKOK'u <span class="m">90'dır.</span> Sayılardan biri <span class="m">18</span> ise diğeri kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">45</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki sayının çarpımı EBOB ile EKOK'un çarpımına eşittir: <span class="m">18 · <i>x</i> = 6 · 90</span> ise <span class="m"><i>x</i> = 30</span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0008" data-t="4" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Üç lamba sırasıyla <span class="m">6,</span> <span class="m">8</span> ve <span class="m">12</span> saniyede bir yanmaktadır. Üçü birlikte yandıktan sonraki <span class="m">2</span> dakika içinde (<span class="m">120.</span> saniye dahil) kaç kez daha birlikte yanar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">EKOK(6, 8, 12) = 24</span> saniyedir. <span class="m">120 ÷ 24 = 5</span> olduğundan <span class="m">5</span> kez daha birlikte yanar. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0011" data-t="4" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">4'e</span> bölündüğünde <span class="m">3,</span> <span class="m">6'ya</span> bölündüğünde <span class="m">5,</span> <span class="m">10'a</span> bölündüğünde <span class="m">9</span> kalanını veren en küçük pozitif doğal sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">61</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">59</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">29</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her bölmede kalan, bölenden <span class="m">1</span> eksiktir; yani <span class="m"><i>x</i> + 1</span> sayısı <span class="m">4,</span> <span class="m">6</span> ve <span class="m">10'a</span> bölünür. EKOK <span class="m">60</span> olduğundan en küçük <span class="m"><i>x</i> = 59</span> bulunur. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s8-0013" data-t="5" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">1</span> ile <span class="m">18</span> arasında (<span class="m">1</span> ve <span class="m">18</span> dahil) <span class="m">18</span> ile aralarında asal olan kaç sayı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">18 = 2 · 3<sup>2</sup></span> olduğundan <span class="m">2</span> ve <span class="m">3'e</span> bölünmeyenler aranır: <span class="m">1, 5, 7, 11, 13, 17</span> olmak üzere <span class="m">6</span> sayı vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0060" data-t="5" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Çarpımları <span class="m">91</span> olan ve her ikisi de <span class="m">1'den</span> büyük iki doğal sayı aralarında asaldır. Bu sayıların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">92</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">20</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">91 = 7 · 13</span> olduğundan sayılar <span class="m">7</span> ve <span class="m">13'tür.</span> İkisi de asal olduğu için aralarında asaldır. Toplam <span class="m">20</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0061" data-t="5" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir kırtasiyede <span class="m">36</span> kalem, <span class="m">54</span> silgi ve <span class="m">90</span> defter vardır. Hiçbir ürün artmayacak ve her pakette üç ürün çeşidinden de aynı sayıda bulunacak biçimde en fazla sayıda özdeş paket hazırlanıyor. Bir pakette toplam kaç ürün vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">EBOB(36, 54, 90) = 18</span> paket yapılır. Bir pakette <span class="m">2</span> kalem, <span class="m">3</span> silgi, <span class="m">5</span> defter olduğundan toplam <span class="m">10</span> ürün vardır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0134" data-t="5" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">A</span> makinesi her <span class="m">12</span> dakikada, <span class="m">B</span> makinesi her <span class="m">18</span> dakikada bir sinyal verir. Belirli bir anda <span class="m">A'nın</span> son sinyalinin üzerinden <span class="m">4</span> dakika, <span class="m">B'nin</span> son sinyalinin üzerinden <span class="m">10</span> dakika geçmiştir. Bu andan itibaren <span class="m">100</span> dakika içinde (<span class="m">100.</span> dakika dahil) iki makine kaç kez aynı anda sinyal verir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>4</span></button><button type="button" class="mfs-b"><b>B</b><span>3</span></button><button type="button" class="mfs-b"><b>C</b><span>2</span></button><button type="button" class="mfs-b"><b>D</b><span>5</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">A</span> <span class="m">12 − 4 = 8,</span> <span class="m">B</span> <span class="m">18 − 10 = 8</span> dakika sonra sinyal verir; ilk ortak sinyal <span class="m">8.</span> dakikadadır. Sonra ortak sinyaller <span class="m">12</span> ve <span class="m">18'in</span> en küçük ortak katı olan <span class="m">36</span> dakikada bir gelir: <span class="m">8, 44, 80</span> (<span class="m">116 &gt; 100).</span> Toplam <span class="m">3</span> kez. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0162" data-t="5" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Çarpımları <span class="m">420</span> olan ve ikisi de çift sayı olan iki pozitif tam sayının toplamı en az kaç olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">41</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">52</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">76</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarpımı <span class="m">420</span> olup ikisi de çift olan çiftler: <span class="m uz">(2, 210), (6, 70), (10, 42), (14, 30).</span> Toplamlar <span class="m">212, 76, 52, 44.</span> En küçüğü <span class="m">44'tür.</span> (<span class="m">20 · 21</span> çiftinde <span class="m">21</span> tek olduğu için uymaz.) <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0166" data-t="5" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">A ve B vapurları bir iskeleden sırasıyla <span class="m">40</span> ve <span class="m">75</span> dakikada bir kalkmaktadır. İki vapur sabah <span class="m">06.00'da</span> birlikte kalktığına göre, bu kalkış sayılmazsa üçüncü kez birlikte kalktıkları an hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ertesi gün 02.00</span></button><button type="button" class="mfs-b"><b>B</b><span>Aynı gün 12.00</span></button><button type="button" class="mfs-b"><b>C</b><span>Ertesi gün 12.00</span></button><button type="button" class="mfs-b"><b>D</b><span>Ertesi gün 00.00</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">40 = 2<sup>3</sup> · 5,</span> <span class="m">75 = 3 · 5<sup>2</sup>;</span> EKOK <span class="m">= 600</span> dakika <span class="m">= 10</span> saat. Üçüncü birlikte kalkış <span class="m">3 · 10 = 30</span> saat sonradır: <span class="m">06.00 + 30</span> saat <span class="m">=</span> ertesi gün <span class="m">12.00.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0168" data-t="5" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Ardışık iki çift doğal sayının EKOK'u <span class="m">840'tır.</span> Bu sayıların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">82</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">58</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">42</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ardışık iki çift sayının EBOB'u <span class="m">2'dir.</span> <span class="m"><i>a</i> · (<i>a</i> + 2)</span> <span class="m">= 840 · 2</span> <span class="m">= 1680</span> olur; <span class="m"><i>a</i> = 40.</span> Sayılar <span class="m">40</span> ve <span class="m">42,</span> toplam <span class="m">82.</span> (Kontrol: EKOK<span class="m">(40, 42) = 840.)</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0278" data-t="5" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m"><i>a</i></span> ve <span class="m"><i>b</i>,</span> <span class="m">1'den</span> büyük ve aralarında asal iki doğal sayıdır. <span class="m uz"><i>a</i> · <i>b</i> = 2<sup>3</sup> · 3<sup>2</sup> · 5 · 7</span> olduğuna göre <span class="m"><i>a</i> + <i>b</i></span> toplamı en az kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">101</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">29</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">107</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">103</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aynı asalın kuvveti bölünemez: <span class="m">8,</span> <span class="m">9,</span> <span class="m">5</span> ve <span class="m">7</span> iki gruba ayrılır. Toplam en az, sayılar birbirine en yakınken olur: <span class="m">5 · 9 = 45,</span> <span class="m">8 · 7 = 56;</span> toplam <span class="m">101.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0369" data-t="5" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir gösteride öğrenciler <span class="m">10'arlı</span> sıralara dizilince <span class="m">3</span> öğrenci artıyor. <span class="m">12'şerli</span> sıralara dizilince son sırayı tamamlamak için <span class="m">5</span> öğrenci daha gerekiyor. Öğrenci sayısı <span class="m">200</span> ile <span class="m">250</span> arasında olduğuna göre kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">243</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">235</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">223</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">233</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">12'şerli</span> dizilişte <span class="m">12 − 5 = 7</span> öğrenci artar. <span class="m">10'a</span> bölümde <span class="m">3,</span> <span class="m">12'ye</span> bölümde <span class="m">7</span> kalanını veren sayılar <span class="m">60</span> arayla gelir: <span class="m">43, 103, 163, 223.</span> Aralıktaki sayı <span class="m">223'tür.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s8-0609" data-t="5" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m">1'den</span> başlayarak numaralanmış kitaplar sırayla, her rafa <span class="m"><i>n</i></span> kitap gelecek biçimde diziliyor. <span class="m">100,</span> <span class="m">172</span> ve <span class="m">268</span> numaralı kitapların her biri kendi rafında soldan aynı sıraya geliyor. <span class="m"><i>n</i></span> en fazla kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">96</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">72</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Aynı sırada olmaları için numara farkları <span class="m"><i>n</i>'nin</span> katı olmalıdır: <span class="m">172 − 100 = 72</span> ve <span class="m">268 − 172 = 96.</span> EBOB<span class="m">(72, 96) = 24.</span> <strong>Cevap: C</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">55 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/lgs-carpanlar-ve-katlar-ebob-mu-ekok-mu.html">çarpanlar ve katlar konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/8-sinif-matematik.html">8. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
