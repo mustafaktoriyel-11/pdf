@@ -1,0 +1,34 @@
+/* Sınıf sayfalarındaki soru bankası kitaplığı. Resimler: kaynak/kitaplik/resim.py */
+.mf-kitaplik{margin:12px 0 18px;line-height:1.5}
+.mf-kitaplik>.kt-raf{margin:0;border-radius:14px;background:#3d2616}
+.mf-kitaplik [hidden],.mf-kitaplik[hidden]{display:none!important}
+.mf-kitaplik img,.mf-kitaplik-ucus img{margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important;max-width:none!important}
+.mf-kitaplik .ks-raf,.mf-kitaplik .ks-dolap{position:relative;border-radius:14px}
+.mf-kitaplik .ks-dolap{display:block;width:100%;margin:0;padding:14px 8px 10px;border:0;cursor:pointer;font:inherit;text-align:center;background:linear-gradient(#2b1a10,#3d2616);box-shadow:inset 0 0 0 6px #6b4526,0 6px 16px rgba(20,10,5,.3);-webkit-tap-highlight-color:transparent}
+.mf-kitaplik .ks-bas{display:block;margin:4px 0 12px;text-align:center;color:#F4DB9B}
+.mf-kitaplik .ks-bas b{display:block;font:700 16px/1.4 Georgia,serif;color:#F4DB9B}
+.mf-kitaplik .ks-bas small{display:block;font-size:12px;opacity:.9;margin-top:3px}
+.mf-kitaplik .ks-sira{display:flex;align-items:flex-end;justify-content:center;gap:2px;padding:0 8px;border-bottom:11px solid #B8945A;margin-bottom:12px;height:196px}
+.mf-kitaplik .sk{flex:1;max-width:36px;display:block;position:relative}
+.mf-kitaplik .sk img,.mf-kitaplik-ucus .sirt{position:absolute}
+.mf-kitaplik .sk img{left:-14.7%;top:-2.81%;width:135.3%;height:106.74%!important}
+.mf-kitaplik .ks-acik{position:relative;border-radius:14px;padding:14px 0 4px;isolation:isolate}
+.mf-kitaplik .ks-acik.duragan{background:linear-gradient(180deg,#2b1a10,#3d2616 320px,#35200f);box-shadow:inset 0 0 0 6px #6b4526}
+.mf-kitaplik .ks-zemin{position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;border-radius:14px;transform-origin:50% 0;background:linear-gradient(180deg,#2b1a10,#3d2616 320px,#35200f);box-shadow:inset 0 0 0 6px #6b4526}
+.mf-kitaplik .ks-kapa{display:block;margin:0 auto 4px;padding:9px 18px;border-radius:20px;border:1px solid #c9b07a;background:#FFF8E8;color:#4a2e12;font:700 13px/1.2 Roboto,sans-serif;cursor:pointer}
+.mf-kitaplik .kt-raf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 6px;padding:6px 0 10px}
+@media (min-width:600px){.mf-kitaplik .kt-raf{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.mf-kitaplik .kt-hucre{position:relative;display:flex;justify-content:center;align-items:flex-end;padding:22px 9px 9px;margin-bottom:12px}
+.mf-kitaplik .kt-hucre::after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:19px;background:linear-gradient(180deg,#F3E6CC 0,#E1CBA2 17%,#CDB080 42%,#B39459 63%,rgba(40,50,110,.2) 63%,transparent 100%);transition:opacity .35s ease}
+.mf-kitaplik .ks-acik.ucus .kt-hucre::after{opacity:0}
+.mf-kitaplik a.kk{display:block;position:relative;width:100%;max-width:120px;aspect-ratio:2/3;text-decoration:none;border:0;background:none;box-shadow:none;-webkit-tap-highlight-color:transparent}
+.mf-kitaplik a.kk:active{transform:scale(.97)}
+.mf-kitaplik a.kk img{position:absolute;left:-4.17%;top:-2.78%;width:112.5%;height:108.33%!important}
+.mf-kitaplik-ucus{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:999}
+.mf-kitaplik-ort{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(10,14,30,.86);opacity:0;transition:opacity .35s;z-index:998}
+.mf-kitaplik-ac{position:fixed;z-index:999;transform-origin:0 0;transition:transform .5s cubic-bezier(.3,.8,.3,1)}
+.mf-kitaplik-ac .ic{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;padding:0 6% 0 34%;border-radius:3px 7px 7px 3px;background:repeating-linear-gradient(#FFFDF8 0 13px,#e8e4da 13px 14px);box-shadow:inset 7px 0 9px -4px rgba(0,0,0,.28),3px 2px 0 #c9a457;text-align:center}
+.mf-kitaplik-ac .ic b{font:800 11px/1.3 Roboto,sans-serif;color:#1c2e8a;background:#FFFDF8;padding:4px 1px}
+.mf-kitaplik-ac .kapak{position:absolute;top:0;right:0;bottom:0;left:0;transform-origin:left center;transition:transform .7s cubic-bezier(.5,.05,.3,1)}
+.mf-kitaplik-ac .kapak img{position:absolute}
+.mf-kitaplik-ac.ac .kapak{transform:perspective(900px) rotateY(-72deg)}

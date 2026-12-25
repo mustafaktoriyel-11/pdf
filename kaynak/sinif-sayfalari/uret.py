@@ -11,12 +11,21 @@ aolas=('11/sayma-ve-olaslk-konu-ozeti-30-yeni','Sayma ve olasılık (AYT)'),log=
 dizi=('11/diziler-konu-ozeti-60-yeni-nesil-soru','Diziler'),lim=('11/limit-ve-sureklilik-konu-ozeti-60-yeni','Limit ve süreklilik'),turev=('11/turev-konu-ozeti-90-yeni-nesil-soru','Türev'),integ=('11/integral-konu-ozeti-90-yeni-nesil-soru','İntegral'))
 P=lambda n:f'12/{n}-sinif-matematik-1-donem-2-yazili-konu-ozeti-pdf'
 # Soru bankası kartları kendiliğinden: kaynak/soru-bankasi/konular/*.py içinden, yazısı üretilmiş olanlar, konu sırasıyla
-import glob,os,runpy,sys
+import glob,os,runpy,sys,re
 KOK=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.chdir(KOK); sys.path.insert(0,KOK+'/kaynak/soru-bankasi'); BANKA={}
 for f in glob.glob('kaynak/soru-bankasi/konular/*.py'):
     c=runpy.run_path(f); ad=os.path.basename(f)[:-3]
-    if os.path.exists('blogger/yazilar/'+ad.replace('-','-sinif-',1)+'-sorulari.html'): BANKA.setdefault(c['SINIF'],[]).append(([c.get('SIRA',0)]+[int(x) for x in c['KONU'].split('.')],ad,(c['TARIH']+'/'+c['ADRES'].lower().replace(' ','-'),)+tuple(c['KART'])))
+    if os.path.exists('blogger/yazilar/'+ad.replace('-','-sinif-',1)+'-sorulari.html'): BANKA.setdefault(c['SINIF'],[]).append(([c.get('SIRA',0)]+[int(x) for x in c['KONU'].split('.')],ad,(c['TARIH']+'/'+c['ADRES'].lower().replace(' ','-'),ad)+tuple(c['KART'])))
 BANKA={n:[x[2] for x in sorted(l)] for n,l in BANKA.items()}
+# Soru bankası kitaplığı: görünüm kitaplik/ klasöründen (pdf.mustafaktoriyel.com), sayfada yalnız bağlantılar durur
+KT='https://pdf.mustafaktoriyel.com/kitaplik/'; KV='1'
+def kitaplik(n):
+    o=f'<link rel="stylesheet" href="{KT}kitaplik.css?v={KV}">\n<div class="mf-kitaplik"><div class="kt-raf">\n'
+    for u,ad,b,a in BANKA[n]:
+        t,q=re.match(r'(.*): (\d+) soru',b).groups()
+        assert os.path.exists(f'kitaplik/k/{ad}.webp') and os.path.exists(f'kitaplik/s/{ad}.webp'),ad+': kitap resmi yok, kaynak/kitaplik/resim.py'
+        o+=f'<div class="kt-hucre"><a class="kk" href="{YB}{u}.html" data-k="{ad}" data-t="{t}" data-n="{q}"><img alt="{t}: {q} soru" src="{KT}k/{ad}.webp" width="108" height="156"></a></div>\n'
+    return o+f'</div></div>\n<script src="{KT}kitaplik.js?v={KV}"></script>\n'
 SAYFA={
 9:dict(giris='9. sınıf matematik konuları, yazılı özetleri ve çözümlü testler bu sayfada. Yazılıya çalışıyorsan özetle başla, eksik konun varsa aşağıdaki konu listesinden devam et.',
  yazili=[(P(9),'1. dönem 2. yazılı','6 Ocak 2027 Çarşamba, ülke genelinde ortak sınav',30),('10/9-snf-matematik-1-yazl-konu-ozeti-pdf','1. dönem 1. yazılı','Üslü ve köklü ifadeler, aralıklar, özdeşlikler',30)],
@@ -70,7 +79,7 @@ for n,d in SAYFA.items():
         o+=f'<a class="mf-s9-k{" mf-s9-a" if i==0 else ""}" href="{Y}{u}.html"><b>{b}</b><span>{a}</span><u>Özeti ve {q} soruluk testi aç</u></a>\n'
     o+='</div>\n'
     if n in BANKA:
-        o+='<h2>Soru bankası</h2>\n<p>Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. Kaldığın yer telefonunda saklanır.</p>\n<div class="mf-s9-y">\n'+''.join(f'<a class="mf-s9-k" href="{YB}{u}.html"><b>{b}</b><span>{a}</span><u>Çözmeye başla</u></a>\n' for u,b,a in BANKA[n])+'</div>\n'
+        o+='<h2>Soru bankası</h2>\n<p>Bir kitap seç: şıkka dokun, sonucu hemen gör, takılırsan çözümü aç.</p>\n'+kitaplik(n)
     o+=f'<h2>{n}. sınıf matematik konuları</h2>\n<p>Konular okuldaki işleniş sırasıyla. Altlarındaki düğmeler sitedeki konu anlatımlarına gider. {d["not_"]}</p>\n'
     for i,(a,b,l) in enumerate(d['konu'],1):
         li=''.join(f'<li><a href="{Y}{K[k][0]}.html">{K[k][1]}</a></li>' for k in l.split())
@@ -87,7 +96,6 @@ for n,d in SAYFA.items():
 for n in (5,6,7,8):
     if n not in BANKA: continue
     f=f'blogger/sayfalar/{n}-sinif-matematik.html'; t=open(f,encoding='utf-8').read(); t=re.sub(r'<!--SB-->.*?<!--/SB-->\n','',t,flags=re.S)
-    css='\n'.join(l for l in CSS.splitlines() if '.mf-s9-y' in l or ('.mf-s9-k' in l and '.mf-s9-a' not in l) or 'focus-visible' in l)
-    o='<!--SB--><style>\n'+css+'\n</style>\n<h2>Soru bankası</h2>\n<p>Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. Kaldığın yer telefonunda saklanır.</p>\n<div class="mf-s9-y">\n'+''.join(f'<a class="mf-s9-k" href="{YB}{u}.html"><b>{b}</b><span>{a}</span><u>Çözmeye başla</u></a>\n' for u,b,a in BANKA[n])+'</div><!--/SB-->\n'
+    o='<!--SB--><h2>Soru bankası</h2>\n<p>Bir kitap seç: şıkka dokun, sonucu hemen gör, takılırsan çözümü aç.</p>\n'+kitaplik(n)+'<!--/SB-->\n'
     y='<h2>Nasıl çalışmalısın?</h2>'; assert t.count(y)==1,f
     open(f,'w',encoding='utf-8').write(t.replace(y,o+y)); print(n,len(BANKA[n]),'kart')
