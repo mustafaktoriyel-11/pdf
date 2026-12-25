@@ -313,11 +313,17 @@
   function sayilar(){
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
+    /* Temadaki eski sayı görünmesin: son hesaplanan toplam (ilk ziyarette aşağıdaki değer) hemen yazılır,
+       sonra güncel toplam hesaplanıp onun yerine geçer. */
+    var oo=ortaSayfa(),ad='mf-soru-'+(oo?'oo':'lise'),son=0;
+    try{son=+localStorage.getItem(ad)||0;}catch(e){}
+    yaz({soru:son||(oo?1875:5655)});
+    var bankadan=bankaSorulari();bankadan.catch(function(){});
     yukle().then(function(liste){
-      var n={ozet:0,test:0,soru:0};
-      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;n.soru+=p.soru||0;}});
+      var n={ozet:0,test:0},soru=0;
+      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else{n.test++;soru+=p.soru||0;}});
       yaz(n);
-      return bankaSorulari().then(function(s){n.soru+=s;yaz(n);});
+      return bankadan.then(function(s){yaz({soru:soru+s});try{localStorage.setItem(ad,soru+s);}catch(e){}});
     }).catch(function(){});
   }
   function basla(){
