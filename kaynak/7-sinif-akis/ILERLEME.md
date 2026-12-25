@@ -1,0 +1,2 @@
+# 7. sınıf ilerleme (dal claude/7-sinif-uretim)
+- sayilar-1: özet+test+yazı+kapak, bağımsız denetimden geçti. 20/20; kalan: test 1-2. sayfa sütun altında küçük boşluk.
