@@ -26,9 +26,9 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 
 ## Grup 4
 - [g] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
-- [g] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
-- [g] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
-- [g] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
 - [g] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 5
