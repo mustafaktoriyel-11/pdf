@@ -1,0 +1,643 @@
+<p>5. sınıf çevre ve alan konusundan 62 çözümlü soru, 7 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="5-cevre-ve-alan" data-zor="Kolay,Kolay,Orta,Orta,Orta,Zor,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Dikdörtgenin çevresi, kısa ve uzun kenar toplamının iki katıdır.</li>
+<li>Dikdörtgenin alanı, kısa kenar ile uzun kenarın çarpımıdır.</li>
+<li>Çevresi aynı olan dikdörtgenlerin alanları farklı olabilir. Alanı aynı olanların çevreleri de farklı olabilir.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0124" data-t="0" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Çevresi <span class="m">30</span> cm olan bir dikdörtgenin bir kenarı <span class="m">9</span> cm'dir. Bu kenara komşu olan kenar kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">15</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki komşu kenarın toplamı çevrenin yarısıdır: <span class="m">30 ÷ 2 = 15.</span> Diğer kenar <span class="m">15 − 9 = 6</span> cm'dir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0130" data-t="0" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">7</span> birim ve <span class="m">5</span> birim olan dikdörtgenin alanı kaç birim karedir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span> birim kare</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span> birim kare</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">75</span> birim kare</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">35</span> birim kare</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan, birim kare sayısıdır: bir sırada <span class="m">7</span> kare, <span class="m">5</span> sıra vardır. <span class="m">7 · 5 = 35</span> birim kare olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0135" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Alanı <span class="m">24</span> cm<span class="m"><sup>2</sup></span> olan bir dikdörtgenin bir kenarı <span class="m">6</span> cm'dir. Bu dikdörtgenin çevresi kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">48</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Diğer kenar <span class="m">24 ÷ 6 = 4</span> cm'dir. Çevre <span class="m">2 · (6 + 4) = 20</span> cm olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0136" data-t="0" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Çevresi <span class="m">18</span> cm olan bir dikdörtgenin bir kenarı <span class="m">5</span> cm'dir. Bu dikdörtgenin alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">45</span> cm<span class="m"><sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">18 ÷ 2 = 9</span> cm'dir; diğer kenar <span class="m">9 − 5 = 4</span> cm'dir. Alan <span class="m">5 · 4 = 20</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0123" data-t="0" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki dikdörtgenin kenar uzunlukları verilmiştir. Bu dikdörtgenin çevresi kaç cm'dir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="48,38 192,38 192,92 48,92" fill="none" stroke="var(--link)" stroke-width="2"/><text x="120" y="106" font-size="10" text-anchor="middle" fill="var(--baslik)">8 cm</text><text x="42" y="68.5" font-size="10" text-anchor="end" fill="var(--baslik)">3 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">11</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevre, dört kenarın toplamıdır: <span class="m">8 + 3 + 8 + 3 = 22</span> cm. Kısaca <span class="m">2 · (8 + 3) = 22</span> cm. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0237" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir dikdörtgenin kısa kenarı <span class="m">7</span> cm'dir. Uzun kenarı, kısa kenarından <span class="m">4</span> cm fazladır. Bu dikdörtgenin çevresi kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">28</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzun kenar <span class="m">7 + 4 = 11</span> cm'dir. Çevre <span class="m">2 · (7 + 11) = 36</span> cm'dir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0129" data-t="0" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekilde dikdörtgen, eş birim karelerle kaplanmıştır. Dikdörtgen kaç birim karedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="54,18 186,18 186,106 54,106" fill="var(--metin2)" fill-opacity=".3" stroke="var(--link)" stroke-width="2"/><line x1="54" y1="18" x2="54" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="76" y1="18" x2="76" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="98" y1="18" x2="98" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="120" y1="18" x2="120" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="142" y1="18" x2="142" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="164" y1="18" x2="164" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="186" y1="18" x2="186" y2="106" stroke="var(--baslik)" stroke-width="1"/><line x1="54" y1="18" x2="186" y2="18" stroke="var(--baslik)" stroke-width="1"/><line x1="54" y1="40" x2="186" y2="40" stroke="var(--baslik)" stroke-width="1"/><line x1="54" y1="62" x2="186" y2="62" stroke="var(--baslik)" stroke-width="1"/><line x1="54" y1="84" x2="186" y2="84" stroke="var(--baslik)" stroke-width="1"/><line x1="54" y1="106" x2="186" y2="106" stroke="var(--baslik)" stroke-width="1"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span> birim kare</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">20</span> birim kare</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span> birim kare</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span> birim kare</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her sırada <span class="m">6</span> birim kare, toplam <span class="m">4</span> sıra vardır. <span class="m">6 · 4 = 24</span> birim kare olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0238" data-t="0" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Aşağıdaki kenar uzunluklarından hangisi, çevresi <span class="m">40</span> cm olan bir dikdörtgene ait OLAMAZ?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span> cm ve <span class="m">6</span> cm</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span> cm ve <span class="m">8</span> cm</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">19</span> cm ve <span class="m">1</span> cm</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span> cm ve <span class="m">15</span> cm</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevresi <span class="m">40</span> cm olan dikdörtgende iki komşu kenarın toplamı <span class="m">20</span> cm'dir. <span class="m">25 + 15 = 40</span> olduğundan bu dikdörtgenin çevresi <span class="m">80</span> cm olur. Diğerlerinde toplam <span class="m">20</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0244" data-t="1" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Dikdörtgen biçimli bir zemin, her sırasında <span class="m">9</span> karo olan <span class="m">4</span> sıra karoyla tamamen kaplanmıştır. Aynı zemin her sırasında <span class="m">12</span> karo olacak biçimde döşenirse kaç sıra olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">36</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Zeminde <span class="m">4 · 9 = 36</span> karo vardır. Her sırada <span class="m">12</span> karo olunca sıra sayısı <span class="m">36 ÷ 12 = 3</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0245" data-t="1" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Dikdörtgen biçimli bir zemin her sırasında <span class="m">7</span> karo olan <span class="m">8</span> sıra karoyla kaplanacaktır. <span class="m">3</span> sırası döşendikten sonra kalan kısmı için kaç karo daha gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">56</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">21</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kalan sıra sayısı <span class="m">8 − 3 = 5'tir.</span> Her sırada <span class="m">7</span> karo olduğundan <span class="m">5 · 7 = 35</span> karo gerekir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0254" data-t="1" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Çevresi <span class="m">28</span> cm olan kare biçimindeki bir kartonun alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">112</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">49</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört kenarı eşittir; bir kenar <span class="m">28 ÷ 4 = 7</span> cm'dir. Alan <span class="m">7 · 7 = 49</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0246" data-t="1" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekildeki kareli zeminde iki dikdörtgen çizilmiştir. Karelerin kenarı <span class="m">1</span> birimdir. Alanı büyük olan dikdörtgen, diğerinden kaç birim kare daha fazla yer kaplar?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:426px" viewBox="0 0 294 196"><polygon points="32,164 98,164 98,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="142,164 252,164 252,54 142,54" fill="#FF8A1F" stroke="none"/><line x1="10" y1="186" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="186" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="186" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="252" y1="186" x2="252" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="274" y1="186" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="274" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="274" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="274" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="274" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="274" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="274" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="274" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="274" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,164 98,164 98,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="142,164 252,164 252,54 142,54" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Soldaki dikdörtgenin alanı <span class="m">3 · 6 = 18,</span> sağdakinin alanı <span class="m">5 · 5 = 25</span> birim karedir. Fark <span class="m">25 − 18 = 7</span> birim karedir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0259" data-t="1" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Dikdörtgen biçimli bir bahçeyle ilgili aşağıdaki işlerden hangisinde bahçenin alanı hesaplanmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Bahçenin kenarlarına fidan dikmek</span></button><button type="button" class="mfs-b"><b>B</b><span>Bahçenin zeminine çim kaplamak</span></button><button type="button" class="mfs-b"><b>C</b><span>Bahçenin etrafına ışık zinciri asmak</span></button><button type="button" class="mfs-b"><b>D</b><span>Bahçenin çevresine tel çekmek</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çim bahçenin yüzeyini kaplar; bu yüzden alan gerekir. Tel, fidan ve ışık zinciri bahçenin kenarları boyunca kullanılır; bunlar için çevre gerekir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0779" data-t="1" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kareli zeminde bir oyun alanının planı çizilmiştir. Her karenin bir kenarı gerçekte <span class="m">3</span> m'dir. Oyun alanının çevresi kaç metredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 130"><polygon points="32,98 142,98 142,54 32,54" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="120" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="120" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="120" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="120" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="120" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="120" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="120" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="120" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="120" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,98 142,98 142,54 32,54" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">42</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Planın kenarları <span class="m">5</span> ve <span class="m">2</span> karedir. Gerçek uzunluklar <span class="m">15</span> m ve <span class="m">6</span> m olur. Çevre <span class="m uz">15 + 6 + 15 + 6 = 42</span> m'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0126" data-t="1" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Aşağıdakilerden hangisi çevresi <span class="m">24</span> cm olan bir dikdörtgenin kenar uzunluklarıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span> cm ve <span class="m">4</span> cm</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span> cm ve <span class="m">4</span> cm</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span> cm ve <span class="m">12</span> cm</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span> cm ve <span class="m">4</span> cm</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">24 ÷ 2 = 12</span> cm olmalıdır. Yalnızca <span class="m">8 + 4 = 12</span> toplamı doğrudur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0781" data-t="1" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Kareli zeminde <span class="m">K</span> karesi ile <span class="m">L</span> dikdörtgeni çizilmiştir. Karelerin kenarı <span class="m">1</span> cm olduğuna göre <span class="m">K'nin</span> alanı, <span class="m">L'nin</span> alanından kaç santimetrekare fazladır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:440px" viewBox="0 0 330 170"><polygon points="26.7,143.3 143.3,143.3 143.3,26.7 26.7,26.7" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="160,143.3 310,143.3 310,60 160,60" fill="#FF8A1F" stroke="none"/><line x1="10" y1="160" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="26.7" y1="160" x2="26.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="43.3" y1="160" x2="43.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="60" y1="160" x2="60" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76.7" y1="160" x2="76.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="93.3" y1="160" x2="93.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="110" y1="160" x2="110" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="126.7" y1="160" x2="126.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="143.3" y1="160" x2="143.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="160" y1="160" x2="160" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="176.7" y1="160" x2="176.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="193.3" y1="160" x2="193.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="210" y1="160" x2="210" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="226.7" y1="160" x2="226.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="243.3" y1="160" x2="243.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="260" y1="160" x2="260" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="276.7" y1="160" x2="276.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="293.3" y1="160" x2="293.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="310" y1="160" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="160" x2="310" y2="160" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="143.3" x2="310" y2="143.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="126.7" x2="310" y2="126.7" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="110" x2="310" y2="110" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="93.3" x2="310" y2="93.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76.7" x2="310" y2="76.7" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="60" x2="310" y2="60" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="43.3" x2="310" y2="43.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="26.7" x2="310" y2="26.7" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="26.7,143.3 143.3,143.3 143.3,26.7 26.7,26.7" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="160,143.3 310,143.3 310,60 160,60" fill="none" stroke="var(--baslik)" stroke-width="2"/><circle cx="76.7" cy="93.3" r="3.2" fill="var(--baslik)"/><text x="81.7" y="88.3" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">K</text><circle cx="226.7" cy="110" r="3.2" fill="var(--baslik)"/><text x="231.7" y="105" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">L</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">31</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">K'nin</span> alanı <span class="m">7 × 7 = 49</span> cm<span class="m"><sup>2</sup>,</span> <span class="m">L'nin</span> alanı <span class="m">9 × 5 = 45</span> cm<span class="m"><sup>2</sup>'dir.</span> Fark <span class="m">4</span> cm<span class="m"><sup>2</sup></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0127" data-t="1" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">15</span> m ve <span class="m">9</span> m olan dikdörtgen biçimindeki bir bahçenin çevresine <span class="m">3</span> sıra tel çekilecektir. Toplam kaç m tel gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">48</span> m</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">24</span> m</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">135</span> m</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">144</span> m</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bahçenin çevresi <span class="m">2 · (15 + 9) = 48</span> m'dir. <span class="m">3</span> sıra için <span class="m">3 · 48 = 144</span> m tel gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0132" data-t="2" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">9</span> cm ve <span class="m">4</span> cm olan bir dikdörtgenin alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">26</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">13</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">36</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span> cm<span class="m"><sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan, iki komşu kenarın çarpımıdır: <span class="m">9 · 4 = 36</span> cm<span class="m"><sup>2</sup>.</span> (<span class="m">26</span> ise çevredir.) <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0133" data-t="2" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir dikdörtgen, kenarı <span class="m">1</span> cm olan birim karelerle kaplanıyor. Alanı <span class="m">18</span> cm<span class="m"><sup>2</sup></span> olan bu dikdörtgenin bir sırasında <span class="m">6</span> birim kare varsa kaç sıra vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">108</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">18</span> birim kare, her sırada <span class="m">6</span> kare vardır. Sıra sayısı <span class="m">18 ÷ 6 = 3</span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0137" data-t="2" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Alanı <span class="m">36</span> cm<span class="m"><sup>2</sup></span> olan bir karenin çevresi kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">144</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kare için kenar <span class="m">·</span> kenar <span class="m">= 36</span> olmalıdır; <span class="m">6 · 6 = 36</span> olduğundan kenar <span class="m">6</span> cm'dir. Çevre <span class="m">4 · 6 = 24</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0138" data-t="2" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Çevresi <span class="m">24</span> cm olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerin alanı en çok kaç cm<span class="m"><sup>2</sup></span> olabilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">36</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">35</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">32</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span> cm<span class="m"><sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">12</span> cm'dir. Kenarlar birbirine yaklaştıkça alan büyür: <span class="m">6 · 6 = 36</span> cm<span class="m"><sup>2</sup></span> ile alan en büyük olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0141" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">12</span> m ve <span class="m">8</span> m olan dikdörtgen biçimindeki bir bahçenin çevresine tel çekilecektir. Telin metresi <span class="m">15</span> TL ise toplam kaç TL ödenir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1 440</span> TL</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">300</span> TL</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">480</span> TL</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">600</span> TL</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevre <span class="m">2 · (12 + 8) = 40</span> m'dir. Tel parası <span class="m">40 · 15 = 600</span> TL olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0131" data-t="2" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekildeki dikdörtgen eş birim karelerle kaplıdır. Alanı kaç birim karedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="60,24 228,24 228,96 60,96" fill="var(--metin2)" fill-opacity=".3" stroke="var(--link)" stroke-width="2"/><line x1="60" y1="24" x2="60" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="84" y1="24" x2="84" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="108" y1="24" x2="108" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="132" y1="24" x2="132" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="156" y1="24" x2="156" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="180" y1="24" x2="180" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="204" y1="24" x2="204" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="228" y1="24" x2="228" y2="96" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="24" x2="228" y2="24" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="48" x2="228" y2="48" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="72" x2="228" y2="72" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="96" x2="228" y2="96" stroke="var(--baslik)" stroke-width="1"/><text x="144" y="112" font-size="10" text-anchor="middle" fill="var(--baslik)">7 birim</text><text x="54" y="63" font-size="10" text-anchor="end" fill="var(--baslik)">3 birim</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10</span> birim kare</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">20</span> birim kare</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">14</span> birim kare</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">21</span> birim kare</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir sırada <span class="m">7</span> birim kare vardır ve <span class="m">3</span> sıra bulunur. <span class="m">7 · 3 = 21</span> birim kare olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0142" data-t="2" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Zemini <span class="m">9</span> m ve <span class="m">6</span> m kenarlı dikdörtgen biçiminde olan bir salona, <span class="m">1</span> m<span class="m"><sup>2</sup>'si</span> <span class="m">20</span> TL olan halı döşenecektir. Halı için kaç TL ödenir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">600</span> TL</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">540</span> TL</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1 800</span> TL</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1 080</span> TL</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Salonun alanı <span class="m">9 · 6 = 54</span> m<span class="m"><sup>2</sup>'dir.</span> Halı parası <span class="m">54 · 20 = 1 080</span> TL olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0140" data-t="2" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekilde birim karelerle kaplı bir dikdörtgen gösterilmiştir. Bu dikdörtgenin çevresi ve alanı için hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="60,16 180,16 180,112 60,112" fill="var(--metin2)" fill-opacity=".3" stroke="var(--link)" stroke-width="2"/><line x1="60" y1="16" x2="60" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="84" y1="16" x2="84" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="108" y1="16" x2="108" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="132" y1="16" x2="132" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="156" y1="16" x2="156" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="180" y1="16" x2="180" y2="112" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="16" x2="180" y2="16" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="40" x2="180" y2="40" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="64" x2="180" y2="64" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="88" x2="180" y2="88" stroke="var(--baslik)" stroke-width="1"/><line x1="60" y1="112" x2="180" y2="112" stroke="var(--baslik)" stroke-width="1"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çevre <span class="m">20</span> birim, alan <span class="m">18</span> birim kare</span></button><button type="button" class="mfs-b"><b>B</b><span>Çevre <span class="m">18</span> birim, alan <span class="m">20</span> birim kare</span></button><button type="button" class="mfs-b"><b>C</b><span>Çevre <span class="m">9</span> birim, alan <span class="m">20</span> birim kare</span></button><button type="button" class="mfs-b"><b>D</b><span>Çevre <span class="m">18</span> birim, alan <span class="m">9</span> birim kare</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kenarlar <span class="m">5</span> ve <span class="m">4</span> birimdir. Çevre <span class="m">2 · (5 + 4) = 18</span> birim, alan <span class="m">5 · 4 = 20</span> birim karedir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0144" data-t="2" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Alanı <span class="m">48</span> m<span class="m"><sup>2</sup></span> olan dikdörtgen biçimli bir arsanın kısa kenarı <span class="m">6</span> m'dir. Bu arsanın çevresi kaç m'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span> m</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span> m</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">56</span> m</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">28</span> m</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzun kenar <span class="m">48 ÷ 6 = 8</span> m'dir. Çevre <span class="m">2 · (6 + 8) = 28</span> m olur. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0247" data-t="3" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekil, kareli zeminde çizilmiştir ve karelerin kenarı <span class="m">1</span> birimdir. Şeklin alanı kaç birim karedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:426px" viewBox="0 0 294 196"><polygon points="32,164 252,164 252,76 186,76 186,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="186" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="186" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="186" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="252" y1="186" x2="252" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="274" y1="186" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="274" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="274" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="274" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="274" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="274" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="274" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="274" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="274" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,164 252,164 252,76 186,76 186,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">32</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">66</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">54</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Şekil <span class="m">10 · 6 = 60</span> birim karelik dikdörtgenden <span class="m">3 · 2 = 6</span> birim karelik parça çıkarılarak oluşur. Alan <span class="m">60 − 6 = 54</span> birim karedir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0248" data-t="3" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Şekilde kareli zemine çizilmiş dikdörtgen, kenarı <span class="m">2</span> birim olan eş karelerle boşluk kalmadan ve üst üste gelmeden kaplanacaktır. Kaç kare gerekir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 152"><polygon points="32,120 164,120 164,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="142" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="142" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="142" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="142" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="142" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="142" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="142" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="142" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="142" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,120 164,120 164,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dikdörtgenin alanı <span class="m">6 · 4 = 24</span> birim karedir. Kenarı <span class="m">2</span> birim olan bir kare <span class="m">4</span> birim kare kaplar. Gereken kare sayısı <span class="m">24 ÷ 4 = 6'dır.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0146" data-t="3" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">20</span> cm ve <span class="m">10</span> cm olan dikdörtgen biçimli bir kartondan, kenarı <span class="m">5</span> cm olan kare parçalar kesiliyor. Artıksız en çok kaç kare parça elde edilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzun kenara <span class="m">20 ÷ 5 = 4,</span> kısa kenara <span class="m">10 ÷ 5 = 2</span> kare sığar. <span class="m">4 · 2 = 8</span> parça elde edilir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0249" data-t="3" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Kareli zeminde çizilen artı biçimli şeklin alanı kaç birim karedir? (Karelerin kenarı <span class="m">1</span> birimdir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 196"><polygon points="76,164 120,164 120,120 164,120 164,76 120,76 120,32 76,32 76,76 32,76 32,120 76,120" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="186" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="186" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="76,164 120,164 120,120 164,120 164,76 120,76 120,32 76,32 76,76 32,76 32,120 76,120" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">36</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Şekil ortadaki <span class="m">2 · 2 = 4</span> birim kare ile dört kolun her birindeki <span class="m">4</span> birim kareden oluşur: <span class="m">4 + 4 · 4 = 20</span> birim kare. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0239" data-t="3" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Kenarı <span class="m">12</span> cm olan kare biçimindeki bir tel açılıp kısa kenarı <span class="m">10</span> cm olan bir dikdörtgen biçiminde yeniden bükülüyor. Dikdörtgenin uzun kenarı kaç cm olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">19</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">38</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Telin uzunluğu karenin çevresidir: <span class="m">4 · 12 = 48</span> cm. Dikdörtgenin yarım çevresi <span class="m">48 ÷ 2 = 24</span> cm olduğundan uzun kenar <span class="m">24 − 10 = 14</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0250" data-t="3" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekil, bir dikdörtgenin iki köşesinden birer birim kare çıkarılmasıyla oluşmuştur. Karelerin kenarı <span class="m">1</span> birim olduğuna göre alanı kaç birim karedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 174"><polygon points="32,142 142,142 142,120 164,120 164,32 54,32 54,54 32,54" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="164" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="164" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="164" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="164" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="164" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="164" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="164" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="164" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="164" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,142 142,142 142,120 164,120 164,32 54,32 54,54 32,54" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">26</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">22</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çıkarılmadan önceki dikdörtgen <span class="m">6 · 5 = 30</span> birim karedir. İki birim kare çıkarılınca alan <span class="m">30 − 2 = 28</span> birim kare olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0240" data-t="3" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">8</span> cm ve <span class="m">5</span> cm olan bir dikdörtgenin her iki kenarı da <span class="m">3</span> cm uzatılıyor. Dikdörtgenin çevresi kaç cm artar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">48</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevre <span class="m">2 · (8 + 5) = 26</span> cm iken yeni kenarlar <span class="m">11</span> ve <span class="m">8</span> cm olur, çevre <span class="m">2 · (11 + 8) = 38</span> cm olur. Artış <span class="m">38 − 26 = 12</span> cm'dir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0252" data-t="3" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekildeki dikdörtgenin alanı <span class="m">45</span> cm<span class="m"><sup>2</sup>'dir.</span> Bu dikdörtgenin çevresi, bir kenarı <span class="m">8</span> cm olan karenin çevresinden kaç cm kısadır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:252px" viewBox="0 0 174 130"><line x1="24" y1="92" x2="150" y2="92" stroke="var(--baslik)" stroke-width="1.5"/><line x1="150" y1="92" x2="150" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="150" y1="22" x2="24" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="22" x2="24" y2="92" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="24" cy="92" r="2.2" fill="var(--baslik)"/><text x="14" y="106" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="150" cy="92" r="2.2" fill="var(--baslik)"/><text x="160" y="106" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="150" cy="22" r="2.2" fill="var(--baslik)"/><text x="160" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text><circle cx="24" cy="22" r="2.2" fill="var(--baslik)"/><text x="14" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">D</text><text x="87" y="106" font-size="11" text-anchor="middle" fill="var(--baslik)">9 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dikdörtgenin diğer kenarı <span class="m">45 ÷ 9 = 5</span> cm, çevresi <span class="m">2 · (9 + 5) = 28</span> cm'dir. Karenin çevresi <span class="m">4 · 8 = 32</span> cm'dir. Fark <span class="m">32 − 28 = 4</span> cm. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0241" data-t="3" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Çevresi <span class="m">30</span> cm olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerden kaç tanesinin uzun kenarı <span class="m">10</span> cm'den uzundur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yarım çevre <span class="m">15</span> cm'dir. Uzun kenar <span class="m">11,</span> <span class="m">12,</span> <span class="m">13,</span> <span class="m">14</span> cm olursa kısa kenar <span class="m">4,</span> <span class="m">3,</span> <span class="m">2,</span> <span class="m">1</span> cm olur. Koşula uyan <span class="m">4</span> dikdörtgen vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0255" data-t="4" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Alanı <span class="m">40</span> cm<span class="m"><sup>2</sup></span> olan ve kenar uzunlukları doğal sayı olan dikdörtgenler arasında çevresi en küçük olanın çevresi kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">82</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">26</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">44</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarpımı <span class="m">40</span> olan kenar çiftleri <span class="m">1 · 40,</span> <span class="m">2 · 20,</span> <span class="m">4 · 10,</span> <span class="m">5 · 8'dir.</span> Çevreleri <span class="m">82,</span> <span class="m">44,</span> <span class="m">28,</span> <span class="m">26</span> cm'dir. En küçüğü <span class="m">26</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0253" data-t="4" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tabloda, Ayşe ve Mert'in dikdörtgen biçimli bahçelerinin kenar uzunlukları verilmiştir. Bu bahçeler için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bahçe</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kısa kenar</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Uzun kenar</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Ayşe</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6 m</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">10 m</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Mert</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">4 m</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">12 m</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çevreleri eşit olduğundan alanları da eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Mert'in bahçesinin uzun kenarı daha uzun olduğundan çevresi daha büyüktür.</span></button><button type="button" class="mfs-b"><b>C</b><span>Çevreleri eşittir, Mert'in bahçesinin alanı daha büyüktür.</span></button><button type="button" class="mfs-b"><b>D</b><span>Çevreleri eşittir, Ayşe'nin bahçesinin alanı daha büyüktür.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ayşe'nin bahçesinin çevresi <span class="m">2 · (6 + 10) = 32</span> m, Mert'inki <span class="m">2 · (4 + 12) = 32</span> m'dir; eşittir. Alanlar <span class="m">6 · 10 = 60</span> m<span class="m"><sup>2</sup></span> ve <span class="m">4 · 12 = 48</span> m<span class="m"><sup>2</sup></span> olduğundan Ayşe'ninki daha büyüktür. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0257" data-t="4" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Alanı <span class="m">45</span> cm<span class="m"><sup>2</sup>,</span> çevresi <span class="m">28</span> cm olan bir dikdörtgenin kenar uzunlukları doğal sayıdır. Kısa kenar kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yarım çevre <span class="m">14</span> cm'dir. Toplamı <span class="m">14,</span> çarpımı <span class="m">45</span> olan iki doğal sayı <span class="m">5</span> ve <span class="m">9'dur.</span> Kısa kenar <span class="m">5</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0256" data-t="4" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Tabloda, alanı <span class="m">48</span> m<span class="m"><sup>2</sup></span> olan dikdörtgen biçimli bir bahçe için dört plan verilmiştir. Bahçenin çevresine çit çekilecektir. Çit en az hangi planda kullanılır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Plan</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kısa kenar</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Uzun kenar</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">K</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">3 m</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">16 m</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">L</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">4 m</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">12 m</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">M</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">6 m</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">8 m</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">N</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">2 m</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">24 m</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>N planı</span></button><button type="button" class="mfs-b"><b>B</b><span>L planı</span></button><button type="button" class="mfs-b"><b>C</b><span>K planı</span></button><button type="button" class="mfs-b"><b>D</b><span>M planı</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevreler: <span class="m">K</span> için <span class="m">2 · (3 + 16) = 38</span> m, <span class="m">L</span> için <span class="m">32</span> m, <span class="m">M</span> için <span class="m">28</span> m, <span class="m">N</span> için <span class="m">52</span> m'dir. En az çit <span class="m">M</span> planında gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0260" data-t="4" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Zemini <span class="m">8</span> m ve <span class="m">5</span> m kenarlı dikdörtgen biçimli bir odanın zeminine <span class="m">1</span> m<span class="m"><sup>2</sup>'si</span> <span class="m">45</span> TL olan parke döşenecek, duvar diplerine de <span class="m">1</span> m'si <span class="m">12</span> TL olan süpürgelik takılacaktır. (Kapı boşluğu hesaba katılmayacaktır.) Toplam kaç TL ödenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1650</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1800</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1956</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2112</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan <span class="m">8 · 5 = 40</span> m<span class="m"><sup>2</sup>,</span> parke <span class="m">40 · 45 = 1800</span> TL'dir. Çevre <span class="m">2 · (8 + 5) = 26</span> m, süpürgelik <span class="m">26 · 12 = 312</span> TL'dir. Toplam <span class="m">1800 + 312 = 2112</span> TL'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0262" data-t="4" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekildeki dikdörtgen biçimli bahçenin çevresine kapı boşluğu bırakılarak tel çekilecektir. Telin <span class="m">1</span> m'si <span class="m">8</span> TL ise tel için kaç TL ödenir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:305px" viewBox="0 0 210.4 165"><line x1="24" y1="122.8" x2="80" y2="122.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="108" y1="122.8" x2="164" y2="122.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="164" y1="122.8" x2="164" y2="38.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="164" y1="38.8" x2="24" y2="38.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="38.8" x2="24" y2="122.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="122.8" x2="108" y2="122.8" stroke="var(--baslik)" stroke-width="1.2" stroke-dasharray="5 3"/><circle cx="24" cy="122.8" r="2.2" fill="var(--baslik)"/><text x="14" y="136.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="164" cy="122.8" r="2.2" fill="var(--baslik)"/><text x="174" y="136.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="164" cy="38.8" r="2.2" fill="var(--baslik)"/><text x="174" y="33.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text><circle cx="24" cy="38.8" r="2.2" fill="var(--baslik)"/><text x="14" y="33.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">D</text><circle cx="80" cy="122.8" r="2.2" fill="var(--baslik)"/><circle cx="108" cy="122.8" r="2.2" fill="var(--baslik)"/><text x="94" y="141" font-size="11" text-anchor="middle" fill="var(--baslik)">Kapı 2 m</text><text x="94" y="22" font-size="11" text-anchor="middle" fill="var(--baslik)">10 m</text><text x="186.4" y="80.8" font-size="11" text-anchor="middle" fill="var(--baslik)">6 m</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">224</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">240</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">272</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">256</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bahçenin çevresi <span class="m">2 · (10 + 6) = 32</span> m'dir. Kapı boşluğu çıkarılınca <span class="m">32 − 2 = 30</span> m tel gerekir. Ücret <span class="m">30 · 8 = 240</span> TL'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0261" data-t="4" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kenarı <span class="m">8</span> m olan kare biçimli bir bahçenin tamamına <span class="m">1</span> m<span class="m"><sup>2</sup>'si</span> <span class="m">5</span> TL olan çim ekilecek, bahçenin çevresine de <span class="m">1</span> m'si <span class="m">9</span> TL olan çit çekilecektir. Çim ve çit tutarları için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çim, çitten <span class="m">32</span> TL daha pahalıdır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Çim, çitten <span class="m">320</span> TL daha pahalıdır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Çit, çimden <span class="m">416</span> TL daha pahalıdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Çim, çitten <span class="m">416</span> TL daha pahalıdır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çim: <span class="m">8 · 8 = 64</span> m<span class="m"><sup>2</sup>,</span> <span class="m">64 · 5 = 320</span> TL'dir. Çit: çevre <span class="m">4 · 8 = 32</span> m, <span class="m">32 · 9 = 288</span> TL'dir. Fark <span class="m">320 − 288 = 32</span> TL olup çim daha pahalıdır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0263" data-t="4" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekilde iç dikdörtgen bir resmi, dış dikdörtgen ise resmin çevresine yapılan çerçevenin dış kenarını göstermektedir. Karelerin kenarı <span class="m">1</span> cm olduğuna göre çerçevenin alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:426px" viewBox="0 0 294 240"><polygon points="32,208 252,208 252,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="76,164 208,164 208,76 76,76" fill="#FF8A1F" stroke="none"/><line x1="10" y1="230" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="230" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="230" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="230" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="230" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="230" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="230" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="230" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="230" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="230" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="230" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="252" y1="230" x2="252" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="274" y1="230" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="230" x2="274" y2="230" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="208" x2="274" y2="208" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="274" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="274" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="274" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="274" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="274" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="274" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="274" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="274" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="274" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,208 252,208 252,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="76,164 208,164 208,76 76,76" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">56</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">80</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dış dikdörtgen <span class="m">10 · 8 = 80</span> cm<span class="m"><sup>2</sup>,</span> iç dikdörtgen <span class="m">6 · 4 = 24</span> cm<span class="m"><sup>2</sup>'dir.</span> Çerçevenin alanı <span class="m">80 − 24 = 56</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0264" data-t="4" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Dikdörtgen biçimli birinci bahçenin kenarları <span class="m">14</span> m ve <span class="m">6</span> m'dir. Kare biçimli ikinci bahçenin çevresi birinci bahçenin çevresine eşittir. İkinci bahçenin alanı, birincinin alanından kaç m<span class="m"><sup>2</sup></span> fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Birinci bahçenin çevresi <span class="m">2 · (14 + 6) = 40</span> m'dir. Karenin bir kenarı <span class="m">40 ÷ 4 = 10</span> m'dir. Alanlar <span class="m">10 · 10 = 100</span> m<span class="m"><sup>2</sup></span> ve <span class="m">14 · 6 = 84</span> m<span class="m"><sup>2</sup>'dir.</span> Fark <span class="m">16</span> m<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s5-0780" data-t="5" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Kenarları <span class="m">8</span> cm ve <span class="m">3</span> cm olan iki eş dikdörtgen karton, önce uzun kenarları, sonra kısa kenarları çakışacak biçimde birleştiriliyor. Oluşan iki şeklin çevreleri farkı kaç santimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzun kenarlar birleşince kenarlar <span class="m">8</span> cm ve <span class="m">6</span> cm, çevre <span class="m">28</span> cm olur. Kısa kenarlar birleşince kenarlar <span class="m">16</span> cm ve <span class="m">3</span> cm, çevre <span class="m">38</span> cm olur. Fark <span class="m">10</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0783" data-t="5" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Alanı <span class="m">72</span> cm<span class="m"><sup>2</sup></span> olan dikdörtgen biçimli bir karton, tek bir düz kesimle iki eş kareye ayrılıyor. Kartonun kesilmeden önceki çevresi kaç santimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir karenin alanı <span class="m">72 : 2 = 36</span> cm<span class="m"><sup>2</sup>,</span> kenarı <span class="m">6</span> cm'dir. Kartonun kenarları <span class="m">12</span> cm ve <span class="m">6</span> cm, çevresi <span class="m uz">12 + 6 + 12 + 6 = 36</span> cm olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0785" data-t="5" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kenarları <span class="m">25</span> m ve <span class="m">14</span> m olan dikdörtgen biçimli bir tarlanın tamamına gübre atılacaktır. Bir torba gübre <span class="m">60</span> m<span class="m"><sup>2</sup></span> alana yetiyor ve <span class="m">80</span> TL'ye satılıyor. Torbalar bölünmeden satıldığına göre en az kaç TL ödenir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">480</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">28 000</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">160</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">400</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan <span class="m">25 × 14 = 350</span> m<span class="m"><sup>2</sup>'dir.</span> <span class="m">5</span> torba <span class="m">300</span> m<span class="m"><sup>2</sup>'ye</span> yeter, <span class="m">50</span> m<span class="m"><sup>2</sup></span> kalır. Bu yüzden <span class="m">6</span> torba gerekir: <span class="m">6 × 80 = 480</span> TL. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0125" data-t="5" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Çevresi <span class="m">20</span> cm olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kare de bir dikdörtgen sayılır.) (Kenarların yeri değişince aynı dikdörtgen sayılır.)</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">10</span> olmalıdır: <span class="m uz">(1, 9), (2, 8), (3, 7), (4, 6), (5, 5).</span> Toplam <span class="m">5</span> dikdörtgen çizilebilir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0128" data-t="5" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Çevresi <span class="m">36</span> cm olan bir dikdörtgenin uzun kenarı, kısa kenarının <span class="m">2</span> katıdır. Kısa kenar kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">36 ÷ 2 = 18</span> cm'dir. Uzun kenar kısanın <span class="m">2</span> katı olduğundan toplam <span class="m">3</span> eş parçadır; bir parça <span class="m">18 ÷ 3 = 6</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0134" data-t="5" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Alanı <span class="m">24</span> birim kare olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kenarların yeri değişince aynı dikdörtgen sayılır.)</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarpımı <span class="m">24</span> olan kenar çiftleri: <span class="m uz">(1, 24), (2, 12), (3, 8), (4, 6).</span> <span class="m">4</span> farklı dikdörtgen çizilebilir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0139" data-t="5" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Alanı <span class="m">30</span> cm<span class="m"><sup>2</sup></span> olan ve kenar uzunlukları doğal sayı olan bir dikdörtgenin çevresi aşağıdakilerden hangisi OLAMAZ?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span> cm</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">22</span> cm</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">26</span> cm</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">34</span> cm</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kenar çiftleri: <span class="m uz">(1, 30), (2, 15), (3, 10), (5, 6).</span> Çevreler <span class="m">62, 34, 26, 22</span> cm'dir. <span class="m">24</span> cm bunların arasında yoktur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0782" data-t="5" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Dikdörtgen biçimli bir duvar, şekildeki gibi iki dikdörtgen bölüme ayrılıp boyanmıştır. Şekilde soru işaretiyle gösterilen genişlik kaç metredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 98.7"><text x="52" y="61.3" font-size="12" text-anchor="end" fill="var(--baslik)"></text><rect x="60" y="24" width="116.7" height="66.7" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="118.3" y="61.3" font-size="12" text-anchor="middle" fill="var(--baslik)">42 m²</text><text x="118.3" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">7 m</text><rect x="176.7" y="24" width="83.3" height="66.7" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><text x="218.3" y="61.3" font-size="12" text-anchor="middle" fill="var(--baslik)">30 m²</text><text x="218.3" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">?</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">23</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Soldaki bölümün yüksekliği <span class="m">42 : 7 = 6</span> m'dir. Sağdaki bölümün yüksekliği de <span class="m">6</span> m olduğundan genişliği <span class="m">30 : 6 = 5</span> m olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0143" data-t="5" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Kenar uzunlukları <span class="m">12</span> m ve <span class="m">8</span> m olan dikdörtgen biçimli bir bahçenin çevresine, köşelerde de direk bulunacak biçimde <span class="m">2</span> m arayla direk dikilecektir. Kaç direk gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">20</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevre <span class="m">2 · (12 + 8) = 40</span> m'dir. Çevre kapalı bir şekil olduğundan direk sayısı aralık sayısına eşittir: <span class="m">40 ÷ 2 = 20</span> direk. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 7 <span>Zor</span></h3>
+<section class="mfs-q" id="s5-0145" data-t="6" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Uzun kenarı <span class="m">14</span> cm, çevresi <span class="m">40</span> cm olan dikdörtgen biçimli bir kartonun alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">56</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">140</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">280</span> cm<span class="m"><sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">84</span> cm<span class="m"><sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Komşu kenarların toplamı <span class="m">40 ÷ 2 = 20</span> cm'dir; kısa kenar <span class="m">20 − 14 = 6</span> cm'dir. Alan <span class="m">14 · 6 = 84</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0243" data-t="6" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kenarı <span class="m">3</span> cm olan <span class="m">4</span> eş kare, kenarları tam çakışacak biçimde yan yana getirilerek tek parçalı bir şekil oluşturuluyor. Oluşan şeklin çevresi en az kaç cm olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">48</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevrenin en küçük olması için kareler en çok kenarı paylaşmalıdır: <span class="m">2 · 2</span> dizilişinde dışta <span class="m">8</span> kenar kalır, <span class="m">8 · 3 = 24</span> cm. Çubuk, L, T gibi dizilişlerde <span class="m">10</span> kenar kalır (<span class="m">30</span> cm). <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0258" data-t="6" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir dikdörtgenin çevresi <span class="m">34</span> cm'dir. Uzun kenarı kısa kenarından <span class="m">5</span> cm fazladır. Bu dikdörtgenin alanı kaç cm<span class="m"><sup>2</sup>'dir?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">34</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">104</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">66</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yarım çevre <span class="m">34 ÷ 2 = 17</span> cm'dir. Toplamları <span class="m">17,</span> farkları <span class="m">5</span> olan sayılar <span class="m">6</span> ve <span class="m">11'dir.</span> Alan <span class="m">6 · 11 = 66</span> cm<span class="m"><sup>2</sup>'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0242" data-t="6" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekil, iki dikdörtgenin birleştirilmesiyle oluşmuştur. Karelerin kenarı <span class="m">1</span> cm olduğuna göre şeklin çevresi kaç cm'dir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:362px" viewBox="0 0 250 174"><polygon points="32,142 208,142 208,76 120,76 120,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="164" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="164" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="164" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="164" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="164" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="164" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="164" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="164" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="164" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="164" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="164" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="230" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="230" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="230" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="230" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="230" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="230" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="230" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,142 208,142 208,76 120,76 120,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">26</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">34</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">32</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yatay kenarlar <span class="m">8 + 4 + 4 = 16</span> cm, dikey kenarlar <span class="m">3 + 2 + 5 = 10</span> cm'dir. Çevre <span class="m">16 + 10 = 26</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0266" data-t="6" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Ayşe'nin <span class="m">28</span> m çiti vardır. Bu çitin tamamıyla dikdörtgen biçimli bir bahçenin çevresi çevrilecektir. Kenar uzunlukları metre cinsinden doğal sayıdır ve bahçenin alanı en az <span class="m">45</span> m<span class="m"><sup>2</sup></span> olacaktır. Bu koşulları sağlayan kaç farklı bahçe ölçüsü vardır? (Kare de bir dikdörtgendir.)</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yarım çevre <span class="m">14</span> m'dir. Kenar çiftleri ve alanlar: <span class="m">4 · 10 = 40,</span> <span class="m">5 · 9 = 45,</span> <span class="m">6 · 8 = 48,</span> <span class="m">7 · 7 = 49</span> m<span class="m"><sup>2</sup>.</span> Alanı en az <span class="m">45</span> olanlar <span class="m">5 · 9,</span> <span class="m">6 · 8,</span> <span class="m">7 · 7</span> olmak üzere <span class="m">3</span> tanedir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0251" data-t="6" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kareli zeminde merdiven biçiminde bir şekil çizilmiştir. Karelerin kenarı <span class="m">1</span> birim olduğuna göre bu merdivenin kapladığı alan kaç birim karedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:362px" viewBox="0 0 250 218"><polygon points="32,186 208,186 208,142 164,142 164,98 120,98 120,76 76,76 76,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="208" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="208" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="208" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="208" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="208" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="208" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="208" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="208" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="208" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="208" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="208" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="208" x2="230" y2="208" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="230" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="230" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="230" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="230" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="230" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="230" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="230" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="230" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,186 208,186 208,142 164,142 164,98 120,98 120,76 76,76 76,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">32</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">56</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">36</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Şekli <span class="m">2</span> birim genişliğinde dört dikey şeride ayıralım. Yükseklikler <span class="m">7,</span> <span class="m">5,</span> <span class="m">4,</span> <span class="m">2'dir.</span> Alan <span class="m uz">2 · 7 + 2 · 5 + 2 · 4 + 2 · 2</span> <span class="m">= 14 + 10 + 8 + 4</span> <span class="m">= 36</span> birim karedir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0784" data-t="6" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir dikdörtgenin uzun kenarı <span class="m">3</span> cm kısaltılıp kısa kenarı <span class="m">3</span> cm uzatılınca bir kare elde ediliyor. Bu karenin çevresi <span class="m">40</span> cm'dir. Karenin alanı ilk dikdörtgenin alanından kaç cm<span class="m"><sup>2</sup></span> fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin kenarı <span class="m">40 : 4 = 10</span> cm, alanı <span class="m">100</span> cm<span class="m"><sup>2</sup>'dir.</span> İlk kenarlar <span class="m">10 + 3 = 13</span> cm ve <span class="m">10 − 3 = 7</span> cm'dir. Alan <span class="m">13 × 7 = 91</span> cm<span class="m"><sup>2</sup>,</span> fark <span class="m">9</span> cm<span class="m"><sup>2</sup></span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0265" data-t="6" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekil, kareli zeminde bir dikdörtgen biçimli kartonun dört köşesinden eş kareler kesilerek elde edilmiştir. Karelerin kenarı <span class="m">1</span> cm olduğuna göre kalan şeklin çevresi kaç cm'dir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:440px" viewBox="0 0 330 234.3"><polygon points="74.3,202.9 245.7,202.9 245.7,160 288.6,160 288.6,74.3 245.7,74.3 245.7,31.4 74.3,31.4 74.3,74.3 31.4,74.3 31.4,160 74.3,160" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="224.3" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="31.4" y1="224.3" x2="31.4" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="52.9" y1="224.3" x2="52.9" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="74.3" y1="224.3" x2="74.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="95.7" y1="224.3" x2="95.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="117.1" y1="224.3" x2="117.1" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="138.6" y1="224.3" x2="138.6" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="160" y1="224.3" x2="160" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="181.4" y1="224.3" x2="181.4" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="202.9" y1="224.3" x2="202.9" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="224.3" y1="224.3" x2="224.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="245.7" y1="224.3" x2="245.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="267.1" y1="224.3" x2="267.1" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="288.6" y1="224.3" x2="288.6" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="310" y1="224.3" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="224.3" x2="310" y2="224.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="202.9" x2="310" y2="202.9" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="181.4" x2="310" y2="181.4" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="160" x2="310" y2="160" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="138.6" x2="310" y2="138.6" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="117.1" x2="310" y2="117.1" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="95.7" x2="310" y2="95.7" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="74.3" x2="310" y2="74.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="52.9" x2="310" y2="52.9" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="31.4" x2="310" y2="31.4" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="74.3,202.9 245.7,202.9 245.7,160 288.6,160 288.6,74.3 245.7,74.3 245.7,31.4 74.3,31.4 74.3,74.3 31.4,74.3 31.4,160 74.3,160" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">32</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">80</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Köşeden kare kesilince kaybedilen yatay ve dikey kenar uzunluğu kadar yeni kenar oluşur; çevre değişmez. Çevre, <span class="m">12</span> ve <span class="m">8</span> cm'lik dikdörtgeninki kadardır: <span class="m">2 · (12 + 8) = 40</span> cm. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0786" data-t="6" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Çevresi <span class="m">60</span> m, uzun kenarı <span class="m">18</span> m olan dikdörtgen biçimli bir bahçeye çim ekilecektir. İşi yapan kişi <span class="m">1</span> saatte <span class="m">12</span> m<span class="m"><sup>2</sup></span> yere çim ekiyor ve saat başına <span class="m">150</span> TL alıyor. Bahçenin tamamı için kaç TL ödenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9 450</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5 400</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">750</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2 700</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki kısa kenar <span class="m">60 − 18 − 18 = 24</span> m, bir kısa kenar <span class="m">12</span> m'dir. Alan <span class="m">18 × 12 = 216</span> m<span class="m"><sup>2</sup>,</span> süre <span class="m">216 : 12 = 18</span> saat, ücret <span class="m">18 × 150 = 2 700</span> TL olur. <strong>Cevap: D</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">62 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/5-sinif-cevre-ve-alan-etrafini-mi-icini.html">çevre ve alan konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/5-sinif-matematik.html">5. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
