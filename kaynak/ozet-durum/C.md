@@ -5,11 +5,11 @@ Bu dosyayı yalnız Sohbet C değiştirir.
 
 
 ## Grup 1
-- [ ] Doğruda Açılar (`tyt-dogruda-acilar-konu-ozeti`, şu an 4 sayfa)
-- [ ] Üçgende Açılar (`tyt-ucgende-acilar-konu-ozeti`, şu an 4 sayfa)
-- [ ] Dik Üçgen ve Pisagor (`tyt-dik-ucgen-ve-pisagor-konu-ozeti`, şu an 3 sayfa)
-- [ ] Özel Üçgenler (`tyt-ozel-ucgenler-konu-ozeti`, şu an 3 sayfa)
-- [ ] Açıortay (`tyt-aciortay-konu-ozeti`, şu an 3 sayfa)
+- [g] Doğruda Açılar (`tyt-dogruda-acilar-konu-ozeti`, şu an 4 sayfa)
+- [g] Üçgende Açılar (`tyt-ucgende-acilar-konu-ozeti`, şu an 4 sayfa)
+- [g] Dik Üçgen ve Pisagor (`tyt-dik-ucgen-ve-pisagor-konu-ozeti`, şu an 3 sayfa)
+- [g] Özel Üçgenler (`tyt-ozel-ucgenler-konu-ozeti`, şu an 3 sayfa)
+- [g] Açıortay (`tyt-aciortay-konu-ozeti`, şu an 3 sayfa)
 
 ## Grup 2
 - [ ] Kenarortay (`tyt-kenarortay-konu-ozeti`, şu an 4 sayfa)
