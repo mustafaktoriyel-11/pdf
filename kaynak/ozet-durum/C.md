@@ -19,6 +19,6 @@ Bu dosyayı yalnız Sohbet C değiştirir.
 - [x] Çokgenler (`tyt-cokgenler-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 3
-- [g] Dörtgenler (`tyt-dortgenler-konu-ozeti`, şu an 4 sayfa)
-- [g] Çember ve Daire (`tyt-cember-ve-daire-konu-ozeti`, şu an 4 sayfa)
-- [g] Katı Cisimler (`tyt-kati-cisimler-konu-ozeti`, şu an 4 sayfa)
+- [x] Dörtgenler (`tyt-dortgenler-konu-ozeti`, şu an 4 sayfa)
+- [x] Çember ve Daire (`tyt-cember-ve-daire-konu-ozeti`, şu an 4 sayfa)
+- [x] Katı Cisimler (`tyt-kati-cisimler-konu-ozeti`, şu an 4 sayfa)
