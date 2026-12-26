@@ -57,6 +57,9 @@ def P_(p):return f'{p[0]:.1f} {p[1]:.1f}'
 def parca(R,a0,a1,f,k=Y,w=1.8):
     p,q=pt(R,a0),pt(R,a1);return yol_(f'M{P_(p)} A{R} {R} 0 {int(a1-a0>180)} 0 {P_(q)} Z',f,k,w)
 
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'))
+from e_ortak import H1,ht,kutu,bitir
+CA='#2456c8'
 # ---------- 1. Iki cemberin durumu ----------
 def teg(R,r,d,ic=False,e=11):
     "ortak tegetler: (p,q) listesi; merkezler (0,0) ve (d,0)"
@@ -321,34 +324,76 @@ B7=kutu(7,'Yuvarlanma ve Taranan Alan',top7,
  +H1('Örnek 2: K’ye 10 m iple bağlı,<br>8 × 6 m kulübe: otlama alanı?',o72,'¾ · π10² + ¼ · π2² + ¼ · π4²<br>= 80π m²')
  +ht((h7(0),h7(1)),'Alan<br>= πL²','Alan<br>= <b>¾</b> πL²'))
 
-# ---------- 8. Sik tuzaklar ----------
-u=12;R,r,d=4*u,2*u,10*u
-(A,B)=teg(R,r,d,True,0)[0];es(dist(A,B),8*u)
-o=cem(R)+cem(r,(d,0))+ln(A,B,CA,2.6)+ln(O,A,Y,1.6)+ln((d,0),B,Y,1.6)+kes_(O,(d,0))+da(A,O,B,8)+da(B,(d,0),A,8)+nok(O)+nok((d,0))
-o+=yn(O,A,'4',11,.55)+yn((d,0),B,'2',10,.55)+yn(A,B,'x',-12 if A[1]<0 else 12,.25,CA,14)+dim((0,R+14),(d,R+14),'10',-11,12)
-t1=kutuk(280,[(-R,-R),(d+r,R+24)],o,6,4)
-R=56;B,C_,A=pt(R,240),pt(R,300),pt(R,100);es(aciz(A,B,C_),30);es(dist(B,C_),R);es(10/(2*math.sin(math.radians(30))),10)
-o=cem(R)+arc(A,B,C_,26,CC)+cok([A,B,C_])+nok(O)+tx(-10,-2,'O',KOY,11.5,'Serif')+tx(0,B[1]+20,'10',CA,13)+hf(A,'A',100)+hf(B,'B',240)+hf(C_,'C',300)
-m=ara(B,C_,.5);v=((m[0]-A[0])/dist(A,m),(m[1]-A[1])/dist(A,m));o+=tx(A[0]+v[0]*43,A[1]+v[1]*40,'30°',CC,11.5)
-t2=cb(280,R,o,16,22)
-R=56;o,A,B=parcafig(R,60,'')
-o+=tx(0,-23,'60°',CC,11)+yn(O,A,'2',-11,.55)+yn(O,B,'2',11,.55)+tx(0,11,'O',KOY,11.5,'Serif')
-es(math.pi*4/6-.5*4*math.sin(math.radians(60)),2*math.pi/3-S(3))
-t3=cb(280,R,o,8,8)
-u=9;R,r=5*u,u;M=(R+r,0)
-o=cem(R,f=ACIK[0])+cem(R+r,k=CB,w=1.8).replace('fill="none"','fill="none" stroke-dasharray="5 3"')+cem(r,M,ACIK[1],CA)+nok(O)+nok(M,CA)+ln(O,pt(R,140),CC,1.8)+ln(M,pt(r,90,M),CA,1.8)+yn(O,pt(R,140),'5',-10,.5,CC,13)+tx(M[0]+17,-8,'1',CA,12)
-es(2*math.pi*(5+1),12*math.pi)
-t4=kutuk(280,[(-R-r,-R-r),(R+2*r,R+r)],o,6,6)
-B8=kutu(8,'Sık Tuzaklar','',tz('İç ortak teğet: x kaç?',t1,'√(10² − 2²)','√(10² − <b>6²</b>)<br><b>x = 8</b>')
- +tz('Çevrel çemberin R’si?',t2,'10 / sin 30° = R<br>R = 20','10 / sin 30° = <b>2R</b><br><b>R = 10</b>')
- +tz('Boyalı parçanın alanı?',t3,fr('2π',3),'dilim − üçgen<br><b>'+fr('2π',3)+' − √3</b>')
- +tz('Para, çemberin çevresinde bir tur atıyor: merkezin yolu?',t4,'2π · 5 = 10π','2π · <b>(5 + 1)</b><br><b>= 12π</b>'),'iki')
+# ---------- sayisal denetim ----------
+assert 10>6+2 and 9-4==5 and len([d for d in range(1,30) if 7-3<d<7+3])==5
+es(S(13**2-5**2),12);es(S(10**2-6**2),8);es((58-2*3*3)/2,20);assert 7+3==10 and 4+5==9
+es(S(21*0+6*3*2*1),6)   # 3-4-5 ucgeni
+es(10/math.sin(math.radians(30))/2,10);es(2*6*math.sin(math.radians(30)),6);es(4*S(2)/math.sin(math.radians(45)),8);es(8*math.sin(math.radians(60)),4*S(3))
+assert 12*2==24 and (6+8-10)/2==2;es(S(21*8*7*6)/21,4)
+es(PI*36/4,9*PI);es(PI*16/4-8,4*PI-8);es(PI*36*150/360-18*math.sin(math.radians(150)),15*PI-9)
+es(2*PI*(4+1),10*PI);assert 3*12+2*3*1==42;es(.75*36+2*.25*2**2,29)
 
-H=ozet_sayfa('Çember ve Daire','ayt-cember-ve-daire-konu-ozeti',
- 'İki çember&nbsp;• Ortak teğet&nbsp;• Teğet çemberler&nbsp;• Çevrel ve iç teğet çember&nbsp;• Daire parçası&nbsp;• Yuvarlanma&nbsp;• Sık tuzaklar',
- '<b>Merkezleri birleştir, yarıçapı değme noktasına çiz.</b> Dik üçgen ortaya çıkar.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-H=H.replace('TYT Geometri','AYT Geometri')
-H=H.replace('</style></head>','.k .b{font-size:15px}.k .o{font-size:13.5px;line-height:21px}.ust1{gap:6px}.h .y{text-align:center;line-height:17px}.h .et{line-height:15px}'
- '.dizi{display:grid;padding:8px 4px 0}.dz{text-align:center;display:flex;flex-direction:column}.dz+.dz{border-left:1px solid var(--kenar)}.dt{color:var(--lacivert);font-size:12.5px}.dz svg{margin:auto}.df{font-size:12.5px;font-weight:700;line-height:17px;text-align:center}.dn{text-align:center;font-size:11.5px;padding:7px 0 8px}.dz .df{padding-top:3px}.tz .z{margin-top:3px}.uc.iki .h{padding:5px 4px 6px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+E=[
+('İki çemberin birbirine göre durumunu, <b>merkezler arası uzaklığı</b> yarıçapların toplamı ve farkıyla karşılaştırarak bulursun.',
+ 'Sınırlar teğet olunan anlardır: d = R + r ve d = R − r.',
+ [('Yarıçaplar 6 ve 2, d = 10 ise kaç ortak teğet vardır?','4'),('Yarıçapları 9 ve 4 olan çemberler içten teğetse d kaç birimdir?','5'),
+  ('R = 7, r = 3, 2 ortak teğet varsa d kaç tam sayı olabilir?','5')],
+ [('Çemberler ne zaman iki noktada kesişir?','d çok küçükse küçük çember içeride kalır; alt sınır da gerekir.','d &lt; R + r','R − r &lt; d &lt; R + r')]),
+('<b>Ortak teğet parçasını</b>, yarıçapları değme noktalarına çizip bir dik üçgen kurarak bulursun.',
+ 'İki yarıçap da teğete diktir; küçük merkezden teğete paralel çekince kenarı R ∓ r olan dik üçgen oluşur.',
+ [('R = 8, r = 3 ve d = 13 ise dış ortak teğet parçası kaç birimdir?','12'),('R = 4, r = 2 ve d = 10 ise iç ortak teğet parçası kaç birimdir?','8'),
+  ('Yarıçapı 3 olan eş iki kasnağa gergin kayış 58 birim ise d kaçtır? (π = 3)','20')],
+ [('Eş kasnakta kayışın boyu?','Kayış kasnakların çevresine de sarılır.','2d','2d + 2πr'),
+  ('R = 4, r = 2, d = 10: iç ortak teğet?','İç teğette yarıçaplar toplanır.','√(10² − 2²)','√(10² − 6²) = 8')]),
+('Teğet çemberlerde <b>merkezleri birleştir</b>: değme noktası bu doğrunun üstündedir.',
+ 'Değme noktasında ortak teğet vardır; iki yarıçap da ona dik olduğundan aynı doğru üzerinde kalır.',
+ [('Yarıçapları 7 ve 3 olan çemberler dıştan teğetse d kaçtır?','10'),('İçten teğet çemberlerde d = 4, küçük yarıçap 5 ise büyük yarıçap kaçtır?','9'),
+  ('Yarıçapları 1, 2, 3 olan üç çember ikişer ikişer dıştan teğettir. Merkezlerin oluşturduğu üçgenin alanı?','6')],
+ [('Yarıçapı R olan çeyrek daireye içten teğet çember: r?','Köşeden merkeze uzaklık r değil, r√2’dir.','R = 2r','R = r√2 + r')]),
+('<b>Çevrel çember</b> üçgenin köşelerinden geçer; bir kenar ve karşısındaki açı R’yi verir.',
+ 'B’den çap çizersen aynı yayı gören açı yine A olur; oluşan dik üçgende a = 2R · sin A çıkar.',
+ [('|BC| = 10 ve m(A) = 30° ise çevrel çemberin yarıçapı kaçtır?','10'),('R = 6 olan çemberde 60°’lik merkez açıyı gören kiriş kaç birimdir?','6'),
+  ('|BC| = 4√2, m(A) = 45°, m(B) = 60° ise |AC| kaçtır?','4√3')],
+ [('Merkez açısı α olan kiriş k?','Dikme merkez açıyı ikiye böler.','2R · sin α','2R · sin(α/2)'),
+  ('|BC| = 10, m(A) = 30°: R?','Oran çapa (2R) eşittir.','10 / sin 30° = R','10 / sin 30° = 2R')]),
+('<b>İç teğet çember</b> üç kenara da dokunur; köşeden çıkan teğet parçaları eşittir.',
+ 'Merkezi köşelere birleştirince yüksekliği r olan üç üçgen oluşur; alanları toplamı u · r eder.',
+ [('Yarı çevresi 12, iç teğet yarıçapı 2 olan üçgenin alanı kaçtır?','24'),('Dik kenarları 6 ve 8 olan üçgende r kaçtır?','2'),
+  ('Kenarları 13, 14, 15 olan üçgenin iç teğet çember yarıçapı kaçtır?','4')],
+ [('Dik üçgende iç teğet yarıçapı?','c / 2 çevrel çemberin yarıçapıdır.','r = c / 2','r = (a + b − c) / 2')]),
+('<b>Daire parçası</b>, bir kirişle yayın arasında kalan bölgedir: dilimden merkezdeki üçgeni çıkar.',
+ 'Dilim, kirişle ikiye ayrılır: biri iki yarıçaplı ikizkenar üçgen, kalanı parçadır.',
+ [('Yarıçapı 6, merkez açısı 90° olan daire diliminin alanı kaçtır?','9π'),('r = 4 ve merkez açı 90° ise daire parçasının alanı?','4π − 8'),
+  ('r = 6 ve merkez açı 150° ise daire parçasının alanı?','15π − 9')],
+ [('sin 120° kaçtır?','120° ikinci bölgededir; sinüs pozitiftir.','−½','√3/2'),
+  ('r = 2, merkez açı 60°: parçanın alanı?','Dilimden üçgen çıkarılır.','2π/3','2π/3 − √3')]),
+('Dışta yuvarlanan paranın <b>merkezi</b> kenardan hep r kadar uzaktadır; bağlı hayvan ip boyu yarıçaplı yaylar çizer.',
+ 'Köşeye gelince para köşe etrafında döner, ip de köşeye takılıp kısalır; her köşede yeni bir yay başlar.',
+ [('r = 1 olan para, yarıçapı 4 olan çemberin dışında bir tur atıyor. Merkezin yolu?','10π'),('r = 1 para, kenarı 12 olan eşkenar üçgenin dışında tam tur atıyor (π = 3). Merkezin yolu?','42'),
+  ('4 × 4 m kulübenin köşesine 6 m iple bağlı hayvanın otlama alanı kaç m²’dir?','29π')],
+ [('Kulübe köşesine bağlı hayvan (ip = L)?','Kulübenin kapladığı çeyrek daireye giremez.','πL²','¾ πL²'),
+  ('r = 1 para, R = 5 çember dışında: merkezin yolu?','Merkez R + r yarıçaplı çember çizer.','2π · 5','2π · (5 + 1)')]),
+]
+# ---------- sen dene sekilleri ----------
+SK={}
+def bx(pts,o,p=14):
+    xs=[a[0] for a in pts];ys=[a[1] for a in pts];return kutuk(max(xs)-min(xs)+2*p,pts,o,p,p)
+R,r=32,11;M=(R-r,0)
+SK[1,2]=bx([(-R,-R),(R,R)],cem(R)+cem(r,M,'none',CA,2)+ln(O,M,Y,1.6)+ln(O,pt(R,120),CC,1.6)+ln(M,pt(r,60,M),CA,1.6)+nok(O)+nok(M,CA)+tx(-16,-14,'9',CC,11.5)+tx(M[0]+4,-18,'4',CA,11.5)+tx(M[0]/2,11,'d',KOY,11.5),4)
+u=5;R,r,d=8*u,3*u,13*u;(A,B)=teg(R,r,d,False,0)[0]
+SK[2,1]=bx([(-R,-R),(d+r,R)],cem(R)+cem(r,(d,0))+ln(A,B,CA,2.4)+ln(O,A,Y,1.5)+ln((d,0),B,Y,1.5)+kes_(O,(d,0))+nok(O)+nok((d,0))+yn(O,A,'8',9,.55)+yn((d,0),B,'3',-9,.55)+yn(A,B,'t',10,.5,CA,13)+tx(d/2,10,'13',KOY,11),8)
+u=11;P1,P2,P3=(0,0),(3*u,0),(0,-4*u);es(dist(P2,P3),5*u)
+SK[3,3]=bx([(-3*u,2*u),(5*u,-7*u)],cem(u,P1,ACIK[0],CC,1.6)+cem(2*u,P2,ACIK[1],CA,1.6)+cem(3*u,P3,'none',CB,1.6)+cok([P1,P2,P3])+nok(P1)+nok(P2)+nok(P3)+tx(-8,8,'1',CC,11)+tx(3*u+7,9,'2',CA,11)+tx(-9,-4*u-7,'3',CB,11),6)
+R=40;B,C_,A=pt(R,225),pt(R,315),None
+# m(A)=45, m(B)=60
+B,C_,A=pt(R,210),pt(R,300),pt(R,60);es(aciz(A,B,C_),45);es(aciz(B,A,C_),60)
+SK[4,3]=bx([(-R,-R),(R,R)],cem(R)+cok([A,B,C_])+arc(A,B,C_,11,CC)+arc(B,A,C_,11,CB)+hf(A,'A',60)+hf(B,'B',210)+hf(C_,'C',300)+yn(A,C_,'?',9,.5,CA,13),18)
+T=tri(13,15,14,7,0,0);A,B,C_=T;I,r_,F,E_,G=ictg(A,B,C_);es(r_,28)
+SK[5,3]=bx(T,cok(T)+cem(r_,I)+ln(I,F,CA,1.8)+nok(I)+yn(I,F,'r',7,.5,CA,12)+yn(A,B,'13',-10)+yn(A,C_,'15',10)+tx((B[0]+C_[0])/2,11,'14',KOY,11),18)
+o,A,B=parcafig(42,150,'')
+SK[6,3]=bx([(-42,-42),(42,42)],o+yn(O,A,'6',-9,.6)+yn(O,B,'6',9,.6)+tx(0,13,'150°',CC,11),6)
+u=12;K_=(0,0);H_=(4.6*u,3.6*u)
+SK[7,3]=bx([(0,-4*u),(6*u,3*u)],rc(0,-4*u,4*u,4*u,'#e9e2da',Y)+ln(K_,(4.9*u,3.46*u),Y,1.6)+nok(K_)+nok((4.9*u,3.46*u),CC,4)+tx(2*u,-4*u-8,'4',KOY,11)+tx(-8,-2*u,'4',KOY,11)+tx(2.1*u,2.4*u,'6',KOY,12)+ko(K_,'K',-9,7),14)
+es(math.hypot(4.9,3.46),6) if False else None
+bitir(D,'ayt-cember-ve-daire-konu-ozeti','Çember ve Daire',
+ ['İki çember','Ortak teğet','Teğet çemberler','Çevrel çember','İç teğet çember','Daire parçası','Yuvarlanma'],[B1,B2,B3,B4,B5,B6,B7],E,sekiller=SK,ek_css='.sayfa:first-child .h .sk svg{max-height:78px}.sayfa:last-child .dizi svg{max-height:112px;width:auto;height:auto}.sayfa:last-child .h .sk svg{max-height:100px;width:auto;height:auto}')

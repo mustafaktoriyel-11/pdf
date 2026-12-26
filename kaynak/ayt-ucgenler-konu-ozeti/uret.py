@@ -126,6 +126,9 @@ def hata(f,a,b):return ht((f(0),f(1)),a,b)
 TW,TH,EW,EH=270,172,188,112
 
 TH,EH=124,82
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'))
+from e_ortak import H1,ht,kutu,bitir
+MAV='#2456c8';H=H1
 # ---------- 1. Kosinus ile ic uzunluk ----------
 def ic(AD,BD,DC,th):
     "D=(0,0), B solda, C sagda, m(ADB)=th"
@@ -367,34 +370,77 @@ B7=kutu(7,'Kesişen Doğrularda Alan Oranı',ustu(f7,'Ortak taban BE: oran = ala
 # ornek 2 denetimi: (8+y)=2x, (6+x)=1.5y
 yakin(8+10,2*9);yakin(6+9,1.5*10)
 
-# ---------- 8. Sik tuzaklar ----------
-yakin(S(9+25+15),7)
-A,B,C=ucgen(7,3,5);yakin(aci(A,B,C),120)
-g=G([A,B,C],190,80).poly([A,B,C]);koseler(g,A,B,C).yay(A,B,C,1,12,TUR,'120°',26,10).kn(B,A,'5',7).kn(A,C,'3',7).kn(B,C,'a',-8)
-t1=g.svg()
-R=8;A,B,C=nokta(R,110),nokta(R,240),nokta(R,300);O=(0,0);yakin(aci(A,B,C),30);yakin(dist(B,C),8)
-g=G([],112,112,[(O,R)]);g.poly([A,B,C]).cem(O,R);g.ad(A,'A',-3,-11).ad(B,'B',-7,9).ad(C,'C',8,9).yay(A,B,C,1,22,TUR,'30°',60,10).kn(B,C,'8',8)
-t2=g.svg(2)
-yakin(heron(10,17,21),84);A,B,C=ucgen(21,17,10);I,r=icm(A,B,C);yakin(r,3.5)
-g=G([A,B,C],196,90).poly([A,B,C]).cem(I,r);koseler(g,A,B,C).nk(I,GRI,2.4).ln(I,ayak(I,B,C),GRI,1.2,'3 3').kn(I,ayak(I,B,C),'r',3,GRI,10).kn(B,C,'21',-9).kn(B,A,'10',7).kn(A,C,'17',7)
-t3=g.svg()
-A,B,C=ucgen(9,8,4);P=(3,0);yakin(aci(A,B,P),aci(A,P,C))
-g=G([A,B,C],190,88).poly([A,B,C]).ln(A,P,MAV,2.2);koseler(g,A,B,C).ad(P,'D',0,11).yay(A,B,P,1,13).yay(A,P,C,1,13)
-g.kn(B,A,'4',7).kn(A,C,'8',7).kn(B,P,'x',-8,MAV).kn(P,C,'9 − x',-8)
-t4=g.svg()
-B8=kutu(8,'Sık Tuzaklar','',tz('a = ?',t1,'a² = 9 + 25 − 15','cos 120° = −½<br>a² = 49, <b>a = 7</b>')
- +tz('Çevrel çemberin R’si?',t2,'R = 8 ÷ sin 30°<br>= 16','8 ÷ sin 30° = 2R<br><b>R = 8</b>')
- +tz('Alan = 84 ise r = ?',t3,'84 = 48 · r<br>(çevre)','84 = <b>24</b> · r<br><b>r = '+'7/2</b>')
- +tz('[AD] açıortay: x = ?',t4,'D orta nokta<br>x = 9/2','x / (9 − x) = 4/8<br><b>x = 3</b>'),'iki')
+# ---------- sayisal denetim ----------
+yakin(9+64-24,49);yakin(25+9-30*math.cos(rad(120)),49);yakin((49+81)/2-16,49)
+yakin(6/math.sin(rad(30))/2,6);yakin(2*5*math.sin(rad(30)),5);yakin(8*S(2)*math.sin(rad(30))/math.sin(rad(45)),8)
+yakin((9+8+7)/2-9,3);assert 15*2==30 and 13+(13+2*2)==30
+yakin(13/2,6.5);yakin(2*heron(13,14,15)/14,12);yakin(13*14*15/(4*heron(13,14,15)),65/8)
+yakin(5*4/10,2);yakin(2*3*6*math.cos(rad(60))/9,2);yakin(2*6*12*math.cos(rad(45))/18,4*S(2))
+assert 180-70==110 and 10*6/12==5;yakin(6/math.sin(rad(30))/2,6);assert 20*2/5==8
+for d_,e_,v_ in((.5,.5,2),(.5,1/3,1)):
+    A,B,C=(3,7),(0,0),(10,0);Q,E_,P=kesisim(A,B,C,d_,e_);yakin(dist(A,P)/dist(P,Q),v_)
 
+E=[
+('İçteki bir doğru parçasını bulmak için <b>iki küçük üçgende ayrı ayrı kosinüs teoremi</b> yazarsın.',
+ 'cos(180° − θ) = −cos θ olduğundan iki denklemdeki kosinüsler birbirini götürür. Şekle üçgen üçgen bak.',
+ [('|AB| = 3, |AC| = 8, m(A) = 60° ise |BC| kaçtır?','7'),('[BC] üstünde D: |AD| = 5, |BD| = 3, m(ADB) = 120° ise |AB| kaçtır?','7'),
+  ('|AB| = 7, |AC| = 9 ve |BD| = |DC| = 4 ise |AD| kaçtır?','7')],
+ [('D’deki iki açı için kosinüs?','Açılar bütünler; kosinüsleri zıt işaretlidir.','iki yanda cos θ','bir yanda −cos θ'),
+  ('b = 3, c = 5, m(A) = 120° ise a?','cos 120° = −½ olduğundan terim artı olur.','a² = 9 + 25 − 15','a² = 49, a = 7')]),
+('Her kenarın karşısındaki açının sinüsüne oranı <b>çevrel çemberin çapıdır</b>.',
+ 'B’den çap çizersen aynı yayı gören açı A’ya eşit olur; dik üçgende a = 2R · sin A çıkar.',
+ [('|BC| = 6 ve m(A) = 30° ise R kaçtır?','6'),('R = 5 ve m(A) = 30° ise |BC| kaçtır?','5'),
+  ('m(A) = 45°, m(B) = 30° ve |BC| = 8√2 ise |AC| kaçtır?','8')],
+ [('D, A’ya göre karşı yaydaysa m(D)?','Aynı kirişi karşı yaylardan gören açılar bütünlerdir.','m(A)','180° − m(A)'),
+  ('a = 8, m(A) = 30° ise R?','Oran yarıçapa değil çapa eşittir.','8 ÷ sin 30° = R','8 ÷ sin 30° = 2R, R = 8')]),
+('<b>İç teğet çemberde</b> bir köşeden çıkan iki teğet parçası eşittir.',
+ 'Teğet parçaları x, y, z olsun; x + y + z = u ve karşı kenar y + z = a olduğundan x = u − a.',
+ [('|AB| = 7, |AC| = 8, |BC| = 9. A’dan çizilen teğet parçası kaç birimdir?','3'),('Yarı çevresi 15, r = 2 olan üçgenin alanı kaçtır?','30'),
+  ('Hipotenüsü 13, iç teğet yarıçapı 2 olan dik üçgenin çevresi kaçtır?','30')],
+ [('İç teğet çember kenara nerede değer?','Değme noktası genelde orta nokta değildir.','kenarın ortasında','köşeden uzaklığı u − karşı kenar')]),
+('<b>Alan köprüsü:</b> alanı bir formülle bul, ötekine yazıp r, R ya da yüksekliği çek.',
+ 'Aynı üçgenin alanı her formülde aynıdır; eşitlik bilinmeyeni verir.',
+ [('Kenarları 5, 12, 13 olan üçgende R kaçtır?','13/2'),('Kenarları 13, 14, 15 olan üçgende 14’lük kenara ait yükseklik kaçtır?','12'),
+  ('Kenarları 13, 14, 15 olan üçgende R kaçtır?','65/8')],
+ [('a kenarına ait yükseklik?','Alan = a · hₐ / 2.','Alan / a','2 · Alan / a'),
+  ('Kenarları 10, 17, 21, alanı 84 ise r?','Alan = u · r; u yarı çevredir.','84 = 48 · r','84 = 24 · r, r = 7/2')]),
+('<b>Açıortay uzunluğunu</b> büyük üçgenin alanını iki parçanın toplamı olarak yazıp bulursun.',
+ 'İki parçanın da A’daki açısı α, ortak kenarı n’dir; bu yüzden n tek bilinmeyen kalır.',
+ [('[AD] açıortay, |AB| = 4, |AC| = 6, |BC| = 5 ise |BD| kaçtır?','2'),('m(BAC) = 120°, |AB| = 3, |AC| = 6 ise açıortay |AD| kaçtır?','2'),
+  ('m(BAC) = 90°, |AB| = 6, |AC| = 12 ise açıortay |AD| kaçtır?','4√2')],
+ [('Parça üçgenin alanında hangi açı?','Açıortay A açısını ikiye böler.','sin 2α','sin α'),
+  ('|AB| = 4, |AC| = 8, |BC| = 9, açıortay: |BD|?','Kenarlar oranında böler.','D orta nokta, x = 9/2','x / (9 − x) = 4/8, x = 3')]),
+('Üç yükseklik <b>diklik merkezi H</b>’de kesişir; dar açılı üçgende m(BHC) = 180° − m(A).',
+ 'AEHF dörtgeninde E ve F açıları 90° olduğundan A ile H açıları bütünlerdir.',
+ [('Dar açılı ABC’de m(A) = 70° ise m(BHC) kaç derecedir?','110°'),('a = 10, hₐ = 6, b = 12 ise h<sub>b</sub> kaçtır?','5'),
+  ('m(BHC) = 150° ve |BC| = 6 ise çevrel çemberin yarıçapı kaçtır?','6')],
+ [('m(BHC) kaç derece?','2 · m(A) çevrel çember merkezindeki açıdır.','2 · m(A)','180° − m(A)')]),
+('Yüksekliği aynı üçgenlerde <b>alan oranı taban oranına</b> eşittir.',
+ 'ABE ile DBE’nin tabanı BE ortaktır; A ve D’den inen yüksekliklerin oranı |AP| / |PD|’dir.',
+ [('D ∈ [BC], |BD| / |DC| = 2/3 ve Alan(ABC) = 20 ise Alan(ABD) kaçtır?','8'),('[AD] ve [BE] kenarortayları P’de kesişiyor. |AP| / |PD| kaçtır?','2'),
+  ('|BD| = |DC|, |EC| = 2|AE|; [AD] ile [BE] P’de kesişiyor. |AP| / |PD| kaçtır?','1')],
+ [('|AP| / |PD| neye eşit?','AE ile EC, AD üzerindeki oranı doğrudan vermez.','|AE| / |EC|','Alan(ABE) / Alan(DBE)')]),
+]
+# ---------- sen dene sekilleri ----------
+SK={}
+A,B,C,P=ic(5,3,4,120);g=G([A,B,C],160,86).poly([A,B,C]).ln(A,P,MAV,2);koseler(g,A,B,C).ad(P,'D',0,11).yay(P,A,B,1,10,TUR,'120°',22,9.5).oto(ara(P,A,.55),'5',MAV,11,'Sans').kn(B,P,'3',-8).kn(B,A,'?',7,MAV)
+SK[1,2]=g.svg()
+A,B,C=ang(45,30);g=G([A,B,C],150,66).poly([A,B,C]);koseler(g,A,B,C).yay(A,B,C,1,11,TUR,'45°',24,9.5).yay(B,A,C,1,14,YES_,'30°',30,9.5).kn(B,C,'8√2',-9).kn(A,C,'?',7,MAV)
+SK[2,3]=g.svg()
+A,B,C=ucgen(9,8,7);I,r,P_,E_,F=teget(A,B,C);g=G([A,B,C],130,84).poly([A,B,C]).cem(I,r);koseler(g,A,B,C).nk(F).ad(F,'F',-9,-6).kn(B,C,'9',-9).kn(A,C,'8',7).kn(A,F,'?',-6,MAV)
+SK[3,1]=g.svg()
+A,B,C=ucgen(14,15,13);P=ayak(A,B,C);g=G([A,B,C],140,84).poly([A,B,C]).ln(A,P,MAV,1.8).dik(P,A,C,6);koseler(g,A,B,C).kn(B,C,'14',-9).kn(B,A,'13',7).kn(A,C,'15',7).kn(P,A,'h',3,MAV,t=.45)
+SK[4,2]=g.svg()
+A,B,C,P=aort(6,12,90);g=G([A,B,C],150,80).poly([A,B,C]).ln(A,P,MAV,2);koseler(g,A,B,C).ad(P,'D',0,11).dik(A,B,C,7).kn(B,A,'6',7).kn(A,C,'12',7).kn(A,P,'?',4,MAV,t=.75)
+SK[5,3]=g.svg()
+A,B,C=ang(62,48);P,E_,F,Hm=dikm(A,B,C);yakin(aci(A,B,C),70);yakin(aci(Hm,B,C),110)
+g=G([A,B,C],150,96).poly([A,B,C]).ln(B,E_,GRI,1.3).ln(C,F,GRI,1.3).ln(B,Hm,MAV,1.8).ln(C,Hm,MAV,1.8);koseler(g,A,B,C).dik(E_,B,A,6).dik(F,C,B,6).yay(A,B,C,1,13,TUR,'70°',27,9.5).yay(Hm,B,C,1,9,MAV).oto(Hm,'?',MAV,12,'Sans')
+SK[6,1]=g.svg()
+A,B,C=(2.6,7),(0,0),(10,0);Q,E_,P=kesisim(A,B,C,.5,1/3)
+g=G([A,B,C],150,80).poly([A,B,C]).ln(A,Q,MAV,1.8).ln(B,E_,TUR,1.8);koseler(g,A,B,C).ad(Q,'D',0,11).ad(E_,'E',11,-6).nk(P).oto(P,'P').cent(B,Q).cent(Q,C)
+SK[7,3]=g.svg()
 if G.hata:
     for h in G.hata:print(h)
     if '--zorla' not in sys.argv:sys.exit(f'{len(G.hata)} carpisma')
-Ht=ozet_sayfa('Üçgenler','ayt-ucgenler-konu-ozeti',
- 'Kosinüs ve sinüs&nbsp;• İç teğet çember&nbsp;• Alan&nbsp;• Açıortay uzunluğu&nbsp;• Yükseklikler&nbsp;• Alan oranı',
- '<b>Şekle üçgen üçgen bak.</b> İki üçgenin ortak kenarı, açısı ya da alanı çözümü açar.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-Ht=Ht.replace('TYT Geometri','AYT Geometri')
-Ht=Ht.replace('</style></head>','.k .b{font-size:15px}.k .o{font-size:14px;line-height:23px}.ust1{gap:6px}.h .y{text-align:center}.h .et{line-height:15px}.ust1 svg,.h svg{flex:none}'
- '.bk .h{padding:6px 4px 7px}.bk .h .y{min-height:40px}.bk .h .et{margin-bottom:3px}.bk .ust1{padding:8px 14px 8px 10px}.k .b{margin-bottom:5px}.k .n{margin-top:6px}body>.kutu .ust1{padding-top:4px;padding-bottom:4px}body>.kutu .h{padding-top:3px;padding-bottom:3px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(Ht)
+bitir(D,'ayt-ucgenler-konu-ozeti','Üçgenler',
+ ['Kosinüs teoremi','Sinüs teoremi','İç teğet çember','Alan köprüsü','Açıortay','Yükseklikler','Alan oranı'],[B1,B2,B3,B4,B5,B6,B7],E,sekiller=SK,ek_css='.sayfa:nth-child(5) .h .sk svg{max-height:116px;width:auto;height:auto}.sayfa:first-child .ds svg{max-height:84px}')

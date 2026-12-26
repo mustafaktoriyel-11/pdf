@@ -11,5 +11,5 @@ Bu dosyayı yalnız Sohbet E değiştirir.
 - [x] Katı Cisimler (`ayt-kati-cisimler-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 2
-- [ ] Çember ve Daire (`ayt-cember-ve-daire-konu-ozeti`, şu an 4 sayfa)
-- [ ] Üçgenler (`ayt-ucgenler-konu-ozeti`, şu an 4 sayfa)
+- [g] Çember ve Daire (`ayt-cember-ve-daire-konu-ozeti`, şu an 4 sayfa)
+- [g] Üçgenler (`ayt-ucgenler-konu-ozeti`, şu an 4 sayfa)
