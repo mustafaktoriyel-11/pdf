@@ -299,8 +299,12 @@
   function sayilar(){
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
-    /* Toplam soru sayısı yazılmaz: iki ana sayfada da "binlerce soru" (Mustafa'nın isteği, 27 Aralık 2026). */
-    [].forEach.call(b,function(e){if(e.getAttribute('data-mf-sayi')==='soru')e.textContent='binlerce';});
+    /* Toplam soru sayısı gösterilmez (Mustafa'nın isteği, 27 Aralık 2026); eski temada kalan "… soru ·" parçası silinir. */
+    [].forEach.call(b,function(e){
+      if(e.getAttribute('data-mf-sayi')!=='soru')return;
+      var s=e.nextSibling;if(s&&s.nodeType===3)s.nodeValue=s.nodeValue.replace(/^\s*soru\s*·\s*/,'');
+      e.parentNode.removeChild(e);
+    });
     yukle().then(function(liste){
       var n={ozet:0,test:0};
       ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
