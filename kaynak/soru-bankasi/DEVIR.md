@@ -87,4 +87,4 @@ Soru sayıları 23 Aralık 2026'ya ait, modül büyüdükçe artar.
 
 Dosya adı `<sınıf>-<ad>` olur: `9-dogrusal-fonksiyon`. Birleşik konularda her numara için ayrı `cek.py` çalıştır, soruları tek dosyada topla.
 
-**5-8. sınıf ve bekleyen 13 lise yazısı: `DEVIR-ORTAOKUL.md`.** Mezun soruları 9-12’den seçme olduğu için taşınmaz.
+**26 Aralık 2026: 5-8. sınıf soru bankası yazılarının tamamı yayında (142/142), adresler `ORTAOKUL-ADRESLER.md`.** Eski ayrıntılar: `DEVIR-ORTAOKUL.md`. Mezun soruları 9-12’den seçme olduğu için taşınmaz.

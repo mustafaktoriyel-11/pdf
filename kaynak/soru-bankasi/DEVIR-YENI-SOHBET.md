@@ -1,5 +1,7 @@
 # Devir: kalan soru bankası yazıları (25.12.2026, 17.10)
 
+**TAMAMLANDI (26.12.2026): 142/142 yayında. Aşağıdaki görev yapıldı, tekrar yapma.**
+
 ## Görev
 Kalan 46 yazıyı (10 tane 7. sınıf, 20 tane 6. sınıf, 16 tane 5. sınıf) mustafaktoriyel.com'da yayımla
 ve sınıf sayfalarına kartlarını ekle. Yayında 96/142. Mustafa bunu onayladı; yayın için ayrıca onay

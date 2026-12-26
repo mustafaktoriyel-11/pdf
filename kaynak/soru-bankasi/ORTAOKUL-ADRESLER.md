@@ -1,0 +1,72 @@
+# Ortaokul soru bankası adresleri
+- 8. Sınıf LGS Çarpanlar ve Katlar Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-carpanlar-ve-katlar-sorulari.html
+- 8. Sınıf LGS Üslü İfadeler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-uslu-ifadeler-sorulari.html
+- 8. Sınıf LGS Kareköklü İfadeler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-karekoklu-ifadeler-sorulari.html
+- 8. Sınıf LGS Veri Analizi Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-veri-analizi-sorulari.html
+- 8. Sınıf LGS Olasılık Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-olasilik-sorulari.html
+- 8. Sınıf LGS Cebirsel İfadeler ve Özdeşlikler 1 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-ozdeslikler-sorulari.html
+- 8. Sınıf LGS Cebirsel İfadeler ve Özdeşlikler 2 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-ozdeslikler-2-sorulari.html
+- 8. Sınıf LGS Birinci Dereceden Denklemler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-denklemler-sorulari.html
+- 8. Sınıf LGS Koordinat Sistemi ve Doğrusal İlişki Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-koordinat-sistemi-sorulari.html
+- 8. Sınıf LGS Doğrusal Denklemlerin Grafiği Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-dogru-grafikleri-sorulari.html
+- 8. Sınıf LGS Eğim Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-egim-sorulari.html
+- 8. Sınıf LGS Eşitsizlikler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-esitsizlikler-sorulari.html
+- 8. Sınıf LGS Üçgenler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-ucgenler-sorulari.html
+- 8. Sınıf LGS Eşlik ve Benzerlik Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-eslik-ve-benzerlik-sorulari.html
+- 8. Sınıf LGS Dönüşüm Geometrisi Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-donusum-geometrisi-sorulari.html
+- 8. Sınıf LGS Geometrik Cisimler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/8-sinif-geometrik-cisimler-sorulari.html
+- 7. Sınıf Tam ve Rasyonel Sayılar Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-rasyonel-sayilar-sorulari.html
+- 7. Sınıf Sonlu ve Devirli Ondalık Gösterim Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-devirli-ondalik-sorulari.html
+- 7. Sınıf Rasyonel Sayılarla İşlemler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-rasyonel-islemler-sorulari.html
+- 7. Sınıf Cisimlerin Görünümleri Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-cisimlerin-gorunumleri-sorulari.html
+- 7. Sınıf Dikdörtgenler Prizmasının Yüzey Alanı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-prizma-yuzey-alani-sorulari.html
+- 7. Sınıf Dikdörtgenler Prizmasının Hacmi Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-prizmanin-hacmi-sorulari.html
+- 7. Sınıf Hacim Birimleri ve Problemler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-hacim-birimleri-sorulari.html
+- 7. Sınıf Veri Analizi Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-veri-analizi-sorulari.html
+- 7. Sınıf Yansıma Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-yansima-sorulari.html
+- 7. Sınıf Orta Dikme ve Açıortay Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-orta-dikme-ve-aciortay-sorulari.html
+- 7. Sınıf Kenarortay, Açıortay ve Yükseklik Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-yardimci-elemanlar-sorulari.html
+- 7. Sınıf Oran ve Orantı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-oran-ve-oranti-sorulari.html
+- 7. Sınıf Doğru Orantı Problemleri Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-dogru-oranti-sorulari.html
+- 7. Sınıf Cebirsel İfadelerle İşlemler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-cebirsel-ifadeler-sorulari.html
+- 7. Sınıf Denklem ve Eşitsizlik Problemleri Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-denklem-ve-esitsizlik-sorulari.html
+- 7. Sınıf Sayılarla İspat ve Algoritma Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-ispat-ve-algoritma-sorulari.html
+- 7. Sınıf Daire ve Daire Diliminin Alanı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-dairenin-alani-sorulari.html
+- 7. Sınıf Yamuk ve Eşkenar Dörtgenin Alanı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-yamuk-eskenar-dortgen-sorulari.html
+- 7. Sınıf Olasılık Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/7-sinif-olasilik-sorulari.html
+- 6. Sınıf Çarpanlar, Katlar ve Bölünebilme Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-bolunebilme-sorulari.html
+- 6. Sınıf Asal Sayılar ve Ortak Katlar Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-asal-sayilar-sorulari.html
+- 6. Sınıf Deneysel Olasılık Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-deneysel-olasilik-sorulari.html
+- 6. Sınıf Göreli Sıklık Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-goreli-siklik-sorulari.html
+- 6. Sınıf Kesirlerle Dört İşlem Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-kesirlerle-dort-islem-sorulari.html
+- 6. Sınıf Ondalık Gösterim ve Bölme Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-ondalik-gosterim-sorulari.html
+- 6. Sınıf Uzunluk Ölçme Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-uzunluk-olcme-sorulari.html
+- 6. Sınıf Veri Toplama ve Grafik Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-veri-toplama-ve-grafik-sorulari.html
+- 6. Sınıf Ortalama, Ortanca ve Tepe Değer Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-ortalama-ortanca-sorulari.html
+- 6. Sınıf Paralel Doğrular ve Kesen Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-paralel-dogrular-sorulari.html
+- 6. Sınıf Üçgenin Açıları Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-ucgenin-acilari-sorulari.html
+- 6. Sınıf Özel Dörtgenler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-ozel-dortgenler-sorulari.html
+- 6. Sınıf Dörtgenlerde Köşegen ve Açı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-dortgenlerde-kosegen-sorulari.html
+- 6. Sınıf Değişken ve Bilinmeyen Nicelikler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-degisken-sorulari.html
+- 6. Sınıf Örüntüler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-oruntuler-sorulari.html
+- 6. Sınıf Cebirsel İfadeler ve Algoritma Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-cebirsel-ifadeler-sorulari.html
+- 6. Sınıf Uzunluk ve Alan Birimleri Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-alan-birimleri-sorulari.html
+- 6. Sınıf Paralelkenar ve Üçgenin Alanı Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-paralelkenar-ucgen-sorulari.html
+- 6. Sınıf Çemberin Uzunluğu Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/6-sinif-cemberin-uzunlugu-sorulari.html
+- 5. Sınıf Temel Geometrik Çizimler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-temel-cizimler-sorulari.html
+- 5. Sınıf Açılar Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-acilar-sorulari.html
+- 5. Sınıf Çokgenler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-cokgenler-sorulari.html
+- 5. Sınıf Çember Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-cember-sorulari.html
+- 5. Sınıf Doğal Sayılar Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-dogal-sayilar-sorulari.html
+- 5. Sınıf Çevre ve Alan Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-cevre-ve-alan-sorulari.html
+- 5. Sınıf Kesirler 1 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-kesirler-sorulari.html
+- 5. Sınıf Kesirler 2 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-kesirler-2-sorulari.html
+- 5. Sınıf Ondalık Gösterim Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-ondalik-gosterim-sorulari.html
+- 5. Sınıf Yüzdeler Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-yuzdeler-sorulari.html
+- 5. Sınıf Kesirleri Karşılaştırma ve Sıralama 1 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-kesirleri-siralama-sorulari.html
+- 5. Sınıf Kesirleri Karşılaştırma ve Sıralama 2 Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-kesirleri-siralama-2-sorulari.html
+- 5. Sınıf Kesir, Ondalık ve Yüzde Karşılaştırma Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-kesir-ondalik-yuzde-sorulari.html
+- 5. Sınıf Veri ve Sütun Grafiği Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-veri-ve-sutun-grafigi-sorulari.html
+- 5. Sınıf Eşitlik ve İşlem Önceliği Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-islem-onceligi-sorulari.html
+- 5. Sınıf Örüntüler ve Algoritma Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-oruntuler-sorulari.html
+- 5. Sınıf Olasılık Soruları ve Çözümleri: https://www.mustafaktoriyel.com/2026/12/5-sinif-olasilik-sorulari.html
