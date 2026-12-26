@@ -1,10 +1,21 @@
-"""AYT İntegral 3 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT İntegral 3 konu özeti (mavi tema, 8 konu, konu başına 2 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import pi, sqrt
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+from ozet_yeni import denemeler, sik_hata
+
+
+# 2 sayfalık düzen: kutu ve hata parça olarak tutulur
+def kutu(*p):
+    return p
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
 
 PID = 'ayt-integral-3-konu-ozeti'
 PEMBE, ACIK = '#fbd0d0', '#d3daf9'
@@ -266,7 +277,298 @@ B8 = kutu(8, 'Birikim ve Ekonomi', 'Değişim hızının integrali değişimi ve
           [f"300 + {integ(0, 20)} (2x + 10) dx", '= 300 + 600'], '900 TL'),
     hata('İlk 10 L, net artış 16 L', 'Son miktar 16 L', 'Son miktar 26 L'))
 
-yaz(D, PID, 'İntegral 3', 'İntegral 3 – Konu Özeti',
-    ['Eğri–eksen alanı', 'İki eğri arası', 'Parametreli alan', 'y eksenine göre', 'Teğet ve bileşik bölge',
-     'Geometrik yorum', 'Yer değiştirme ve yol', 'Birikim'],
-    '', 'İNTEGRAL 3', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+
+# ================= 2 sayfalık düzen =================
+def adim(no, metin):
+    return (f'<div style="display:flex;gap:8px;align-items:baseline;text-align:left"><b style="background:{MAVI};color:#fff;border-radius:50%;width:19px;height:19px;'
+            f'display:inline-block;text-align:center;line-height:19px;font-size:12px;flex:none">{no}</b><span>{metin}</span></div>')
+
+
+def adimlar(*m):
+    return '<div style="display:flex;flex-direction:column;gap:5px">' + ''.join(adim(i, x) for i, x in enumerate(m, 1)) + '</div>'
+
+
+def kart(baslik, ic, alt=''):
+    return ('<div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;border:1px solid var(--kenar);border-radius:8px;background:#fff;padding:4px 6px;gap:2px;text-align:center">'
+            f'<b style="font-size:13px;color:var(--lacivert)">{baslik}</b>{ic}<span style="font-size:12.5px">{alt}</span></div>')
+
+
+def izgara(n, *k):
+    return f'<div style="display:grid;grid-template-columns:repeat({n},auto);gap:8px;justify-content:center;align-self:stretch">' + ''.join(k) + '</div>'
+
+
+def ayt(baslik, soru, adimlari, sekil=''):
+    return ('<div style="border-top:1px solid var(--kenar);padding:5px 12px;display:flex;flex-direction:column;gap:4px">'
+            f'<b class="et">AYT tipi örnek: {baslik}</b><div style="display:flex;align-items:center;gap:10px">'
+            f'<div style="flex:1;display:flex;flex-direction:column;gap:5px"><div>{soru}</div>{adimlar(*adimlari)}</div>{sekil}</div></div>')
+
+
+def mantik_sayfa(i, parca, ic, ust=None):
+    no, ad, kural, u = parca[:4]
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:8px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{kural}</div>{u if ust is None else ust}{ic}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {EK[i][0]}</div></div></div>')
+
+
+def soru_sayfa(i, parca, ornek_ayt, grafik=''):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    _, gerekce, sorular = EK[i]
+    cizgi = '' if grafik else ' style="border-top:0"'
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Sorular</div><div class="ic">{grafik}<div class="iki"{cizgi}>{o1}{o2}</div>'
+            f'{ornek_ayt}{denemeler(*sorular)}{sik_hata(durum, gerekce, yanlis, dogru)}</div></div>')
+
+
+def not_(m):
+    return f'<div class="kural" style="font-size:13px">{m}</div>'
+
+
+def ciz(x0, x1, y0, y1, bx, by, egriler=(), dogrular=(), noktalar=(), x_=(), y_=(), yazilar=(), pay=14):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=pay)
+    for f, a, b, renk in egriler:
+        g.egri(f, a, b, renk, 2.6, n=200)
+    for p, q, renk in dogrular:
+        g.parca(p, q, renk, 2.2)
+    for x in x_:
+        g.isaret_x(x)
+    for y in y_:
+        g.isaret_y(y)
+    for x, y, renk in noktalar:
+        g.nokta(x, y, renk)
+    for x, y, m, renk, hiza, dx, dy in yazilar:
+        g.yazi(x, y, m, renk, 13, hiza, dx=dx, dy=dy)
+    g.w += 8
+    return g.svg()
+
+
+def sek(x0, x1, bx, yuk, egriler=(), boyalar=(), dogrular=(), noktalar=(), x_=(), y_=(), yazilar=(), ad_x='x', ad_y='y', dikme=()):
+    """y aralığı veriden hesaplanan grafik: yuk = piksel yüksekliği."""
+    ys = [0]
+    for f, a, b, _ in egriler:
+        ys += [f(a + (b - a) * i / 200) for i in range(201)]
+    ys += [p[1] for d in dogrular for p in d[:2]] + [n[1] for n in noktalar]
+    lo, hi = min(ys), max(ys)
+    pay_y = (hi - lo) * .1
+    lo, hi = lo - pay_y, hi + pay_y
+    g = Graf(x0, x1, lo, hi, bx, yuk / (hi - lo), pay=14)
+    for f, alt, a, b, renk in boyalar:
+        xs = [a + (b - a) * i / 120 for i in range(121)]
+        p = [(x, f(x)) for x in xs] + [(x, alt(x)) for x in reversed(xs)]
+        g.g.insert(0, '<path d="M' + 'L'.join(f'{g.X(x)} {g.Y(y)}' for x, y in p) + f'Z" fill="{renk}"/>')
+    for x in dikme:
+        g.cizgi_px(g.X(x), g.Y(lo), g.X(x), g.Y(hi), GRI, 1, True)
+    for f, a, b, renk in egriler:
+        g.egri(f, a, b, renk, 2.6, n=200)
+    for p, q, renk in dogrular:
+        g.parca(p, q, renk, 2.4)
+    for x in x_:
+        g.isaret_x(x)
+    for y in y_:
+        g.isaret_y(y)
+    for x, y, renk in noktalar:
+        g.nokta(x, y, renk)
+    for x, y, m, renk, hiza, dx, dy in yazilar:
+        g.yazi(x, y, m, renk, 13, hiza, dx=dx, dy=dy)
+    g.w += 14
+    return g.svg().replace('>x</text>', f'>{ad_x}</text>').replace('>y</text>', f' dx="3">{ad_y}</text>')
+
+
+def tablo_(*satirlar):
+    return '<table class="tb" style="font-size:13px">' + ''.join('<tr>' + f'<th>{r[0]}</th>' + ''.join(f'<td style="height:26px">{v}</td>' for v in r[1:]) + '</tr>' for r in satirlar) + '</table>'
+
+
+def sayi(v, n=2):
+    return f'{v:.{n}f}'.rstrip('0').rstrip('.').replace('-', '−').replace('.', ',')
+
+
+def sifir(x):
+    return 0
+
+
+ACIKM, PEMBEM, SARIM = '#d3daf9', '#fbd0d0', '#ffe2c2'
+
+
+def sayim(f, a, b, n=4000):
+    h = (b - a) / n
+    return h / 3 * (f(a) + f(b) + sum((4 if i % 2 else 2) * f(a + i * h) for i in range(1, n)))
+
+
+def bitir(ad_, altlar, bolum, mantik, ayt_, grafik=None):
+    sayfalar = []
+    for i in range(8):
+        sayfalar += [mantik[i], soru_sayfa(i, KUTULAR[i], ayt_[i], (grafik or {}).get(i, ''))]
+    yaz(D, PID, ad_, f'{ad_} – Konu Özeti', altlar, '', bolum, [[s] for s in sayfalar])
+
+def _sq(q, svg):
+    return q + '<div style="margin-top:3px">' + svg + '</div>'
+N = I
+assert yakin(N(lambda x: abs(x*x-4), -2, 2), 32/3) and yakin(N(lambda x: abs(x-1), 0, 3, 6000), 2.5) and yakin(N(lambda x: abs(x*x-2*x), 0, 3, 6000), 8/3)
+assert yakin(N(lambda x: x-x*x, 0, 1), 1/6) and yakin(N(lambda x: 2*x-x*x, 0, 2), 4/3) and yakin(N(lambda x: x+2-x*x, -1, 2), 9/2)
+assert yakin(N(lambda x: 3*x*x, 0, 3), 27) and yakin(N(lambda x: x, 0, 4), 8) and yakin(N(lambda x: 6*x-x*x, 0, 6), 36)
+assert yakin(N(lambda y: y*y, 0, 3), 9) and yakin(N(lambda y: y+1, 0, 2), 4) and yakin(N(lambda y: 4*y-y*y, 0, 4), 32/3)
+assert yakin(N(lambda x: (x-1)**2, 0, 1), 1/3) and yakin(N(lambda x: x-1, 0, 4), 4)
+assert yakin(N(lambda x: max(0, 4-x*x)**.5 - x, 0, 2, 20000), pi - 2, 1e-4)
+assert yakin(N(lambda t: abs(4-t), 0, 6, 6000), 10) and yakin(N(lambda t: 8-2*t, 0, 4), 16) and 50 + 36 == 86 and yakin(N(lambda x: 60-2*x, 0, 30), 900)
+_d2 = sek(-.3, 1.5, 70, 80, [(lambda x: x, 0, 1.25, TURUNCU), (lambda x: x*x, 0, 1.2, MAVI)], [(lambda x: x, lambda x: x*x, 0, 1, ACIKM)], x_=(1,))
+_d6 = sek(-.3, 4.5, 30, 80, [(lambda x: x-1, 0, 4, MAVI)], [(lambda x: x-1, sifir, 0, 1, PEMBEM), (lambda x: x-1, sifir, 1, 4, ACIKM)], x_=(1, 4), y_=(-1, 3))
+EK = [
+ ('Eksen altında integral negatif sayı verir; parçaları ayrı alıp pozitif yapmazsak birbirlerini götürürler.',
+  'Kökte işaret değişir; iki taraf ayrı hesaplanır.',
+  [('y = x² − 4 eğrisi ile x ekseni arasında kalan alan kaçtır?', kesir(32, 3)),
+   ('y = x − 1 doğrusu ile x ekseni arasında, [0, 3] aralığında kalan alan kaçtır?', kesir(5, 2)),
+   ('y = x² − 2x eğrisi ile x ekseni arasında, [0, 3] aralığında kalan toplam alan kaçtır?', kesir(8, 3))]),
+ ('Her şeridin boyu üst − alttır; eğriler eksenin altında olsa da bu fark pozitiftir.',
+  'Alan pozitif olmalı: büyükten küçüğü çıkar.',
+  [(_sq('y = x doğrusu ile y = x² eğrisi arasındaki alan kaçtır?', _d2), kesir(1, 6)),
+   ('y = 2x doğrusu ile y = x² eğrisi arasındaki alan kaçtır?', kesir(4, 3)),
+   ('y = x² eğrisi ile y = x + 2 doğrusu arasındaki alan kaçtır?', kesir(9, 2))]),
+ ('Sınır ve yükseklik harfe bağlıysa alan da harfin fonksiyonudur; verilen alan bu fonksiyonla denklem kurar.',
+  'Soru a &gt; 0 diyorsa negatif kök alınmaz.',
+  [('y = 3x², x ekseni ve x = a (a &gt; 0) arasındaki alan 27 ise a kaçtır?', '3'),
+   ('y = x, x ekseni ve x = k (k &gt; 0) arasındaki alan 8 ise k kaçtır?', '4'),
+   ('y = x² ile y = mx (m &gt; 0) arasındaki alan 36 ise m kaçtır?', '6')]),
+ ('Bölgenin sağı ve solu belliyse yatay şeridin boyu sağ − soldur; tek integral yeter.',
+  'dy ile çalışırken sınırlar y değerleridir.',
+  [('x = y², y ekseni, y = 0 ve y = 3 arasındaki alan kaçtır?', '9'),
+   ('x = y + 1, y ekseni, y = 0 ve y = 2 arasındaki alan kaçtır?', '4'),
+   ('x = 4y − y² eğrisi ile y ekseni arasındaki alan kaçtır?', kesir(32, 3))]),
+ ('Alanlar toplanıp çıkarılabilir; karmaşık bölgeyi bildiğin parçalara ayırmak yeter.',
+  'Teğetin eğimi x’li ifade değil, o noktadaki sayıdır: f′(3) = 6.',
+  [('y = x² eğrisine x = 2 noktasında çizilen teğetin denklemi nedir?', 'y = 4x − 4'),
+   ('y = x, y = 4 − x doğruları ile x ekseni arasındaki alan kaçtır?', '4'),
+   ('y = x² eğrisi, x = 1’deki teğeti ve y ekseni arasındaki alan kaçtır?', kesir(1, 3))]),
+ ('İntegral işaretli alan olduğundan, şekil tanıdıksa geometri formülü aynı sayıyı verir.',
+  'İntegralde eksenin altındaki bölge eksi yazılır.',
+  [(f"{integ(-3, 3)} {kok('9 − x²')} dx kaçtır?", kesir('9π', 2)),
+   (_sq(f"Grafiği verilen f(x) = x − 1 için {integ(0, 4)} f(x) dx kaçtır?", _d6), '4'),
+   (f"{integ(0, 2)} ({kok('4 − x²')} − x) dx kaçtır?", 'π − 2')]),
+ ('v · Δt küçük bir yer değiştirmedir; işaretiyle toplarsan net yer değiştirme, mutlak değeriyle toplarsan yol çıkar.',
+  'Geri gidilen mesafe de alınan yola eklenir.',
+  [('v(t) = 2t (m/sn) ise ilk 3 saniyede kaç metre yol alınır?', '9 m'),
+   ('v(t) = 4 − t (m/sn) ise 0 ile 6. saniye arasında alınan yol kaç metredir?', '10 m'),
+   ('Aynı yerden aynı anda aynı yöne v₁ = 8 ve v₂ = 2t (m/sn) hızlarıyla çıkan iki koşucu, yeniden buluşana dek en çok kaç m açılır?', '16 m')]),
+ ('Hız sabitse miktar hız × süredir; hız değişiyorsa bunu her küçük süre için yapıp toplarız, bu da integraldir.',
+  'İntegral yalnız değişimi verir; başlangıç miktarı eklenir.',
+  [('Boş depoya su 3t² L/dk hızla doluyor. 3 dakikada kaç litre birikir?', '27 L'),
+   ('Boyu 50 cm olan fidan ayda 2t cm hızla uzuyor. 6 ay sonra boyu kaç cm olur?', '86 cm'),
+   ('R′(x) = 60 − x ve C′(x) = x (TL). Üretim 0’dan en kârlı düzeye çıkınca kâr kaç TL artar?', '900 TL')]),
+]
+
+KUTULAR = [B1, B2, B3, B4, B5, B6, B7, B8]
+# 1. kök, böl, mutlak
+_f1 = lambda x: x * x - 4 * x + 3
+def _a1(mod):
+    b = [] if mod == 0 else [(_f1, sifir, 0, 1, ACIKM), (_f1, sifir, 1, 3, PEMBEM), (_f1, sifir, 3, 4, ACIKM)]
+    return sek(-.4, 4.6, 31, 130, [(_f1, 0, 4, MAVI)], b if mod == 2 else [], noktalar=[(1, 0, TURUNCU), (3, 0, TURUNCU)], x_=(1, 3),
+               dikme=(1, 3) if mod else ())
+assert yakin(sayim(_f1, 0, 1), 4 / 3) and yakin(sayim(_f1, 1, 3), -4 / 3) and yakin(sayim(_f1, 3, 4), 4 / 3)
+M1 = mantik_sayfa(0, B1, not_('y = x² − 4x + 3, [0, 4]: üç adım.')
+    + izgara(3, kart('① Kökleri bul', _a1(0), 'x = 1, 3'), kart('② Böl', _a1(1), '3 aralık'), kart('③ Alanları topla', _a1(2), f'<b>{kesir(4, 3)} · 3 = 4</b>')).replace('gap:8px', 'gap:4px')
+    + not_(f'Tek integral {kesir(4, 3)} verir (+ ve − birbirini götürür); alan ise 4’tür.'))
+assert yakin(sayim(lambda x: abs(x ** 3 - 4 * x), -2, 2), 8)
+A1 = ayt('üç kök', 'y = x³ − 4x eğrisi ile x ekseni arasında kalan toplam alan kaçtır?',
+    ('Kökler −2, 0, 2', f"{integ(0, 2)} (4x − x³) dx = 8 − 4 = 4", 'Tek fonksiyon: iki parça eşit, alan <b class="cv">8</b>'))
+# 2. şeritler
+_us = lambda x: .5 * x + 2.1
+_al = lambda x: (x - 2.5) ** 2 + .6
+def _a2(n):
+    g = Graf(-.4, 5.4, -.4, 5.4, 28, 26, pay=15)
+    d = (x2 - x1) / n
+    for i in range(n):
+        m = x1 + (i + .5) * d
+        g.g.insert(0, f'<rect x="{g.X(x1 + i * d)}" y="{g.Y(_us(m))}" width="{d * 28:.2f}" height="{g.Y(_al(m)) - g.Y(_us(m)):.2f}" fill="{ACIKM}" stroke="{MAVI}" stroke-width=".8"/>')
+    g.egri(_al, .34, 4.66); g.egri(_us, .2, 5, TURUNCU)
+    g.w += 8
+    return g.svg()
+M2 = mantik_sayfa(1, B2, not_('Aradaki bölgeyi ince şeritlere ayır: her şeridin boyu üst − alt, eni dx.')
+    + izgara(3, kart('4 şerit', _a2(4), 'kaba'), kart('10 şerit', _a2(10), 'daha iyi'), kart('çok ince', _a2(40), f'<b>{integ("x₁", "x₂")} (üst − alt) dx</b>')).replace('gap:8px', 'gap:4px'))
+assert yakin(sayim(lambda x: (8 - x * x) - x * x, -2, 2), 64 / 3)
+_g2 = sek(-3, 3.2, 26, 130, [(lambda x: x * x, -2.7, 2.7, MAVI), (lambda x: 8 - x * x, -2.7, 2.7, TURUNCU)], [(lambda x: 8 - x * x, lambda x: x * x, -2, 2, ACIKM)], x_=(-2, 2))
+A2 = ayt('iki parabol', 'y = x² ile y = 8 − x² eğrileri arasında kalan alan kaçtır?',
+    ('Kesişim: x² = 8 − x² → x = ±2', f"{integ(-2, 2)} (8 − 2x²) dx", f"<b class=\"cv\">{kesir(64, 3)}</b>"), _g2)
+# 3. parametre büyürken
+def _a3(a):
+    h = lambda x: x * (x - a)
+    g = Graf(-.5, 3.8, -2.6, 1.6, 40, 34, pay=15)
+    xs = [a * i / 60 for i in range(61)]
+    g.g.insert(0, '<path d="M' + 'L'.join(f'{g.X(x)} {g.Y(h(x))}' for x in xs) + f'Z" fill="{ACIKM}"/>')
+    g.egri(h, -.3, min(3.5, (a + (a * a + 6) ** .5) / 2))
+    g.isaret_x(a, 'a')
+    g.w += 8
+    return g.svg()
+M3 = mantik_sayfa(2, B3, not_('y = x² − ax: a büyüdükçe bölge hem genişler hem derinleşir.')
+    + izgara(3, kart('a = 1', _a3(1), f'A = {kesir(1, 6)}'), kart('a = 2', _a3(2), f'A = {kesir(8, 6)}'), kart('a = 3', _a3(3), f'A = {kesir(27, 6)}')).replace('gap:8px', 'gap:4px')
+    + not_('a 2 katına çıkınca alan 8 katına çıkar: A = a³/6.'))
+assert yakin(sayim(lambda x: 9 - x * x, -3, 3), 36)
+A3 = ayt('alandan parametre', 'a &gt; 0 olmak üzere y = x² ile y = a² arasında kalan alan 36 ise a kaçtır?',
+    ('Kesişim x = ±a', f"{integ('−a', 'a')} (a² − x²) dx = {kesir('4a³', 3)}", '4a³ = 108 → a = <b class="cv">3</b>'))
+# 4. dikey mi yatay mı
+def _a4(yatay):
+    g = Graf(-.6, 5.2, -2.6, 2.8, 40, 28, pay=15)
+    ys = [-2 + 4 * i / 60 for i in range(61)]
+    g.g.insert(0, '<path d="M' + 'L'.join(f'{g.X(y * y)} {g.Y(y)}' for y in ys) + f'Z" fill="{ACIKM}"/>')
+    g.g.append('<path d="M' + 'L'.join(f'{g.X(y * y)} {g.Y(y)}' for y in [-2.15 + 4.3 * i / 80 for i in range(81)]) + f'" fill="none" stroke="{MAVI}" stroke-width="2.4"/>')
+    g.parca((4, -2.4), (4, 2.5), TURUNCU)
+    if yatay:
+        g.parca((1, 1), (4, 1), KIRMIZI, 6); g.yazi(2.5, 1, 'sağ − sol', KIRMIZI, 12, dy=18)
+    else:
+        g.parca((2.25, -1.5), (2.25, 1.5), KIRMIZI, 6); g.yazi(2.25, 0, 'üst − alt', KIRMIZI, 12, 'start', dx=6, dy=-6)
+    g.isaret_x(4)
+    g.w += 8
+    return g.svg()
+M4 = mantik_sayfa(3, B4, not_('x = y² ile x = 4 arasındaki bölge: iki türlü dilimlenir.')
+    + izgara(2, kart('Dikey şerit', _a4(False), 'alt-üst için y = ±√x gerekir'), kart('Yatay şerit', _a4(True), f'<b>boy = 4 − y², doğrudan</b>')))
+assert yakin(sayim(lambda y: 4 - y * y, -2, 2), 32 / 3)
+A4 = ayt('yatan parabol', 'x = y² eğrisi ile x = 4 doğrusu arasında kalan alan kaçtır?',
+    ('Kesişim: y = ±2', f"{integ(-2, 2)} (4 − y²) dy", f"16 − {kesir(16, 3)} = <b class=\"cv\">{kesir(32, 3)}</b>"))
+# 5. teğet alanı adımlar
+_p5 = lambda x: x * x
+_t5 = lambda x: 6 * x - 9
+def _a5(mod):
+    b = []
+    if mod == 1:
+        b = [(_p5, sifir, 0, 3, ACIKM)]
+    elif mod == 2:
+        b = [(_t5, sifir, 1.5, 3, SARIM)]
+    elif mod == 3:
+        b = [(_p5, sifir, 0, 1.5, ACIKM), (_p5, _t5, 1.5, 3, ACIKM)]
+    return sek(-.4, 3.8, 35, 140, [(_p5, 0, 3.3, MAVI), (_t5, 1.3, 3.3, TURUNCU)], b, noktalar=[(3, 9, TURUNCU)], x_=(1.5, 3) if False else (3,),
+               yazilar=[(1.5, 0, '3/2', LACIVERT, 'middle', 0, 16)])
+M5 = mantik_sayfa(4, B5, not_('y = x², x = 3’teki teğet ve x ekseni: büyükten küçüğü çıkar.')
+    + izgara(3, kart('① Eğri altı', _a5(1), '9'), kart('② Üçgen', _a5(2), kesir(27, 4)), kart('③ Fark', _a5(3), f'<b>9 − {kesir(27, 4)} = {kesir(9, 4)}</b>')).replace('gap:8px', 'gap:4px'))
+assert yakin(2 * sayim(lambda x: x * x + 1 - 2 * x, 0, 1), 2 / 3)
+_g5 = sek(-2.2, 2.4, 34, 130, [(lambda x: x * x + 1, -1.7, 1.7, MAVI), (lambda x: 2 * x, -.5, 1.8, TURUNCU), (lambda x: -2 * x, -1.8, .5, TURUNCU)],
+          [(lambda x: x * x + 1, lambda x: 2 * abs(x), -1, 1, ACIKM)], x_=(-1, 1))
+A5 = ayt('orijinden iki teğet', 'y = x² + 1 eğrisine orijinden çizilen iki teğet ile eğri arasında kalan alan kaçtır?',
+    ('(a, a² + 1)’deki teğet orijinden geçerse a = ±1: y = ±2x', f"Simetri: 2 · {integ(0, 1)} (x − 1)² dx", f"<b class=\"cv\">{kesir(2, 3)}</b>"), _g5)
+# 6. tanıdık şekiller
+def _a6(f, a, b, x_):
+    return sek(-.4, 4.4, 40, 120, [(f, a, b, MAVI)], [(f, sifir, a, b, ACIKM)], x_=x_)
+M6 = mantik_sayfa(5, B6, izgara(3, kart('y = 2', _a6(lambda x: 2, 0, 3, (3,)), 'dikdörtgen: 3 · 2 = 6'), kart('y = x', _a6(lambda x: x * .7, 0, 3, (3,)), 'üçgen: taban · yükseklik / 2'),
+    kart('y = √(r² − x²)', sek(-2.4, 2.4, 30, 75, [(lambda x: max(0, 4 - x * x) ** .5, -2, 2, MAVI)], [(lambda x: max(0, 4 - x * x) ** .5, sifir, -2, 2, ACIKM)], x_=(-2, 2)), 'yarım daire: πr²/2')).replace('gap:8px', 'gap:4px'))
+assert abs(sayim(lambda x: max(0, 8 * x - x * x) ** .5, 0, 4, 20000) - 4 * 3.14159265) < 1e-3
+_g6 = sek(-.6, 5, 30, 120, [(lambda x: max(0, 8 * x - x * x) ** .5, 0, 4, MAVI)], [(lambda x: max(0, 8 * x - x * x) ** .5, sifir, 0, 4, ACIKM)], x_=(4,), y_=(4,))
+A6 = ayt('gizli çember', f"{integ(0, 4)} {kok('8x − x²')} dx kaçtır?",
+    ('8x − x² = 16 − (x − 4)²', 'Merkezi (4, 0), yarıçapı 4 olan çember', 'x = 0’dan 4’e: çeyrek daire = <b class="cv">4π</b>'), _g6)
+# 7. v ve s alt alta
+_s7 = lambda t: 2.4 * t - .3 * t * t
+assert yakin(turev(_s7, 2), v(2))
+_u7 = sek(-.6, 7, 60, 120, [(v, 0, 6.4, KIRMIZI)], [(v, sifir, 0, 4, ACIKM), (v, sifir, 4, 6.4, PEMBEM)], x_=(4,), dikme=(4,),
+          yazilar=[(1.4, .6, 'ileri +', LACIVERT, 'middle', 0, 0), (5.6, -.45, 'geri −', KIRMIZI, 'middle', 0, 0)], ad_x='t', ad_y='v')
+_a7 = sek(-.6, 7, 60, 120, [(_s7, 0, 4, MAVI), (_s7, 4, 6.4, KIRMIZI)], noktalar=[(4, _s7(4), TURUNCU)], x_=(4,), dikme=(4,),
+          yazilar=[(4, _s7(4), 'en uzak', TURUNCU, 'middle', 0, -9)], ad_x='t', ad_y='s')
+M7 = mantik_sayfa(6, B7, not_('Üstte hız, altta konum: v artıyken s yükselir, v eksiyken geri döner.') + '<div>' + _u7 + _a7 + '</div>',
+    ust=formul(f"Yer değiştirme = {integ('a', 'b')} v dt", f"Toplam yol = {integ('a', 'b')} |v| dt").replace('class="formul"', 'class="formul" style="font-size:14px"') + yanyana((G7, 'Geri gidiş yola eklenir'), (G8, f"Aynı yerden, aynı yöne: ara = {integ(0, 'T')} (v₁ − v₂) dt<br>Yetişene dek en çok v₁ = v₂ iken (t₀)")))
+_g7 = sek(-.6, 9, 24, 130, dogrular=[((0, 0), (2, 4), MAVI), ((2, 4), (4, 4), MAVI), ((4, 4), (6, 0), MAVI), ((6, 0), (8, -4), MAVI)], x_=(2, 4, 6, 8), y_=(4, -4), ad_x='t', ad_y='v')
+assert 4 + 8 + 4 - 4 == 12 and 4 + 8 + 4 + 4 == 20
+A7 = ayt('hız grafiğinden', 'Grafik hız–zaman grafiğidir. 8 saniyedeki toplam yol ile yer değiştirmenin toplamı kaç metredir?',
+    ('[0, 6]: yamuk alanı 16 (ileri)', '[6, 8]: üçgen alanı 4 (geri)', 'Yol 20, yer değiştirme 12: toplam <b class="cv">32</b>'), _g7)
+# 8. giriş çıkış birikimi
+_m8 = lambda t: 3.2 * t - .4 * t * t
+assert yakin(turev(_m8, 2), 3.2 - .8 * 2)
+_a8 = sek(-.6, 7, 46, 110, [(_m8, 0, 6.4, YESIL)], noktalar=[(4, _m8(4), TURUNCU)], x_=(4,), dikme=(4,), yazilar=[(4, _m8(4), 'en dolu an', TURUNCU, 'middle', 0, -9)], ad_x='t', ad_y='depo')
+M8 = mantik_sayfa(7, B8, not_('Alttaki eğri depodaki fazlalık: giriş çıkıştan büyükken artar, t₀’dan sonra azalır.') + _a8)
+assert max(range(41), key=lambda x: 80 * x - 2 * x * x) == 20 and yakin(sayim(lambda x: 80 - 4 * x, 0, 20), 800)
+A8 = ayt('marjinal gelir ve maliyet', 'R′(x) = 100 − 2x ve C′(x) = 20 + 2x (TL). Üretim 0’dan en kârlı düzeye çıkınca kâr kaç TL artar?',
+    ('En kârlı düzey: R′ = C′ → x = 20', f"Artış = {integ(0, 20)} (80 − 4x) dx", '80·20 − 2·20² = <b class="cv">800 TL</b>'))
+bitir('İntegral 3', ['Eğri–eksen alanı', 'İki eğri arası', 'Parametreli alan', 'y eksenine göre', 'Teğet ve bileşik bölge', 'Geometrik yorum', 'Yer değiştirme ve yol', 'Birikim'],
+      'İNTEGRAL 3', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8])

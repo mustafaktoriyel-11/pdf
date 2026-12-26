@@ -399,15 +399,225 @@ _g.egri(lambda x: -1, 2, 5); _g.kilavuz(2, 4); _g.kilavuz(5, -1); _g.isaret_x(2)
 _g.isaret_y(4); _g.isaret_y(-1)
 sk_koy(8, 3, 'Grafik f′’ye aittir, f sürekli ve f(0) = 3’tür. f(5) kaçtır?', _s())
 
-KONU = 'İntegral 1'
-yaz_ozet(D, PID, KONU,
-    ['Ters türev', 'İntegral kuralları', 'Türev–integral', 'Başlangıç koşulu', 'Değişken değiştirme',
-     'Hareket', 'Değişim hızı', 'f′ grafiği'],
-    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+# ================= 2 sayfalık düzen =================
+def adim(no, metin):
+    return (f'<div style="display:flex;gap:8px;align-items:baseline;text-align:left"><b style="background:{MAVI};color:#fff;border-radius:50%;width:19px;height:19px;'
+            f'display:inline-block;text-align:center;line-height:19px;font-size:12px;flex:none">{no}</b><span>{metin}</span></div>')
 
-# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
-_yol = os.path.join(D, 'konu-ozeti.html')
-_h = open(_yol, encoding='utf-8').read()
-_eski = f'<br>{KONU} – Konu Özeti</h1>'
-assert _eski in _h
-open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'İntegral 1 – Konu Özeti' + '</h1>'))
+
+def adimlar(*m):
+    return '<div style="display:flex;flex-direction:column;gap:5px">' + ''.join(adim(i, x) for i, x in enumerate(m, 1)) + '</div>'
+
+
+def kart(baslik, ic, alt=''):
+    return ('<div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;border:1px solid var(--kenar);border-radius:8px;background:#fff;padding:4px 6px;gap:2px;text-align:center">'
+            f'<b style="font-size:13px;color:var(--lacivert)">{baslik}</b>{ic}<span style="font-size:12.5px">{alt}</span></div>')
+
+
+def izgara(n, *k):
+    return f'<div style="display:grid;grid-template-columns:repeat({n},auto);gap:8px;justify-content:center;align-self:stretch">' + ''.join(k) + '</div>'
+
+
+def ayt(baslik, soru, adimlari, sekil=''):
+    return ('<div style="border-top:1px solid var(--kenar);padding:5px 12px;display:flex;flex-direction:column;gap:4px">'
+            f'<b class="et">AYT tipi örnek: {baslik}</b><div style="display:flex;align-items:center;gap:10px">'
+            f'<div style="flex:1;display:flex;flex-direction:column;gap:5px"><div>{soru}</div>{adimlar(*adimlari)}</div>{sekil}</div></div>')
+
+
+def mantik_sayfa(i, parca, ic, ust=None):
+    no, ad, kural, u = parca[:4]
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:8px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{kural}</div>{u if ust is None else ust}{ic}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {EK[i][0]}</div></div></div>')
+
+
+def soru_sayfa(i, parca, ornek_ayt, grafik=''):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    _, gerekce, sorular = EK[i]
+    cizgi = '' if grafik else ' style="border-top:0"'
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Sorular</div><div class="ic">{grafik}<div class="iki"{cizgi}>{o1}{o2}</div>'
+            f'{ornek_ayt}{denemeler(*sorular)}{sik_hata(durum, gerekce, yanlis, dogru)}</div></div>')
+
+
+def not_(m):
+    return f'<div class="kural" style="font-size:13px">{m}</div>'
+
+
+def ciz(x0, x1, y0, y1, bx, by, egriler=(), dogrular=(), noktalar=(), x_=(), y_=(), yazilar=(), pay=14):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=pay)
+    for f, a, b, renk in egriler:
+        g.egri(f, a, b, renk, 2.6, n=200)
+    for p, q, renk in dogrular:
+        g.parca(p, q, renk, 2.2)
+    for x in x_:
+        g.isaret_x(x)
+    for y in y_:
+        g.isaret_y(y)
+    for x, y, renk in noktalar:
+        g.nokta(x, y, renk)
+    for x, y, m, renk, hiza, dx, dy in yazilar:
+        g.yazi(x, y, m, renk, 13, hiza, dx=dx, dy=dy)
+    g.w += 8
+    return g.svg()
+
+
+def sek(x0, x1, bx, yuk, egriler=(), boyalar=(), dogrular=(), noktalar=(), x_=(), y_=(), yazilar=(), ad_x='x', ad_y='y', dikme=()):
+    """y aralığı veriden hesaplanan grafik: yuk = piksel yüksekliği."""
+    ys = [0]
+    for f, a, b, _ in egriler:
+        ys += [f(a + (b - a) * i / 200) for i in range(201)]
+    ys += [p[1] for d in dogrular for p in d[:2]] + [n[1] for n in noktalar]
+    lo, hi = min(ys), max(ys)
+    pay_y = (hi - lo) * .1
+    lo, hi = lo - pay_y, hi + pay_y
+    g = Graf(x0, x1, lo, hi, bx, yuk / (hi - lo), pay=14)
+    for f, alt, a, b, renk in boyalar:
+        xs = [a + (b - a) * i / 120 for i in range(121)]
+        p = [(x, f(x)) for x in xs] + [(x, alt(x)) for x in reversed(xs)]
+        g.g.insert(0, '<path d="M' + 'L'.join(f'{g.X(x)} {g.Y(y)}' for x, y in p) + f'Z" fill="{renk}"/>')
+    for x in dikme:
+        g.cizgi_px(g.X(x), g.Y(lo), g.X(x), g.Y(hi), GRI, 1, True)
+    for f, a, b, renk in egriler:
+        g.egri(f, a, b, renk, 2.6, n=200)
+    for p, q, renk in dogrular:
+        g.parca(p, q, renk, 2.4)
+    for x in x_:
+        g.isaret_x(x)
+    for y in y_:
+        g.isaret_y(y)
+    for x, y, renk in noktalar:
+        g.nokta(x, y, renk)
+    for x, y, m, renk, hiza, dx, dy in yazilar:
+        g.yazi(x, y, m, renk, 13, hiza, dx=dx, dy=dy)
+    g.w += 14
+    return g.svg().replace('>x</text>', f'>{ad_x}</text>').replace('>y</text>', f' dx="3">{ad_y}</text>')
+
+
+def tablo_(*satirlar):
+    return '<table class="tb" style="font-size:13px">' + ''.join('<tr>' + f'<th>{r[0]}</th>' + ''.join(f'<td style="height:26px">{v}</td>' for v in r[1:]) + '</tr>' for r in satirlar) + '</table>'
+
+
+def sayi(v, n=2):
+    return f'{v:.{n}f}'.rstrip('0').rstrip('.').replace('-', '−').replace('.', ',')
+
+
+def sifir(x):
+    return 0
+
+
+ACIKM, PEMBEM, SARIM = '#d3daf9', '#fbd0d0', '#ffe2c2'
+
+
+def sayim(f, a, b, n=4000):
+    h = (b - a) / n
+    return h / 3 * (f(a) + f(b) + sum((4 if i % 2 else 2) * f(a + i * h) for i in range(1, n)))
+
+
+def bitir(ad_, altlar, bolum, mantik, ayt_, grafik=None):
+    sayfalar = []
+    for i in range(8):
+        sayfalar += [mantik[i], soru_sayfa(i, KUTULAR[i], ayt_[i], (grafik or {}).get(i, ''))]
+    yaz(D, PID, ad_, f'{ad_} – Konu Özeti', altlar, '', bolum, [[s] for s in sayfalar])
+
+KUTULAR = [B1, B2, B3, B4, B5, B6, B7, B8]
+# 1. eğim alanı
+_g = Graf(-4.2, 4.4, -1.4, 7.6, 62, 38, pay=14)
+for i in range(-7, 8):
+    for j in range(0, 8):
+        x, y = i * .55, j * .95 - .4
+        m = x / 2
+        d = .17 / (1 + m * m) ** .5
+        _g.parca((x - d, y - m * d), (x + d, y + m * d), '#9aa3cf', 1.6)
+for c, renk, ad in ((-.4, YESIL, 'c = −0,4'), (1.5, MAVI, 'c = 1,5'), (3.4, TURUNCU, 'c = 3,4')):
+    _g.egri(lambda x, c=c: x * x / 4 + c, -3.6, 3.6, renk, 2.8)
+    _g.yazi(3.6, 3.24 + c, ad, renk, 13, 'start', dx=5)
+_g.w += 44
+M1 = mantik_sayfa(0, B1, not_('f(x) = x/2 her noktada “eğimin şu olsun” der: küçük çizgileri izleyen her eğri bir ters türevdir.') + _g.svg()
+    + not_('Eğriler aynı x’te aynı eğimde; aralarındaki düşey uzaklık hep aynı: c farkı.'), ust=formul('F′(x) = f(x) ⇔ ∫ f(x) dx = F(x) + c', 'f′ = g′ ⇒ f − g sabit'))
+A1 = ayt('sabit fark', 'F ve G aynı f’nin ters türevleri; F(2) = 5, G(2) = 1 ve F(4) = 11 ise G(4) kaçtır?',
+    ('F(x) − G(x) sabittir', 'x = 2: fark 5 − 1 = 4', 'G(4) = F(4) − 4 = <b class="cv">7</b>'))
+# 2. alan biriktirme
+def _alan(f, ust):
+    return sek(-.3, 2.6, 60, 130, [(f, 0, 2.3, MAVI)], [(f, sifir, 0, 2, ACIKM)], x_=(), yazilar=[(2, 0, 'x', LACIVERT, 'middle', 0, 16)])
+M2 = mantik_sayfa(1, B2, not_('Belirsiz integrali “0’dan x’e biriken alan” gibi düşünebilirsin:')
+    + izgara(3, kart('y = 2', _alan(lambda t: 2, 0), 'dikdörtgen: <b>2x</b>'), kart('y = x', _alan(lambda t: t, 0), f'üçgen: <b>{kesir("x²", 2)}</b>'),
+             kart('y = x²', _alan(lambda t: t * t / 2.4, 0), f'eğri altı: <b>{kesir("x³", 3)}</b>')).replace('gap:8px', 'gap:4px')
+    + not_('Üs her seferinde 1 artıyor ve yeni üsse bölünüyor.'))
+assert yakin(turev(lambda x: x ** 3 / 3 - x * x + 4 * x, 1.3), (1.3 ** 3 + 8) / 3.3)
+A2 = ayt('önce sadeleştir', f"∫ {kesir('x³ + 8', 'x + 2')} dx integrali nedir?",
+    ('x³ + 8 = (x + 2)(x² − 2x + 4)', '∫ (x² − 2x + 4) dx', f"<b class=\"cv\">{kesir('x³', 3)} − x² + 4x + c</b>"))
+# 3. sabit kaybolur
+M3 = mantik_sayfa(2, B3, not_('Somut deneme: x³ + 5’ten başla, önce türev al, sonra integral.')
+    + akis(['x³ + 5', '3x²', 'x³ + c'], ['d/dx', '∫ dx']) + not_('5 gitti, yerine bilinmeyen c geldi. Ters sırada ise hiçbir şey kaybolmaz:')
+    + akis(['3x²', 'x³ + c', '3x²'], ['∫ dx', 'd/dx']))
+_f3 = lambda x: 2 * x + 1
+assert yakin(turev(lambda x: x * _f3(x) - x * x, 1.7), _f3(1.7))
+A3 = ayt('iki yanın türevi', 'f türevli, f(1) = 3 ve ∫ f(x) dx = x · f(x) − x² + c ise f(4) kaçtır?',
+    ('İki yanın türevini al: f = f + x · f′ − 2x', 'x · f′ = 2x → f′ = 2', 'f(x) = 2x + 1 → f(4) = <b class="cv">9</b>'))
+# 4. tek eğriyi seç
+def _ail(nokta, tek):
+    return sek(-2.4, 2.6, 36, 140, ([] if tek else [(lambda x, c=c: x * x / 2 + c, -2, 2, GRI) for c in (0, 2)]) + [(lambda x: x * x / 2 + 1, -2, 2, MAVI)],
+               noktalar=[(1, 1.5, TURUNCU)] if nokta else [], x_=(1,))
+M4 = mantik_sayfa(3, B4, not_('f′(x) = x ve f(1) = 1,5: üç adım.')
+    + izgara(3, kart('① Aile', _ail(False, False), f'f = {kesir("x²", 2)} + c'), kart('② Nokta', _ail(True, False), 'f(1) = 1,5'),
+             kart('③ Tek eğri', _ail(True, True), '<b>c = 1</b>')).replace('gap:8px', 'gap:4px'))
+_f4 = lambda x: x ** 3 - x + 3
+assert yakin(turev(_f4, 1), 2) and _f4(0) == 3 and _f4(2) == 9
+A4 = ayt('iki kez integral', 'f″(x) = 6x, f′(1) = 2 ve f(0) = 3 ise f(2) kaçtır?',
+    ('f′ = 3x² + c₁; f′(1) = 2 → c₁ = −1', 'f = x³ − x + c₂; f(0) = 3 → c₂ = 3', 'f(2) = 8 − 2 + 3 = <b class="cv">9</b>'))
+# 5. dönüşüm kartı
+def _k(m, renk, zemin):
+    return f'<span style="background:{zemin};color:{renk};border:1.5px solid {renk};border-radius:6px;padding:1px 6px;font-weight:700">{m}</span>'
+_ic = _k('x² + 1', MAVI, '#eef1ff'); _tu = _k('2x dx', TURUNCU, '#fff5ea'); _u = _k('u', MAVI, '#eef1ff'); _du = _k('du', TURUNCU, '#fff5ea')
+M5 = mantik_sayfa(4, B5, not_('Renkleri eşleştir: mavi içi u olur, turuncu türevi du olur.')
+    + '<div style="display:flex;flex-direction:column;gap:14px;font-size:19px;text-align:center">'
+    + f'<div>∫ ( {_ic} )³ · {_tu}</div><div style="font-size:22px;color:{GRI}">↓ u = x² + 1, du = 2x dx</div>'
+    + f'<div>∫ {_u}³ · {_du}</div><div style="font-size:22px;color:{GRI}">↓ kuralı uygula</div>'
+    + f'<div>{kesir("u⁴", 4)} + c</div><div style="font-size:22px;color:{GRI}">↓ geri dön</div><div>{kesir("( " + _ic + " )⁴", 4)} + c</div></div>')
+assert yakin(turev(lambda x: (x * x + 5) ** .5, 1.4), 1.4 / (1.4 ** 2 + 5) ** .5)
+A5 = ayt('köklü payda', f"F′(x) = {kesir('x', kok('x² + 5'))} ve F(2) = 4 ise F({kok('20')}) kaçtır?",
+    ('u = x² + 5, du = 2x dx', f"F = {kok('x² + 5')} + c; F(2) = 3 + c = 4 → c = 1", f"F({kok('20')}) = 5 + 1 = <b class=\"cv\">6</b>"))
+# 6. a -> v -> s alt alta
+_a = lambda t: 2 * t - 4
+_v = lambda t: t * t - 4 * t + 5
+_s = lambda t: t ** 3 / 3 - 2 * t * t + 5 * t
+def _kt(f, ad, renk, nok):
+    return sek(-.3, 4.3, 78, 105, [(f, 0, 4, renk)], noktalar=[(2, f(2), nok)], x_=(2,), dikme=(2,), ad_x='t', ad_y=ad)
+M6 = mantik_sayfa(5, B6, not_('İvmeden başla, her ok bir integral. Örnek: a = 2t − 4, v(0) = 5, s(0) = 0.')
+    + '<div>' + _kt(_a, 'a', TURUNCU, TURUNCU) + _kt(_v, 'v', YESIL, TURUNCU) + _kt(_s, 's', MAVI, TURUNCU) + '</div>'
+    + tablo_(('', 't &lt; 2', 't = 2', 't &gt; 2'), ('a', '−', '0', '+'), ('v', 'azalır', 'en küçük: 1', 'artar'), ('s', 'artar (v &gt; 0)', 'büküm', 'artar')) + not_('Yukarı atılan cisim en yüksek noktadayken: v = 0.'), ust=akis(['a(t) ivme', 'v(t) hız', 's(t) konum'], ['∫ dt', '∫ dt'], w=132, ara=96))
+_s6 = lambda t: -t ** 3 / 3 + 3 * t * t - 5 * t
+assert yakin(turev(_s6, 2), -4 + 12 - 5) and yakin(_s6(5) - _s6(1), 32 / 3)
+A6 = ayt('ivmeden yola', 'a(t) = 6 − 2t (m/s²) ve v(0) = −5 m/s. Cisim ileri yönde giderken toplam kaç metre yol alır?',
+    ('v = −t² + 6t − 5 = −(t − 1)(t − 5)', 'İleri: v &gt; 0 → 1 &lt; t &lt; 5', f"∫₁⁵ v dt = <b class=\"cv\">{kesir(32, 3)} m</b>"))
+# 7. birikim
+_g7 = sek(-.4, 4.8, 70, 190, boyalar=[(lambda t: 2 * t, sifir, 0, 3, ACIKM)], egriler=[(lambda t: 2 * t, 0, 4, MAVI)], x_=(1, 2, 3), y_=(6,), dikme=(),
+          yazilar=[(2.2, 1.6, 'artış = 9', LACIVERT, 'middle', 0, 0), (4, 8, 'M′ = 2t', MAVI, 'end', -8, 0)], ad_x='t', ad_y='M′')
+M7 = mantik_sayfa(6, B7, not_('Musluk giderek açılıyor: M′ = 2t L/dk, başta 30 L. Hız grafiğinin altındaki alan, biriken sudur.') + _g7
+    + tablo_(('t (dk)', '0', '1', '2', '3'), ('biriken (alan)', '0', '1', '4', '9'), ('M = 30 + t²', '30', '31', '34', '<b>39</b>')), ust=formul('M(t) = ∫ M′(t) dt, &nbsp;sabit: M(0)', 'Artış = M(b) − M(a)')
+    + yanyana((Ga, 'Hız işaret değiştirirse'), (Gb, 'miktar tepe (ya da dip) yapar')))
+assert min(50 + 3 * t * t - 12 * t for t in range(8)) == 38
+A7 = ayt('giren ve çıkan', 'Depoda 50 L su var. Su 6t L/dk hızla girerken 12 L/dk hızla çıkıyor. Depoda en az kaç litre su olur?',
+    ('Net hız: M′ = 6t − 12, sıfır: t = 2', 'M = 50 + 3t² − 12t', 'M(2) = <b class="cv">38 L</b>'))
+# 8. f′'den f'yi çiz
+def _fp(x):
+    return 2 if x < 2 else (-2 if x < 5 else x - 5)
+def _f(x):
+    return 1 + 2 * x if x < 2 else (5 - 2 * (x - 2) if x < 5 else -1 + (x - 5) ** 2 / 2)
+assert _f(2) == 5 and _f(5) == -1 and _f(7) == 1 and all(yakin(turev(_f, x), _fp(x)) for x in (1, 3, 6))
+_ust8 = sek(-.6, 7.6, 58, 120, [(lambda x: 2, 0, 2, KIRMIZI), (lambda x: -2, 2, 5, KIRMIZI), (lambda x: x - 5, 5, 7, KIRMIZI)],
+            [(lambda x: 2, sifir, 0, 2, ACIKM), (lambda x: -2, sifir, 2, 5, PEMBEM), (lambda x: x - 5, sifir, 5, 7, ACIKM)],
+            x_=(2, 5, 7), dikme=(2, 5), yazilar=[(1, .9, '+4', LACIVERT, 'middle', 0, 0), (3.5, -1, '−6', KIRMIZI, 'middle', 0, 0), (6.4, .45, '+2', LACIVERT, 'middle', 0, 0)], ad_y='f′')
+_alt8 = sek(-.6, 7.6, 58, 140, [(_f, 0, 7, MAVI)], noktalar=[(0, 1, TURUNCU), (2, 5, TURUNCU), (5, -1, TURUNCU), (7, 1, TURUNCU)], x_=(2, 5, 7), dikme=(2, 5), y_=(1, 5), ad_y='f')
+M8 = mantik_sayfa(7, B8, not_('Üstte f′, altta f (f(0) = 1). f′’nün altındaki her alan, f’deki değişimdir.') + '<div>' + _ust8 + _alt8 + '</div>'
+    + tablo_(('x', '0', '2', '5', '7'), ('f(x)', '1', '1 + 4 = 5', '5 − 6 = −1', '−1 + 2 = 1')), ust=formul('f′ &gt; 0: f artar, &nbsp;f′ &lt; 0: f azalır', 'İşaret değişimi: ekstremum'))
+_g8 = sek(-.6, 5.8, 34, 110, dogrular=[((0, 0), (2, 4), MAVI), ((2, 4), (5, 4), MAVI)], noktalar=[(2, 4, MAVI), (5, 4, MAVI)], x_=(2, 5), y_=(4,), dikme=(), ad_y='f′')
+assert 1 + 2 * 4 / 2 + 3 * 4 == 17
+A8 = ayt('alanla değer', 'Grafik f′’ye aittir ve f(0) = 1’dir. f(5) kaçtır?',
+    ('[0, 2]: üçgen alanı 4 → f(2) = 5', '[2, 5]: dikdörtgen alanı 3 · 4 = 12', 'f(5) = 5 + 12 = <b class="cv">17</b>'), _g8)
+def _kucult(s, k=.72):
+    import re
+    return re.sub(r'width="([\d.]+)" height="([\d.]+)"', lambda m: f'width="{float(m[1])*k:.0f}" height="{float(m[2])*k:.0f}"', s, count=1)
+GR = {7: '<div style="padding-top:6px">' + yanyana((_kucult(Gs), 'Grafik I: sabit parçalar'), (_kucult(Gl), 'Grafik II: doğru')) + '</div>'}
+bitir('İntegral 1', ['Ters türev', 'İntegral kuralları', 'Türev–integral ilişkisi', 'Başlangıç koşulu', 'Değişken değiştirme', 'Hareket problemleri', 'Değişim hızı', 'f′ grafiği'],
+      'İNTEGRAL 1', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8], GR)
