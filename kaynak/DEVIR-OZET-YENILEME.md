@@ -11,7 +11,7 @@ TYT ve AYT konu özetlerinin hepsi (71 adet, şu an 302 sayfa) ortaokul konu öz
 - Sıra: **önce TYT Matematik (29)**, sonra TYT Geometri (13), AYT Matematik (22), AYT Geometri (7).
 - Onay: **5'li gruplar**. 5 özeti gönder, onay gelince yükle. Onaysız yükleme yok.
 - **Sayfa başına bir konu.** Özetlerin uzaması kabul (yaklaşık iki kat).
-- Her konu sayfasına **"Neden?" açıklaması** eklenecek (pilotta yok; kuralın mantığını 1-2 cümleyle anlat).
+- Her konu sayfasında **"Neden?" açıklaması** var (kuralın mantığı, 1-2 cümle).
 - Sona karışık tekrar sayfası istenmedi.
 
 ## Sayfa yapısı
@@ -28,8 +28,7 @@ Eski özetteki hiçbir konu, kural ve formül düşmez (`pdftotext -layout` + sa
 
 ## Renk
 - Matematik: TYT mavisi (`ortak/ayt_ozet.py` varsayılanı).
-- **Geometri: turuncu** (`geometri.css` + `<meta name="tema" content="turuncu">`, başlık "TYT/AYT Geometri"; şekil çizgileri de turuncu).
-  `ayt_ozet.yaz` içinde turuncu tema henüz yok; `ortak/tyt_yardim.py` içindeki `Geometri.html()` örneğine bak.
+- **Geometri: turuncu**, başlık "TYT/AYT Geometri": `yaz_ozet(..., geometri=True)`.
 
 ## Üretim ve kontrol
 - `kaynak/<id>/uret.py` yeniden yazılır → `konu-ozeti.html` → `python3 ../bas.py konu-ozeti.html cikti.pdf`.
@@ -44,9 +43,23 @@ Eski özetteki hiçbir konu, kural ve formül düşmez (`pdftotext -layout` + sa
 3. commit + `git push origin HEAD:main`; Pages yayınını `gh run list -R mustafaktoriyel-11/pdf` ile kontrol et.
 Not: Geometri özetlerinde `ekle.py` başlığı "<Konu> – Konu Özeti" yapar; yükledikten sonra liste.json'da kontrol et.
 
-## İlk grup (TYT Matematik)
-Temel Kavramlar 1, Temel Kavramlar 2, Sayı Basamakları, Bölme ve Bölünebilme, EBOB – EKOK.
-Kalan sıra `araclar/ekle.py` içindeki `SIRA['TYT']` listesidir.
+## Paralel sohbetler ve kalınan yer
+Aynı anda 3 sohbet çalışabilir. Mustafa hangi harfi yazdıysa yalnız o listeyi yap:
+- **A:** TYT Matematik, ilk 15 → `kaynak/ozet-durum/A.md`
+- **B:** TYT Matematik, kalan 14 → `kaynak/ozet-durum/B.md`
+- **C:** TYT Geometri, 13 → `kaynak/ozet-durum/C.md`
+Kalınan yer: kendi durum dosyandaki ilk `[x]` olmayan satır. Grubu gönderince `[g]`, yükleyince `[x]` yap ve commit + push et.
+AYT (29 özet) TYT bitince bölünecek.
+
+## Çakışma kuralları (paralel çalışma)
+- Yalnız kendi özet klasörlerine ve kendi durum dosyana yaz. `kaynak/ortak/`, `sablon.css`, `geometri.css`, `araclar/` DEĞİŞTİRME;
+  ortak dosyada hata bulursan düzeltme, Mustafa'ya söyle.
+- Ortak parçalar `kaynak/ortak/ozet_yeni.py` içinde: `neden`, `denemeler`, `sik_hata`, `yaz_ozet` (geometri=True turuncu yapar).
+  Örnek kullanım: `kaynak/ozet-pilot-oran/uret.py`. Taşma denetimi: `kaynak/ozet-pilot-oran/tasma.js`.
+- Başlamadan ve her yüklemeden önce `git fetch origin +refs/heads/main:refs/remotes/origin/main && git rebase origin/main`.
+- `liste.json`, `sitemap.xml`, `k/` başka sohbetle çakışır: bunlarda çakışma çıkarsa elle birleştirme. Rebase'i iptal et,
+  yalnız KENDİ henüz gönderilmemiş yayın commit'ini geri al, origin/main'e geç, PDF'leri köke yeniden kopyalayıp `ekle.py` çalıştır, commit + push et.
+  `git push --force` yok.
 
 ## Biten testler (bilgi)
 11 TYT testi 26.12.2026'da yenilendi ve yayımlandı; yeni test işi yok.
