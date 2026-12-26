@@ -19,7 +19,7 @@ Bu dosyayı yalnız Sohbet B değiştirir.
 - [x] Fonksiyonlar 2 (`tyt-fonksiyonlar-2-konu-ozeti`, şu an 5 sayfa)
 
 ## Grup 3
-- [ ] Permütasyon (`tyt-permutasyon-konu-ozeti`, şu an 5 sayfa)
-- [ ] Kombinasyon (`tyt-kombinasyon-konu-ozeti`, şu an 5 sayfa)
-- [ ] Olasılık (`tyt-olasilik-konu-ozeti`, şu an 5 sayfa)
-- [ ] Veri ve İstatistik (`tyt-veri-ve-istatistik-konu-ozeti`, şu an 4 sayfa)
+- [g] Permütasyon (`tyt-permutasyon-konu-ozeti`, şu an 5 sayfa)
+- [g] Kombinasyon (`tyt-kombinasyon-konu-ozeti`, şu an 5 sayfa)
+- [g] Olasılık (`tyt-olasilik-konu-ozeti`, şu an 5 sayfa)
+- [g] Veri ve İstatistik (`tyt-veri-ve-istatistik-konu-ozeti`, şu an 4 sayfa)
