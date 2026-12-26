@@ -1,4 +1,4 @@
-"""TYT Çarpanlara Ayırma konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py -> konu-ozeti.html"""
+"""TYT Çarpanlara Ayırma konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys, re, itertools
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
@@ -46,6 +46,32 @@ def ok(x1, x2, y, m):
             + yz((x1 + x2) / 2, y - 9, m, TURUNCU, 12))
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as _AY
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Ortak çarpan =================
 a, b, c = 80, 150, 90
 G = svg(420, a + 46,
@@ -289,6 +315,66 @@ B10 = kutu(10, 'Tam Kareye Tamamlama', 'x²’nin katsayısı 1 ise x’in katsa
           ['(x − 6)² + m − 36, m − 36 = 5'], 'm = 41'),
     hata('x² + 8x', '(x + 4)²', '(x + 4)² − 16'))
 
-yaz(D, PID, 'Çarpanlara Ayırma', 'Çarpanlara Ayırma – Konu Özeti',
-    ['Ortak çarpan', 'Gruplandırma', 'Özdeşlikler', 'Üç terimliler', 'Sadeleştirme', 'Tam kareye tamamlama'],
-    '', 'ÇARPANLARA AYIRMA', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return _AY.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+assert 7*12 == 84 and 23*100 == 2300 and 6*4 == 24
+assert [x+y for x in range(1,60) for y in range(1,60) if x*y-2*x+3*y == 13] == [7] and 9*4 == 36
+assert 12*4 == 48 and 101**2-99**2 == 400 and 45//5 == 9 and (9+5)//2 == 7
+assert 99**2+198+1 == 10000 and 4*4+4 == 20 and 49-20 == 29 and 9+2 == 11 and [a+a-4 for a in range(1,30) if a*(a-4) == 21] == [10]
+assert 2*13 == 26 and 1+64 == 65
+for t in range(-9, 10):
+    assert t**3+8 == (t+2)*(t*t-2*t+4) and t*t+7*t+12 == (t+3)*(t+4) and 2*t*t+7*t+3 == (2*t+1)*(t+3) and 3*t*t-t-2 == (3*t+2)*(t-1)
+assert abs(-7-2) == 9 and max(m+18//m for m in (1,2,3,6,9,18)) == 19 and 6/4+7/2-5 == 0 and (51**3-51)//(51**2+51) == 50
+assert max(a*(10-a) for a in range(11)) == 25 and min(t*t+6*t+10 for t in range(-20,20)) == 1 and 4+9-8-18+13 == 0
+
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Dağılma özelliğini tersten uygularsın: toplam, çarpıma dönüşür.',
+  [('Şekildeki büyük dikdörtgende x = 7 ve a + b = 12 ise alan kaçtır?<svg width="250" height="82" viewBox="0 0 250 82" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="50" y="6" width="110" height="52" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><rect x="160" y="6" width="60" height="52" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><text x="105" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">a</text><text x="190" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">b</text><text x="40" y="36" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">x</text></svg>', '84'), ('23 · 57 + 23 · 43 işleminin sonucu kaçtır?', '2300'), ('a + b = 6 ve x − y = 4 ise ax − by + bx − ay kaçtır?', '24')],
+  '2 − a = −(a − 2) olduğundan eksiler artıya döner.'),
+sayfa(2, 'Her gruptan aynı parantez çıkarsa o parantez yeni ortak çarpan olur.',
+  [('xy + 3x + 2y + 6 ifadesini çarpanlarına ayır.', '(x + 2)(y + 3)'), ('a + b = 9 ve x + y = 4 ise ax + ay + bx + by kaçtır?', '36'), ('x, y pozitif tam sayı ve xy − 2x + 3y = 13 ise x + y kaçtır?', '7')],
+  '−b + 5 = −(b − 5) olur.'),
+sayfa(3, '(a − b)(a + b) açılınca ortadaki +ab ile −ab birbirini götürür.',
+  [('Kenarı a olan kareden kenarı b olan kare kesiliyor. a + b = 12 ve a − b = 4 ise boyalı alan kaçtır?<svg width="200" height="104" viewBox="0 0 200 104" style="display:block;margin:3px auto 1px;font-family:inherit"><path d="M50 8 L142 8 L142 54 L96 54 L96 100 L50 100 Z" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.6"/><rect x="96" y="54" width="46" height="46" rx="0" fill="#fff" stroke="#d96a0b" stroke-width="1.4"/><text x="96" y="6" text-anchor="middle" font-size="12" font-weight="700" fill="#0c1a6b">a</text><text x="40" y="58" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">a</text><text x="150" y="81" text-anchor="start" font-size="13" font-weight="700" fill="#d96a0b">b</text></svg>', '48'), ('101² − 99² işleminin sonucu kaçtır?', '400'), ('x² − y² = 45 ve x − y = 5 ise x kaçtır?', '7')],
+  'x² çıkarılan terimdir; sıra 7 − x olmalıdır.'),
+sayfa(4, 'Kenarı a + b olan karede bir a², bir b² ve iki tane ab dikdörtgeni vardır.',
+  [('(x + 5)² = x² + kx + 25 ise k kaçtır?', '10'), ('99² + 2 · 99 + 1 işleminin sonucu kaçtır?', '10000'), ('x² − 8x + 16 = 0 ise x² + x kaçtır?', '20')],
+  'Ortadaki −4x terimi unutulmaz.'),
+sayfa(5, 'İki tam kare açılımı yalnız 2ab’nin işaretiyle ayrılır; farkları bu yüzden 4ab’dir.',
+  [('a + b = 7 ve ab = 10 ise a² + b² kaçtır?', '29'), ('x − 1/x = 3 ise x² + 1/x² kaçtır?', '11'), ('a, b pozitif, a − b = 4 ve ab = 21 ise a + b kaçtır?', '10')],
+  'a² + b² = (a − b)² + 2ab olur.'),
+sayfa(6, 'Parantezleri dağıttığında ortadaki terimler birbirini götürür ve yalnız iki küp kalır.',
+  [('x³ + 8 ifadesini çarpanlarına ayır.', '(x + 2)(x² − 2x + 4)'), ('a − b = 2 ve a² + ab + b² = 13 ise a³ − b³ kaçtır?', '26'), ('x + y = 5 ve xy = 4 ise x³ + y³ kaçtır?', '65')],
+  'Küp farkında ikinci çarpan üç terimlidir.'),
+sayfa(7, '(x + m)(x + n) açılınca x’in katsayısı m + n, sabit terim m · n olur.',
+  [('x² + 7x + 12 ifadesini çarpanlarına ayır.', '(x + 3)(x + 4)'), ('x² − 5x − 14 = (x + a)(x + b) ise |a − b| kaçtır?', '9'), ('x² + kx + 18 ifadesi tam sayı katsayılı iki çarpana ayrılıyorsa k en çok kaçtır?', '19')],
+  'Toplam −1 olmalıdır: −4 + 3.'),
+sayfa(8, 'İki parantez dağıtılınca orta terim, çapraz çarpımların toplamıdır.',
+  [('2x² + 7x + 3 ifadesini çarpanlarına ayır.', '(2x + 1)(x + 3)'), ('3x² − x − 2 = (3x + a)(x + b) ise a + b kaçtır?', '1'), ('6x² + kx − 5 ifadesinin bir çarpanı 2x − 1 ise k kaçtır?', '7')],
+  '(2x + 2)(x + 1) açılınca orta terim 4x olur, 5x değil.'),
+sayfa(9, 'Sadeleştirme bir bölmedir; yalnız payın ve paydanın tamamını çarpan ifadeler bölünüp gider.',
+  [('x ≠ −3 ise (x² − 9)/(x + 3) ifadesinin eşiti nedir?', 'x − 3'), ('x ≠ ∓2 ise (x² + 5x + 6)/(x² − 4) ifadesinin eşiti nedir?', '(x + 3)/(x − 2)'), ('a = 51 için (a³ − a)/(a² + a) kaçtır?', '50')],
+  'Paydaki 6 bir terimdir, çarpan değil; önce pay 2 parantezine alınır.'),
+sayfa(10, 'Kare hiçbir zaman negatif olmaz; ifadeyi kareye çevirince en küçük değer görünür.',
+  [('Çevresi 20 cm olan şekildeki dikdörtgenin alanı en çok kaç cm²’dir?<svg width="240" height="72" viewBox="0 0 240 72" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="60" y="4" width="120" height="50" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="120" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">alan = ?</text><text x="120" y="69" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3fd8">çevre = 20 cm</text></svg>', '25'), ('x gerçek sayı ise x² + 6x + 10 ifadesinin en küçük değeri kaçtır?', '1'), ('x² + y² − 4x + 6y + 13 = 0 ise x + y kaçtır?', '−1')],
+  'Eklenen 16 geri çıkarılmalıdır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Çarpanlara Ayırma', ['Ortak çarpan', 'Gruplandırma', 'İki kare farkı', 'Tam kare', 'Türetilmiş bağıntılar', 'Küpler', 'x² + bx + c', 'ax² + bx + c', 'Sadeleştirme', 'Tam kareye tamamlama'], S)

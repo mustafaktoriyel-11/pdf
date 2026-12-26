@@ -19,8 +19,8 @@ Bu dosyayı yalnız Sohbet A değiştirir.
 - [x] Rasyonel Sayılar (`tyt-rasyonel-sayilar-konu-ozeti`, şu an 5 sayfa)
 
 ## Grup 3
-- [g] Basit Eşitsizlikler (`tyt-basit-esitsizlikler-konu-ozeti`, şu an 5 sayfa)
-- [g] Mutlak Değer (`tyt-mutlak-deger-konu-ozeti`, şu an 5 sayfa)
-- [g] Üslü İfadeler (`tyt-uslu-ifadeler-konu-ozeti`, şu an 5 sayfa)
-- [g] Köklü İfadeler (`tyt-koklu-ifadeler-konu-ozeti`, şu an 5 sayfa)
-- [g] Çarpanlara Ayırma (`tyt-carpanlara-ayirma-konu-ozeti`, şu an 5 sayfa)
+- [x] Basit Eşitsizlikler (`tyt-basit-esitsizlikler-konu-ozeti`, şu an 5 sayfa)
+- [x] Mutlak Değer (`tyt-mutlak-deger-konu-ozeti`, şu an 5 sayfa)
+- [x] Üslü İfadeler (`tyt-uslu-ifadeler-konu-ozeti`, şu an 5 sayfa)
+- [x] Köklü İfadeler (`tyt-koklu-ifadeler-konu-ozeti`, şu an 5 sayfa)
+- [x] Çarpanlara Ayırma (`tyt-carpanlara-ayirma-konu-ozeti`, şu an 5 sayfa)

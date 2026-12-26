@@ -1,4 +1,4 @@
-"""TYT Mutlak Değer konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Mutlak Değer konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
@@ -73,7 +73,33 @@ class Dogru:
         return f'<svg class="graf" viewBox="0 0 {W} {self.h}" width="{W}" height="{self.h}">' + ''.join(self.g) + '</svg>'
 
 
-# ===== 1. Anlamı =====
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as _AY
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
+# ================= 1. Anlamı =====
 d = Dogru(-7, 7, 96, 62)
 d.eksen(); d.yay(-5, 0, 28, '|−5| = 5', TURUNCU); d.yay(0, 5, 28, '|5| = 5'); d.nokta(-5, TURUNCU); d.nokta(5); d.nokta(0, '#222')
 assert abs(-6) * 1 == 6 and [a - b for a in (-6, 6) for b in (-2, 2) if a < 0 < b] == [-8]
@@ -237,7 +263,66 @@ B10 = kutu(10, 'Hareket ve Uzaklık', 'Her hareketlinin konumunu yaz; uzaklık k
     ornek(2, 'M, −9’dan sağa 2 br/sn ile gidiyor. Kaç saniye boyunca 0’a uzaklığı en fazla 5 birim olur?', ['|−9 + 2t| ≤ 5', '2 ≤ t ≤ 7'], '5 sn'),
     hata('7’den sola 2 br/sn', 'Konum: 7 + 2t', 'Konum: 7 − 2t'))
 
-yaz(D, PID, 'Mutlak Değer', 'Mutlak Değer – Konu Özeti',
-    ['Uzaklık olarak mutlak değer', 'İşarete göre açma', 'Denklemler', 'Eşitsizlikler', 'Uzaklıklar toplamı',
-     'Mutlak değer grafiği', 'Gerçek yaşam modelleri'],
-    '', 'MUTLAK DEĞER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return _AY.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+R = range(-60, 61); n = lambda f: sum(map(bool, (f(x) for x in R)))
+assert 8+3-2 == 9 and 36 + (-4) - 9 == 23 and 5-(-3) == 8 and 11 + (-3) == 8 and -5 + (13-(-5))//3 == 1
+assert sum(x for x in R if abs(2*x-1) == 7) == 1 and n(lambda x: abs(abs(x-1)-4) == 1) == 4 and [x for x in R if abs(x-6) == 2*x] == [2]
+assert n(lambda x: abs(x-2) < 4) == 7 and sum(x for x in R if abs(2*x+1) <= 5) == -3 and 508-492 == 16
+assert n(lambda x: not abs(x) >= 3) == 5 and max(x for x in R if x < 0 and abs(x+1) > 4) == -6 and n(lambda x: 2 <= abs(x-3) < 6) == 8
+assert min(abs(x-1)+abs(x-7) for x in R) == 6 and sum(x for x in R if abs(x+2)+abs(x-4) == 10) == 2 and min(abs(x+3)+abs(x)+abs(x-4) for x in R) == 7
+assert abs(1-3)-2 == 0 and abs(5-3)-2 == 0 and abs(0-3)-2 == 1 and max(5-abs(x+2) for x in R) == 5 and (6-(-2))*4/2 == 16
+assert 4+3 == 7 and 6+6 == 12 and [x for x in R if abs(x)+2 == abs(x-6)+2] == [3]
+assert abs(-8+18) == 10 and 15/5 == 3 and [t for t in range(20) if abs(15-5*t) == 5] == [2,4]
+
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Uzaklık ölçülürken yön sorulmaz; bu yüzden sonuç negatif olamaz.',
+  [('|−8| + |3| − |−2| işleminin sonucu kaçtır?', '9'), ('a &lt; 0 ise √(a²) + |2a| ifadesinin eşiti nedir?', '−3a'), ('x &lt; 0 &lt; y, |x| = 4 ve |y| = 9 ise |x · y| + x − y kaçtır?', '23')],
+  'Negatif bir sayının karesi pozitiftir.'),
+sayfa(2, 'Farkın sırası yalnız işareti değiştirir; mutlak değer o işareti yok eder.',
+  [('Şekle göre |AB| kaç birimdir?<svg width="380" height="50" viewBox="0 0 380 50" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="30" y1="24" x2="350" y2="24" stroke="#0c1a6b" stroke-width="1.4"/><line x1="30" y1="19" x2="30" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="30" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−4</text><line x1="62" y1="19" x2="62" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="62" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−3</text><line x1="94" y1="19" x2="94" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="94" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−2</text><line x1="126" y1="19" x2="126" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="126" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−1</text><line x1="158" y1="19" x2="158" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="158" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">0</text><line x1="190" y1="19" x2="190" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="190" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">1</text><line x1="222" y1="19" x2="222" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="222" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">2</text><line x1="254" y1="19" x2="254" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="254" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">3</text><line x1="286" y1="19" x2="286" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="286" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">4</text><line x1="318" y1="19" x2="318" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="318" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">5</text><line x1="350" y1="19" x2="350" y2="29" stroke="#0c1a6b" stroke-width="1.4"/><text x="350" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">6</text><circle cx="62" cy="24" r="6" fill="#d96a0b"/><text x="62" y="12" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">A</text><circle cx="318" cy="24" r="6" fill="#d96a0b"/><text x="318" y="12" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">B</text></svg>', '8'), ('4’e uzaklığı 7 birim olan sayıların toplamı kaçtır?', '8'), ('A(−5) ve B(13) noktaları veriliyor. [AB] üzerinde A’ya uzaklığı B’ye uzaklığının yarısı olan nokta kaçtır?', '1')],
+  'Negatif sayıyı çıkarırken işaret değişir.'),
+sayfa(3, 'Mutlak değerden çıkan sonuç negatif olamaz; içi negatifse eksiyle çarparak pozitif yaparsın.',
+  [('x &gt; 3 ise |x − 3| + |3 − x| ifadesinin eşiti nedir?', '2x − 6'), ('a &lt; 0 &lt; b ise |a − b| + |a| − |b| ifadesinin eşiti nedir?', '−2a'), ('2 &lt; x &lt; 5 ise |x − 2| + |x − 5| + |x| ifadesinin eşiti nedir?', 'x + 3')],
+  'x &lt; 4 iken x − 4 negatiftir.'),
+sayfa(4, 'Sıfıra belli bir uzaklıkta, sağda ve solda olmak üzere iki sayı vardır.',
+  [('|2x − 1| = 7 denkleminin köklerinin toplamı kaçtır?', '1'), ('||x − 1| − 4| = 1 denkleminin kaç kökü vardır?', '4'), ('|x − 6| = 2x denklemini sağlayan x kaçtır?', '2')],
+  'Mutlak değer negatif bir sayıya eşit olamaz.'),
+sayfa(5, 'a’ya uzaklığı en fazla b olan sayılar, a’nın b birim solu ile b birim sağı arasındadır.',
+  [('|x − 2| &lt; 4 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '7'), ('|2x + 1| ≤ 5 eşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?', '−3'), ('Bir paketin kütlesi m gramdır ve |m − 500| ≤ 8 koşulu vardır. m’nin en büyük ve en küçük değeri arasındaki fark kaçtır?', '16')],
+  '“&lt;” olduğu için −3 ve 3 dahil değildir.'),
+sayfa(6, 'Uzak olmak iki yöne de gidebilmek demektir; çözüm bu yüzden iki ayrı parçadır.',
+  [('|x| ≥ 3 eşitsizliğini sağlamayan kaç tam sayı vardır?', '5'), ('|x + 1| &gt; 4 eşitsizliğini sağlayan en büyük negatif x tam sayısı kaçtır?', '−6'), ('2 ≤ |x − 3| &lt; 6 koşulunu sağlayan kaç x tam sayısı vardır?', '8')],
+  'İki uç ayrı ayrı yazılır ve “veya” ile bağlanır.'),
+sayfa(7, 'a ile b arasındayken birine yaklaştığın kadar ötekinden uzaklaşırsın; toplam değişmez.',
+  [('|x − 1| + |x − 7| toplamı en az kaçtır?', '6'), ('|x + 2| + |x − 4| = 10 denkleminin köklerinin toplamı kaçtır?', '2'), ('|x + 3| + |x| + |x − 4| toplamı en az kaçtır?', '7')],
+  'İki nokta arası 6 iken toplam 6’dan küçük olamaz.'),
+sayfa(8, 'Mutlak değerin içi 0 olduğunda en küçük değerini alır; grafiğin kırıldığı yer orasıdır.',
+  [('Grafiği verilen y = |x − a| + b fonksiyonunda a + b kaçtır?<svg width="260" height="100" viewBox="0 0 260 100" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="40" y1="11.600000000000001" x2="40" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="70" y1="11.600000000000001" x2="70" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="100" y1="11.600000000000001" x2="100" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="130" y1="11.600000000000001" x2="130" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="160" y1="11.600000000000001" x2="160" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="190" y1="11.600000000000001" x2="190" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="220" y1="11.600000000000001" x2="220" y2="91.6" stroke="#d5d9e8" stroke-width="0.8"/><line x1="28.0" y1="82" x2="232.0" y2="82" stroke="#d5d9e8" stroke-width="0.8"/><line x1="28.0" y1="66" x2="232.0" y2="66" stroke="#d5d9e8" stroke-width="0.8"/><line x1="28.0" y1="50" x2="232.0" y2="50" stroke="#d5d9e8" stroke-width="0.8"/><line x1="28.0" y1="34" x2="232.0" y2="34" stroke="#d5d9e8" stroke-width="0.8"/><line x1="28.0" y1="18" x2="232.0" y2="18" stroke="#d5d9e8" stroke-width="0.8"/><line x1="22.0" y1="50" x2="244.0" y2="50" stroke="#0c1a6b" stroke-width="1.4"/><line x1="40" y1="94.8" x2="40" y2="5.200000000000003" stroke="#0c1a6b" stroke-width="1.4"/><text x="70" y="63" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">1</text><text x="130" y="63" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">3</text><text x="190" y="63" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">5</text><text x="34" y="86" text-anchor="end" font-size="10" font-weight="700" fill="#0c1a6b">−2</text><text x="34" y="22" text-anchor="end" font-size="10" font-weight="700" fill="#0c1a6b">2</text><line x1="40.0" y1="34" x2="130" y2="82" stroke="#1e3fd8" stroke-width="2.4"/><line x1="130" y1="82" x2="232.0" y2="27.6" stroke="#1e3fd8" stroke-width="2.4"/><circle cx="130" cy="82" r="4" fill="#d96a0b"/><text x="238.0" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">x</text><text x="50" y="11.600000000000001" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">y</text></svg>', '1'), ('y = 5 − |x + 2| ifadesinin en büyük değeri kaçtır?', '5'), ('y = |x − 2| grafiği ile y = 4 doğrusu arasında kalan bölgenin alanı kaç birimkaredir?', '16')],
+  'Mutlak değerin içini 0 yapan x = −6’dır.'),
+sayfa(9, 'Sokaklarda çapraz gidilemez; yatay fark ve dikey fark ayrı ayrı yürünür.',
+  [('Yalnız çizgiler üzerinde yürünüyor. A’dan B’ye en kısa yol kaç birimdir?<svg width="290" height="102" viewBox="0 0 290 102" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="30" y1="10" x2="30" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="58" y1="10" x2="58" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="86" y1="10" x2="86" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="114" y1="10" x2="114" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="142" y1="10" x2="142" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="170" y1="10" x2="170" y2="94" stroke="#aab1cf" stroke-width="1"/><line x1="30" y1="10" x2="170" y2="10" stroke="#aab1cf" stroke-width="1"/><line x1="30" y1="38" x2="170" y2="38" stroke="#aab1cf" stroke-width="1"/><line x1="30" y1="66" x2="170" y2="66" stroke="#aab1cf" stroke-width="1"/><line x1="30" y1="94" x2="170" y2="94" stroke="#aab1cf" stroke-width="1"/><circle cx="30" cy="94" r="6" fill="#d96a0b"/><text x="16" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">A</text><circle cx="142" cy="10" r="6" fill="#d96a0b"/><text x="156" y="9" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">B</text><text x="176" y="66" text-anchor="start" font-size="11" font-weight="700" fill="#0c1a6b">1 kare = 1 birim</text></svg>', '7'), ('A(−2, 5) ile B(4, −1) arası sokak yolu kaç birimdir?', '12'), ('y = 2 doğrusu üzerinde olup A(0, 0) ve B(6, 0) noktalarına sokak uzaklığı eşit olan noktanın apsisi kaçtır?', '3')],
+  'Sokak yolunda karekök alınmaz; farklar toplanır.'),
+sayfa(10, 'Konum zamanla değişir; aradaki uzaklık ise hangisinin önde olduğuna bakmaz.',
+  [('Bir karınca −8 noktasından sağa saniyede 3 birim ilerliyor. 6. saniyede 0’a uzaklığı kaç birimdir?', '10'), ('K, 0’dan sağa 2 br/sn; L, 15’ten sola 3 br/sn hızla aynı anda yola çıkıyor. Kaç saniye sonra karşılaşırlar?', '3'), ('K, 0’dan sağa 2 br/sn; L, 15’ten sola 3 br/sn hızla aynı anda çıkıyor. Aralarındaki uzaklık ikinci kez 5 birim olduğunda kaç saniye geçmiştir?', '4')],
+  'Sola giderken konum azalır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Mutlak Değer', ['Uzaklık', 'İki nokta arası', 'İşarete göre açma', 'Denklemler', 'Yakın bölge', 'Dış bölge', 'Uzaklıklar toplamı', 'Grafik', 'Sokak yolu', 'Hareket'], S)

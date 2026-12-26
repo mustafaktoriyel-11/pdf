@@ -1,4 +1,4 @@
-"""TYT Basit Eşitsizlikler konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Basit Eşitsizlikler konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys, math
 from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
@@ -66,6 +66,32 @@ def satirlar(rows, x0, x1, birim, ad_en=190, adim=50):
     return svg(ad_en + (x1 - x0) * birim + 24, 16 + (len(rows) - 1) * adim + 28, g)
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as _AY
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Aralıklar =================
 S1 = satirlar([('2 &lt; x &lt; 5 : (2, 5)', [(2, 5, True, True)], [0, 2, 5]),
                ('2 ≤ x ≤ 5 : [2, 5]', [(2, 5, False, False)], [0, 2, 5]),
@@ -282,7 +308,68 @@ B10 = kutu(10, 'Üçgen Eşitsizliği', 'Her kenar, diğer iki kenarın toplamı
           ['a, a, 11 − 2a: 2a &gt; 11 − 2a &gt; 0', 'a = 3, 4, 5'], '3'),
     hata('Kenarlar 3, 5, 8', 'Üçgen olur.', 'Olmaz: 3 + 5 = 8'))
 
-yaz(D, PID, 'Basit Eşitsizlikler', 'Basit Eşitsizlikler – Konu Özeti',
-    ['Aralıklar', 'Eşitsizlik özellikleri', 'Birinci derece eşitsizlikler', 'Tam sayı değerleri', 'Aralıklarla işlemler',
-     'Kare ve işaret', 'Eşitsizlik problemleri', 'Üçgen eşitsizliği'],
-    '', 'BASİT EŞİTSİZLİKLER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return _AY.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+R = range(-60, 61); n = lambda f: sum(map(bool, (f(x) for x in R)))
+assert sum(x for x in R if -2 <= x < 4) == 3 and n(lambda x: 2 < x <= 9) == 7 and n(lambda x: -4 <= x < 3 or -1 < x <= 6) == 11
+assert min(x for x in R if -2*x < 10) == -4 and len({v for v in R if -3 < (v-1)/2 <= 5}) == 16 and len([v for v in R if -2 < (10-v)/2 < 4]) == 11
+assert max(x for x in R if 3*x-5 < 16) == 6 and min(x for x in R if 4*(x-1) >= 3*(x+2)) == 10 and sum(x for x in R if -5 <= 1-2*x < 9) == 0
+assert n(lambda x: -7 <= x < 2) == 9 and n(lambda x: x > 0 and 20 < x*x < 90) == 5 and sum(1 for k in range(3,12) if 24 % k == 0) == 4
+assert n(lambda x: x > 0 and Q(1,x) > Q(1,5)) == 4 and len([v for v in R if v and 3 < Q(24,v) < 8]) == 4
+assert sum(x for x in R if x > 2 and Q(1,6) < Q(1,x-2) <= Q(1,2)) == 22
+assert min(a*b for a in range(-2,4) for b in range(-4,2)) == -12 and max(2*a-3*b for a in range(3,7) for b in range(-2,4)) == 18
+assert max(x*x for x in range(-4,2)) == 16 and len({x*x for x in range(-4,3)}) == 5 and len(range(3+0, 19)) == 16
+assert max(k for k in R if 3*k+4 < 19) == 4 and max(k for k in range(100) if 40+25*k <= 300) == 10 and min(t for t in range(999) if 200+t/2 < 120+t) == 161
+assert sum(1 for x in range(1,40) if 4 < x < 14) == 9 and 6+10+15 == 31 and sum(1 for a in range(1,15) if 0 < 15-2*a < 2*a) == 4
+
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, '≤ işaretinde eşitlik de doğru olduğu için uç sayı kümeye girer; ∞ bir sayı olmadığı için alınamaz.',
+  [('Sayı doğrusunda gösterilen aralıktaki tam sayıların toplamı kaçtır?<svg width="390" height="46" viewBox="0 0 390 46" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="25" y1="20" x2="365" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><line x1="25" y1="15" x2="25" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="25" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−4</text><line x1="59" y1="15" x2="59" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="59" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−3</text><line x1="93" y1="15" x2="93" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="93" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−2</text><line x1="127" y1="15" x2="127" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="127" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">−1</text><line x1="161" y1="15" x2="161" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="161" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">0</text><line x1="195" y1="15" x2="195" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="195" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">1</text><line x1="229" y1="15" x2="229" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="229" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">2</text><line x1="263" y1="15" x2="263" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="263" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">3</text><line x1="297" y1="15" x2="297" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="297" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">4</text><line x1="331" y1="15" x2="331" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="331" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">5</text><line x1="365" y1="15" x2="365" y2="25" stroke="#0c1a6b" stroke-width="1.4"/><text x="365" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">6</text><line x1="93" y1="20" x2="297" y2="20" stroke="#1e3fd8" stroke-width="5"/><circle cx="93" cy="20" r="6" fill="#1e3fd8"/><circle cx="297" cy="20" r="6" fill="#fff" stroke="#1e3fd8" stroke-width="2.5"/></svg>', '3'), ('(2, 9] aralığında kaç tam sayı vardır?', '7'), ('A = [−4, 3) ve B = (−1, 6] ise A ∪ B aralığında kaç tam sayı vardır?', '11')],
+  '≥ işaretinde eşitlik de çözümdür; uç kapalı yazılır.'),
+sayfa(2, '−1 ile çarpmak sayıları 0’a göre yansıtır; büyük olan küçük tarafa geçer.',
+  [('−2x &lt; 10 ise x’in alabileceği en küçük tam sayı kaçtır?', '−4'), ('−3 &lt; a ≤ 5 ise 2a + 1 ifadesi kaç farklı tam sayı değeri alır?', '16'), ('2x + y = 10 ve −2 &lt; x &lt; 4 ise y kaç farklı tam sayı değeri alır?', '11')],
+  '−1 ile çarpınca ya da bölünce yön değişir.'),
+sayfa(3, 'Aynı işlemi iki tarafa uygulamak çözüm kümesini değiştirmez; yalnız negatif çarpan sırayı ters çevirir.',
+  [('3x − 5 &lt; 16 eşitsizliğini sağlayan en büyük x tam sayısı kaçtır?', '6'), ('(x − 1)/3 ≥ (x + 2)/4 eşitsizliğini sağlayan en küçük x kaçtır?', '10'), ('−5 ≤ 1 − 2x &lt; 9 koşulunu sağlayan x tam sayılarının toplamı kaçtır?', '0')],
+  'İki taraf −2 ile çarpıldığı için yön değişir.'),
+sayfa(4, 'Tam sayılar birer birer atladığı için açık uçtaki sayıyı atıp bir sonrakinden başlarsın.',
+  [('−7 ≤ x &lt; 2 koşulunu sağlayan kaç x tam sayısı vardır?', '9'), ('√20 &lt; x &lt; √90 koşulunu sağlayan kaç x tam sayısı vardır?', '5'), ('24 öğrenci, grup büyüklüğü 2’den fazla ve 12’den az olan eşit gruplara ayrılacak. Grup büyüklüğü kaç farklı değer alabilir?', '4')],
+  '“&lt;” işareti ucu dışarıda bırakır.'),
+sayfa(5, 'Pozitif sayılarda payda büyüdükçe kesir küçülür; bu yüzden sıra ters döner.',
+  [('1/x &gt; 1/5 koşulunu sağlayan kaç pozitif x tam sayısı vardır?', '4'), ('3 &lt; x &lt; 8 ise 24/x ifadesi kaç farklı tam sayı değeri alır?', '4'), ('1/6 &lt; 1/(x − 2) ≤ 1/2 koşulunu sağlayan x tam sayılarının toplamı kaçtır?', '22')],
+  '0 aralığın içindeyse negatif ve pozitif parça ayrı ayrı ters alınır.'),
+sayfa(6, 'En büyük toplam iki en büyükten oluşur; en büyük fark için en büyükten en küçüğü çıkarırsın.',
+  [('1 &lt; x &lt; 4 ve 2 &lt; y &lt; 5 ise x + y’nin alabileceği en büyük tam sayı kaçtır?', '8'), ('x, y tam sayı; −2 ≤ x ≤ 3 ve −4 ≤ y ≤ 1 ise x · y en az kaçtır?', '−12'), ('x, y tam sayı; 2 &lt; x &lt; 7 ve −3 &lt; y &lt; 4 ise 2x − 3y en çok kaçtır?', '18')],
+  'Çıkarırken ikinci aralığın uçları yer değiştirir.'),
+sayfa(7, 'Kare hiçbir zaman negatif olmaz; aralık 0’ı içeriyorsa en küçük kare 0’dır.',
+  [('−4 ≤ x ≤ 1 ise x²’nin en büyük değeri kaçtır?', '16'), ('x tam sayı ve −5 &lt; x &lt; 3 ise x² kaç farklı değer alır?', '5'), ('x gerçek sayı ve −2 &lt; x &lt; 4 ise x² + 3 ifadesi kaç farklı tam sayı değeri alır?', '16')],
+  'Aralıkta 0 olduğu için x² = 0 olabilir.'),
+sayfa(8, 'Negatif sayıların tek sayıda çarpımı negatif, çift sayıda çarpımı pozitif olur.',
+  [('a &lt; 0 &lt; b ise a · b − b ifadesinin işareti nedir?', 'negatif'), ('a³ &lt; 0, a · b &lt; 0 ve b · c &gt; 0 ise a, b, c’nin işaretleri sırasıyla nedir?', '−, +, +'), ('a &lt; b &lt; 0 &lt; c ise (a + b)/c, (b − a) · c, a · b · c ifadelerinden kaç tanesi pozitiftir?', '2')],
+  'Negatif sayılarda 0’dan uzak olanın karesi daha büyüktür.'),
+sayfa(9, 'Sözdeki koşulu simgeye çevirince problem, çözmeyi bildiğin bir eşitsizliğe dönüşür.',
+  [('Terazideki üç eş kutunun her biri tam sayı kg’dır. Sol kefe daha hafif olduğuna göre bir kutu en çok kaç kg’dır?<svg width="380" height="88" viewBox="0 0 380 88" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="40" y1="58" x2="340" y2="58" stroke="#0c1a6b" stroke-width="3"/><path d="M190 60 L176 84 L204 84 Z" fill="#0c1a6b"/><rect x="50" y="30" width="28" height="28" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><text x="64" y="49" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">?</text><rect x="84" y="30" width="28" height="28" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><text x="98" y="49" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">?</text><rect x="118" y="30" width="28" height="28" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><text x="132" y="49" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">?</text><rect x="154" y="36" width="40" height="22" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="174" y="51" text-anchor="middle" font-size="11" font-weight="700" fill="#0c1a6b">4 kg</text><text x="214" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#0c1a6b">&lt;</text><rect x="262" y="18" width="58" height="40" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="291" y="43" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">19 kg</text></svg>', '4'), ('Bir taksi açılışta 40 TL, her km için 25 TL alıyor. 300 TL ile en çok kaç tam km gidilir?', '10'), ('A tarifesi aylık 120 TL + dakikası 1 TL, B tarifesi aylık 200 TL + dakikası 0,5 TL’dir. B’nin daha ucuz olması için en az kaç tam dakika konuşulmalıdır?', '161')],
+  'n, 7,2’den küçük olamaz; yukarı yuvarlanır.'),
+sayfa(10, 'İki nokta arasındaki en kısa yol doğrudur; bu yüzden bir kenar, diğer ikisinin toplamından kısa kalır.',
+  [('Şekildeki üçgende x bir tam sayı ise kaç farklı değer alabilir?<svg width="230" height="92" viewBox="0 0 230 92" style="display:block;margin:3px auto 1px;font-family:inherit"><path d="M30 72 L200 72 L80 10 Z" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.6"/><text x="115" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">9</text><text x="46" y="40" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">5</text><text x="150" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">x</text></svg>', '9'), ('İki kenarı 6 cm ve 10 cm olan üçgenin çevresi en çok kaç cm tam sayı olabilir?', '31'), ('Kenar uzunlukları tam sayı, çevresi 15 olan kaç farklı ikizkenar üçgen çizilir?', '4')],
+  '3 + 5 = 8 olunca kenarlar tek bir doğru parçası olur.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Basit Eşitsizlikler', ['Aralıklar', 'Eşitsizlik özellikleri', 'Birinci derece', 'Tam sayı değerleri', 'Ters alma', 'Aralıklarla işlemler', 'Kare', 'İşaret', 'Problem kurma', 'Üçgen eşitsizliği'], S)

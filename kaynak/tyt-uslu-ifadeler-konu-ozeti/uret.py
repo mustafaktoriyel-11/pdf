@@ -1,4 +1,4 @@
-"""TYT Üslü İfadeler konu özeti (10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Üslü İfadeler konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as Q
 D = os.path.dirname(os.path.abspath(__file__))
@@ -66,6 +66,32 @@ def us(a, n):
     return f'{a}{str(n).translate(SUP)}'
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as _AY
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Üs ve işaret =================
 g = []
 y0, br = 54, 2.0           # sıfır çizgisi, birim başına px
@@ -374,7 +400,66 @@ B10 = kutu(10, 'Büyüme ve Azalma', 'Üs, miktarın kaç kez katlandığını y
           [f'64 · {p(2,"t")} = 4 · {p(4,"t")}', f'{p(2,"t")} = 16'], '4 saat'),
     hata('3 saatte bir 2 katı; 12 saatte', f'{p(2,12)} katı', f'{p(2,4)} katı'))
 
-yaz(D, PID, 'Üslü İfadeler', 'Üslü İfadeler – Konu Özeti',
-    ['Üs ve işaret', 'Negatif üs', 'Üs kuralları', 'Toplama ve çıkarma', 'Sıralama', 'Üslü denklemler',
-     'Bilimsel gösterim', 'Büyüme modelleri'],
-    '', 'ÜSLÜ İFADELER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return _AY.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+assert (-2)**4-2**3 == 8 and (-1)**101+(-1)**100+1 == 1
+assert Q(1,8)+Q(1,4) == Q(3,8) and Q(2,3)**-3 == Q(27,8) and 4+9-12 == 1
+assert 5+3 == 8 and 3**7*Q(1,9)/27 == 9 and 5*2**3 == 40 and (2**3)**3 == 2**9 and 6**5//(2**5*3**3) == 9 and all(72**x == (2**x)**3*(3**x)**2 for x in range(5))
+assert 2**5*2 == 2**6 and 3*3**8 == 3**9 and (5**12-5**10)//(6*5**10) == 4
+assert 2**10 > 10**3 and 5**10 < 2**30 < 3**20 and 2**6 < 100 < 2**7
+assert 2**5 == 32 and 9**3 == 27**2 and 3**4+3**3 == 108
+assert abs(5.2e-4-0.00052) < 1e-12 and 6*10**8//(3*10**2) == 2*10**6 and 3*10**5*5*10**2 == 15*10**7
+assert str(4**5*5**10).endswith('0'*10) and not str(4**5*5**10).endswith('0'*11) and len(str(2**7*5**5)) == 6 and sum(map(int, str(8**3*5**7))) == 4
+assert 2**8 == 256 and 96//2**4 == 6 and 5*3**6 == 3645
+
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Negatif sayıları ikişer ikişer çarpınca eksiler yok olur; tek kalan eksi sonucu negatif yapar.',
+  [('(−2)⁴ − 2³ işleminin sonucu kaçtır?', '8'), ('(−1)¹⁰¹ + (−1)¹⁰⁰ + 5⁰ işleminin sonucu kaçtır?', '1'), ('a &lt; 0 ise a², a³, −a⁴ ifadelerinden kaç tanesi negatiftir?', '2')],
+  'Parantez yoksa eksi işareti üsse dahil değildir.'),
+sayfa(2, 'Üs 1 azaldıkça sayı tabana bölünür; a⁰’dan sonra 1/a, 1/a² gelir.',
+  [('2⁻³ + 4⁻¹ toplamı kaçtır?', '3/8'), ('(2/3)⁻³ kaçtır?', '27/8'), ('(1/2)⁻² + (1/3)⁻² − 12 · 5⁰ işleminin sonucu kaçtır?', '1')],
+  'Negatif üs işareti değiştirmez, tabanı ters çevirir.'),
+sayfa(3, 'Üs, tabanın kaç kez çarpıldığını sayar; çarparken sayılar eklenir, bölerken sadeleşir.',
+  [('Şekildeki dikdörtgenin alanı 2ⁿ cm² ise n kaçtır?<svg width="230" height="76" viewBox="0 0 230 76" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="60" y="4" width="130" height="50" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="125" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">2⁵ cm</text><text x="52" y="34" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">2³ cm</text></svg>', '8'), ('3⁷ · 3⁻² : 3³ işleminin sonucu kaçtır?', '9'), ('2<sup>a</sup> = 5 ise 2<sup>a+3</sup> kaçtır?', '40')],
+  'Tabanlar aynıyken üsler toplanır, çarpılmaz.'),
+sayfa(4, '(aᵐ)ⁿ, aᵐ sayısını n kez çarpmaktır; bu yüzden m, n kez toplanır.',
+  [('Şekildeki küpün hacmi 2ⁿ cm³ ise n kaçtır?<svg width="160" height="90" viewBox="0 0 160 90" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="36" y="26" width="50" height="50" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><path d="M36 26 L58 6 L108 6 L86 26 Z M86 26 L108 6 L108 56 L86 76 Z" fill="#d8defa" stroke="#1e3fd8" stroke-width="1.4"/><text x="61" y="89" text-anchor="middle" font-size="12" font-weight="700" fill="#0c1a6b">2³ cm</text></svg>', '9'), ('6⁵ : (2⁵ · 3³) işleminin sonucu kaçtır?', '9'), ('2<sup>x</sup> = a ve 3<sup>x</sup> = b ise 72<sup>x</sup> ifadesinin a ve b türünden eşiti nedir?', 'a³ · b²')],
+  '(5²)³ = 5² · 5² · 5² = 5⁶.'),
+sayfa(5, 'Toplama, aynı terimden kaç tane olduğunu sayar; üsler bu sayıya karışmaz.',
+  [('2⁵ + 2⁵ = 2ⁿ ise n kaçtır?', '6'), ('3⁸ + 3⁸ + 3⁸ = 3ⁿ ise n kaçtır?', '9'), ('(5¹² − 5¹⁰) : (6 · 5¹⁰) işleminin sonucu kaçtır?', '4')],
+  'İki tane 3² vardır; üsler toplanmaz.'),
+sayfa(6, '1’den büyük tabanla her çarpım sayıyı büyütür; 0 ile 1 arasındaki tabanla küçültür.',
+  [('2¹⁰ ve 10³ sayılarından büyük olan hangisidir?', '2¹⁰'), ('a = 2³⁰, b = 3²⁰, c = 5¹⁰ sayılarını küçükten büyüğe sırala.', 'c &lt; a &lt; b'), ('2ⁿ &lt; 100 &lt; 2ⁿ⁺¹ ise n doğal sayısı kaçtır?', '6')],
+  '0 ile 1 arasındaki tabanda üs büyüdükçe sayı küçülür.'),
+sayfa(7, 'Aynı tabanın (1 dışında, pozitif) farklı kuvvetleri farklı sayılardır; sonuçlar eşitse üsler de eşittir.',
+  [('2<sup>x+1</sup> = 32 ise x kaçtır?', '4'), ('9<sup>x</sup> = 27<sup>x−1</sup> ise x kaçtır?', '3'), ('3<sup>x+1</sup> + 3<sup>x</sup> = 108 ise x kaçtır?', '3')],
+  '4 = 2² olduğundan sol tarafın üssü 2x olur.'),
+sayfa(8, 'Virgülü bir basamak kaydırmak 10 ile çarpmak ya da bölmektir; 10’un üssü bunu dengeler.',
+  [('0,000 52 = 5,2 · 10ⁿ ise n kaçtır?', '−4'), ('(6 · 10⁸) : (3 · 10²) sayısının bilimsel gösterimi nedir?', '2 · 10⁶'), ('Işık saniyede 3 · 10⁵ km yol alır. 5 · 10² saniyede aldığı yolun bilimsel gösterimi nedir? (km)', '1,5 · 10⁸')],
+  'Baştaki sayı 1 ile 10 arasında olmalıdır.'),
+sayfa(9, 'Bir 2 ile bir 5 çarpılınca 10 olur; her 10 çarpanı sayının sonuna bir sıfır ekler.',
+  [('4⁵ · 5¹⁰ sayısının sonunda kaç sıfır vardır?', '10'), ('2⁷ · 5⁵ sayısı kaç basamaklıdır?', '6'), ('8³ · 5⁷ sayısının rakamları toplamı kaçtır?', '4')],
+  '1’den sonra 7 sıfır vardır: toplam 8 basamak.'),
+sayfa(10, 'Her adımda miktar aynı sayıyla çarpılır; art arda aynı çarpan üs demektir.',
+  [('Her adımda her nokta ikiye ayrılıyor. 8. adımda kaç nokta olur?<svg width="290" height="76" viewBox="0 0 290 76" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="150" y1="10" x2="90" y2="36" stroke="#aab1cf" stroke-width="1.4"/><line x1="150" y1="10" x2="210" y2="36" stroke="#aab1cf" stroke-width="1.4"/><line x1="90" y1="36" x2="60" y2="66" stroke="#aab1cf" stroke-width="1.4"/><line x1="90" y1="36" x2="120" y2="66" stroke="#aab1cf" stroke-width="1.4"/><line x1="210" y1="36" x2="180" y2="66" stroke="#aab1cf" stroke-width="1.4"/><line x1="210" y1="36" x2="240" y2="66" stroke="#aab1cf" stroke-width="1.4"/><circle cx="150" cy="10" r="6" fill="#1e3fd8"/><circle cx="90" cy="36" r="6" fill="#1e3fd8"/><circle cx="210" cy="36" r="6" fill="#1e3fd8"/><circle cx="60" cy="66" r="6" fill="#1e3fd8"/><circle cx="120" cy="66" r="6" fill="#1e3fd8"/><circle cx="180" cy="66" r="6" fill="#1e3fd8"/><circle cx="240" cy="66" r="6" fill="#1e3fd8"/><text x="5" y="14" text-anchor="start" font-size="10" font-weight="700" fill="#0c1a6b">başlangıç</text><text x="5" y="40" text-anchor="start" font-size="10" font-weight="700" fill="#0c1a6b">1. adım</text><text x="5" y="70" text-anchor="start" font-size="10" font-weight="700" fill="#0c1a6b">2. adım</text><text x="270" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#0c1a6b">…</text></svg>', '256'), ('Kütlesi her 5 yılda yarıya inen 96 g maddeden 20 yıl sonra kaç g kalır?', '6'), ('Her 20 dakikada 3 katına çıkan bir bakteri grubunda başta 5 bakteri var. 2 saat sonra kaç bakteri olur?', '3645')],
+  '12 saatte 3 saatlik 4 dönem vardır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Üslü İfadeler', ['Üs ve işaret', 'Negatif üs', 'Aynı taban', 'Üssün üssü', 'Toplama ve çıkarma', 'Sıralama', 'Üslü denklemler', 'Bilimsel gösterim', 'Basamak sayısı', 'Büyüme ve azalma'], S)

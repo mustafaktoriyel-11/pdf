@@ -1,4 +1,4 @@
-"""TYT Köklü İfadeler konu özeti (10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Köklü İfadeler konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys, math
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
@@ -44,6 +44,32 @@ def ok(a, y, b):
     return cz(a, y, b - 6, y, GRI, 1.8) + yol(f'M{b} {y}l-8 -4.5v9z', GRI, GRI, 0)
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as _AY
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Tanım =================
 g = Graf(-4.6, 4.6, -.7, 5.3, 27, 16)
 g.egri(lambda x: -x, -4.2, 0); g.egri(lambda x: x, 0, 4.2, TURUNCU)
@@ -279,6 +305,68 @@ B10 = kutu(10, 'Geometride Kökler', 'Pisagor ve alan bağıntılarında uzunluk
           [f"6a² = 72, a = 2{R('3')}", f"a³ = (2{R('3')})³"], f"24{R('3')}"),
     hata('Dik kenarlar 5 ve 12', 'hipotenüs 5 + 12 = 17', f"{R('25 + 144')} = 13"))
 
-yaz(D, PID, 'Köklü İfadeler', 'Köklü İfadeler – Konu Özeti',
-    ['Kök dışına çıkarma', 'Köklü işlemler', 'Eşlenik', 'Sıralama', 'İç içe kökler', 'Rasyonel üs', 'Geometri uygulamaları'],
-    '', 'KÖKLÜ İFADELER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return _AY.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+from math import sqrt as k, isclose as es
+assert es(k(9)-2, 1) and all(es(abs(x-2)+abs(x-6), 4) for x in (2.5,4,5.5))
+assert es(4*k(3), k(48)) and es(5*k(3), k(75)) and es(6*k(5), k(180))
+assert es(2*(k(12)+k(27)), 10*k(3)) and es(k(50)-k(18)+k(8), 4*k(2)) and es(k(27)+k(48), k(147))
+assert es(k(6)*k(24), 12) and es(k(98)/k(2), 7) and es((k(20)+k(45))/k(5), 5)
+assert es(6/k(3), 2*k(3)) and es(4/(k(5)-1), k(5)+1) and es(3+2*k(2)+1/(3+2*k(2)), 6)
+assert es(k(3+2*k(2)), k(2)+1) and es(k(8-2*k(15)), k(5)-k(3)) and es(k(9+4*k(5))-k(5), 2)
+assert 7 < k(50) < 8 and 4 < 3*k(2) < 2*k(5) and sum(1 for n in range(50) if k(10) < n < k(150)) == 9
+assert k(9+7) == 4 and es((2*14-1)**(1/3), 3) and es(k(13+k(7+k(4))), 4)
+assert es(16**.75, 8) and es(27**(2/3)+2, 11) and es(2**(2.5/3), 32**(1/6))
+assert es(k(7+9), 4) and es((10/k(2))**2, 50) and es(4*k(3), k(48))
+
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Karekök, alanı verilen karenin kenarını sorar; kenar negatif olamaz.',
+  [('√(x − 5) gerçek sayı ise x en az kaçtır?', '5'), ('√((−3)²) + ∛(−8) işleminin sonucu kaçtır?', '1'), ('2 &lt; x &lt; 6 ise √((x − 2)²) + √((x − 6)²) kaçtır?', '4')],
+  'Karekök içindeki karenin sonucu mutlak değerdir.'),
+sayfa(2, '√(a² · b) = √(a²) · √b olur; tam kare çarpan kökten kurtulur.',
+  [('Şekildeki karenin bir kenarı kaç cm’dir?<svg width="180" height="74" viewBox="0 0 180 74" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="55" y="4" width="64" height="64" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="87" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">48 cm²</text><text x="130" y="41" text-anchor="start" font-size="13" font-weight="700" fill="#d96a0b">? cm</text></svg>', '4√3'), ('√75 = a√3 ise a kaçtır?', '5'), ('a, b pozitif tam sayı, √180 = a√b ve b en küçük ise a + b kaçtır?', '11')],
+  'Katsayı içeri karesiyle girer: 3² · 7.'),
+sayfa(3, '√2’leri eş nesneler gibi say: 3 tane √2 ile 2 tane √2, 5 tane √2 eder.',
+  [('Şekildeki dikdörtgenin çevresi kaç cm’dir?<svg width="270" height="78" viewBox="0 0 270 78" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="75" y="6" width="140" height="48" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="145" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">√27 cm</text><text x="66" y="35" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">√12 cm</text></svg>', '10√3'), ('√50 − √18 + √8 işleminin sonucu kaçtır?', '4√2'), ('√27 + √48 = √x ise x kaçtır?', '147')],
+  'Önce kökler ayrı ayrı alınır, sonra toplanır.'),
+sayfa(4, '√a · √b çarpımının karesi a · b’dir; çarpım negatif olmadığı için √(a · b)’ye eşittir.',
+  [('√6 · √24 işleminin sonucu kaçtır?', '12'), ('√98 : √2 işleminin sonucu kaçtır?', '7'), ('(√20 + √45) : √5 işleminin sonucu kaçtır?', '5')],
+  'Katsayılar kendi aralarında, kök içleri kendi aralarında çarpılır.'),
+sayfa(5, 'Eşlenikle çarpınca iki kare farkı oluşur; kareler kökü yok eder.',
+  [('6/√3 ifadesinin eşiti nedir?', '2√3'), ('4/(√5 − 1) ifadesinin eşiti nedir?', '√5 + 1'), ('x = 3 + 2√2 ise x + 1/x kaçtır?', '6')],
+  'Eşlenikte yalnız aradaki işaret değişir.'),
+sayfa(6, '(√a + √b)² = a + b + 2√(ab) olur; içteki ifadeyi bu açılıma benzetirsin.',
+  [('√(3 + 2√2) ifadesinin eşiti nedir?', '√2 + 1'), ('√(8 − 2√15) ifadesinin eşiti nedir?', '√5 − √3'), ('√(9 + 4√5) − √5 işleminin sonucu kaçtır?', '2')],
+  'Karekök negatif olamaz; büyük kök önce yazılır.'),
+sayfa(7, 'Negatif olmayan sayılarda büyük sayının karekökü de büyüktür; kareleri karşılaştırmak yeter.',
+  [('√50 hangi iki ardışık tam sayı arasındadır?', '7 ile 8'), ('a = 3√2, b = 2√5, c = 4 sayılarını küçükten büyüğe sırala.', 'c &lt; a &lt; b'), ('√10 &lt; n &lt; √150 koşulunu sağlayan kaç n tam sayısı vardır?', '9')],
+  'Karşılaştırmadan önce katsayıyı kök içine al.'),
+sayfa(8, 'Kare almak en dıştaki kökü kaldırır; böylece her adımda bir kök açılır.',
+  [('√(x + 7) = 4 ise x kaçtır?', '9'), ('∛(2x − 1) = 3 ise x kaçtır?', '14'), ('√(13 + √(7 + √4)) işleminin sonucu kaçtır?', '4')],
+  'Karekök negatif bir sayıya eşit olamaz.'),
+sayfa(9, 'a<sup>1/2</sup> sayısının karesi a olmalıdır; bu yüzden a<sup>1/2</sup>, √a demektir.',
+  [('16<sup>3/4</sup> kaçtır?', '8'), ('27<sup>2/3</sup> + 4<sup>1/2</sup> işleminin sonucu kaçtır?', '11'), ('2<sup>x/3</sup> = ⁶√32 ise x kaçtır?', '5/2')],
+  'Üssün paydası kök derecesi, payı kuvvettir.'),
+sayfa(10, 'Dik üçgende hipotenüsün karesi, dik kenarların kareleri toplamıdır; uzunluk için kök alınır.',
+  [('Şekildeki dik üçgende hipotenüs kaç cm’dir?<svg width="220" height="96" viewBox="0 0 220 96" style="display:block;margin:3px auto 1px;font-family:inherit"><path d="M50 76 L170 76 L50 8 Z" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.6"/><rect x="50" y="66" width="10" height="10" rx="0" fill="none" stroke="#1e3fd8" stroke-width="1.4"/><text x="110" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">3 cm</text><text x="44" y="46" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">√7 cm</text><text x="124" y="38" text-anchor="middle" font-size="16" font-weight="700" fill="#d96a0b">?</text></svg>', '4'), ('Köşegeni 10 cm olan karenin alanı kaç cm²’dir?', '50'), ('Hacmi 64 cm³ olan küpün cisim köşegeni kaç cm’dir?', '4√3')],
+  'Kenarlar değil, kenarların kareleri toplanır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Köklü İfadeler', ['Tanım', 'Kök dışına çıkarma', 'Toplama ve çıkarma', 'Çarpma ve bölme', 'Eşlenik', 'Tam kare kök', 'Sıralama', 'İç içe kökler', 'Rasyonel üs', 'Geometri uygulamaları'], S)
