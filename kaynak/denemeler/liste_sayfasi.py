@@ -12,13 +12,13 @@ STIL='''.mfdl{margin:0}
 .mfdl .mfdl-n{margin:26px 0 0;font-size:16px;color:var(--metin2)}
 @media(max-width:480px){.mfdl .mfdl-g{gap:10px}.mfdl .mfdl-k img{border-radius:7px}.mfdl .mfdl-k b{margin-top:7px;font-size:15px}}'''
 def bolum(t): return f'<h2>{t.upper()}</h2>\n<div class="mfdl-g">\n'+''.join(f'<a class="mfdl-k" href="{S}/2026/12/{t}-matematik-denemesi-{n}.html"><img src="https://pdf.mustafaktoriyel.com/kapak/{t}-matematik-deneme-{n}.webp" alt="{t.upper()} Matematik Denemesi {n} kapağı" width="496" height="702" loading="lazy"><b>Deneme {n}</b></a>\n' for n in(1,2,3))+'</div>\n'
-for t,d in(('tyt','ayt'),('ayt','tyt')):
+for t in('tyt','ayt'):
     open(f'{C}/{t}-matematik-denemeleri.html','w',encoding='utf-8').write(f'''<!-- mf-deneme-sayfasi -->
 <style>
 {STIL}
 </style>
 <div class="mfdl">
 <p>Ücretsiz, 40 soruluk denemeler. Kapağa dokun, PDF’i çöz, optik formda netini gör.</p>
-{bolum(t)}{bolum(d)}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a></p>
+{bolum('tyt')}{bolum('ayt')}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a></p>
 </div>
 ''')
