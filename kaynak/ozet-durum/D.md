@@ -34,3 +34,5 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 ## Grup 5
 - [ ] İntegral 2 (`ayt-integral-2-konu-ozeti`, şu an 4 sayfa)
 - [ ] İntegral 3 (`ayt-integral-3-konu-ozeti`, şu an 4 sayfa)
+
+Not (26.12.2026, Mustafa onayladı): Türev 1-3 ve İntegral 1-3 konu başına 2 sayfa (Mantığı + Sorular). Örnek: ayt-turev-1-konu-ozeti.
