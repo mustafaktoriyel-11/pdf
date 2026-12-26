@@ -33,21 +33,4 @@ for n in NN:
 <p>Netini aldıysan <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a> sayfasında puanını gör. Diğer denemeler: {dig}. Hepsi <a href="{S}{HEP}">AYT Matematik Denemeleri</a> sayfasında.</p>
 '''
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/ayt-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(n,len(o)//1024,'KB',len(k),'konu')
-stil=open(KOK+'/kaynak/sinif-sayfalari/stil.css',encoding='utf-8').read()
-kart=''
-for n in NN: kart+=f'<a class="mf-s9-k{" mf-s9-a" if n==1 else ""}" href="{S}{YOL%n}"><b>AYT Matematik Denemesi {n}</b><span>40 soru</span><u>PDF, optik form ve çözümler</u></a>\n'
-open(KOK+'/blogger/sayfalar/ayt-matematik-denemeleri.html','w',encoding='utf-8').write(f'''<p>Ücretsiz AYT matematik denemeleri: her biri 40 soru, matematik ve geometri birlikte. PDF’i indir, çöz, cevaplarını optik forma işaretle; netini ve dönmen gereken konuları gör.</p>
-<!-- mf-deneme-sayfasi -->
-<style>
-{stil}</style>
-<div class="mf-s9">
-<h2>Denemeler</h2>
-<div class="mf-s9-y">
-{kart}</div>
-<h2>Deneme nasıl işe yarar?</h2>
-<p>Denemenin asıl faydası netten çok, sonrasında yaptığın iştir. Optik form yanlış ve boşlarını konulara ayırır. En çok soru kaçırdığın iki konuyu seç, konu anlatımını oku, testini çöz, sonra yeni denemeye geç.</p>
-<p>Yanlış yaptığın soruyu çözümüne bakmadan ertesi gün bir kez daha dene. Yine çözemiyorsan eksiğin dikkatte değil, konudadır.</p>
-<h2>Eksik konuların için</h2>
-<p>Bütün TYT ve AYT konu anlatımları <a href="{S}/p/yks.html">YKS sayfasında</a>. Netlerini puana çevirmek için <a href="{S}/p/yks-puan-hesaplama.html">puan hesaplama</a> sayfasını kullan.</p>
-</div>
-''')
+import subprocess; subprocess.check_call([sys.executable,K+'/liste_sayfasi.py',KOK+'/blogger/sayfalar'])

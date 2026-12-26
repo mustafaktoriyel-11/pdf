@@ -46,10 +46,4 @@ for n in NN:
 '''
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/tyt-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(i,say,'sayfa',p['boyut_kb'],'KB',len(k),'konu',p['bolumler'])
 json.dump(L_,open(KOK+'/liste.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); open(KOK+'/liste.json','a').write('\n')
-a=open(KOK+'/blogger/sayfalar/ayt-matematik-denemeleri.html',encoding='utf-8').read()
-t=a.split('<h2>TYT denemeleri</h2>')[0]+a.split('<!-- /tyt -->\n')[1] if '<!-- /tyt -->' in a else a
-y=t.replace('Ücretsiz AYT matematik','Ücretsiz TYT matematik').replace('/ayt-matematik-denemesi-','/tyt-matematik-denemesi-').replace('AYT Matematik Denemesi','TYT Matematik Denemesi').replace('her biri 40 soru, matematik ve geometri birlikte','her birinde 30 matematik ve 10 geometri sorusu')
-y=y.replace('<h2>Deneme nasıl',f'<h2>AYT denemeleri</h2>\n<div class="mf-s9-y">\n<a class="mf-s9-k" href="{S}/p/ayt-matematik-denemeleri.html"><b>AYT Matematik Denemeleri</b><span>3 deneme</span><u>PDF, optik form ve çözümler</u></a>\n</div>\n<h2>Deneme nasıl')
-open(KOK+'/blogger/sayfalar/tyt-matematik-denemeleri.html','w',encoding='utf-8').write(y)
-a=t.replace('<h2>Deneme nasıl',f'<h2>TYT denemeleri</h2>\n<div class="mf-s9-y">\n<a class="mf-s9-k" href="{S}{HEP}"><b>TYT Matematik Denemeleri</b><span>3 deneme</span><u>PDF, optik form ve çözümler</u></a>\n</div>\n<!-- /tyt -->\n<h2>Deneme nasıl')
-open(KOK+'/blogger/sayfalar/ayt-matematik-denemeleri.html','w',encoding='utf-8').write(a)
+subprocess.check_call([sys.executable,K+'/liste_sayfasi.py',KOK+'/blogger/sayfalar'])
