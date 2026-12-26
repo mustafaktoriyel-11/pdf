@@ -12,11 +12,11 @@ Bu dosyayı yalnız Sohbet C değiştirir.
 - [x] Açıortay (`tyt-aciortay-konu-ozeti`, şu an 3 sayfa)
 
 ## Grup 2
-- [ ] Kenarortay (`tyt-kenarortay-konu-ozeti`, şu an 4 sayfa)
-- [ ] Üçgende Alan (`tyt-ucgende-alan-konu-ozeti`, şu an 3 sayfa)
-- [ ] Üçgende Benzerlik (`tyt-ucgende-benzerlik-konu-ozeti`, şu an 4 sayfa)
-- [ ] Açı–Kenar Bağıntıları (`tyt-aci-kenar-bagintilari-konu-ozeti`, şu an 4 sayfa)
-- [ ] Çokgenler (`tyt-cokgenler-konu-ozeti`, şu an 4 sayfa)
+- [g] Kenarortay (`tyt-kenarortay-konu-ozeti`, şu an 4 sayfa)
+- [g] Üçgende Alan (`tyt-ucgende-alan-konu-ozeti`, şu an 3 sayfa)
+- [g] Üçgende Benzerlik (`tyt-ucgende-benzerlik-konu-ozeti`, şu an 4 sayfa)
+- [g] Açı–Kenar Bağıntıları (`tyt-aci-kenar-bagintilari-konu-ozeti`, şu an 4 sayfa)
+- [g] Çokgenler (`tyt-cokgenler-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 3
 - [ ] Dörtgenler (`tyt-dortgenler-konu-ozeti`, şu an 4 sayfa)
