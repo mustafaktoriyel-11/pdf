@@ -1,9 +1,28 @@
-"""AYT Türev 3 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Türev 3 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 from math import pi, hypot
 
 PID = 'ayt-turev-3-konu-ozeti'
@@ -260,6 +279,147 @@ B8 = kutu(8, 'En Dik Nokta ve Ekonomi', 'Eğimin en büyük ya da en küçük de
           ['K(x) = x(100 − x) − 20x − 300', 'K′ = 80 − 2x = 0, x = 40'], '1300 TL'),
     hata('En küçük birim maliyet', 'C′(x) = 0', '(C(x)/x)′ = 0'))
 
-yaz(D, PID, 'Türev 3', 'Türev 3 – Konu Özeti',
+
+EK = [
+('Kapalı aralıkta sürekli fonksiyon en uç değerini ya tepede/çukurda ya da aralığın ucunda alır; başka aday yoktur.',
+ 'f′ = 0 noktası burada en küçük değeri verir; en büyük değer uçtadır.',
+ [('f(x) = x² − 4x fonksiyonunun [0, 5] aralığındaki en büyük değeri kaçtır?', '5'),
+  ('Grafiğe göre f’nin en büyük ve en küçük değerlerinin toplamı kaçtır?', '3'),
+  ('f(x) = x³ − 12x + 1 fonksiyonunun [−3, 1] aralığındaki en büyük değeri kaçtır?', '17')]),
+('Koşul, değişkenlerden birini diğeri cinsinden yazdırır; tek değişkene inince f′ = 0 uç değeri gösterir.',
+ 'Soru neyi istiyorsa onu yaz: bulduğun a, hacmin kendisi değildir.',
+ [('Toplamı 12 olan iki sayının çarpımı en çok kaçtır?', '36'),
+  (f'x &gt; 0 için x + {kesir(9, "x")} ifadesi en az kaçtır?', '6'),
+  ('x + y = 9 ve x, y pozitif ise x² · y en çok kaçtır?', '108')]),
+('Uzaklık negatif olamayacağından d en küçükken d² de en küçüktür; kök gidince türev kolaylaşır.',
+ 'Kartonun tabanı a − 2x olduğundan x, a’nın yarısından küçük olmalıdır.',
+ [('Köşesi y = 6 − x doğrusunda olan dikdörtgenin alanı en çok kaçtır?', '9'),
+  ('Bir kenarı nehir olan dikdörtgen bahçenin üç kenarı 40 m telle çevriliyor. Alan en çok kaç m²’dir?', '200'),
+  ('y = x² eğrisinin (3, 0) noktasına en yakın noktasının uzaklığı kaçtır?', kok(5))]),
+('f″, f′’nün türevidir: pozitifse teğet eğimi sağa gittikçe artar, grafik yukarı kıvrılır.',
+ 'Çukur yukarı kısımdaki yatay teğet en alt noktadadır.',
+ [('f(x) = x³ − 6x² hangi aralıkta çukur yukarıdır?', 'x &gt; 2'),
+  ('f′(3) = 0 ve f″(3) = −5 ise x = 3’te ne vardır?', 'Yerel maksimum'),
+  ('f(x) = x³ + ax² + 4 fonksiyonunun x = 2’de yerel minimumu varsa bu değer kaçtır?', '0')]),
+('Büküm noktasında eğimin artışı azalışa (ya da tersi) döner; bunun için f″’nün işareti değişmelidir.',
+ 'f″ = 12x² iki yanda da artıdır; çukurluk yönü değişmez.',
+ [('f(x) = x³ − 9x² grafiğinin büküm noktasının apsisi kaçtır?', '3'),
+  ('f(x) = x³ + ax² + x grafiğinin büküm apsisi 1 ise a kaçtır?', '−3'),
+  ('f(x) = x³ + ax² + bx grafiğinin büküm noktası (1, 2) ise b kaçtır?', '4')]),
+('f′, f’nin eğimini; f″ de f′’nün eğimini verir. Artma ve azalma, bir sonraki türevin işaretinden okunur.',
+ 'f′ ekseni kesip işaret değiştirirse bu, f’nin kökü değil tepe ya da çukurudur.',
+ [('Grafik f′’ye aittir. f’nin ekstremum apsisi ve türü nedir?', 'x = 2, minimum'),
+  ('f′(x) = x² − 4x ise f’nin büküm noktasının apsisi kaçtır?', '2'),
+  ('f′(x) = x² − 6x + 5 ise f’nin hem azalan hem çukur yukarı olduğu aralıkta kaç tam sayı vardır?', '1')]),
+('Konumun değişme hızı hız, hızın değişme hızı ivmedir; bu yüzden her adımda bir türev alınır.',
+ 'Dönüş varsa yer değiştirme ile yol farklıdır; parçalar mutlak değerle toplanır.',
+ [('s(t) = t² − 6t hareketinde cisim hangi t anında durur?', 't = 3'),
+  ('Şekil hız–zaman grafiğidir. Cisim kaç kez yön değiştirir?', '2'),
+  ('s(t) = t² − 4t (m) ise cisim [0, 5] süresinde toplam kaç metre yol alır?', '13 m')]),
+('Eğim f′ ile verilir; eğimin en büyüğünü ya da en küçüğünü bulmak için f′’yü de türetirsin: f″.',
+ 'Birim maliyet bir bölümdür; en küçüğü istenen C(x)/x’in kendisi türetilir.',
+ [('f(x) = x³ − 3x² grafiğinin teğet eğimi en az kaçtır?', '−3'),
+  ('C(x) = x² + 5x + 100 TL ise birim maliyet kaç ürün için en azdır?', '10'),
+  ('Ürünün maliyeti 10 TL. Satış fiyatı p TL iken (60 − p) adet satılıyor. Kâr p kaç TL iken en çoktur?', '35 TL')]),
+]
+_n = [i / 1000 for i in range(-3000, 5001)]
+assert max(x * x - 4 * x for x in _n if 0 <= x <= 5) == 5
+assert yakin(max(x**3 - 12 * x + 1 for x in _n if -3 <= x <= 1), 17)
+assert max(x * (12 - x) for x in range(13)) == 36 and yakin(min(x + 9 / x for x in _n if x > 0), 6)
+assert yakin(max(x * x * (9 - x) for x in _n if 0 <= x), 108) if False else max(x * x * (9 - x) for x in range(10)) == 108
+assert yakin(max(x * (6 - x) for x in _n if 0 <= x <= 5), 9) and max(x * (40 - 2 * x) for x in range(21)) == 200
+assert yakin(min(((x - 3)**2 + x**4)**.5 for x in _n), 5**.5)
+assert 12 + 4 * -3 == 0 and 8 - 12 + 4 == 0 and 6 * 3 - 18 == 0 and 6 - 6 == 0 and 1 - 3 + 4 == 2
+assert len([x for x in range(2, 5) if x > 3]) == 1
+_s = [t * t - 4 * t for t in (i / 1000 for i in range(5001))]
+assert yakin(sum(abs(b - a) for a, b in zip(_s, _s[1:])), 13)
+assert min(3 * x * x - 6 * x for x in _n) == -3 and min(range(1, 101), key=lambda x: (x * x + 5 * x + 100) / x) == 10
+assert max(range(10, 61), key=lambda p: (p - 10) * (60 - p)) == 35
+assert len(EK) == 8
+
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    import re
+    sekil = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"',
+                   lambda m: f'viewBox="-6 -8 {float(m[1]) + 16} {float(m[2]) + 10}" width="{float(m[1]) + 16}" height="{float(m[2]) + 10}"',
+                   sekil, count=1)
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    ys = [f(a + (b - a) * i / 400) for i in range(401)]
+    g = Graf(x0, x1, min(y0, min(ys)), max(y1, max(ys)), bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+_g = Graf(-2.8, 4.8, -1.8, 4.8, 21, 15, pay=12)
+_g.parca((-2, 1), (0, 4)); _g.parca((0, 4), (2, -1)); _g.parca((2, -1), (4, 2))
+for x, y in ((-2, 1), (0, 4), (2, -1), (4, 2)): _g.nokta(x, y)
+for x, y in ((-2, 1), (2, -1), (4, 2)): _g.kilavuz(x, y)
+_g.isaret_x(-2); _g.isaret_x(2, ust=True); _g.isaret_x(4); _g.isaret_y(4); _g.isaret_y(-1); _g.isaret_y(2); _g.isaret_y(1)
+sk_koy(1, 2, 'Grafiğe göre f’nin en büyük ve en küçük değerlerinin toplamı kaçtır?', _g.svg())
+_g = Graf(-.8, 7.4, -.8, 7, 18, 15, pay=12)
+_g.parca((-.4, 6.4), (6.6, -.6), LACIVERT)
+_g.parca((0, 3.5), (2.5, 3.5), TURUNCU); _g.parca((2.5, 0), (2.5, 3.5), TURUNCU); _g.nokta(2.5, 3.5, TURUNCU)
+_g.isaret_x(6); _g.isaret_y(6); _g.yazi(3.6, 3.6, 'y = 6 − x', LACIVERT, 11, 'start')
+sk_koy(3, 1, 'Köşesi y = 6 − x doğrusunda olan dikdörtgenin alanı en çok kaçtır?', _g.svg())
+sk_koy(3, 2, 'Bir kenarı nehir olan dikdörtgen bahçenin üç kenarı 40 m telle çevriliyor. Alan en çok kaç m²’dir?',
+       sk_svg(130, 74, '<rect x="4" y="4" width="122" height="14" fill="#bfe0fa"/>', sk_t(65, 15, 'nehir', boy=11),
+              sk_l(25, 18, 25, 58, MAVI, 2.5), sk_l(105, 18, 105, 58, MAVI, 2.5), sk_l(25, 58, 105, 58, MAVI, 2.5),
+              sk_t(15, 42, 'x'), sk_t(115, 42, 'x')))
+_g = sk_g(lambda x: 1.2 * x - 2.4, -.2, 4, -.6, 4.6, -3, 2.8, 24, 17)
+_g.nokta(2, 0); _g.yazi(2, 0, '2', LACIVERT, 11, 'end', dx=-3, dy=-6); _g.yazi(3.7, 2, 'f′', MAVI, 13, 'end', dx=-8)
+sk_koy(6, 1, 'Grafik f′’ye aittir. f’nin ekstremum apsisi ve türü nedir?', _g.svg())
+_g = sk_g(lambda t: .6 * (t - 1) * (t - 4), 0, 5.2, -.6, 6, -1.8, 3, 24, 17)
+for t in (1, 4): _g.nokta(t, 0)
+_g.yazi(1, 0, '1', LACIVERT, 11, 'start', dx=3, dy=-6); _g.yazi(4, 0, '4', LACIVERT, 11, 'end', dx=-3, dy=-6)
+sk_koy(7, 2, 'Şekil hız–zaman grafiğidir. Cisim kaç kez yön değiştirir?',
+       _g.svg().replace('>x</text>', '>t</text>').replace('>y</text>', '>v</text>'))
+
+KONU = 'Türev 3'
+yaz_ozet(D, PID, KONU,
     ['En büyük–en küçük', 'Optimizasyon', 'Geometri', 'Çukurluk', 'Büküm', 'f–f′–f″', 'Hareket', 'Ekonomi'],
-    '', 'TÜREV 3', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Türev 3 – Konu Özeti' + '</h1>'))

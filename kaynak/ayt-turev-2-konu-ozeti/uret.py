@@ -1,9 +1,28 @@
-"""AYT Türev 2 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Türev 2 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys, math
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-turev-2-konu-ozeti'
 T = turev
@@ -224,8 +243,143 @@ B8 = kutu(8, 'Teğet Eğriler, En Dik Nokta', 'Teğet eğride değer ve eğim e�
           ['g′ = 2 · f · f′', 'f &gt; 0, f′ &lt; 0: g′ &lt; 0'], 'Azalan'),
     hata('İki eğri x = a’da teğet', 'Yalnız f′(a) = g′(a)', 'f(a) = g(a) de gerekli'))
 
-yaz(D, PID, 'Türev 2', 'Türev 2 – Konu Özeti',
+
+EK = [
+('Bir nokta ve bir eğim doğruyu belirler; nokta eğrinin üstünden, eğim ise türevden gelir.',
+ 'f(3) noktanın yüksekliğidir; eğim türevin o noktadaki değeridir.',
+ [('y = x³ eğrisine x = 1 noktasında çizilen teğetin denklemi nedir?', 'y = 3x − 2'),
+  ('Doğru, f’ye x = 2’de teğettir. f(2) · f′(2) kaçtır?', '1'),
+  ('(0, 0) noktasından y = x² + 1 eğrisine çizilen pozitif eğimli teğetin eğimi kaçtır?', '2')]),
+('Dik doğruların eğimleri çarpımı −1’dir; teğetin eğimi f′(a) ise normalinki −1 / f′(a) olur.',
+ 'Teğet yataysa normal düşeydir; düşey doğrunun eğimi yoktur.',
+ [('y = x² eğrisine x = 1’de çizilen normalin eğimi kaçtır?', '−' + kesir(1, 2)),
+  (f'y = {kok("x")} eğrisine x = 4’te çizilen normalin denklemi nedir?', 'y = −4x + 18'),
+  ('y = x² eğrisine x = 1’de çizilen normal y eksenini hangi noktada keser?', '(0, ' + kesir(3, 2) + ')')]),
+('f′(x) her noktadaki teğet eğimini verir; istenen eğime eşitlemek o teğetin değdiği yeri bulur.',
+ 'Dik doğrunun eğimi hem ters çevrilir hem işaret değiştirir.',
+ [('y = x² eğrisinin eğimi 6 olan teğeti hangi noktada değer?', '(3, 9)'),
+  ('y = x³ − 3x eğrisinin eğimi 9 olan teğetlerinin değme apsisleri çarpımı kaçtır?', '−4'),
+  ('y = 2x + k doğrusu y = x² − 4x + 5 parabolüne teğet ise k kaçtır?', '−4')]),
+('f′ teğet eğimidir: aralıkta hep artıysa grafik sağa gittikçe yükselir, hep eksiyse alçalır.',
+ 'Türevin tek noktada sıfır olması artışı bozmaz; 3x² başka her yerde pozitiftir.',
+ [('f(x) = x² − 8x hangi aralıkta azalandır?', 'x &lt; 4'),
+  ('Grafiğe göre f hangi aralıkta azalandır?', '(1, 4)'),
+  ('f(x) = x³ + kx² + 12x her yerde artan ise k kaç tam sayı değeri alır?', '13')]),
+('Önce artıp sonra azalan fonksiyon dönüş yerinde tepe yapar; işaret değişmiyorsa dönüş yoktur.',
+ 'f′ = 3(x − 2)² iki yanda da artıdır; f′(a) = 0 tek başına yetmez.',
+ [('f(x) = x² − 6x + 1 fonksiyonunun yerel minimum değeri kaçtır?', '−8'),
+  ('f(x) = x³ − 3x fonksiyonunun yerel maksimum değeri kaçtır?', '2'),
+  ('f(x) = x³ + ax² + bx fonksiyonunun ekstremum noktaları x = 1 ve x = 3 ise a + b kaçtır?', '3')]),
+('Bu grafikte y değeri f’nin eğimidir: eksenin üstü artı eğim, altı eksi eğim demektir.',
+ 'f′ grafiğinin tepesinde eğim sıfır değilse f orada tepe yapmaz.',
+ [('Grafik f′’ye aittir. f’nin yerel minimum noktasının apsisi kaçtır?', '−1'),
+  ('Aynı grafiğe göre f’nin kaç yerel ekstremumu vardır?', '1'),
+  ('Aynı grafiğe göre f(0), f(1), f(3) değerlerini küçükten büyüğe sırala.', 'f(0) &lt; f(1) &lt; f(3)')]),
+('Yatay doğrunun eğimi 0’dır; teğet yataysa f′ de 0 olmalıdır.',
+ 'f′(x) = 0 yalnız yeri verir; değer istenirse o x’i f’de yerine koy.',
+ [('y = x² − 10x eğrisinin teğeti hangi x değerinde yataydır?', 'x = 5'),
+  ('y = x³ − 12x eğrisinin yatay teğetleri arasındaki uzaklık kaç birimdir?', '32'),
+  ('k &gt; 0 ve y = x² − kx + 9 eğrisi x eksenine teğet ise k kaçtır?', '6')]),
+('Teğet iki eğri aynı noktadan aynı doğrultuda geçer: bu yüzden hem değerler hem eğimler eşittir.',
+ 'Eğimler eşit, değerler farklıysa eğriler o noktada birbirine değmez.',
+ [('f(1) = 2, f′(1) = −3 ve g = f² ise g′(1) kaçtır?', '−12'),
+  ('f(x) = x³ − 6x² + 5x eğrisinin teğet eğimi en az kaçtır?', '−7'),
+  ('y = x² + k ile y = 4x − x² eğrileri birbirine teğet ise k kaçtır?', '2')]),
+]
+_T = turev
+assert yakin(_T(lambda x: x**3, 1), 3) and 3 - 2 == 1 and 2 * .5 == 1
+assert 0 == 2 * (0 - 1) + 2
+assert -4 * 4 + 18 == 2 and -.5 * (0 - 1) + 1 == 1.5
+assert 3 * 4 - 3 == 9 and 9 - 12 + 5 == 2 * 3 - 4 and 2 * 3 - 4 == 2
+assert len([k for k in range(-50, 51) if 4 * k * k - 4 * 3 * 12 <= 0]) == 13
+assert 9 - 18 + 1 == -8 and -1 + 3 == 2 and 3 - 12 + 9 == 0 and 27 - 36 + 9 == 0
+assert (-8 + 24) - (8 - 24) == 32 and 36 - 36 == 0
+assert 2 * 2 * -3 == -12 and 3 * 4 - 12 * 2 + 5 == -7 and 1 + 2 == 4 - 1 and 2 * 1 == 4 - 2 * 1
+assert len(EK) == 8
+
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    import re
+    sekil = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"',
+                   lambda m: f'viewBox="-6 -8 {float(m[1]) + 16} {float(m[2]) + 10}" width="{float(m[1]) + 16}" height="{float(m[2]) + 10}"',
+                   sekil, count=1)
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    ys = [f(a + (b - a) * i / 400) for i in range(401)]
+    g = Graf(x0, x1, min(y0, min(ys)), max(y1, max(ys)), bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+_g = sk_g(lambda x: .25 * (x - 2)**2 + .5 * (x - 2) + 2, -.2, 3.8, -.6, 5.2, -.6, 4.4, 26, 17)
+_g.parca((-.4, .8), (5, 3.5), TURUNCU, 2); _g.nokta(2, 2); _g.nokta(0, 1, TURUNCU); _g.nokta(4, 3, TURUNCU)
+for x, y in ((2, 2), (4, 3)): _g.kilavuz(x, y); _g.isaret_x(x)
+_g.isaret_y(1); _g.isaret_y(2); _g.isaret_y(3)
+sk_koy(1, 2, 'Doğru, f’ye x = 2’de teğettir. f(2) · f′(2) kaçtır?', _g.svg())
+_g = sk_g(lambda x: x * x, -1.2, 1.85, -1.8, 3, -.6, 3.6, 30, 22)
+_g.parca((-1, 2), (2.6, .2), TURUNCU, 2); _g.nokta(1, 1); _g.kilavuz(1, 1); _g.isaret_x(1)
+_g.yazi(2.6, .2, 'normal', TURUNCU, 11, 'end', dy=-10)
+sk_koy(2, 3, 'y = x² eğrisine x = 1’de çizilen normal y eksenini hangi noktada keser?', _g.svg())
+_f = lambda x: (x**3 / 3 - 2.5 * x * x + 4 * x) / 2 + 2
+_g = sk_g(_f, -.2, 5.4, -.6, 6, -.6, 4.4, 24, 17)
+for x in (1, 4): _g.nokta(x, _f(x)); _g.kilavuz(x, _f(x)); _g.isaret_x(x)
+sk_koy(4, 2, 'Grafiğe göre f hangi aralıkta azalandır?', _g.svg())
+_g = sk_g(lambda x: .35 * (x + 1) * (x - 2)**2, -1.7, 3.6, -2.2, 4.2, -2.2, 3, 24, 17)
+for x in (-1, 2): _g.nokta(x, 0)
+_g.yazi(-1, 0, '−1', LACIVERT, 11, 'end', dx=-3, dy=-6); _g.yazi(2, 0, '2', LACIVERT, 11, dy=15)
+_g.yazi(3.2, 1.9, 'f′', MAVI, 13, 'end', dx=-8)
+sk_koy(6, 1, 'Grafik f′’ye aittir. f’nin yerel minimum noktasının apsisi kaçtır?', _g.svg())
+_g = sk_g(lambda x: x * x + 2, -.6, 2.3, -1.2, 3.8, -.8, 5.4, 26, 14)
+_g.egri(lambda x: 4 * x - x * x, -.1, 3.4, TURUNCU); _g.nokta(1, 3)
+_g.yazi(1.7, 5, 'x² + k', MAVI, 11, 'end', dx=-4); _g.yazi(3, 2.4, '4x − x²', TURUNCU, 11, 'end', dx=8, dy=14)
+sk_koy(8, 3, 'Şekildeki y = x² + k ile y = 4x − x² eğrileri teğettir. k kaçtır?', _g.svg())
+
+KONU = 'Türev 2'
+yaz_ozet(D, PID, KONU,
     ['Teğet', 'Normal', 'Eğimi verilen teğet', 'Artan–azalan', 'Yerel ekstremum',
      'f′ grafiği', 'Yatay teğetler', 'Teğet eğriler, en dik nokta'],
-    '',
-    'TÜREV 2', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Türev 2 – Konu Özeti' + '</h1>'))

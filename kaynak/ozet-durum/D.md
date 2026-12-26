@@ -25,11 +25,11 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 - [x] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 4
-- [ ] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
-- [ ] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
-- [ ] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
-- [ ] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
-- [ ] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
+- [g] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
+- [g] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
+- [g] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
+- [g] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
+- [g] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 5
 - [ ] İntegral 2 (`ayt-integral-2-konu-ozeti`, şu an 4 sayfa)

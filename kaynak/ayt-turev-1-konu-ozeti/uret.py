@@ -1,9 +1,28 @@
-"""AYT Türev 1 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Türev 1 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-turev-1-konu-ozeti'
 T = turev
@@ -207,8 +226,147 @@ B8 = kutu(8, 'Parçalı Fonksiyonda Türev', 'Birleşim noktasında hem değerle
           ['Türev: 2a = 6, a = 3', 'Değer: 10 = 10, sağlandı.'], 'a = 3'),
     hata(f"{parcali(('x²', 'x ≤ 1'), ('2x + 3', 'x &gt; 1'))}, x = 1", '2 = 2, türev var', '1 ≠ 5, türev yok'))
 
-yaz(D, PID, 'Türev 1', 'Türev 1 – Konu Özeti',
+
+_L = lim('h→0')
+EK = [
+('Kirişin eğimi iki nokta arasındaki ortalama değişimdir; h küçüldükçe ikinci nokta birinciye kayar ve kiriş teğet olur.',
+ 'Önce türev alınır, sonra sayı konur; sayıyı önce koyarsan sabit kalır ve türevi 0 çıkar.',
+ [('Doğru, f’ye x = 2’de teğettir. f′(2) kaçtır?', '2'),
+  (f'{lim("x→3")} {kesir("x² − 9", "x − 3")} kaçtır? Bu, hangi fonksiyonun x = 3’teki türevidir?', '6; f(x) = x²'),
+  (f'f′(1) = 4 ise {_L} {kesir("f(1+2h) − f(1−h)", "h")} kaçtır?', '12')]),
+('Ortalama hız bir aralığa bakar; aralığı sıfıra küçültünce o andaki hız, yani türev kalır.',
+ 'Yol bölü zaman, baştan o ana kadarki ortalama hızdır; anlık hız değildir.',
+ [('s(t) = t² + 3t (m, sn) ise t = 4’teki hız kaç m/sn’dir?', '11 m/sn'),
+  ('s(t) = t³ − 3t² ise ivme hangi t anında sıfırdır?', 't = 1'),
+  ('Havaya atılan topun yüksekliği h(t) = 20t − 5t² metredir. En çok kaç metreye çıkar?', '20 m')]),
+('(x + h)ⁿ − xⁿ açılıp h’ye bölününce h’siz tek terim n·xⁿ⁻¹ kalır; diğerleri limitte sıfırlanır.',
+ 'x⁻³’te üs başa iner ve 1 azalır: −3x⁻⁴. Paydayı tek başına türetemezsin.',
+ [('f(x) = 4x³ − 2x + 7 için f′(1) kaçtır?', '10'),
+  (f'f(x) = x{kok("x")} için f′(4) kaçtır?', '3'),
+  ('f(x) = ax² + bx, f′(1) = 7 ve f′(2) = 11 ise a · b kaçtır?', '6')]),
+('İki çarpan da x ile değişir; toplam değişim, birinin ve ötekinin değişiminden gelen iki parçanın toplamıdır.',
+ 'Çarpımın türevi, türevlerin çarpımı değildir; her terimde yalnız bir çarpan türetilir.',
+ [('f(x) = (x² + 1)(x − 2) için f′(2) kaçtır?', '5'),
+  (f'f(x) = {kesir("2x", "x + 1")} için f′(1) kaçtır?', kesir(1, 2)),
+  (f'f(2) = 3, f′(2) = −1 ve g(x) = {kesir("f(x)", "x")} ise g′(2) kaçtır?', '−' + kesir(5, 4))]),
+('x değişince önce iç değişir, iç değiştiği için dış değişir; iki değişim oranı çarpılır.',
+ 'İçteki 5x + 1’in türevi olan 5’i de çarpmalısın.',
+ [('f(x) = (2x − 3)⁵ için f′(2) kaçtır?', '10'),
+  (f'f(x) = {kok("x² + 9")} için f′(4) kaçtır?', kesir(4, 5)),
+  ('f(3x − 1) = x³ + x ise f′(5) kaçtır?', kesir(13, 3))]),
+('Türev teğetin eğimidir: yukarı giden teğetin eğimi artı, aşağı gidenin eksi, yatayınki sıfırdır.',
+ 'f′’nün işareti grafiğin yüksekliğini değil, yönünü anlatır.',
+ [('f′(1) kaçtır?', '2'),
+  ('Aynı grafikte f′(3) kaçtır?', '−2'),
+  ('Aynı grafikte g(x) = x · f(x) ise g′(3) kaçtır?', '−3')]),
+('Türev için tek bir teğet eğimi gerekir: kırık noktada iki farklı eğim vardır, kopuk noktada ise kiriş teğete yaklaşamaz.',
+ 'Süreklilik türev için gereklidir ama yetmez; V köşesinde eğimler −1 ve 1’dir.',
+ [('f(x) = |x − 5| hangi x değerinde türevsizdir?', 'x = 5'),
+  ('f, (0, 5) aralığında kaç noktada türevsizdir?', '2'),
+  ('f(x) = |x² − 9|’un türevsiz olduğu noktalardaki sağdan türevlerinin toplamı kaçtır?', '12')]),
+('Değerler eşit değilse grafik kopar, eğimler eşit değilse köşe oluşur; türev için ikisi de olmamalı.',
+ 'Önce süreklilik: değerler 1 ve 5’tir; kopuk grafikte türev olmaz.',
+ [(f'f(x) = {parcali(("x²", "x ≤ 2"), ("mx + n", "x &gt; 2"))} türevli ise m + n kaçtır?', '0'),
+  (f'f(x) = {parcali(("x² + ax", "x &lt; 1"), ("3x + b", "x ≥ 1"))} türevli ise a · b kaçtır?', '−1'),
+  (f'f(x) = {parcali(("ax² + b", "x ≤ 1"), (kesir(4, "x"), "x &gt; 1"))} türevli ise a · b kaçtır?', '−12')]),
+]
+_T = turev
+assert yakin(_T(lambda x: x * x, 3), 6) and 4 * 2 + 4 == 12
+assert yakin(_T(lambda t: t * t + 3 * t, 4), 11) and 6 * 1 - 6 == 0 and 20 * 2 - 5 * 4 == 20
+assert yakin(_T(lambda x: 4 * x**3 - 2 * x + 7, 1), 10) and yakin(_T(lambda x: x * x**.5, 4), 3)
+assert 2 * 2 + 3 == 7 and 4 * 2 + 3 == 11
+assert yakin(_T(lambda x: (x * x + 1) * (x - 2), 2), 5) and yakin(_T(lambda x: 2 * x / (x + 1), 1), .5)
+assert yakin((-1 * 2 - 3) / 4, -1.25)
+assert yakin(_T(lambda x: (2 * x - 3)**5, 2), 10) and yakin(_T(lambda x: (x * x + 9)**.5, 4), .8)
+assert yakin(_T(lambda u: ((u + 1) / 3)**3 + (u + 1) / 3, 5), 13 / 3)
+_h = 1e-6
+_m = lambda x: abs(x * x - 9)
+assert yakin(sum((_m(a + _h) - _m(a)) / _h for a in (-3, 3)), 12, 1e-3)
+assert 4 + (-4) == 0 and 2 + 1 == 3 and 1 + 1 == 3 - 1 and -2 + 6 == 4 and 2 * -2 == -4
+assert len(EK) == 8
+
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    import re
+    sekil = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"',
+                   lambda m: f'viewBox="-6 -8 {float(m[1]) + 16} {float(m[2]) + 10}" width="{float(m[1]) + 16}" height="{float(m[2]) + 10}"',
+                   sekil, count=1)
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    ys = [f(a + (b - a) * i / 400) for i in range(401)]
+    g = Graf(x0, x1, min(y0, min(ys)), max(y1, max(ys)), bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+_g = sk_g(lambda x: .5 * (x - 2)**2 + 2 * (x - 2) + 3, .5, 3, -.6, 4.2, -.6, 6.4, 26, 13)
+_g.parca((1, 1), (3.4, 5.8), TURUNCU, 2); _g.nokta(2, 3); _g.nokta(1, 1, TURUNCU)
+for x, y in ((2, 3), (1, 1)): _g.kilavuz(x, y); _g.isaret_x(x); _g.isaret_y(y)
+sk_koy(1, 1, 'Doğru, f’ye x = 2’de teğettir ve (1, 1) noktasından geçer. f′(2) kaçtır?', _g.svg())
+_g = sk_g(lambda x: 20 * x - 5 * x * x, 0, 4, -.4, 4.6, -3, 25, 26, 3.2)
+_g.isaret_x(4)
+_g.yazi(2, 20, 'en yüksek', TURUNCU, 11, dy=-6); _g.nokta(2, 20, TURUNCU)
+sk_koy(2, 3, 'Havaya atılan topun yüksekliği h(t) = 20t − 5t² metredir. En çok kaç metreye çıkar?',
+       _g.svg().replace('>x</text>', '>t</text>').replace('>y</text>', '>h</text>'))
+_g = Graf(-.6, 5.8, -1.8, 5.8, 24, 14, pay=12)
+_g.parca((0, 1), (2, 5)); _g.parca((2, 5), (5, -1))
+for x, y in ((0, 1), (2, 5), (5, -1)): _g.nokta(x, y)
+for x, y in ((2, 5), (5, -1)): _g.kilavuz(x, y)
+_g.isaret_x(2); _g.isaret_x(5, ust=True); _g.isaret_y(1); _g.isaret_y(5); _g.isaret_y(-1)
+sk_koy(6, 1, 'Grafik iki doğru parçasından oluşuyor. f′(1) kaçtır?', _g.svg())
+_g = Graf(-.6, 5.8, -.6, 4.8, 24, 16, pay=12)
+_g.parca((0, 1), (1, 3)); _g.parca((1, 3), (3, 1)); _g.parca((3, 3), (5, 4))
+_g.nokta(3, 1); _g.nokta(3, 3, bos=True)
+for x, y in ((1, 3), (3, 3), (5, 4)): _g.kilavuz(x, y)
+for x in (1, 3, 5): _g.isaret_x(x)
+sk_koy(7, 2, 'f, (0, 5) aralığında kaç noktada türevsizdir?', _g.svg())
+
+KONU = 'Türev 1'
+yaz_ozet(D, PID, KONU,
     ['Türevin tanımı', 'Anlık değişim hızı', 'Türev kuralları', 'Çarpım ve bölüm', 'Zincir kuralı', 'Grafikte türev',
      'Türevlenebilirlik'],
-    '',
-    'TÜREV 1', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Türev 1 – Konu Özeti' + '</h1>'))

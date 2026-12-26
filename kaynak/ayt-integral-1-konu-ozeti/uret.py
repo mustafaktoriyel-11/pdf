@@ -1,9 +1,28 @@
-"""AYT İntegral 1 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT İntegral 1 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-integral-1-konu-ozeti'
 T = turev
@@ -245,8 +264,150 @@ B8 = kutu(8, 'f′ Grafiğinden f’yi Bulma',
           ['f′ = 2x − 4, f = x² − 4x + c', 'f(2) = c − 4 = 1, c = 5'], 'f(0) = 5'),
     hata('2 &lt; x &lt; 6’da f′ = −2', 'f, 8 artar', 'f, 8 azalır'))
 
-yaz(D, PID, 'İntegral 1', 'İntegral 1 – Konu Özeti',
-    ['Ters türev', 'İntegral kuralları', 'Türev–integral ilişkisi', 'Başlangıç koşulu', 'Değişken değiştirme',
-     'Hareket problemleri', 'Değişim hızı', 'f′ grafiği'],
-    '',
-    'İNTEGRAL 1', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+
+EK = [
+('Sabitin türevi sıfırdır; türevde kaybolan sabit geri dönerken bilinemez, bu yüzden c yazılır.',
+ 'c’yi yazmazsan sonsuz ters türevden yalnız birini vermiş olursun.',
+ [('∫ 2x dx integrali nedir?', 'x² + c'),
+  ('F ve G aynı f’nin ters türevleridir. F(1) − G(1) = 3 ise F(5) − G(5) kaçtır?', '3'),
+  ('F(x) = x³ + ax, f’nin bir ters türevi ve f(1) = 7 ise a kaçtır?', '4')]),
+('Kuralı türevle sınayabilirsin: xⁿ⁺¹/(n + 1)’in türevi xⁿ’dir. Toplam ve sabit çarpan da türevdeki gibi ayrılır.',
+ 'Çarpımın integrali, integrallerin çarpımı değildir; önce çarp, sonra integral al.',
+ [('∫ (4x³ + 3) dx integrali nedir?', 'x⁴ + 3x + c'),
+  ('∫ (x + 2)² dx integrali nedir?', f'{kesir("x³", 3)} + 2x² + 4x + c'),
+  (f'∫ {kesir("x² − 1", "x + 1")} dx integrali nedir?', f'{kesir("x²", 2)} − x + c')]),
+('Türev ve integral birbirinin tersidir; ama türev sabiti siler, bu yüzden hangisinin sonra yapıldığı önemlidir.',
+ 'En son türev alındığı için sabit silinir.',
+ [(f'{kesir("d", "dx")} [ ∫ (x³ − x) dx ] nedir?', 'x³ − x'),
+  ('∫ f(x) dx = x⁴ − 2x + c ise f(1) kaçtır?', '2'),
+  ('∫ f′(x) dx = x² + 3x + c ve f(0) = −1 ise f(2) kaçtır?', '9')]),
+('Ters türevlerin grafikleri birbirinin düşey kaydırılmışıdır; verilen noktadan yalnız biri geçer.',
+ '1² + c = 4 olduğundan c = 3’tür; verilen değeri doğrudan c sanma.',
+ [('f′(x) = 3x² ve f(0) = 2 ise f(2) kaçtır?', '10'),
+  ('f′(x) = 2x ve f’nin grafiği şekildeki noktadan geçiyor. f(3) kaçtır?', '10'),
+  ('Teğet eğimi her x için 4x − 3 olan eğri (2, 5)’ten geçiyor. y eksenini hangi ordinatta keser?', '3')]),
+('Bu, zincir kuralının tersidir: içteki ifadenin türevi çarpan olarak duruyorsa integral yalnız u cinsinden yazılır.',
+ 'İçin türevi 4’tür; ayrıca 4’e bölmelisin.',
+ [('∫ (2x + 1)³ dx integrali nedir?', f'{kesir("(2x + 1)⁴", 8)} + c'),
+  ('∫ 2x (x² + 1)⁴ dx integrali nedir?', f'{kesir("(x² + 1)⁵", 5)} + c'),
+  (f'F′(x) = x · {kok("x² + 9")} ve F(0) = 9 ise F(4) kaçtır?', kesir(125, 3))]),
+('Hız konumun, ivme hızın türevidir; geriye giderken integral alınır ve her adımda bir sabit bulunur.',
+ 's(0) = 5 integral sabitidir; başlangıç konumunu unutma.',
+ [('Şekildeki hız grafiği için s(0) = 1 m ise s(2) kaç metredir?', '11 m'),
+  ('a(t) = 6t (m/s²) ve v(0) = 2 m/s ise v(3) kaçtır?', '29 m/s'),
+  ('Yerden 20 m/s hızla yukarı atılan topun ivmesi −10 m/s²’dir. En çok kaç metre yükselir?', '20 m')]),
+('M′ miktarın her andaki değişme hızıdır; integral bu küçük değişimleri toplayıp toplam değişimi verir.',
+ 'İntegral yalnız değişimi verir; baştaki miktarı eklemelisin.',
+ [('Depoda 100 L su var; su 5 L/dk hızla artıyor. 8 dakika sonra kaç L olur?', '140 L'),
+  ('Suyun artış hızı V′(t) = 3t² (L/dk) ise 1. ile 3. dakika arasında kaç L artar?', '26 L'),
+  ('M(0) = 10 ve grafikteki hız M′(t) = 12 − 2t ise M en çok kaç olur?', '46')]),
+('f′, f’nin değişme hızıdır: grafik eksenin üstündeyken f artar, altındayken azalır.',
+ 'Eksi hız azalış demektir: 4 birimde 2 · 4 = 8 azalır.',
+ [('Grafik f′’ye aittir ve f(0) = 1’dir. f(3) kaçtır?', '7'),
+  ('Grafik f′’ye aittir ve f(0) = 1’dir. f’nin yerel maksimum değeri kaçtır?', '3'),
+  ('Grafik f′’ye aittir, f sürekli ve f(0) = 3’tür. f(5) kaçtır?', '8')]),
+]
+_T = turev
+assert 3 * 1 + 4 == 7
+assert yakin(_T(lambda x: x**3 / 3 + 2 * x * x + 4 * x, 1.5), 3.5**2) and yakin(_T(lambda x: x * x / 2 - x, 2.5), (2.5**2 - 1) / 3.5)
+assert 1 - 2 == -1 and 4 * 1 - 2 == 2 and 4 + 6 - 1 == 9
+assert 8 + 2 == 10 and 9 + 1 == 10 and 8 - 6 + 3 == 5
+assert yakin(_T(lambda x: (2 * x + 1)**4 / 8, .5), 8) and yakin(_T(lambda x: (x * x + 9)**1.5 / 3, 2), 2 * 13**.5)
+assert yakin((25**1.5 - 9**1.5) / 3 + 9, 125 / 3)
+assert 4 + 6 + 1 == 11 and 3 * 9 + 2 == 29 and 20 * 2 - 5 * 4 == 20
+assert 100 + 40 == 140 and 27 - 1 == 26 and 10 + 12 * 6 - 36 == 46
+assert 1 + 2 * 3 == 7 and 1 + 2 * 2 - 2 == 3 and 3 + 4 * 2 - 1 * 3 == 8
+assert len(EK) == 8
+
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    import re
+    sekil = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"',
+                   lambda m: f'viewBox="-6 -8 {float(m[1]) + 16} {float(m[2]) + 10}" width="{float(m[1]) + 16}" height="{float(m[2]) + 10}"',
+                   sekil, count=1)
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    ys = [f(a + (b - a) * i / 400) for i in range(401)]
+    g = Graf(x0, x1, min(y0, min(ys)), max(y1, max(ys)), bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+_g = sk_g(lambda x: .12 * x * x + 2.2, -.4, 4.4, -.6, 5.6, -.8, 5.6, 22, 14)
+_g.egri(lambda x: .12 * x * x + .7, -.4, 5.2, TURUNCU)
+_g.parca((1, .82), (1, 2.32), GRI, 1.6, True); _g.isaret_x(1)
+_g.yazi(1, 1.55, '3', LACIVERT, 12, 'start', dx=4, dy=4)
+_g.yazi(2.5, 3.6, 'F', MAVI, 12); _g.yazi(4, 1.7, 'G', TURUNCU, 12)
+sk_koy(1, 2, 'F ve G aynı f’nin ters türevleridir; x = 1’deki düşey uzaklık 3’tür. F(5) − G(5) kaçtır?', _g.svg())
+_g = sk_g(lambda x: x * x + 1, -1.6, 1.8, -2.4, 2.8, -.6, 4.4, 24, 15)
+_g.nokta(1, 2); _g.kilavuz(1, 2); _g.isaret_x(1); _g.isaret_y(2)
+sk_koy(4, 2, 'f′(x) = 2x ve f’nin grafiği şekildeki noktadan geçiyor. f(3) kaçtır?', _g.svg())
+def _v(f, a, b, x0, x1, y0, y1, bx, by, ad, xx='x'):
+    g = sk_g(f, a, b, x0, x1, y0, y1, bx, by)
+    return g, lambda: g.svg().replace('>x</text>', f'>{xx}</text>').replace('>y</text>', f'>{ad}</text>')
+_g, _s = _v(lambda t: 2 * t + 3, 0, 2, -.5, 2.8, -.8, 8.4, 34, 10, 'v', 't')
+_g.nokta(0, 3); _g.nokta(2, 7); _g.kilavuz(2, 7); _g.isaret_x(2); _g.isaret_y(3); _g.isaret_y(7)
+sk_koy(6, 1, 'Şekildeki hız grafiği doğrusaldır ve s(0) = 1 m’dir. s(2) kaç metredir?', _s())
+_g, _s = _v(lambda t: 12 - 2 * t, 0, 8, -.8, 9, -5, 14, 15, 5, 'M′', 't')
+_g.nokta(6, 0); _g.nokta(0, 12); _g.isaret_x(6); _g.isaret_y(12)
+sk_koy(7, 3, 'M(0) = 10 ve grafikte hız M′(t) veriliyor. M en çok kaç olur?', _s())
+_g, _s = _v(lambda x: 2, 0, 3, -.5, 4, -.6, 3.2, 28, 13, 'f′')
+_g.nokta(0, 2); _g.nokta(3, 2); _g.kilavuz(3, 2); _g.isaret_x(3); _g.isaret_y(2)
+sk_koy(8, 1, 'Grafik f′’ye aittir ve f(0) = 1’dir. f(3) kaçtır?', _s())
+_g, _s = _v(lambda x: 2 - x, 0, 3.4, -.5, 4.2, -1.4, 3, 28, 12, 'f′')
+_g.nokta(0, 2); _g.nokta(2, 0); _g.isaret_x(2); _g.isaret_y(2)
+sk_koy(8, 2, 'Doğru f′’ye aittir ve f(0) = 1’dir. f’nin yerel maksimum değeri kaçtır?', _s())
+_g, _s = _v(lambda x: 4, 0, 2, -.5, 5.8, -1.6, 5.2, 22, 9, 'f′')
+_g.egri(lambda x: -1, 2, 5); _g.kilavuz(2, 4); _g.kilavuz(5, -1); _g.isaret_x(2); _g.isaret_x(5, ust=True)
+_g.isaret_y(4); _g.isaret_y(-1)
+sk_koy(8, 3, 'Grafik f′’ye aittir, f sürekli ve f(0) = 3’tür. f(5) kaçtır?', _s())
+
+KONU = 'İntegral 1'
+yaz_ozet(D, PID, KONU,
+    ['Ters türev', 'İntegral kuralları', 'Türev–integral', 'Başlangıç koşulu', 'Değişken değiştirme',
+     'Hareket', 'Değişim hızı', 'f′ grafiği'],
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'İntegral 1 – Konu Özeti' + '</h1>'))

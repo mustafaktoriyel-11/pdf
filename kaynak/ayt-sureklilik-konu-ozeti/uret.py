@@ -1,9 +1,28 @@
-"""AYT Süreklilik konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Süreklilik konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-sureklilik-konu-ozeti'
 LIM = lambda: lim('x→a')
@@ -227,7 +246,143 @@ B8 = kutu(8, 'Mutlak Değer ve Sıçrama', 'Mutlak değeri parçalı yaz, iki ya
           ['|x − 3| her yerde sürekli.', 'Yalnız x = 0’da sıçrama var.'], '1'),
     hata(f"{kesir('|x − a|', 'x − a')} için f(a) = 1 seçildi", 'Artık sürekli', 'Hiçbir f(a) sürekli yapmaz'))
 
-yaz(D, PID, 'Süreklilik', 'Süreklilik – Konu Özeti',
+
+_L = lambda a: lim(f'x→{a}')
+EK = [
+('Limit, x a’ya yaklaşırken grafiğin gittiği yeri söyler; f(a) ise o noktadaki değerdir. Grafik kopmuyorsa bu ikisi aynı olmalıdır.',
+ 'Limit tek başına f(a)’yı söylemez; nokta başka bir yerde olabilir.',
+ [(f'f, x = 2’de sürekli ve {_L(2)} f(x) = 7 ise f(2) kaçtır?', '7'),
+  ('f(x) = x² + 1 (x ≠ 3) ve f(3) = k. f, x = 3’te sürekli ise k kaçtır?', '10'),
+  (f'f sürekli, f(2) = 4 ve {_L(2)} [x · f(x) + k] = 11 ise k kaçtır?', '3')]),
+('Kalemi kaldırman gereken yerde ya iki yan farklı yere gider ya da nokta başka yerdedir; ikisinde de üç şarttan biri bozulur.',
+ 'Sivri köşede iki yan aynı noktada buluşur; köşe sürekliliği bozmaz.',
+ [('f’nin süreksiz olduğu x değerlerinin toplamı kaçtır?', '6'),
+  ('Aynı grafikte limiti olduğu hâlde süreksiz olunan nokta x = a ise (x = a’daki limit) + f(a) kaçtır?', '4'),
+  (f'Aynı grafikte {lim("x→4⁺")} f(x) + f(4) + f(5) kaçtır?', '6')]),
+('Limit varsa tek bir noktayı doldurmak kopukluğu kapatır; sıçramada ve sonsuzda tek nokta yetmez.',
+ '±∞ bir sayı değildir; limit yoktur, delik doldurulamaz.',
+ [(f'f(x) = {kesir("x² − 1", "x − 1")} için x = 1’deki süreksizliğin türü nedir?', 'Kaldırılabilir'),
+  ('x = 2’deki süreksizliğin türü nedir? (Sağ limit − sol limit) kaçtır?', 'Sıçrama, 2'),
+  (f'f(x) = {kesir("x² − 4", "x² − 5x + 6")} için kaldırılabilir süreksizlik x = a’da, sonsuz süreksizlik x = b’de ise a + b kaçtır?', '5')]),
+('Polinomlar her yerde sürekli olduğu için bölümde tek sorun paydanın sıfır olmasıdır: sıfıra bölme tanımsızdır.',
+ 'Sadeleştirme tanım kümesini değiştirmez; x = 4’te payda yine 0 olur.',
+ [(f'f(x) = {kesir("x + 1", "x² − 4")} kaç noktada süreksizdir?', '2'),
+  (f'f(x) = {kesir(3, "x² − 6x + k")} her gerçel sayıda sürekli ise k en az hangi tam sayıdır?', '10'),
+  (f'f(x) = {kesir("x + 5", "x² + ax + b")} yalnız x = 1 ve x = 3’te süreksiz ise a + b kaçtır?', '−1')]),
+('Her parça kendi içinde sürekliyse kopma yalnız kuralın değiştiği sınırda olabilir.',
+ 'f(a) ayrı verildiyse nokta, iki yanın buluştuğu yerde olmayabilir.',
+ [(f'f(x) = {parcali(("x + 4", "x ≤ 1"), ("kx", "x &gt; 1"))} sürekli ise k kaçtır?', '5'),
+  ('Şekildeki iki parça x = 2’de birleşiyorsa a kaçtır?', '5'),
+  (f'f(x) = {parcali(("ax + 1", "x &lt; 1"), ("4", "x = 1"), ("x² + b", "x &gt; 1"))} sürekli ise a + b kaçtır?', '6')]),
+('x ≠ a iken f, sadeleşmiş ifadeye eşittir; sürekli olması için f(a) o ifadenin gittiği değeri almalıdır.',
+ 'Süreklilik f(a) ile limitin eşitliğine bakar; f(a) ayrıca verildiyse paydanın 0 olması sorun olmayabilir.',
+ [(f'f(x) = {parcali((kesir("x² − 16", "x − 4"), "x ≠ 4"), ("k", "x = 4"))} sürekli ise k kaçtır?', '8'),
+  (f'f(x) = {parcali((kesir("x³ − 8", "x − 2"), "x ≠ 2"), ("k", "x = 2"))} sürekli ise k kaçtır?', '12'),
+  (f'f(x) = {parcali((kesir("x² + ax − 6", "x − 2"), "x ≠ 2"), ("b", "x = 2"))} sürekli ise a + b kaçtır?', '6')]),
+('Toplamın ve çarpımın limiti, limitlerin toplamı ve çarpımıdır; limitler değerlere eşitse sonuç da süreklidir.',
+ 'İki sıçrama birbirini götürebilir; toplam sürekli çıkabilir.',
+ [(f'f, g x = 2’de sürekli, f(2) = 3 ve g(2) = −1 ise {_L(2)} [f²(x) + 2g(x)] kaçtır?', '7'),
+  (f'f(x) = {kesir(1, "x − 2")} ve g(x) = x + 5 ise f ∘ g hangi x değerinde süreksizdir?', 'x = −3'),
+  (f'f(x) = {kesir("x + 1", "x² − 9")} ve g(x) = 2x + 1 ise f ∘ g’nin süreksiz olduğu x değerlerinin toplamı kaçtır?', '−1')]),
+('Mutlak değerin içi işaret değiştirince kural da değişir; bu yüzden bölüm −1’den 1’e atlar.',
+ 'İki yan −1 ve 1’e gider; f(a) ne seçilirse seçilsin ikisine birden eşit olamaz.',
+ [(f'f(x) = {kesir("|x − 3|", "x − 3")} için x = 3’te (sağ limit − sol limit) kaçtır?', '2'),
+  (f'Şekil y = {kesir("|x − a|", "x − a")} + b grafiğidir. a + b kaçtır?', '5'),
+  (f'f(x) = (x² − c) · {kesir("|x − 3|", "x − 3")} (x ≠ 3) ve f(3) = 0. f sürekli ise c kaçtır?', '9')]),
+]
+assert 4 * 2 + 3 == 11 and 3**2 + 1 == 10
+assert [x for x in range(-9, 10) if x * x - 4 == 0] == [-2, 2]
+assert min(k for k in range(-50, 50) if 36 - 4 * k < 0) == 10
+assert all(x * x - 4 * x + 3 == 0 for x in (1, 3)) and -4 + 3 == -1
+assert 1 + 4 == 5 and 2 + 3 == 2 * 2 + 1 == 5 and 3 + 1 == 4 and 1 + 3 == 4
+assert yakin(((4.000001)**2 - 16) / 1e-6, 8, 1e-3) and yakin(((2.000001)**3 - 8) / 1e-6, 12, 1e-3)
+assert 2**2 + 2 * 1 - 6 == 0 and 2 + 3 == 5 and 1 + 5 == 6
+assert 3**2 + 2 * -1 == 7 and -3 + 5 == 2 and sum(x for x in range(-20, 21) if (2 * x + 1)**2 == 9) == -1
+assert 9 - 9 == 0 and (1 + 2, -1 + 2, 3 + 2) == (3, 1, 5)
+assert len(EK) == 8
+
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    import re
+    sekil = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"',
+                   lambda m: f'viewBox="-6 -8 {float(m[1]) + 16} {float(m[2]) + 10}" width="{float(m[1]) + 16}" height="{float(m[2]) + 10}"',
+                   sekil, count=1)
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    ys = [f(a + (b - a) * i / 400) for i in range(401)]
+    g = Graf(x0, x1, min(y0, min(ys)), max(y1, max(ys)), bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+_g = sk_g(lambda x: x + 1, 0, 2, -.4, 6.4, -.4, 4.6, 24, 17)
+for p, q in (((2, 3), (4, 1)), ((4, 3), (5, 2)), ((5, 2), (6, 3))):
+    _g.parca(p, q)
+for x, y in ((0, 1), (2, 1), (4, 1), (6, 3)): _g.nokta(x, y)
+for x, y in ((2, 3), (4, 3)): _g.nokta(x, y, bos=True)
+for x in (2, 4, 5): _g.isaret_x(x)
+for y in (1, 2, 3): _g.isaret_y(y)
+for x, y in ((2, 3), (4, 3), (5, 2)): _g.kilavuz(x, y)
+sk_koy(2, 1, 'f’nin süreksiz olduğu x değerlerinin toplamı kaçtır?', _g.svg())
+_g = sk_g(lambda x: .5 * x, 0, 2, -.4, 4.4, -.4, 4.6, 24, 15)
+_g.egri(lambda x: .5 * x + 2, 2, 4); _g.nokta(2, 1, bos=True); _g.nokta(2, 3)
+_g.kilavuz(2, 1); _g.kilavuz(2, 3); _g.isaret_x(2); _g.isaret_y(1); _g.isaret_y(3)
+sk_koy(3, 2, 'x = 2’deki süreksizliğin türü nedir? (Sağ limit − sol limit) kaçtır?', _g.svg())
+_g = sk_g(lambda x: x + 1, 0, 2, -.4, 4.6, -.4, 4.2, 24, 16)
+_g.egri(lambda x: 5 - x, 2, 4.2, TURUNCU); _g.nokta(2, 3); _g.kilavuz(2, 3); _g.isaret_x(2)
+_g.yazi(.7, 2.3, 'x + 1', MAVI, 12, 'end'); _g.yazi(3.3, 2.3, 'a − x', TURUNCU, 12, 'start')
+sk_koy(5, 2, 'Şekildeki iki parça x = 2’de birleşiyorsa a kaçtır?', _g.svg())
+_g = sk_g(lambda x: 1, 0, 3, -.6, 5.6, -.6, 3.9, 24, 17)
+_g.egri(lambda x: 3, 3, 5.4); _g.nokta(3, 1, bos=True); _g.nokta(3, 3, bos=True)
+_g.kilavuz(3, 3); _g.isaret_x(3); _g.isaret_y(1); _g.isaret_y(3)
+sk_koy(8, 2, f'Şekil y = {kesir("|x − a|", "x − a")} + b grafiğidir. a + b kaçtır?', _g.svg())
+
+KONU = 'Süreklilik'
+yaz_ozet(D, PID, KONU,
     ['Süreklilik tanımı', 'Grafikte süreklilik', 'Süreksizlik türleri', 'Rasyonel', 'Parçalı',
      '0/0', 'İşlemler', 'Mutlak değer'],
-    '', 'SÜREKLİLİK', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Süreklilik – Konu Özeti' + '</h1>'))
