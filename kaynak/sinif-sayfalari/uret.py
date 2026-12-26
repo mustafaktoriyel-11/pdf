@@ -81,12 +81,12 @@ for n,d in SAYFA.items():
     for i,(u,b,a,q) in enumerate(d['yazili']):
         o+=f'<a class="mf-s9-k{" mf-s9-a" if i==0 else ""}" href="{Y}{u}.html"><b>{b}</b><span>{a}</span><u>Özeti ve {q} soruluk testi aç</u></a>\n'
     o+='</div>\n'
-    if n in BANKA:
-        o+='<h2>Soru bankası</h2>\n<p>Bir kitap seç: şıkka dokun, sonucu hemen gör, takılırsan çözümü aç.</p>\n'+kitaplik(n)
     o+=f'<h2>{n}. sınıf matematik konuları</h2>\n<p>Konular okuldaki işleniş sırasıyla. Altlarındaki düğmeler sitedeki konu anlatımlarına gider. {d["not_"]}</p>\n'
     for i,(a,b,l) in enumerate(d['konu'],1):
         li=''.join(f'<li><a href="{Y}{K[k][0]}.html">{K[k][1]}</a></li>' for k in l.split())
         o+=f'<div class="mf-s9-t"><h3>{i}. {a}</h3><p>{b}</p>'+(f'<ul>{li}</ul>' if li else '')+'</div>\n'
+    if n in BANKA:
+        o+='<h2>Soru bankası</h2>\n<p>Bir kitap seç: şıkka dokun, sonucu hemen gör, takılırsan çözümü aç.</p>\n'+kitaplik(n)
     o+=f'''<h2>Nereden başlamalısın?</h2>
 <p>{d["basla"]}</p>
 <p>Her konuda aynı yolu izle: özeti oku, çözümlü örneği kapatıp kendin çöz, testi süre tutarak bitir, yanlış yaptığın soruyu ertesi gün yeniden çöz. Çalışma düzeni için <a href="{S}/p/nasil-calismaliyim.html">Nasıl çalışmalıyım?</a> sayfasına bak.</p>
