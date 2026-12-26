@@ -1,0 +1,274 @@
+<p>6. sınıf çemberin uzunluğu konusundan 12 çözümlü soru, 2 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="6-cember" data-zor="Kolay,Orta">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Çemberin uzunluğunun çapına oranı <span class="m">π</span> sayısıdır.</li>
+<li>Çemberin uzunluğu <span class="m">2·π·<i>r</i>’dir.</span></li>
+<li>Merkez açının <span class="m">360°’ye</span> oranı, gördüğü yayın çembere oranına eşittir.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s6-0792" data-t="0" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekildeki <span class="m">O</span> merkezli çemberde <span class="m">OA = 9</span> cm'dir. Bu çemberin uzunluğu kaç santimetredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="-22 0 260 214"><line x1="108" y1="106" x2="192" y2="106" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="108" cy="106" r="84" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="108" cy="106" r="2.2" fill="var(--baslik)"/><text x="98" y="101" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">O</text><circle cx="192" cy="106" r="2.2" fill="var(--baslik)"/><text x="202" y="101" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9π</span> cm</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">36π</span> cm</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span> cm</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18π</span> cm</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çap <span class="m">2 · 9 = 18</span> cm'dir. Çemberin uzunluğu <span class="m">π</span> ile çapın çarpımıdır: <span class="m">18π</span> cm. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0795" data-t="0" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Şekilde, bir kenarı <span class="m">16</span> cm olan karenin içine, karenin dört kenarına da birer noktada değen bir çember çizilmiştir. Bu çemberin uzunluğu kaç santimetredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:377px" viewBox="-22 0 260 214"><line x1="24" y1="190" x2="192" y2="190" stroke="var(--baslik)" stroke-width="1.5"/><line x1="192" y1="190" x2="192" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="192" y1="22" x2="24" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="22" x2="24" y2="190" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="108" cy="106" r="84" fill="none" stroke="var(--link)" stroke-width="1.5"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">32π</span> cm</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16π</span> cm</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">64</span> cm</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8π</span> cm</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çemberin çapı karenin kenarına eşittir: <span class="m">16</span> cm. Uzunluğu <span class="m">16π</span> cm olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0796" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir öğrenci dört çemberin çapını ve uzunluğunu ölçüp tabloya yazmış, ölçümlerden birinde belirgin bir hata yapmıştır. Hatalı ölçüm hangi çembere aittir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Çember</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Çap (cm)</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Uzunluk (cm)</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">K</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">10</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">31,5</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">L</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">25,2</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">M</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">15</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">40,5</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">N</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">62,6</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>M</span></button><button type="button" class="mfs-b"><b>B</b><span>L</span></button><button type="button" class="mfs-b"><b>C</b><span>K</span></button><button type="button" class="mfs-b"><b>D</b><span>N</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzunluk çapın <span class="m">3</span> katından biraz fazla olmalıdır. <span class="m">M</span> için <span class="m">3 · 15 = 45</span> olduğu hâlde <span class="m">40,5</span> yazılmıştır. Öbür ölçümlerde oran <span class="m">3,1</span> ile <span class="m">3,2</span> arasındadır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0793" data-t="0" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Her çemberde, aşağıdaki iki uzunluktan birincisinin ikincisine oranı hangi durumda <span class="m">π</span> sayısını verir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çemberin uzunluğu ve yarıçapı</span></button><button type="button" class="mfs-b"><b>B</b><span>Çemberin çapı ve uzunluğu</span></button><button type="button" class="mfs-b"><b>C</b><span>Çemberin çapı ve yarıçapı</span></button><button type="button" class="mfs-b"><b>D</b><span>Çemberin uzunluğu ve çapı</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her çemberde uzunluğun çapa oranı aynı sayıdır ve bu sayıya pi (<span class="m">π)</span> denir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0797" data-t="0" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Üç farklı yuvarlak kapağın çemberi iple ölçülerek tablo oluşturulmuştur. Ölçümlerde küçük hatalar olabileceğine göre tablodan aşağıdakilerin hangisine ulaşılır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kapak</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Çap (cm)</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Uzunluk (cm)</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">1.</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">22,1</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2.</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">37,6</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3.</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">25</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">78,8</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çap büyüdükçe uzunluğun çapa oranı da büyür.</span></button><button type="button" class="mfs-b"><b>B</b><span>Uzunluk ile çapın farkı her çemberde aynıdır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Uzunluk, her çemberde çapın tam 3 katıdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Uzunluğun çapa oranı her çemberde yaklaşık aynıdır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Oranlar <span class="m">22,1 ÷ 7,</span> <span class="m">37,6 ÷ 12</span> ve <span class="m">78,8 ÷ 25</span> işlemlerinde <span class="m">3,1</span> ile <span class="m">3,2</span> arasındadır. Farklar ise aynı değildir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0794" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Uzunluğu <span class="m">30π</span> cm olan bir çember pergelle çizilecektir. Pergelin açıklığı, yani çemberin yarıçapı kaç santimetre olmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">15π</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzunluk <span class="m">π</span> ile çapın çarpımı olduğundan çap <span class="m">30</span> cm'dir. Yarıçap <span class="m">30 ÷ 2 = 15</span> cm olur. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0798" data-t="1" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">I. Yarıçapı <span class="m">5</span> cm olan çemberin uzunluğu <span class="m">10π</span> cm'dir. II. Bir çemberin çapı <span class="m">2</span> katına çıkarılırsa uzunluğu <span class="m">4</span> katına çıkar. III. Uzunlukları eşit olan iki çemberin çapları da eşittir. Bu ifadelerden hangileri doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yalnız I</span></button><button type="button" class="mfs-b"><b>B</b><span>I ve II</span></button><button type="button" class="mfs-b"><b>C</b><span>I, II ve III</span></button><button type="button" class="mfs-b"><b>D</b><span>I ve III</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>I doğrudur: çap <span class="m">10</span> cm'dir. II yanlıştır: çap <span class="m">2</span> katına çıkınca uzunluk da <span class="m">2</span> katına çıkar. III doğrudur: çap, uzunluğun <span class="m">π'ye</span> bölümüdür. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0799" data-t="1" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Yarıçapı bilinmeyen bir çemberin yarıçapı <span class="m">3</span> cm büyütülerek yeni bir çember çiziliyor. Yeni çemberin uzunluğu ilkinden kaç santimetre fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6π</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3π</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yarıçap <span class="m">3</span> cm büyürse çap <span class="m">6</span> cm büyür. Uzunluk çap ile <span class="m">π'nin</span> çarpımı olduğundan <span class="m">6π</span> cm artar. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0800" data-t="1" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekildeki çemberlerden <span class="m">K</span> merkezli olanın çapı <span class="m">AB = 16</span> cm, <span class="m">L</span> merkezli olanın yarıçapı <span class="m">LC = 13</span> cm'dir. <span class="m">L</span> merkezli çemberin uzunluğu diğerinden kaç santimetre fazladır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:423px" viewBox="0 0 291.6 191.6"><line x1="24" y1="94.8" x2="113.6" y2="94.8" stroke="var(--baslik)" stroke-width="1.5"/><line x1="194.8" y1="94.8" x2="267.6" y2="94.8" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="68.8" cy="94.8" r="44.8" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="194.8" cy="94.8" r="72.8" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="68.8" cy="94.8" r="2.2" fill="var(--baslik)"/><text x="58.8" y="89.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">K</text><circle cx="24" cy="94.8" r="2.2" fill="var(--baslik)"/><text x="14" y="89.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="113.6" cy="94.8" r="2.2" fill="var(--baslik)"/><text x="103.6" y="89.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="194.8" cy="94.8" r="2.2" fill="var(--baslik)"/><text x="204.8" y="89.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">L</text><circle cx="267.6" cy="94.8" r="2.2" fill="var(--baslik)"/><text x="277.6" y="89.8" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10π</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18π</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3π</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6π</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">K</span> merkezli çemberin uzunluğu <span class="m">16π</span> cm, <span class="m">L</span> merkezli çemberin uzunluğu <span class="m">2 · 13 · π = 26π</span> cm'dir. Fark <span class="m">10π</span> cm olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0801" data-t="1" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Uzunluğu <span class="m">40π</span> cm olan bir tel iki eş parçaya ayrılıyor. Her parça bükülüp uçları birleştirilerek bir çember yapılıyor. Bu çemberlerden birinin yarıçapı kaç santimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her parça <span class="m">20π</span> cm'dir. Çemberin çapı <span class="m">20</span> cm, yarıçapı <span class="m">10</span> cm olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0802" data-t="1" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekilde <span class="m">O</span> merkezli büyük çemberin yarıçapı <span class="m">13</span> cm'dir. İçteki iki çemberin merkezleri <span class="m">[AB]</span> çapı üzerindedir; bu çemberler birbirine ve büyük çembere birer noktada değmektedir. Üç çemberin uzunlukları toplamı kaç santimetredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:394px" viewBox="0 0 272 270"><line x1="24" y1="134" x2="248" y2="134" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="136" cy="134" r="112" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="94" cy="134" r="70" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="206" cy="134" r="42" fill="none" stroke="var(--link)" stroke-width="1.5"/><circle cx="136" cy="134" r="2.2" fill="var(--baslik)"/><text x="126" y="129" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">O</text><circle cx="24" cy="134" r="2.2" fill="var(--baslik)"/><text x="14" y="129" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="248" cy="134" r="2.2" fill="var(--baslik)"/><text x="258" y="129" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="94" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="206" cy="134" r="2.2" fill="var(--baslik)"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">26π</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">52π</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">39π</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">78π</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İçteki iki çapın toplamı <span class="m">AB = 26</span> cm'dir. Bu yüzden iki küçük çemberin uzunlukları toplamı <span class="m">26π</span> cm, yani büyük çemberinki kadardır. Toplam <span class="m">52π</span> cm olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0803" data-t="1" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kenarları <span class="m">50</span> cm ve <span class="m">12</span> cm olan dikdörtgen bir şeridin içine, çapı <span class="m">12</span> cm olan eş çemberler üst üste binmeyecek biçimde yan yana çizilecektir. En çok sayıda çember çizilirse bu çemberlerin uzunlukları toplamı kaç santimetre olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">96π</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">48π</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24π</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">60π</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4</span> çember <span class="m">48</span> cm yer kaplar, kalan <span class="m">2</span> cm'ye çember sığmaz. Her çemberin uzunluğu <span class="m">12π</span> cm, toplam <span class="m">48π</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">12 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/6-sinif-alan-ve-cemberin-uzunlugu-kes.html">alan ve çember konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/6-sinif-matematik.html">6. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>

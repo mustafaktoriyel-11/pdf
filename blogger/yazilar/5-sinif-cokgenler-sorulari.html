@@ -1,0 +1,540 @@
+<p>5. sınıf çokgenler konusundan 48 çözümlü soru, 5 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="5-cokgenler" data-zor="Kolay,Kolay,Orta,Orta,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Bir çokgenin kenar, köşe ve iç açı sayıları eşittir.</li>
+<li>Üçgenler kenarlarına göre çeşitkenar, ikizkenar ve eşkenar; açılarına göre dar, dik ve geniş açılı diye adlandırılır.</li>
+<li>Karenin dört kenarı eşit, dört açısı diktir. Dikdörtgenin karşılıklı kenarları eşit, dört açısı diktir.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0057" data-t="0" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir üçgenin kaç kenarı, kaç köşesi ve kaç açısı vardır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span> kenar, <span class="m">4</span> köşe, <span class="m">3</span> açı</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span> kenar, <span class="m">3</span> köşe, <span class="m">4</span> açı</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span> kenar, <span class="m">3</span> köşe, <span class="m">3</span> açı</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span> kenar, <span class="m">3</span> köşe, <span class="m">4</span> açı</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üçgende kenar, köşe ve açı sayıları birbirine eşittir; üçü de <span class="m">3'tür.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0058" data-t="0" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir altıgenin kaç köşesi vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgenin adı kenar sayısını gösterir. Altıgenin <span class="m">6</span> kenarı ve <span class="m">6</span> köşesi vardır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0059" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Aşağıdakilerden hangisi her çokgen için doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Kenar sayısı köşe sayısına eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Kenar sayısı köşe sayısından fazladır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Açı sayısı köşe sayısından azdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Kenarlardan biri eğri olabilir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgenin her köşesinde iki kenar buluşur; bu yüzden kenar, köşe ve açı sayıları eşittir. Kenarlar doğru parçalarıdır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0060" data-t="0" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Aşağıdaki şekillerden hangisi çokgen DEĞİLDİR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çember</span></button><button type="button" class="mfs-b"><b>B</b><span>Üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Beşgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dikdörtgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgenin kenarları doğru parçalarıdır. Çemberin kenarı yoktur, eğri bir çizgidir; çokgen değildir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0063" data-t="0" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Köşe sayısı <span class="m">7</span> olan çokgenin adı aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Altıgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Sekizgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Beşgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Yedigen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgenler köşe (kenar) sayısına göre adlanır. <span class="m">7</span> köşeli çokgen yedigendir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0065" data-t="0" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Üçgen, dörtgen ve beşgenin kenar sayıları toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3 + 4 + 5 = 12</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0071" data-t="0" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Üç kenarı da eşit uzunlukta olan üçgene ne ad verilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Dik üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Geniş açılı üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üç kenarı eşit olan üçgen eşkenar üçgendir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0072" data-t="0" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir açısı <span class="m">90°</span> olan üçgene ne ad verilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Geniş açılı üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Dik üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dar açılı üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Açılarından biri dik açı olan üçgene dik üçgen denir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0073" data-t="0" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Dört kenarı eşit olan ve dört açısı da dik olan dörtgenin özel adı nedir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Beşgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Altıgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Kare</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört kenarı eşit, dört açısı dik açıdır. Dikdörtgende yalnızca karşılıklı kenarlar eşittir. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0180" data-t="1" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekildeki çokgenin kaç açısı vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:232px" viewBox="0 0 160 130"><line x1="24" y1="106" x2="136" y2="106" stroke="var(--baslik)" stroke-width="1.5"/><line x1="136" y1="106" x2="136" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="136" y1="22" x2="80" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="64" x2="24" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="22" x2="24" y2="106" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="24" cy="106" r="2.2" fill="var(--baslik)"/><text x="14" y="120" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="136" cy="106" r="2.2" fill="var(--baslik)"/><text x="146" y="120" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="136" cy="22" r="2.2" fill="var(--baslik)"/><text x="146" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text><circle cx="80" cy="64" r="2.2" fill="var(--baslik)"/><circle cx="24" cy="22" r="2.2" fill="var(--baslik)"/><text x="14" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">E</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgende kenar, köşe ve açı sayısı eşittir. Şekilde <span class="m">5</span> köşe vardır; içe çöken köşe de bir açı oluşturur. Açı sayısı <span class="m">5'tir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0074" data-t="1" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Dört açısı da dik olan ve komşu kenarları farklı uzunlukta olan dörtgen aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Kare</span></button><button type="button" class="mfs-b"><b>B</b><span>Üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Beşgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dikdörtgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dikdörtgenin açıları diktir, karşılıklı kenarları eşittir ama komşu kenarları farklı olabilir. Karenin komşu kenarları eşittir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0187" data-t="1" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kareli zeminde çizilmiş şekildeki üçgen, açılarına göre hangi türdendir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:267px" viewBox="0 0 184 152"><line x1="10" y1="142" x2="10" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="142" x2="32" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="142" x2="54" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="142" x2="76" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="98" y1="142" x2="98" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="120" y1="142" x2="120" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="142" y1="142" x2="142" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="164" y1="142" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="142" x2="164" y2="142" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="120" x2="164" y2="120" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="98" x2="164" y2="98" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="76" x2="164" y2="76" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="54" x2="164" y2="54" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="32" x2="164" y2="32" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="10" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="120" x2="120" y2="98" stroke="var(--baslik)" stroke-width="2"/><text x="128" y="108" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="120" y1="98" x2="32" y2="54" stroke="var(--baslik)" stroke-width="2"/><text x="40" y="64" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="32" y1="54" x2="54" y2="120" stroke="var(--baslik)" stroke-width="2"/><text x="62" y="130" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dar açılı üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Geniş açılı üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Dik açılı üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Eşkenar üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Köşelerden birinden diğer iki köşeye giden doğru parçaları kareli zeminde <span class="m">3</span> sağa <span class="m">1</span> yukarı ve <span class="m">1</span> sola <span class="m">3</span> yukarı gidiyor. Bu iki yön birbirine diktir; üçgenin bir açısı diktir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0077" data-t="1" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir açısı <span class="m">110°</span> olan üçgen, açılarına göre hangi türdendir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dar açılı üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Geniş açılı üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Dik üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Doğru açılı üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">110°</span> geniş açıdır. Geniş açısı olan üçgene geniş açılı üçgen denir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0188" data-t="1" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Kareli zeminde çizilmiş şekil için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 196"><line x1="10" y1="186" x2="10" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="186" x2="186" y2="186" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="164" x2="142" y2="120" stroke="var(--baslik)" stroke-width="2"/><text x="150" y="130" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="142" y1="120" x2="98" y2="54" stroke="var(--baslik)" stroke-width="2"/><text x="106" y="64" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="98" y1="54" x2="32" y2="98" stroke="var(--baslik)" stroke-width="2"/><text x="40" y="108" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="32" y1="98" x2="76" y2="164" stroke="var(--baslik)" stroke-width="2"/><text x="84" y="174" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eğik durduğu için kare sayılmaz.</span></button><button type="button" class="mfs-b"><b>B</b><span>Açıları dik olmadığından dörtgen sayılmaz.</span></button><button type="button" class="mfs-b"><b>C</b><span>Dört kenarı eşit uzunlukta, dört açısı da dik açıdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Karşılıklı kenarları eşit olmadığından dikdörtgen sayılmaz.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her kenar <span class="m">3</span> birim bir yönde, <span class="m">2</span> birim öbür yönde gider; kenarlar eşittir. Komşu kenarların yönleri birbirine diktir. Şeklin duruşu türünü değiştirmez; bu şekil bir karedir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0081" data-t="1" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir kenarı <span class="m">6</span> cm olan eşkenar üçgenin çevresi kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">36</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eşkenar üçgenin üç kenarı eşittir. Çevre <span class="m">6 + 6 + 6 = 18</span> cm olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0189" data-t="1" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kareli zeminde çizilmiş şekildeki üçgen, kenarlarına göre hangi türdendir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 174"><line x1="10" y1="164" x2="10" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="164" x2="32" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="164" x2="54" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="164" x2="76" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="98" y1="164" x2="98" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="120" y1="164" x2="120" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="142" y1="164" x2="142" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="164" y1="164" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="186" y1="164" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="142" x2="164" y2="142" stroke="var(--baslik)" stroke-width="2"/><text x="172" y="152" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="164" y1="142" x2="98" y2="32" stroke="var(--baslik)" stroke-width="2"/><text x="106" y="42" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="98" y1="32" x2="32" y2="142" stroke="var(--baslik)" stroke-width="2"/><text x="40" y="152" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>İkizkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dik açılı üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tepe köşesinden tabanın iki ucuna giden doğru parçaları, kareli zeminde <span class="m">3</span> birim yatay ve <span class="m">5</span> birim dikey ilerler. İki kenar eşittir. Taban farklıdır. Üçgen ikizkenardır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0179" data-t="1" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir çokgenin her köşesinde kaç kenar birleşir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgenin kenarları köşelerde uç uca eklenir. Her köşede yalnızca iki kenar buluşur; biri köşeye gelir, öteki köşeden çıkar. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0061" data-t="1" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Yandaki şekil dört doğru parçasından oluşmaktadır. Bu şekil neden çokgen sayılmaz?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polyline points="30,95 60,30 130,85 180,30 205,95" fill="none" stroke="var(--link)" stroke-width="2"/><circle cx="30" cy="95" r="3" fill="#FF8A1F"/><circle cx="205" cy="95" r="3" fill="#FF8A1F"/><text x="30" y="114" font-size="10" text-anchor="middle" fill="var(--baslik)">A</text><text x="205" y="114" font-size="10" text-anchor="middle" fill="var(--baslik)">E</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Kenarlarının sayısı az olduğu için.</span></button><button type="button" class="mfs-b"><b>B</b><span>Doğru parçalarıyla çizilmediği için.</span></button><button type="button" class="mfs-b"><b>C</b><span>Köşesi bulunmadığı için.</span></button><button type="button" class="mfs-b"><b>D</b><span>Başlangıç ve bitiş noktaları birleşmediği için kapalı değildir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çokgen, kapalı bir şekildir. Burada <span class="m">A</span> ile <span class="m">E</span> noktaları birleşmediğinden şekil açıktır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0062" data-t="1" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Düzlemde doğrular, son doğru ilk doğruyla kesişecek biçimde ardışık olarak kesişerek kapalı bir şekil oluşturacaktır. Bunun için en az kaç doğru gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki doğru kapalı bir şekil oluşturamaz. Üç doğru ardışık kesişince üçgen oluşur; bu en az sayıdır. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0066" data-t="2" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Hiçbir kibrit çöpü ortak kullanılmadan ayrı ayrı <span class="m">4</span> üçgen oluşturulacaktır. Toplam kaç kibrit çöpü gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her üçgenin <span class="m">3</span> kenarı vardır. <span class="m">4 · 3 = 12</span> çöp gerekir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0067" data-t="2" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Dört doğru, son doğru ilk doğruyla kesişecek biçimde ardışık kesişerek kapalı bir şekil oluşturuyor. Oluşan şeklin adı nedir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dörtgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Beşgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Altıgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dört doğru ardışık kesiştiğinde <span class="m">4</span> kesişim noktası, yani <span class="m">4</span> köşe ve <span class="m">4</span> kenar oluşur. Bu şekil dörtgendir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0069" data-t="2" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir bahçenin köşelerine <span class="m">8</span> direk dikilmiştir. Komşu her iki direk bir telle birleştirilerek bahçe çevrilmiştir. Kullanılan tel parçalarının sayısı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bahçe <span class="m">8</span> köşeli bir çokgendir. Çokgende kenar sayısı köşe sayısına eşit olduğundan <span class="m">8</span> tel parçası gerekir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0064" data-t="2" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekildeki çokgenin kaç kenarı vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="120,13 73.1,27.6 73.2,75.7 94.8,117.3 141.7,110 180.4,78.8 162.2,31.3" fill="none" stroke="var(--link)" stroke-width="1.8"/><circle cx="120" cy="13" r="2.2" fill="var(--baslik)"/><circle cx="73.1" cy="27.6" r="2.2" fill="var(--baslik)"/><circle cx="73.2" cy="75.7" r="2.2" fill="var(--baslik)"/><circle cx="94.8" cy="117.3" r="2.2" fill="var(--baslik)"/><circle cx="141.7" cy="110" r="2.2" fill="var(--baslik)"/><circle cx="180.4" cy="78.8" r="2.2" fill="var(--baslik)"/><circle cx="162.2" cy="31.3" r="2.2" fill="var(--baslik)"/><text x="120" y="6.5" font-size="10" text-anchor="middle" fill="var(--baslik)">A</text><text x="65.3" y="24.9" font-size="10" text-anchor="middle" fill="var(--baslik)">B</text><text x="63.5" y="81.4" font-size="10" text-anchor="middle" fill="var(--baslik)">C</text><text x="90.5" y="129.8" font-size="10" text-anchor="middle" fill="var(--baslik)">D</text><text x="146" y="122.6" font-size="10" text-anchor="middle" fill="var(--baslik)">E</text><text x="190.2" y="84.5" font-size="10" text-anchor="middle" fill="var(--baslik)">F</text><text x="170" y="28.6" font-size="10" text-anchor="middle" fill="var(--baslik)">G</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Şekilde <span class="m">A, B, C, D, E, F, G</span> olmak üzere <span class="m">7</span> köşe vardır. Çokgende kenar sayısı köşe sayısına eşit olduğundan <span class="m">7</span> kenar vardır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0078" data-t="2" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Aşağıdakilerden hangisi karenin özelliği DEĞİLDİR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dört kenarı eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Dört açısı da dik açıdır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Karşılıklı kenarları paralel değildir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Dört köşesi vardır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört kenarı eşit, dört açısı dik açıdır ve karşılıklı kenarları paraleldir. Bu yüzden “karşılıklı kenarları paralel değildir” ifadesi yanlıştır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0075" data-t="2" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen kenar uzunluklarına göre hangi türdendir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="60,105 180,105 120,25" fill="none" stroke="var(--link)" stroke-width="1.8"/><text x="84" y="62" font-size="10" text-anchor="end" fill="var(--baslik)">5 cm</text><text x="156" y="62" font-size="10" text-anchor="start" fill="var(--baslik)">5 cm</text><text x="120" y="121" font-size="10" text-anchor="middle" fill="var(--baslik)">6 cm</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>İkizkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dik üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki kenarı <span class="m">5</span> cm olduğundan üçgen ikizkenardır. Üçüncü kenar <span class="m">6</span> cm olduğu için eşkenar değildir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0082" data-t="2" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Çevresi <span class="m">20</span> cm olan bir ikizkenar üçgenin eşit kenarlarından her biri <span class="m">7</span> cm'dir. Üçüncü kenar kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eşit kenarların toplamı <span class="m">7 + 7 = 14</span> cm'dir. Üçüncü kenar <span class="m">20 − 14 = 6</span> cm olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0076" data-t="2" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Aşağıdaki şekilde kenar uzunlukları cm cinsinden verilen üçgenin kenarlarına göre adı nedir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="48,105 192,105 102,25.6" fill="none" stroke="var(--link)" stroke-width="1.8"/><text x="63" y="65.3" font-size="10" text-anchor="end" fill="var(--baslik)">4 cm</text><text x="159" y="65.3" font-size="10" text-anchor="start" fill="var(--baslik)">5 cm</text><text x="120" y="121" font-size="10" text-anchor="middle" fill="var(--baslik)">6 cm</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>İkizkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Dik üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Çeşitkenar üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üç kenarın uzunluğu <span class="m">4,</span> <span class="m">5</span> ve <span class="m">6</span> cm olup hepsi farklıdır. Böyle üçgene çeşitkenar üçgen denir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0083" data-t="2" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Çevresi <span class="m">28</span> cm olan bir karenin bir kenarı kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">56</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört kenarı eşittir. Bir kenar <span class="m">28 ÷ 4 = 7</span> cm'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0181" data-t="3" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Ardışık doğrular, son doğru ilk doğruyu kesecek biçimde kesişerek kapalı bir şekil oluşturuyor. Şeklin kenar, köşe ve açılarının sayısı toplamı <span class="m">21'dir.</span> Kaç doğru kullanılmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kapalı şekilde doğru sayısı kenar sayısına eşittir. Kenar, köşe ve açı sayıları da birbirine eşit olduğundan toplam, kenar sayısının <span class="m">3</span> katıdır. Doğru sayısı <span class="m">21 ÷ 3 = 7'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0182" data-t="3" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kenar sayısı <span class="m">8</span> olan çokgen şeklindeki bir kâğıt, komşu olmayan iki köşesinden geçen düz bir çizgi boyunca kesilerek iki çokgene ayrılıyor. Parçalardan birinin <span class="m">6</span> kenarı varsa diğerinin kaç kenarı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kesik çizgi iki parçanın da bir kenarı olur. Parçaların kenar sayıları toplamı <span class="m">8 + 2 = 10'dur.</span> Diğer parçanın kenar sayısı <span class="m">10 − 6 = 4'tür.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0183" data-t="3" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Aynı uzunlukta <span class="m">17</span> çubuk vardır. Çubuklar kırılmadan, ortak çubuk kullanılmadan ayrı ayrı üçgenler ve dörtgenler yapılıyor. Hiç çubuk artmıyor ve her iki şekilden de en az bir tane yapılıyor. Kaç şekil yapılmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dörtgen sayısını deneyelim. <span class="m">1</span> dörtgen: kalan <span class="m">13</span> çubuk <span class="m">3'erli</span> bölünmez. <span class="m">2</span> dörtgen: kalan <span class="m">9</span> çubukla <span class="m">3</span> üçgen olur. <span class="m">3</span> dörtgen: kalan <span class="m">5,</span> <span class="m">4</span> dörtgen: kalan <span class="m">1;</span> ikisi de olmaz. Toplam <span class="m">2 + 3 = 5</span> şekil. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0184" data-t="3" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir üçgen şeklindeki kâğıdın üç köşesinin her biri düz bir çizgiyle kesilip atılıyor. Kesikler birbirine değmiyor. Kalan çokgenin kaç kenarı vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Üçgenin <span class="m">3</span> kenarı kalır, her kesik de yeni bir kenar olur. Kenar sayısı <span class="m">3 + 3 = 6'dır.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0185" data-t="3" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir kutuda yalnızca üçgen ve dörtgen biçiminde <span class="m">9</span> karton vardır. Kartonların toplam kenar sayısı <span class="m">31'dir.</span> Kutuda kaç tane üçgen vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hepsi üçgen olsaydı <span class="m">9 · 3 = 27</span> kenar olurdu. <span class="m">31 − 27 = 4</span> fazla kenar vardır. Üçgenin yerine dörtgen konunca kenar <span class="m">1</span> artar; <span class="m">4</span> dörtgen vardır. Üçgen sayısı <span class="m">9 − 4 = 5.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0191" data-t="3" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Dört açısı da dik olan bir dörtgenin bir kenarı <span class="m">6</span> cm, çevresi <span class="m">24</span> cm'dir. Bu dörtgen için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Komşu kenarları <span class="m">6</span> cm ve <span class="m">9</span> cm olan bir dikdörtgendir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Komşu kenarları <span class="m">6</span> cm ve <span class="m">12</span> cm olan bir dikdörtgendir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Dört kenarı da <span class="m">6</span> cm olan bir karedir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Komşu kenarları <span class="m">6</span> cm ve <span class="m">8</span> cm olan bir dikdörtgendir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dört açı dik olduğundan dikdörtgendir. Karşılıklı kenarlar eşit olduğundan iki kenarı <span class="m">6</span> cm'dir; bu ikisi <span class="m">12</span> cm eder. Kalan iki kenarın toplamı <span class="m">24 − 12 = 12</span> cm'dir. Her biri <span class="m">6</span> cm olur; dörtgen karedir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0190" data-t="3" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen hem açılarına hem kenarlarına göre nasıl adlandırılır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:232px" viewBox="0 0 160 99.2"><line x1="24" y1="64" x2="136" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><line x1="136" y1="64" x2="80" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="22" x2="24" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="24" cy="64" r="2.2" fill="var(--baslik)"/><circle cx="136" cy="64" r="2.2" fill="var(--baslik)"/><circle cx="80" cy="22" r="2.2" fill="var(--baslik)"/><text x="46.4" y="36" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="113.6" y="36" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="80" y="75.2" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Geniş açılı çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Dar açılı ikizkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Geniş açılı ikizkenar üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dik açılı ikizkenar üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki kenarı <span class="m">5</span> cm olduğundan üçgen ikizkenardır. Tabanın karşısındaki açı dik açıdan büyük görünür; bu açı geniş açıdır. Üçgen geniş açılı ikizkenar üçgendir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0193" data-t="3" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir kenarı <span class="m">6</span> cm olan karenin çevresi, kısa kenarı <span class="m">4</span> cm olan bir dikdörtgenin çevresine eşittir. Dikdörtgenin uzun kenarı kaç cm'dir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin çevresi <span class="m">4 · 6 = 24</span> cm'dir. Dikdörtgenin iki komşu kenarının toplamı <span class="m">24 ÷ 2 = 12</span> cm'dir. Uzun kenar <span class="m">12 − 4 = 8</span> cm olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0192" data-t="3" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki altıgenin çevresi <span class="m">34</span> cm'dir. Üzerinde uzunluğu yazılmayan <span class="m">[EF]</span> kenarı kaç cm'dir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:325px" viewBox="0 0 224.4 158"><line x1="43.6" y1="120" x2="183.6" y2="120" stroke="var(--baslik)" stroke-width="1.5"/><line x1="183.6" y1="120" x2="183.6" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><line x1="183.6" y1="64" x2="127.6" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><line x1="127.6" y1="64" x2="127.6" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="127.6" y1="22" x2="43.6" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="43.6" y1="22" x2="43.6" y2="120" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="43.6" cy="120" r="2.2" fill="var(--baslik)"/><text x="33.6" y="134" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="183.6" cy="120" r="2.2" fill="var(--baslik)"/><text x="193.6" y="134" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="183.6" cy="64" r="2.2" fill="var(--baslik)"/><text x="193.6" y="59" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text><circle cx="127.6" cy="64" r="2.2" fill="var(--baslik)"/><text x="137.6" y="59" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">D</text><circle cx="127.6" cy="22" r="2.2" fill="var(--baslik)"/><text x="137.6" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">E</text><circle cx="43.6" cy="22" r="2.2" fill="var(--baslik)"/><text x="33.6" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">F</text><text x="113.6" y="134" font-size="11" text-anchor="middle" fill="var(--baslik)">10 cm</text><text x="200.4" y="92" font-size="11" text-anchor="middle" fill="var(--baslik)">4 cm</text><text x="161.2" y="76.6" font-size="11" text-anchor="middle" fill="var(--baslik)">4 cm</text><text x="112.2" y="43" font-size="11" text-anchor="middle" fill="var(--baslik)">3 cm</text><text x="24" y="71" font-size="11" text-anchor="middle" fill="var(--baslik)">7 cm</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">28</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yazılı kenarların toplamı <span class="m uz">10 + 4 + 4 + 3 + 7 = 28</span> cm'dir. Çevre <span class="m">34</span> cm olduğundan <span class="m">[EF] = 34 − 28 = 6</span> cm'dir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0194" data-t="3" data-c="0">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Aşağıdaki ifadelerden hangisi YANLIŞTIR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Her dikdörtgen bir karedir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Her karenin dört kenarı eşit uzunluktadır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Her dikdörtgenin karşılıklı kenarları eşittir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Her kare bir dikdörtgendir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört açısı diktir; bu yüzden her kare bir dikdörtgendir. Ama dikdörtgenin komşu kenarları farklı olabilir. Bu durumda dikdörtgen kare olmaz. Yanlış ifade: Her dikdörtgen bir karedir. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Zor</span></h3>
+<section class="mfs-q" id="s5-0776" data-t="4" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekildeki çokgende <span class="m">A</span> köşesinden çizilebilen bütün köşegenler çizilirse çokgen kaç üçgene ayrılır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:327px" viewBox="0 0 225.5 219"><line x1="112.8" y1="22" x2="41.6" y2="56.3" stroke="var(--baslik)" stroke-width="1.5"/><line x1="41.6" y1="56.3" x2="24" y2="133.3" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="133.3" x2="73.3" y2="195" stroke="var(--baslik)" stroke-width="1.5"/><line x1="73.3" y1="195" x2="152.2" y2="195" stroke="var(--baslik)" stroke-width="1.5"/><line x1="152.2" y1="195" x2="201.5" y2="133.3" stroke="var(--baslik)" stroke-width="1.5"/><line x1="201.5" y1="133.3" x2="183.9" y2="56.3" stroke="var(--baslik)" stroke-width="1.5"/><line x1="183.9" y1="56.3" x2="112.8" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="112.8" cy="22" r="2.2" fill="var(--baslik)"/><text x="122.8" y="17" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">A</text><circle cx="41.6" cy="56.3" r="2.2" fill="var(--baslik)"/><text x="31.6" y="51.3" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">B</text><circle cx="24" cy="133.3" r="2.2" fill="var(--baslik)"/><text x="14" y="147.3" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">C</text><circle cx="73.3" cy="195" r="2.2" fill="var(--baslik)"/><text x="63.3" y="209" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">D</text><circle cx="152.2" cy="195" r="2.2" fill="var(--baslik)"/><text x="162.2" y="209" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">E</text><circle cx="201.5" cy="133.3" r="2.2" fill="var(--baslik)"/><text x="211.5" y="147.3" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">F</text><circle cx="183.9" cy="56.3" r="2.2" fill="var(--baslik)"/><text x="193.9" y="51.3" font-size="13" text-anchor="middle" fill="var(--baslik)" font-weight="bold">G</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">A'dan,</span> kendisine ve iki komşu köşeye köşegen çizilemez; <span class="m">4</span> köşegen çizilir. <span class="m">4</span> köşegen çokgeni <span class="m">5</span> üçgene ayırır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0777" data-t="4" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kareli zeminde <span class="m">[AB]</span> çizilmiştir. Üçüncü köşe olarak hangi nokta seçilirse <span class="m">A,</span> <span class="m">B</span> ve bu nokta, hem ikizkenar hem de dar açılı bir üçgenin köşeleri olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:362px" viewBox="0 0 250 196"><line x1="10" y1="186" x2="10" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="208" y1="186" x2="208" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="230" y1="186" x2="230" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="186" x2="230" y2="186" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="164" x2="230" y2="164" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="142" x2="230" y2="142" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="120" x2="230" y2="120" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="98" x2="230" y2="98" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="76" x2="230" y2="76" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="54" x2="230" y2="54" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="32" x2="230" y2="32" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="10" x2="230" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="164" x2="186" y2="164" stroke="var(--baslik)" stroke-width="2"/><circle cx="54" cy="164" r="3.2" fill="var(--baslik)"/><text x="59" y="159" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">A</text><circle cx="186" cy="164" r="3.2" fill="var(--baslik)"/><text x="191" y="159" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">B</text><circle cx="120" cy="54" r="3.2" fill="var(--baslik)"/><text x="125" y="49" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">K</text><circle cx="54" cy="32" r="3.2" fill="var(--baslik)"/><text x="59" y="27" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">L</text><circle cx="186" cy="76" r="3.2" fill="var(--baslik)"/><text x="191" y="71" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">M</text><circle cx="98" cy="98" r="3.2" fill="var(--baslik)"/><text x="103" y="93" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">N</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">N</span> noktası</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">K</span> noktası</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">L</span> noktası</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">M</span> noktası</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">K,</span> <span class="m">[AB]'nin</span> ortasının tam üstündedir; <span class="m">A</span> ve <span class="m">B'ye</span> uzaklıkları eşittir ve üç açı da dardır. <span class="m">L</span> ve <span class="m">M</span> seçilirse dik açı oluşur, <span class="m">N</span> seçilirse kenarlar farklı olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0068" data-t="4" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Şekilde bir kare ile bir üçgen, bir kenarları üst üste gelecek biçimde birleştirilmiştir. Kesikli çizgi silinirse oluşan çokgenin kaç kenarı olur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="90,52 150,52 150,112 90,112" fill="none" stroke="var(--link)" stroke-width="1.8"/><polyline points="90,52 120,14 150,52" fill="none" stroke="var(--link)" stroke-width="1.8"/><line x1="90" y1="52" x2="150" y2="52" stroke="#FF8A1F" stroke-width="1.5" stroke-dasharray="4 3"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kare ve üçgenin toplam kenarı <span class="m">4 + 3 = 7'dir.</span> Ortak kenar iki şekilden de çıkınca <span class="m">7 − 2 = 5</span> kenar kalır; oluşan çokgen beşgendir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0070" data-t="4" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekilde bir karenin iki köşegeni çizilmiştir. Şekilde toplam kaç tane üçgen vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="70,15 170,15 170,115 70,115" fill="none" stroke="var(--link)" stroke-width="1.8"/><line x1="70" y1="15" x2="170" y2="115" stroke="var(--link)" stroke-width="1.6"/><line x1="170" y1="15" x2="70" y2="115" stroke="var(--link)" stroke-width="1.6"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Küçük üçgenler <span class="m">4</span> tanedir. Yan yana iki küçük üçgenin birleşmesiyle oluşan büyük üçgenler de <span class="m">4</span> tanedir. Toplam <span class="m">4 + 4 = 8</span> üçgen vardır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0080" data-t="4" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Şekildeki üçgenin bir açısı dik açıdır ve dik açıyı oluşturan kenarlar <span class="m">4</span> cm uzunluğundadır. Bu üçgen hem açılarına hem de kenarlarına göre nasıl adlandırılır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 130"><polygon points="70,110 182,110 70,-2" fill="none" stroke="var(--link)" stroke-width="1.8"/><polyline points="79,110 79,101 70,101" fill="none" stroke="#FF8A1F" stroke-width="1.4"/><text x="60" y="57" font-size="10" text-anchor="end" fill="var(--baslik)">4 cm</text><text x="126" y="126" font-size="10" text-anchor="middle" fill="var(--baslik)">4 cm</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Dar açılı ve eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Dik ve çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Geniş açılı ve ikizkenar üçgen</span></button><button type="button" class="mfs-b"><b>D</b><span>Dik ve ikizkenar üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir açısı <span class="m">90°</span> olduğundan dik üçgendir. İki kenarı <span class="m">4</span> cm olduğundan ikizkenardır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0079" data-t="4" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Aşağıdaki ifadelerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Her kare, aynı zamanda bir dikdörtgendir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Her dikdörtgen bir karedir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Dikdörtgenin dört kenarı da eşittir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Karenin açıları dik açı değildir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin dört açısı diktir ve karşılıklı kenarları eşittir; dikdörtgenin özelliklerini taşır. Ama dikdörtgenin komşu kenarları farklı olabileceğinden her dikdörtgen kare değildir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0186" data-t="4" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekilde bir üçgenin tepe noktasından, karşı kenarın üzerindeki üç noktaya doğru parçaları çizilmiştir. Şekilde kaç tane üçgen vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:374px" viewBox="0 0 258 158"><line x1="24" y1="134" x2="234" y2="134" stroke="var(--baslik)" stroke-width="1.5"/><line x1="24" y1="134" x2="108" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="234" y1="134" x2="108" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="134" x2="108" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="136" y1="134" x2="108" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="178" y1="134" x2="108" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><circle cx="24" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="80" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="136" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="178" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="234" cy="134" r="2.2" fill="var(--baslik)"/><circle cx="108" cy="22" r="2.2" fill="var(--baslik)"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her üçgen, tepe noktası ile tabandaki iki noktadan oluşur. Tabanda <span class="m">5</span> nokta vardır. İki nokta seçimleri: <span class="m">4 + 3 + 2 + 1 = 10.</span> Şekilde <span class="m">10</span> üçgen vardır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0084" data-t="4" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Deniz, “Kenar uzunlukları <span class="m">5</span> cm, <span class="m">5</span> cm ve <span class="m">8</span> cm olan üçgen eşkenar üçgendir.” diyor. Deniz'in hatası nedir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgenin kenarları farklı uzunlukta olur.</span></button><button type="button" class="mfs-b"><b>B</b><span>Eşkenar üçgenin üç kenarı da eşit olmalıdır; bu üçgen ikizkenardır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Üçgenin kenarları cm ile ölçülemez.</span></button><button type="button" class="mfs-b"><b>D</b><span>Hata yoktur; bu üçgen eşkenardır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eşkenar üçgenin üç kenarı eşittir. Bu üçgende yalnızca iki kenar eşit olduğundan ikizkenar üçgendir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0195" data-t="4" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Kareli zeminde <span class="m">A,</span> <span class="m">B</span> ve <span class="m">C</span> köşeleri verilen <span class="m">ABCD</span> dikdörtgeninin dördüncü köşesi olan <span class="m">D,</span> şekilde işaretli noktalardan hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 196"><line x1="10" y1="186" x2="10" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="32" y1="186" x2="32" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="54" y1="186" x2="54" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="186" x2="76" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="98" y1="186" x2="98" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="120" y1="186" x2="120" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="142" y1="186" x2="142" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="164" y1="186" x2="164" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="186" y1="186" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="186" x2="186" y2="186" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--metin2)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--metin2)" stroke-width="0.4"/><line x1="76" y1="164" x2="120" y2="142" stroke="var(--baslik)" stroke-width="2"/><text x="128" y="152" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><line x1="120" y1="142" x2="76" y2="54" stroke="var(--baslik)" stroke-width="2"/><text x="84" y="64" font-size="13" text-anchor="start" fill="var(--baslik)" font-weight="bold"></text><circle cx="76" cy="164" r="3.2" fill="var(--baslik)"/><text x="81" y="159" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">A</text><circle cx="120" cy="142" r="3.2" fill="var(--baslik)"/><text x="125" y="137" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">B</text><circle cx="76" cy="54" r="3.2" fill="var(--baslik)"/><text x="81" y="49" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">C</text><circle cx="32" cy="76" r="3.2" fill="var(--baslik)"/><text x="37" y="71" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">M</text><circle cx="120" cy="32" r="3.2" fill="var(--baslik)"/><text x="125" y="27" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">K</text><circle cx="54" cy="98" r="3.2" fill="var(--baslik)"/><text x="59" y="93" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">L</text><circle cx="32" cy="54" r="3.2" fill="var(--baslik)"/><text x="37" y="49" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">N</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">K</span> noktası</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">L</span> noktası</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">N</span> noktası</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">M</span> noktası</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">A'dan</span> <span class="m">B'ye</span> <span class="m">2</span> sağa, <span class="m">1</span> yukarı gidilir. Karşı kenar da aynı yönde olmalıdır; <span class="m">D'den</span> <span class="m">C'ye</span> de <span class="m">2</span> sağa, <span class="m">1</span> yukarı gidilmelidir. <span class="m">C'den</span> <span class="m">2</span> sola, <span class="m">1</span> aşağı gelince <span class="m">D</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0196" data-t="4" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir üçgenin kenar uzunlukları cm cinsinden ardışık üç tek doğal sayıdır. Üçgenin çevresi <span class="m">45</span> cm'dir. Bu üçgen kenarlarına göre hangi türdendir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Eşkenar üçgen</span></button><button type="button" class="mfs-b"><b>B</b><span>Çeşitkenar üçgen</span></button><button type="button" class="mfs-b"><b>C</b><span>Belirlenemez</span></button><button type="button" class="mfs-b"><b>D</b><span>İkizkenar üçgen</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ardışık üç tek sayıda ortadaki sayı, toplamın <span class="m">3'e</span> bölümüdür: <span class="m">45 ÷ 3 = 15.</span> Kenarlar <span class="m">13,</span> <span class="m">15</span> ve <span class="m">17</span> cm'dir (<span class="m">13 + 15 + 17 = 45).</span> Üç kenar da farklıdır; üçgen çeşitkenardır. <strong>Cevap: B</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">48 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/5-sinif-geometrik-sekiller-isindan.html">geometrik şekiller konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/5-sinif-matematik.html">5. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
