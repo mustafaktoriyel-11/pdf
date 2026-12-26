@@ -68,6 +68,7 @@ def sayfa(p, L):
     url = f"{SITE}k/{p['id']}/"
     kan = kanonik(p, url)
     baslik = p['baslik'] if not p.get('sinav') in KONU else f"{p['sinav']} {p['baslik']}"
+    if p.get('tur') == 'Deneme': baslik = p['baslik']      # başlıkta sınav adı zaten var
     sbaslik = f"{baslik} ({ogretim_yili(p)})" if p.get('sinif') else baslik      # <title>/og:title
     il = by.get(p.get('ilgili'))
     grup = [q for q in L if q['sinav'] == p['sinav'] and q['id'] != p['id']]
@@ -137,7 +138,7 @@ def sayfa(p, L):
       </div>
       {f'<p class="tanit-il"><a href="../{e(il["id"])}/">{"Bu konunun özeti" if il["tur"]=="Konu özeti" else "Bu konunun testi"}: {e(il["baslik"])} →</a></p>' if il else ''}
       {f'<p class="tanit-il"><a href="../{sinav_kim(p)}/">Bu sınavın tüm dosyaları (konu özeti + test) →</a></p>' if sinav_kim(p) else ''}
-      {f'<p class="tanit-il"><a href="{BLOG}{e(p["yazi"])}">Konu yazısını sitede oku →</a></p>' if p.get('yazi') else ''}
+      {f'<p class="tanit-il"><a href="{BLOG}{e(p["yazi"])}">{"Optik form ve çözümler" if p.get("tur")=="Deneme" else "Konu yazısını sitede oku"} →</a></p>' if p.get('yazi') else ''}
     </div>
   </div>
   {f'<section class="tanit-bol"><h2>Bu PDF&#39;te neler var?</h2><ul>{bol}</ul></section>' if bol else ''}
