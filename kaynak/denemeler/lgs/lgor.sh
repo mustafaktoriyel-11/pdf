@@ -1,0 +1,1 @@
+python3 -W ignore l$1.py && rm -f /tmp/l$1-*.png && pdftoppm -r 62 -png "LGS Matematik Denemesi $1.pdf" /tmp/l$1 && montage /tmp/l$1-0[1-6].png -tile 3x -geometry +4+4 -background '#888' /tmp/L$1a.png && montage /tmp/l$1-0[7-9].png /tmp/l$1-1*.png -tile 4x -geometry +4+4 -background '#888' /tmp/L$1b.png
