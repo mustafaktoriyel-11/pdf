@@ -3,7 +3,7 @@
 var TABAN='https://pdf.mustafaktoriyel.com/kitaplik/';
 /* kısa sesler: yalnız dokununca çalar; çalamazsa sayfa aynen işler */
 var ses=null,ham={},cozulen={};
-['ac','kapak','kapa'].forEach(function(ad){if(window.fetch)ham[ad]=fetch(TABAN+ad+'.mp3').then(function(r){return r.ok?r.arrayBuffer():null}).catch(function(){return null});});
+['ac','kapak','kapa'].forEach(function(ad){if(window.fetch)ham[ad]=fetch(TABAN+ad+'.mp3?v=2').then(function(r){return r.ok?r.arrayBuffer():null}).catch(function(){return null});});
 function cal(ad,gecikme){
  try{var C=window.AudioContext||window.webkitAudioContext;if(!C||!ham[ad])return;if(!ses)ses=new C();if(ses.state!=='running')ses.resume();
   var an=ses.currentTime+(gecikme||0);
