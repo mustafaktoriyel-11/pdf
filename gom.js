@@ -5,10 +5,10 @@
   'use strict';
   var TABAN='https://pdf.mustafaktoriyel.com/';
   var liste=null,bekleyen=null;
-  var CSS='.mf-pdf-kart{--a:#FAFBFF;--k:#DCE2FF;--y:#1B2147;--y2:#4A5280;--b:#EEF1FD;font-family:Roboto,system-ui,-apple-system,sans-serif;background:var(--a);color:var(--y);border:1.5px solid var(--k);border-radius:18px;margin:18px 0;overflow:hidden;box-shadow:0 2px 10px rgba(20,27,63,.08);line-height:1.4}'
+  var CSS='.mf-pdf-kart{--a:#FAFBFF;--k:#DCE2FF;--y:#1B2147;--y2:#4A5280;--b:#EEF1FD;font-family:Roboto,system-ui,-apple-system,sans-serif;background:var(--a);color:var(--y);border:1.5px solid var(--k);border-radius:16px;margin:18px 0;overflow:hidden;box-shadow:0 2px 10px rgba(20,27,63,.08);line-height:1.4}'
   +'html.mf-gece .mf-pdf-kart{--a:#1A2150;--k:#2A3370;--y:#E6EAFB;--y2:#A9B2DA;--b:#222B66}'
   +'.mf-pdf-ust{display:flex;gap:14px;padding:14px;align-items:stretch}'
-  +'.mf-pdf-kapak{align-self:flex-start;width:96px;aspect-ratio:497/702;border-radius:10px;object-fit:cover;flex:none;background:var(--b);box-shadow:0 1px 6px rgba(20,27,63,.2)}'
+  +'.mf-pdf-kapak{align-self:flex-start;width:96px;aspect-ratio:497/702;border-radius:12px;object-fit:cover;flex:none;background:var(--b);box-shadow:0 1px 6px rgba(20,27,63,.2)}'
   +'.mf-pdf-bilgi{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}'
   +'.mf-pdf-tur{align-self:flex-start;font-size:12px;font-weight:700;color:#C45E07;background:rgba(255,138,31,.14);padding:2px 10px;border-radius:999px}'
   +'html.mf-gece .mf-pdf-tur{color:#FFA855}'

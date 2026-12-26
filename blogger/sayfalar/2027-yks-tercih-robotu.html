@@ -1,0 +1,88 @@
+<style>
+.tr-r{font-family:inherit;color:#222;line-height:1.5}
+.tr-r .tr-giris{margin:0 0 14px}
+.tr-kart{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:16px;padding:14px;margin:0 0 14px}
+.tr-satir{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:0 0 10px}
+.tr-alan{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#555;flex:1;min-width:130px}
+.tr-alan input,.tr-alan select{border:1px solid #C9D2F5;border-radius:12px;padding:9px 10px;font-size:16px;background:#fff;color:#222;width:100%;box-sizing:border-box}
+.tr-turler{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0}
+.tr-turler label{white-space:nowrap;display:flex;align-items:center;gap:5px;font-size:14px;background:#fff;border:1px solid #DCE2FF;border-radius:999px;padding:5px 11px;cursor:pointer}
+.tr-btn{width:100%;border:0;border-radius:999px;padding:13px;font-size:16px;font-weight:700;background:#1E3BD6;color:#fff;cursor:pointer;margin-top:6px}
+.tr-btn:disabled{opacity:.6}
+.tr-sekme{display:flex;gap:6px;margin:0 0 12px}
+.tr-sekme button{flex:1;border:0;border-radius:12px;padding:9px 4px;font-weight:700;font-size:14px;cursor:pointer;background:#EEF1FA;color:#555}
+.tr-sekme button small{display:block;font-weight:400;font-size:12px}
+.tr-sekme button.aktif.u{background:#1FA463;color:#fff}
+.tr-sekme button.aktif.s{background:#FF8A1F;color:#fff}
+.tr-sekme button.aktif.h{background:#1E3BD6;color:#fff}
+.tr-liste{display:flex;flex-direction:column;gap:10px}
+.tr-p{background:#fff;border:1px solid #E3E7FA;border-left:5px solid #1FA463;border-radius:12px;padding:11px 13px}
+.tr-p.s{border-left-color:#FF8A1F}.tr-p.h{border-left-color:#1E3BD6}
+.tr-p b{display:block;font-size:15px}
+.tr-p .tr-uni{font-size:13px;color:#555}
+.tr-p .tr-bil{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#7A8099;margin-top:6px}
+.tr-p .tr-bil a{color:#1E3BD6}
+.tr-fark{font-weight:700}
+.tr-daha{width:100%;border:1px dashed #B8C5FF;background:none;color:#1E3BD6;border-radius:12px;padding:10px;font-weight:600;cursor:pointer;margin-top:10px}
+.tr-durum{font-size:14px;color:#555;margin:0 0 10px}
+.tr-not{font-size:13px;color:#7A8099;border-left:4px solid #FF8A1F;background:#FFF6EC;padding:10px 12px;border-radius:6px;margin-top:16px}
+.tr-gizli{display:none!important}
+html.mf-gece .tr-r{color:#D3D9EE}
+html.mf-gece .tr-kart{background:#1A2142;border-color:#2F3970}
+html.mf-gece .tr-alan{color:#AEB6D3}
+html.mf-gece .tr-alan input,html.mf-gece .tr-alan select{background:#232B52;border-color:#3A4BA0;color:#fff}
+html.mf-gece .tr-turler label{background:#232B52;border-color:#2F3970}
+html.mf-gece .tr-sekme button{background:#232B52;color:#AEB6D3}
+html.mf-gece .tr-p{background:#1A2142;border-color:#2F3970}
+html.mf-gece .tr-p .tr-uni{color:#AEB6D3}
+html.mf-gece .tr-p .tr-bil a{color:#9FB2FF}
+html.mf-gece .tr-not{background:#2A2120}
+html.mf-gece .tr-durum{color:#AEB6D3}
+</style>
+
+<div class="tr-r" id="tr-r">
+<p class="tr-giris">Tahmini yerleştirme puanını gir; robot, <b>2026 YKS taban puanlarına</b> göre bölümleri <b>Ulaşılabilir</b>, <b>Sınırda</b> ve <b>Hedef</b> olarak listelesin. Puanını bilmiyorsan önce <a href="/p/yks-puan-hesaplama.html">Net &amp; Puan Hesaplama</a> sayfasını kullan.</p>
+
+<div class="tr-kart">
+<div class="tr-satir">
+<label class="tr-alan">Puan türü
+<select id="tr-tur">
+<option value="1">Sayısal (SAY)</option>
+<option value="2">Eşit Ağırlık (EA)</option>
+<option value="3">Sözel (SÖZ)</option>
+<option value="4">Dil (DİL)</option>
+<option value="0">TYT (Önlisans)</option>
+</select></label>
+<label class="tr-alan">Yerleştirme puanın (OBP dahil)
+<input type="number" id="tr-puan" inputmode="decimal" step="0.01" min="100" max="560" placeholder="ör. 412.5"></label>
+</div>
+<div class="tr-satir">
+<label class="tr-alan">Bölüm, üniversite veya şehir ara (isteğe bağlı)
+<input type="search" id="tr-ara" placeholder="ör. bilgisayar, hukuk, ankara"></label>
+</div>
+<div class="tr-alan">Üniversite türü
+<div class="tr-turler">
+<label><input type="checkbox" class="tr-ut" value="0" checked> Devlet</label>
+<label><input type="checkbox" class="tr-ut" value="1" checked> Vakıf</label>
+<label><input type="checkbox" class="tr-ut" value="2"> KKTC</label>
+<label><input type="checkbox" class="tr-ut" value="3"> Yurt dışı</label>
+</div></div>
+<button type="button" class="tr-btn" id="tr-bul" disabled>Veriler yükleniyor…</button>
+</div>
+
+<div id="tr-sonuc" class="tr-gizli">
+<p class="tr-durum" id="tr-durum"></p>
+<div class="tr-sekme">
+<button type="button" class="u aktif" data-g="u">Ulaşılabilir<small id="tr-n-u">0</small></button>
+<button type="button" class="s" data-g="s">Sınırda<small id="tr-n-s">0</small></button>
+<button type="button" class="h" data-g="h">Hedef<small id="tr-n-h">0</small></button>
+</div>
+<div class="tr-liste" id="tr-liste"></div>
+<button type="button" class="tr-daha tr-gizli" id="tr-daha">Daha fazla göster</button>
+</div>
+
+<p class="tr-not"><b>Önemli:</b> Sonuçlar <b>tahminidir</b>. Robot, girdiğin puanı 2026 YKS'de her programa yerleşen son adayın puanıyla (taban puan) karşılaştırır; aynı yıl içinde puan sıralaması başarı sıralamasıyla aynı sonucu verir. 2027'de sınavın zorluğu, kontenjanlar ve tercih eğilimleri değişeceği için taban puanlar ve başarı sıraları da değişecektir. <b>Ulaşılabilir:</b> puanın geçen yılki tabanın en az 10 puan üstünde. <b>Sınırda:</b> tabanın ±10 puan çevresinde. <b>Hedef:</b> tabanın 10–30 puan altında. Kesin tercih kararı için ÖSYM kılavuzunu ve YÖK Atlas'ı mutlaka kontrol et. Veri kaynağı: ÖSYM 2026-YKS Tablo 3 ve Tablo 4.</p>
+</div>
+
+
+<script>eval(atob("CihmdW5jdGlvbigpewogIHZhciBrb2s9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLXInKTtpZigha29rKXJldHVybjsKICB2YXIgVD17ImVza2kiOiAiVGFyYXlcdTAxMzFjXHUwMTMxbiBidSBhcmFjXHUwMTMxIGRlc3Rla2xlbWl5b3IsIGxcdTAwZmN0ZmVuIGdcdTAwZmNuY2VsbGUuIiwgImJ1bCI6ICJUZXJjaWhsZXJpIEJ1bCIsICJoYXRhIjogIlZlcmlsZXIgeVx1MDBmY2tsZW5lbWVkaSwgc2F5ZmF5XHUwMTMxIHllbmlsZS4iLCAicHVhbkdpciI6ICJMXHUwMGZjdGZlbiAxMDAgaWxlIDU2MCBhcmFzXHUwMTMxbmRhIGJpciBwdWFuIGdpci4iLCAiZHVydW0iOiAie3R9IHB1YW5cdTAxMzFuIHtwfSBpXHUwMGU3aW4gMjAyNiB0YWJhbiBwdWFubGFyXHUwMTMxbmEgZ1x1MDBmNnJlIHNvbnVcdTAwZTdsYXI6IiwgInR1cmxlciI6IFsiVFlUIiwgIlNheVx1MDEzMXNhbCIsICJFXHUwMTVmaXQgQVx1MDExZlx1MDEzMXJsXHUwMTMxayIsICJTXHUwMGY2emVsIiwgIkRpbCJdLCAiYm9zIjogImdlXHUwMGU3ZW4geVx1MDEzMWwgYm9cdTAxNWYga29udGVuamFuIGthbGRcdTAxMzEiLCAidGFiYW4iOiAiMjAyNiB0YWJhbiIsICJrb250IjogIktvbnRlbmphbiIsICJ5b2siOiAiQnUgYXJhbFx1MDEzMWt0YSBwcm9ncmFtIGJ1bHVuYW1hZFx1MDEzMS4gRmlsdHJlbGVyaSBkZVx1MDExZmlcdTAxNWZ0aXJtZXlpIGRlbmUuIiwgImF0bGFzIjogIllcdTAwZDZLIEF0bGFzIFx1MjE5MiJ9OwogIHZhciBWRVJJPW51bGwsTElTVEU9e3U6W10sczpbXSxoOltdfSxBS1RJRj0ndScsR09TVEVSPTQwOwogIHZhciBidG49ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLWJ1bCcpOwogIGZ1bmN0aW9uIG5vcm0ocyl7cmV0dXJuIChzfHwnJykudG9Mb2NhbGVMb3dlckNhc2UoJ3RyJykucmVwbGFjZSgvXHUwMTMxL2csJ2knKS5yZXBsYWNlKC9cdTAxMWYvZywnZycpLnJlcGxhY2UoL1x1MDBmYy9nLCd1JykucmVwbGFjZSgvXHUwMTVmL2csJ3MnKS5yZXBsYWNlKC9cdTAwZjYvZywnbycpLnJlcGxhY2UoL1x1MDBlNy9nLCdjJykucmVwbGFjZSgvW1x1MDBlMlx1MDBlMF0vZywnYScpLnJlcGxhY2UoL1x1MDBlZS9nLCdpJykucmVwbGFjZSgvXHUwMGZiL2csJ3UnKS5yZXBsYWNlKC9cdTAzMDcvZywnJyk7fQogIGZ1bmN0aW9uIGtlbChzKXtyZXR1cm4gbm9ybShzKS5zcGxpdCgvW15hLXowLTldKy8pLmZpbHRlcihCb29sZWFuKTt9CiAgZnVuY3Rpb24gYmFzKHQsdyl7Zm9yKHZhciBpPTA7aTx0Lmxlbmd0aDtpKyspaWYodFtpXS5sYXN0SW5kZXhPZih3LDApPT09MClyZXR1cm4gdHJ1ZTtyZXR1cm4gZmFsc2U7fQogIHZhciBLQVlOQUs9WydodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvbXVzdGFmYWt0b3JpeWVsLTExL3NpdGUtdmVyaUBtYWluL3RlcmNpaC12ZXJpLTIwMjYuanNvbicsJ2h0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9tdXN0YWZha3Rvcml5ZWwtMTEvc2l0ZS12ZXJpL21haW4vdGVyY2loLXZlcmktMjAyNi5qc29uJ107CiAgZnVuY3Rpb24geXVrbGUoaSl7CiAgICBpPWl8fDA7CiAgICBmZXRjaChLQVlOQUtbaV0pLnRoZW4oZnVuY3Rpb24ocil7aWYoIXIub2spdGhyb3cgMDtyZXR1cm4gci5qc29uKCk7fSkudGhlbihmdW5jdGlvbih2KXsKICAgICAgVkVSST12OwogICAgICBWRVJJLnVuPVZFUkkudS5tYXAoZnVuY3Rpb24odSxrKXtyZXR1cm4ga2VsKHUrJyAnKygoVkVSSS51cyYmVkVSSS51c1trXSl8fCcnKSk7fSk7VkVSSS5wbj1WRVJJLnAubWFwKGtlbCk7CiAgICAgIGJ0bi5kaXNhYmxlZD1mYWxzZTtidG4udGV4dENvbnRlbnQ9VC5idWw7CiAgICAgIHBhcmFtZXRyZSgpOwogICAgfSkuY2F0Y2goZnVuY3Rpb24oKXtpZihpKzEgaW4gS0FZTkFLKXl1a2xlKGkrMSk7ZWxzZSBidG4udGV4dENvbnRlbnQ9VC5oYXRhO30pOwogIH0KICB2YXIgUEFSQU09e307CiAgZnVuY3Rpb24gcGFyYW1ldHJlKCl7CiAgICB2YXIgcT1uZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCksYW5haD1bJ3R5dCcsJ3NheScsJ2VhJywnc296JywnZGlsJ10sc2lyYT1bMSwyLDMsNCwwXTsKICAgIGZvcih2YXIgaT0wO2k8YW5haC5sZW5ndGg7aSsrKXt2YXIgdj1wYXJzZUZsb2F0KHEuZ2V0KGFuYWhbaV0pKTtpZighaXNOYU4odikpUEFSQU1baV09djt9CiAgICB2YXIgdHVyPXEuZ2V0KCd0dXInKTsKICAgIHZhciBzZWNpbGVuPSh0dXIhPW51bGwmJlBBUkFNWyt0dXJdIT1udWxsKT8rdHVyOm51bGw7CiAgICBpZihzZWNpbGVuPT1udWxsKWZvcih2YXIgaj0wO2o8c2lyYS5sZW5ndGg7aisrKWlmKFBBUkFNW3NpcmFbal1dIT1udWxsKXtzZWNpbGVuPXNpcmFbal07YnJlYWs7fQogICAgaWYoc2VjaWxlbiE9bnVsbCl7ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLXR1cicpLnZhbHVlPVN0cmluZyhzZWNpbGVuKTtkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItcHVhbicpLnZhbHVlPVBBUkFNW3NlY2lsZW5dO2J1bCgpO30KICB9CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLXR1cicpLmFkZEV2ZW50TGlzdGVuZXIoJ2NoYW5nZScsZnVuY3Rpb24oKXt2YXIgdj1QQVJBTVsrdGhpcy52YWx1ZV07aWYodiE9bnVsbClkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItcHVhbicpLnZhbHVlPXY7fSk7CiAgZnVuY3Rpb24gYnVsKCl7CiAgICBpZighVkVSSSlyZXR1cm47CiAgICB2YXIgdHVyPStkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItdHVyJykudmFsdWU7CiAgICB2YXIgcHVhbj1wYXJzZUZsb2F0KChkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItcHVhbicpLnZhbHVlfHwnJykucmVwbGFjZSgnLCcsJy4nKSk7CiAgICBpZihpc05hTihwdWFuKXx8cHVhbjwxMDB8fHB1YW4+NTYwKXthbGVydChULnB1YW5HaXIpO3JldHVybjt9CiAgICB2YXIgYXJhPWtlbChkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItYXJhJykudmFsdWUpOwogICAgdmFyIHV0PXt9LGNiPWtvay5xdWVyeVNlbGVjdG9yQWxsKCcudHItdXQnKTtmb3IodmFyIGM9MDtjPGNiLmxlbmd0aDtjKyspaWYoY2JbY10uY2hlY2tlZCl7dXRbK2NiW2NdLnZhbHVlXT0xO2lmKCtjYltjXS52YWx1ZT09PTMpdXRbNF09MTt9CiAgICBMSVNURT17dTpbXSxzOltdLGg6W119OwogICAgdmFyIGQ9VkVSSS5kOwogICAgZm9yKHZhciBpPTA7aTxkLmxlbmd0aDtpKyspewogICAgICB2YXIgcj1kW2ldO2lmKHJbNF0hPT10dXJ8fCFyWzddKWNvbnRpbnVlOwogICAgICBpZighdXRbVkVSSS51dFtyWzFdXV0pY29udGludWU7CiAgICAgIGlmKGFyYS5sZW5ndGgpe3ZhciBvaz10cnVlO2Zvcih2YXIgYT0wO2E8YXJhLmxlbmd0aDthKyspaWYoIWJhcyhWRVJJLnBuW3JbM11dLGFyYVthXSkmJiFiYXMoVkVSSS51bltyWzFdXSxhcmFbYV0pKXtvaz1mYWxzZTticmVhazt9aWYoIW9rKWNvbnRpbnVlO30KICAgICAgdmFyIHRhYmFuPXJbN10vMTAwLGZhcms9cHVhbi10YWJhbixnPW51bGw7CiAgICAgIGlmKGZhcms+PTEwKWc9J3UnO2Vsc2UgaWYoZmFyaz49LTEwKWc9J3MnO2Vsc2UgaWYoZmFyaz49LTMwKWc9J2gnOwogICAgICBpZihnKUxJU1RFW2ddLnB1c2goW3RhYmFuLGZhcmsscl0pOwogICAgfQogICAgZm9yKHZhciBrIGluIExJU1RFKUxJU1RFW2tdLnNvcnQoZnVuY3Rpb24oeCx5KXtyZXR1cm4geVswXS14WzBdO30pOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLW4tdScpLnRleHRDb250ZW50PUxJU1RFLnUubGVuZ3RoOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLW4tcycpLnRleHRDb250ZW50PUxJU1RFLnMubGVuZ3RoOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLW4taCcpLnRleHRDb250ZW50PUxJU1RFLmgubGVuZ3RoOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLWR1cnVtJykudGV4dENvbnRlbnQ9VC5kdXJ1bS5yZXBsYWNlKCd7cH0nLHB1YW4udG9GaXhlZCgyKSkucmVwbGFjZSgne3R9JyxULnR1cmxlclt0dXJdKTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0ci1zb251YycpLmNsYXNzTGlzdC5yZW1vdmUoJ3RyLWdpemxpJyk7CiAgICBzZWMoTElTVEUudS5sZW5ndGg/J3UnOihMSVNURS5zLmxlbmd0aD8ncyc6J2gnKSk7CiAgfQogIGZ1bmN0aW9uIGVzYyhzKXtyZXR1cm4gU3RyaW5nKHMpLnJlcGxhY2UoL1smPD4iXS9nLGZ1bmN0aW9uKGMpe3JldHVybiB7JyYnOicmYW1wOycsJzwnOicmbHQ7JywnPic6JyZndDsnLCciJzonJnF1b3Q7J31bY107fSk7fQogIGZ1bmN0aW9uIGNpeigpewogICAgdmFyIGw9TElTVEVbQUtUSUZdLGthcD1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndHItbGlzdGUnKSxoPVtdOwogICAgZm9yKHZhciBpPTA7aTxNYXRoLm1pbihHT1NURVIsbC5sZW5ndGgpO2krKyl7CiAgICAgIHZhciB4PWxbaV0scj14WzJdLG9ucz1yWzRdPT09MDsKICAgICAgdmFyIGxpbms9J2h0dHBzOi8veW9rYXRsYXMueW9rLmdvdi50ci8nKyhvbnM/J29ubGlzYW5zJzonbGlzYW5zJykrJy5waHA/eT0nK3JbMF07CiAgICAgIHZhciBib3M9cls2XTxyWzVdPycgXHUwMGI3ICcrVC5ib3M6Jyc7CiAgICAgIGgucHVzaCgnPGRpdiBjbGFzcz0idHItcCAnK0FLVElGKyciPjxiPicrZXNjKFZFUkkucFtyWzNdXSkrJzwvYj48ZGl2IGNsYXNzPSJ0ci11bmkiPicrZXNjKFZFUkkudVtyWzFdXSkrJyBcdTAwYjcgJytlc2MoVkVSSS5mW3JbMl1dKSsnPC9kaXY+JysKICAgICAgICAnPGRpdiBjbGFzcz0idHItYmlsIj48c3Bhbj4nK1QudGFiYW4rJzogPGIgc3R5bGU9ImRpc3BsYXk6aW5saW5lIj4nK3hbMF0udG9GaXhlZCgyKSsnPC9iPjwvc3Bhbj48c3BhbiBjbGFzcz0idHItZmFyayI+JysoeFsxXT49MD8nKyc6JycpK3hbMV0udG9GaXhlZCgxKSsnPC9zcGFuPjxzcGFuPicrVC5rb250Kyc6ICcrcls1XStib3MrJzwvc3Bhbj48YSBocmVmPSInK2xpbmsrJyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiPllcdTAwZDZLIEF0bGFzIFx1MjE5MjwvYT48L2Rpdj48L2Rpdj4nKTsKICAgIH0KICAgIGlmKCFsLmxlbmd0aCloLnB1c2goJzxwIGNsYXNzPSJ0ci1kdXJ1bSI+JytULnlvaysnPC9wPicpOwogICAga2FwLmlubmVySFRNTD1oLmpvaW4oJycpOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyLWRhaGEnKS5jbGFzc0xpc3QudG9nZ2xlKCd0ci1naXpsaScsbC5sZW5ndGg8PUdPU1RFUik7CiAgfQogIGZ1bmN0aW9uIHNlYyhnKXtBS1RJRj1nO0dPU1RFUj00MDt2YXIgYnM9a29rLnF1ZXJ5U2VsZWN0b3JBbGwoJy50ci1zZWttZSBidXR0b24nKTtmb3IodmFyIGk9MDtpPGJzLmxlbmd0aDtpKyspYnNbaV0uY2xhc3NMaXN0LnRvZ2dsZSgnYWt0aWYnLGJzW2ldLmdldEF0dHJpYnV0ZSgnZGF0YS1nJyk9PT1nKTtjaXooKTt9CiAgYnRuLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxidWwpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0ci1wdWFuJykuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsZnVuY3Rpb24oZSl7aWYoZS5rZXk9PT0nRW50ZXInKWJ1bCgpO30pOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0ci1hcmEnKS5hZGRFdmVudExpc3RlbmVyKCdrZXlkb3duJyxmdW5jdGlvbihlKXtpZihlLmtleT09PSdFbnRlcicpYnVsKCk7fSk7CiAgdmFyIHNiPWtvay5xdWVyeVNlbGVjdG9yQWxsKCcudHItc2VrbWUgYnV0dG9uJyk7Zm9yKHZhciBzPTA7czxzYi5sZW5ndGg7cysrKXNiW3NdLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxmdW5jdGlvbigpe3NlYyh0aGlzLmdldEF0dHJpYnV0ZSgnZGF0YS1nJykpO30pOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0ci1kYWhhJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLGZ1bmN0aW9uKCl7R09TVEVSKz00MDtjaXooKTt9KTsKICBpZihkb2N1bWVudC5yZWFkeVN0YXRlPT09J2xvYWRpbmcnKXtkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdET01Db250ZW50TG9hZGVkJyxmdW5jdGlvbigpe3l1a2xlKDApO30pO31lbHNle3l1a2xlKDApO30KfSkoKTsK"))</script>

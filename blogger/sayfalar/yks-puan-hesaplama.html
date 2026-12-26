@@ -4,17 +4,17 @@
 .nh-sekme{display:flex;gap:8px;margin:0 0 14px}
 .nh-sekme button{flex:1;border:0;border-radius:999px;padding:10px;font-weight:700;font-size:15px;background:#E3E8FF;color:#1E3BD6;cursor:pointer}
 .nh-sekme button.aktif{background:#1E3BD6;color:#fff}
-.nh-kart{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.nh-kart{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:16px;padding:12px 14px;margin:0 0 14px}
 .nh-baslik{display:grid;grid-template-columns:1fr 54px 54px 58px;gap:8px;font-size:12px;color:#7A8099;font-weight:600;padding:0 0 6px;text-align:center}
 .nh-baslik span:first-child{text-align:left}
 .nh-satir{display:grid;grid-template-columns:1fr 54px 54px 58px;gap:8px;align-items:center;padding:7px 0;border-top:1px solid #E3E7FA}
 .nh-ad{font-weight:600;font-size:15px}
 .nh-ad small{display:block;font-weight:400;font-size:12px;color:#8A90A8}
-.nh-satir input{width:100%;box-sizing:border-box;border:1px solid #C9D2F5;border-radius:8px;padding:8px 4px;text-align:center;font-size:16px;background:#fff;color:#222}
+.nh-satir input{width:100%;box-sizing:border-box;border:1px solid #C9D2F5;border-radius:12px;padding:8px 4px;text-align:center;font-size:16px;background:#fff;color:#222}
 .nh-satir input.hata{border-color:#E5484D;background:#FFF0F0}
 .nh-net{display:block;text-align:center;font-weight:700;color:#1E3BD6;font-size:16px}
 .nh-toplam{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:0 0 14px}
-.nh-toplam div{background:linear-gradient(135deg,#1E3BD6,#14269A);color:#fff;border-radius:12px;padding:12px;text-align:center}
+.nh-toplam div{background:linear-gradient(135deg,#1E3BD6,#14269A);color:#fff;border-radius:16px;padding:12px;text-align:center}
 .nh-toplam div.tur{background:linear-gradient(135deg,#FF8A1F,#E0700F)}
 .nh-toplam b{display:block;font-size:24px}
 .nh-toplam span{font-size:12px;opacity:.9}
@@ -30,21 +30,21 @@ html.mf-gece .nh-sekme button{background:#232B52;color:#B7C5FF}
 html.mf-gece .nh-sekme button.aktif{background:#1E3BD6;color:#fff}
 html.mf-gece .nh-not{background:#2A2120}
 
-.nh-puan{background:#fff;border:1px solid #DCE2FF;border-radius:12px;padding:14px;margin:0 0 14px}
-.nh-puan h3{margin:0 0 4px;font-size:18px;color:#1E3BD6}
+.nh-puan{background:#fff;border:1px solid #DCE2FF;border-radius:16px;padding:14px;margin:0 0 14px}
+.nh-puan h3{margin:0 0 4px;font-size:18px;color:var(--baslik)}
 .nh-puan .nh-alt{font-size:12px;color:#8A90A8;margin:0 0 12px}
 .nh-obp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px;font-size:14px}
-.nh-obp input[type=number]{width:80px;border:1px solid #C9D2F5;border-radius:8px;padding:8px;text-align:center;font-size:16px}
+.nh-obp input[type=number]{width:80px;border:1px solid #C9D2F5;border-radius:12px;padding:8px;text-align:center;font-size:16px}
 .nh-obp label{display:flex;align-items:center;gap:6px}
 .nh-pt{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .nh-robot{display:block;text-align:center;margin-top:12px;background:#1E3BD6;color:#fff!important;text-decoration:none!important;border-radius:999px;padding:12px;font-weight:700}
 .nh-robot.pasif{opacity:.5;pointer-events:none}
-.nh-pt div{border:1px solid #E3E7FA;border-radius:10px;padding:10px;text-align:center;background:#F8F9FF}
+.nh-pt div{border:1px solid #E3E7FA;border-radius:12px;padding:10px;text-align:center;background:#F8F9FF}
 .nh-pt span{display:block;font-size:12px;color:#7A8099;font-weight:600}
 .nh-pt b{display:block;font-size:22px;color:#1E3BD6;margin:2px 0}
 .nh-pt small{font-size:12px;color:#8A90A8}
 html.mf-gece .nh-puan{background:#1A2142;border-color:#2F3970}
-html.mf-gece .nh-puan h3,html.mf-gece .nh-pt b{color:#B7C5FF}
+html.mf-gece .nh-pt b{color:#B7C5FF}
 html.mf-gece .nh-pt div{background:#232B52;border-color:#2F3970}
 html.mf-gece .nh-obp input[type=number]{background:#232B52;border-color:#3A4BA0;color:#fff}
 #nh .nh-temizle,#nh .nh-temizle:hover{background:none!important;color:var(--metin3)!important;min-height:44px;padding:0 4px!important;border-radius:6px;font:500 14px Roboto,sans-serif;text-decoration:underline;text-underline-offset:3px;box-shadow:none}
@@ -105,22 +105,22 @@ html.mf-gece .nh-obp input[type=number]{background:#232B52;border-color:#3A4BA0;
 
 <style>
 .nh-rh{margin:34px 0 10px;line-height:1.65;color:#2A2F45;font-size:16px}
-.nh-rh h2{font-size:23px;color:#1E3BD6;margin:30px 0 10px;border-bottom:3px solid #1E3BD6;padding-bottom:4px}
-.nh-rh h3{font-size:18px;color:#1E3BD6;margin:22px 0 6px}
+.nh-rh h2{font-size:24px;color:var(--baslik);margin:36px 0 10px}
+.nh-rh h3{font-size:18px;color:var(--baslik);margin:22px 0 6px}
 .nh-rh p{margin:0 0 12px}
-.nh-rh .formul{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:10px;padding:10px 14px;font-weight:700;color:#1E3BD6;margin:0 0 12px}
+.nh-rh .formul{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:12px;padding:10px 14px;font-weight:700;color:#1E3BD6;margin:0 0 12px}
 .nh-rh table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
 .nh-rh th,.nh-rh td{border:1px solid #DCE2FF;padding:7px 8px;text-align:left;vertical-align:top}
 .nh-rh th{background:#F4F6FF;color:#1E3BD6}
-.nh-rh details{border:1px solid #DCE2FF;border-radius:10px;padding:10px 14px;margin:0 0 10px;background:#FAFBFF}
+.nh-rh details{border:1px solid #DCE2FF;border-radius:12px;padding:10px 14px;margin:0 0 10px;background:#FAFBFF}
 .nh-rh summary{font-weight:700;cursor:pointer;color:#1F2547}
 .nh-rh details p{margin:8px 0 0}
 .nh-rh .linkler{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .nh-rh .linkler a{background:#1E3BD6;color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
 .nh-rh .linkler a.tur{background:#FF8A1F}
 html.mf-gece .nh-rh{color:#D3D9EE}
-html.mf-gece .nh-rh h2,html.mf-gece .nh-rh h3,html.mf-gece .nh-rh .formul,html.mf-gece .nh-rh th{color:#9FB2FF}
-html.mf-gece .nh-rh h2{border-color:#9FB2FF}
+html.mf-gece .nh-rh .formul,html.mf-gece .nh-rh th{color:#9FB2FF}
+
 html.mf-gece .nh-rh .formul,html.mf-gece .nh-rh th,html.mf-gece .nh-rh details{background:#1A2142;border-color:#2F3970}
 html.mf-gece .nh-rh td{border-color:#2F3970}
 html.mf-gece .nh-rh summary{color:#fff}
