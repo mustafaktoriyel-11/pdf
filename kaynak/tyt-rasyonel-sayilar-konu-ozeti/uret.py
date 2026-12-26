@@ -1,4 +1,4 @@
-"""TYT Rasyonel Sayılar konu özeti (10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Rasyonel Sayılar konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys, itertools
 from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
@@ -48,6 +48,32 @@ def serit_(x, y, w, h, n, dolu, renk=MZ):
     return ''.join(dik(x + i * w / n, y, w / n, h, renk if i < dolu else '#fff') for i in range(n))
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Sadeleştirme ve genişletme =================
 g = []
 for i, (n, d) in enumerate(((2, 3), (4, 6), (8, 12))):
@@ -320,7 +346,67 @@ B10 = kutu(10, 'Kısa Yoldan Toplama',
     hata(f"<span>{k(1, '10 · 11')} ifadesini ayırma</span>", f"<span>{k(1, 11)} − {k(1, 10)}</span>",
          f"<span>{k(1, 10)} − {k(1, 11)}</span>"))
 
-yaz(D, PID, 'Rasyonel Sayılar', 'Rasyonel Sayılar – Konu Özeti',
-    ['Sadeleştirme', 'Sayı doğrusu', 'Sıralama', 'Dört işlem', 'Merdivenli kesirler', 'Kesir problemleri',
-     'Ondalık ve devirli sayılar'],
-    '', 'RASYONEL SAYILAR', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+from fractions import Fraction as R
+assert R(18,24) == R(3,4) and R(5,8) == R(25,40) and sum(1 for n in range(-50,50) if n > 1 and 12 % (n-1) == 0) == 6
+assert 2+R(3,4) == R(11,4) and -3 < R(-7,3) < -2 and sum(1 for x in range(1,50) if 5 >= x >= 3) == 3
+assert max(R(3,7),R(3,5),R(3,11)) == R(3,5) and R(7,8) < R(8,9) < R(9,10) and sum(R(1,4) < R(x,24) < R(2,3) for x in range(99)) == 9
+assert R(1,2)+R(1,3) == R(5,6) and 2-R(3,4)+R(1,8) == R(11,8) and R(1,2)-(R(1,3)-R(1,4)) == R(5,12)
+assert R(3,4)*R(8,9) == R(2,3) and 6/R(3,4) == 8 and (1-R(1,2))*(1-R(1,3))*(1-R(1,4)) == R(1,4)
+assert 1+1/(1+R(1,2)) == R(5,3) and 2-1/(2-R(1,2)) == R(4,3) and 1+2/(1+R(3,3)) == 2
+assert 60*R(3,5) == 36 and 240*R(3,4)*R(2,3) == 120 and 96*R(1,3)+40 == 96*R(3,4)
+assert R('1.25')+R('0.8') == R('2.05') and R('0.6')*R('0.05') == R('0.03') and R('0.12')/R('0.4')+R('1.5')/R('0.05') == R('30.3')
+assert R(3,9) == R(1,3) and R(16-1,90) == R(1,6) and R(7,9)+R(2,9) == 1
+assert sum(R(1,n*(n+1)) for n in range(1,4)) == R(3,4) and R(3,2)*R(4,3)*R(5,4)*R(6,5) == 3 and sum(R(1,n*(n+1)) for n in range(1,20)) == R(19,20)
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Pay ve paydayı aynı sayıyla çarpmak bütünü daha çok parçaya böler ama aldığın miktar değişmez.',
+  [('Şekilde boyalı kısmı gösteren kesrin en sade hâli nedir?<svg width="216" height="58" viewBox="0 0 216 58" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="6" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="32" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="58" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="84" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="110" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="136" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="162" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="188" y="2" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="6" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="32" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="58" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="84" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="110" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="136" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="162" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="188" y="20" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="6" y="38" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="32" y="38" width="26" height="18" rx="0" fill="#9fb0f0" stroke="#1e3fd8" stroke-width="1.4"/><rect x="58" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/><rect x="84" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/><rect x="110" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/><rect x="136" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/><rect x="162" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/><rect x="188" y="38" width="26" height="18" rx="0" fill="#fff" stroke="#1e3fd8" stroke-width="1.4"/></svg>', '3/4'), ('5/8 = x/40 ise x kaçtır?', '25'), ('12/(n − 1) ifadesini pozitif tam sayı yapan kaç n tam sayısı vardır?', '6')],
+  'Sadeleştirme yalnız çarpanlar arasında yapılır, terimler arasında yapılmaz.'),
+sayfa(2, 'Payda bir birimin kaç eş parçaya bölündüğünü, pay ise sıfırdan kaç parça gidildiğini gösterir.',
+  [('2 ile 3 arası dört eş parçaya bölünmüştür. A noktasını bileşik kesir olarak yaz.<svg width="360" height="58" viewBox="0 0 360 58" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="20" y1="30" x2="340" y2="30" stroke="#0c1a6b" stroke-width="1.4"/><line x1="60" y1="23" x2="60" y2="37" stroke="#0c1a6b" stroke-width="1.4"/><line x1="120" y1="23" x2="120" y2="37" stroke="#0c1a6b" stroke-width="1.4"/><line x1="180" y1="23" x2="180" y2="37" stroke="#0c1a6b" stroke-width="1.4"/><line x1="240" y1="23" x2="240" y2="37" stroke="#0c1a6b" stroke-width="1.4"/><line x1="300" y1="23" x2="300" y2="37" stroke="#0c1a6b" stroke-width="1.4"/><text x="60" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">2</text><text x="300" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">3</text><circle cx="240" cy="30" r="6" fill="#d96a0b"/><text x="240" y="17" text-anchor="middle" font-size="14" font-weight="700" fill="#d96a0b">A</text></svg>', '11/4'), ('−7/3 sayısı hangi iki ardışık tam sayı arasındadır?', '−3 ile −2'), ('5/x bileşik, x/3 bileşik kesir olacak şekilde kaç pozitif x tam sayısı vardır?', '3')],
+  'Negatif tam sayılı kesirde kesir kısmı da eksi yönde eklenir.'),
+sayfa(3, 'Aynı sayıda parça alırken parçalar ne kadar küçükse toplam o kadar küçüktür.',
+  [('3/7, 3/5, 3/11 sayılarının en büyüğü hangisidir?', '3/5'), ('a = 7/8, b = 8/9, c = 9/10 sayılarını küçükten büyüğe sırala.', 'a < b < c'), ('1/4 < x/24 < 2/3 koşulunu sağlayan kaç x tam sayısı vardır?', '9')],
+  'Negatif sayılarda sıfıra yakın olan büyüktür.'),
+sayfa(4, 'Yalnız aynı büyüklükteki parçalar toplanabilir; payda eşitlemek parçaları eşit boya getirir.',
+  [('1/2 + 1/3 toplamı kaçtır?', '5/6'), ('2 − 3/4 + 1/8 işleminin sonucu kaçtır?', '11/8'), ('1/2 − (1/3 − 1/4) işleminin sonucu kaçtır?', '5/12')],
+  'Parantezin önündeki eksi, içerideki bütün işaretleri değiştirir.'),
+sayfa(5, 'Bir sayıya bölmek, “içinde kaç tane var?” sorusudur; bu da bölenin tersiyle çarpmaya eşittir.',
+  [('3/4 · 8/9 işleminin sonucu kaçtır?', '2/3'), ('6 : 3/4 işleminin sonucu kaçtır?', '8'), ('(1 − 1/2) · (1 − 1/3) · (1 − 1/4) çarpımı kaçtır?', '1/4')],
+  'Tam sayı ile çarparken yalnız pay çarpılır.'),
+sayfa(6, 'Uzun kesir çizgisi parantez gibidir: önce üstü ve altı ayrı ayrı bitirilir.',
+  [('1 + 1/(1 + 1/2) işleminin sonucu kaçtır?', '5/3'), ('2 − 1/(2 − 1/2) işleminin sonucu kaçtır?', '4/3'), ('1 + 2/(1 + 3/x) = 2 ise x kaçtır?', '3')],
+  'Kesir çizgisinin boyu, hangi bölmenin önce yapılacağını gösterir.'),
+sayfa(7, '“Kalanın” sözü bütünü değiştirir: yeni kesir artık o anda kalan miktarın parçasıdır.',
+  [('60 sayfalık kitabın 2/5’i okundu. Kaç sayfa kaldı?', '36'), ('Parasının 1/4’ünü, sonra kalanın 1/3’ünü harcayan birinin 120 TL’si kaldı. Başta kaç TL’si vardı?', '240'), ('1/3’ü dolu depoya 40 L su eklenince depo 3/4 doluyor. Depo kaç litre alır?<svg width="340" height="90" viewBox="0 0 340 90" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="40" y="48.00000000000001" width="70" height="22.0" rx="0" fill="#9fb0f0" stroke="none" stroke-width="1.4"/><rect x="40" y="4" width="70" height="66" rx="0" fill="none" stroke="#1e3fd8" stroke-width="1.4"/><text x="75" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">1/3</text><rect x="230" y="20.5" width="70" height="49.5" rx="0" fill="#9fb0f0" stroke="none" stroke-width="1.4"/><rect x="230" y="4" width="70" height="66" rx="0" fill="none" stroke="#1e3fd8" stroke-width="1.4"/><text x="265" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">3/4</text><text x="170" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">+40 L</text><line x1="130" y1="42" x2="208" y2="42" stroke="#d96a0b" stroke-width="2"/><path d="M216 42 L205 37 L205 47 Z" fill="#d96a0b"/></svg>', '96')],
+  'İkinci kesir bütünden değil, kalandan alınır.'),
+sayfa(8, 'Ondalık sayı paydası 10, 100, 1000 olan bir kesirdir; kurallar buradan gelir.',
+  [('1,25 + 0,8 toplamı kaçtır?', '2,05'), ('0,6 · 0,05 çarpımı kaçtır?', '0,03'), ('(0,12 : 0,4) + (1,5 : 0,05) işleminin sonucu kaçtır?', '30,3')],
+  'Virgülden sonraki basamak sayıları toplanır: 1 + 1 = 2.'),
+sayfa(9, 'Devreden kısım 10’un katlarıyla çarpılıp çıkarılınca yok olur; paydadaki 9’lar bundan gelir.',
+  [('0,333… sayısının kesir hâli nedir?', '1/3'), ('0,1666… sayısının kesir hâli nedir?', '1/6'), ('0,777… + 0,222… toplamı kaçtır?', '1')],
+  'Devretmeyen rakam paydaya 0, devreden rakam 9 olarak yansır.'),
+sayfa(10, 'Ardışık terimlerdeki aynı sayılar biri artı biri eksi gelir ve birbirini götürür.',
+  [('1/(1·2) + 1/(2·3) + 1/(3·4) toplamı kaçtır?', '3/4'), ('(1 + 1/2) · (1 + 1/3) · (1 + 1/4) · (1 + 1/5) çarpımı kaçtır?', '3'), ('1/(1·2) + 1/(2·3) + … + 1/(19·20) toplamı kaçtır?', '19/20')],
+  '1/(n·(n+1)) = 1/n − 1/(n+1); büyük olan önce gelir.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Rasyonel Sayılar', ['Sadeleştirme', 'Sayı doğrusu', 'Sıralama', 'Toplama ve çıkarma', 'Çarpma ve bölme', 'Merdivenli kesirler', 'Kesir problemleri', 'Ondalık sayılar', 'Devirli sayılar', 'Kısa yoldan toplama'], S)

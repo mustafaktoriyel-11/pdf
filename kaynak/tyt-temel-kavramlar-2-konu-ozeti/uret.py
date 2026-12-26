@@ -1,4 +1,4 @@
-"""TYT Temel Kavramlar 2 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Temel Kavramlar 2 konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from math import gcd, factorial as F, isqrt
 from itertools import combinations, permutations
@@ -41,6 +41,32 @@ def sifir(n):
     return len(s) - len(s.rstrip('0'))
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Asal sayılar =================
 g = []
 def noktalar(x, y, sat, sut):
@@ -250,6 +276,65 @@ B8 = kutu(8, 'Aralıkta Uç Değerler', 'Bağımsız a, b kapalı aralıkta ise 
           ['Sayılar en yakın: 9 ve 10', '9 · 10'], '90'),
     hata('−6 ≤ a ≤ 2 ise a² en az?', '2² = 4', '0² = 0'))
 
-yaz(D, PID, 'Temel Kavramlar 2', 'Temel Kavramlar 2 – Konu Özeti',
-    ['Asal sayılar', 'Aralarında asal sayılar', 'Faktöriyel', 'Sondaki sıfırlar', 'Basamak sayısı', 'En büyük–en küçük değer'],
-    '', 'TEMEL KAVRAMLAR 2', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+asal = lambda n: n > 1 and all(n % d for d in range(2, int(n**.5)+1))
+from math import gcd as g, factorial as fk
+assert sum(map(asal, range(11, 30))) == 6 and {a*(19-a) for a in range(2,18) if asal(a) and asal(19-a)} == {34}
+assert [p for p in range(2,200) if asal(p) and asal(p+10) and asal(p+20)] == [3]
+assert sum(g(n,10) == 1 for n in range(1,11)) == 4 and sum(1 for x in range(1,61) if 60 % x == 0 and g(x,60//x) == 1) == 8
+assert fk(5)//fk(3) == 20 and [n for n in range(1,30) if fk(n+1)//fk(n-1) == 56] == [7] and sum(map(fk, range(1,31))) % 10 == 3
+sif = lambda n: len(str(n)) - len(str(n).rstrip('0'))
+assert sif(fk(30)) == 7 and sif(fk(100)) == 24 and sum(sif(fk(n)) == 6 for n in range(100)) == 5
+assert len(str(7*10**5)) == 6 and len(str(2**8*5**6)) == 7 and sum(map(int, str(4**5*5**8))) == 4
+assert min(n for n in range(1000,10000) if len(set(str(n))) == 4) == 1023 and 7530 + 3057 == 10587
+assert max(n for n in range(100,1000) if len(set(str(n))) == 3 and sum(map(int,str(n))) == 15) == 960
+D4 = [c for c in itertools.combinations(range(1,23),4) if sum(c) == 22]
+assert max(c[3] for c in D4) == 16 and min(c[3] for c in D4) == 7 and sum(range(1,11)) == 55 and sum(range(1,12)) > 60
+assert max(a-b for a in range(-3,5) for b in range(1,6)) == 3 and max(x*x for x in range(-6,3)) == 36
+assert max(a*b for a in range(-4,4) for b in range(-5,3)) == 20
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, '1 sayısının tek böleni vardır; asal sayının ise tam iki böleni olmalıdır. Bu yüzden 1 asal değildir.',
+  [('10 ile 30 arasında kaç asal sayı vardır?', '6'), ('a ve b asal sayılar, a + b = 19 ise a · b kaçtır?', '34'), ('Kenar uzunlukları asal sayı olan şekildeki dikdörtgenin çevresi 24 cm ise alanı kaç cm²’dir?<svg width="290" height="92" viewBox="0 0 290 92" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="60" y="4" width="170" height="66" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="145.0" y="87" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">a cm</text><text x="52" y="42.0" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">b cm</text></svg>', '35')],
+  '1 asal değildir; en küçük asal sayı 2’dir.'),
+sayfa(2, 'Aralarında asallık sayıların kendisine değil, ortak bölenlerine bakar; iki sayı da asal olmak zorunda değildir.',
+  [('1’den 10’a kadar olan sayma sayılarından kaçı 10 ile aralarında asaldır?', '4'), ('a ile b aralarında asal ve a/b = 24/36 ise a + b kaçtır?', '5'), ('x ile y aralarında asal pozitif tam sayılar ve x · y = 60 ise kaç farklı (x, y) sıralı ikilisi vardır?', '8')],
+  'Ortak bölenleri yalnız 1 ise aralarında asaldır.'),
+sayfa(3, 'n nesnede ilk yere n, ikinciye n − 1 seçenek kalır. Bu seçimler çarpılınca n! çıkar.',
+  [('5!/3! işleminin sonucu kaçtır?', '20'), ('(n + 1)!/(n − 1)! = 56 ise n kaçtır?', '7'), ('1! + 2! + 3! + … + 30! toplamının birler basamağı kaçtır?', '3')],
+  'Önce faktöriyeller ayrı ayrı hesaplanır, sonra çarpılır.'),
+sayfa(4, 'Sondaki her sıfır bir 10 = 2 · 5 ister. Faktöriyelde 2’ler boldur; sayıyı 5’ler belirler.',
+  [('30! sayısının sonunda kaç sıfır vardır?', '7'), ('100! sayısının sonunda kaç sıfır vardır?', '24'), ('n! sayısının sonunda 6 sıfır olmasını sağlayan kaç n doğal sayısı vardır?', '5')],
+  '625 = 5 · 5 · 5 · 5 olduğu için dört tane 5 verir.'),
+sayfa(5, '10ⁿ sayısı 1’in yanına n sıfır yazmaktır. k ile çarpınca k’nin yanına n sıfır gelir.',
+  [('7 · 10⁵ sayısı kaç basamaklıdır?', '6'), ('2⁸ · 5⁶ sayısı kaç basamaklıdır?', '7'), ('4⁵ · 5⁸ sayısının rakamları toplamı kaçtır?', '4')],
+  '10ⁿ sayısında 1 rakamı ve n tane sıfır vardır: n + 1 basamak.'),
+sayfa(6, 'Soldaki basamağın değeri en büyüktür; bu yüzden seçime soldan başlanır.',
+  [('Rakamları farklı en küçük dört basamaklı doğal sayı kaçtır?', '1023'), ('Karttaki rakamlar birer kez kullanılarak yazılan en büyük ve en küçük dört basamaklı sayıların toplamı kaçtır?<svg width="184" height="46" viewBox="0 0 184 46" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="4" y="3" width="36" height="40" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="22" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0c1a6b">3</text><rect x="50" y="3" width="36" height="40" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="68" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0c1a6b">0</text><rect x="96" y="3" width="36" height="40" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="114" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0c1a6b">7</text><rect x="142" y="3" width="36" height="40" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="160" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0c1a6b">5</text></svg>', '10587'), ('Rakamları farklı ve rakamları toplamı 15 olan en büyük üç basamaklı sayı kaçtır?', '960')],
+  'Üç basamaklı sayıda yüzler basamağı 0 olamaz.'),
+sayfa(7, 'Toplam sabit olduğundan bir sayıya eklediğin her birim, başka bir sayıdan eksilir.',
+  [('Toplamları 22 olan 4 farklı pozitif tam sayının en büyüğü en çok kaçtır?', '16'), ('Toplamları 22 olan 4 farklı pozitif tam sayının en büyüğü en az kaçtır?', '7'), ('Toplamı 60 olan birbirinden farklı pozitif tam sayılar en çok kaç tanedir?', '10')],
+  '“Farklı” dendiği için iki sayı 6 ve 6 olamaz.'),
+sayfa(8, 'Bir sayı büyüdükçe toplam da büyür; bu yüzden en büyük ve en küçük değerler aralığın uçlarında aranır. Kare için 0’ı ayrıca kontrol et.',
+  [('−3 ≤ a ≤ 4 ve 1 ≤ b ≤ 5 ise a − b en çok kaçtır?', '3'), ('x tam sayı ve −7 < x < 3 ise x² en çok kaçtır?', '36'), ('a ve b tam sayıları sayı doğrularında boyalı aralıklardadır. a · b en çok kaçtır?<svg width="360" height="76" viewBox="0 0 360 76" style="display:block;margin:3px auto 1px;font-family:inherit"><text x="14" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">a</text><line x1="40" y1="16" x2="340" y2="16" stroke="#0c1a6b" stroke-width="1.4"/><line x1="40" y1="12" x2="40" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="40" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−6</text><line x1="70" y1="12" x2="70" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="70" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−5</text><line x1="100" y1="12" x2="100" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="100" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−4</text><line x1="130" y1="12" x2="130" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="130" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−3</text><line x1="160" y1="12" x2="160" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="160" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−2</text><line x1="190" y1="12" x2="190" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="190" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−1</text><line x1="220" y1="12" x2="220" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="220" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">0</text><line x1="250" y1="12" x2="250" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="250" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">1</text><line x1="280" y1="12" x2="280" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="280" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">2</text><line x1="310" y1="12" x2="310" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="310" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">3</text><line x1="340" y1="12" x2="340" y2="20" stroke="#0c1a6b" stroke-width="1.4"/><text x="340" y="33" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">4</text><line x1="100" y1="16" x2="310" y2="16" stroke="#1e3fd8" stroke-width="4"/><circle cx="100" cy="16" r="5" fill="#1e3fd8"/><circle cx="310" cy="16" r="5" fill="#1e3fd8"/><text x="14" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">b</text><line x1="40" y1="52" x2="340" y2="52" stroke="#0c1a6b" stroke-width="1.4"/><line x1="40" y1="48" x2="40" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="40" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−6</text><line x1="70" y1="48" x2="70" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="70" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−5</text><line x1="100" y1="48" x2="100" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="100" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−4</text><line x1="130" y1="48" x2="130" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="130" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−3</text><line x1="160" y1="48" x2="160" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="160" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−2</text><line x1="190" y1="48" x2="190" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="190" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">−1</text><line x1="220" y1="48" x2="220" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="220" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">0</text><line x1="250" y1="48" x2="250" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="250" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">1</text><line x1="280" y1="48" x2="280" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="280" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">2</text><line x1="310" y1="48" x2="310" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="310" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">3</text><line x1="340" y1="48" x2="340" y2="56" stroke="#0c1a6b" stroke-width="1.4"/><text x="340" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">4</text><line x1="70" y1="52" x2="280" y2="52" stroke="#1e3fd8" stroke-width="4"/><circle cx="70" cy="52" r="5" fill="#1e3fd8"/><circle cx="280" cy="52" r="5" fill="#1e3fd8"/></svg>', '20')],
+  'Aralıkta 0 varsa karenin en küçük değeri 0’dır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Temel Kavramlar 2', ['Asal sayılar', 'Aralarında asal', 'Faktöriyel', 'Sondaki sıfırlar', 'Basamak sayısı', 'Rakamlarla en büyük–en küçük', 'Toplamı belli sayılar', 'Uç değerler'], S)

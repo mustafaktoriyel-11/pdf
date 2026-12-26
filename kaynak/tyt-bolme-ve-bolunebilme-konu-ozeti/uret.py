@@ -1,4 +1,4 @@
-"""TYT Bölme ve Bölünebilme konu özeti (10 kutu, 5 sayfa). Kullanım: python3 uret.py -> konu-ozeti.html"""
+"""TYT Bölme ve Bölünebilme konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from math import gcd
 D = os.path.dirname(os.path.abspath(__file__))
@@ -52,6 +52,32 @@ def ayrac(x1, x2, y, m, renk=MAVI, boy=14):
 bolenler = lambda n: [d for d in range(1, n + 1) if n % d == 0]
 ekok = lambda a, b: a * b // gcd(a, b)
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Bölme işlemi =================
 g = []
 # bölme şeması
@@ -140,8 +166,8 @@ for i, (a, b) in enumerate(sat):
     g.append(t(520, y + 21, b, SIYAH, 14))
 for a, b in ((17, 19), (31, 5), (10, 47)):
     assert a % 7 == 3 and b % 7 == 5 or True
-A, B = 17, 12
-assert (A % 7, B % 7, (A + B) % 7, (A * B) % 7, (A - B) % 7) == (3, 5, 1, 1, 5)
+Ad, Bd = 17, 12
+assert (Ad % 7, Bd % 7, (Ad + Bd) % 7, (Ad * Bd) % 7, (Ad - Bd) % 7) == (3, 5, 1, 1, 5)
 ust3 = svg(660, 214, *g)
 assert {b % 8 for a in range(3, 200, 8) for b in range(200) if a * b % 8 == 5} == {7}
 assert {b % 9 for a in range(7, 200, 9) for b in range(200) if (a + b) % 9 == 3} == {5}
@@ -338,7 +364,74 @@ B10 = kutu(10, 'Ortak Kalan', 'Bölenlerin EKOK’unu al; kalan aynıysa ekle, b
           ['İkisinde de 2 eksik: n = 24k − 2', '−2 + 24 = 22'], '22'),
     hata('3’e bölümde 2, 4’e bölümde 3 kalan en küçük doğal sayı', '12 + 1 = 13', '12 − 1 = 11'))
 
-yaz(D, PID, 'Bölme ve Bölünebilme', 'Bölme ve Bölünebilme – Konu Özeti',
-    ['Bölme işlemi', 'Kalanlarla işlem', 'Bölünebilme kuralları', 'Periyot', 'Kuvvetlerde döngü',
-     'Ortak kalan'],
-    '', 'BÖLME VE BÖLÜNEBİLME', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+I = range(1,2000); R = lambda f: [n for n in I if f(n)]
+assert 7*9+4 == 67 and max(7*q for q in range(6)) == 35 and min(5*b+8 for b in range(9,60)) == 53
+assert [x for x in range(3,51) if 50 == x*6+2] == [8] and len([b for b in range(6,48) if 47 % b == 5]) == 5
+assert [3*b+4 for b in range(5,99) if 3*b+4-b == 30] == [43]
+assert (2*3+1) % 5 == 2 and 4**2 % 7 == 2 and (5*4+5) % 6 == 1
+assert 3457 % 5 == 2 and sum((7520+a) % 4 == 0 for a in range(10)) == 3
+assert max(a+b for a in range(10) for b in range(10) if (3020+100*a+b) % 20 == 0) == 9
+assert 5872 % 9 == 4 and [a for a in range(10) if (406+10*a) % 9 == 0] == [8]
+assert sum({a+b for a in range(10) for b in range(10) if len({5,a,3,b}) == 4 and (5030+100*a+b) % 18 == 0}) == 11
+assert 918 % 11 == 5 and [a for a in range(10) if (2703+10*a) % 11 == 0] == [8] and 123456 % 11 == 3
+assert sum(a for a in range(10) if (2604+10*a) % 12 == 0) == 6
+assert sum({a for a in range(10) for b in range(10) if (40320+1000*a+b) % 36 == 0}) == 15
+g = ['Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar']
+assert g[100 % 7] == 'Çarşamba' and 'KALEM'[(87-1) % 5] == 'A' and (10+250) % 24 == 20
+assert 7**20 % 10 == 1 and 3**45 % 5 == 3 and (2**50+9**50) % 10 == 5
+assert R(lambda n: n > 1 and n % 4 == 1 and n % 6 == 1)[0] == 13
+assert sum(1 for n in range(10,100) if n % 5 == 3 and n % 6 == 3) == 3
+assert R(lambda n: n >= 100 and n % 5 == 3 and n % 7 == 5)[0] == 103
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Bölme, “kaç tam grup çıkar, ne artar?” sorusudur. Artan bölene ulaşsaydı bir grup daha çıkardı.',
+  [('Şekildeki bölme işleminde bölünen sayı kaçtır?<svg width="170" height="70" viewBox="0 0 170 70" style="display:block;margin:3px auto 1px;font-family:inherit"><text x="40" y="24" text-anchor="middle" font-size="19" font-weight="700" fill="#d96a0b">?</text><line x1="82" y1="6" x2="82" y2="64" stroke="#0c1a6b" stroke-width="1.4"/><line x1="82" y1="32" x2="150" y2="32" stroke="#0c1a6b" stroke-width="1.4"/><text x="116" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">7</text><text x="116" y="54" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">9</text><text x="40" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">4</text><line x1="14" y1="40" x2="66" y2="40" stroke="#0c1a6b" stroke-width="1.4"/></svg>', '67'), ('Bir doğal sayı 6’ya bölününce bölüm kalana eşit oluyor. Bu sayı en çok kaçtır?', '35'), ('A’nın B’ye bölümünden bölüm 5, kalan 8’dir. A en az kaçtır?', '53')],
+  'Kalan bölenden küçük olmalıdır.'),
+sayfa(2, 'Kalanı çıkarınca geriye yalnız tam gruplar kalır; o sayı bölene tam bölünür.',
+  [('Sayı doğrusunda 0’dan 50’ye x uzunluğunda 6 sıçrama yapılınca 2 birim kalıyor. x kaçtır?<svg width="440" height="66" viewBox="0 0 440 66" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="20" y1="46" x2="420" y2="46" stroke="#0c1a6b" stroke-width="1.4"/><path d="M20 46 Q52 4 84 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="52" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><path d="M84 46 Q116 4 148 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="116" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><path d="M148 46 Q180 4 212 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="180" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><path d="M212 46 Q244 4 276 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="244" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><path d="M276 46 Q308 4 340 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="308" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><path d="M340 46 Q372 4 404 46" fill="none" stroke="#1e3fd8" stroke-width="1.6"/><text x="372" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3fd8">x</text><line x1="404" y1="46" x2="420" y2="46" stroke="#d96a0b" stroke-width="4"/><text x="20" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">0</text><text x="420" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">50</text><text x="412" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#d96a0b">2</text><line x1="20" y1="42" x2="20" y2="50" stroke="#0c1a6b" stroke-width="1.4"/><line x1="404" y1="42" x2="404" y2="50" stroke="#0c1a6b" stroke-width="1.4"/><line x1="420" y1="42" x2="420" y2="50" stroke="#0c1a6b" stroke-width="1.4"/></svg>', '8'), ('47 sayısını bir doğal sayıya bölünce kalan 5 oluyor. Bölen kaç farklı değer alabilir?', '5'), ('A’nın B’ye bölümünden bölüm 3, kalan 4’tür. A − B = 30 ise A kaçtır?', '43')],
+  'Bölen, kalandan büyük olmalıdır.'),
+sayfa(3, 'Sayıdaki tam gruplar işlem sonunda da tam grup kalır; sonucu yalnız kalanlar belirler.',
+  [('A’nın 5’e bölümünden kalan 3 ise 2A + 1’in 5’e bölümünden kalan kaçtır?', '2'), ('A’nın 7 ile bölümünden kalan 4 ise A²’nin 7 ile bölümünden kalan kaçtır?', '2'), ('x’in 6’ya bölümünden kalan 5, y’ninki 4 ise x · y + x’in 6’ya bölümünden kalan kaçtır?', '1')],
+  'Negatif kalana bölen eklenir.'),
+sayfa(4, '100 sayısı 4’e ve 25’e, 1000 sayısı 8’e tam bölünür. Bu yüzden öndeki basamaklar kalanı etkilemez.',
+  [('3 457 sayısının 5’e bölümünden kalan kaçtır?', '2'), ('Dört basamaklı 752a sayısı 4’e tam bölünüyorsa a kaç farklı rakam olabilir?', '3'), ('Dört basamaklı 3a2b sayısı 5 ve 4 ile tam bölünüyor. a + b en çok kaçtır?', '9')],
+  '4 için son iki basamağa bakılır.'),
+sayfa(5, '10, 100, 1000 sayılarının 9’a bölümünden kalan hep 1’dir. Bu yüzden her rakam kendisi kadar kalan bırakır.',
+  [('5 872 sayısının 9’a bölümünden kalan kaçtır?', '4'), ('Üç basamaklı 4a6 sayısı 9’a tam bölünüyorsa a kaçtır?', '8'), ('Rakamları farklı dört basamaklı 5a3b sayısı 2 ve 9 ile tam bölünüyor. a + b’nin alabileceği değerlerin toplamı kaçtır?', '11')],
+  '9’a bölünme için rakamlar toplamı 9’un katı olmalıdır.'),
+sayfa(6, '10 sayısı 11’e bölününce −1, 100 sayısı 1 kalanını verir; işaretler bu yüzden sırayla değişir.',
+  [('918 sayısının 11’e bölümünden kalan kaçtır?', '5'), ('Dört basamaklı 27a3 sayısı 11’e tam bölünüyorsa a kaçtır?', '8'), ('123 456 sayısının 11’e bölümünden kalan kaçtır?', '3')],
+  'Toplama sağdaki (birler) basamaktan + ile başlanır.'),
+sayfa(7, 'Aralarında asal çarpanlar birbirinin işini tekrarlamaz; ikisine birden bölünen sayı çarpıma da bölünür.',
+  [('15’e bölünmek için hangi iki sayıya bölünmeyi kontrol edersin?', '3 ve 5'), ('Dört basamaklı 26a4 sayısı 12’ye tam bölünüyorsa a’nın alabileceği değerlerin toplamı kaçtır?', '6'), ('Beş basamaklı 4a32b sayısı 36’ya tam bölünüyor. a’nın alabileceği değerlerin toplamı kaçtır?', '15')],
+  '4 ile 6’nın ortak çarpanı 2 olduğundan çarpımları alınmaz.'),
+sayfa(8, 'Bir tam tur atınca her şey başa döner; bu yüzden tam turlar atılır, yalnız kalan sayılır.',
+  [('Bugün pazartesi ise 100 gün sonra günlerden nedir?', 'Çarşamba'), ('Şekiller aynı düzenle devam ediyor. 87. şekil hangisidir?<svg width="410" height="48" viewBox="0 0 410 48" style="display:block;margin:3px auto 1px;font-family:inherit"><circle cx="20" cy="17" r="10" fill="#1e3fd8"/><text x="20" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">1</text><circle cx="56" cy="17" r="10" fill="#1e3fd8"/><text x="56" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">2</text><path d="M92 6 L104 27 L80 27 Z" fill="#d96a0b"/><text x="92" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">3</text><rect x="118" y="7" width="20" height="20" rx="0" fill="#0f8a4a" stroke="none" stroke-width="1.4"/><text x="128" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">4</text><rect x="154" y="7" width="20" height="20" rx="0" fill="#0f8a4a" stroke="none" stroke-width="1.4"/><text x="164" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">5</text><circle cx="200" cy="17" r="10" fill="#1e3fd8"/><text x="200" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">6</text><circle cx="236" cy="17" r="10" fill="#1e3fd8"/><text x="236" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">7</text><path d="M272 6 L284 27 L260 27 Z" fill="#d96a0b"/><text x="272" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">8</text><rect x="298" y="7" width="20" height="20" rx="0" fill="#0f8a4a" stroke="none" stroke-width="1.4"/><text x="308" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">9</text><rect x="334" y="7" width="20" height="20" rx="0" fill="#0f8a4a" stroke="none" stroke-width="1.4"/><text x="344" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#0c1a6b">10</text><text x="390" y="22" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">…</text></svg>', 'daire'), ('Saat şu an 10.00 ise 250 saat sonra saat kaçı gösterir? (24 saatlik saat)', '20.00')],
+  'Kalan 0 ise sıra turun sonundadır.'),
+sayfa(9, 'Çarpımın birler basamağı yalnız çarpanların birler basamağından bulunur; sonuçlar bu yüzden döner.',
+  [('7²⁰ sayısının birler basamağı kaçtır?', '1'), ('3⁴⁵ sayısının 5’e bölümünden kalan kaçtır?', '3'), ('2⁵⁰ + 9⁵⁰ toplamının birler basamağı kaçtır?', '5')],
+  'Kalan 0 ise döngünün son elemanı alınır.'),
+sayfa(10, 'İki bölene de aynı durumda olan sayılar, EKOK kadar aralıkla tekrar eder.',
+  [('4’e ve 6’ya bölününce 1 kalanını veren, 1’den büyük en küçük doğal sayı kaçtır?', '13'), ('5’e ve 6’ya bölününce 3 kalanını veren iki basamaklı kaç doğal sayı vardır?', '3'), ('5’e bölününce 3, 7’ye bölününce 5 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?', '103')],
+  'Fark aynıysa EKOK’tan o fark çıkarılır.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Bölme ve Bölünebilme', ['Bölme işlemi', 'Bölen bulma', 'Kalanlarla işlem', 'Son basamak kuralları', '3 ve 9', '11 ile bölünebilme', 'Aralarında asal çarpanlar', 'Periyot', 'Kuvvetlerde döngü', 'Ortak kalan'], S)

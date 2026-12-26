@@ -1,4 +1,4 @@
-"""TYT EBOB – EKOK konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT EBOB – EKOK konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from math import gcd, lcm, isqrt
 D = os.path.dirname(os.path.abspath(__file__))
@@ -55,6 +55,32 @@ def asal(n):
     return n > 1 and len(bolenler(n)) == 2
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Asal çarpanlar =================
 assert asallar(84) == [2, 2, 3, 7]
 g = [cz(a, b, c, d, GRI) for a, b, c, d in
@@ -241,9 +267,9 @@ g.append(yz(X(12), 13, 'birlikte', boy=12) + yz(X(24), 13, 'birlikte', boy=12))
 assert [t for t in range(25) if t % 4 == 0 and t % 6 == 0] == [0, 12, 24]
 G8 = svg(550, 122, *g)
 
-A = lambda t: t % 4 < 3
+Ay = lambda t: t % 4 < 3
 Bb = lambda t: t % 6 < 4
-assert sum(A(t) and Bb(t) for t in range(12)) == 6
+assert sum(Ay(t) and Bb(t) for t in range(12)) == 6
 assert sum(t % 9 == 0 or t % 12 == 0 for t in range(1, 101)) == 17
 B8 = kutu(8, 'Periyodik Olaylar', 'Birlikte başlayan olaylar, periyotların EKOK’u kadar sonra yeniden birlikte başlar.',
     G8 + formul('buluşma aralığı = EKOK(a, b) &nbsp;(aynı birimle)'),
@@ -300,7 +326,71 @@ B10 = kutu(10, 'Kalanlı EKOK', 'Kalanlar ya da (bölen − kalan) farkları eş
           ['n = 40t + 1: 1, 41, 81, …', '3’e bölünen ilk terim'], '81'),
     hata('6 ve 8’de kalan 2; en küçük iki basamaklı sayı', '6 · 8 + 2 = 50', 'EKOK: 24 + 2 = 26'))
 
-yaz(D, PID, 'EBOB – EKOK', 'EBOB – EKOK – Konu Özeti',
-    ['Asal çarpanlar', 'EBOB ve EKOK', 'EBOB · EKOK bağıntısı', 'Parçalama ve dikim', 'Oluşturma problemleri', 'Periyodik olaylar',
-     'Kalanlı bölme'],
-    '', 'EBOB – EKOK', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+from math import gcd as g, lcm
+assert 2+3+5 == 10 and 200 == 2**3*5**2 and min(n for n in range(1,500) if round((540*n)**(1/3))**3 == 540*n) == 50
+assert g(48,60) == 12 and g(84,126,210) == 42 and max(a*(60-a) for a in range(1,60) if g(a,60-a) == 12) == 864
+assert lcm(12,18) == 36 and lcm(8,12,15) == 120 and sum(x for x in range(1,25) if lcm(x,8) == 24) == 45
+assert 4*48 == 192 and [a for a in range(1,500) if g(a,30) == 6 and lcm(a,30) == 120] == [24]
+assert min(a+b for a in range(1,90) for b in range(a+1,90) if g(a,b) == 7 and lcm(a,b) == 84) == 49
+assert g(24,36) == 12 and 48//g(48,72) + 72//g(48,72) == 5 and (60//12)*(84//12) == 35
+assert 60//5+1 == 13 and 90//6 == 15 and 2*(24+36)//g(24,36) == 10
+assert lcm(6,8) == 24 and (lcm(4,10)//4)*(lcm(4,10)//10) == 10 and lcm(2,3,4)**3//24 == 72
+assert lcm(6,8) == 24 and 60//lcm(4,10) == 3 and lcm(10,15,25) == 150
+assert g(18,30) == 6 and g(42,63) == 21
+assert [d for d in range(6,100) if 61 % d == 5 and 93 % d == 5] == [8]
+assert min(n for n in range(4,999) if n % 4 == n % 5 == n % 6 == 3) == 63
+assert min(n for n in range(1,999) if n % 6 == 5 and n % 8 == 7) == 23
+assert max(n for n in range(10,100) if n % 4 == 1 and n % 7 == 4) == 81
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Asal sayılar daha küçük çarpanlara ayrılamaz; bu yüzden her sayı onlardan tek biçimde kurulur.',
+  [('360 sayısının farklı asal çarpanlarının toplamı kaçtır?', '10'), ('200 = 2ᵃ · 5ᵇ ise a · b kaçtır?', '6'), ('540 · n bir tam küp ise pozitif n tam sayısı en az kaçtır?', '50')],
+  '1 asal sayı değildir.'),
+sayfa(2, 'Ortak bölen iki sayıda da bulunmalıdır; bu yüzden her asaldan yalnız az olan kadar alınır.',
+  [('EBOB(48, 60) kaçtır?', '12'), ('EBOB(84, 126, 210) kaçtır?', '42'), ('a, b pozitif tam sayı, EBOB(a, b) = 12 ve a + b = 60 ise a · b en çok kaçtır?', '864')],
+  '1 her zaman ortak bölendir; EBOB 0 olamaz.'),
+sayfa(3, 'Ortak kat iki sayıyı da içermelidir; bu yüzden her asaldan çok olan kadar alınır.',
+  [('EKOK(12, 18) kaçtır?', '36'), ('EKOK(8, 12, 15) kaçtır?', '120'), ('EKOK(x, 8) = 24 olan pozitif x tam sayılarının toplamı kaçtır?', '45')],
+  'Ortak çarpan iki kez sayılmaz.'),
+sayfa(4, 'Ortak çarpanlar EBOB’da bir kez, EKOK’ta bir kez sayılır; çarpınca a · b’nin bütün çarpanları çıkar.',
+  [('EBOB(a, b) = 4, EKOK(a, b) = 48 ise a · b kaçtır?', '192'), ('EBOB(a, 30) = 6 ve EKOK(a, 30) = 120 ise a kaçtır?', '24'), ('a < b pozitif tam sayılar, EBOB(a, b) = 7 ve EKOK(a, b) = 84 ise a + b en az kaçtır?', '49')],
+  'Bu bağıntı yalnız iki sayı için geçerlidir.'),
+sayfa(5, 'Parça her bütünü artmadan bölmelidir: ortak bölen olmalı. En büyüğü istendiği için EBOB alınır.',
+  [('24 m ve 36 m’lik iki kumaş eşit ve en uzun parçalara kesilirse parça kaç m olur?', '12'), ('48 kg ve 72 kg’lık iki çuval hiç karıştırılmadan eşit ve en büyük torbalara doldurulursa kaç torba gerekir?', '5'), ('Şekildeki levha hiç artmadan en büyük eş karelere kesilirse kaç kare çıkar?<svg width="288" height="106" viewBox="0 0 288 106" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="60" y="4" width="168" height="80" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="144.0" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">84 cm</text><text x="52" y="49.0" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">60 cm</text></svg>', '35')],
+  'En büyük kare, en az sayıda kare demektir.'),
+sayfa(6, 'Uçlara ağaç gelmesi için aralık her kenarı tam bölmelidir; aralık büyüdükçe ağaç azalır.',
+  [('60 m’lik yola iki ucu dahil 5 m arayla kaç ağaç dikilir?', '13'), ('Çevresi 90 m olan havuzun etrafına 6 m arayla kaç direk dikilir?', '15'), ('Üçgen bahçenin çevresine, köşelere de gelecek şekilde eşit aralıkla en az kaç ağaç dikilir?<svg width="220" height="100" viewBox="0 0 220 100" style="display:block;margin:3px auto 1px;font-family:inherit"><path d="M40 76 L184 76 L40 8 Z" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.6"/><circle cx="40" cy="76" r="5" fill="#1e3fd8"/><circle cx="184" cy="76" r="5" fill="#1e3fd8"/><circle cx="40" cy="8" r="5" fill="#1e3fd8"/><text x="112" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">24 m</text><text x="34" y="47" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">18 m</text><text x="128" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">30 m</text></svg>', '12')],
+  'Açık yolda ağaç sayısı aralıktan bir fazladır.'),
+sayfa(7, 'Kurulan büyük şeklin kenarı parçanın her kenarının katı olmalıdır; en küçüğü EKOK’tur.',
+  [('Şekildeki eş kartlar aynı yönde dizilerek yapılan en küçük karenin bir kenarı kaç cm’dir?<svg width="200" height="80" viewBox="0 0 200 80" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="60" y="4" width="80" height="54" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="100.0" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#0c1a6b">8 cm</text><text x="52" y="36.0" text-anchor="end" font-size="13" font-weight="700" fill="#0c1a6b">6 cm</text></svg>', '24'), ('4 cm × 10 cm’lik kartlarla en küçük kare için kaç kart gerekir?', '10'), ('Boyutları 2, 3 ve 4 cm olan tuğlalarla en küçük küp yapmak için kaç tuğla gerekir?', '72')],
+  'EKOK kenar uzunluğudur; kart sayısı ayrıca bulunur.'),
+sayfa(8, 'Her olay kendi periyodunun katlarında tekrarlanır; ikisi ortak katlarda buluşur.',
+  [('6 ve 8 dakikada bir kalkan iki otobüs birlikte kalktıktan kaç dakika sonra yine birlikte kalkar?', '24'), ('Biri 4, diğeri 10 günde bir gelen iki görevli bugün birlikte geldi. 60 gün içinde (bugün hariç) kaç kez birlikte gelirler?', '3'), ('10, 15 ve 25 dakikada bir çalan üç alarm 08.00’de birlikte çaldı. Sonraki ortak çalış saat kaçtadır?', '10.30')],
+  'Yanıp sönmede periyot, iki sürenin toplamıdır.'),
+sayfa(9, 'Kalanı çıkarınca geriye bölünen kısım kalır; aranan sayı o farkların ortak bölenidir.',
+  [('20 ve 32’yi böldüğünde 2 kalanını veren en büyük doğal sayı kaçtır?', '6'), ('45’i bölünce 3, 68’i bölünce 5 kalanını veren en büyük sayı kaçtır?', '21'), ('61 ve 93 sayılarını böldüğünde 5 kalanını veren kaç doğal sayı vardır?', '1')],
+  'Bölen, kalandan büyük olmalıdır.'),
+sayfa(10, 'Aranan sayıdan ortak kalanı çıkarınca (ya da ortak farkı ekleyince) her iki bölene bölünen bir sayı elde edilir.',
+  [('4, 5 ve 6’ya bölününce 3 kalanını veren, 3’ten büyük en küçük sayı kaçtır?', '63'), ('6’ya bölününce 5, 8’e bölününce 7 kalanını veren en küçük pozitif tam sayı kaçtır?', '23'), ('Bir sayma sayısı 4’e bölününce 1, 7’ye bölününce 4 kalanını veriyor. İki basamaklı en büyük değeri kaçtır?', '81')],
+  'Önce EKOK alınır, sonra kalan eklenir.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'EBOB – EKOK', ['Asal çarpanlar', 'EBOB', 'EKOK', 'EBOB · EKOK bağıntısı', 'Parçalama', 'Dikim', 'Oluşturma', 'Periyodik olaylar', 'Kalanlı EBOB', 'Kalanlı EKOK'], S)

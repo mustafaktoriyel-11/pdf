@@ -1,4 +1,4 @@
-"""TYT Sayı Basamakları konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Sayı Basamakları konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from itertools import permutations
 D = os.path.dirname(os.path.abspath(__file__))
@@ -43,6 +43,32 @@ def hucre(x, y, m, w=40, h=40, boy=20, dolgu=ACIK, cizgi=MAVI):
 SIKI = ('<style>.sayfa:first-child .formul{font-size:15px;line-height:20px;padding:2px 12px}'
         '.sayfa:first-child .ust-k{gap:2px;padding:2px 10px}</style>')
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+RENK.clear()
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Basamak ve sayı değeri =================
 g = []
 adlar = ['binler', 'yüzler', 'onlar', 'birler', 'onda birler', 'yüzde birler']
@@ -258,6 +284,68 @@ B8 = kutu(8, 'Toplama ve Çarpma', 'İşleme birlerden başla; eldeyi sola taş�
           ['3x + 4x = 406, x = 58', '58 · 34'], '1972'),
     hata('46 · 23 işleminde ikinci satır', '46 · 2 = 92', '46 · 20 = 920'))
 
-yaz(D, PID, 'Sayı Basamakları', 'Sayı Basamakları – Konu Özeti',
-    ['Basamak değeri', 'Çözümleme', 'AB ve BA', 'ABC ve CBA', 'Rakam ekleme', 'Koşullu rakamlar', 'Rakam sayısı', 'Toplama ve çarpma'],
-    '', 'SAYI BASAMAKLARI', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+
+I = range(10,100)
+assert 700+70+3 == 773 and 7000+70 == 7070 and 200-30 == 170 and 5000+300+40 == 5340
+assert {Q(n%10, n//10) for n in I if n == 7*sum(divmod(n,10))} == {Q(1,2)}
+assert {n//100 for n in range(100,1000) if n - n%100 == 600} == {6}
+r = lambda n: int(str(n)[::-1])
+assert {sum(divmod(n,10)) for n in I if n % 10 and n + r(n) == 154} == {14}
+assert {n//10 - n%10 for n in I if n % 10 and n - r(n) == 54} == {6} and sum(1 for n in I if n % 10 and n - r(n) == 36) == 5
+U = [n for n in range(100,1000) if n % 10]
+assert {n//100 - n%10 for n in U if n - r(n) == 396} == {4}
+assert {n + r(n) for n in U if n//100 + n%10 == 9 and n//10%10 == 5} == {1009}
+assert {(n//100)*(n%10) for n in U if n - r(n) == 297 and n//100 + n%10 == 11} == {28}
+assert [n for n in I if 10*n - n == 378] == [42]
+assert len(list(itertools.permutations('1234',2))) == 12 and min(n for n in range(100,1000) if str(n)[0] > str(n)[1] > str(n)[2]) == 210
+assert sum('7' in str(n) for n in I) == 18
+rk = lambda n: sum(len(str(i)) for i in range(1,n+1))
+assert rk(30) == 51 and rk(120) == 252 and rk(136) == 300
+assert {a+b for a in range(1,10) for b in range(10) if a != b and b != 7 and 3*(10*a+b) == 70+b} == {7}
+assert 5*36 == 180 and 215 % 5 == 0 and 215//5 == 43 and 43*23 == 989
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:18px;line-height:25px}.baslik-kutusu .alt{font-size:11px;line-height:15px}</style>"""
+
+S = [
+sayfa(1, 'Sayma sistemimiz onluktur: her basamak sağındakinin 10 katı değerindedir.',
+  [('4 275 sayısında 2’nin basamak değeri kaçtır?', '200'), ('7 373 sayısındaki 7’lerin basamak değerleri toplamı kaçtır?', '7070'), ('Üç basamaklı bir sayının yüzler basamağı 2 artırılıp onlar basamağı 3 azaltılırsa sayı kaç artar?', '170')],
+  'Basamak değeri, rakamın bulunduğu yere göre hesaplanır.'),
+sayfa(2, 'Sayıyı basamak değerlerine ayırınca harfler üzerinde toplama ve çıkarma yapabilirsin.',
+  [('Şekildeki yüzlük ve birlik blokların gösterdiği sayıya 5 onluk eklenirse hangi sayı elde edilir?<svg width="272" height="66" viewBox="0 0 272 66" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="10" y="6" width="54" height="54" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><line x1="15.4" y1="6" x2="15.4" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="11.4" x2="64" y2="11.4" stroke="#1e3fd8" stroke-width="0.5"/><line x1="20.8" y1="6" x2="20.8" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="16.8" x2="64" y2="16.8" stroke="#1e3fd8" stroke-width="0.5"/><line x1="26.200000000000003" y1="6" x2="26.200000000000003" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="22.200000000000003" x2="64" y2="22.200000000000003" stroke="#1e3fd8" stroke-width="0.5"/><line x1="31.6" y1="6" x2="31.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="27.6" x2="64" y2="27.6" stroke="#1e3fd8" stroke-width="0.5"/><line x1="37.0" y1="6" x2="37.0" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="33.0" x2="64" y2="33.0" stroke="#1e3fd8" stroke-width="0.5"/><line x1="42.400000000000006" y1="6" x2="42.400000000000006" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="38.400000000000006" x2="64" y2="38.400000000000006" stroke="#1e3fd8" stroke-width="0.5"/><line x1="47.800000000000004" y1="6" x2="47.800000000000004" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="43.800000000000004" x2="64" y2="43.800000000000004" stroke="#1e3fd8" stroke-width="0.5"/><line x1="53.2" y1="6" x2="53.2" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="49.2" x2="64" y2="49.2" stroke="#1e3fd8" stroke-width="0.5"/><line x1="58.6" y1="6" x2="58.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="10" y1="54.6" x2="64" y2="54.6" stroke="#1e3fd8" stroke-width="0.5"/><rect x="72" y="6" width="54" height="54" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><line x1="77.4" y1="6" x2="77.4" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="11.4" x2="126" y2="11.4" stroke="#1e3fd8" stroke-width="0.5"/><line x1="82.8" y1="6" x2="82.8" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="16.8" x2="126" y2="16.8" stroke="#1e3fd8" stroke-width="0.5"/><line x1="88.2" y1="6" x2="88.2" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="22.200000000000003" x2="126" y2="22.200000000000003" stroke="#1e3fd8" stroke-width="0.5"/><line x1="93.6" y1="6" x2="93.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="27.6" x2="126" y2="27.6" stroke="#1e3fd8" stroke-width="0.5"/><line x1="99.0" y1="6" x2="99.0" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="33.0" x2="126" y2="33.0" stroke="#1e3fd8" stroke-width="0.5"/><line x1="104.4" y1="6" x2="104.4" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="38.400000000000006" x2="126" y2="38.400000000000006" stroke="#1e3fd8" stroke-width="0.5"/><line x1="109.80000000000001" y1="6" x2="109.80000000000001" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="43.800000000000004" x2="126" y2="43.800000000000004" stroke="#1e3fd8" stroke-width="0.5"/><line x1="115.2" y1="6" x2="115.2" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="49.2" x2="126" y2="49.2" stroke="#1e3fd8" stroke-width="0.5"/><line x1="120.6" y1="6" x2="120.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="72" y1="54.6" x2="126" y2="54.6" stroke="#1e3fd8" stroke-width="0.5"/><rect x="134" y="6" width="54" height="54" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><line x1="139.4" y1="6" x2="139.4" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="11.4" x2="188" y2="11.4" stroke="#1e3fd8" stroke-width="0.5"/><line x1="144.8" y1="6" x2="144.8" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="16.8" x2="188" y2="16.8" stroke="#1e3fd8" stroke-width="0.5"/><line x1="150.2" y1="6" x2="150.2" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="22.200000000000003" x2="188" y2="22.200000000000003" stroke="#1e3fd8" stroke-width="0.5"/><line x1="155.6" y1="6" x2="155.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="27.6" x2="188" y2="27.6" stroke="#1e3fd8" stroke-width="0.5"/><line x1="161.0" y1="6" x2="161.0" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="33.0" x2="188" y2="33.0" stroke="#1e3fd8" stroke-width="0.5"/><line x1="166.4" y1="6" x2="166.4" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="38.400000000000006" x2="188" y2="38.400000000000006" stroke="#1e3fd8" stroke-width="0.5"/><line x1="171.8" y1="6" x2="171.8" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="43.800000000000004" x2="188" y2="43.800000000000004" stroke="#1e3fd8" stroke-width="0.5"/><line x1="177.2" y1="6" x2="177.2" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="49.2" x2="188" y2="49.2" stroke="#1e3fd8" stroke-width="0.5"/><line x1="182.6" y1="6" x2="182.6" y2="60" stroke="#1e3fd8" stroke-width="0.5"/><line x1="134" y1="54.6" x2="188" y2="54.6" stroke="#1e3fd8" stroke-width="0.5"/><rect x="210" y="49" width="11" height="11" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><rect x="224" y="49" width="11" height="11" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><rect x="238" y="49" width="11" height="11" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><rect x="252" y="49" width="11" height="11" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/></svg>', '354'), ('AB iki basamaklı, AB = 7 · (A + B) ise B’nin A’ya oranı kaçtır?', '1/2'), ('ABC üç basamaklı bir sayı, BC iki basamaklı bir sayı ve ABC − BC = 600 ise A kaçtır?', '6')],
+  'AB yazımı çarpım değil, iki basamaklı bir sayıdır.'),
+sayfa(3, 'AB + BA = 10A + B + 10B + A = 11A + 11B olur; çıkarınca 9A − 9B kalır.',
+  [('AB + BA = 154 ise A + B kaçtır?', '14'), ('AB − BA = 54 ise A − B kaçtır?', '6'), ('Rakamları sıfırdan farklı olan AB sayıları için aşağıdaki işlem veriliyor. Kaç farklı AB sayısı vardır?<svg width="230" height="46" viewBox="0 0 230 46" style="display:block;margin:3px auto 1px;font-family:inherit"><rect x="4" y="4" width="32" height="36" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="20" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">A</text><rect x="40" y="4" width="32" height="36" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="56" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">B</text><rect x="100" y="4" width="32" height="36" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="116" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">B</text><rect x="136" y="4" width="32" height="36" rx="5" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="152" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">A</text><text x="86" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">−</text><text x="202" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#0c1a6b">= 36</text></svg>', '5')],
+  '10A + B − (10B + A) = 9A − 9B.'),
+sayfa(4, 'Ters çevirince yüzler ile birler yer değiştirir, onlar yerinde kalır.',
+  [('ABC − CBA = 396 ise A − C kaçtır?', '4'), ('A + C = 9 ve B = 5 ise ABC + CBA kaçtır?', '1009'), ('ABC − CBA = 297 ve A + C = 11 ise A · C kaçtır?', '28')],
+  'B iki sayıda da onlar basamağındadır: 10B + 10B = 20B.'),
+sayfa(5, 'Sağa bir rakam yazınca eski rakamların her biri bir basamak sola kayar, yani 10 katına çıkar.',
+  [('x sayısının sağına 7 yazılınca oluşan sayıyı x cinsinden yaz.', '10x + 7'), ('İki basamaklı x’in soluna 4 yazılınca sayı kaç artar?', '400'), ('İki basamaklı bir sayının sağına 0 yazılınca sayı 378 artıyor. Bu sayı kaçtır?', '42')],
+  'İki basamaklı sayının soluna yazılan rakam yüzler basamağına gelir.'),
+sayfa(6, 'En soldaki basamağa konan rakam sayının büyüklüğünü en çok etkiler.',
+  [('1, 2, 3, 4 rakamlarıyla, rakamları farklı kaç iki basamaklı sayı yazılır?', '12'), ('Rakamları soldan sağa azalan üç basamaklı en küçük sayı kaçtır?', '210'), ('En az bir rakamı 7 olan kaç iki basamaklı doğal sayı vardır?', '18')],
+  'Sayının başındaki 0 basamak sayılmaz.'),
+sayfa(7, '1–9 arasında her sayı 1 rakam, 10–99 arasında her sayı 2 rakamla yazılır; grupları ayrı saymak gerekir.',
+  [('1’den 30’a kadar sayılar yan yana yazılırsa kaç rakam kullanılır?', '51'), ('Bir kitabın sayfaları 1’den 120’ye kadar numaralanıyor. Kaç rakam kullanılır?', '252'), ('Sayfa numaralandırmasında 300 rakam kullanılan kitap kaç sayfadır?', '136')],
+  'İki uç da sayıldığı için farka 1 eklenir.'),
+sayfa(8, 'İkinci çarpanın onlar basamağı 10’larca değer taşır; bu yüzden o satır bir basamak sola kaydırılır.',
+  [('Şekildeki toplama işleminde ▲ ve ■ birer rakamdır. ▲ + ■ kaçtır?<svg width="120" height="76" viewBox="0 0 120 76" style="display:block;margin:3px auto 1px;font-family:inherit"><text x="52" y="18" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">3</text><rect x="66" y="4" width="17" height="17" rx="0" fill="#e9edfb" stroke="#1e3fd8" stroke-width="1.4"/><text x="74.5" y="17" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3fd8">▲</text><text x="20" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">+</text><rect x="43" y="29" width="17" height="17" rx="0" fill="#fbe3cc" stroke="#d96a0b" stroke-width="1.4"/><text x="51.5" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#d96a0b">■</text><text x="74" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">7</text><line x1="14" y1="52" x2="92" y2="52" stroke="#0c1a6b" stroke-width="1.8"/><text x="52" y="71" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">8</text><text x="74" y="71" text-anchor="middle" font-size="17" font-weight="700" fill="#0c1a6b">2</text></svg>', '9'), ('Bir çarpma işleminde çarpanlardan biri 36’dır. Öteki çarpan 5 artırılırsa sonuç kaç artar?', '180'), ('Bir sayı 23 ile çarpılırken satırlar kaydırılmadan toplanınca 215 bulunuyor. Doğru sonuç kaçtır?', '989')],
+  'Onlar basamağındaki 2 aslında 20’dir.'),
+
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Sayı Basamakları', ['Basamak değeri', 'Çözümleme', 'AB ve BA', 'ABC ve CBA', 'Rakam ekleme', 'Koşullu rakamlar', 'Rakam sayısı', 'Toplama ve çarpma'], S)
