@@ -371,15 +371,222 @@ _g.egri(lambda x: 4 * x - x * x, -.1, 3.4, TURUNCU); _g.nokta(1, 3)
 _g.yazi(1.7, 5, 'x² + k', MAVI, 11, 'end', dx=-4); _g.yazi(3, 2.4, '4x − x²', TURUNCU, 11, 'end', dx=8, dy=14)
 sk_koy(8, 3, 'Şekildeki y = x² + k ile y = 4x − x² eğrileri teğettir. k kaçtır?', _g.svg())
 
-KONU = 'Türev 2'
-yaz_ozet(D, PID, KONU,
-    ['Teğet', 'Normal', 'Eğimi verilen teğet', 'Artan–azalan', 'Yerel ekstremum',
-     'f′ grafiği', 'Yatay teğetler', 'Teğet eğriler, en dik nokta'],
-    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+# ================= 2 sayfalık düzen =================
+def adim(no, metin):
+    return (f'<div style="display:flex;gap:8px;align-items:baseline;text-align:left"><b style="background:{MAVI};color:#fff;border-radius:50%;width:19px;height:19px;'
+            f'display:inline-block;text-align:center;line-height:19px;font-size:12px;flex:none">{no}</b><span>{metin}</span></div>')
 
-# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
-_yol = os.path.join(D, 'konu-ozeti.html')
-_h = open(_yol, encoding='utf-8').read()
-_eski = f'<br>{KONU} – Konu Özeti</h1>'
-assert _eski in _h
-open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Türev 2 – Konu Özeti' + '</h1>'))
+
+def adimlar(*m):
+    return '<div style="display:flex;flex-direction:column;gap:5px">' + ''.join(adim(i, x) for i, x in enumerate(m, 1)) + '</div>'
+
+
+def kart(baslik, ic, alt=''):
+    return ('<div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;border:1px solid var(--kenar);border-radius:8px;background:#fff;padding:4px 6px;gap:2px;text-align:center">'
+            f'<b style="font-size:13px;color:var(--lacivert)">{baslik}</b>{ic}<span style="font-size:12.5px">{alt}</span></div>')
+
+
+def izgara(n, *k):
+    return f'<div style="display:grid;grid-template-columns:repeat({n},auto);gap:8px;justify-content:center;align-self:stretch">' + ''.join(k) + '</div>'
+
+
+def ayt(baslik, soru, adimlari, sekil=''):
+    return ('<div style="border-top:1px solid var(--kenar);padding:5px 12px;display:flex;flex-direction:column;gap:4px">'
+            f'<b class="et">AYT tipi örnek: {baslik}</b><div style="display:flex;align-items:center;gap:10px">'
+            f'<div style="flex:1;display:flex;flex-direction:column;gap:5px"><div>{soru}</div>{adimlar(*adimlari)}</div>{sekil}</div></div>')
+
+
+def mantik_sayfa(i, parca, ic, ust=None):
+    no, ad, kural, u = parca[:4]
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:8px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{kural}</div>{u if ust is None else ust}{ic}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {EK[i][0]}</div></div></div>')
+
+
+def soru_sayfa(i, parca, ornek_ayt, grafik=''):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    _, gerekce, sorular = EK[i]
+    cizgi = '' if grafik else ' style="border-top:0"'
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Sorular</div><div class="ic">{grafik}<div class="iki"{cizgi}>{o1}{o2}</div>'
+            f'{ornek_ayt}{denemeler(*sorular)}{sik_hata(durum, gerekce, yanlis, dogru)}</div></div>')
+
+
+def not_(m):
+    return f'<div class="kural" style="font-size:13px">{m}</div>'
+
+
+def ciz(x0, x1, y0, y1, bx, by, egriler=(), dogrular=(), noktalar=(), x_=(), y_=(), yazilar=(), pay=14):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=pay)
+    for f, a, b, renk in egriler:
+        g.egri(f, a, b, renk, 2.6, n=200)
+    for p, q, renk in dogrular:
+        g.parca(p, q, renk, 2.2)
+    for x in x_:
+        g.isaret_x(x)
+    for y in y_:
+        g.isaret_y(y)
+    for x, y, renk in noktalar:
+        g.nokta(x, y, renk)
+    for x, y, m, renk, hiza, dx, dy in yazilar:
+        g.yazi(x, y, m, renk, 13, hiza, dx=dx, dy=dy)
+    g.w += 8
+    return g.svg()
+
+KUTULAR = [B1, B2, B3, B4, B5, B6, B7, B8]
+T = turev
+
+# 1. teğet: üç adım
+_f = lambda x: x * x - 2 * x + 3
+assert _f(2) == 3 and yakin(T(_f, 2), 2)
+def _t1(nokta, cizgi):
+    return ciz(-1, 4, -1.6, 9, 34, 17, [(_f, -.6, 3.6, MAVI)], [((.3, -.4), (4, 7), TURUNCU)] if cizgi else [],
+               ([(2, 3, TURUNCU)] if nokta else []), x_=(2,), y_=(3,))
+M1 = mantik_sayfa(0, B1, not_('f(x) = x² − 2x + 3 eğrisine x = 2’de teğet: üç adım.')
+    + izgara(3, kart('① Nokta', _t1(True, False), 'f(2) = 3 → (2, 3)'), kart('② Eğim', _t1(True, False), 'f′(x) = 2x − 2 → f′(2) = 2'),
+             kart('③ Doğru', _t1(True, True), '<b>y − 3 = 2(x − 2)</b>')).replace('gap:8px', 'gap:4px'))
+_k = lambda x: x ** 3 - 3 * x
+assert yakin(T(_k, 2), 9) and _k(-4) == 9 * -4 - 16 == -52
+A1 = ayt('teğet eğriyi yine keser', 'f(x) = x³ − 3x eğrisine x = 2’de çizilen teğet, eğriyi başka hangi x’te keser?',
+    ('f(2) = 2, f′(2) = 9 → y = 9x − 16', 'x³ − 3x = 9x − 16 → x³ − 12x + 16 = 0',
+     'Teğet noktası çift kök: (x − 2)²(x + 4) = 0 → <b class="cv">x = −4</b>'))
+
+# 2. normal: eğim üçgenini 90° döndür
+_p = lambda x: x * x
+def _t2(normal):
+    g = Graf(-2.4, 4.4, -1, 4.6, 42, 42, pay=14)
+    g.egri(_p, -2.1, 2.1, MAVI, 2.6)
+    g.parca((.2, -.6), (2.6, 4.2), TURUNCU, 2.2)
+    g.parca((1, 1), (2, 1), GRI, 1.6, True); g.parca((2, 1), (2, 3), TURUNCU, 2.6)
+    g.yazi(1.5, 1, '1', GRI, 13, dy=15); g.yazi(2, 2, '2', TURUNCU, 13, 'start', dx=6)
+    if normal:
+        g.parca((-2, 2.5), (3.6, -.3), YESIL, 2.4)
+        g.parca((1, 1), (3, 1), GRI, 1.6, True); g.parca((3, 1), (3, 0), YESIL, 2.6)
+        g.yazi(3, .5, '1', YESIL, 13, 'start', dx=6, dy=4); g.yazi(2.6, 1, '2', GRI, 13, dy=-5)
+        g.yazi(-2, 2.5, 'normal', YESIL, 13, 'start', dy=-8)
+    g.nokta(1, 1)
+    g.yazi(2.6, 4.2, 'teğet', TURUNCU, 13, 'start', dx=4, dy=8)
+    return g.svg()
+M2 = mantik_sayfa(1, B2, not_('y = x², A(1, 1): teğetin eğim üçgenini 90° döndürürsen normalinki çıkar.')
+    + izgara(2, kart('① Teğet: 1 sağa, 2 yukarı', _t2(False), 'm = 2'), kart('② Dik: 2 sağa, 1 aşağı', _t2(True), f'm<sub>n</sub> = −{kesir(1, 2)}')))
+assert yakin((-1.5) ** 2, -.5 * -1.5 + 1.5)
+A2 = ayt('normal eğriyi yine keser', 'y = x² eğrisine x = 1’de çizilen normal, parabolü başka hangi x’te keser?',
+    (f"m = 2 → m<sub>n</sub> = −{kesir(1, 2)}; normal: y = −{kesir('x', 2)} + {kesir(3, 2)}", 'x² ile eşitle: 2x² + x − 3 = 0',
+     f"(x − 1)(2x + 3) = 0 → <b class=\"cv\">x = −{kesir(3, 2)}</b>"))
+
+# 3. eğimi verilen: paralel doğru ailesi
+_g3 = ciz(-3, 4.6, -5.5, 9.5, 62, 22, [(_p, -3, 3, MAVI)],
+    [((-1.8, -.6), (3, 9), GRI), ((-1.6, -4.2), (3.6, 6.2), TURUNCU), ((0, -4), (4.4, 4.8), YESIL)],
+    [(1, 1, KIRMIZI)], x_=(1,), y_=(1,),
+    yazilar=[(3, 9, 'y = 2x + 3', GRI, 'start', 5, 6), (3.6, 6.2, 'y = 2x − 1', TURUNCU, 'start', 4, 6), (4.4, 4.8, 'y = 2x − 4', YESIL, 'end', 6, -10)])
+M3 = mantik_sayfa(2, B3, not_('Eğimi 2 olan doğruyu yukarıdan aşağı kaydır: y = 2x + k. Yalnız biri teğet.') + _g3
+    + '<table class="tb" style="font-size:13px"><tr><th>k</th><td>3</td><td><b>−1</b></td><td>−4</td></tr><tr><th>x² − 2x − k = 0, Δ = 4 + 4k</th><td>Δ &gt; 0</td><td><b>Δ = 0</b></td><td>Δ &lt; 0</td></tr>'
+      '<tr><th>ortak nokta</th><td>2</td><td><b>1 (teğet)</b></td><td>yok</td></tr></table>', ust=formul('f′(x) = m', '<span>Paralel: m = m<sub>d</sub></span>', '<span>Dik: m · m<sub>d</sub> = −1</span>', 'Doğru–parabol teğet: Δ = 0'))
+A3 = ayt('en kısa uzaklık', 'y = x² parabolü ile y = 2x − 4 doğrusu arasındaki en kısa uzaklık kaçtır?',
+    ('En yakın noktada teğet doğruya paraleldir: 2x = 2 → (1, 1)', 'Doğru: 2x − y − 4 = 0',
+     f"Uzaklık: {kesir('|2 − 1 − 4|', kok('5'))} = <b class=\"cv\">{kesir(3, kok('5'))}</b>"))
+
+# 4. artan–azalan
+_c = lambda x: (x ** 3 - 3 * x * x - 9 * x + 2) / 6
+_cp = lambda x: (x * x - 2 * x - 3) / 2
+assert all(yakin(T(_c, x), _cp(x)) for x in (-2, 0, 4))
+def _serit(f, y0, y1, by, ad, renk):
+    g = Graf(-3.2, 5.6, y0, y1, 46, by, pay=14)
+    for a, b, z in ((-2.6, -1, '#eaf8f0'), (-1, 3, '#fdecec'), (3, 4.8, '#eaf8f0')):
+        g.g.insert(0, f'<rect x="{g.X(a)}" y="{g.Y(y1)}" width="{g.X(b) - g.X(a)}" height="{g.Y(y0) - g.Y(y1)}" fill="{z}"/>')
+    g.egri(f, -2.6, 4.8, renk, 2.6)
+    for x in (-1, 3):
+        g.cizgi_px(g.X(x), g.Y(y0), g.X(x), g.Y(y1), GRI, 1, True)
+        g.nokta(x, f(x), TURUNCU)
+    g.yazi(-1, 0, '−1', LACIVERT, 12, 'end', dx=-3, dy=15); g.yazi(3, 0, '3', LACIVERT, 12, 'start', dx=4, dy=15)
+    g.yazi(4.8, f(4.8), ad, renk, 14, 'start', dx=6)
+    return g.svg().replace('>y</text>', f'>{ad}</text>')
+_y = [_c(x) for x in (-2.6, -1, 3, 4.8)]
+M4 = mantik_sayfa(3, B4, not_('f(x) = (x³ − 3x² − 9x + 2)/6 için f′ = (x + 1)(x − 3)/2. Üç adım: türev al, kök bul, işarete bak.')
+    + '<div>' + _serit(_c, min(_y) - .5, max(_y) + .7, 24, 'f', MAVI) + _serit(_cp, -2.6, max(_cp(-2.6), _cp(4.8)) + .5, 17, 'f′', KIRMIZI) + '</div>'
+    + '<table class="tb" style="font-size:13px"><tr><th>x</th><td>x &lt; −1</td><td>(−1, 3)</td><td>x &gt; 3</td></tr><tr><th>f′</th><td>+</td><td>−</td><td>+</td></tr><tr><th>f</th><td>artar ↗</td><td>azalır ↘</td><td>artar ↗</td></tr></table>',
+    ust=formul('Artan: f′ ≥ 0 (tek tek sıfır olabilir)', 'f′ = ax² + bx + c: a &gt; 0, Δ ≤ 0').replace('class="formul"', 'class="formul" style="font-size:14px"'))
+assert [a for a in range(-20, 21) if 4 * a * a - 4 * (a + 2) <= 0] == [-1, 0, 1, 2]
+A4 = ayt('her yerde artan', f"f(x) = {kesir('x³', 3)} − ax² + (a + 2)x her yerde artan ise a’nın tam sayı değerleri toplamı kaçtır?",
+    ('f′(x) = x² − 2ax + a + 2 ≥ 0 olmalı', 'Δ = 4a² − 4(a + 2) ≤ 0 → (a − 2)(a + 1) ≤ 0', 'a = −1, 0, 1, 2 → toplam <b class="cv">2</b>'))
+
+# 5. yerel ekstremum: işaret değişimi
+def _t5(f, egim):
+    g = Graf(-2.2, 2.6, -1.9, 2.6, 36, 36, pay=12)
+    g.egri(f, -1.5, 1.5, MAVI, 2.8)
+    for x in (-1, 0, 1):
+        m = T(f, x)
+        renk = TURUNCU if abs(m) < 1e-6 else (YESIL if m > 0 else KIRMIZI)
+        d = .45 / max(1, abs(m) * .8)
+        g.parca((x - d, f(x) - m * d), (x + d, f(x) + m * d), renk, 3.4)
+        g.nokta(x, f(x), renk)
+    return g.svg()
+M5 = mantik_sayfa(4, B5, izgara(3, kart('+ → 0 → −', _t5(lambda x: 1.6 - x * x, 0), '<b>yerel maksimum</b>'),
+    kart('− → 0 → +', _t5(lambda x: x * x - .4, 0), '<b>yerel minimum</b>'), kart('+ → 0 → +', _t5(lambda x: x ** 3 / 2, 0), '<b>ekstremum değil</b>'))
+    .replace('gap:8px', 'gap:4px') + not_('Kısa çizgiler teğet: yeşil artı eğim, turuncu sıfır, kırmızı eksi eğim.'))
+_e = lambda x: x ** 3 - 3 * x * x - 9 * x + 5
+assert yakin(T(_e, -1), 0) and yakin(T(_e, 3), 0) and _e(-1) == 10 and _e(3) == -22
+A5 = ayt('katsayıları bul', 'f(x) = x³ + ax² + bx + c’nin yerel maks. noktası x = −1, yerel min. noktası x = 3 ve maks. değeri 10’dur. Min. değeri kaçtır?',
+    ('f′ = 3(x + 1)(x − 3) = 3x² − 6x − 9 → a = −3, b = −9', 'f(−1) = 5 + c = 10 → c = 5', 'f(3) = 27 − 27 − 27 + 5 = <b class="cv">−22</b>'))
+
+# 6. f′ grafiği -> f
+_fp = lambda x: (x + 1) * (x - 2) ** 2 / 4
+_F = lambda x: (x ** 4 / 4 - x ** 3 + 4 * x) / 4
+assert all(yakin(T(_F, x), _fp(x)) for x in (-2, 0, 3))
+def _alt(f, y0, y1, by, ad, renk):
+    g = Graf(-2.6, 4.6, y0, y1, 56, by, pay=14)
+    for a, b, z in ((-1.7, -1, '#fdecec'), (-1, 3.6, '#eaf8f0')):
+        g.g.insert(0, f'<rect x="{g.X(a)}" y="{g.Y(y1)}" width="{g.X(b) - g.X(a)}" height="{g.Y(y0) - g.Y(y1)}" fill="{z}"/>')
+    g.egri(f, -1.7, 3.6, renk, 2.6)
+    for x in (-1, 2):
+        g.cizgi_px(g.X(x), g.Y(y0), g.X(x), g.Y(y1), GRI, 1, True)
+        g.nokta(x, f(x), TURUNCU)
+    g.yazi(-1, 0, '−1', LACIVERT, 12, 'end', dx=-3, dy=15); g.yazi(2, 0, '2', LACIVERT, 12, 'start', dx=4, dy=15)
+    g.yazi(3.6, f(3.6), ad, renk, 14, 'start', dx=6)
+    return g.svg().replace('>y</text>', f'>{ad}</text>')
+_yf = [_F(-1.7 + i * 5.3 / 100) for i in range(101)]
+_yp = [_fp(-1.7 + i * 5.3 / 100) for i in range(101)]
+M6 = mantik_sayfa(5, B6, not_('Üstte verilen f′, altta ondan çıkan f. Üstte işarete, altta yöne bak.')
+    + '<div>' + _alt(_fp, min(_yp) - .3, max(_yp) + .5, 24, 'f′', KIRMIZI) + _alt(_F, min(_yf) - .3, max(_yf) + .4, 26, 'f', MAVI) + '</div>'
+    + '<table class="tb" style="font-size:13px"><tr><th>x</th><td>x &lt; −1</td><td>−1</td><td>(−1, 2)</td><td>2</td><td>x &gt; 2</td></tr><tr><th>f′</th><td>−</td><td>0</td><td>+</td><td>0</td><td>+</td></tr>'
+      '<tr><th>f</th><td>↘</td><td>min</td><td>↗</td><td>yatay teğet</td><td>↗</td></tr></table>',
+    ust=formul('Kesip geçer: ekstremum var', 'Değip döner: ekstremum yok').replace('class="formul"', 'class="formul" style="font-size:14px"'))
+_dg = ciz(-2.2, 3.4, -1.2, 4.4, 30, 17, dogrular=[((-1.8, -.8), (3, 4), MAVI)], noktalar=[(0, 1, MAVI), (2, 3, MAVI)], x_=(2,), y_=(1, 3),
+          yazilar=[(3, 4, 'f′', MAVI, 'start', 5, 4)])
+A6 = ayt('yeni fonksiyon kur', 'Doğru f′’ye aittir. g(x) = f(x) − 3x fonksiyonunun yerel minimum noktasının apsisi kaçtır?',
+    ('Grafikten: f′(x) = x + 1', 'g′(x) = f′(x) − 3 = x − 2', 'g′ işareti x = 2’de − → +: <b class="cv">2</b>'), _dg)
+import re as _re
+G6 = _re.sub(r' width="([\d.]+)" height="([\d.]+)"', lambda m: f' width="{float(m[1]) * .72:g}" height="{float(m[2]) * .72:g}"', G6, count=1)
+GRAFIK6 = f'<div style="display:flex;flex-direction:column;align-items:center">{G6}<b style="font-size:12.5px;color:var(--lacivert)">Örnek 1’in grafiği: y = f′(x)</b></div>'
+
+# 7. yatay teğetler: eğriyi kaydır
+_q = lambda x: x ** 3 - 3 * x
+_g7 = ciz(-3, 3.4, -5, 5.2, 70, 27, [(lambda x: _q(x) + 2, -2, 2.1, YESIL), (_q, -2.1, 2.1, GRI), (lambda x: _q(x) - 2, -2.1, 2, TURUNCU)],
+    noktalar=[(1, 0, YESIL), (-1, 0, TURUNCU)], x_=(), yazilar=[(1, 0, '1', LACIVERT, 'middle', 0, 18), (-1, 0, '−1', LACIVERT, 'middle', 0, -9),
+    (2.1, _q(2.1) + 2 - .2, 'k = 2', YESIL, 'start', 6, 4), (2.1, _q(2.1), 'k = 0', GRI, 'start', 6, 4), (2, 0, 'k = −2', TURUNCU, 'start', 8, 14)])
+M7 = mantik_sayfa(6, B7, not_('y = x³ − 3x + k: k eğriyi yalnız yukarı-aşağı kaydırır, yatay teğet yerleri (x = ±1) değişmez.') + _g7)
+assert all(yakin(_q(x) + k, 0) for x, k in ((1, 2), (-1, -2)))
+A7 = ayt('x eksenine teğet', 'y = x³ − 3x + k eğrisi x eksenine teğet ise k’nin alabileceği değerlerin çarpımı kaçtır?',
+    ('Yatay teğet: 3x² − 3 = 0 → x = ±1', 'Değme noktası eksende: y(1) = k − 2 = 0, y(−1) = k + 2 = 0', 'k = ±2 → çarpım <b class="cv">−4</b>'))
+
+# 8. teğet eğriler
+def _t8(g_, alt_):
+    return ciz(-.6, 2.8, -1, 4.6, 52, 30, [(_p, -.5, 2.1, MAVI), (g_, alt_[0], alt_[1], YESIL)], noktalar=[(1, 1, TURUNCU)], x_=(1,))
+M8 = mantik_sayfa(7, B8, izgara(3, kart('Kesişir', _t8(lambda x: 2 - x, (-.2, 2.6)), 'değer eşit, eğim farklı'),
+    kart('Paralel', _t8(lambda x: 2 * x + .2, (-.4, 2)), 'eğim eşit, değer farklı'), kart('Teğet', _t8(lambda x: 2 * x - 1, (.1, 2.4)), f'{VAR} <b>ikisi de eşit</b>'))
+    .replace('gap:8px', 'gap:4px'))
+assert 1 - 3 + 3 == 1 and 2 - 3 == -1
+A8 = ayt('parabol ve hiperbol', f"f(x) = x² + ax + b ile g(x) = {kesir(1, 'x')} eğrileri x = 1’de teğet ise a · b kaçtır?",
+    ('g(1) = 1, g′(1) = −1', 'f′(1) = 2 + a = −1 → a = −3', 'f(1) = 1 − 3 + b = 1 → b = 3. a · b = <b class="cv">−9</b>'))
+
+for _j in (1, 2):
+    _q_, _c_ = EK[5][2][_j]
+    EK[5][2][_j] = (_q_.replace('Aynı grafiğe göre', 'Sen dene 1’deki grafiğe göre'), _c_)
+
+MANTIK = [M1, M2, M3, M4, M5, M6, M7, M8]
+AYT_ = [A1, A2, A3, A4, A5, A6, A7, A8]
+SAYFALAR = []
+for i in range(8):
+    SAYFALAR += [MANTIK[i], soru_sayfa(i, KUTULAR[i], AYT_[i], GRAFIK6 if i == 5 else '')]
+yaz(D, PID, 'Türev 2', 'Türev 2 – Konu Özeti',
+    ['Teğet', 'Normal', 'Eğimi verilen teğet', 'Artan–azalan', 'Yerel ekstremum', 'f′ grafiği', 'Yatay teğetler', 'Teğet eğriler, en dik nokta'],
+    '', 'TÜREV 2', [[s] for s in SAYFALAR])
