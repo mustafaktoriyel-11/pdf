@@ -467,6 +467,104 @@ EK = [
 ]
 assert len(EK) == 10
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+# saat 03.20
+ic = [f'<circle cx="55" cy="55" r="50" fill="none" stroke="{LACIVERT}" stroke-width="2"/>']
+for k_ in range(12):
+    ic.append(sk_l(*sk_uc(55, 55, 50, 30 * k_), *sk_uc(55, 55, 45, 30 * k_), LACIVERT, 1.4))
+for n_, a_ in ((12, 90), (3, 0), (6, 270), (9, 180)):
+    x_, y_ = sk_uc(55, 55, 37, a_)
+    ic.append(sk_t(x_, y_ + 4, n_, LACIVERT, 11))
+ic += [sk_l(55, 55, *sk_uc(55, 55, 25, -10), MAVI, 4), sk_l(55, 55, *sk_uc(55, 55, 40, -30), TURUNCU, 2.2), sk_nokta(55, 55, '#222')]
+sk_koy(1, 3, 'Saat 03.20’de akrep ile yelkovan arasındaki küçük açı kaç derecedir?', sk_svg(110, 110, *ic))
+
+
+def dilim(aci, r_ad, aci_ad, yay_ad):
+    o = (12, 90)
+    p, q = sk_uc(*o, 80, 0), sk_uc(*o, 80, aci)
+    return sk_svg(130, 102, sk_p(f'M{o[0]} {o[1]}L{p[0]:.1f} {p[1]:.1f}A80 80 0 0 0 {q[0]:.1f} {q[1]:.1f}Z', MAVI, 2, '#eef1ff'),
+                  sk_yay(*o, 18, 0, aci), sk_t(*sk_uc(*o, 32, aci / 2), aci_ad, TURUNCU), sk_t(50, 101, r_ad),
+                  sk_t(*sk_uc(*o, 98, aci / 2), yay_ad, TURUNCU, 14))
+
+
+sk_koy(2, 1, 'Şekildeki daire diliminde yayın uzunluğu kaç cm’dir?', dilim(60, '6 cm', 'π/3', '?'))
+sk_koy(2, 2, 'Şekildeki daire diliminin alanı kaç cm²’dir?', dilim(45, '4 cm', 'π/4', ''))
+
+sk_koy(4, 1, 'Şekildeki dik üçgende sin α kaçtır?', sk_svg(150, 102,
+       sk_p('M14 86L118 86L118 8Z', MAVI, 2, '#eef1ff'), sk_p('M108 86V76H118', LACIVERT, 1.2),
+       sk_yay(14, 86, 24, 0, 36.9), sk_t(46, 80, 'α', TURUNCU, 13), sk_t(66, 99, '4'), sk_t(129, 52, '3'), sk_t(60, 42, '5')))
+sk_koy(4, 3, f"Şekildeki dik üçgende sin α = {kesir(3, 5)} ise üçgenin çevresi kaç cm’dir?", sk_svg(150, 96,
+       sk_p('M14 86L126 86L126 2Z', MAVI, 2, '#eef1ff'), sk_p('M116 86V76H126', LACIVERT, 1.2),
+       sk_yay(14, 86, 24, 0, 36.9), sk_t(46, 80, 'α', TURUNCU, 13), sk_t(56, 40, '20 cm')))
+
+sk_koy(5, 3, 'Şekildeki üçgenin alanı kaç cm²’dir?', sk_svg(120, 100,
+       sk_p('M14 84L100 84L57 9.5Z', MAVI, 2, '#eef1ff'), sk_yay(14, 84, 18, 0, 60), sk_t(43, 75, '60°', TURUNCU),
+       sk_t(57, 98, '6 cm'), sk_t(20, 44, '6 cm')))
+
+
+def birim(px, py, p_ad):
+    o = (70, 62)
+    x_, y_ = o[0] + 46 * px, o[1] - 46 * py
+    return sk_svg(196, 118, '<g transform="translate(23 0)">', f'<circle cx="70" cy="62" r="46" fill="none" stroke="{LACIVERT}" stroke-width="1.5"/>',
+                  sk_l(14, 62, 130, 62, '#222', 1), sk_l(70, 116, 70, 8, '#222', 1), sk_t(138, 66, 'x', '#222'), sk_t(79, 12, 'y', '#222'),
+                  sk_l(*o, x_, y_, TURUNCU, 2), sk_yay(*o, 14, 0, __import__('math').degrees(__import__('math').atan2(py, px))),
+                  sk_t(*sk_uc(70, 62, 24, __import__('math').degrees(__import__('math').atan2(py, px)) / 2), 'α', TURUNCU),
+                  sk_nokta(x_, y_), sk_t(x_ + (8 if px > 0 else -6), y_ - 6, p_ad, MAVI, 11, 'start' if px > 0 else 'end'),
+                  sk_t(122, 75, '1', '#222', 10), '</g>')
+
+
+sk_koy(6, 1, 'Birim çemberdeki P noktasını veren α için tan α kaçtır?', birim(.6, .8, 'P(3/5, 4/5)'))
+sk_koy(6, 3, 'Şekildeki P noktası birim çember üzerindedir. k kaçtır?', birim(-.5, sqrt(3) / 2, 'P(−1/2, k)'))
+
+g = Graf(-1, 3.4, -.8, 4.4, 30, 20, pay=13)
+g.parca((-.4, -.4 * sqrt(3)), (2.4, 2.4 * sqrt(3)))
+g.nokta(2, 2 * sqrt(3))
+g.yazi(2, 2 * sqrt(3), '(2, 2√3)', MAVI, 11, 'end', dx=-7, dy=-2)
+sk_koy(10, 2, 'Şekildeki doğru orijinden geçiyor. Eğim açısı kaç derecedir?', g.svg())
+g = Graf(-.8, 7.4, -.8, 5.4, 18, 18, pay=13)
+g.parca((.6, 5.4), (6.4, -.4))
+g.nokta(2, 4); g.nokta(5, 1)
+g.yazi(2, 4, 'A(2, k)', MAVI, 11, 'start', dx=6, dy=-2); g.yazi(5, 1, 'B(5, 1)', MAVI, 11, 'start', dx=6, dy=-2)
+sk_koy(10, 3, 'Şekildeki AB doğrusunun eğim açısı 135°’dir. k kaçtır?', g.svg())
+
 KONU = 'Trigonometri 1: Temel Kavramlar'
 yaz_ozet(D, PID, KONU,
     ['Açı ölçüleri', 'Yay ve dilim', 'Esas ölçü', 'Dik üçgen', 'Özel açılar', 'Birim çember', 'İşaretler',

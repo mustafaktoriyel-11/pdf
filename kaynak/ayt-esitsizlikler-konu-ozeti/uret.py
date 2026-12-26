@@ -468,6 +468,72 @@ EK = [
 ]
 assert len(EK) == 10
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+def sk_isx(g, *p):
+    """x ekseni üzerindeki sayılar: (x, dx) — eğriyle çakışmasın diye yana kaydırılır."""
+    for x, dx in p:
+        g.nokta(x, 0)
+        g.yazi(x, 0, str(x).replace('-', '−'), '#222', 11, dx=dx, dy=14)
+
+g = sk_g(lambda x: x * x - 5 * x + 6, .6, 4.4, -.6, 5.4, -1, 4.2, 26, 18)
+sk_isx(g, (2, -9), (3, 9))
+g.yazi(4.4, 3.4, 'f', MAVI, 13, 'start', dx=5)
+sk_koy(4, 1, 'Şekilde ikinci dereceden f’nin grafiği veriliyor. f(x) &lt; 0 eşitsizliğinin çözüm kümesi nedir?', g.svg())
+f_ = lambda x: (x + 1) * (x - 2) ** 2 * (x - 5)
+assert [x for x in range(-20, 21) if f_(x) < 0] == [0, 1, 3, 4]
+g = sk_g(f_, -1.15, 5.15, -2, 6.2, -23, 12, 21, 2.5)
+sk_isx(g, (-1, -10), (2, 0), (5, 9))
+g.yazi(5.15, 9, 'f', MAVI, 13, 'start', dx=5)
+sk_koy(6, 3, 'Şekilde dördüncü dereceden f’nin grafiği veriliyor. f(x) &lt; 0 sağlayan kaç x tam sayısı vardır?', g.svg())
+assert len([x for x in range(1, 40) if 4 + 9 > x > 9 - 4]) == 7
+sk_koy(10, 1, 'Şekildeki üçgende x kaç farklı tam sayı değeri alır?', sk_svg(140, 80,
+       sk_p('M10 66L130 66L48 16Z', MAVI, 2, '#eef1ff'), sk_t(20, 38, '4'), sk_t(98, 36, '9'), sk_t(70, 78, 'x', TURUNCU, 13)))
+
 yaz_ozet(D, PID, 'Eşitsizlikler',
     ['Özellikler', '1. derece', 'Mutlak değer', '2. derece', 'Her x için', 'Çarpım/bölüm',
      'Kesirli', 'Sistemler', 'Kök işareti', 'Modeller'],

@@ -326,6 +326,69 @@ EK = [
 ]
 assert len(EK) == 8
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+def sk_isx(g, *p):
+    """x ekseni üzerindeki sayılar: (x, dx) — eğriyle çakışmasın diye yana kaydırılır."""
+    for x, dx in p:
+        g.nokta(x, 0)
+        g.yazi(x, 0, str(x).replace('-', '−'), '#222', 11, dx=dx, dy=14)
+
+g = sk_g(lambda x: x * x, -1.6, 4.2, -2.2, 5.2, -3, 18.5, 22, 5.5)
+g.parca((-.4, -2.6), (4.6, 17.4), TURUNCU, 2)
+for x_ in (2 - sqrt(3), 2 + sqrt(3)):
+    g.nokta(x_, 4 * x_ - 1, '#222')
+g.yazi(-1.6, 5, 'y = x²', MAVI, 11, dy=-2); g.yazi(5.1, 3, 'y = 4x − 1', TURUNCU, 11, 'end', dy=8)
+sk_koy(3, 3, 'Şekildeki grafiklerin kesim noktalarının apsisleri farkı (mutlak değerce) kaçtır?', g.svg())
+assert 5 * (5 + 4) == 45
+sk_koy(8, 2, 'Şekildeki dikdörtgenin alanı 45 cm²’dir. Kısa kenar kaç cm’dir?', sk_svg(150, 82,
+       '<rect x="34" y="8" width="108" height="56" fill="#eef1ff" stroke="#1e3fd8" stroke-width="2"/>',
+       sk_t(18, 40, 'x', TURUNCU, 13), sk_t(88, 78, 'x + 4', TURUNCU, 12), sk_t(88, 41, '45 cm²')))
+
 yaz_ozet(D, PID, 'İkinci Dereceden Denklemler',
     ['Çarpanlara ayırma', 'Diskriminant', 'Kök formülü', 'Kök–katsayı', 'Denklem yazma',
      'Özel kökler', 'Dönüşümler', 'Problemler'],

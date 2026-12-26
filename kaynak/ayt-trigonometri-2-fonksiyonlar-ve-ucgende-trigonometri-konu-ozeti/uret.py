@@ -359,6 +359,82 @@ EK = [
 ]
 assert len(EK) == 8
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+def dalga(f, lo, hi, by, ys, xs, b=2 * pi + .3):
+    g = Graf(-.3, b, lo - .6, hi + .8, 26, by, pay=13)
+    g.egri(f, 0, 2 * pi)
+    for y_ in ys:
+        g.parca((0, y_), (2 * pi, y_), '#9aa6dd', 1, True); g.isaret_y(y_)
+    for x_, ad_ in xs:
+        g.isaret_x(x_, ad_)
+    return g
+
+
+assert yakin(aralik(lambda x: 4 * sin(x) + 3, 0, 2 * pi)[1], 7) and yakin(aralik(lambda x: 4 * sin(x) + 3, 0, 2 * pi)[0], -1)
+sk_koy(2, 3, 'Şekilde f(x) = a sin x + b (a &gt; 0) grafiği veriliyor. a · b kaçtır?',
+       dalga(lambda x: 4 * sin(x) + 3, -1, 7, 11, (7, -1), ((2 * pi, '2π'),)).svg())
+g = dalga(sin, -1, 1, 30, (), ((pi, 'π'), (2 * pi, '2π')))
+g.parca((0, .5), (2 * pi, .5), TURUNCU, 2)
+g.nokta(pi / 6, .5, TURUNCU); g.nokta(5 * pi / 6, .5, TURUNCU)
+g.yazi(2 * pi, .5, 'y = 1/2', TURUNCU, 11, 'end', dy=-6)
+sk_koy(3, 3, 'Şekildeki y = sin x grafiği ile doğrunun [0, 2π] aralığındaki kesim apsisleri toplamı kaçtır?', g.svg())
+sk_koy(4, 1, 'Şekilde y = a sin x + d grafiği veriliyor. |a| kaçtır?',
+       dalga(lambda x: 2 * sin(x) + 3, 0, 5, 14, (5, 1), ((2 * pi, '2π'),)).svg())
+sk_koy(4, 3, 'Şekilde f(x) = a sin bx + d (a, b &gt; 0) grafiği veriliyor. a + b + d kaçtır?',
+       dalga(lambda x: 3 * sin(2 * x) + 1, -2, 4, 14, (4, -2), ((pi, 'π'), (2 * pi, '2π'))).svg())
+
+c_ = (62, 58)
+A_, B_, C_ = sk_uc(*c_, 48, 100), sk_uc(*c_, 48, 240), sk_uc(*c_, 48, 300)
+sk_koy(6, 1, 'Şekilde m(A) = 30° ve |BC| = 4 ise çevrel çemberin yarıçapı R kaçtır?', sk_svg(124, 116,
+       f'<circle cx="62" cy="58" r="48" fill="none" stroke="#9aa6dd" stroke-width="1.5"/>',
+       sk_p(f'M{A_[0]:.1f} {A_[1]:.1f}L{B_[0]:.1f} {B_[1]:.1f}L{C_[0]:.1f} {C_[1]:.1f}Z'),
+       sk_t(A_[0], A_[1] - 2, 'A'), sk_t(B_[0] - 9, B_[1] + 8, 'B'), sk_t(C_[0] + 9, C_[1] + 8, 'C'),
+       sk_t(58, 37, '30°', TURUNCU, 11), sk_t(62, 114, '4')))
+sk_koy(7, 1, 'Şekildeki ABC üçgeninde a kaçtır?', sk_svg(176, 94,
+       sk_p('M18 76L162 76L45 29.2Z', MAVI, 2, '#eef1ff'), sk_yay(18, 76, 16, 0, 60), sk_t(44, 69, '60°', TURUNCU),
+       sk_t(9, 82, 'A'), sk_t(171, 82, 'B'), sk_t(45, 22, 'C'), sk_t(90, 90, 'c = 8'), sk_t(18, 48, 'b = 3'), sk_t(110, 46, 'a = ?')))
+sk_koy(8, 2, 'Şekildeki paralelkenarın alanı kaçtır?', sk_svg(176, 84,
+       sk_p('M62 66L158 66L106 36L10 36Z', MAVI, 2, '#eef1ff'),
+       sk_yay(62, 66, 16, 0, 150), sk_t(66, 45, '150°', TURUNCU, 11), sk_t(110, 80, '8'), sk_t(26, 62, '5')))
+
 KONU = U
 yaz_ozet(D, PID, KONU,
     ['Periyot', 'En büyük–en küçük değer', 'Grafikler', 'Ters trigonometri', 'Sinüs ve kosinüs teoremleri', 'Alan'],

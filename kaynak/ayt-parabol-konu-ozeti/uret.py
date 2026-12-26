@@ -374,6 +374,93 @@ EK = [
 ]
 assert len(EK) == 10
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+def sk_isx(g, *p):
+    """x ekseni üzerindeki sayılar: (x, dx) — eğriyle çakışmasın diye yana kaydırılır."""
+    for x, dx in p:
+        g.nokta(x, 0)
+        g.yazi(x, 0, str(x).replace('-', '−'), '#222', 11, dx=dx, dy=14)
+
+f_ = lambda x: x * x - 10 * x + 24
+assert f_(2) == f_(8)
+g = sk_g(f_, .9, 9.1, -1, 10.5, -2, 16.5, 16, 5.5)
+g.parca((2, f_(2)), (8, f_(8)), TURUNCU, 1.4, True)
+for x_ in (2, 8):
+    g.nokta(x_, f_(x_)); g.kilavuz(x_, f_(x_)); g.isaret_x(x_)
+sk_koy(2, 3, 'Şekilde f(x) = x² + bx + c grafiğinde f(2) = f(8)’dir. b kaçtır?', g.svg())
+f_ = lambda x: 2 * (x - 1) * (x - 5)
+assert f_(0) == 10
+g = sk_g(f_, -.3, 6.3, -1.2, 7.2, -10, 15, 20, 5)
+sk_isx(g, (1, -8), (5, 8)); g.nokta(0, 10); g.isaret_y(10)
+sk_koy(3, 2, 'Şekildeki parabol y = a(x − 1)(x − 5) biçimindedir. a kaçtır?', g.svg())
+f_ = lambda x: x * x - 2 * x - 8
+g = sk_g(f_, -2.8, 4.8, -3.6, 5.8, -10.5, 6, 17, 7.5)
+g.g.insert(0, f'<path d="M{g.X(-2)} {g.Y(0)}L{g.X(4)} {g.Y(0)}L{g.X(0)} {g.Y(-8)}Z" fill="#fde6cf" stroke="{TURUNCU}" stroke-width="1.4"/>')
+g.nokta(-2, 0); g.nokta(4, 0); g.nokta(0, -8)
+assert .5 * (4 - -2) * 8 == 24
+sk_koy(5, 3, 'Şekilde y = x² − 2x − 8 grafiği veriliyor. Taralı üçgenin alanı kaçtır?', g.svg())
+g = sk_g(lambda x: x * x - 2 * x, -1.6, 4.4, -2.4, 5.6, -2, 11.5, 20, 8)
+g.parca((-2, 2), (5, 9), TURUNCU, 2)
+g.nokta(-1, 3, '#222'); g.nokta(4, 8, '#222')
+g.yazi(-1, 3, 'A', LACIVERT, 12, dx=-9, dy=-4); g.yazi(4, 8, 'B', LACIVERT, 12, dx=10, dy=6)
+g.yazi(-2.4, 8.6, 'y = x + 4', TURUNCU, 10, 'start')
+sk_koy(6, 3, 'Şekildeki y = x² − 2x ile y = x + 4 grafikleri A ve B’de kesişiyor. [AB]’nin orta noktasının apsisi kaçtır?', g.svg())
+kemer = lambda x: 9 * (1 - (x / 6) ** 2)
+assert abs(kemer(4) - 5) < 1e-9
+ic = sk_p('M15 82Q75 -62 135 82', MAVI, 2.4), sk_l(8, 82, 142, 82, '#222', 1.2), sk_l(75, 82, 75, 10, TURUNCU, 1.4, True), sk_l(115, 82, 115, 42, TURUNCU, 2)
+sk_koy(9, 3, 'Şekildeki parabol kemerde yerdeki açıklık 12 m, yükseklik 9 m’dir. h kaç m’dir?', sk_svg(150, 100,
+       *ic, sk_t(64, 50, '9', TURUNCU), sk_t(123, 66, 'h', TURUNCU, 13), sk_t(95, 79, '4', '#222', 11), sk_t(45, 96, '12 m', '#222', 11),
+       sk_l(15, 86, 135, 86, '#222', .8, True)))
+g = sk_g(lambda x: 4 - x * x, -2.7, 2.7, -3.4, 3.8, -3.6, 5.2, 21, 11)
+sk_isx(g, (-2, -10), (2, 9)); g.isaret_y(4, sag=True)
+g.yazi(2.7, -3, 'f', MAVI, 13, 'start', dx=5)
+sk_koy(10, 2, 'Şekilde f(x) = −x² + 4 grafiği veriliyor. f(x) ≥ 0 sağlayan kaç x tam sayısı vardır?', g.svg())
+
 yaz_ozet(D, PID, 'Parabol',
     ['Grafik', 'Tepe noktası', 'Denklem', 'Diskriminant', 'Kökler', 'Parabol–doğru', 'Öteleme',
      'En büyük–en küçük', 'Modelleme', 'Eşitsizlik'],

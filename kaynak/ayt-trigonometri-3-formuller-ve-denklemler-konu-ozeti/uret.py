@@ -419,6 +419,55 @@ EK = [
 ]
 assert len(EK) == 10
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+sk_koy(7, 1, 'Şekildeki direğin tepesi O noktasından yerden kaç derecelik açıyla görülür?', sk_svg(140, 100,
+       sk_l(14, 82, 110, 82, '#222', 1.2), sk_l(90, 82, 90, 14, TURUNCU, 3), sk_l(22, 82, 90, 14, MAVI, 1.8),
+       sk_yay(22, 82, 20, 0, 45), sk_t(49, 76, '?', TURUNCU, 14), sk_t(16, 92, 'O'), sk_t(56, 96, '5 m'), sk_t(108, 52, '5 m')))
+# göz hizası: A 2 m, B 3 m yukarıda, 6 m uzaktan (ölçek 17 px = 1 m)
+sk_koy(7, 3, 'Şekilde C göz hizasındadır. AB’yi gören θ açısının tanjantı kaçtır?', sk_svg(156, 96,
+       sk_l(14, 78, 116, 78, '#222', 1.2, True), sk_l(116, 78, 116, 27, '#222', 1.4), sk_l(14, 78, 116, 44, MAVI), sk_l(14, 78, 116, 27, MAVI),
+       sk_yay(14, 78, 40, 18.4, 26.6), sk_t(62, 55, 'θ', TURUNCU, 13), sk_nokta(116, 44), sk_nokta(116, 27),
+       sk_t(125, 47, 'A', MAVI, 11), sk_t(125, 28, 'B', MAVI, 11), sk_t(125, 82, 'C', '#222', 11), sk_t(65, 92, '6 m'),
+       sk_t(137, 65, '2 m', TURUNCU, 11), sk_t(142, 38, '1 m', TURUNCU, 11)))
+
 KONU = 'Trigonometri 3: Formüller ve Denklemler'
 yaz_ozet(D, PID, KONU,
     ['Toplam–fark', 'Tersine kullanma', 'İki kat', 'Yarım açı', 'Dönüşüm',

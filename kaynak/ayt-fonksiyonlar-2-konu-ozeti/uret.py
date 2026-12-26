@@ -331,6 +331,88 @@ EK = [
 ]
 assert len(EK) == 8
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+def sk_isx(g, *p):
+    """x ekseni üzerindeki sayılar: (x, dx) — eğriyle çakışmasın diye yana kaydırılır."""
+    for x, dx in p:
+        g.nokta(x, 0)
+        g.yazi(x, 0, str(x).replace('-', '−'), '#222', 11, dx=dx, dy=14)
+
+g = sk_g(lambda x: abs(x - 2) - 5, -4, 8, -4.6, 9, -6, 2, 10, 9)
+g.nokta(2, -5); g.kilavuz(2, -5); g.isaret_x(2, ust=True); g.isaret_y(-5)
+sk_koy(1, 2, 'Şekildeki grafik y = |x|’in ötelenmişidir. Kuralı nedir?', g.svg())
+f_ = lambda x: abs(x * x - 4)
+g = sk_g(f_, -3.1, 3.1, -3.8, 4.2, -1, 6.5, 22, 13)
+g.parca((-3.5, 3), (3.5, 3), TURUNCU, 2); g.yazi(3.5, 3, 'y = 3', TURUNCU, 11, 'start', dx=-4, dy=-5)
+sk_isx(g, (-2, -9), (2, 9))
+assert sum(1 for i in range(-3500, 3500) if (f_(i / 1000) - 3) * (f_((i + 1) / 1000) - 3) < 0 or f_(i / 1000) == 3) == 4
+sk_koy(4, 3, 'Şekilde y = |x² − 4| grafiği ve y = 3 doğrusu veriliyor. |x² − 4| = 3 kaç farklı köke sahiptir?', g.svg())
+f_ = lambda x: 2 * (x - 2) ** 2 - 3
+assert f_(0) == 5
+g = sk_g(f_, -.2, 4.2, -1, 5, -4.4, 7, 27, 11)
+g.nokta(2, -3); g.nokta(0, 5); g.kilavuz(2, -3); g.isaret_x(2, ust=True); g.isaret_y(-3); g.isaret_y(5)
+sk_koy(5, 2, 'Şekildeki parabolün tepesi (2, −3)’tür ve (0, 5)’ten geçer. y = a(x − 2)² − 3 ise a kaçtır?', g.svg())
+assert max(x * (40 - 2 * x) for x in range(41)) == 200
+sk_koy(6, 3, 'Duvar kenarına, üç kenarı 40 m telle çevrilen dikdörtgen bahçe yapılıyor. Alan en çok kaç m² olur?', sk_svg(130, 92,
+       '<rect x="10" y="8" width="110" height="10" fill="#c9cfe8"/>', sk_t(65, 17, 'duvar', LACIVERT, 10),
+       '<rect x="30" y="18" width="70" height="55" fill="#eef1ff"/>', sk_p('M30 18V73H100V18', TURUNCU, 2.4),
+       sk_t(21, 50, 'x', TURUNCU), sk_t(109, 50, 'x', TURUNCU), sk_t(65, 87, '40 − 2x', TURUNCU, 11)))
+g = sk_g(lambda x: x * x, -2.4, 4.3, -3, 5.6, -1.5, 19, 20, 5.5)
+g.parca((-1.5, -.5), (4.6, 17.8), TURUNCU, 2)
+g.nokta(-1, 1, '#222'); g.nokta(4, 16, '#222')
+g.yazi(-1, 1, 'A', LACIVERT, 12, dx=-3, dy=-8); g.yazi(4, 16, 'B', LACIVERT, 12, dx=-10, dy=-2)
+g.yazi(-2.4, 8, 'y = x²', MAVI, 11, 'middle', dx=2, dy=-2); g.yazi(2.6, 8, 'y = 3x + 4', TURUNCU, 11, 'start', dx=8, dy=8)
+sk_koy(7, 1, 'Şekildeki A ve B kesişim noktalarının apsisleri nelerdir?', g.svg())
+g = sk_g(lambda x: x + 3 + .15 * (x - 2) ** 2 * (1 if x > 2 else 0), -2.5, 3.4, -3.6, 4.4, -.8, 7, 18, 12)
+g.nokta(2, 5); g.kilavuz(2, 5); g.isaret_x(2); g.isaret_y(5)
+g.yazi(3.4, 6.7, 'f', MAVI, 13, 'start', dx=4)
+sk_koy(8, 1, 'Şekilde bire bir ve örten f’nin grafiği veriliyor. f⁻¹(5) kaçtır?', g.svg())
+
 yaz_ozet(D, PID, 'Fonksiyonlar 2',
     ['Öteleme', 'Yansıma', 'Genişleme ve daralma', '|f(x)| ve f(|x|)', 'İkinci dereceden fonksiyon',
      'Maksimum–minimum', 'Parabol ve doğru', 'Bileşke ve ters'],

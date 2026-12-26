@@ -340,6 +340,91 @@ EK = [
 ]
 assert len(EK) == 8
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+
+def sk_isx(g, *p):
+    """x ekseni üzerindeki sayılar: (x, dx) — eğriyle çakışmasın diye yana kaydırılır."""
+    for x, dx in p:
+        g.nokta(x, 0)
+        g.yazi(x, 0, str(x).replace('-', '−'), '#222', 11, dx=dx, dy=14)
+
+g = sk_g(lambda x: 2 * x + 1, -2, 3, -3, 4, -4, 8, 22, 9)
+g.nokta(-2, -3); g.nokta(3, 7); g.kilavuz(-2, -3); g.kilavuz(3, 7)
+g.isaret_x(-2, ust=True); g.isaret_x(3); g.isaret_y(-3, sag=True); g.isaret_y(7)
+sk_koy(1, 1, 'Şekilde f: [−2, 3] → ℝ fonksiyonunun grafiği veriliyor. Görüntü kümesi nedir?', g.svg())
+g = sk_g(lambda x: x * x + 2 * x, 0, 4.3, -.8, 5.4, -3, 29, 26, 3.6)
+for x_, y_, ad_ in ((1, 3, 'A(1, 3)'), (4, 24, 'B(4, 24)')):
+    g.nokta(x_, y_); g.yazi(x_, y_, ad_, MAVI, 11, 'start' if x_ == 1 else 'end', dx=6 if x_ == 1 else -7, dy=11 if x_ == 1 else -1)
+g.parca((1, 3), (4, 24), TURUNCU, 1.6)
+assert (24 - 3) / (4 - 1) == 7
+sk_koy(3, 2, 'Şekilde f(x) = x² + 2x grafiği veriliyor. [1, 4] aralığındaki ortalama değişim hızı kaçtır?', g.svg())
+g = sk_g(lambda x: x * x, -2.6, 2.6, -3.2, 3.6, -1, 7.5, 22, 12)
+g.parca((-3, 4), (3, 4), TURUNCU, 2); g.isaret_y(4, sag=False)
+g.yazi(-3.1, 4, 'y = 4', TURUNCU, 11, 'start', dy=-6); g.yazi(1.2, 6.6, 'y = x²', MAVI, 11)
+sk_koy(4, 1, 'Şekilde y = x² grafiği y = 4 doğrusunun altında kalırken x kaç tam sayı değeri alır?', g.svg())
+g = Graf(-4.6, 4.6, -3, 6, 17, 11, pay=12)
+g.egri(lambda x: x + 5, -4.5, 0); g.egri(lambda x: x - 2, 0, 4.5)
+g.nokta(0, 5, bos=True); g.nokta(0, -2); g.isaret_y(5, sag=True); g.isaret_y(-2); g.isaret_x(-4, ust=False)
+g.isaret_x(2, ust=True)
+g.yazi(-4.5, .5, 'x + 5', MAVI, 11, 'end', dx=16, dy=-18); g.yazi(4.5, 2.5, 'x − 2', MAVI, 11, 'end', dy=-8)
+sk_koy(6, 2, 'Şekildeki f parçalı fonksiyonu x &lt; 0 için x + 5, x ≥ 0 için x − 2’dir. f(f(1)) kaçtır?', g.svg())
+g = sk_g(lambda x: abs(x - 4), 0, 8.4, -.8, 9, -.8, 5.2, 18, 14)
+g.parca((-.5, 3), (8.6, 3), TURUNCU, 2); g.isaret_y(3); g.isaret_x(4)
+g.yazi(8.6, 3, 'y = 3', TURUNCU, 11, 'end', dy=14); g.yazi(3, 3.8, 'y = |x − 4|', MAVI, 11)
+sk_koy(7, 1, 'Şekildeki iki grafiğin kesim noktalarının apsisleri toplamı kaçtır?', g.svg())
+pts = [(0, 1), (1, 4), (3, -2), (6, 1)]
+g = Graf(-.6, 6.8, -3, 5, 22, 12, pay=12)
+for p_, q_ in zip(pts, pts[1:]):
+    g.parca(p_, q_)
+for x_, y_ in pts:
+    g.nokta(x_, y_)
+g.kilavuz(1, 4); g.kilavuz(3, -2); g.isaret_x(1); g.isaret_x(3, ust=True); g.isaret_x(6); g.isaret_y(4); g.isaret_y(-2); g.isaret_y(1)
+sk_koy(8, 3, 'Periyodu 6 olan f’nin bir periyodu şekildedir. f(25) + f(45) kaçtır?', g.svg())
+
 yaz_ozet(D, PID, 'Fonksiyonlar 1',
     ['Tanım ve görüntü', 'Artan–azalan', 'Değişim hızı', 'İşaret inceleme', 'Tanım kümesi',
      'Parçalı fonksiyon', 'Mutlak değer', 'Bileşke ve ters'],

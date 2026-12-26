@@ -388,6 +388,61 @@ EK = [
 ]
 assert len(EK) == 8
 
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+f2 = lambda x: (x + 1) * (x - 2) ** 2
+assert f2(0) == 4
+g = Graf(-1.35, 3.3, -4, 7.6, 32, 6, pay=11)
+g.egri(f2, -1.35, 3.3)
+g.nokta(-1, 0); g.nokta(2, 0); g.yazi(-1, 0, '−1', '#222', 12, dx=-10, dy=-6); g.yazi(2, 0, '2', '#222', 12, dy=16)
+g.yazi(3.3, 6.4, 'P', MAVI, 13, 'end', dx=-12)
+sk_koy(7, 2, 'Şekilde 3. dereceden, başkatsayısı 1 olan P’nin grafiği veriliyor. P(0) kaçtır?', g.svg())
+f3 = lambda x: 2 * (x + 2) * (x - 1) * (x - 3)
+assert f3(0) == 12 and f3(2) == -8
+g = Graf(-2.3, 3.4, -11, 18, 28, 3, pay=11)
+g.egri(f3, -2.3, 3.4)
+for r_ in (-2, 1, 3):
+    g.nokta(r_, 0); g.yazi(r_, 0, str(r_).replace('-', '−'), '#222', 12, dx=-9 if r_ != 1 else -8, dy=15 if r_ != -2 else -6)
+g.nokta(0, 12); g.isaret_y(12)
+sk_koy(7, 3, 'Şekilde 3. dereceden P polinomunun grafiği veriliyor. P(2) kaçtır?', g.svg())
+
 KONU = 'Polinomlar'
 yaz_ozet(D, PID, KONU,
     adlar,
