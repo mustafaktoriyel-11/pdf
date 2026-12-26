@@ -5,11 +5,11 @@ Bu dosyayı yalnız Sohbet B değiştirir.
 
 
 ## Grup 1
-- [g] Oran Orantı (`tyt-oran-oranti-konu-ozeti`, şu an 5 sayfa)
-- [g] Denklem Çözme (`tyt-denklem-cozme-konu-ozeti`, şu an 5 sayfa)
-- [g] Sayı ve Kesir Problemleri (`tyt-sayi-ve-kesir-problemleri-konu-ozeti`, şu an 4 sayfa)
-- [g] Yüzde, Kâr ve Zarar Problemleri (`tyt-yuzde-kar-ve-zarar-problemleri-konu-ozeti`, şu an 4 sayfa)
-- [g] Yaş Problemleri (`tyt-yas-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Oran Orantı (`tyt-oran-oranti-konu-ozeti`, şu an 5 sayfa)
+- [x] Denklem Çözme (`tyt-denklem-cozme-konu-ozeti`, şu an 5 sayfa)
+- [x] Sayı ve Kesir Problemleri (`tyt-sayi-ve-kesir-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Yüzde, Kâr ve Zarar Problemleri (`tyt-yuzde-kar-ve-zarar-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Yaş Problemleri (`tyt-yas-problemleri-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 2
 - [ ] Hız ve Hareket Problemleri (`tyt-hiz-ve-hareket-problemleri-konu-ozeti`, şu an 4 sayfa)
