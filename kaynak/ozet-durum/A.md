@@ -5,11 +5,11 @@ Bu dosyayı yalnız Sohbet A değiştirir.
 
 
 ## Grup 1
-- [g] Temel Kavramlar 1 (`tyt-temel-kavramlar-1-konu-ozeti`, şu an 4 sayfa)
-- [g] İşçi ve Havuz Problemleri (`tyt-isci-ve-havuz-problemleri-konu-ozeti`, şu an 4 sayfa)
-- [g] Karışım Problemleri (`tyt-karisim-problemleri-konu-ozeti`, şu an 4 sayfa)
-- [g] Rutin Olmayan Problemler (`tyt-rutin-olmayan-problemler-konu-ozeti`, şu an 4 sayfa)
-- [g] Grafik Problemleri (`tyt-grafik-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Temel Kavramlar 1 (`tyt-temel-kavramlar-1-konu-ozeti`, şu an 4 sayfa)
+- [x] İşçi ve Havuz Problemleri (`tyt-isci-ve-havuz-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Karışım Problemleri (`tyt-karisim-problemleri-konu-ozeti`, şu an 4 sayfa)
+- [x] Rutin Olmayan Problemler (`tyt-rutin-olmayan-problemler-konu-ozeti`, şu an 4 sayfa)
+- [x] Grafik Problemleri (`tyt-grafik-problemleri-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 2
 - [ ] Temel Kavramlar 2 (`tyt-temel-kavramlar-2-konu-ozeti`, şu an 4 sayfa)

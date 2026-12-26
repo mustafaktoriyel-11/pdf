@@ -1,4 +1,4 @@
-"""TYT Rutin Olmayan Problemler konu özeti (yeşil tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Rutin Olmayan Problemler konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os
 D=os.path.dirname(os.path.abspath(__file__))
 PID='tyt-rutin-olmayan-problemler-konu-ozeti'
@@ -25,6 +25,33 @@ def tablo(satirlar,baslik=None):
 def ust(kural,*p): return f'<div class="ust"><div class="kural">{kural}</div>{"".join(p)}</div>'
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+def kutu(no, ad, ust, o1, o2, h):
+    return _kaydet(no, ad, '', ust, o1, o2, h)
+def ust(kural, *p):
+    return f'<div class="kural">{kural}</div>' + ''.join(p)
 # ---------- 1. Kesme, aralık, basamak ----------
 def cubuk():
     g=kare(20,26,320,18,'#8fd0ae')
@@ -174,52 +201,74 @@ B8=('<div class="kutu"><div class="bas">8. Sık Tuzaklar</div><div class="dort">
   +tuzak('Çalma sayısı, aralık sayısı','Bir duvar saati 4 kez 9 saniyede çalıyor. 8 kez kaç saniyede çalar?',T3,'9 · 2 = 18','7 aralık · 3 = 21')
   +tuzak('Açık mı, kapalı mı?','Çevresi 80 m olan bahçeye 5 m arayla kaç ağaç dikilir?',T4,'80 : 5 + 1 = 17','80 : 5 = 16')
   +'</div></div>')
-S=''.join(f'<div class="sayfa">{a}{b_}</div>' for a,b_ in ((B3,B4),(B5,B6),(B7,B8)))
-CSS='''
-:root{--lacivert:#0f5c3a;--mavi:#1b8a5a;--mavi-k:#0c4a2f;--mavi-a:#1fa463;--turuncu:#1fa463;--turuncu-y:#12704a;--turuncu-z:#edf8f2;
---zemin:#fff;--kenar:#c3e4d3;--mz1:#eef8f2;--mz2:#dcf1e6;--sol:#2f6b4f;--metin:#14291f;--ikincil:#4b6658}
-.baslik-kutusu{background:linear-gradient(135deg,#fcfffd,#e9f6ef)}.bolum .t{color:#c9f2dc}
-body>.serit,body>.bolum,.baslik-kutusu,.kutu{margin-right:2px}
-.serit{font-size:12.5px;line-height:18px;margin-bottom:8px}
-.kutu+.kutu{margin-top:10px}.kutu>.bas{font-size:15px;height:29px;line-height:29px}.kutu>.ic{padding:0;font-size:13.5px;line-height:19px}
-.kural{text-align:center;font-size:14.5px;line-height:21px;color:var(--lacivert);padding:5px 10px 3px}
-.kural b{font-weight:700}
-svg{display:block;margin:0 auto 3px;max-width:100%}
-.cev{margin:0 auto 5px;border-collapse:collapse;font-size:13.5px}
-.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
-.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
-.iki{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--kenar)}
-.h{padding:5px 13px 6px;display:flex;flex-direction:column}.h+.h{border-left:1px solid var(--kenar)}
-.et{color:var(--mavi);font-size:12px}
-.h p{margin:2px 0 4px;font-size:13.5px;line-height:19px;min-height:57px}
-.h .y{background:var(--mz1);border-radius:6px;text-align:center;font-weight:700;padding:3px 4px 4px;line-height:19px;margin-top:auto}
-.cv{color:var(--lacivert);font-size:14.5px}
-.hata{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff5f5;border-top:1px solid var(--kenar);padding:3px 13px;min-height:36px}
-.hata .et{color:#d02a2a;flex:none}.hata .d{flex:1;font-size:13px;line-height:18px}.hata .s{flex:none;font-weight:700;white-space:nowrap}
-.frac{font-size:.86em;line-height:1.15}
-.sayfa{break-before:page;height:952px;display:flex;flex-direction:column;gap:12px}
-.sayfa .kutu{margin:0 2px 0 0;flex:1 1 auto;display:flex;flex-direction:column}
-.sayfa .kutu>.bas{flex:none}.sayfa .kutu>.ic{flex:1;display:flex;flex-direction:column;font-size:14px}
-.ust{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:3px 0 6px}
-.ust svg{margin:0 auto}
-.sayfa .h p{min-height:57px}.sayfa .hata{min-height:40px}
-.tb{margin:0 auto;border-collapse:collapse;font-size:13.5px}
-.tb td,.tb th{border:1px solid var(--kenar);padding:2px 14px;height:25px;text-align:center}
-.tb th{background:var(--mz2)}.tb td:first-child{text-align:left}.tb td:last-child{font-weight:700;color:var(--lacivert)}
-.ip{margin:0 14px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 8px}
-.dort{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
-.tz{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;padding:5px 12px;font-size:13.5px}
-.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
-.tz p{margin:0;line-height:19px}.tz .s{font-weight:700}.tz svg{margin:0}
-'''
-CSS+='.tb.ikili td{padding:1px 9px;height:22px;text-align:left}.tb.ikili td.v{font-weight:700;color:var(--lacivert)}.tb.ikili{margin-bottom:5px}'
-ust_yazi=f"<span style='color:{KOYU}'>TYT Matematik • Rutin Olmayan Problemler</span>"
-H=(f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="{ust_yazi}">'
-   f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/"><link rel="stylesheet" href="../sablon.css">'
-   f'<title>Rutin Olmayan Problemler – Konu Özeti</title><style>{CSS}</style></head><body>'
-   '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>TYT Matematik<br>Rutin Olmayan Problemler</h1>'
-   '<div class="alt">Konu Özeti&nbsp;• Örüntü ve mantık&nbsp;• En az, en çok&nbsp;• Sık hatalar</div></div></div>'
-   '<div class="serit"><b>Formül ezberlemeden önce küçük bir durumu dene.</b> Kuralı gör, sonra büyük sayıya uygula.</div>'
-   '<div class="bolum">RUTİN OLMAYAN PROBLEMLER <span class="t">(TYT Matematik)</span></div>'
-   f'{B1}{B2}{S}</body></html>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+assert (11-1)*6 == 60 and 12/3*6 == 24
+assert 14 % 7 == 0 and 'ABCDE'[(43-1) % 5] == 'C' and __import__('math').lcm(4,6,10) == 60
+assert 3+9*4 == 39 and max(n for n in range(1,50) if 3*n+1 <= 40) == 13 and sum(range(12,41,2)) == 390 and len(range(12,41,2)) == 15
+assert 5*9+3 == 48 and (5+7)*3-6 == 30
+x = 52
+for _ in range(3): x = x//2 - 2
+assert x == 3
+assert 4*2-4+2 == 6 and 60+25 == 85 and 4*22-8 == 80
+assert max(min(c) for c in itertools.combinations(range(1,40),4) if sum(c) == 40) == 8
+assert 4*6//2 == 12 and -(-50//(400//30)) == 4 and 3*4+1 == 13
+assert 30//5-1 == 5 and (49-1) % 7 + 1 == 7 and 4/2*5 == 10
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:17px;line-height:23px}.baslik-kutusu .alt{font-size:10.5px;line-height:14px}.ust-k .tb.ikili td{padding:1px 9px;text-align:left}.ust-k .tb.ikili td.v{font-weight:700;color:var(--lacivert)}</style>"""
+
+S = [
+sayfa(1, 'Hiç kesmeden 1 parça vardır; her kesim parça sayısını 1 artırır.',
+  [('Bir çubuk 5 kesimle kaç parçaya ayrılır?','6'),
+   ('Düz bir yola iki ucu dahil 6 m arayla 11 direk dikiliyor. Yol kaç m’dir?','60'),
+   ('Bir kütüğü 4 parçaya ayırmak 12 dakika sürüyor. 7 parçaya ayırmak kaç dakika sürer?','24')],
+  'İki uca da ağaç dikilirse ağaç sayısı aralıktan bir fazladır.', '<div class="ip"><b>Formül ezberlemeden önce küçük bir durumu dene.</b> Kuralı gör, sonra büyük sayıya uygula.</div>'),
+sayfa(2, 'Tur aynı sırayla tekrar ettiği için tam turları atabilirsin; yalnız kalan önemlidir.',
+  [('Bugün Salı ise 14 gün sonra günlerden nedir?','Salı'),
+   ('ABCDEABCDE… dizisinin 43. harfi nedir?','C'),
+   ('4, 6 ve 10 dakikada bir yanan üç ışık 12.00’de birlikte yanıyor. Bundan sonra ilk kez saat kaçta birlikte yanar?','13.00')],
+  '1. nöbetten 10. nöbete 9 aralık vardır.'),
+sayfa(3, 'Her adımda aynı parça eklenir. n. adıma gelmek için bu ekleme n − 1 kez yapılır.',
+  [('3, 7, 11, … örüntüsünün 10. terimi kaçtır?','39'),
+   ('Kibrit düzeninde 40 çöple yan yana en çok kaç kare yapılır?','13'),
+   ('Bir salonda ilk sırada 12 koltuk var; her sırada öncekinden 2 fazla. 15 sırada toplam kaç koltuk vardır?','390')],
+  'Ortak kenar iki karede de vardır ama bir kez sayılır.'),
+sayfa(4, 'Her işlem tersiyle geri alınır ve en son yapılan işlem en önce geri alınır.',
+  [('5 katının 3 fazlası 48 olan sayı kaçtır?','9'),
+   ('Bir sayıya 7 ekleniyor, sonuç 3 ile çarpılıp 6 çıkarılınca 30 oluyor. Sayı kaçtır?','5'),
+   ('Bir manav her gün elindeki elmaların yarısını, sonra 2 elma daha satıyor. 3. günün sonunda 3 elması kalıyor. Başta kaç elması vardı?','52')],
+  'Önce 8’i geri ekle, sonra 3’e böl.'),
+sayfa(5, 'Bu sorular ezber istemez; verilen tanımı ya da tabloyu harfi harfine uygularsın.',
+  [('a ★ b = a · b − a + b ise 4 ★ 2 kaçtır?','6'),
+   ('Yukarıdaki otopark tarifesine göre 3 saat için kaç TL ödenir?','85'),
+   ('Doğru 4 puan getiriyor, yanlış 1 puan götürüyor. 30 sorunun hepsini cevaplayan biri 80 puan aldıysa kaç doğrusu vardır?','22')],
+  'a yerine 5, b yerine 3 yazılır; sıra değiştirilmez.'),
+sayfa(6, '“Garanti” demek, şans ne kadar kötü giderse gitsin sonucun sağlanması demektir.',
+  [('4 renkten yeterince bilye olan torbadan aynı renkten 2 bilyeyi garantilemek için en az kaç bilye çekilir?','5'),
+   ('6 siyah, 4 beyaz çorap arasından her renkten en az birini garantilemek için en az kaç çorap çekilir?','7'),
+   ('Toplamları 40 olan birbirinden farklı 4 pozitif tam sayının en küçüğü en çok kaçtır?','8')],
+  'En kötü durumda ilk 3 bilyenin üçü de ayrı renktedir.'),
+sayfa(7, 'Dengede iki kefenin ağırlığı eşittir; bu yüzden terazi bir denklem gibi işler.',
+  [('4 kalem 2 defterle dengede ise 6 defter kaç kalemle dengelenir?','12'),
+   ('400 kg taşıyan yük asansörüyle 30 kg’lık 50 koli en az kaç seferde taşınır?','4'),
+   ('3 yetişkin ve 2 çocuk, 1 yetişkin ya da en çok 2 çocuk alan kayıkla en az kaç geçişte karşıya geçer? (Herkes kürek çekebiliyor.)','13')],
+  'Artan koli için bir sefer daha gerekir.'),
+sayfa(8, 'Küçük bir durumu çizip saymak, formülü yanlış yere uygulamanı önler.',
+  [('30 m ip 5 m’lik parçalara kaç kesimle ayrılır?','5'),
+   ('7’li turda 49. eleman turun kaçıncısıdır?','7.'),
+   ('Bir duvar saati 3 kez 4 saniyede çalıyor. 6 kez kaç saniyede çalar?','10')]),
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Rutin Olmayan Problemler', ['Kesme ve aralık', 'Periyodik durumlar', 'Örüntüler', 'Tersten çözme', 'Tablo ve kural okuma', 'En az, en çok', 'Tartma ve geçiş', 'Sık tuzaklar'], S)

@@ -1,4 +1,4 @@
-"""TYT Grafik Problemleri konu özeti (yeşil tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Grafik Problemleri konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, math
 from fractions import Fraction as F
 D=os.path.dirname(os.path.abspath(__file__))
@@ -91,6 +91,33 @@ def daire(w,h,dilim,r,renkler=(ANA,ACIK,SOLUK,'#fff'),boy=12):
 def lejant(*p): return '<div class="lej">'+''.join(f'<span><i style="background:{r}"></i>{a}</span>' for a,r in p)+'</div>'
 def not_(m): return f'<div class="ip">{m}</div>'
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+def kutu(no, ad, ust, o1, o2, h):
+    return _kaydet(no, ad, '', ust, o1, o2, h)
+def ust(kural, *p):
+    return f'<div class="kural">{kural}</div>' + ''.join(p)
 # ---------- 1. sütun ----------
 kit=[('Pazartesi',30),('Salı',45),('Çarşamba',20),('Perşembe',50),('Cuma',35)]
 k=dict(kit);T=sum(k.values())
@@ -209,50 +236,72 @@ B8=('<div class="kutu son"><div class="bas">8. Sık Tuzaklar</div><div class="do
   +tuzak('Toplamı farklı iki daire','Koyu dilim servis kullananlardır. Hangi okulda servis kullanan daha çoktur?',T4,'X okulu, çünkü %40 &gt; %25','Y okulu: X’te 80, Y’de 125 kişi')
   +'</div></div>')
 
-CSS='''
-:root{--lacivert:#0f5c3a;--mavi:#1b8a5a;--mavi-k:#0c4a2f;--mavi-a:#1fa463;--turuncu:#1fa463;--turuncu-y:#12704a;--turuncu-z:#edf8f2;
---zemin:#fff;--kenar:#c3e4d3;--mz1:#eef8f2;--mz2:#dcf1e6;--sol:#2f6b4f;--metin:#14291f;--ikincil:#4b6658}
-.baslik-kutusu{background:linear-gradient(135deg,#fcfffd,#e9f6ef)}.bolum .t{color:#c9f2dc}
-.baslik-kutusu,.serit,.bolum,.kutu{margin-right:2px}
-.serit{font-size:12px;line-height:18px;margin-bottom:8px}
-.sayfa{height:952px;display:flex;flex-direction:column;gap:12px}.sayfa+.sayfa{break-before:page}
-.ilk{gap:0}.ilk>*{flex:none}.ilk>.kutu{flex:1 1 auto}.ilk>.kutu+.kutu{margin-top:10px}
-.sayfa>.kutu{flex:1 1 auto;display:flex;flex-direction:column}
-.kutu>.bas{font-size:15px;height:29px;line-height:29px;flex:none}
-.kutu>.ic{flex:1;display:flex;flex-direction:column;padding:0;font-size:14px;line-height:19px}
-.ust{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:2px 0 3px}
-.kural{text-align:center;font-size:13.5px;line-height:19px;color:var(--lacivert);padding:3px 10px 1px}
-svg{display:block;margin:0 auto;flex:none}
-.yan{display:flex;justify-content:center;align-items:center;gap:8px}.yan svg{margin:0}
-.lej{display:flex;justify-content:center;gap:28px;font-size:12.5px;font-weight:700;color:var(--lacivert)}
-.lej i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-2px;border:1px solid var(--lacivert)}
-.iki{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--kenar)}
-.h{padding:4px 13px 5px;display:flex;flex-direction:column}.h+.h{border-left:1px solid var(--kenar)}
-.et{color:var(--mavi);font-size:12px}
-.h p{margin:1px 0 3px;font-size:13px;line-height:18px}
-.h .y{background:var(--mz1);border-radius:6px;text-align:center;font-weight:700;font-size:12.8px;padding:2px 4px 3px;line-height:18px;margin-top:auto}
-.ok{color:var(--mavi)}.cv{color:var(--lacivert);font-size:14px}
-.hata{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff5f5;border-top:1px solid var(--kenar);padding:2px 13px;min-height:35px}
-.hata .et{color:#d02a2a;flex:none}.hata .d{flex:1;font-size:13px;line-height:17px}.hata .s{flex:none;font-weight:700;white-space:nowrap;font-size:13px}
-.frac{font-size:.82em;line-height:1.1}
-.tb{border-collapse:collapse;font-size:13px}
-.tb td,.tb th{border:1px solid var(--kenar);padding:2px 14px;height:28px;text-align:center}
-.tb th{background:var(--mz2)}.tb td:last-child{font-weight:700;color:var(--lacivert)}
-.ip{margin:0 14px;text-align:center;font-size:12.5px;line-height:18px;background:var(--mz1);border-radius:6px;padding:3px 8px}
-.sayfa>.kutu.son{flex:0 0 520px}
-.dort{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
-.tz{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;padding:4px 10px;font-size:13px}
-.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
-.tz p{margin:0;line-height:18px;min-height:36px}.tz .s{font-weight:700;line-height:18px}.tz svg{margin:0}
-.ikili{display:flex;gap:8px;height:144px;align-items:center}.alt-ad{font-weight:700;color:var(--lacivert);font-size:12.5px;margin-top:4px}
-'''
-ust_yazi=f"<span style='color:{KOYU}'>TYT Matematik • Grafik Problemleri</span>"
-bas=('<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>TYT Matematik<br>Grafik Problemleri</h1>'
-   '<div class="alt">Konu Özeti&nbsp;• Sütun, çizgi, daire&nbsp;• Doğrusal grafikler&nbsp;• Sık tuzaklar</div></div></div>'
-   '<div class="serit"><b>Önce başlığı, eksen adını, birimi ve ölçeği oku.</b> Sonra istenen değeri grafikten al.</div>'
-   '<div class="bolum">GRAFİK PROBLEMLERİ <span class="t">(TYT Matematik)</span></div>')
-S=f'<div class="sayfa ilk">{bas}{B1}{B2}</div>'+''.join(f'<div class="sayfa">{a}{c}</div>' for a,c in ((B3,B4),(B5,B6),(B7,B8)))
-H=(f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="{ust_yazi}">'
-   f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/"><link rel="stylesheet" href="../sablon.css">'
-   f'<title>Grafik Problemleri – Konu Özeti</title><style>{CSS}</style></head><body>{S}</body></html>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+v = [30,45,20,50,35]
+assert v[3]-v[2] == 30 and sum(v) == 5*36 and 6*40-sum(v) == 60
+assert Q(10,40)*100 == 25 and 90*Q(80,100) == 72
+assert Q(90,360)*100 == 25 and 2000*Q(72,360) == 400 and 450*Q(360,144-54) == 1800
+assert Q(30,120)*360 == 90 and Q(25,120)*360 == 75 and Q(75,150)*360 == 180
+assert 70-45 == 25 and Q(10+20-5+25,4) == Q(25,2)
+assert 600-40*10 == 200 and 20+15*3 == 65 and (170-20)/15 == 10
+assert 50-35 == 15 and 180*Q(140,360) == 70 and 50*Q(120,100) == 60
+assert 70-40 == 30 and 400*30//100 - 200*50//100 == 20
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.ust-k .yan{justify-content:center;align-items:center;gap:8px}.ust-k .yan svg{margin:0}.lej{display:flex;justify-content:center;gap:28px;font-size:12.5px;font-weight:700;color:var(--lacivert)}.lej i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-2px;border:1px solid var(--lacivert)}.ikili{display:flex;gap:8px;align-items:center}.alt-ad{font-weight:700;color:var(--lacivert);font-size:12.5px;margin-top:4px}</style>"""
+
+S = [
+sayfa(1, 'Bütün sütunlar aynı sıfır çizgisinden başladığı için boyları doğrudan karşılaştırılır.',
+  [('Grafiğe göre perşembe, çarşambadan kaç kitap fazladır?','30'),
+   ('Grafiğe göre günde ortalama kaç kitap alınmıştır?','36'),
+   ('Cumartesi kaç kitap alınırsa altı günün ortalaması 40 olur?','60')],
+  '“Toplamın” dendiğinde payda bütün günlerin toplamıdır.', '<div class="ip"><b>Önce başlığı, eksen adını, birimi ve ölçeği oku.</b> Sonra istenen değeri al.</div>'),
+sayfa(2, 'Yüzde değişim, farkın başlangıç değerine göre ne kadar büyük olduğunu ölçer.',
+  [('Grafiğe göre ocaktan şubata satışlar yüzde kaç artmıştır?','25'),
+   ('Hangi ayda satış bir önceki aya göre değişmemiştir?','Mayıs'),
+   ('Temmuzda satış hazirana göre %20 azalırsa kaç bisiklet satılır?','72')],
+  'Paydaya son değer değil, ilk değer yazılır.'),
+sayfa(3, '360° bütün harcamaya karşılık gelir; her dilim kendi payı kadar açı alır.',
+  [('Grafiğe göre harçlığın yüzde kaçı ulaşıma gitmiştir?','25'),
+   ('Harçlık 2000 TL ise birikime kaç TL ayrılır?','400'),
+   ('Yemeğe kırtasiyeden 450 TL fazla harcandıysa toplam harçlık kaç TL’dir?','1800')],
+  'Derece ile yüzde aynı şey değildir: 360° = %100.'),
+sayfa(4, 'İki grafik aynı veriyi farklı gösterir; oranlar değişmez.',
+  [('Daire grafiğinde yüzme dilimi kaç derecedir?','90'),
+   ('Daire grafiğinde voleybol dilimi kaç derecedir?','75'),
+   ('Kulübe 30 basketbolcu daha katılırsa basketbol dilimi kaç derece olur?','180')],
+  'Dilimin açısı üye sayısına eşit değildir; toplama oranlanır.'),
+sayfa(5, 'Kâr, gelirden gider çıkınca elde kalandır. Gider büyükse sonuç eksidir, yani zarardır.',
+  [('Grafiğe göre aralık ayının kârı kaç bin TL’dir?','25'),
+   ('Gider en çok hangi aydadır?','Kasım'),
+   ('Dört ayın aylık ortalama kârı kaç bin TL’dir?','12,5')],
+  'Zarar edilen ay toplam kârı azaltır.'),
+sayfa(6, 'Doğruda her birim sürede aynı miktar eklenir ya da çıkar; bu yüzden iki nokta bütün grafiği belirler.',
+  [('Soldaki depo aynı hızla boşalırsa 10. dakikada kaç L su kalır?','200'),
+   ('Sağdaki tarifeye göre 3 saatlik kiralama kaç TL’dir?','65'),
+   ('Sağdaki tarifeye göre 170 TL ödeyen kaç saat kiralamıştır?','10')],
+  '20 TL başlangıç ücretini çıkarmadan saatlik ücret bulunmaz.'),
+sayfa(7, 'Bütün biliniyorsa eksik parça, bilinen parçalar bütünden çıkarılarak bulunur.',
+  [('Kermeste börek, limonatadan kaç fazla satılmıştır?','15'),
+   ('Okulda 180 öğrenci varsa kaçı servisle gelir?','70'),
+   ('Yürüyerek gelen 50 öğrenci varsa otobüsle gelen kaç öğrenci vardır?','60')],
+  '48 kişi 120°’lik dilimdir; tümü 360°’ye karşılık gelir.'),
+sayfa(8, 'Grafik aynı veriyi abartılı gösterebilir; gerçek değeri eksenin başı, birimi ve toplam belirler.',
+  [('Ekseni 40’tan başlayan grafikte sütunlar 45 ve 50’yi gösteriyor. Gerçek fark kaçtır?','5'),
+   ('Birikimli grafikte 1, 2, 3. gün sütunları 15, 40, 70. Üçüncü gün kaç sayfa okunmuştur?','30'),
+   ('400 kişinin %30’u mu, 200 kişinin %50’si mi daha çoktur? Fark kaç kişidir?','%30’luk, 20')]),
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Grafik Problemleri', ['Sütun grafiği', 'Çizgi grafiği', 'Daire grafiği', 'Grafik dönüştürme', 'Gelir ve gider', 'Doğrusal grafik', 'Eksik bilgi', 'Sık tuzaklar'], S)

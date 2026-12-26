@@ -1,4 +1,4 @@
-"""TYT Karışım Problemleri konu özeti (yeşil tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Karışım Problemleri konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os
 from fractions import Fraction as F
 D=os.path.dirname(os.path.abspath(__file__))
@@ -39,6 +39,33 @@ def kap(x,y,w,h,su,saf):                   # su, saf: (yükseklik, yazı)
     if hu: g+=f'<rect x="{x}" y="{alt-hs-hu}" width="{w}" height="{hu}" fill="{ACIK}"/>'+yazi(x+w/2,alt-hs-hu/2+5,mu,14)
     return g+cizgi(f'M{x} {y}V{alt}H{x+w}V{y}',2.2)
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+def kutu(no, ad, ust, o1, o2, h):
+    return _kaydet(no, ad, '', ust, o1, o2, h)
+def ust(kural, *p):
+    return f'<div class="kural">{kural}</div>' + ''.join(p)
 # ---------- 1. kutu ----------
 assert p(40,40+160)==20
 assert 80*F(65,100)==52
@@ -156,51 +183,72 @@ B8=('<div class="kutu"><div class="bas">8. Sık Tuzaklar</div><div class="dort">
   +tuzak('Dökünce yüzde değişmez','Karışımın yarısı dökülüyor. Kalanın yüzdesi?',T3,'%15','%30')
   +tuzak('Sorulan hangisi?','%35’i şeker olan 60 g şerbette kaç g su var?',T4,'60 · 0,35 = 21 g (şeker)','60 · 0,65 = 39 g')
   +'</div></div>')
-S=''.join(f'<div class="sayfa">{a}{b_}</div>' for a,b_ in ((B3,B4),(B5,B6),(B7,B8)))
-CSS='''
-:root{--lacivert:#0f5c3a;--mavi:#1b8a5a;--mavi-k:#0c4a2f;--mavi-a:#1fa463;--turuncu:#1fa463;--turuncu-y:#12704a;--turuncu-z:#edf8f2;
---zemin:#fff;--kenar:#c3e4d3;--mz1:#eef8f2;--mz2:#dcf1e6;--sol:#2f6b4f;--metin:#14291f;--ikincil:#4b6658}
-.baslik-kutusu{background:linear-gradient(135deg,#fcfffd,#e9f6ef)}.bolum .t{color:#c9f2dc}
-body>.serit,body>.bolum,.baslik-kutusu,.kutu{margin-right:2px}
-.serit{font-size:12.5px;line-height:18px;margin-bottom:8px}
-.kutu+.kutu{margin-top:10px}.kutu>.bas{font-size:15px;height:29px;line-height:29px}.kutu>.ic{padding:0;font-size:13.5px;line-height:19px}
-.kural{text-align:center;font-size:14.5px;line-height:21px;color:var(--lacivert);padding:5px 10px 3px}
-.kural b{font-weight:700}
-svg{display:block;margin:0 auto 3px;max-width:100%}
-.cev{margin:0 auto 5px;border-collapse:collapse;font-size:13.5px}
-.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
-.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
-.iki{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--kenar)}
-.h{padding:5px 13px 6px;display:flex;flex-direction:column}.h+.h{border-left:1px solid var(--kenar)}
-.et{color:var(--mavi);font-size:12px}
-.h p{margin:2px 0 4px;font-size:13.5px;line-height:19px;min-height:57px}
-.h .y{background:var(--mz1);border-radius:6px;text-align:center;font-weight:700;padding:3px 4px 4px;line-height:19px;margin-top:auto}
-.cv{color:var(--lacivert);font-size:14.5px}
-.hata{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff5f5;border-top:1px solid var(--kenar);padding:3px 13px;min-height:36px}
-.hata .et{color:#d02a2a;flex:none}.hata .d{flex:1;font-size:13px;line-height:18px}.hata .s{flex:none;font-weight:700;white-space:nowrap}
-.frac{font-size:.86em;line-height:1.15}
-.sayfa{break-before:page;height:952px;display:flex;flex-direction:column;gap:12px}
-.sayfa .kutu{margin:0 2px 0 0;flex:1 1 auto;display:flex;flex-direction:column}
-.sayfa .kutu>.bas{flex:none}.sayfa .kutu>.ic{flex:1;display:flex;flex-direction:column;font-size:14px}
-.ust{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:3px 0 6px}
-.ust svg{margin:0 auto}
-.sayfa .h p{min-height:57px}.sayfa .hata{min-height:40px}
-.tb{margin:0 auto;border-collapse:collapse;font-size:13.5px}
-.tb td,.tb th{border:1px solid var(--kenar);padding:2px 14px;height:25px;text-align:center}
-.tb th{background:var(--mz2)}.tb td:first-child{text-align:left}.tb td:last-child{font-weight:700;color:var(--lacivert)}
-.ip{margin:0 14px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 8px}
-.dort{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
-.tz{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;padding:5px 12px;font-size:13.5px}
-.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
-.tz p{margin:0;line-height:19px}.tz .s{font-weight:700}.tz svg{margin:0}
-'''
-ust_yazi=f"<span style='color:{KOYU}'>TYT Matematik • Karışım Problemleri</span>"
-H=(f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="{ust_yazi}">'
-   f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/"><link rel="stylesheet" href="../sablon.css">'
-   f'<title>Karışım Problemleri – Konu Özeti</title><style>{CSS}</style></head><body>'
-   '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>TYT Matematik<br>Karışım Problemleri</h1>'
-   '<div class="alt">Konu Özeti&nbsp;• Yüzde ve oran&nbsp;• Ekleme ve eksiltme&nbsp;• Sık hatalar</div></div></div>'
-   '<div class="serit"><b>Önce saf madde miktarını bul.</b> Sonra onu tüm karışıma böl.</div>'
-   '<div class="bolum">KARIŞIM PROBLEMLERİ <span class="t">(TYT Matematik)</span></div>'
-   f'{B1}{B2}{S}</body></html>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+pr = lambda s, t: Q(s) * 100 / Q(t)
+assert 200*15/100 == 30 and pr(15,50) == 30 and Q(120)/Q(80,100) == 150
+assert pr(6+12,60) == 30 and pr(4+18,100) == 22 and pr(30*Q(20,100)+20*Q(50,100),50) == 32
+assert pr(6,30) == 20 and pr(24,80) == 30 and pr(16+20,100) == 36
+assert pr(20,100) == 20 and pr(18,200) == 9 and pr(2,10) == 20
+assert Q(4,2) == 2 and pr(15,20) == 75 and 50*Q(4,5)**2 == 32
+assert pr(3,10) == 30 and 60*Q(4,5) == 48 and (Q(1,4)+Q(3,8))/2 == Q(5,16)
+assert Q(2*100+4*160,6) == 140 and 12*Q(18,24) == 9 and 200*7+320*5 == 250*12
+assert pr(12,40) == 30 and pr(10,40) == 25 and pr(9+10,100) == 19
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}</style>"""
+
+S = [
+sayfa(1, 'Yüzde, 100 birimlik karışımda kaç birim saf madde olduğunu söyler. Bu yüzden payda hep tüm karışımdır.',
+  [('%15’lik 200 g tuzlu suda kaç g tuz vardır?','30'),
+   ('15 g şeker ile 35 g su karıştırılıyor. Karışım yüzde kaç şekerlidir?','30'),
+   ('Tuz oranı %20 olan bir tuzlu suda 120 g su vardır. Karışım kaç g’dır?','150')],
+  'Payda yalnız su değil, şeker + sudur.', '<div class="ip"><b>Önce saf madde miktarını bul.</b> Sonra onu tüm karışıma böl.</div>'),
+sayfa(2, 'Karıştırınca madde kaybolmaz: saf maddeler de miktarlar da toplanır. Yeni yüzde bu iki toplamdan bulunur.',
+  [('%20’lik 30 L ile %40’lık 30 L karıştırılırsa karışım yüzde kaçlık olur?','30'),
+   ('%10’luk 40 g ile %30’luk 60 g karıştırılırsa karışım yüzde kaçlık olur?','22'),
+   ('%20’lik 30 L tuzlu suya yüzde kaçlık 20 L tuzlu su eklenirse karışım %32’lik olur?','50')],
+  'Miktarlar farklıysa yüzdelerin ortalaması alınmaz.'),
+sayfa(3, 'Su eklemek saf maddeyi artırmaz; aynı madde daha çok karışıma yayılır.',
+  [('%30’luk 20 L karışıma 10 L su eklenirse oran yüzde kaç olur?','20'),
+   ('%40’lık 60 g tuzlu suya kaç g su eklenirse %30’luk olur?','20'),
+   ('%20’lik 80 g tuzlu suya kaç g tuz eklenirse %36’lık olur?','20')],
+  'Eklenen tuz hem tuza (pay) hem karışıma (payda) eklenir.'),
+sayfa(4, 'Buharlaşan yalnız sudur. Tuz kapta kalır; karışım azaldıkça tuzun payı büyür.',
+  [('%10’luk 200 g tuzlu sudan 100 g su buharlaşırsa tuz oranı yüzde kaç olur?','20'),
+   ('%6’lık 300 g tuzlu sudan kaç g su buharlaştırılırsa oran %9 olur?','100'),
+   ('Su oranı %90 olan 20 kg karpuz bekletilince su oranı %80’e düşüyor. Karpuz kaç kg olur?','10')],
+  'Aynı tuz daha az karışımda kalır; yüzdesi artar.'),
+sayfa(5, 'Kaptan aldığın her litrede, karışımın o anki oranı kadar saf madde vardır.',
+  [('%50’lik 20 L alkollü sudan alınan 4 L’nin kaç L’si alkoldür?','2'),
+   ('20 L saf alkolden 5 L alınıp yerine su konuyor. Alkol oranı yüzde kaç olur?','75'),
+   ('50 L saf sütten 10 L alınıp su konuyor. Aynı işlem bir daha yapılırsa kapta kaç L süt kalır?','32')],
+  'Alınan 10 L’nin yalnız %40’ı alkoldür.'),
+sayfa(6, 'a : b oranı karışımı a + b eş paya böler; süt bunlardan a tanesidir.',
+  [('Süt : su = 3 : 7 olan karışımın yüzde kaçı süttür?','30'),
+   ('Tuz : su = 1 : 4 olan 60 g tuzlu suda kaç g su vardır?','48'),
+   ('Süt : su oranları 1 : 3 ve 3 : 5 olan iki karışımdan eşit miktarda karıştırılıyor. Yeni süt : su oranı kaçtır?','5 : 11')],
+  'Payda, iki parçanın toplamıdır: 2 + 3 = 5.'),
+sayfa(7, 'Toplam para (ya da saf altın) karıştırınca değişmez; yalnız toplam miktara paylaştırılır.',
+  [('Kilosu 100 TL olan üründen 2 kg, 160 TL olandan 4 kg karıştırılırsa kilosu kaç TL olur?','140'),
+   ('18 ayar 12 g altında kaç g saf altın vardır?','9'),
+   ('Kilosu 200 TL ve 320 TL olan çaylardan, kilosu 250 TL olan 12 kg karışım yapılıyor. Pahalı çaydan kaç kg kullanılır?','5')],
+  '24 ayar saf altındır; ayar yüzde değil, 24’te kaç pay olduğudur.'),
+sayfa(8, 'Saf maddeyi ve toplam miktarı ayrı ayrı yazarsan bu tuzakların hiçbirine düşmezsin.',
+  [('%40’lık 30 L karışıma 10 L su eklenirse oran yüzde kaç olur?','30'),
+   ('%25’lik 80 g şekerli suyun yarısı dökülürse kalan yüzde kaç şekerlidir?','25'),
+   ('%10’luk 90 g tuzlu suya 10 g saf tuz eklenirse oran yüzde kaç olur?','19')]),
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Karışım Problemleri', ['Yüzde ve oran', 'Karışım birleştirme', 'Su ve saf madde ekleme', 'Buharlaştırma', 'Alıp yerine koyma', 'Oranla karışım', 'Fiyat ve alaşım', 'Sık tuzaklar'], S)

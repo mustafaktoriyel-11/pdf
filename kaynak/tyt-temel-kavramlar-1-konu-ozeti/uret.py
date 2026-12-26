@@ -1,4 +1,4 @@
-"""TYT Temel Kavramlar 1 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT Temel Kavramlar 1 konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os, sys, math, itertools
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
@@ -44,6 +44,31 @@ def say(n):
     return str(n).replace('-', '−')
 
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+def kutu(no, ad, kural, ust, o1, o2, h):
+    return _kaydet(no, ad, kural, ust, o1, o2, h)
 # ================= 1. Rakam ve sayı =================
 g = []
 for i, (ad, rk, kat) in enumerate((('yüzler', '5', '100'), ('onlar', '0', '10'), ('birler', '7', '1'))):
@@ -249,7 +274,76 @@ B8 = kutu(8, 'En Büyük, En Küçük', 'Pozitif sayılar birbirine yaklaştık�
           ['En yakın: 6 + 6', 'En uzak: 1 + 36'], '12 ve 37'),
     hata('−3 &lt; x ≤ 2, en küçük tam sayı x', 'x = −3', 'x = −2'))
 
-yaz(D, PID, 'Temel Kavramlar 1', 'Temel Kavramlar 1 – Konu Özeti',
-    ['Rakam ve sayı', 'Sayı kümeleri', 'İşlem önceliği', 'Tek ve çift sayılar', 'Pozitif ve negatif sayılar',
-     'Ardışık sayılar ve toplamları', 'En büyük ve en küçük'],
-    '', 'TEMEL KAVRAMLAR 1', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]], sinav='TYT')
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+assert 98 + 100 == 198
+assert {a + b for a in range(1,10) for b in range(10) if (10*a+b)+(10*b+a) == 132} == {12}
+assert sum(1 for a in range(1,10) for b in range(1,10) if 10*b+a - (10*a+b) == 27) == 6
+assert sum(1 for x in range(-99,100) if x and 12 % x == 0) == 12 and sum(1 for n in range(1,500) if (n+12) % n == 0) == 6
+assert 12-3*2+8/4 == 8 and (-3)**2-3**2+(-1)**3 == -1 and 2+3*(10-2**2)/9 == 4
+assert (3*5*7+4*9) % 2 == 1 and {(n*n+n) % 2 for n in range(-9,10,2)} == {0}
+assert {(a+b) % 2 for a in range(9) for b in range(9) for c in range(0,9,2) if (a*b+c) % 2} == {0}
+assert (-2)*(-3)*(-1) == -6 and sum((23,24,25)) == 72 and sum((16,18,20)) == 54
+assert sum((25,27,29,31,33)) == 145 and 25*33 == 825
+assert sum(range(1,21)) == 210 and sum(range(1,30,2)) == 225 and sum(range(10,71,3)) == 840
+assert max(a*(14-a) for a in range(1,14)) == 49 and max(x*x for x in range(-3,6)) == 25
+assert min(a*b*c for a,b,c in itertools.combinations(range(1,20),3) if a+b+c == 20) == 34
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}</style>"""
+
+S = [
+sayfa(1, 'Bir rakamın değeri durduğu yere göre belirlenir; sola her kayışta 10 katına çıkar. Bu yüzden AB sayısı 10A + B’dir.',
+  [('Rakamları farklı en büyük iki basamaklı doğal sayı ile en küçük üç basamaklı doğal sayının toplamı kaçtır?','198'),
+   ('İki basamaklı AB ve BA sayılarının toplamı 132 ise A + B kaçtır?','12'),
+   ('Rakamları sıfırdan farklı AB sayısı, rakamları yer değiştirince 27 artıyor. Bu koşula uyan kaç AB sayısı vardır?','6')],
+  'A = 0 olursa sayı iki basamaklı olmaz.'),
+sayfa(2, 'Her tam sayı paydası 1 olan bir kesir gibi yazılır (3 = 3/1). Bu yüzden bütün tam sayılar aynı zamanda rasyoneldir.',
+  [('−3, 0, 2/5, √9, √5 sayılarından kaçı tam sayıdır?','3'),
+   ('x bir tam sayı ve 12/x de tam sayı ise x kaç farklı değer alır?','12'),
+   ('(n + 12)/n ifadesini tam sayı yapan kaç pozitif n tam sayısı vardır?','6')],
+  '22/7 yalnız yaklaşık değerdir; π’nin ondalık açılımı devretmeden sürer.'),
+sayfa(3, 'Aynı ifadeden herkes aynı sonucu bulsun diye bu sıra ortak kabul edilir.',
+  [('12 − 3 · 2 + 8 : 4 işleminin sonucu kaçtır?','8'),
+   ('(−3)² − 3² + (−1)³ işleminin sonucu kaçtır?','−1'),
+   ('2 + 3 · (10 − 2²) : 9 işleminin sonucu kaçtır?','4')],
+  'Çarpma ile bölme eşit önceliklidir; soldan sağa yapılır.'),
+sayfa(4, 'Çift sayı 2’nin katıdır. Çarpanlardan biri 2 içeriyorsa çarpım da 2 içerir.',
+  [('3 · 5 · 7 + 4 · 9 sayısı tek mi, çift mi?','Tek'),
+   ('n tek tam sayı ise n² + n tek mi, çift mi?','Çift'),
+   ('a, b, c tam sayı; a · b + c tek ve c çift ise a + b tek mi, çift mi?','Çift')],
+  'Çarpımın çift olması için bir çift çarpan yeter.'),
+sayfa(5, '(−1) ile çarpmak sayıyı sıfırın öbür tarafına taşır. İki kez taşırsan başladığın tarafa dönersin.',
+  [('(−2) · (−3) · (−1) işleminin sonucu kaçtır?','−6'),
+   ('a &lt; 0 &lt; b ise a · b, b − a ve a − b’nin işaretleri sırasıyla nedir?','−, +, −'),
+   ('a³ · b² &gt; 0 ve a · c &lt; 0 ise a ile c’nin işaretleri sırasıyla nedir?','+, −')],
+  'İşaret a’nın kendisine bağlıdır; a negatifse −a pozitiftir.'),
+sayfa(6, 'Ardışık tek (ya da çift) sayılar arasında bir sayı atlanır; bu yüzden aralarındaki fark 2’dir.',
+  [('Ardışık üç tam sayının toplamı 72 ise en büyüğü kaçtır?','25'),
+   ('Ardışık üç çift sayının toplamı 54 ise en küçüğü kaçtır?','16'),
+   ('Ardışık beş tek sayının toplamı 145 ise en küçüğü ile en büyüğünün çarpımı kaçtır?','825')],
+  'n tek ise n + 1 çift olur; sonraki tek sayı n + 2’dir.'),
+sayfa(7, 'Baştan ve sondan birer terim eşlersen her çiftin toplamı aynı çıkar: 1 + n, 2 + (n − 1), …',
+  [('1 + 2 + … + 20 toplamı kaçtır?','210'),
+   ('1 + 3 + 5 + … + 29 toplamı kaçtır?','225'),
+   ('10 + 13 + 16 + … + 70 toplamı kaçtır?','840')],
+  'İlk ve son sayı da sayılır; bu yüzden farka 1 eklenir.'),
+sayfa(8, 'Toplam 16 sabitken 8 · 8 = 64, 7 · 9 = 63, 6 · 10 = 60 olur: sayılar uzaklaştıkça çarpım küçülür.',
+  [('a ve b pozitif tam sayı, a + b = 14 ise a · b en çok kaçtır?','49'),
+   ('x tam sayı ve −4 &lt; x &lt; 6 ise x² en çok kaçtır?','25'),
+   ('a, b, c birbirinden farklı pozitif tam sayılar ve a + b + c = 20 ise a · b · c en az kaçtır?','34')],
+  '“&lt;” işareti −3’ü aralığa almaz.'),
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'Temel Kavramlar 1', ['Rakam ve sayı', 'Sayı kümeleri', 'İşlem önceliği', 'Tek ve çift sayılar', 'Pozitif ve negatif sayılar', 'Ardışık sayılar ve toplamları', 'En büyük ve en küçük'], S)

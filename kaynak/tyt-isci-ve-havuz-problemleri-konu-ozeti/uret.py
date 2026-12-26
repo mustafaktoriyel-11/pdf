@@ -1,4 +1,4 @@
-"""TYT İşçi ve Havuz Problemleri konu özeti (yeşil tema, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""TYT İşçi ve Havuz Problemleri konu özeti (yeni düzen: sayfa başına bir konu). Kullanım: python3 uret.py -> konu-ozeti.html"""
 import os
 from fractions import Fraction as F
 D=os.path.dirname(os.path.abspath(__file__))
@@ -43,6 +43,31 @@ def kutu2(no,ad,boy,ust,o1,o2,h_):
 p=lambda t:f'<p class="an">{t}</p>'
 K=lambda t:f'<div class="kural">{t}</div>'
 
+
+# ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
+import sys, itertools
+from fractions import Fraction as Q
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+import ayt_ozet as A
+import ozet_yeni as YN
+RENK = {'#0f5c3a': '#0b1a7a', '#1b8a5a': '#1e3fd8', '#8fd0ae': '#aebcf5', '#edf8f2': '#eef1ff', '#d4efe1': '#dfe5ff',
+        '#cdebdc': '#dfe5ff', '#cfd8d3': '#d5d9ea', '#9cc7b3': '#a9b5e8', '#12894f': '#1e3fd8'}
+def boya(s):
+    for a, b in RENK.items():
+        s = s.replace(a, b)
+    return s.replace('<b style="color:#1e3fd8">✓', '<b style="color:#12894f">✓')
+KUTU = {}
+def ornek(no, soru, cozum, cevap):
+    return (f'<div class="h"><b class="et">Örnek {no}</b><p>{soru}</p><div class="y">'
+            + ''.join(f'<div>{c}</div>' for c in cozum) + f'<div class="cv">{cevap}</div></div></div>')
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+def _kaydet(no, ad, kural, ust, o1, o2, h):
+    KUTU[no] = (ad, kural, ust, o1, o2, h)
+    return ''
+
+def kutu2(no, ad, boy, ust, o1, o2, h):
+    return _kaydet(no, ad, '', ust, o1, o2, h)
 B1=kutu2(1,'İş ve Zaman',372,
  p('Sabit hızla çalışan biri bir işi <b>t</b> günde bitiriyorsa her gün işin aynı parçasını yapar. İşin tamamını <b>1</b> kabul et.')
  +K(f'1 günde {fr(1,"t")}’si, k günde {fr("k","t")}’si biter.')
@@ -135,55 +160,77 @@ B8=('<div class="kutu" style="height:370px"><div class="bas">8. Sık Tuzaklar</d
  +tz('Birim karışıklığı','1 saat 30 dakika kaç saattir?','1,30 saat','1,5 saat','Tüm süreleri aynı birime çevir.')
  +tz('Verimi eşit sanmak','1 usta 2 çırağa denk. 1 usta + 2 çırak kaç çırak eder?','1 + 2 = 3 çırak','2 + 2 = 4 çırak','İşçi formülünden önce herkesi aynı birime çevir.')
  +'</div></div></div>')
-CSS='''
-:root{--lacivert:#0f5c3a;--mavi:#1b8a5a;--mavi-k:#0c4a2f;--mavi-a:#1fa463;--turuncu:#1fa463;--turuncu-y:#12704a;--turuncu-z:#edf8f2;
---zemin:#fff;--kenar:#c3e4d3;--mz1:#eef8f2;--mz2:#dcf1e6;--sol:#2f6b4f;--metin:#14291f;--ikincil:#4b6658}
-.baslik-kutusu{background:linear-gradient(135deg,#fcfffd,#e9f6ef)}.bolum .t{color:#c9f2dc}
-body>.serit,body>.bolum,.baslik-kutusu,.kutu{margin-right:2px}
-.serit{font-size:12.5px;line-height:18px;margin-bottom:8px}
-.kutu+.kutu{margin-top:10px}.kutu>.bas{font-size:15px;height:29px;line-height:29px}.kutu>.ic{padding:0;font-size:13.5px;line-height:19px}
-.kural{text-align:center;font-size:14.5px;line-height:21px;color:var(--lacivert);padding:5px 10px 3px}
-.kural b{font-weight:700}
-svg{display:block;margin:0 auto 3px;max-width:100%}
-.cev{margin:0 auto 5px;border-collapse:collapse;font-size:13.5px}
-.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
-.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
-.iki{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--kenar)}
-.h{padding:5px 13px 6px;display:flex;flex-direction:column}.h+.h{border-left:1px solid var(--kenar)}
-.et{color:var(--mavi);font-size:12px}
-.h p{margin:2px 0 4px;font-size:13.5px;line-height:19px;min-height:57px}
-.h .y{background:var(--mz1);border-radius:6px;text-align:center;font-weight:700;padding:3px 4px 4px;line-height:19px;margin-top:auto}
-.cv{color:var(--lacivert);font-size:14.5px}
-.hata{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff5f5;border-top:1px solid var(--kenar);padding:3px 13px;min-height:36px}
-.hata .et{color:#d02a2a;flex:none}.hata .d{flex:1;font-size:13px;line-height:18px}.hata .s{flex:none;font-weight:700;white-space:nowrap}
-.frac{font-size:.86em;line-height:1.15}
-.kutu{display:flex;flex-direction:column}.kutu>.bas{flex:none;justify-content:flex-start}
-.kutu>.ic{flex:1;display:flex;flex-direction:column;min-height:0}
-.ust{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;vertical-align:baseline;font-size:13.5px;line-height:19px;padding:2px 0}
-.kutu .an{margin:1px 16px;text-align:center}
-.kutu .kural{padding:2px 10px}
-.h p{min-height:72px;font-size:12.5px;line-height:18px}
-.hata{flex:none;min-height:40px}.hata .d{font-size:12.5px}.hata .s{font-size:12.5px}
-.tb{border-collapse:collapse;margin:1px auto;font-size:12.5px;text-align:center}
-.tb th{background:var(--mz2);color:var(--lacivert)}.tb th,.tb td{border:1px solid var(--kenar);padding:0 14px;height:19px;line-height:17px}
-.tb.genis td,.tb.genis th{padding:0 12px}
-.zaman{display:flex;margin:2px 24px;border-radius:6px;overflow:hidden;font-weight:700;font-size:12px;text-align:center;line-height:26px}
-.cizim{display:flex;align-items:center;justify-content:center;gap:14px}.cizim svg{margin:0}
-.dort{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
-.tz{padding:6px 14px;display:flex;flex-direction:column;justify-content:center;gap:3px;text-align:center}
-.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(-n+2){border-bottom:1px solid var(--kenar)}
-.tz p{font-size:12.5px;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:var(--ikincil);font-size:11.5px}
-.sayfa-sonu{break-after:page;height:0}
-.baslik-kutusu .alt{text-wrap:balance}
-'''
-ust_yazi=f"<span style='color:{KOYU}'>TYT Matematik • İşçi ve Havuz Problemleri</span>"
-SS='<div class="sayfa-sonu"></div>'
-H=(f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="{ust_yazi}">'
-   f'<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/{PID}/"><link rel="stylesheet" href="../sablon.css">'
-   f'<title>İşçi ve Havuz Problemleri – Konu Özeti</title><style>{CSS}</style></head><body>'
-   '<div class="baslik-kutusu"><img class="logo-tam" src="../logo-tam.png" alt="mustafaktoriyel"><div><h1>TYT Matematik<br>İşçi ve Havuz Problemleri</h1>'
-   '<div class="alt">Konu Özeti&nbsp;• İş&nbsp;ve&nbsp;zaman&nbsp;• Birlikte&nbsp;çalışma&nbsp;• Sıralı&nbsp;çalışma&nbsp;• Havuz&nbsp;problemleri</div></div></div>'
-   '<div class="serit"><b>Hep şunu sor: 1 günde (1 saatte) işin ne kadarı yapılıyor?</b></div>'
-   '<div class="bolum">İŞÇİ VE HAVUZ PROBLEMLERİ <span class="t">(TYT Matematik)</span></div>'
-   f'{B1}{B2}{SS}{B3}{B4}{SS}{B5}{B6}{SS}{B7}{B8}</body></html>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+
+if 8 not in KUTU:
+    d = B8[B8.index('<div class="dort">'):]
+    while d.count('</div>') > d.count('<div'):
+        d = d[:d.rfind('</div>')]
+    KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+def sayfa(n, neden, dene, nedeni='', on=''):
+    ad, kural, ust, o1, o2, h = KUTU[n]
+    alt = YN.denemeler(*dene)
+    if h:
+        alt += YN.sik_hata(h[0], nedeni, h[1], h[2])
+    return A.kutu(n, ad, kural, on + boya(ust) + YN.neden(neden), boya(o1), boya(o2), alt)
+
+# ---------- cevap denetimi (Sen dene) ----------
+h = lambda *a: 1 / sum(Q(1, x) for x in a)
+assert Q(6,15) == Q(2,5) and (1-Q(2,5))/(Q(2,5)/8) == 12
+assert h(3,6) == 2 and h(20,30) == 12 and 1/(Q(1,8)-Q(1,12)) == 24
+assert (1-3*(Q(1,12)+Q(1,18)))*12 == 7 and Q(12-3,15) + Q(12,30) == 1
+def sira(a, b, n):
+    for g in range(1, 99):
+        n -= a if g % 2 else b
+        if n <= 0:
+            return g
+assert sira(2,1,10) == 7 and sira(2,1,12) == 8 and sira(3,2,30) == 12
+assert Q(24,3) == 8 and 20/Q(5,4) == 16 and 1/(Q(1,8)/3) == 24
+assert 5*12/10 == 6 and 8*6/4 == 12 and 2*12*6*10/(15*8) == 12
+assert 1/(Q(1,4)-Q(1,6)) == 12 and 1/(Q(1,10)+Q(1,15)-Q(1,30)) == Q(15,2)
+assert 2+Q(15,60) == Q(9,4) and 2*3+4 == 10 and 12*Q(1,4) == 3
+
+EKCSS = """<style>.ust-k svg{display:block;margin:0 auto;max-width:100%}.ust-k .ip{margin:0 8px;text-align:center;font-size:13px;line-height:19px;background:var(--mz1);border-radius:6px;padding:4px 10px}.ust-k .tb{margin:0 auto}.ust-k .tb td,.ust-k .tb th{border-color:var(--kenar);height:23px;padding:1px 14px;font-size:13px}.ust-k .tb td:last-child{font-weight:700;color:var(--lacivert)}.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}.tz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 10px;font-size:13px}.tz:nth-child(odd){border-right:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}.tz p{margin:0;line-height:18px}.tz .s{font-weight:700}.tz .nd{color:#4a5280;font-size:11.5px}.tz svg{margin:0}.baslik-kutusu h1{font-size:17px;line-height:23px}.baslik-kutusu .alt{font-size:10.5px;line-height:14px}.ust-k .an{margin:1px 8px;text-align:center}.zaman{display:flex;align-self:stretch;margin:2px 14px;border-radius:6px;overflow:hidden;font-weight:700;font-size:12px;text-align:center;line-height:26px}.cizim{display:flex;align-items:center;justify-content:center;gap:10px}.cizim svg{margin:0;max-width:50%}</style>"""
+
+S = [
+sayfa(1, 'Hız sabit olduğundan her gün işin eşit bir parçası biter. İş t günde bitiyorsa bir günde t parçadan biri yapılır.',
+  [('Sabit hızla 8 günde biten bir işin 1 günde kaçta kaçı yapılır?','1/8'),
+   ('Sabit hızla 15 günde biten işin 6 günde kaçta kaçı biter?','2/5'),
+   ('Sabit hızla çalışan biri bir işin 2/5’ini 8 günde yapıyor. Kalanını kaç günde yapar?','12')],
+  'Biten kısım = çalışılan gün : toplam gün.', '<div class="ip"><b>Hep şunu sor:</b> 1 günde (1 saatte) işin ne kadarı yapılıyor?</div>'),
+sayfa(2, 'İkisi aynı gün içinde birlikte çalışır; o gün yaptıkları işler üst üste eklenir.',
+  [('Biri 3, diğeri 6 günde bitirdiği işi birlikte kaç günde bitirir?','2'),
+   ('A 20 günde, B 30 günde yapıyor. Birlikte kaç günde bitirirler?','12'),
+   ('A ile B bir işi birlikte 8 günde, A tek başına 12 günde bitiriyor. B tek başına kaç günde bitirir?','24')],
+  'Birlikte süre, hızlı olanın süresinden de kısadır; ortalama alınmaz.'),
+sayfa(3, 'İşin miktarı değişmez. Hangi bölümde kim çalışırsa çalışsın, yapılan parçaların toplamı işin tamamıdır.',
+  [('10 günde biten işte 4 gün çalışıldı. İşin kaçta kaçı kaldı?','3/5'),
+   ('A 12, B 18 günde yapıyor. 3 gün birlikte çalışıyorlar, sonra B ayrılıyor. A kalanı kaç günde bitirir?','7'),
+   ('A 15, B 30 günde yapıyor. Birlikte başlıyorlar; A iş bitmeden 3 gün önce ayrılıyor. İş kaç günde biter?','12')],
+  'Son bölümün süresi toplam süre değildir; önceki günleri de ekle.'),
+sayfa(4, 'Sırayla çalışanlar aynı gün çalışmaz. Bu yüzden iki hız toplanıp her güne yazılamaz.',
+  [('İş 10 birim. A günde 2, B günde 1 birim yapıyor; A başlayıp birer gün sırayla çalışıyorlar. İş kaçıncı günde biter?','7'),
+   ('A 6, B 12 günde yapıyor. A başlayıp birer gün sırayla çalışırlarsa iş kaç günde biter?','8'),
+   ('A 10, B 15 günde yapıyor. A başlayıp birer gün sırayla çalışırlarsa iş kaç günde biter?','12')],
+  '1 birim iş, günde 3 birim yapan için günün yalnız üçte biridir.'),
+sayfa(5, 'İş = hız × süre sabittir. Hız kaç katına çıkarsa süre o oranda küçülür.',
+  [('A’nın hızı B’nin 3 katıdır. B işi 24 günde yapıyorsa A kaç günde yapar?','8'),
+   ('A, B’den %25 daha hızlıdır. B işi 20 saatte yapıyorsa A kaç saatte yapar?','16'),
+   ('A’nın hızı B’nin 2 katı; birlikte 8 günde bitiriyorlar. B tek başına kaç günde bitirir?','24')],
+  'Hız %50 artınca süre %50 azalmaz; hız oranı ters çevrilir.'),
+sayfa(6, '6 işçinin 15 günü ile 15 işçinin 6 günü aynı emektir: ikisi de 90 işçi-gün eder. (Günlük saat aynı.)',
+  [('Eşit verimli 5 işçinin 12 günde bitirdiği işi 10 işçi kaç günde bitirir?','6'),
+   ('Eşit verimli 8 işçi bir işi 6 günde bitiriyor. 4 günde bitmesi için kaç işçi gerekir?','12'),
+   ('Eşit verimli 12 işçi günde 6 saatle 10 günde bir iş yapıyor. 15 işçi günde 8 saatle bunun 2 katı işi kaç günde yapar?','12')],
+  'İş aynıyken işçi sayısı ile gün ters orantılıdır.'),
+sayfa(7, 'Dolum ve boşaltma aynı anda olur. Bir saatte havuzda kalan su, gelen ile gidenin farkıdır.',
+  [('Boş havuzu biri 3, diğeri 6 saatte dolduran iki musluk birlikte kaç saatte doldurur?','2'),
+   ('4 saatte dolduran musluk ile dolu havuzu 6 saatte boşaltan dip musluğu açılıyor. Boş havuz kaç saatte dolar?','12'),
+   ('A 10, B 15 saatte dolduruyor; dipteki C 30 saatte boşaltıyor. Üçü açılırsa boş havuz kaç saatte dolar?','7,5')],
+  'Su, musluğun seviyesine gelmeden o musluktan akmaz.'),
+sayfa(8, 'Her şeyi aynı birime çevirip “birim zamanda ne yapılıyor?” diye sorarsan bu dört tuzağa düşmezsin.',
+  [('2 saat 15 dakika kaç saattir?','2,25'),
+   ('1 usta 3 çırağa denktir. 2 usta ile 4 çırak kaç çırak eder?','10'),
+   ('12 günlük işin 3/4’ü bitti. Aynı hızla kalan iş kaç gün sürer?','3')]),
+]
+S[0] = EKCSS + S[0]
+YN.yaz_ozet(D, PID, 'İşçi ve Havuz Problemleri', ['İş ve zaman', 'Birlikte çalışma', 'Sonradan katılma ve ayrılma', 'Sırayla çalışma', 'Hız oranı', 'İşçi × gün × saat', 'Havuz', 'Sık tuzaklar'], S)
