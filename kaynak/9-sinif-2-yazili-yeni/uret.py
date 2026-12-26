@@ -8,14 +8,28 @@ from fractions import Fraction as Q
 def tahta(baslik,*sat,sek=''):
     ic=''.join(f'<div class="is">{a}</div><div class="ac">{b}</div>' for a,b in sat)
     return f'<div class="tahta"><b class="tb">{baslik}</b>{sek}<div class="tg">{ic}</div></div>'
-def sira(*sc,sek=''):
+def sira(*sc,sek='',sekiller=('','','')):
     assert len(sc)==3
-    s=''.join(f'<div class="sr"><div class="so"><b>{i}.</b> {q}<span class="cev">Cevap: {c}</span></div><div class="alan"></div></div>' for i,(q,c) in enumerate(sc,1))
+    s=''.join(f'<div class="sr"><div class="so"><b>{i}.</b> {q}<span class="cev">Cevap: {c}</span></div><div class="ab">'
+              +(f'<div class="ss">{f}</div>' if f else '')+'<div class="alan"></div></div></div>' for i,((q,c),f) in enumerate(zip(sc,sekiller),1))
     return f'<div class="sira"><b class="sb">Sıra sende</b>{sek}<div class="sl">{s}</div></div>'
 def sayfa_(no,ad,kural,sekil,t1,t2,neden,hata_,s):
     sk=f'<div class="sekil">{sekil}</div>' if sekil else ''
     return (f'<section class="pg{" ilk" if no==1 else ""}"><div class="bas">{no}. {ad}</div><div class="govde"><div class="kural">{kural}</div>{sk}'
             f'<div class="iki">{t1}{t2}</div><div class="neden"><b>Neden?</b> {neden}</div><div class="hat"><b>Sık hata:</b> {hata_}</div>{s}</div></section>')
+def ucgen(a,b,c,ea,eb,ec,u=130):
+    "kenar uzunlukları a=BC, b=CA, c=AB; etiketler"
+    T=tri(c,b,a,u/max(a,b,c),0,0);A,B,C=T;G=mer(T)
+    return kutuk(T,cok(T,'none',K,2.4)+kose(T,'ABC')+kenar(A,B,G,ec,K,11,13)+kenar(A,C,G,eb,K,11,13)+kenar(B,C,G,ea,XR,12,14),24,24,20,22)
+def acili(A_,B_,eA,eB,eC,u=115):
+    T=aciT(A_,B_,180-A_-B_,u);A,B,C=T
+    o=cok(T,'none',K,2.4)+kose(T,'ABC')
+    for v,p,q,e in((A,B,C,eA),(B,A,C,eB),(C,A,B,eC)):
+        if e:o+=yay(v,p,q,15,XR)+aciyaz(v,p,q,e,31,CV,12)
+    return kutuk(T,o,20,20,20,20)
+def disaci(A_,B_,eA,eB,eD):
+    T,Dk,o=dis(A_,B_,115,eA,eB,eD,21,12,.45,dB=19)
+    return kutuk([*T,Dk],o,20,20,20,22)
 P=[]
 # 1
 assert [v for v in range(-20,21) if -3<=v<4]==list(range(-3,4))
@@ -78,18 +92,18 @@ P.append(sayfa_(8,'Doğrusal Problemler','Ücret = sabit + birim ücret · adet.
  sira(('40 + 6x ve 10 + 9x hangi x’te eşit olur?','10'),('Bu x değerinde ücret kaç TL?','100'),('Gider 3000 + 20x, gelir 50x. Kâr için en az kaç adet?','101'))))
 # 9
 assert len([x for x in range(1,40) if 4<x<14])==9
-P.append(sayfa_(9,'Üçgende Kenarlar','|b − c| &lt; a &lt; b + c &nbsp;•&nbsp; Büyük açının karşısında büyük kenar bulunur.','',
- tahta('Kenarlar 4, 11, x (x tam sayı)',('11 − 4 &lt; x &lt; 11 + 4','fark ve toplam'),('7 &lt; x &lt; 15',''),('x = 8, …, 14','7 değer')),
- tahta('A = 80°, B = 40°',('C = 180° − 80° − 40°','üçüncü açı'),('C = 60°',''),('|AC| &lt; |AB| &lt; |BC|','40° &lt; 60° &lt; 80°')),
+P.append(sayfa_(9,'Üçgende Kenarlar','|b − c| &lt; a &lt; b + c &nbsp;•&nbsp; Büyük açının karşısında büyük kenar bulunur.',ucgen(6,5,4,'a','b','c',190),
+ tahta('Kenarlar 4, 11, x (x tam sayı)',('11 − 4 &lt; x &lt; 11 + 4','fark ve toplam'),('7 &lt; x &lt; 15',''),('x = 8, …, 14','7 değer'),sek=o91),
+ tahta('A = 80°, B = 40°',('C = 180° − 80° − 40°','üçüncü açı'),('C = 60°',''),('|AC| &lt; |AB| &lt; |BC|','40° &lt; 60° &lt; 80°'),sek=o92),
  'Bir kenar diğer ikisinin toplamına ulaşırsa üçgen düz çizgiye döner; bu yüzden toplamdan kısa olmalı.','3, 4, 7 üçgen oluşturmaz; 3 + 4 = 7 düz çizgi verir.',
- sira(('Kenarlar 5, 9, x. x kaç farklı tam sayı olabilir?','9'),('A = 70°, B = 60°, C = 50°. En uzun kenar?','BC'),('İki kenar 6 ve 10. Tam sayı üçüncü kenarla en küçük çevre?','21'))))
+ sira(('x tam sayısı kaç farklı değer alır?','9'),('En uzun kenar hangisi?','BC'),('İki kenar 6 ve 10. Tam sayı üçüncü kenarla en küçük çevre?','21'),sekiller=(ucgen(9,7,5,'x','9','5'),acili(70,60,'70°','60°','50°'),ucgen(7,10,6,'x','10','6')))))
 # 10
 assert 40+65==105 and 120-45==75 and 180-(180-40)//2==110
 P.append(sayfa_(10,'Üçgende Açılar','İç açılar toplamı 180° &nbsp;•&nbsp; Dış açı = kendisine komşu olmayan iki iç açının toplamı',f10,
  tahta('dış açı kaç?',('35° + 70°','uzak iki açı'),('= 105°',''),sek=o101),
  tahta('ikizkenar, tepe açısı 100°',('180° − 100° = 80°','kalan iki açı'),('80° / 2 = 40°','eşit açılar'),sek=o102),
  'İç açı hem 180° − (α + β) hem de 180° − dış açıdır; öyleyse dış açı α + β olur.','Dış açı yanındaki iç açıya eşit değildir; ikisinin toplamı 180°’dir.',
- sira(('İki iç açı 40° ve 65°. Üçüncü köşedeki dış açı?','105°'),('Dış açı 120°, uzak açılardan biri 45°. Diğeri?','75°'),('İkizkenar üçgende tepe 40°. Tabandaki dış açı?','110°'))))
+ sira(('Dış açı kaç derece?','105°'),('B açısı kaç derece?','75°'),('|AB| = |AC|. Tabandaki dış açı kaç derece?','110°'),sekiller=(disaci(40,65,'40°','65°','?'),disaci(45,75,'45°','?','120°'),disaci(40,70,'40°','','?')))))
 
 CSS=CSS_OZET+'''
 .pg{height:962px;display:flex;flex-direction:column;break-before:page;border:1px solid var(--kenar);border-radius:12px;overflow:hidden}
@@ -109,7 +123,7 @@ CSS=CSS_OZET+'''
 .sr{flex:1;display:flex;flex-direction:column}.so{display:flex;gap:6px;font-size:13px;align-items:center}
 .cev{margin-left:auto;transform:rotate(180deg);font-size:10.5px;color:#5a628f;white-space:nowrap}
 .alan{flex:1;min-height:30px;border:1px dashed var(--kenar);border-radius:8px;margin-top:3px;background:#fff radial-gradient(#c3c8dc 1px,transparent 1.2px) 0 0/18px 18px}
-.uclu{display:flex;justify-content:space-around;align-items:flex-end;text-align:center;font-size:13px}.mg b{display:block;margin-top:3px}.sekil .uclu{width:100%}.sekil svg{max-height:190px}'''
+.uclu{display:flex;justify-content:space-around;align-items:flex-end;text-align:center;font-size:13px}.mg b{display:block;margin-top:3px}.sekil .uclu{width:100%}.sekil svg{max-height:165px}.ab{flex:1;display:flex;gap:8px;align-items:stretch}.ab .alan{flex:1}.ss{width:220px;display:flex;align-items:center;justify-content:center}.ss svg{max-width:100%;max-height:96px;height:auto;width:auto}'''
 H=('<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="ust-yazi" content="9. Sınıf Matematik • Konu Özeti">'
  '<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/9-sinif-matematik-1-donem-2-yazili/"><link rel="stylesheet" href="../sablon.css">'
  f'<title>9. Sınıf Matematik 1. Dönem 2. Yazılı – Konu Özeti</title><style>{CSS}</style></head><body>'
