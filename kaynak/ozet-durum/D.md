@@ -11,11 +11,11 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 - [x] Parabol (`ayt-parabol-konu-ozeti`, şu an 5 sayfa)
 
 ## Grup 2
-- [ ] Polinomlar (`ayt-polinomlar-konu-ozeti`, şu an 4 sayfa)
-- [ ] Trigonometri 1: Temel Kavramlar (`ayt-trigonometri-1-temel-kavramlar-konu-ozeti`, şu an 5 sayfa)
-- [ ] Trigonometri 2: Fonksiyonlar ve Üçgende Trigonometri (`ayt-trigonometri-2-fonksiyonlar-ve-ucgende-trigonometri-konu-ozeti`, şu an 4 sayfa)
-- [ ] Trigonometri 3: Formüller ve Denklemler (`ayt-trigonometri-3-formuller-ve-denklemler-konu-ozeti`, şu an 5 sayfa)
-- [ ] Üstel–Logaritmik 1 (`ayt-ustel-logaritmik-1-konu-ozeti`, şu an 4 sayfa)
+- [g] Polinomlar (`ayt-polinomlar-konu-ozeti`, şu an 4 sayfa)
+- [g] Trigonometri 1: Temel Kavramlar (`ayt-trigonometri-1-temel-kavramlar-konu-ozeti`, şu an 5 sayfa)
+- [g] Trigonometri 2: Fonksiyonlar ve Üçgende Trigonometri (`ayt-trigonometri-2-fonksiyonlar-ve-ucgende-trigonometri-konu-ozeti`, şu an 4 sayfa)
+- [g] Trigonometri 3: Formüller ve Denklemler (`ayt-trigonometri-3-formuller-ve-denklemler-konu-ozeti`, şu an 5 sayfa)
+- [g] Üstel–Logaritmik 1 (`ayt-ustel-logaritmik-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 3
 - [ ] Üstel–Logaritmik 2 (`ayt-ustel-logaritmik-2-konu-ozeti`, şu an 4 sayfa)

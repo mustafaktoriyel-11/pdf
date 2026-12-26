@@ -1,10 +1,29 @@
-"""AYT Üstel–Logaritmik 1 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Üstel–Logaritmik 1 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import log, log10, e, sqrt, exp
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-ustel-logaritmik-1-konu-ozeti'
 lg = lambda a, x: log(x) / log(a)
@@ -225,8 +244,71 @@ B8 = kutu(8, 'Ters Fonksiyon ve Basamak', f'Ters için x’i yalnız bırak, son
           ['6 ≤ n · 0,602 &lt; 7', 'n = 10, 11'], '2'),
     hata('N pozitif tam sayı, log N ≈ 8,3 ise N', '8 basamaklı', '9 basamaklı'))
 
-yaz(D, PID, 'Üstel–Logaritmik 1', 'Üstel–Logaritmik 1 – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 3 ** 2 + 3 ** 0 == 10 and 2 ** (4 + 1) == 32 and min(a for a in range(-20, 21) if a - 2 > 1) == 4
+assert yakin(3 ** (0 - 1) - 2, -5 / 3) and [k for k in range(-20, 21) if 2 ** (3 - 1) + k == 1] == [-3]
+assert yakin(lg(2, 32), 5) and yakin(lg(3, 10 - 1), 2) and yakin(lg(2, lg(3, 9)), 1)
+assert len([x for x in range(-20, 21) if 9 - x * x > 0]) == 5
+assert [x for x in range(-20, 21) if x - 1 > 0 and x - 1 != 1 and 7 - x > 0] == [3, 4, 5, 6]
+assert yakin(lg(6, 4) + lg(6, 9), 2) and yakin(lg(2, 48) - lg(2, 3), 4) and yakin(log10(12), 2 * log10(2) + log10(3))
+assert yakin(lg(2, 5) * lg(5, 8), 3) and yakin(lg(9, 27), 1.5) and yakin(lg(6, 12), (2 + lg(2, 3)) / (1 + lg(2, 3)))
+assert yakin(log(e ** 3), 3) and yakin(log(1), 0) and yakin(exp(log(3)) + log(sqrt(e)), 3.5)
+assert int(4.7) + 1 == 5 and len(str(2 ** 20)) == 7
+
+EK = [
+ ('1’den büyük bir tabanla her çarpışta değer büyür; 0 ile 1 arasındaki bir tabanla her çarpışta küçülür.',
+  'Artan olmak tabanın pozitifliğine değil, 1’den büyük olmasına bağlıdır.',
+  [(f"f(x) = 3{s('x')} ise f(2) + f(0) kaçtır?", '10'),
+   (f"2{s('x+1')} = 32 ise x kaçtır?", '4'),
+   (f"f(x) = (a − 2){s('x')} artan üstel fonksiyon ise a’nın en küçük tam sayı değeri kaçtır?", '4')]),
+ ('x yerine x − h yazmak grafiği h birim sağa kaydırır; k eklemek bütün noktaları ve asimptotu k kadar yukarı taşır.',
+  'x + 2 = 0 için x = −2: sola gider. Asimptotu dışarıdaki sayı verir.',
+  [(f"y = 2{s('x')} + 3 fonksiyonunun yatay asimptotu nedir?", 'y = 3'),
+   (f"y = 3{s('x−1')} − 2 grafiği y eksenini hangi ordinatta keser?", '−' + kesir(5, 3)),
+   (f"f(x) = 2{s('x−1')} + k grafiği (3, 1) noktasından geçiyorsa k kaçtır?", '−3')]),
+ ('Logaritma üssü sorar, yani üstel fonksiyonun tersidir. Pozitif bir tabanın hiçbir kuvveti 0 ya da negatif olmadığı için b &gt; 0’dır.',
+  'a⁰ = 1 olduğundan 1’in logaritması her tabanda 0’dır.',
+  [(f"{lb(2)} 32 kaçtır?", '5'),
+   (f"{lb(3)} (x − 1) = 2 ise x kaçtır?", '10'),
+   (f"{lb(2)} ({lb(3)} x) = 1 ise x kaçtır?", '9')]),
+ ('Üstel ifadeler hep pozitif olduğundan logaritmanın içi pozitiftir; taban 1 olsaydı her kuvveti yine 1 olurdu.',
+  'Taban 1 olamaz.',
+  [('f(x) = log(x − 5) fonksiyonunun tanım kümesi nedir?', '(5, ∞)'),
+   (f"f(x) = {lb(2)} (9 − x²) fonksiyonunun tanım kümesinde kaç tam sayı vardır?", '5'),
+   (f"f(x) = {lb('x − 1')} (7 − x) fonksiyonunun tanım kümesinde kaç tam sayı vardır?", '4')]),
+ ('Logaritma bir üstür: aynı tabanlı kuvvetler çarpılırken üsler toplandığı için logaritmalar da toplanır.',
+  'Toplamın logaritması ayrılmaz; ayrılan, çarpımın logaritmasıdır.',
+  [(f"{lb(6)} 4 + {lb(6)} 9 kaçtır?", '2'),
+   (f"{lb(2)} 48 − {lb(2)} 3 kaçtır?", '4'),
+   ('log 2 = a ve log 3 = b ise log 12’nin a ve b türünden eşiti nedir?', '2a + b')]),
+ (f"a{s('x')} = b eşitliğinde iki tarafın aynı tabanda logaritmasını alınca x = log b / log a çıkar.",
+  'Eski taban paydaya yazılır.',
+  [(f"{lb(2)} 5 · {lb(5)} 8 kaçtır?", '3'),
+   (f"{lb(9)} 27 kaçtır?", kesir(3, 2)),
+   (f"{lb(2)} 3 = a ise {lb(6)} 12’nin a türünden eşiti nedir?", kesir('2 + a', '1 + a'))]),
+ ('e sürekli büyümenin doğal tabanıdır; ln x de “e’nin kaçıncı kuvveti x eder?” sorusunun cevabıdır.',
+  'ln’nin tabanı 10 değil e’dir.',
+  [(f"ln e{s(3)} kaçtır?", '3'),
+   ('ln x = 0 ise x kaçtır?', '1'),
+   (f"e{s('ln 3')} + ln {kok('e')} kaçtır?", kesir(7, 2))]),
+ ('Üstel ile logaritma birbirinin tersidir; log N’nin tam kısmı N’nin 10’un hangi kuvvetleri arasında olduğunu söyler.',
+  'Basamak sayısı tam kısmın 1 fazlasıdır.',
+  [(f"f(x) = 2{s('x')} ise f⁻¹(x) nedir?", f"{lb(2)} x"),
+   ('N pozitif tam sayı ve log N ≈ 4,7 ise N kaç basamaklıdır?', '5'),
+   (f"log 2 ≈ 0,301 ise 2{s(20)} sayısı kaç basamaklıdır?", '7')]),
+]
+assert len(EK) == 8
+
+KONU = 'Üstel–Logaritmik 1'
+yaz_ozet(D, PID, KONU,
     ['Üstel fonksiyon', 'Öteleme', 'Logaritma tanımı', 'Tanım kümesi', 'Özellikler',
      'Taban değiştirme', 'e ve ln', 'Ters fonksiyon', 'Basamak'],
-    '',
-    'ÜSTEL–LOGARİTMİK 1', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Üstel–Logaritmik 1 – Konu Özeti' + '</h1>'))

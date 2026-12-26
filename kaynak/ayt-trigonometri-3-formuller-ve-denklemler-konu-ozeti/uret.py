@@ -1,10 +1,29 @@
-"""AYT Trigonometri 3 konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Trigonometri 3 konu özeti (mavi tema, 10 konu, 10 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import sin, cos, tan, atan, pi, sqrt, radians
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-trigonometri-3-formuller-ve-denklemler-konu-ozeti'
 R2, R3, R6 = sqrt(2), sqrt(3), sqrt(6)
@@ -322,9 +341,94 @@ B10 = kutu(10, 'Denklemi Dönüştürme', 'Tek fonksiyona indir ya da sıfıra e
           ['2cos²x − 3cos x − 2 = 0', f"cos x = −{kesir(1, 2)} (cos x = 2 olamaz)"], f"{kesir('2π', 3)} ve {kesir('4π', 3)}"),
     hata('cos²x = cos x', 'Sadeleştir: cos x = 1', 'cos x = 0 veya cos x = 1'))
 
-yaz(D, PID, 'Trigonometri 3: Formüller ve Denklemler', '<span style="display:block;font-size:.68em;line-height:22px">Trigonometri 3: Formüller ve Denklemler – Konu Özeti</span>',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+import math as _m
+_as, _ac = _m.asin, _m.acos
+assert es(S(105), (R6 + R2) / 4) and es(sin(_as(.6) + _as(5 / 13)), 56 / 65) and es(atan(2) + atan(3), 3 * pi / 4)
+assert es(S(40) * C(20) + C(40) * S(20), R3 / 2) and es((Tn(20) + Tn(25)) / (1 - Tn(20) * Tn(25)), 1) and es((1 - Tn(15)) / (1 + Tn(15)), R3 / 3)
+assert es(sin(2 * _as(.6)), 24 / 25) and es(cos(2 * _ac(1 / 3)), -7 / 9)
+_x = _ac(1 / 3 / R2) + pi / 4
+assert es(sin(_x) + cos(_x), 1 / 3) and es(sin(2 * _x), -8 / 9)
+assert es(C(15) ** 2, (2 + R3) / 4) and es(cos(_ac(7 / 25) / 2), 4 / 5) and es(sin((2 * pi - _ac(-7 / 25)) / 2), 4 / 5)
+assert es(S(75) + S(15), R6 / 2) and es((sin(5 * .3) + sin(.3)) / (cos(5 * .3) + cos(.3)), tan(3 * .3))
+assert [d for d in range(181) if abs(S(3 * d) + S(d)) < 1e-9] == [0, 90, 180]
+_v = [3 * sin(i / 1000) + 4 * cos(i / 1000) for i in range(6284)]
+assert abs(max(_v) - 5) < 1e-5
+_v = [R3 * sin(i / 1000) + cos(i / 1000) for i in range(6284)]
+assert abs(min(_v) + 2) < 1e-5 and (3 - 10, 3 + 10) == (-7, 13)
+assert es(atan(1), pi / 4) and es(tan(atan(1) - atan(1 / 3)), .5) and es(tan(atan(.5) - atan(1 / 3)), 1 / 7)
+assert es(20 ** 2 * S(90) / 10, 40) and es(S(40), S(140)) and es(90 * S(30), 45)
+assert [d for d in range(360) if es(S(d), .5)] == [30, 150] and [d for d in range(360) if es(C(d), -R2 / 2)] == [135, 225]
+assert len([d for d in range(360) if es(S(2 * d), R3 / 2)]) == 4
+assert len([d for d in range(360) if abs(2 * C(d) ** 2 - C(d)) < 1e-9]) == 4
+assert [d for d in range(360) if abs(2 * S(d) ** 2 - S(d) - 1) < 1e-9] == [90, 210, 330]
+assert [d for d in range(360) if es(S(d), C(d))] == [45, 225]
+
+EK = [
+ ('Açılar toplanınca sinüsleri doğrudan toplanmaz; (a + b)’nin koordinatları iki açının sin ve cos çarpımlarından oluşur.',
+  'sin(a + b), sin a + sin b’ye eşit değildir.',
+  [('sin 105° kaçtır?', kesir(kok(6) + ' + ' + kok(2), 4)),
+   (f"a, b dar açı, sin a = {kesir(3, 5)}, sin b = {kesir(5, 13)} ise sin(a + b) kaçtır?", kesir(56, 65)),
+   ('a, b dar açı, tan a = 2, tan b = 3 ise a + b kaç derecedir?', '135°')]),
+ ('Formül iki yönde de aynı eşitliktir; uzun ifadeyi tek açıya indirince değer hemen bulunur.',
+  'Kosinüste çarpımlar arasındaki eksi, açıların toplandığını gösterir.',
+  [('sin 40° · cos 20° + cos 40° · sin 20° kaçtır?', kesir(kok(3), 2)),
+   (f"{kesir('tan 20° + tan 25°', '1 − tan 20° · tan 25°')} kaçtır?", '1'),
+   (f"{kesir('1 − tan 15°', '1 + tan 15°')} kaçtır?", kesir(kok(3), 3))]),
+ ('Toplam formülünde b yerine a yazınca iki kat formülleri çıkar; sin²x + cos²x = 1 ile cos 2x’in öteki biçimleri bulunur.',
+  '6x, 3x’in iki katıdır; formül 3x ile yazılır.',
+  [(f"x dar açı ve sin x = {kesir(3, 5)} ise sin 2x kaçtır?", kesir(24, 25)),
+   (f"cos x = {kesir(1, 3)} ise cos 2x kaçtır?", '−' + kesir(7, 9)),
+   (f"sin x + cos x = {kesir(1, 3)} ise sin 2x kaçtır?", '−' + kesir(8, 9))]),
+ ('cos x = 2cos²(x/2) − 1 = 1 − 2sin²(x/2) eşitliklerinde yarım açının karesi yalnız bırakılır.',
+  'İşareti x/2’nin bölgesi belirler; II. bölgede kosinüs negatiftir.',
+  [('cos² 15° kaçtır?', kesir('2 + ' + kok(3), 4)),
+   (f"x dar açı ve cos x = {kesir(7, 25)} ise cos {kesir('x', 2)} kaçtır?", kesir(4, 5)),
+   (f"π &lt; x &lt; {kesir('3π', 2)} ve cos x = −{kesir(7, 25)} ise sin {kesir('x', 2)} kaçtır?", kesir(4, 5))]),
+ ('sin(u + v) ile sin(u − v) açılımları toplanınca bir terim gider, çarpım kalır; u yarı toplam, v yarı farktır.',
+  'cos a − cos b formülünün başında eksi vardır.',
+  [('sin 75° + sin 15° kaçtır?', kesir(kok(6), 2)),
+   (f"{kesir('sin 5x + sin x', 'cos 5x + cos x')} ifadesini sadeleştir (payda ≠ 0).", 'tan 3x'),
+   ('sin 3x + sin x = 0 denkleminin [0, π] aralığında kaç kökü vardır?', '3')]),
+ ('a ve b’yi R’ye bölünce bir açının cos ve sin değerleri olurlar; ifade toplam formülüyle tek sinüse döner.',
+  'En küçük değer c − R’dir; burada R = √2.',
+  [('3 sin x + 4 cos x ifadesinin en büyük değeri kaçtır?', '5'),
+   (f"{kok(3)} sin x + cos x ifadesinin en küçük değeri kaçtır?", '−2'),
+   ('f(x) = 8 sin x − 6 cos x + 3 fonksiyonunun görüntü kümesi nedir?', '[−7, 13]')]),
+ ('θ iki görüş doğrusu arasındaki açıdır; iki büyük açının farkı olduğu için fark formülü kullanılır.',
+  'Farkın tanjantı, tanjantların farkı değildir.',
+  [('5 m yüksekliğindeki direğin tepesi, dibinden 5 m uzaktan yerden kaç derecelik açıyla görülür?', '45°'),
+   (f"tan a = {kesir(1, 3)}, tan b = 1 ve θ = b − a ise tan θ kaçtır?", kesir(1, 2)),
+   ('A noktası göz hizasından 2 m, B noktası 3 m yukarıda. 6 m uzaktan AB’yi gören θ açısının tanjantı kaçtır?', kesir(1, 7))]),
+ ('sin 2(90° − θ) = sin(180° − 2θ) = sin 2θ olduğundan bu iki açının menzili aynıdır.',
+  'Formülde sin θ değil sin 2θ vardır.',
+  [('v = 20 m/s, θ = 45°, g = 10 m/s² ise menzil kaç metredir?', '40'),
+   ('Aynı hızla 20°’lik atışla aynı yere düşen öteki atış açısı kaç derecedir?', '70°'),
+   ('En büyük menzil 90 m ise aynı hızla 15°’lik atışın menzili kaç metredir?', '45')]),
+ ('Birim çemberde aynı sinüsü a ile π − a, aynı kosinüsü a ile −a verir; her tam turda bunlar tekrarlanır.',
+  'Kosinüste −a da çözümdür; ± unutulmaz.',
+  [(f"sin x = {kesir(1, 2)} denkleminin [0°, 360°) aralığındaki kökleri nelerdir?", '30° ve 150°'),
+   (f"cos x = −{kesir(kok(2), 2)} denkleminin [0, 2π) aralığındaki kökleri nelerdir?", f"{kesir('3π', 4)} ve {kesir('5π', 4)}"),
+   (f"sin 2x = {kesir(kok(3), 2)} denkleminin [0°, 360°) aralığında kaç kökü vardır?", '4')]),
+ ('İfade tek fonksiyona inince ya da çarpanlarına ayrılınca her parça ayrı bir temel denklem olur.',
+  'cos x ile sadeleştirirsen cos x = 0 köklerini kaybedersin.',
+  [('2cos²x − cos x = 0 denkleminin [0, 2π) aralığında kaç kökü vardır?', '4'),
+   ('2sin²x − sin x − 1 = 0 denkleminin [0°, 360°) aralığındaki kökleri nelerdir?', '90°, 210°, 330°'),
+   ('sin x = cos x denkleminin [0, 2π) aralığındaki köklerinin toplamı kaçtır?', kesir('3π', 2))]),
+]
+assert len(EK) == 10
+
+KONU = 'Trigonometri 3: Formüller ve Denklemler'
+yaz_ozet(D, PID, KONU,
     ['Toplam–fark', 'Tersine kullanma', 'İki kat', 'Yarım açı', 'Dönüşüm',
      'a&nbsp;sin&nbsp;x&nbsp;+&nbsp;b&nbsp;cos&nbsp;x', 'Görüş açısı', 'Eğik atış', 'Denklemler',
      'Dönüştürme'],
-    '', 'TRİGONOMETRİ 3: FORMÜLLER VE DENKLEMLER',
-    [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8, B9, B10], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + '<span style="display:block;font-size:.68em;line-height:22px">Trigonometri 3: Formüller ve Denklemler – Konu Özeti</span>' + '</h1>'))

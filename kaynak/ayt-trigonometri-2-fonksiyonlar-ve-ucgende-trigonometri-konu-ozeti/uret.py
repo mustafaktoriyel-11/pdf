@@ -1,10 +1,29 @@
-"""AYT Trigonometri 2 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Trigonometri 2 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import sin, cos, tan, asin, acos, atan, pi, sqrt, radians as rad, degrees as deg
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-trigonometri-2-fonksiyonlar-ve-ucgende-trigonometri-konu-ozeti'
 K = lambda x: kok(x)
@@ -282,6 +301,72 @@ B8 = kutu(8, 'Trigonometrik Alan', 'sin θ = sin(180° − θ); kenarlar sabitke
     hata(f"sin θ = {kesir(1, 2)} (üçgen açısı)", 'θ = 30°', 'θ = 30° veya 150°'))
 
 U = 'Trigonometri 2: Fonksiyonlar ve Üçgende Trigonometri'
-yaz(D, PID, U, f'<span style="display:block;font-size:16.5px;line-height:21px">{U} – Konu Özeti</span>',
+
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert periyot_mu(lambda x: sin(4 * x), pi / 2) and periyot_mu(lambda x: tan(x / 3), 3 * pi) and periyot_mu(lambda x: cos(pi * x / 4 + 1), 8)
+assert yakin(aralik(lambda x: 3 * sin(x) + 2, 0, 2 * pi)[1], 5) and yakin(aralik(lambda x: 1 - 6 * cos(2 * x), 0, 2 * pi)[0], -5)
+assert (4 + 3, -4 + 3) == (7, -1) and 4 * 3 == 12
+assert sum(1 for i in range(0, 361) if abs(sin(rad(i))) < 1e-9) == 3 and sum(1 for i in range(0, 361) if abs(cos(rad(i)) - 1) < 1e-9) == 2
+assert yakin(asin(.5) + (pi - asin(.5)), pi)
+assert (5 - 1) / 2 == 2 and (7 + -3) / 2 == 2 and 3 + 2 + 1 == 6 and periyot_mu(lambda x: 3 * sin(2 * x) + 1, pi)
+assert yakin(acos(0), pi / 2) and yakin(atan(-1), -pi / 4) and yakin(cos(asin(3 / 5)), 4 / 5)
+assert yakin(4 / (2 * sin(rad(30))), 4) and yakin(6 * sqrt(2) / sin(rad(45)) * sin(rad(30)), 6) and yakin(12 * sin(rad(120)), 6 * sqrt(3))
+assert yakin(sqrt(9 + 64 - 48 * cos(rad(60))), 7) and yakin((9 + 25 - 49) / 30, -.5) and yakin(sqrt(16 + 36 - 48 / 4), 2 * sqrt(10))
+assert yakin(.5 * 6 * 4 * sin(rad(30)), 6) and yakin(5 * 8 * sin(rad(150)), 20) and .5 * 5 * 12 == 30
+
+EK = [
+ ('sin(bx) bir turunu bx değeri 2π arttığında tamamlar; bu da x’in 2π/|b| artması demektir.',
+  'Periyot bir uzunluktur, negatif olamaz; b’nin mutlak değeri alınır.',
+  [('f(x) = sin 4x fonksiyonunun esas periyodu kaçtır?', kesir('π', 2)),
+   (f"f(x) = tan {kesir('x', 3)} fonksiyonunun esas periyodu kaçtır?", '3π'),
+   (f"f(x) = cos({kesir('πx', 4)} + 1) fonksiyonunun esas periyodu kaçtır?", '8')]),
+ ('sin ve cos −1 ile 1 arasında kalır; a ile çarpmak aralığı genişletir, d eklemek aralığı kaydırır.',
+  'a’nın işareti aralığı değiştirmez; mutlak değeri alınır.',
+  [('f(x) = 3 sin x + 2 fonksiyonunun en büyük değeri kaçtır?', '5'),
+   ('f(x) = 1 − 6 cos 2x fonksiyonunun en küçük değeri kaçtır?', '−5'),
+   ('f(x) = a sin x + b (a &gt; 0) fonksiyonunun en büyük değeri 7, en küçük değeri −1 ise a · b kaçtır?', '12')]),
+ ('Grafikteki her nokta (x, f(x)) biçimindedir; iki grafiğin ortak noktasında iki ifade eşit olur.',
+  'x, π/2’ye yaklaştıkça tan x sınırsız büyür.',
+  [('[0, 2π] aralığında y = sin x grafiği x eksenini kaç noktada keser?', '3'),
+   ('[0, 2π] aralığında y = cos x grafiği ile y = 1 doğrusu kaç noktada kesişir?', '2'),
+   (f"[0, 2π] aralığında y = sin x ile y = {kesir(1, 2)} grafiklerinin kesim apsisleri toplamı kaçtır?", 'π')]),
+ ('Orta çizgi en büyük ile en küçük değerin tam ortasıdır; |a| bu çizgiden tepeye olan uzaklıktır.',
+  'Çukurdan sonraki tepeye kadar yarım periyot vardır.',
+  [('y = a sin x + d grafiğinde en büyük değer 5, en küçük değer 1 ise |a| kaçtır?', '2'),
+   ('y = a cos x + d grafiğinde en büyük değer 7, en küçük değer −3 ise d kaçtır?', '2'),
+   ('f(x) = a sin bx + d (a, b &gt; 0): en büyük 4, en küçük −2, periyot π ise a + b + d kaçtır?', '6')]),
+ ('sin, cos ve tan aynı değeri birçok açıda alır; tersinin tek sonuç vermesi için açı belli bir aralıktan seçilir.',
+  'arcsin yalnız [−π/2, π/2] aralığından açı verir.',
+  [('arccos 0 kaçtır?', kesir('π', 2)),
+   ('arctan(−1) kaçtır?', '−' + kesir('π', 4)),
+   (f"cos(arcsin {kesir(3, 5)}) kaçtır?", kesir(4, 5))]),
+ ('Aynı yayı gören çevre açılar eşittir; A açısını bir kenarı çap olan dik üçgene taşıyınca a = 2R · sin A çıkar.',
+  'Sinüslerin oranı açıların değil kenarların oranını verir.',
+  [('m(A) = 30° ve a = 4 olan ABC üçgeninde çevrel çemberin yarıçapı kaçtır?', '4'),
+   (f"m(A) = 45°, m(B) = 30° ve a = 6{kok(2)} ise b kaçtır?", '6'),
+   ('Çevrel çemberinin yarıçapı 6 ve m(C) = 120° olan üçgende c kaçtır?', '6' + kok(3))]),
+ ('Yükseklik indirip iki dik üçgende Pisagor yazınca formül çıkar; −2bc · cos A, açının 90° olmamasını düzeltir.',
+  'cos 150° negatiftir; eksiyle çarpılınca artı olur.',
+  [('b = 3, c = 8 ve m(A) = 60° ise a kaçtır?', '7'),
+   ('Kenarları 3, 5, 7 olan üçgenin en büyük açısı kaç derecedir?', '120°'),
+   (f"b = 4, c = 6 ve cos A = {kesir(1, 4)} ise a kaçtır?", '2' + kok(10))]),
+ ('Üçgenin alanı taban · yükseklik : 2’dir; yükseklik de c · sin A’ya eşittir.',
+  'Üçgende hem 30°’nin hem 150°’nin sinüsü 1/2’dir.',
+  [('b = 6, c = 4 ve m(A) = 30° ise alan kaçtır?', '6'),
+   ('Kenarları 5 ve 8, bir açısı 150° olan paralelkenarın alanı kaçtır?', '20'),
+   ('İki kenarı 5 ve 12 olan bir üçgenin alanı en çok kaç olur?', '30')]),
+]
+assert len(EK) == 8
+
+KONU = U
+yaz_ozet(D, PID, KONU,
     ['Periyot', 'En büyük–en küçük değer', 'Grafikler', 'Ters trigonometri', 'Sinüs ve kosinüs teoremleri', 'Alan'],
-    '', 'TRİGONOMETRİ 2: FONKSİYONLAR VE ÜÇGENDE TRİGONOMETRİ', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + f'<span style="display:block;font-size:16.5px;line-height:21px">{U} – Konu Özeti</span>' + '</h1>'))

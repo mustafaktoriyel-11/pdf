@@ -1,10 +1,29 @@
-"""AYT Trigonometri 1 konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Trigonometri 1 konu özeti (mavi tema, 10 konu, 10 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import sin, cos, tan, pi, sqrt, radians as R
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-trigonometri-1-temel-kavramlar-konu-ozeti'
 cot = lambda t: cos(t) / sin(t)
@@ -381,7 +400,82 @@ B10 = kutu(10, 'Eğim ve Açı', 'α: doğrunun x ekseninin pozitif yönüyle ya
           ['m = tan 135° = −1', 'y − 5 = −(x − 2), x = 0'], '(0, 7)'),
     hata(f"m = −{kesir(k3, 3)} ise α", '−30°', '180° − 30° = 150°'))
 
-yaz(D, PID, 'Trigonometri 1: Temel Kavramlar', '<span style="font-size:16.5px">Trigonometri 1: Temel Kavramlar – Konu Özeti</span>',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+_s, _c, _t = lambda d: sin(R(d)), lambda d: cos(R(d)), lambda d: tan(R(d))
+assert 3 * 180 / 4 == 135 and esit(R(150), 5 * pi / 6) and abs((3 * 30 + 20 * .5) - 20 * 6) == 20
+assert esit(6 * pi / 3, 2 * pi) and esit(.5 * 16 * pi / 4, 2 * pi) and max(r / 100 * (10 - r / 100) for r in range(1001)) == 25
+assert 750 % 360 == 30 and esit(-7 * pi / 3 + 4 * pi, 5 * pi / 3) and 2026 % 360 == 226
+assert 3 / 5 == .6 and esit(cos(__import__('math').atan(5 / 12)), 12 / 13) and 12 ** 2 + 16 ** 2 == 20 ** 2
+assert esit(_c(60) + _t(45), 1.5) and esit(_s(30) ** 2 + _c(45) ** 2, .75) and esit(.5 * 36 * _s(60), 9 * sqrt(3))
+assert esit((4 / 5) / (3 / 5), 4 / 3) and esit(.25 + (sqrt(3) / 2) ** 2, 1)
+assert esit(sqrt(1 - .36), 4 / 5) and esit(tan(pi - __import__('math').asin(5 / 13)), -5 / 12)
+assert esit(_s(150), .5) and esit(_c(240), -.5) and esit(_s(180 - 23) + _c(90 + 23) + _c(360 - 23), _c(23))
+assert esit(1 - .36, .64) and esit((.25 - 1) / 2, -3 / 8) and esit(_t(45), 1) and esit(_t(60), sqrt(3)) and (1 - 4) / 3 == -1
+
+EK = [
+ ('Çemberin çevresi 2πr’dir; yani çembere r uzunluğunda 2π tane yay sığar. Bu yüzden 360° = 2π radyandır.',
+  'Radyan dereceden büyük bir birimdir; π radyan 180°’dir.',
+  [(f"{kesir('3π', 4)} radyan kaç derecedir?", '135°'),
+   ('150° kaç radyandır?', kesir('5π', 6)),
+   ('Saat 03.20’de akrep ile yelkovan arasındaki küçük açı kaç derecedir?', '20°')]),
+ ('Dilim, dairenin θ/2π’lik parçasıdır; yay da alan da tam daireden bu oranla bulunur.',
+  'Formülde θ radyan olmalıdır: 90° = π/2.',
+  [('Yarıçapı 6 cm, merkez açısı π/3 olan yayın uzunluğu kaç cm’dir?', '2π'),
+   ('Yarıçapı 4 cm, merkez açısı π/4 olan dilimin alanı kaç cm²’dir?', '2π'),
+   ('Çevresi 20 cm olan daire diliminin alanı en çok kaç cm² olur?', '25')]),
+ ('Bir tam tur dönünce bitim kenarı aynı yere gelir; bu yüzden 360°’nin katları atılabilir.',
+  'Esas ölçü negatif olamaz; 360° eklenir.',
+  [('750°’nin esas ölçüsü kaç derecedir?', '30°'),
+   (f"−{kesir('7π', 3)}’ün esas ölçüsü kaçtır?", kesir('5π', 3)),
+   ('2026°’nin esas ölçüsü kaç derecedir?', '226°')]),
+ ('Aynı açılı bütün dik üçgenler benzerdir; bu yüzden kenar oranları üçgenin büyüklüğüne değil yalnız açıya bağlıdır.',
+  'tan α = 3 ise karşı 3, komşu 1, hipotenüs √10 olur.',
+  [('Kenarları 3, 4, 5 olan üçgende en küçük açının sinüsü kaçtır?', kesir(3, 5)),
+   (f"α dar açı ve tan α = {kesir(5, 12)} ise cos α kaçtır?", kesir(12, 13)),
+   (f"α dar açı, sin α = {kesir(3, 5)} ve hipotenüs 20 cm ise dik üçgenin çevresi kaç cm’dir?", '48')]),
+ ('45° değerleri karenin köşegeninden, 30° ve 60° değerleri eşkenar üçgenin yüksekliğinden okunur.',
+  'Açılar toplanıp sinüs alınmaz; her değer ayrı bulunup toplanır.',
+  [('cos 60° + tan 45° kaçtır?', kesir(3, 2)),
+   ('sin² 30° + cos² 45° kaçtır?', kesir(3, 4)),
+   ('İki kenarı 6 cm, aralarındaki açı 60° olan üçgenin alanı kaç cm²’dir?', '9' + kok(3))]),
+ ('Yarıçap 1 olduğundan dik üçgende hipotenüs 1’dir; komşu kenar cos α, karşı kenar sin α olur.',
+  'Apsis (x) kosinüs, ordinat (y) sinüstür.',
+  [(f"P({kesir(3, 5)}, {kesir(4, 5)}) noktasını veren α için tan α kaçtır?", kesir(4, 3)),
+   ('y = 4 cos x − 1 ifadesinin en büyük değeri kaçtır?', '3'),
+   (f"P(−{kesir(1, 2)}, k) birim çember üzerinde ve II. bölgede ise k kaçtır?", kesir(kok(3), 2))]),
+ ('cos x noktanın apsisi, sin x ordinatıdır; bölgede koordinatın işareti neyse fonksiyonun işareti de odur.',
+  'III. bölgede apsis negatiftir; karekökün negatif değeri alınır.',
+  [('cos x &lt; 0 ve sin x &gt; 0 ise x hangi bölgededir?', 'II. bölge'),
+   (f"x IV. bölgede ve sin x = −{kesir(3, 5)} ise cos x kaçtır?", kesir(4, 5)),
+   (f"x II. bölgede ve sin x = {kesir(5, 13)} ise tan x kaçtır?", '−' + kesir(5, 12))]),
+ ('Bu açılar birim çemberde x’in yansımalarıdır; koordinatların büyüklükleri aynı kalır, işaretleri ya da yerleri değişir.',
+  '90° + x II. bölgededir; kosinüs orada negatiftir.',
+  [('sin 150° kaçtır?', kesir(1, 2)),
+   ('cos 240° kaçtır?', '−' + kesir(1, 2)),
+   ('sin(180° − x) + cos(90° + x) + cos(360° − x) ifadesinin eşiti nedir?', 'cos x')]),
+ ('Birim çemberdeki dik üçgende Pisagor bağıntısı sin²x + cos²x = 1 verir; diğerleri bunu bölerek bulunur.',
+  'Kare sinüsün değerine uygulanır, açıya değil.',
+  [('sin x = 0,6 ise cos²x kaçtır?', '0,64'),
+   (f"sin x ≠ 0 ise {kesir('1 − cos²x', 'sin x')} neye eşittir?", 'sin x'),
+   (f"sin x + cos x = {kesir(1, 2)} ise sin x · cos x kaçtır?", '−' + kesir(3, 8))]),
+ ('Eğim, dikey değişimin yatay değişime oranıdır; dik üçgende bu tam olarak tan α’dır.',
+  'Eğim açısı 0° ile 180° arasındadır; negatif yazılmaz.',
+  [('Eğim açısı 45° olan doğrunun eğimi kaçtır?', '1'),
+   (f"(0, 0) ve (2, 2{kok(3)}) noktalarından geçen doğrunun eğim açısı kaç derecedir?", '60°'),
+   ('A(2, k) ve B(5, 1) noktalarından geçen doğrunun eğim açısı 135° ise k kaçtır?', '4')]),
+]
+assert len(EK) == 10
+
+KONU = 'Trigonometri 1: Temel Kavramlar'
+yaz_ozet(D, PID, KONU,
     ['Açı ölçüleri', 'Yay ve dilim', 'Esas ölçü', 'Dik üçgen', 'Özel açılar', 'Birim çember', 'İşaretler',
      'İndirgeme', 'Özdeşlikler', 'Eğim'],
-    '', 'TRİGONOMETRİ 1: TEMEL KAVRAMLAR', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8, B9, B10], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + '<span style="font-size:16.5px">Trigonometri 1: Temel Kavramlar – Konu Özeti</span>' + '</h1>'))

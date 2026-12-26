@@ -1,10 +1,29 @@
-"""AYT Polinomlar konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Polinomlar konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from fractions import Fraction
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-polinomlar-konu-ozeti'
 
@@ -306,5 +325,77 @@ B8 = kutu(8, 'Kökler ve Katsayılar', 'Kökleri bulmadan toplamlarını ve çar
 
 adlar = ['Polinom ve derece', 'Katsayılar toplamı', 'Polinom eşitliği', 'Çarpma', 'Bölme ve Horner',
          'Kalan teoremi', 'Grafik ve kökler', 'Kökler ve katsayılar']
-yaz(D, PID, 'Polinomlar', 'Polinomlar – Konu Özeti', adlar, '', 'POLİNOMLAR',
-    [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 3 + 5 == 8 and 2 * 2 + 5 == 9
+assert deger([3, -2, 1, 5], 1) == 7 and deger([2, -1], 0) ** 5 + 3 == 2 and 3 * 3 + 3 * 3 - 1 == 17
+assert carp([1, 2], [1, 3]) == [1, 5, 6] and 2 + -1 + 3 == 4
+assert [(a, b) for a in range(-20, 21) for b in range(-20, 21) if a + b == 5 and -a + 2 * b == 1] == [(3, 2)]
+assert carp([1, 5], [1, 5]) == [1, 10, 25] and carp([2, 1], [1, -1, 3]) == [2, -1, 5, 3]
+_a, _b = (5 + 13 ** .5) / 2, (5 - 13 ** .5) / 2
+assert abs(_a ** 3 + _b ** 3 - 80) < 1e-9
+assert bol([1, 5, 6], [1, 2]) == ([1, 3], [0]) and bol([1, 0, -2, 4], [1, -2])[1] == [8]
+assert [a for a in range(-20, 21) if bol([1, 0, a, -6], [1, -2])[1] == [0]] == [-1]
+assert deger([1, 0, -4, 1], 3) == 16 and deger([2, 1], 1) == 3 and deger([2, 1], -1) == -1
+assert deger(carp([1, 1], [1, -2], [1, -2]), 0) == 4
+_p = carp([2], [1, 2], [1, -1], [1, -3])
+assert deger(_p, 0) == 12 and deger(_p, 2) == -8
+assert deger([1, -2, -5, 6], 1) == deger([1, -2, -5, 6], -2) == deger([1, -2, -5, 6], 3) == 0
+assert 1 - Fraction(1, 2) + Fraction(1, 3) == Fraction(5, 6)
+
+EK = [
+ ('Çarpımda en büyük dereceli terimler birbiriyle çarpılır ve üsler toplanır; toplamada ise büyük derece olduğu gibi kalır.',
+  'Toplamada dereceler toplanmaz; baş terimler birbirini götürürse derece düşebilir.',
+  [('der P = 3 ve der Q = 5 ise der[P(x) · Q(x)] kaçtır?', '8'),
+   ('P(x) = (a − 3)x⁴ + 5x² − 1 polinomu 2. dereceden ise a kaçtır?', '3'),
+   ('der P = 2 ve der Q = 5 ise der[P(x²) · Q(x)] kaçtır?', '9')]),
+ ('x = 1 yazınca her kuvvet 1 olur, geriye katsayıların toplamı kalır; x = 0 yazınca x’li terimler silinir.',
+  'İstenen P(1) olduğundan parantezin içi 1 olmalıdır.',
+  [('P(x) = 3x³ − 2x² + x + 5 polinomunun katsayılar toplamı kaçtır?', '7'),
+   ('P(x) = (2x − 1)⁵ + 3 polinomunun sabit terimi kaçtır?', '2'),
+   ('P(x − 2) = x² + 3x − 1 ise P(x)’in katsayılar toplamı kaçtır?', '17')]),
+ ('İki polinom her x için aynı değeri veriyorsa farkları sıfır polinomudur; bu yüzden her derecedeki katsayı eşittir.',
+  'x’li terimin katsayısı −a’dır; işareti unutma.',
+  [('Her x için (x + 2)(x + 3) = x² + ax + 6 ise a kaçtır?', '5'),
+   ('(a − 2)x² + (b + 1)x + c − 3 sıfır polinomu ise a + b + c kaçtır?', '4'),
+   ('Her x için a(x − 1) + b(x + 2) = 5x + 1 ise a · b kaçtır?', '6')]),
+ ('Dağılma özelliği gereği ilk çarpanın her terimi ikinci çarpanın her terimiyle çarpılır; tablo hiçbirini unutturmaz.',
+  'Kare alırken ortadaki 2ab terimi unutulmaz.',
+  [('(x + 5)² ifadesinin açılımı nedir?', 'x² + 10x + 25'),
+   ('(2x + 1)(x² − x + 3) çarpımında x²’li terimin katsayısı kaçtır?', '−1'),
+   ('a + b = 5 ve a · b = 3 ise a³ + b³ kaçtır?', '80')]),
+ ('Kalanın derecesi bölenden küçük olmasaydı bölmeye devam edebilirdin.',
+  'Olmayan derecenin yerine 0 yazılmazsa katsayılar kayar.',
+  [('x² + 5x + 6 polinomunun x + 2 ile bölümünden bölüm nedir?', 'x + 3'),
+   ('x³ − 2x + 4 polinomunun x − 2 ile bölümünden kalan kaçtır?', '8'),
+   ('x³ + ax − 6 polinomu x − 2 ile tam bölünüyorsa a kaçtır?', '−1')]),
+ ('P(x) = B(x) · Q(x) + K(x) eşitliğinde B’yi sıfır yapan x’i yazınca çarpım yok olur, geriye kalan kalır.',
+  'x + 4 = 0 için x = −4 yazılır.',
+  [('x³ − 4x + 1 polinomunun x − 3 ile bölümünden kalan kaçtır?', '16'),
+   ('P(x)’in x − 3 ile bölümünden kalan 7’dir. P(x + 1)’in x − 2 ile bölümünden kalan kaçtır?', '7'),
+   ('P(x)’in x − 1 ile bölümünden kalan 3, x + 1 ile bölümünden kalan −1’dir. x² − 1 ile bölümünden kalan nedir?', '2x + 1')]),
+ ('Tek katlı kökte çarpan işaret değiştirir, grafik eksenin öbür yanına geçer; çift katlıda işaret değişmez, grafik geri döner.',
+  'Eksene teğet olmak, kökün çift katlı olduğunu gösterir.',
+  [('P(x) = (x − 1)(x + 4)² grafiği x eksenine hangi apsiste teğettir?', '−4'),
+   ('Başkatsayısı 1 olan 3. derece P, x eksenini −1’de kesiyor, 2’de teğet. P(0) kaçtır?', '4'),
+   ('3. derece P’nin kökleri −2, 1, 3 ve P(0) = 12 ise P(2) kaçtır?', '−8')]),
+ ('a(x − x₁)(x − x₂)(x − x₃) çarpımını açıp katsayıları karşılaştırınca bu eşitlikler ortaya çıkar.',
+  'Toplam −b/a’dır; b = 7 olduğu için sonuç negatiftir.',
+  [('2x² − 8x + 3 = 0 denkleminin köklerinin çarpımı kaçtır?', kesir(3, 2)),
+   ('x³ − 4x² + x + 6 = 0 denkleminin köklerinin toplamı kaçtır?', '4'),
+   (f"x³ − 2x² − 5x + 6 = 0 için {kesir(1, 'x₁')} + {kesir(1, 'x₂')} + {kesir(1, 'x₃')} kaçtır?", kesir(5, 6))]),
+]
+assert len(EK) == 8
+
+KONU = 'Polinomlar'
+yaz_ozet(D, PID, KONU,
+    adlar,
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Polinomlar – Konu Özeti' + '</h1>'))
