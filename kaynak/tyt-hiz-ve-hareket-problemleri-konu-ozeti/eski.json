@@ -1,0 +1,99 @@
+[
+ {
+  "ad": "Yol, Hız, Zaman",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Saatte 72 km hızla giden bir araç 15 saniyede kaç metre yol alır?</p><div class=\"y\">72 : 3,6 = 20 m/sn<br>20 · 15 = 300<div class=\"cv\">300 m</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Saatte 80 km hızla giden bir otomobil 45 dakikada kaç km yol alır?</p><div class=\"y\">45 dk = <span class=\"frac\"><span>3</span><span>4</span></span> sa<br>80 · <span class=\"frac\"><span>3</span><span>4</span></span> = 60<div class=\"cv\">60 km</div></div></div>"
+  ],
+  "hata": [
+   "2 saat 30 dakika",
+   "2,30 sa",
+   "2,5 sa"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\"><b>Yol = hız × zaman.</b> Hız, yol ve süre birimleri birbirine uymalı.</div><div class=\"fml\"><span>x = v · t</span><span>v = <span class=\"frac\"><span>x</span><span>t</span></span></span><span>t = <span class=\"frac\"><span>x</span><span>v</span></span></span></div><table class=\"tb\"><tr><th>Çevirme</th><th>İşlem</th><th>Örnek</th></tr><tr><td>km/sa → m/sn</td><td>3,6’ya böl</td><td>36 km/sa = 10 m/sn</td></tr><tr><td>m/sn → km/sa</td><td>3,6 ile çarp</td><td>5 m/sn = 18 km/sa</td></tr><tr><td>dakika → saat</td><td>60’a böl</td><td>30 dk = 0,5 sa</td></tr></table></div>"
+ },
+ {
+  "ad": "Karşılaşma ve Zıt Yönde Uzaklaşma",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Aralarında 420 km olan iki araç, aynı anda 80 km/sa ve 60 km/sa hızla birbirine doğru yola çıkıyor. Kaç saat sonra karşılaşırlar?</p><div class=\"y\">(80 + 60) · t = 420<br>140t = 420<div class=\"cv\">t = 3 saat</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Aynı noktadan aynı anda zıt yönlere 70 km/sa ve 90 km/sa hızla giden iki aracın arası kaç saatte 400 km olur?</p><div class=\"y\">(70 + 90) · t = 400<br>160t = 400<div class=\"cv\">t = 2,5 saat</div></div></div>"
+  ],
+  "hata": [
+   "Birbirine doğru gidiş",
+   "v₁ − v₂",
+   "v₁ + v₂"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\">Birbirine yaklaşırken de zıt yönlere uzaklaşırken de <b>hızlar toplanır.</b></div><svg viewBox=\"0 0 660 99\" width=\"660\" height=\"99\"><path d=\"M40 48L620 48\" stroke=\"#0f5c3a\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"40\" cy=\"48\" r=\"6\" fill=\"#12894f\"/><circle cx=\"620\" cy=\"48\" r=\"6\" fill=\"#b85f0e\"/><path d=\"M378 39L378 57\" stroke=\"#0f5c3a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M40 27L130 27\" stroke=\"#12894f\" stroke-width=\"3\" fill=\"none\"/><path d=\"M140 27L130 21V33Z\" fill=\"#12894f\"/><path d=\"M620 27L550 27\" stroke=\"#b85f0e\" stroke-width=\"3\" fill=\"none\"/><path d=\"M540 27L550 21V33Z\" fill=\"#b85f0e\"/><text x=\"175\" y=\"32\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"17\" font-weight=\"700\" fill=\"#12894f\">v₁</text><text x=\"505\" y=\"32\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"17\" font-weight=\"700\" fill=\"#b85f0e\">v₂</text><text x=\"378\" y=\"26\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">karşılaşma</text><path d=\"M40 68L620 68\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M40 62L40 74\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M620 62L620 74\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"330.0\" y=\"93\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">aradaki yol = (v₁ + v₂) · t</text></svg></div>"
+ },
+ {
+  "ad": "Yetişme ve Arayı Açma",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Aynı yöne giden iki araç arasında 90 km vardır. Arkadaki 100 km/sa, öndeki 70 km/sa hızlaysa kaç saat sonra yetişir?</p><div class=\"y\">(100 − 70) · t = 90<br>30t = 90<div class=\"cv\">t = 3 saat</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir kamyon 60 km/sa hızla yola çıkıyor. 2 saat sonra aynı yerden 90 km/sa hızla çıkan otomobil kaç saatte yetişir?</p><div class=\"y\">Fark: 60 · 2 = 120 km<br>(90 − 60) · t = 120<div class=\"cv\">t = 4 saat</div></div></div>"
+  ],
+  "hata": [
+   "2 saat önce çıkan",
+   "fark = 2",
+   "fark = 60 · 2 km"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\">Aynı yönde <b>hızlar çıkarılır.</b> Ara, <b>(v₁ − v₂) · t</b> kadar kapanır ya da açılır.</div><svg viewBox=\"0 0 660 124\" width=\"660\" height=\"124\"><path d=\"M40 62L620 62\" stroke=\"#0f5c3a\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"40\" cy=\"62\" r=\"6\" fill=\"#12894f\"/><circle cx=\"260\" cy=\"62\" r=\"6\" fill=\"#b85f0e\"/><path d=\"M560 52L560 72\" stroke=\"#0f5c3a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M40 38L160 38\" stroke=\"#12894f\" stroke-width=\"3\" fill=\"none\"/><path d=\"M170 38L160 32V44Z\" fill=\"#12894f\"/><path d=\"M260 38L330 38\" stroke=\"#b85f0e\" stroke-width=\"3\" fill=\"none\"/><path d=\"M340 38L330 32V44Z\" fill=\"#b85f0e\"/><text x=\"105\" y=\"19\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#12894f\">hızlı: v₁</text><text x=\"302\" y=\"19\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#b85f0e\">yavaş: v₂</text><text x=\"560\" y=\"38\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">yetişme</text><path d=\"M40 90L260 90\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M40 84L40 96\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M260 84L260 96\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"150.0\" y=\"115\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">aradaki fark</text></svg></div>"
+ },
+ {
+  "ad": "Aynı Yol, Farklı Hız",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>60 km/sa hızla 4 saatte alınan yol, 80 km/sa hızla kaç saatte alınır?</p><div class=\"y\">80 · t = 60 · 4<br>80t = 240<div class=\"cv\">t = 3 saat</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir araç bir yolu 80 km/sa yerine 100 km/sa hızla giderse 1 saat erken varıyor. Yol kaç km’dir?</p><div class=\"y\">Süreler: 5k ve 4k<br>5k − 4k = 1 , k = 1<div class=\"cv\">80 · 5 = 400 km</div></div></div>"
+  ],
+  "hata": [
+   "5 dk erken ve 5 dk geç",
+   "fark = 0",
+   "fark = 10 dk"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\">Yol aynıysa <b>hız ile süre ters orantılıdır:</b> v₁ · t₁ = v₂ · t₂</div><table class=\"tb\"><tr><th></th><th>Yavaş araç</th><th>Hızlı araç</th></tr><tr><td>Hız oranı</td><td>4</td><td>5</td></tr><tr><td>Süre oranı</td><td>5k</td><td>4k</td></tr></table><table class=\"tb\"><tr><th>Varış durumları</th><th>Süre farkı</th></tr><tr><td>10 dk erken – tam vaktinde</td><td>10 dk</td></tr><tr><td>10 dk erken – 5 dk geç</td><td>10 + 5 = 15 dk</td></tr><tr><td>10 dk geç – 5 dk geç</td><td>10 − 5 = 5 dk</td></tr></table></div>"
+ },
+ {
+  "ad": "Ortalama Hız",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir araç 2 saat 60 km/sa, sonra 2 saat 90 km/sa hızla gidiyor. Ortalama hızı kaç km/sa’tir?</p><div class=\"y\">Yol: 120 + 180 = 300<br><span class=\"frac\"><span>300</span><span>4</span></span> = 75<div class=\"cv\">75 km/sa</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>180 km’lik yolu 60 km/sa hızla gidip 90 km/sa hızla dönen aracın ortalama hızı kaç km/sa’tir?</p><div class=\"y\">Süre: 3 + 2 = 5 sa<br><span class=\"frac\"><span>360</span><span>5</span></span> = 72<div class=\"cv\">72 km/sa</div></div></div>"
+  ],
+  "hata": [
+   "Gidiş 40, dönüş 60",
+   "ortalama 50",
+   "ortalama 48"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"fml\"><span>Ortalama hız = <span class=\"frac\"><span>toplam yol</span><span>toplam süre</span></span></span></div><table class=\"tb\"><tr><th>İki hız için durum</th><th>Ortalama hız</th><th>60 ve 90 için</th></tr><tr><td>Süreler eşit</td><td><span class=\"frac\"><span>v₁ + v₂</span><span>2</span></span></td><td>75 km/sa</td></tr><tr><td>Yollar eşit</td><td><span class=\"frac\"><span>2 · v₁ · v₂</span><span>v₁ + v₂</span></span></td><td>72 km/sa</td></tr></table></div>"
+ },
+ {
+  "ad": "Dairesel Pist",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>400 m’lik pistte aynı noktadan zıt yönlere 5 m/sn ve 3 m/sn hızla koşanlar kaç saniye sonra karşılaşır?</p><div class=\"y\">(5 + 3) · t = 400<br>8t = 400<div class=\"cv\">t = 50 sn</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>600 m’lik pistte aynı noktadan aynı yöne 6 m/sn ve 4 m/sn hızla koşuluyor. Hızlı koşan, yavaşa ilk kez kaç saniyede yetişir?</p><div class=\"y\">(6 − 4) · t = 600<br>2t = 600<div class=\"cv\">t = 300 sn</div></div></div>"
+  ],
+  "hata": [
+   "Aynı yönde ilk yetişme",
+   "eşit tur",
+   "hızlıya +1 tur"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\">Aynı noktadan aynı anda çıkanların <b>ilk buluşma</b> süresi:</div><div class=\"pist\"><svg viewBox=\"0 0 260 196\" width=\"260\" height=\"196\"><text x=\"130\" y=\"18\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">ZIT YÖN</text><circle cx=\"130\" cy=\"88\" r=\"46\" fill=\"none\" stroke=\"#0f5c3a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"134\" r=\"6\" fill=\"#0f5c3a\"/><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"14\" font-weight=\"700\" fill=\"#0f5c3a\">pist</text><path d=\"M150 146Q190 132 192 94\" fill=\"none\" stroke=\"#12894f\" stroke-width=\"3\"/><path d=\"M192 82L186 97H198Z\" fill=\"#12894f\"/><path d=\"M110 146Q70 132 68 94\" fill=\"none\" stroke=\"#b85f0e\" stroke-width=\"3\"/><path d=\"M68 82L62 97H74Z\" fill=\"#b85f0e\"/><text x=\"130\" y=\"188\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"16\" font-weight=\"700\" fill=\"#0f5c3a\">t = çevre : (v₁ + v₂)</text></svg><svg viewBox=\"0 0 260 196\" width=\"260\" height=\"196\"><text x=\"130\" y=\"18\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">AYNI YÖN</text><circle cx=\"130\" cy=\"88\" r=\"46\" fill=\"none\" stroke=\"#0f5c3a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"134\" r=\"6\" fill=\"#0f5c3a\"/><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"14\" font-weight=\"700\" fill=\"#0f5c3a\">pist</text><path d=\"M150 146Q190 132 192 94\" fill=\"none\" stroke=\"#12894f\" stroke-width=\"3\"/><path d=\"M192 82L186 97H198Z\" fill=\"#12894f\"/><path d=\"M158 160Q212 145 214 100\" fill=\"none\" stroke=\"#b85f0e\" stroke-width=\"3\"/><path d=\"M214 88L208 103H220Z\" fill=\"#b85f0e\"/><text x=\"130\" y=\"188\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"16\" font-weight=\"700\" fill=\"#0f5c3a\">t = çevre : (v₁ − v₂)</text></svg></div></div>"
+ },
+ {
+  "ad": "Tren, Tünel ve Akıntı",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>150 m uzunluğundaki bir tren 25 m/sn hızla 350 m’lik köprüyü kaç saniyede tamamen geçer?</p><div class=\"y\">150 + 350 = 500 m<br>500 : 25 = 20<div class=\"cv\">20 sn</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Durgun suda hızı 20 km/sa olan tekne, akıntı hızı 4 km/sa olan nehirde 48 km gidip dönüyor. Toplam süre kaç saattir?</p><div class=\"y\">Gidiş: 48 : 24 = 2 sa<br>Dönüş: 48 : 16 = 3 sa<div class=\"cv\">5 saat</div></div></div>"
+  ],
+  "hata": [
+   "Köprüyü geçen tren",
+   "yol = köprü",
+   "köprü + tren"
+  ],
+  "ust": "<div class=\"govde\"><div class=\"kural\">Köprüyü ya da tüneli <b>tamamen</b> geçen tren kendi boyu kadar fazla yol alır.<br>Direğin yanından geçerken yol = tren boyu.</div><svg viewBox=\"0 0 660 120\" width=\"660\" height=\"120\"><path d=\"M30 62L630 62\" stroke=\"#0f5c3a\" stroke-width=\"2\" fill=\"none\"/><rect x=\"170\" y=\"63\" width=\"330\" height=\"10\" fill=\"#8fd0ae\"/><rect x=\"60\" y=\"32\" width=\"110\" height=\"24\" rx=\"6\" fill=\"#12894f\"/><rect x=\"500\" y=\"32\" width=\"110\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#0f5c3a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"115\" y=\"20\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">ilk an</text><text x=\"555\" y=\"20\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">son an</text><text x=\"335\" y=\"50\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">köprü</text><path d=\"M170 88L610 88\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170 82L170 94\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M610 82L610 94\" stroke=\"#0f5c3a\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"390.0\" y=\"113\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0f5c3a\">alınan yol = köprü boyu + tren boyu</text></svg><div class=\"fml\"><span>Akıntı yönünde: v + a</span><span>Akıntıya karşı: v − a</span></div></div>"
+ },
+ {
+  "ad": "Sık Tuzaklar",
+  "ornek": [],
+  "hata": null,
+  "ust": "<div class=\"ic dort\"><div class=\"tz\"><b class=\"et\">Birim karışıklığı</b><p>90 km/sa hızla 20 saniyede kaç metre gidilir?</p><div class=\"s yanlis\"><b style=\"color:#d02a2a\">✗</b> 90 · 20 = 1800 m</div><div class=\"s dogru\"><b style=\"color:#12894f\">✓</b> 90 : 3,6 = 25 m/sn<br>25 · 20 = 500 m</div></div><div class=\"tz\"><b class=\"et\">Mola süresi</b><p>240 km’lik yol, 3 saat sürüş ve 1 saat molayla bitiyor. Ortalama hız kaçtır?</p><div class=\"s yanlis\"><b style=\"color:#d02a2a\">✗</b> 240 : 3 = 80 km/sa</div><div class=\"s dogru\"><b style=\"color:#12894f\">✓</b> Mola da süreye girer.<br>240 : 4 = 60 km/sa</div></div><div class=\"tz\"><b class=\"et\">Farklı çıkış saati</b><p>Ara 300 km. A 60 km/sa ile çıktıktan 1 saat sonra B, 90 km/sa ile karşıdan çıkıyor. B çıktıktan kaç saat sonra karşılaşırlar?</p><div class=\"s yanlis\"><b style=\"color:#d02a2a\">✗</b> 300 : 150 = 2 sa</div><div class=\"s dogru\"><b style=\"color:#12894f\">✓</b> 300 − 60 = 240 km<br>240 : 150 = 1,6 sa</div></div><div class=\"tz\"><b class=\"et\">Karşılaşma noktası</b><p>Ara 300 km. 90 ve 60 km/sa hızlı araçlar aynı anda karşılıklı çıkıyor. Hızlı olan kaç km gider?</p><div class=\"s yanlis\"><b style=\"color:#d02a2a\">✗</b> Yarı yol: 150 km</div><div class=\"s dogru\"><b style=\"color:#12894f\">✓</b> 300 : 150 = 2 sa<br>90 · 2 = 180 km</div></div></div>"
+ }
+]

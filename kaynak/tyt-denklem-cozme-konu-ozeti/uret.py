@@ -134,5 +134,128 @@ S = [
    ('A tarifesi 200 TL + dakikası 1 TL, B tarifesi 80 TL + dakikası 2,5 TL’dir. Kaç dakikada ücretler eşit olur?', '80')),
   'Önce iki y değerinin farkı alınır: başlangıçtaki 20 sayılmaz.'),
 ]
+# ---- "Sen dene" şekilleri (işlem alanının sağında) ----
+def sekilli(s, sekiller):
+    par = s.split('İşlem alanın</span>')
+    assert len(par) == 4
+    for i, g in sekiller.items():
+        par[i + 1] = f'<div style="align-self:flex-end;margin:-18px 8px 2px 0;line-height:0">{g}</div>' + par[i + 1]
+    return 'İşlem alanın</span>'.join(par)
+
+
+C, A_, Z = '#1e3fd8', '#0b1a7a', '#f3f5ff'
+
+
+def sv(w, h, *g):
+    return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="DejaVu Sans" font-size="11">{"".join(g)}</svg>'
+
+
+def t(x, y, m, r=A_, a='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{a}" fill="{r}" font-weight="700">{m}</text>'
+
+
+def ln(a, b, c, d, r=A_, k=1.6):
+    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{r}" stroke-width="{k}"/>'
+
+
+def ok(a, b, c, d, r=C):
+    import math
+    u = math.atan2(d - b, c - a)
+    uc = ' '.join(f'{c - 7 * math.cos(u + s):.1f},{d - 7 * math.sin(u + s):.1f}' for s in (.45, -.45))
+    return ln(a, b, c, d, r) + f'<polygon points="{c},{d} {uc}" fill="{r}"/>'
+
+
+def dr(x, y, rr=4, dolu=C):
+    return f'<circle cx="{x}" cy="{y}" r="{rr}" fill="{dolu}" stroke="{C}" stroke-width="1.5"/>'
+
+
+def kt(x, y, w, h, m=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{Z}" stroke="{C}" stroke-width="1.4"/>' + (t(x + w / 2, y + h / 2 + 4, m) if m else '')
+
+
+def sema(sol, sag, oklar, W=150):
+    """Ok şeması: sol ve sağ elemanlar, oklar (i, j)."""
+    n = max(len(sol), len(sag))
+    H = 16 * n + 14
+    g = [f'<ellipse cx="{x}" cy="{H/2}" rx="20" ry="{H/2-1}" fill="{Z}" stroke="{C}"/>' for x in (24, W - 24)]
+    yy = lambda L, i: H / 2 + (i - (len(L) - 1) / 2) * 16
+    g += [t(24, yy(sol, i) + 4, v) for i, v in enumerate(sol)] + [t(W - 24, yy(sag, i) + 4, v) for i, v in enumerate(sag)]
+    g += [ok(34, yy(sol, i), W - 34, yy(sag, j)) for i, j in oklar]
+    return sv(W, H, *g)
+
+
+def cubuk(n, dolu=0, ad='', alt='', w=150, x0=0):
+    b = w / n
+    g = [f'<rect x="{2+i*b:.1f}" y="14" width="{b:.1f}" height="14" fill="{"#b7c4ff" if x0 <= i < x0+dolu else Z}" stroke="{C}"/>' for i in range(n)]
+    return sv(w + 4, 42, *g, t(2 + w / 2, 10, ad), t(2 + w / 2, 39, alt))
+
+
+def satirlar(*s):
+    """(ad, [parça yazıları]) satırları: çubuk modeli."""
+    g = []
+    for j, (ad, par) in enumerate(s):
+        y = 2 + j * 20
+        g.append(t(46, y + 12, ad, A_, 'end'))
+        x = 52
+        for p in par:
+            g.append(kt(x, y, 30, 16, p))
+            x += 30
+    return sv(56 + 30 * max(len(p) for _, p in s), 20 * len(s) + 2, *g)
+
+
+def zincir(kutular, oklar):
+    g, x = [], 2
+    for i, m in enumerate(kutular):
+        w = 9 * max(len(m), 2) + 8
+        g.append(kt(x, 14, w, 22, m))
+        x += w
+        if i < len(oklar):
+            g += [ok(x + 3, 25, x + 41, 25), t(x + 22, 12, oklar[i])]
+            x += 44
+    return sv(x + 2, 40, *g)
+
+
+def tab(*satir):
+    r = ''.join('<tr>' + ''.join(f'<td style="border:1px solid #b7c4ff;padding:0 9px;text-align:center">{v}</td>' for v in s) + '</tr>' for s in satir)
+    return f'<table style="border-collapse:collapse;font-size:10.5px;line-height:14px;background:#fff">{r}</table>'
+
+
+def yol(sol, sag, ust, yon2=-1, x2=206):
+    return sv(220, 50, ln(8, 34, 212, 34), dr(14, 34), dr(x2, 34), ok(14, 24, 48, 24), ok(x2, 24, x2 + 34 * yon2, 24),
+              t(31, 16, sol), t(x2 + 17 * yon2, 16, sag), t(110, 47, ust))
+
+
+def cizgi(uclar, araliklar=()):
+    """Zaman çizgisi: (x, alt yazı) noktaları, (x1, x2, üst yazı) okları."""
+    g = [ln(8, 24, 212, 24)]
+    for x, m in uclar:
+        g += [dr(x, 24), t(x, 41, m)]
+    for a, b, m in araliklar:
+        g += [ok(a + 5, 14, b - 5, 14), t((a + b) / 2, 10, m)]
+    return sv(220, 44, *g)
+
+
+def depo(*d):
+    g = []
+    for i, (oran, ad, alt) in enumerate(d):
+        x = 8 + i * 66
+        h = 34 * oran
+        g += [f'<rect x="{x}" y="{4+34-h:.1f}" width="42" height="{h:.1f}" fill="#b7c4ff"/>', f'<path d="M{x} 4v34h42V4" fill="none" stroke="{A_}" stroke-width="1.6"/>',
+              t(x + 21, 17, ad), t(x + 21, 50, alt)]
+    return sv(66 * len(d) + 4, 54, *g)
+
+
+def cark(a, b, ra, rb):
+    def bir(x, r, m):
+        return (f'<circle cx="{x}" cy="32" r="{r}" fill="{Z}" stroke="{C}" stroke-width="5" stroke-dasharray="3 3"/>'
+                f'<circle cx="{x}" cy="32" r="{r-3}" fill="{Z}" stroke="{C}"/>' + t(x, 36, m))
+    return sv(16 + 2 * (ra + rb), 64, bir(6 + ra, ra, a), bir(10 + 2 * ra + rb, rb, b))
+
+terazi = sv(190, 52, ln(30, 22, 160, 22, A_, 2.4), f'<path d="M95 24l-12 26h24z" fill="{C}"/>', kt(20, 2, 58, 18, '3x + 7'), kt(122, 2, 40, 18, '22'))
+S[0] = sekilli(S[0], {0: terazi})
+S[5] = sekilli(S[5], {2: satirlar(('küçük', ['x']), ('büyük', ['x', 'x', 'x', '2']))})
+S[8] = sekilli(S[8], {0: yol('70', '50', '360 km'), 2: yol('90', '60', '60 km/sa aracın 2 saatlik yolu', 1, 110)})
+S[9] = sekilli(S[9], {0: tab(['x', 0, 1, 2, 3, 4], ['y', 5, '', '', '', '?']), 2: tab(['dakika', 0, 'x'], ['A (TL)', 200, ''], ['B (TL)', 80, ''])})
+
 bitir('tyt-denklem-cozme-konu-ozeti', 'Denklem Çözme',
       ['Birinci dereceden denklemler', 'Çözüm sayısı', 'Denklem sistemleri', 'Problemi denkleme çevirme', 'Yaş, hareket, iş', 'Grafik ve formül'], S)
