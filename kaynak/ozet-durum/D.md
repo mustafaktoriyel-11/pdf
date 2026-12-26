@@ -22,17 +22,17 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 - [x] Aritmetik Dizi (`ayt-aritmetik-dizi-konu-ozeti`, şu an 4 sayfa)
 - [x] Geometrik Dizi (`ayt-geometrik-dizi-konu-ozeti`, şu an 4 sayfa)
 - [x] Sayma ve Olasılık (`ayt-sayma-ve-olasilik-konu-ozeti`, şu an 5 sayfa)
-- [g] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
+- [x] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 4
-- [g] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
-- [g] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
-- [g] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
-- [g] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
-- [g] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
+- [x] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
+- [x] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
+- [x] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 5
-- [g] İntegral 2 (`ayt-integral-2-konu-ozeti`, şu an 4 sayfa)
-- [g] İntegral 3 (`ayt-integral-3-konu-ozeti`, şu an 4 sayfa)
+- [x] İntegral 2 (`ayt-integral-2-konu-ozeti`, şu an 4 sayfa)
+- [x] İntegral 3 (`ayt-integral-3-konu-ozeti`, şu an 4 sayfa)
 
 Not (26.12.2026, Mustafa onayladı): Türev 1-3 ve İntegral 1-3 konu başına 2 sayfa (Mantığı + Sorular). Örnek: ayt-turev-1-konu-ozeti.
