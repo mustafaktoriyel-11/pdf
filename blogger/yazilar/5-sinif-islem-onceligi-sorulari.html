@@ -1,0 +1,680 @@
+<p>5. sınıf eşitlik ve işlem önceliği konusundan 66 çözümlü soru, 7 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="5-islem-onceligi" data-zor="Kolay,Kolay,Orta,Orta,Orta,Zor,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Eşitliğin iki yanına aynı işlem yapılırsa eşitlik bozulmaz.</li>
+<li>Önce parantez içi, sonra çarpma ve bölme, en son toplama ve çıkarma yapılır. Aynı öncelikte soldan sağa gidilir.</li>
+<li>Çarpmanın toplama üzerine dağılması: <span class="m uz">4·(10 + 3) = 4·10 + 4·3.</span></li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0631" data-t="0" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Şekildeki terazi dengededir; sayılar kilogramı gösteriyor. Aşağıdakilerden hangisi yapılırsa denge BOZULUR?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="50" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="76" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Her kefeye, üzerindekilerin aynısından birer tane daha koymak</span></button><button type="button" class="mfs-b"><b>B</b><span>İki kefeye de <span class="m">2</span> kg'lık birer ağırlık eklemek</span></button><button type="button" class="mfs-b"><b>C</b><span>Sağdaki <span class="m">6</span> kg ve <span class="m">5</span> kg yerine <span class="m">11</span> kg'lık tek ağırlık koymak</span></button><button type="button" class="mfs-b"><b>D</b><span>Sol kefeden <span class="m">4</span> kg'ı, sağ kefeden <span class="m">5</span> kg'ı almak</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dengenin korunması için iki kefede aynı miktarda değişiklik olmalıdır. Soldan <span class="m">4</span> kg, sağdan <span class="m">5</span> kg alınırsa kefelerden farklı miktar eksilir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0632" data-t="0" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Terazi dengededir; sayılar kilogramı gösteriyor. Sol kefedeki, üzerinde sayı yazan ağırlık kaldırılıyor. Dengenin korunması için sağ kefede toplam kaç kilogram kalmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="50" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="76" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">11</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sağ kefede <span class="m">12 + 6 = 18</span> kg vardır. Soldan <span class="m">7</span> kg alındığı için sağdan da <span class="m">7</span> kg alınır: <span class="m">18 − 7 = 11</span> kg kalır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0636" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Terazi dengededir; sayılar kilogramı gösterir. Toplama yapmadan, yalnız sayılı ağırlıklar karşılaştırılarak kutunun ağırlığı bulunacaktır. Kutu kaç kilogramdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="50" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">38</text><rect x="76" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">17</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">41</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">55</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">75</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sağdaki sayılı ağırlık, soldaki <span class="m">17'den</span> <span class="m">3</span> fazladır. Toplamlar eşit kalsın diye kutu <span class="m">38'den</span> <span class="m">3</span> eksik olmalıdır: <span class="m">35.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0637" data-t="0" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Terazi dengededir; sayılar kilogramdır. Sol kefedeki büyük ağırlığın yerine <span class="m">55</span> kg'lık ağırlık konuyor. Dengenin yeniden sağlanması için hangisi yapılabilir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="50" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">46</text><rect x="76" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">28</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">50</text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">24</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">28</span> kg yerine <span class="m">37</span> kg koymak</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">50</span> kg yerine <span class="m">55</span> kg koymak</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">24</span> kg yerine <span class="m">33</span> kg koymak</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span> kg yerine <span class="m">15</span> kg koymak</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sol kefe <span class="m">9</span> kg ağırlaşır. Sağ kefe de <span class="m">9</span> kg ağırlaşmalıdır: <span class="m">24 + 9 = 33.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0640" data-t="0" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">(29 + 56) + 44</span> <span class="m">= 29 + (56 + 44)</span> eşitliğinde hangi özellik kullanılmıştır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çarpmanın toplama üzerine dağılma özelliği</span></button><button type="button" class="mfs-b"><b>B</b><span>Çarpma işleminin birleşme özelliği</span></button><button type="button" class="mfs-b"><b>C</b><span>Toplama işleminin değişme özelliği</span></button><button type="button" class="mfs-b"><b>D</b><span>Toplama işleminin birleşme özelliği</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sayıların sırası aynı kalmış, yalnız gruplama değişmiştir. Bu, toplamanın birleşme özelliğidir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0644" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekildeki büyük dikdörtgen iki parçaya ayrılmıştır. Büyük dikdörtgenin alanını veren işlem hangisidir? (Ölçüler santimetredir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 107"><text x="52" y="65.5" font-size="12" text-anchor="end" fill="var(--baslik)">6</text><rect x="60" y="24" width="150" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="135" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="135" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">20</text><rect x="210" y="24" width="50" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="235" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="235" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">7</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(6 × 20) + (6 × 7)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(6 × 20) + 7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(6 × 20) × (6 × 7)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 + (20 × 7)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan iki parçanın alanları toplamıdır: <span class="m">(6 × 20) + (6 × 7)</span> <span class="m">= 162</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0641" data-t="0" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Aşağıdaki ifade çiftlerinden hangisinde iki ifadenin sonucu birbirinden FARKLIDIR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(60 + 6) + 2</span> ile <span class="m">60 + (6 + 2)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(60 × 6) × 2</span> ile <span class="m">60 × (6 × 2)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(60 : 6) : 2</span> ile <span class="m">60 : (6 : 2)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(60 − 6) − 2</span> ile <span class="m">(60 − 2) − 6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">(60 : 6) : 2 = 5</span> iken <span class="m">60 : (6 : 2) = 20'dir.</span> Bölmede birleşme özelliği yoktur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0655" data-t="0" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir fırında tablodaki planlardan biri, Asıl plan ile aynı sayıda poğaça veriyor. Çarpımları hesaplamadan bu plan hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Plan</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Tepsi</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Her tepside</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Asıl</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">15</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">24</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">14</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">25</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">30</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">48</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">C</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">19</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text><text x="51.7" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">D</text><text x="145" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">24</text><text x="238.3" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">15</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>B planı</span></button><button type="button" class="mfs-b"><b>B</b><span>A planı</span></button><button type="button" class="mfs-b"><b>C</b><span>C planı</span></button><button type="button" class="mfs-b"><b>D</b><span>D planı</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Asıl planda <span class="m">15 × 24,</span> D planında <span class="m">24 × 15</span> poğaça vardır. Çarpmanın değişme özelliğine göre ikisi eşittir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0659" data-t="0" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">40 − 12 : 4 + 2</span> işleminin sonucu kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">38</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">39</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Önce bölme: <span class="m">12 : 4 = 3.</span> Sonra soldan sağa: <span class="m">40 − 3 = 37,</span> <span class="m">37 + 2 = 39.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s5-0660" data-t="1" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">18 + 6 × (9 − 5)</span> işleminde ilk olarak hangi işlem yapılmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6 × 5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18 + 6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9 − 5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 × 9</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İşlem önceliğinde önce parantez içi hesaplanır: <span class="m">9 − 5.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0663" data-t="1" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Şekildeki iki karede bulunan küçük karelerin toplam sayısını veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:362px" viewBox="0 0 250 152"><polygon points="32,120 120,120 120,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="142,120 208,120 208,54 142,54" fill="#FF8A1F" stroke="none"/><line x1="10" y1="142" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="142" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="142" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="142" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="142" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="142" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="142" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="142" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="142" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="142" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="142" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="230" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="230" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="230" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="230" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="230" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="230" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,120 120,120 120,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="142,120 208,120 208,54 142,54" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(4 × 2) + (3 × 2)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(4 + 3)<sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4<sup>2</sup> + 3<sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4<sup>2</sup> × 3<sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Büyük karede <span class="m">4<sup>2</sup>,</span> küçük karede <span class="m">3<sup>2</sup></span> küçük kare vardır; toplamları <span class="m">4<sup>2</sup> + 3<sup>2</sup></span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0661" data-t="1" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">İşlemleri yazıldığı sırayla yapan bir hesap makinesine <span class="m">60 − 24 + 9 × 2</span> yazılınca ekranda <span class="m">90</span> çıkıyor. İşlem önceliğine göre doğru sonuç kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">90</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">54</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">47</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Önce <span class="m">9 × 2 = 18.</span> Sonra soldan sağa: <span class="m">60 − 24 = 36,</span> <span class="m">36 + 18 = 54.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0673" data-t="1" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Ece tablodaki ürünlerden <span class="m">5</span> defter alıp kasaya <span class="m">100</span> TL veriyor. Alacağı para üstünü veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ürün</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Fiyat (TL)</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Kalem</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Defter</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Silgi</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">100 − 5 × 12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(100 − 5) × 12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">100 − (5 + 12)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">100 − 12 + 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Defterlere <span class="m">5 × 12</span> TL ödenir. Para üstü <span class="m">100 − 5 × 12</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0664" data-t="1" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">2<sup>3</sup> + 3<sup>2</sup></span> işleminin sonucu kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">17</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2<sup>3</sup> = 2 × 2 × 2 = 8</span> ve <span class="m">3<sup>2</sup> = 9'dur.</span> Toplamları <span class="m">17</span> eder. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0689" data-t="1" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kareli zemindeki her küçük karenin alanı <span class="m">1</span> br<span class="m"><sup>2</sup>'dir.</span> Şeklin alanını veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:299px" viewBox="0 0 206 174"><polygon points="32,142 164,142 164,76 120,76 120,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="164" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="164" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="164" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="164" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="164" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="164" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="164" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="164" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="164" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="186" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="186" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="186" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="186" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="186" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="186" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="186" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,142 164,142 164,76 120,76 120,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(6 + 5) × 2 − 2<sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6 × 5 + 2<sup>2</sup></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6 × 5 − 2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 × 5 − 2<sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6 × 5'lik</span> dikdörtgenden kenarı <span class="m">2</span> birim olan kare çıkarılır: <span class="m">6 × 5 − 2<sup>2</sup>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0668" data-t="1" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m">30 + 4 × 5 − 2</span> ifadesine aşağıdakilerin hangisindeki gibi parantez konursa sonuç DEĞİŞMEZ?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(30 + 4) × 5 − 2</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">30 + (4 × 5) − 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(30 + 4) × (5 − 2)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">30 + 4 × (5 − 2)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Parantezsiz ifadede önce çarpma yapılır. Çarpmayı paranteze almak sırayı değiştirmez; sonuç <span class="m">48</span> kalır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0693" data-t="1" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Şekil grafiği bir okulda üç sınıfın topladığı pet şişeleri gösteriyor. 5B'nin 5C'den kaç şişe fazla topladığını veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 108"><line x1="8" y1="6" x2="292" y2="6" stroke="var(--baslik)" stroke-width="0.8"/><text x="14" y="22" font-size="11" text-anchor="start" fill="var(--baslik)">5A</text><circle cx="100" cy="18" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="122" cy="18" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="144" cy="18" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><line x1="8" y1="30" x2="292" y2="30" stroke="var(--baslik)" stroke-width="0.8"/><text x="14" y="46" font-size="11" text-anchor="start" fill="var(--baslik)">5B</text><circle cx="100" cy="42" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="122" cy="42" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="144" cy="42" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="166" cy="42" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="188" cy="42" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><line x1="8" y1="54" x2="292" y2="54" stroke="var(--baslik)" stroke-width="0.8"/><text x="14" y="70" font-size="11" text-anchor="start" fill="var(--baslik)">5C</text><circle cx="100" cy="66" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="122" cy="66" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><line x1="8" y1="78" x2="292" y2="78" stroke="var(--baslik)" stroke-width="0.8"/><line x1="8" y1="6" x2="8" y2="78" stroke="var(--baslik)" stroke-width="0.8"/><line x1="292" y1="6" x2="292" y2="78" stroke="var(--baslik)" stroke-width="0.8"/><line x1="84" y1="6" x2="84" y2="78" stroke="var(--baslik)" stroke-width="0.8"/><circle cx="100" cy="94" r="8" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="0.8"/><text x="114" y="98" font-size="11" text-anchor="start" fill="var(--baslik)">= 4 şişe</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4 × (5 − 2)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4 × 5 − 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4 × (5 + 2)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5 − 2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>5B <span class="m">5,</span> 5C <span class="m">2</span> dairedir. Fark <span class="m">5 − 2</span> daire olup her daire <span class="m">4</span> şişedir: <span class="m">4 × (5 − 2).</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0674" data-t="1" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">4 × (15 + 3)</span> ifadesi aşağıdaki problemlerden hangisinin çözümüdür?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Tanesi 15 TL olan 4 tost ve 3 TL'lik 1 su için kaç TL ödenir?</span></button><button type="button" class="mfs-b"><b>B</b><span>4 kişinin her biri 15 TL'lik tost ve 3 TL'lik su alırsa toplam kaç TL öder?</span></button><button type="button" class="mfs-b"><b>C</b><span>4 TL'lik 15 kalem ile 3 TL'lik 1 silgi için kaç TL ödenir?</span></button><button type="button" class="mfs-b"><b>D</b><span>15 TL'lik 1 tost ve 3 TL'lik 4 su için kaç TL ödenir?</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her kişi <span class="m">15 + 3</span> TL öder; <span class="m">4</span> kişi için <span class="m">4 × (15 + 3)</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0638" data-t="2" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">583 − 297 = □ − 300</span> eşitliğinde çıkarma sonuçlarını hesaplamadan <span class="m">□</span> yerine yazılacak sayı bulunmak isteniyor. <span class="m">□</span> kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">883</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">586</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">580</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">286</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çıkan <span class="m">297'den</span> <span class="m">300'e,</span> yani <span class="m">3</span> artmıştır. Sonucun aynı kalması için eksilen de <span class="m">3</span> artmalıdır: <span class="m">586.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0639" data-t="2" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">□ + 14 = △ + 9</span> eşitliğinde <span class="m">□</span> ve <span class="m">△</span> birer doğal sayıdır. Buna göre aşağıdakilerden hangisi her zaman doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">□,</span> <span class="m">△'den</span> <span class="m">5</span> fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">△,</span> <span class="m">□'dan</span> <span class="m">5</span> fazladır.</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">□</span> ile <span class="m">△</span> aynı sayıdır.</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">△,</span> <span class="m">□'dan</span> <span class="m">23</span> fazladır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki yandan <span class="m">9</span> çıkarılırsa <span class="m">□ + 5 = △</span> kalır. Buna göre <span class="m">△,</span> <span class="m">□'dan</span> <span class="m">5</span> fazladır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0633" data-t="2" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Terazi dengededir. Turuncu kutular eş ağırlıktadır ve sayılar kilogramı gösterir. Bir kutu kaç kilogramdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="24" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="36" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="50" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="76" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="102" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="114" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="177" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="189" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="203" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="215" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text><rect x="229" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="241" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İki kefeden birer kutu alınır: <span class="m">2</span> kutu ile <span class="m">4</span> kg, <span class="m">16</span> kg'a denk olur. İki kefeden <span class="m">4</span> kg alınınca <span class="m">2</span> kutu <span class="m">12</span> kg, <span class="m">1</span> kutu <span class="m">6</span> kg olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0642" data-t="2" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">125 × 47 × 8</span> işlemini çarpanların yerini değiştirerek zihinden yapan biri hangi sonucu bulmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4700</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1047</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6251</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">47000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çarpmada değişme ve birleşme özellikleriyle önce <span class="m">125 × 8 = 1000</span> bulunur. <span class="m">1000 × 47 = 47000.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0634" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Terazi dengededir; sayılar kilogramı gösterir. Dengeyi bozmadan iki kefedeki ağırlıkların yarısı alınırsa kefelerde ne kalır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="24" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="36" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="50" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="76" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="102" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="114" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="50" y="35" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="51" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><rect x="76" y="35" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="51" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">14</text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">14</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Solda <span class="m">2</span> kutu ve <span class="m">12</span> kg, sağda <span class="m">14</span> kg</span></button><button type="button" class="mfs-b"><b>B</b><span>Solda <span class="m">2</span> kutu ve <span class="m">6</span> kg, sağda <span class="m">28</span> kg</span></button><button type="button" class="mfs-b"><b>C</b><span>Solda <span class="m">4</span> kutu ve <span class="m">6</span> kg, sağda <span class="m">14</span> kg</span></button><button type="button" class="mfs-b"><b>D</b><span>Solda <span class="m">2</span> kutu ve <span class="m">6</span> kg, sağda <span class="m">14</span> kg</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Solda <span class="m">4</span> kutu ve iki tane <span class="m">6</span> kg vardır; yarısı <span class="m">2</span> kutu ve <span class="m">6</span> kg'dır. Sağdaki iki <span class="m">14</span> kg'ın yarısı <span class="m">14</span> kg'dır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0643" data-t="2" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">(□ + 68) + 32 = 245</span> eşitliğinde toplamanın birleşme özelliğinden yararlanılırsa <span class="m">□</span> yerine hangi sayı yazılır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">145</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">209</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">345</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">177</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">68 + 32 = 100</span> olduğundan <span class="m">□ + 100 = 245</span> olur. İki yandan <span class="m">100</span> çıkarılınca <span class="m">□ = 145</span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0645" data-t="2" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Şekildeki büyük dikdörtgenin alanı <span class="m">272</span> cm<span class="m"><sup>2</sup>'dir.</span> Kenar uzunlukları santimetre olduğuna göre <span class="m">□</span> yerine hangi sayı yazılmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 107"><text x="52" y="65.5" font-size="12" text-anchor="end" fill="var(--baslik)">8</text><rect x="60" y="24" width="150" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="135" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="135" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">30</text><rect x="210" y="24" width="50" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="235" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="235" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">□</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">34</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">234</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">32</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk parçanın alanı <span class="m">8 × 30 = 240</span> cm<span class="m"><sup>2</sup>'dir.</span> Kalan <span class="m">272 − 240 = 32</span> cm<span class="m"><sup>2</sup></span> olur; <span class="m">32 : 8 = 4.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0646" data-t="2" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">99 × 46</span> çarpımını kolayca hesaplamak için aşağıdaki işlemlerden hangisi kullanılabilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(100 × 46) − 46</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(100 × 46) − 1</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(100 × 46) + 46</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(100 × 46) − 100</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">99 × 46</span> <span class="m">= (100 − 1) × 46</span> <span class="m">= (100 × 46) − 46</span> <span class="m">= 4554.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0647" data-t="2" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Şekildeki büyük dikdörtgenin santimetrekare cinsinden alanını bulmak için yazılan aşağıdaki işlemlerden hangisi YANLIŞTIR? (Ölçüler santimetredir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 107"><text x="52" y="65.5" font-size="12" text-anchor="end" fill="var(--baslik)">7</text><rect x="60" y="24" width="150" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="135" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="135" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">50</text><rect x="210" y="24" width="50" height="75" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="235" y="65.5" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="235" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">4</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(7 × 27) + (7 × 27)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(7 × 60) − (7 × 6)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(7 × 50) + 4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(7 × 50) + (7 × 4)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Alan <span class="m">7 × 54 = 378</span> cm<span class="m"><sup>2</sup>'dir.</span> <span class="m">(7 × 50) + 4</span> işleminde <span class="m">4</span> de <span class="m">7</span> ile çarpılmalıydı. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0649" data-t="2" data-c="2">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">“<span class="m">(□ − △) − ○</span> ile <span class="m">□ − (△ − ○)</span> aynı sonucu verir.” İşlemlerin doğal sayılarla yapılabildiği durumlar için hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Her zaman: çıkarma işleminde birleşme özelliği vardır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Hiçbir zaman: parantezin yeri sonucu mutlaka değiştirir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Bazen: yalnız <span class="m">○</span> sıfır olduğunda sonuçlar eşittir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Bazen: yalnız <span class="m">△</span> sıfır olduğunda sonuçlar eşittir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk ifadede <span class="m">○</span> çıkarılır, ikincisinde sonuca geri eklenmiş olur. Sonuçlar yalnız <span class="m">○ = 0</span> iken eşittir. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0662" data-t="3" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Aşağıdaki ifadelerin hangisinde işlem önceliğine göre en son yapılan işlem toplamadır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20 + 12 : 4 − 5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(20 + 12) × 4 − 5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">20 − 12 : 4 + 5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(20 + 12) : 4 × 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">20 − 12 : 4 + 5</span> ifadesinde önce bölme, sonra çıkarma, en son toplama yapılır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0650" data-t="3" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir öğrenci <span class="m">14 × 195</span> işlemini şekildeki adımlarla yapıyor. İlk yanlış hangi adımdadır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 106"><rect x="5" y="5" width="280" height="96" rx="6" fill="none" stroke="var(--metin2)" stroke-width="1.5"/><text x="26" y="24" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">1.</text><text x="33" y="24" font-size="12" text-anchor="start" fill="var(--baslik)">14 × 195 = 14 × (200 − 5)</text><text x="26" y="45" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">2.</text><text x="33" y="45" font-size="12" text-anchor="start" fill="var(--baslik)">(14 × 200) − (14 × 5)</text><text x="26" y="66" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">3.</text><text x="33" y="66" font-size="12" text-anchor="start" fill="var(--baslik)">2800 − 19</text><text x="26" y="87" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">4.</text><text x="33" y="87" font-size="12" text-anchor="start" fill="var(--baslik)">2781</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>1. adım</span></button><button type="button" class="mfs-b"><b>B</b><span>3. adım</span></button><button type="button" class="mfs-b"><b>C</b><span>4. adım</span></button><button type="button" class="mfs-b"><b>D</b><span>2. adım</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">14 × 5 = 70</span> olmalıyken <span class="m">3.</span> adımda <span class="m">14 + 5 = 19</span> yazılmıştır. Doğru sonuç <span class="m">2800 − 70 = 2730</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0665" data-t="3" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir ayrıtında <span class="m">3</span> birim küp bulunan küp biçiminde <span class="m">2</span> eş yapı kuruluyor. Ayrıca <span class="m">5</span> birim küp yan yana diziliyor. Kullanılan birim küp sayısını veren ifade hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2 × 3<sup>2</sup> + 5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(2 × 3)<sup>3</sup> + 5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2 × (3<sup>3</sup> + 5)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2 × 3<sup>3</sup> + 5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bir küpte <span class="m">3<sup>3</sup></span> birim küp vardır. İki küp ve <span class="m">5</span> birim küp için <span class="m">2 × 3<sup>3</sup> + 5</span> yazılır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0653" data-t="3" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Uzun kenarı <span class="m">40</span> m olan dikdörtgen bahçenin şekilde sağda gösterilen bölümü ayrılıyor. Kalan bölümün alanını iki yoldan doğru yazan eşitlik hangisidir? (Ölçüler metredir.)</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 132"><text x="52" y="78" font-size="12" text-anchor="end" fill="var(--baslik)">25</text><rect x="60" y="24" width="150" height="100" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="135" y="78" font-size="12" text-anchor="middle" fill="var(--baslik)">Kalan</text><text x="135" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">?</text><rect x="210" y="24" width="50" height="100" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.2"/><text x="235" y="78" font-size="12" text-anchor="middle" fill="var(--baslik)">Ayrılan</text><text x="235" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">6</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(25 × 40) − (25 × 6)</span> <span class="m">= 25 × 34</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(25 × 40) + (25 × 6)</span> <span class="m">= 25 × 34</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m uz">(25 × 40) − 6 = 25 × 34</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(25 × 40) − (6 × 40)</span> <span class="m">= 25 × 34</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tüm alandan ayrılan <span class="m">25 × 6</span> çıkarılır. Kalan parçanın uzun kenarı <span class="m">40 − 6 = 34</span> m olduğundan alanı <span class="m">25 × 34'tür.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0666" data-t="3" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">7<sup>2</sup> − 2<sup>3</sup> × (7 − 4)</span> işleminin sonucu kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">123</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">31</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Parantez <span class="m">3,</span> kuvvetler <span class="m">49</span> ve <span class="m">8'dir.</span> <span class="m">8 × 3 = 24</span> ve <span class="m">49 − 24 = 25.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0656" data-t="3" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir atölyenin ilk planı tablodadır. İkinci planda aynı sayıda sandalye <span class="m">8</span> günde üretilecektir. İkinci planda her gün kaç sandalye yapılmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">İlk plan</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sayı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Gün</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">16</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Günlük sandalye</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">35</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">43</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">27</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">70</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">560</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Gün sayısı yarıya indiği için toplamın aynı kalması için günlük sayı iki katına çıkmalıdır: <span class="m">2 × 35 = 70.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0669" data-t="3" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m">8 + 12 : 4 − 2 = 14</span> eşitliğinin doğru olması için parantez nereye konmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8 + 12 : (4 − 2)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(8 + 12) : 4 − 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(8 + 12) : (4 − 2)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">(8 + 12 : 4) − 2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4 − 2 = 2,</span> <span class="m">12 : 2 = 6</span> ve <span class="m">8 + 6 = 14</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0657" data-t="3" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Kareli zeminde her birim <span class="m">1</span> m'dir. Kare biçimindeki telin tamamı bozulup uzun kenarı <span class="m">11</span> m olan bir dikdörtgen yapılıyor. Dikdörtgenin kısa kenarı kaç metredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:362px" viewBox="0 0 250 240"><polygon points="32,208 208,208 208,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="10" y1="230" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="230" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="230" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="230" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="230" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="230" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="230" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="230" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="230" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="230" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="230" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="230" x2="230" y2="230" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="208" x2="230" y2="208" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="230" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="230" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="230" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="230" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="230" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="230" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="230" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="230" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,208 208,208 208,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">21</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Karenin çevresi <span class="m">4 × 8 = 32</span> m'dir. Yarısı <span class="m">16</span> m olur; <span class="m">16 − 11 = 5</span> m kısa kenardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0670" data-t="3" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">5 × (14 − 6) + 4</span> ifadesinde parantez kaldırılırsa sonuç kaç artar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">68</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Parantezli sonuç <span class="m">5 × 8 + 4 = 44,</span> parantezsiz sonuç <span class="m">70 − 6 + 4 = 68'dir.</span> Artış <span class="m">68 − 44 = 24.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s5-0671" data-t="4" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Aşağıdaki ifadelerin hangisinde parantez kaldırılırsa sonuç değişir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24 + (9 − 5)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(24 : 6) × 2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(24 × 3) − 5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24 − (9 + 5)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">24 − (9 + 5) = 10</span> iken <span class="m">24 − 9 + 5 = 20'dir.</span> Diğer ifadelerde sıra değişmez. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0677" data-t="4" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">(90 − 2 × 15) : 4</span> ifadesine uygun problem aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>90 TL ile 15 TL'lik kitap ve 2 TL'lik kalem alınıp kalan 4'e bölünüyor.</span></button><button type="button" class="mfs-b"><b>B</b><span>90 TL ile 15 TL'lik 2 kitap alınıyor, sonra kalan paraya 4 TL ekleniyor.</span></button><button type="button" class="mfs-b"><b>C</b><span>90 TL ile 15 TL'lik 2 kitap alınıp kalan para 4 kardeşe paylaştırılıyor.</span></button><button type="button" class="mfs-b"><b>D</b><span>90 TL ile 2 TL'lik 15 kalem ve 4 TL'lik 1 silgi alınıp kalan para bulunuyor.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kitaplara <span class="m">2 × 15</span> TL ödenir, kalan <span class="m">90 − 2 × 15</span> TL <span class="m">4'e</span> bölünür. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0675" data-t="4" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Tablodaki fiyatlarla <span class="m">3</span> tam ve <span class="m">4</span> öğrenci bileti alan bir aile <span class="m">250</span> TL veriyor. Para üstünü veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bilet</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Fiyat (TL)</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Tam</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">40</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Öğrenci</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">25</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m uz">250 − (3 × 40 + 4 × 25)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3 × 40 + 4 × 25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m uz">250 − 3 × 40 + 4 × 25</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m uz">250 − (3 × 25 + 4 × 40)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Biletlerin tutarı <span class="m uz">3 × 40 + 4 × 25 = 220</span> TL'dir. Bu tutar <span class="m">250'den</span> çıkarılır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0680" data-t="4" data-c="0">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Elif <span class="m uz">3<sup>2</sup> + (20 − 8) : 2 × 3</span> işleminin sonucunu <span class="m">11</span> bulmuştur. Elif'in yaptığı hata hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Çarpmayı bölmeden önce yapmıştır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Toplamayı bölmeden önce yapmıştır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Parantezi dikkate almamıştır.</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3<sup>2</sup></span> sayısını <span class="m">6</span> olarak hesaplamıştır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Elif <span class="m">12 : (2 × 3) = 2</span> alıp <span class="m">9 + 2 = 11</span> bulmuştur. Doğrusu <span class="m">12 : 2 × 3 = 18</span> ve <span class="m">9 + 18 = 27'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0676" data-t="4" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir markete tablodaki kadar su geliyor. <span class="m">30</span> şişe satıldıktan sonra kalanlar <span class="m">3</span> rafa eşit olarak diziliyor. Bir raftaki şişe sayısını veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bilgi</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sayı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Koli</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Bir kolideki şişe</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">24</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">(6 × 24 − 30) : 3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6 × 24 − 30 : 3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(6 × 24) : 3 − 30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 × (24 − 30 : 3)</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Gelen şişe <span class="m">6 × 24'tür.</span> Satılanlar çıkarılıp kalan <span class="m">3'e</span> bölünür: <span class="m">(6 × 24 − 30) : 3.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0683" data-t="4" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">20 □ 8  △  2 = 24</span> eşitliğinin doğru olması için <span class="m">□</span> ve <span class="m">△</span> yerine sırasıyla hangi işaretler konmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">−</span> ve <span class="m">×</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">+</span> ve <span class="m">:</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">+</span> ve <span class="m">−</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">+</span> ve <span class="m">×</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">20 + 8 : 2</span> <span class="m">= 20 + 4</span> <span class="m">= 24</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0679" data-t="4" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir öğrenci <span class="m">24 − 16 : 4 × 2</span> işlemini şekildeki adımlarla yapıyor. İlk yanlış hangi adımdadır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 106"><rect x="5" y="5" width="280" height="96" rx="6" fill="none" stroke="var(--metin2)" stroke-width="1.5"/><text x="26" y="24" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">1.</text><text x="33" y="24" font-size="12" text-anchor="start" fill="var(--baslik)">24 − 16 : 4 × 2</text><text x="26" y="45" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">2.</text><text x="33" y="45" font-size="12" text-anchor="start" fill="var(--baslik)">24 − 4 × 2</text><text x="26" y="66" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">3.</text><text x="33" y="66" font-size="12" text-anchor="start" fill="var(--baslik)">20 × 2</text><text x="26" y="87" font-size="12" text-anchor="end" fill="var(--baslik)" font-weight="bold">4.</text><text x="33" y="87" font-size="12" text-anchor="start" fill="var(--baslik)">40</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>3. adım</span></button><button type="button" class="mfs-b"><b>B</b><span>2. adım</span></button><button type="button" class="mfs-b"><b>C</b><span>1. adım</span></button><button type="button" class="mfs-b"><b>D</b><span>4. adım</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2.</span> adımdan sonra önce <span class="m">4 × 2 = 8</span> yapılmalıydı. <span class="m">3.</span> adımda çıkarma öne alınmıştır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0684" data-t="4" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m uz">(□ + 6) × 2 − 5<sup>2</sup> = 31</span> eşitliğinde <span class="m">□</span> yerine hangi sayı yazılmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">50</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">28</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tersten gidilir: <span class="m">31 + 25 = 56,</span> <span class="m">56 : 2 = 28,</span> <span class="m">28 − 6 = 22.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0690" data-t="4" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Kareli zeminde her birim <span class="m">1</span> m'dir. Kare bahçenin içinde iki eş dikdörtgen havuz vardır. Havuzların dışında kalan alanı veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:394px" viewBox="0 0 272 262"><polygon points="32,230 230,230 230,32 32,32" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="76,208 186,208 186,142 76,142" fill="#FF8A1F" stroke="none"/><polygon points="76,120 186,120 186,54 76,54" fill="var(--dg)" stroke="none"/><line x1="10" y1="252" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="32" y1="252" x2="32" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="54" y1="252" x2="54" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="76" y1="252" x2="76" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98" y1="252" x2="98" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="120" y1="252" x2="120" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="142" y1="252" x2="142" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="164" y1="252" x2="164" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186" y1="252" x2="186" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="208" y1="252" x2="208" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="230" y1="252" x2="230" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="252" y1="252" x2="252" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="252" x2="252" y2="252" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="230" x2="252" y2="230" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="208" x2="252" y2="208" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="186" x2="252" y2="186" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="164" x2="252" y2="164" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="142" x2="252" y2="142" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="120" x2="252" y2="120" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98" x2="252" y2="98" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="76" x2="252" y2="76" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="54" x2="252" y2="54" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="32" x2="252" y2="32" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="252" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="32,230 230,230 230,32 32,32" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="76,208 186,208 186,142 76,142" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="76,120 186,120 186,54 76,54" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4 × 9 − 2 × (5 + 3)</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">(9<sup>2</sup> − 2) × (5 × 3)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9<sup>2</sup> − 2 × (5 × 3)</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9<sup>2</sup> − 5 × 3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Bahçenin alanı <span class="m">9<sup>2</sup>,</span> iki havuzun alanı <span class="m">2 × (5 × 3)'tür.</span> Fark alınır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0685" data-t="4" data-c="3">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s"><span class="m">3,</span> <span class="m">4</span> ve <span class="m">6</span> yazılı kartların her biri birer kez kullanılarak <span class="m">□ × (□ + □)</span> ifadesi tamamlanıyor. Elde edilebilecek en büyük değer kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">27</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">42</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Seçenekler <span class="m">3 × 10 = 30,</span> <span class="m">4 × 9 = 36</span> ve <span class="m">6 × 7 = 42'dir.</span> En büyüğü <span class="m">42.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s5-0691" data-t="5" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Uzun kenarı <span class="m">23</span> m, kısa kenarı <span class="m">14</span> m olan dikdörtgen bahçenin çevresine <span class="m">3</span> sıra tel çekiliyor. Her sırada <span class="m">2</span> m'lik kapı boşluğu bırakılıyor. Kaç metre tel gerekir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">222</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">220</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">105</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">216</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çevre <span class="m">2 × (23 + 14) = 74</span> m'dir. Bir sırada <span class="m">74 − 2 = 72</span> m, üç sırada <span class="m">3 × 72 = 216</span> m tel gerekir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0692" data-t="5" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kareli zeminde her birim <span class="m">1</span> m'dir. Dikdörtgen ve kare biçimli iki bahçenin çevresine ayrı ayrı çit çekilecek. Toplam çit uzunluğunu veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:440px" viewBox="0 0 330 161.2"><polygon points="27.6,133.5 168.8,133.5 168.8,45.3 27.6,45.3" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><polygon points="186.5,133.5 292.4,133.5 292.4,27.6 186.5,27.6" fill="#FF8A1F" stroke="none"/><line x1="10" y1="151.2" x2="10" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="27.6" y1="151.2" x2="27.6" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="45.3" y1="151.2" x2="45.3" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="62.9" y1="151.2" x2="62.9" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="80.6" y1="151.2" x2="80.6" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="98.2" y1="151.2" x2="98.2" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="115.9" y1="151.2" x2="115.9" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="133.5" y1="151.2" x2="133.5" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="151.2" y1="151.2" x2="151.2" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="168.8" y1="151.2" x2="168.8" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="186.5" y1="151.2" x2="186.5" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="204.1" y1="151.2" x2="204.1" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="221.8" y1="151.2" x2="221.8" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="239.4" y1="151.2" x2="239.4" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="257.1" y1="151.2" x2="257.1" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="274.7" y1="151.2" x2="274.7" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="292.4" y1="151.2" x2="292.4" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="310" y1="151.2" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="151.2" x2="310" y2="151.2" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="133.5" x2="310" y2="133.5" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="115.9" x2="310" y2="115.9" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="98.2" x2="310" y2="98.2" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="80.6" x2="310" y2="80.6" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="62.9" x2="310" y2="62.9" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="45.3" x2="310" y2="45.3" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="27.6" x2="310" y2="27.6" stroke="var(--baslik)" stroke-width="0.4"/><line x1="10" y1="10" x2="310" y2="10" stroke="var(--baslik)" stroke-width="0.4"/><polygon points="27.6,133.5 168.8,133.5 168.8,45.3 27.6,45.3" fill="none" stroke="var(--baslik)" stroke-width="2"/><polygon points="186.5,133.5 292.4,133.5 292.4,27.6 186.5,27.6" fill="none" stroke="var(--baslik)" stroke-width="2"/></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2 × (8 + 5) + 4 × 6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8 + 5 + 4 × 6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2 × 8 + 5 + 4 × 6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2 × (8 + 5) + 6<sup>2</sup></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dikdörtgenin çevresi <span class="m">2 × (8 + 5),</span> karenin çevresi <span class="m">4 × 6'dır;</span> ikisi toplanır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0695" data-t="5" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Aşağıdakilerden hangisi <span class="m">6 × 15 − 6 × 5</span> ifadesine eşit DEĞİLDİR?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6 × 10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6 × (15 − 5)</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">(6 × 15 − 6) × 5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">15 × 6 − 5 × 6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6 × 15 − 6 × 5</span> <span class="m">= 90 − 30</span> <span class="m">= 60'tır.</span> <span class="m uz">(6 × 15 − 6) × 5 = 420</span> eder. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0635" data-t="5" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Şekildeki terazi dengededir. Turuncu kutular eştir ve sayılar kilogramdır. İkinci bir tartımda bu kutulardan <span class="m">1</span> tanesi ile <span class="m">3</span> eş küre birlikte <span class="m">22</span> kg geliyor. <span class="m">2</span> kutu ile <span class="m">2</span> küre birlikte kaç kilogramdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 136"><line x1="45" y1="96" x2="245" y2="96" stroke="var(--baslik)" stroke-width="2.5"/><polygon points="145,96 130,128 160,128" fill="var(--metin2)" fill-opacity=".3" stroke="var(--baslik)" stroke-width="1.4"/><line x1="110" y1="128" x2="180" y2="128" stroke="var(--baslik)" stroke-width="2"/><line x1="75" y1="96" x2="75" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="17" y1="86" x2="133" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="24" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="36" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="50" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="62" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="76" y="60" width="24" height="24" fill="#FF8A1F" stroke="var(--baslik)" stroke-width="1.2"/><text x="88" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)"></text><rect x="102" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="114" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><line x1="215" y1="96" x2="215" y2="86" stroke="var(--baslik)" stroke-width="1.5"/><line x1="157" y1="86" x2="273" y2="86" stroke="var(--baslik)" stroke-width="2.5"/><rect x="190" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="202" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">14</text><rect x="216" y="60" width="24" height="24" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="228" y="76" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">29</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3</span> kutu ve <span class="m">5</span> kg, <span class="m">26</span> kg'dır; <span class="m">3</span> kutu <span class="m">21,</span> <span class="m">1</span> kutu <span class="m">7</span> kg olur. <span class="m">3</span> küre <span class="m">22 − 7 = 15,</span> <span class="m">1</span> küre <span class="m">5</span> kg'dır. <span class="m uz">(2 × 7) + (2 × 5) = 24.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0648" data-t="5" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m uz">(64 × 83) + (36 × 83) + (100 × 19)</span> işleminin sonucu, dağılma özelliğinden yararlanılarak hesaplanırsa kaç olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8419</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10200</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18500</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8319</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">(64 × 83) + (36 × 83)</span> <span class="m">= 100 × 83</span> olur. <span class="m uz">(100 × 83) + (100 × 19)</span> <span class="m">= 100 × 102</span> <span class="m">= 10200.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0654" data-t="5" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Şekildeki büyük dikdörtgen dört parçaya ayrılmıştır ve alanı <span class="m">390</span> cm<span class="m"><sup>2</sup>'dir.</span> Ölçüler santimetre olduğuna göre “?” yazan parçanın alanı kaç santimetrekaredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:406px" viewBox="0 0 280 152"><text x="52" y="68" font-size="12" text-anchor="end" fill="var(--baslik)">10</text><rect x="60" y="24" width="120" height="80" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="120" y="68" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="120" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">20</text><rect x="180" y="24" width="60" height="80" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="210" y="68" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><text x="210" y="17" font-size="12" text-anchor="middle" fill="var(--baslik)">□</text><text x="52" y="128" font-size="12" text-anchor="end" fill="var(--baslik)">5</text><rect x="60" y="104" width="120" height="40" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="120" y="128" font-size="12" text-anchor="middle" fill="var(--baslik)"></text><rect x="180" y="104" width="60" height="40" fill="none" stroke="var(--baslik)" stroke-width="1.2"/><text x="210" y="128" font-size="12" text-anchor="middle" fill="var(--baslik)">?</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">90</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sol kenar <span class="m">10 + 5 = 15</span> cm'dir. Üst kenar <span class="m">390 : 15 = 26,</span> bilinmeyen parça <span class="m">26 − 20 = 6</span> cm olur. Aranan alan <span class="m">5 × 6 = 30</span> cm<span class="m"><sup>2</sup>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0651" data-t="5" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m">(□ × 4) × 5</span> <span class="m uz">= (43 × 60) + (57 × 60)</span> eşitliğinde <span class="m">□</span> yerine hangi sayı yazılmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1500</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">300</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">600</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1200</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sağ yan <span class="m uz">(43 + 57) × 60 = 6000'dir.</span> Sol yan <span class="m">□ × 20'dir.</span> <span class="m">6000 : 20 = 300.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0658" data-t="5" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Grafikte dört sınıfın topladığı pil sayılarından ikisi verilmiştir. 5A ile 5B'nin toplamı, 5C ile 5D'nin toplamına eşittir. 5C, 5D'den <span class="m">15</span> fazla pil topladığına göre 5C kaç pil toplamıştır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Toplanan pil</text><rect x="36" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="49" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">60</text><rect x="106" y="83.5" width="26" height="66.5" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="119" y="80.5" font-size="9" text-anchor="middle" fill="var(--baslik)">35</text><text x="189" y="144" font-size="14" text-anchor="middle" fill="var(--baslik)" font-weight="bold">?</text><text x="259" y="144" font-size="14" text-anchor="middle" fill="var(--baslik)" font-weight="bold">?</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="49" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">5A</text><text x="119" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">5B</text><text x="189" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">5C</text><text x="259" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">5D</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">80</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">95</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">55</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>5A ve 5B toplamı <span class="m">60 + 35 = 95'tir.</span> <span class="m">95 − 15 = 80,</span> yarısı <span class="m">40</span> olup 5D'dir. 5C ise <span class="m">40 + 15 = 55.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0652" data-t="5" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">“Bir çarpma işleminde çarpanlardan biri <span class="m">2</span> artırılıp öteki <span class="m">2</span> azaltılırsa çarpım değişmez.” Aşağıdakilerden hangisi bu ifadenin yanlış olduğunu gösteren bir örnektir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9 × 6</span> ile <span class="m">11 × 4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4 × 6</span> ile <span class="m">6 × 4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9 × 6</span> ile <span class="m">11 × 8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9 × 6</span> ile <span class="m">18 × 3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">9'a</span> <span class="m">2</span> eklenip <span class="m">6'dan</span> <span class="m">2</span> çıkarılınca <span class="m">54</span> yerine <span class="m">44</span> elde edilir; çarpım değişmiştir. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 7 <span>Zor</span></h3>
+<section class="mfs-q" id="s5-0672" data-t="6" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">48 : 6 + 2 × 5 − 1</span> ifadesine yalnız bir çift parantez konuyor. Aşağıdaki sayılardan hangisi sonuç olarak ELDE EDİLEMEZ?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">49</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">29</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">49,</span> <span class="m">29</span> ve <span class="m">16</span> birer parantez çiftiyle bulunur. <span class="m">40</span> için <span class="m uz">(48 : 6 + 2) × (5 − 1),</span> yani iki çift parantez gerekir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0681" data-t="6" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Can, <span class="m">□ + 6 × 5</span> işlemini soldan sağa yaparak <span class="m">70</span> sonucunu bulmuştur. Aynı <span class="m">□</span> sayısı için işlemin doğru sonucu kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">38</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Can <span class="m">(□ + 6) × 5 = 70</span> yapmıştır. <span class="m">70 : 5 = 14,</span> <span class="m">□ = 8.</span> Doğru sonuç <span class="m">8 + 6 × 5 = 38.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0682" data-t="6" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Deniz <span class="m">50 − 2 × (9 + 3) : 4</span> işleminde parantezi doğru hesaplıyor, sonraki işlemleri ise soldan sağa yapıyor. Deniz'in sonucu doğru sonuçtan kaç fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">44</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">144</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">100</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">188</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Doğru sonuç <span class="m">50 − 6 = 44'tür.</span> Deniz <span class="m">48 × 12 : 4 = 144</span> bulur. Fark <span class="m">144 − 44 = 100.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0686" data-t="6" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">2,</span> <span class="m">3,</span> <span class="m">4</span> ve <span class="m">6</span> kartları birer kez kullanılarak <span class="m">□ × □ − □ : □</span> ifadesi tamamlanıyor. Bölme kalansız olmak üzere elde edilebilecek en küçük sonuç kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kalansız bölmeler <span class="m">6 : 3,</span> <span class="m">6 : 2</span> ve <span class="m">4 : 2'dir.</span> Sonuçlar sırayla <span class="m">8 − 2 = 6,</span> <span class="m">12 − 3 = 9,</span> <span class="m">18 − 2 = 16</span> olur. En küçüğü <span class="m">6.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0667" data-t="6" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Tablodaki A, B ve C ifadelerinin değerleri küçükten büyüğe nasıl sıralanır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ad</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">İfade</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4³ − 6² : 2</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">(4 + 3)² − 2³</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">C</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5² + 3 × 2³</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>B &lt; C &lt; A</span></button><button type="button" class="mfs-b"><b>B</b><span>A &lt; B &lt; C</span></button><button type="button" class="mfs-b"><b>C</b><span>C &lt; B &lt; A</span></button><button type="button" class="mfs-b"><b>D</b><span>B &lt; A &lt; C</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">A = 64 − 36 : 2 = 46,</span> <span class="m">B = 49 − 8 = 41,</span> <span class="m uz">C = 25 + 3 × 8 = 49.</span> Buna göre <span class="m">B &lt; A &lt; C.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0687" data-t="6" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">5<sup>2</sup> □ 5 □ (7 − 4) □ 2</span> <span class="m">= 11</span> eşitliğinde boşluklara soldan sağa hangi işaretler yazılmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">:</span> , <span class="m">+</span> , <span class="m">×</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">−</span> , <span class="m">+</span> , <span class="m">×</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">:</span> , <span class="m">+</span> , <span class="m">+</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">:</span> , <span class="m">×</span> , <span class="m">+</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Parantez <span class="m">3,</span> <span class="m">5<sup>2</sup> = 25'tir.</span> <span class="m">25 : 5 + 3 × 2</span> <span class="m">= 5 + 6</span> <span class="m">= 11.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0678" data-t="6" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Sinemada tablodaki fiyatlar geçerlidir. <span class="m">10</span> arkadaşın her birine bilet ve birer mısır alınacak. Grup bileti en çok <span class="m">4</span> kişiliktir. En az kaç TL ödenir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ürün</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Fiyat (TL)</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Tek bilet</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">35</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">4'lü grup bileti</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">120</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Mısır</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">550</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">560</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">510</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">330</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2</span> grup ve <span class="m">2</span> tek bilet <span class="m uz">2 × 120 + 2 × 35 = 310</span> TL'dir ve en ucuzudur. Mısırlar <span class="m">10 × 20 = 200</span> TL; toplam <span class="m">510</span> TL. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0688" data-t="6" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">3 × (□ + 2) − 2<sup>3</sup></span> ifadesinin değeri <span class="m">30'dan</span> küçüktür. <span class="m">□</span> yerine yazılabilecek en büyük doğal sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">11</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">2<sup>3</sup> = 8</span> olduğundan <span class="m">3 × (□ + 2) &lt; 38</span> olmalıdır. Parantez en çok <span class="m">12</span> olur; <span class="m">□</span> en çok <span class="m">10'dur.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0694" data-t="6" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Grafik satılan limonata bardaklarını gösteriyor. Salı günü bardağı <span class="m">8</span> TL, diğer iki gün <span class="m">6</span> TL'ye satılmıştır. Pazartesi ve Çarşambanın toplam gelirinin Salı gelirinden kaç TL fazla olduğunu veren ifade hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Satılan bardak</text><rect x="47.7" y="56.7" width="26" height="93.3" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="60.7" y="53.7" font-size="9" text-anchor="middle" fill="var(--baslik)">45</text><rect x="141" y="67.1" width="26" height="82.9" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="154" y="64.1" font-size="9" text-anchor="middle" fill="var(--baslik)">40</text><rect x="234.3" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="247.3" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">55</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="60.7" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Pzt</text><text x="154" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Salı</text><text x="247.3" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Çar</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m uz">8 × (45 + 55) − 6 × 40</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m uz">6 × (45 + 55) − 8 × 40</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m uz">6 × (45 + 40) − 8 × 55</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 × 45 + 55 − 8 × 40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Pazartesi ve Çarşamba <span class="m">45 + 55</span> bardak, tanesi <span class="m">6</span> TL; Salı <span class="m">40</span> bardak, tanesi <span class="m">8</span> TL'dir. İfade <span class="m uz">6 × (45 + 55) − 8 × 40.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s5-0696" data-t="6" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">I. <span class="m">9 × (14 + 6)</span><br>II. <span class="m">(9 × 14 + 9) × 6</span><br>III. <span class="m">10 × 20 − 20</span><br>Bu ifadelerden hangileri <span class="m">9 × 14 + 9 × 6</span> ifadesine eşittir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>I, II ve III</span></button><button type="button" class="mfs-b"><b>B</b><span>I ve III</span></button><button type="button" class="mfs-b"><b>C</b><span>Yalnız I</span></button><button type="button" class="mfs-b"><b>D</b><span>I ve II</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Verilen ifade <span class="m">180'dir.</span> I <span class="m">9 × 20 = 180,</span> III <span class="m">200 − 20 = 180,</span> II ise <span class="m">810</span> eder. <strong>Cevap: B</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">66 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/5-sinif-cebirsel-dusunme-teraziden.html">cebirsel düşünme konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/5-sinif-matematik.html">5. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
