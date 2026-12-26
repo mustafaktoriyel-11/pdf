@@ -18,11 +18,11 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 - [x] Üstel–Logaritmik 1 (`ayt-ustel-logaritmik-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 3
-- [g] Üstel–Logaritmik 2 (`ayt-ustel-logaritmik-2-konu-ozeti`, şu an 4 sayfa)
-- [g] Aritmetik Dizi (`ayt-aritmetik-dizi-konu-ozeti`, şu an 4 sayfa)
-- [g] Geometrik Dizi (`ayt-geometrik-dizi-konu-ozeti`, şu an 4 sayfa)
-- [g] Sayma ve Olasılık (`ayt-sayma-ve-olasilik-konu-ozeti`, şu an 5 sayfa)
-- [g] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa)
+- [x] Üstel–Logaritmik 2 (`ayt-ustel-logaritmik-2-konu-ozeti`, şu an 4 sayfa)
+- [x] Aritmetik Dizi (`ayt-aritmetik-dizi-konu-ozeti`, şu an 4 sayfa)
+- [x] Geometrik Dizi (`ayt-geometrik-dizi-konu-ozeti`, şu an 4 sayfa)
+- [x] Sayma ve Olasılık (`ayt-sayma-ve-olasilik-konu-ozeti`, şu an 5 sayfa)
+- [x] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 4
 - [ ] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
