@@ -60,7 +60,7 @@ def coz(yol):
     test = 'test' in os.path.basename(yol).lower()   # dosya adında Test/Testi geçiyorsa test, yoksa konu özeti
     if m:
         d.update(sinav=m.group(1), ders=m.group(2), unite=konu)
-        aytm = d['sinav'] in ('AYT', 'TYT') and d['ders'] == 'Matematik'      # AYT ve TYT Matematik testleri "<Konu> – Test"
+        aytm = d['sinav'] in ('AYT', 'TYT') and d['ders'] in ('Matematik', 'Geometri')   # AYT ve TYT testleri "<Konu> – Test"
         if 'Meraklısına' in konu: d.update(tur='Test', baslik=konu+(' – Test' if aytm else ''))
         else: d.update(tur='Test' if test else 'Konu özeti', baslik=konu+((' – Test' if aytm else ' – Yeni Nesil Test') if test else ' – Konu Özeti'))
         # alt başlık: "a • b • c" satırları (başlıktan sonra, açıklama paragrafından önce)

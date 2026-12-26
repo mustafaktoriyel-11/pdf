@@ -1,5 +1,5 @@
 """TYT testleri için kısayollar: doğru şıkkın harfi dengeli dağıtılır, sayısal şıklar küçükten büyüğe dizilir."""
-import os, sys, math, random
+import os, sys, math, random, re
 from fractions import Fraction as Q
 from itertools import product, permutations, combinations
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -393,3 +393,19 @@ def ucgen(A, B, adlar=('A', 'B', 'C'), yazilar=('', '', ''), dis='', w=280, ekle
     if ekler:
         ekler(c, {'A': Pa, 'B': Pb, 'C': Pc})
     return c.svg()
+
+
+class Geometri(TYT):
+    """TYT Geometri: turuncu tema (geometri.css), başlıkta 'TYT Geometri'; şekil renkleri de turuncu."""
+    SVG_RENK = {'#1e3fd8': '#d2752f', '#0b1a7a': '#b85a1c', '#dfe5ff': '#fde6cf', '#eef1ff': '#fef3e6', '#d96a05': '#333'}
+
+    def html(self):
+        h = super().html().replace('TYT Matematik', 'TYT Geometri')
+
+        def boya(m):
+            s = m.group(0)
+            for eski, yeni in self.SVG_RENK.items():
+                s = s.replace(eski, yeni)
+            return s
+        h = re.sub(r'<svg.*?</svg>', boya, h, flags=re.S)
+        return h.replace('</style></head>', '</style><link rel="stylesheet" href="../geometri.css"><meta name="tema" content="turuncu"></head>')
