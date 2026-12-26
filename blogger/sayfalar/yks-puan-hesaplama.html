@@ -1,0 +1,170 @@
+<style>
+.nh{font-family:inherit;color:#222;line-height:1.5}
+.nh p.nh-giris{margin:0 0 14px}
+.nh-sekme{display:flex;gap:8px;margin:0 0 14px}
+.nh-sekme button{flex:1;border:0;border-radius:999px;padding:10px;font-weight:700;font-size:15px;background:#E3E8FF;color:#1E3BD6;cursor:pointer}
+.nh-sekme button.aktif{background:#1E3BD6;color:#fff}
+.nh-kart{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.nh-baslik{display:grid;grid-template-columns:1fr 54px 54px 58px;gap:8px;font-size:12px;color:#7A8099;font-weight:600;padding:0 0 6px;text-align:center}
+.nh-baslik span:first-child{text-align:left}
+.nh-satir{display:grid;grid-template-columns:1fr 54px 54px 58px;gap:8px;align-items:center;padding:7px 0;border-top:1px solid #E3E7FA}
+.nh-ad{font-weight:600;font-size:15px}
+.nh-ad small{display:block;font-weight:400;font-size:12px;color:#8A90A8}
+.nh-satir input{width:100%;box-sizing:border-box;border:1px solid #C9D2F5;border-radius:8px;padding:8px 4px;text-align:center;font-size:16px;background:#fff;color:#222}
+.nh-satir input.hata{border-color:#E5484D;background:#FFF0F0}
+.nh-net{display:block;text-align:center;font-weight:700;color:#1E3BD6;font-size:16px}
+.nh-toplam{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:0 0 14px}
+.nh-toplam div{background:linear-gradient(135deg,#1E3BD6,#14269A);color:#fff;border-radius:12px;padding:12px;text-align:center}
+.nh-toplam div.tur{background:linear-gradient(135deg,#FF8A1F,#E0700F)}
+.nh-toplam b{display:block;font-size:24px}
+.nh-toplam span{font-size:12px;opacity:.9}
+.nh-not{font-size:13px;color:#7A8099;border-left:4px solid #FF8A1F;background:#FFF6EC;padding:10px 12px;border-radius:6px}
+.nh-temizle{background:none;border:0;color:#8A90A8;text-decoration:underline;cursor:pointer;font-size:13px;padding:0;margin:0 0 12px}
+.nh-gizli{display:none}
+html.mf-gece .nh{color:#D3D9EE}
+html.mf-gece .nh-kart{background:#1A2142;border-color:#2F3970}
+html.mf-gece .nh-satir{border-color:#2F3970}
+html.mf-gece .nh-satir input{background:#232B52;border-color:#3A4BA0;color:#fff}
+html.mf-gece .nh-net{color:#B7C5FF}
+html.mf-gece .nh-sekme button{background:#232B52;color:#B7C5FF}
+html.mf-gece .nh-sekme button.aktif{background:#1E3BD6;color:#fff}
+html.mf-gece .nh-not{background:#2A2120}
+
+.nh-puan{background:#fff;border:1px solid #DCE2FF;border-radius:12px;padding:14px;margin:0 0 14px}
+.nh-puan h3{margin:0 0 4px;font-size:18px;color:#1E3BD6}
+.nh-puan .nh-alt{font-size:12px;color:#8A90A8;margin:0 0 12px}
+.nh-obp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px;font-size:14px}
+.nh-obp input[type=number]{width:80px;border:1px solid #C9D2F5;border-radius:8px;padding:8px;text-align:center;font-size:16px}
+.nh-obp label{display:flex;align-items:center;gap:6px}
+.nh-pt{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.nh-robot{display:block;text-align:center;margin-top:12px;background:#1E3BD6;color:#fff!important;text-decoration:none!important;border-radius:999px;padding:12px;font-weight:700}
+.nh-robot.pasif{opacity:.5;pointer-events:none}
+.nh-pt div{border:1px solid #E3E7FA;border-radius:10px;padding:10px;text-align:center;background:#F8F9FF}
+.nh-pt span{display:block;font-size:12px;color:#7A8099;font-weight:600}
+.nh-pt b{display:block;font-size:22px;color:#1E3BD6;margin:2px 0}
+.nh-pt small{font-size:12px;color:#8A90A8}
+html.mf-gece .nh-puan{background:#1A2142;border-color:#2F3970}
+html.mf-gece .nh-puan h3,html.mf-gece .nh-pt b{color:#B7C5FF}
+html.mf-gece .nh-pt div{background:#232B52;border-color:#2F3970}
+html.mf-gece .nh-obp input[type=number]{background:#232B52;border-color:#3A4BA0;color:#fff}
+#nh .nh-temizle,#nh .nh-temizle:hover{background:none!important;color:var(--metin3)!important;min-height:44px;padding:0 4px!important;border-radius:6px;font:500 14px Roboto,sans-serif;text-decoration:underline;text-underline-offset:3px;box-shadow:none}
+#nh .nh-toplam div.tur{color:#2A1400}
+.nh-toplam span{opacity:1!important}
+.nh-rh .linkler a.tur{color:#2A1400!important}
+</style>
+<div class="nh" id="nh">
+<p class="nh-giris">Deneme sonuçlarını gir, netlerin anında hesaplansın. <b>4 yanlış 1 doğruyu götürür.</b> Boş bıraktığın sorular nete etki etmez.</p>
+<div class="nh-sekme"><button type="button" class="aktif" data-sekme="tyt">TYT</button><button type="button" data-sekme="ayt">AYT</button></div>
+
+<div data-panel="tyt">
+<div class="nh-toplam"><div><b id="nh-t-tyt">0</b><span>TYT toplam net</span></div><div class="tur"><b id="nh-t-mat">0</b><span>Matematik neti</span></div></div>
+<div class="nh-kart"><div class="nh-baslik"><span>Test</span><span>Doğru</span><span>Yanlış</span><span>Net</span></div>
+<div class="nh-satir" data-grup="tyt" data-max="40"><div class="nh-ad">Türkçe<small>40 soru</small></div><input type="number" inputmode="numeric" min="0" max="40" placeholder="D" aria-label="Türkçe doğru"><input type="number" inputmode="numeric" min="0" max="40" placeholder="Y" aria-label="Türkçe yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="tyt" data-max="20"><div class="nh-ad">Sosyal Bilimler<small>20 soru</small></div><input type="number" inputmode="numeric" min="0" max="20" placeholder="D" aria-label="Sosyal Bilimler doğru"><input type="number" inputmode="numeric" min="0" max="20" placeholder="Y" aria-label="Sosyal Bilimler yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="tyt" data-max="40"><div class="nh-ad">Temel Matematik<small>40 soru</small></div><input type="number" inputmode="numeric" min="0" max="40" placeholder="D" aria-label="Temel Matematik doğru"><input type="number" inputmode="numeric" min="0" max="40" placeholder="Y" aria-label="Temel Matematik yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="tyt" data-max="20"><div class="nh-ad">Fen Bilimleri<small>20 soru</small></div><input type="number" inputmode="numeric" min="0" max="20" placeholder="D" aria-label="Fen Bilimleri doğru"><input type="number" inputmode="numeric" min="0" max="20" placeholder="Y" aria-label="Fen Bilimleri yanlış"><output class="nh-net">0</output></div>
+</div>
+</div>
+
+<div data-panel="ayt" class="nh-gizli">
+<div class="nh-toplam"><div><b id="nh-t-say">0</b><span>Sayısal (MF)</span></div><div class="tur"><b id="nh-t-ea">0</b><span>Eşit Ağırlık (TM)</span></div><div><b id="nh-t-soz">0</b><span>Sözel (TS)</span></div></div>
+<div class="nh-kart"><div class="nh-baslik"><span>Test</span><span>Doğru</span><span>Yanlış</span><span>Net</span></div>
+<div class="nh-satir" data-grup="ayt" data-max="40"><div class="nh-ad">Matematik<small>40 soru</small></div><input type="number" inputmode="numeric" min="0" max="40" placeholder="D" aria-label="Matematik doğru"><input type="number" inputmode="numeric" min="0" max="40" placeholder="Y" aria-label="Matematik yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="14"><div class="nh-ad">Fizik<small>14 soru</small></div><input type="number" inputmode="numeric" min="0" max="14" placeholder="D" aria-label="Fizik doğru"><input type="number" inputmode="numeric" min="0" max="14" placeholder="Y" aria-label="Fizik yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="13"><div class="nh-ad">Kimya<small>13 soru</small></div><input type="number" inputmode="numeric" min="0" max="13" placeholder="D" aria-label="Kimya doğru"><input type="number" inputmode="numeric" min="0" max="13" placeholder="Y" aria-label="Kimya yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="13"><div class="nh-ad">Biyoloji<small>13 soru</small></div><input type="number" inputmode="numeric" min="0" max="13" placeholder="D" aria-label="Biyoloji doğru"><input type="number" inputmode="numeric" min="0" max="13" placeholder="Y" aria-label="Biyoloji yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="24"><div class="nh-ad">Edebiyat<small>24 soru</small></div><input type="number" inputmode="numeric" min="0" max="24" placeholder="D" aria-label="Edebiyat doğru"><input type="number" inputmode="numeric" min="0" max="24" placeholder="Y" aria-label="Edebiyat yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="10"><div class="nh-ad">Tarih-1<small>10 soru</small></div><input type="number" inputmode="numeric" min="0" max="10" placeholder="D" aria-label="Tarih-1 doğru"><input type="number" inputmode="numeric" min="0" max="10" placeholder="Y" aria-label="Tarih-1 yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="6"><div class="nh-ad">Coğrafya-1<small>6 soru</small></div><input type="number" inputmode="numeric" min="0" max="6" placeholder="D" aria-label="Coğrafya-1 doğru"><input type="number" inputmode="numeric" min="0" max="6" placeholder="Y" aria-label="Coğrafya-1 yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="11"><div class="nh-ad">Tarih-2<small>11 soru</small></div><input type="number" inputmode="numeric" min="0" max="11" placeholder="D" aria-label="Tarih-2 doğru"><input type="number" inputmode="numeric" min="0" max="11" placeholder="Y" aria-label="Tarih-2 yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="11"><div class="nh-ad">Coğrafya-2<small>11 soru</small></div><input type="number" inputmode="numeric" min="0" max="11" placeholder="D" aria-label="Coğrafya-2 doğru"><input type="number" inputmode="numeric" min="0" max="11" placeholder="Y" aria-label="Coğrafya-2 yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="12"><div class="nh-ad">Felsefe Grubu<small>12 soru</small></div><input type="number" inputmode="numeric" min="0" max="12" placeholder="D" aria-label="Felsefe Grubu doğru"><input type="number" inputmode="numeric" min="0" max="12" placeholder="Y" aria-label="Felsefe Grubu yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ayt" data-max="6"><div class="nh-ad">Din Kültürü<small>6 soru</small></div><input type="number" inputmode="numeric" min="0" max="6" placeholder="D" aria-label="Din Kültürü doğru"><input type="number" inputmode="numeric" min="0" max="6" placeholder="Y" aria-label="Din Kültürü yanlış"><output class="nh-net">0</output></div>
+<div class="nh-satir" data-grup="ydt" data-max="80"><div class="nh-ad">YDT (Yabancı Dil)<small>80 soru · sadece Dil puanı</small></div><input type="number" inputmode="numeric" min="0" max="80" placeholder="D" aria-label="YDT doğru"><input type="number" inputmode="numeric" min="0" max="80" placeholder="Y" aria-label="YDT yanlış"><output class="nh-net">0</output></div>
+</div>
+</div>
+
+<div class="nh-puan">
+<h3>Tahmini Puan</h3>
+<p class="nh-alt">Bir önceki yılın (2026 YKS) sonuçlarından hesaplanan yaklaşık katsayılarla.</p>
+<div class="nh-obp"><label>Diploma notu <input type="number" id="nh-dip" min="50" max="100" step="0.01" inputmode="decimal" placeholder="ör. 85"></label>
+<label><input type="checkbox" id="nh-yer"> Geçen yıl bir programa yerleştim</label></div>
+<div class="nh-pt">
+<div><span>TYT</span><b id="nh-p-tyt">–</b><small id="nh-y-tyt"></small></div>
+<div><span>Sayısal</span><b id="nh-p-say">–</b><small id="nh-y-say"></small></div>
+<div><span>Eşit Ağırlık</span><b id="nh-p-ea">–</b><small id="nh-y-ea"></small></div>
+<div><span>Sözel</span><b id="nh-p-soz">–</b><small id="nh-y-soz"></small></div>
+<div><span>Dil</span><b id="nh-p-dil">–</b><small id="nh-y-dil"></small></div>
+</div>
+<a class="nh-robot" id="nh-robot" href="/p/2027-yks-tercih-robotu.html">Bu puanlarla Tercih Robotu'na git →</a>
+<p class="nh-alt" id="nh-robot-not" style="margin:8px 0 0">Tercih robotu için diploma notunu da gir.</p>
+</div>
+<button type="button" class="nh-temizle" id="nh-temizle">Tümünü temizle</button>
+<p class="nh-not"><b>Önemli:</b> Puanlar <b>tahminidir</b>. ÖSYM katsayıları yayımlamaz; buradaki değerler 2026 YKS sonuçlarından hesaplanmış yaklaşık katsayılardır ve 2027'de sınavın zorluğuna göre değişecektir. Büyük üstteki sayı ham puan, altındaki OBP eklenmiş yerleştirme puanıdır. Kesin sonuç için ÖSYM'nin açıkladığı puan esas alınır. Netlerini yükseltmek için konu özetleri ve testlere <a href="https://www.mustafaktoriyel.com/p/yks.html">YKS sayfasından</a> ulaşabilirsin.</p>
+</div>
+
+<style>
+.nh-rh{margin:34px 0 10px;line-height:1.65;color:#2A2F45;font-size:16px}
+.nh-rh h2{font-size:23px;color:#1E3BD6;margin:30px 0 10px;border-bottom:3px solid #1E3BD6;padding-bottom:4px}
+.nh-rh h3{font-size:18px;color:#1E3BD6;margin:22px 0 6px}
+.nh-rh p{margin:0 0 12px}
+.nh-rh .formul{background:#F4F6FF;border:1px solid #DCE2FF;border-radius:10px;padding:10px 14px;font-weight:700;color:#1E3BD6;margin:0 0 12px}
+.nh-rh table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
+.nh-rh th,.nh-rh td{border:1px solid #DCE2FF;padding:7px 8px;text-align:left;vertical-align:top}
+.nh-rh th{background:#F4F6FF;color:#1E3BD6}
+.nh-rh details{border:1px solid #DCE2FF;border-radius:10px;padding:10px 14px;margin:0 0 10px;background:#FAFBFF}
+.nh-rh summary{font-weight:700;cursor:pointer;color:#1F2547}
+.nh-rh details p{margin:8px 0 0}
+.nh-rh .linkler{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.nh-rh .linkler a{background:#1E3BD6;color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.nh-rh .linkler a.tur{background:#FF8A1F}
+html.mf-gece .nh-rh{color:#D3D9EE}
+html.mf-gece .nh-rh h2,html.mf-gece .nh-rh h3,html.mf-gece .nh-rh .formul,html.mf-gece .nh-rh th{color:#9FB2FF}
+html.mf-gece .nh-rh h2{border-color:#9FB2FF}
+html.mf-gece .nh-rh .formul,html.mf-gece .nh-rh th,html.mf-gece .nh-rh details{background:#1A2142;border-color:#2F3970}
+html.mf-gece .nh-rh td{border-color:#2F3970}
+html.mf-gece .nh-rh summary{color:#fff}
+</style>
+<div class="nh-rh">
+<h2>YKS Puan Hesaplama Nasıl Yapılır?</h2>
+<p>Yukarıdaki simülatör deneme sonuçlarından netlerini, TYT ve AYT puanlarını, diploma notunla birlikte de yerleştirme puanını hesaplar. Hesabın arkasındaki mantığı bilmek, hangi derse ne kadar zaman ayıracağına karar vermeni kolaylaştırır. İşte adım adım YKS puanı:</p>
+
+<h3>1. Net hesaplama: 4 yanlış 1 doğruyu götürür</h3>
+<div class="formul">Net = Doğru − (Yanlış ÷ 4)</div>
+<p>Örneğin Temel Matematik'te 30 doğru, 8 yanlış yaptıysan netin 30 − 2 = <b>28</b> olur. Boş bıraktığın sorular nete etki etmez. Simülatör her test için bu hesabı ayrı ayrı yapar.</p>
+
+<h3>2. Puan türleri: TYT %40, AYT %60</h3>
+<p>Lisans programlarına yerleştirmede kullanılan puanlarda TYT'nin ağırlığı yaklaşık %40, AYT'nin (dil puanında YDT'nin) ağırlığı yaklaşık %60'tır. Önlisans programları yalnızca TYT puanıyla öğrenci alır. Hangi AYT testlerinin sayılacağı puan türüne göre değişir:</p>
+<table>
+<tr><th>Puan türü</th><th>Hesaba katılan testler</th><th>Örnek bölümler</th></tr>
+<tr><td>TYT</td><td>Yalnızca TYT</td><td>Önlisans (2 yıllık) programlar</td></tr>
+<tr><td>Sayısal (SAY)</td><td>TYT + AYT Matematik, Fizik, Kimya, Biyoloji</td><td>Tıp, mühendislik, mimarlık</td></tr>
+<tr><td>Eşit Ağırlık (EA)</td><td>TYT + AYT Matematik, Edebiyat, Tarih-1, Coğrafya-1</td><td>Hukuk, psikoloji, işletme</td></tr>
+<tr><td>Sözel (SÖZ)</td><td>TYT + AYT Edebiyat-Sosyal Bilimler 1 ve Sosyal Bilimler 2</td><td>Tarih, coğrafya, Türk dili ve edebiyatı</td></tr>
+<tr><td>Dil (DİL)</td><td>TYT + YDT</td><td>Yabancı dil öğretmenliği, mütercim-tercümanlık</td></tr>
+</table>
+<p>Yani sayısal öğrencisi için AYT matematiğinde kazanılan her net, TYT'deki bir netten daha fazla puan getirir. Simülatörde netlerini değiştirerek bunu kendin de görebilirsin.</p>
+
+<h3>3. OBP: Diploma notunun puana katkısı</h3>
+<div class="formul">OBP = Diploma notu × 5 &nbsp;·&nbsp; Puana katkı = OBP × 0,12</div>
+<p>Diploma notu 85 olan bir öğrencinin OBP'si 425, puanına katkısı 425 × 0,12 = <b>51 puan</b> olur. En yüksek katkı 60 puandır. Bir önceki yıl bir programa yerleşmiş adaylarda katsayı 0,06'ya düşer; simülatördeki "Geçen yıl bir programa yerleştim" kutusu bunun içindir.</p>
+
+<h3>4. Ham puan ve yerleştirme puanı farkı</h3>
+<p><b>Ham puan</b> yalnızca sınav netlerinden hesaplanır. <b>Yerleştirme puanı</b> ise ham puana OBP katkısının eklenmiş halidir. Tercihte ve sıralamada yerleştirme puanı kullanılır. Simülatörde büyük yazan sayı ham puan, altındaki ise yerleştirme puanıdır.</p>
+
+<h3>5. Neden "tahmini" puan?</h3>
+<p>ÖSYM her testin puana etkisini o yılki sınavın sonuçlarına göre belirler; katsayıların tam değerleri önceden bilinmez. Bu simülatör, bir önceki yılın sonuçlarından hesaplanmış yaklaşık katsayıları kullanır. Sınav zorlaştıkça ya da kolaylaştıkça aynı net farklı puana karşılık gelebilir. Bu yüzden sonucu kesin puan olarak değil, gelişimini izlemek için kullan.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+<details><summary>Kaç net kaç puan eder?</summary><p>Sabit bir karşılığı yoktur; aynı net, sınavın zorluğuna ve puan türüne göre her yıl farklı puan eder. En pratik yol, deneme netlerini yukarıdaki simülatöre girip tahmini puanını görmektir.</p></details>
+<details><summary>YKS'de baraj puanı var mı?</summary><p>Eskiden uygulanan TYT 150 ve AYT 180 baraj puanları kaldırıldı. Bunun yerine puanın hesaplanabilmesi için ilgili testlerde asgari net gibi şartlar aranır. Güncel kurallar için her yıl ÖSYM'nin yayımladığı YKS kılavuzuna bakmak gerekir.</p></details>
+<details><summary>Emin olmadığım soruyu boş mu bırakmalıyım?</summary><p>Matematiğe bakalım: 5 şıktan rastgele birini işaretlersen beklenen netin 1/5 − (4/5)÷4 = 0 olur; yani körü körüne tahmin ne kazandırır ne kaybettirir. Ama 2 şıkkı eleyebiliyorsan, kalan 3 şıktan birini seçmenin beklenen neti 1/3 − (2/3)÷4 = 1/6'dır, yani artıdır. Kısacası: eleyebildiğin soruda işaretle, hiç fikrin yoksa boş bırak.</p></details>
+<details><summary>Puanımla hangi bölümlere girebilirim?</summary><p>Simülatördeki "Tercih Robotu'na git" düğmesi puanlarını otomatik olarak tercih robotuna taşır. Robot, geçen yılın başarı sıralarına göre ulaşılabilir, sınırda ve hedef programları listeler.</p></details>
+<details><summary>2027 YKS ne zaman?</summary><p>ÖSYM takvimine göre TYT 19 Haziran 2027'de, AYT ve YDT 20 Haziran 2027'de yapılacak. Kalan süreyi ana sayfamızdaki sayaçtan takip edebilirsin.</p></details>
+
+<h2>Netlerini Yükselt</h2>
+<p>Deneme netlerini düzenli kaydetmek, hangi derste ilerlediğini ve nerede takıldığını gösterir. MF Odak uygulamasındaki deneme modu süreyi tutar, netlerini kaydeder ve önceki denemene göre artışını gösterir.</p>
+<div class="linkler"><a class="tur" href="https://odak.mustafaktoriyel.com/">MF Odak ile deneme netlerini kaydet</a><a href="https://www.mustafaktoriyel.com/p/yks.html">YKS konu özetleri ve testler</a><a href="https://www.mustafaktoriyel.com/p/2027-yks-tercih-robotu.html">Tercih robotu</a></div>
+</div>
+
+<script>eval(atob("CihmdW5jdGlvbigpewogIHZhciBrb2s9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ25oJyk7aWYoIWtvaylyZXR1cm47CiAgZnVuY3Rpb24gc2F5aShpKXt2YXIgdj1wYXJzZUludChpLnZhbHVlLDEwKTtyZXR1cm4gaXNOYU4odil8fHY8MD8wOnY7fQogIGZ1bmN0aW9uIHl1dmFybGEoeCl7cmV0dXJuIE1hdGgucm91bmQoeCoxMDApLzEwMDt9CiAgZnVuY3Rpb24gaGVzYXBsYSgpewogICAgdmFyIG5ldGxlcj17fTsKICAgIHZhciBzYXRpcmxhcj1rb2sucXVlcnlTZWxlY3RvckFsbCgnLm5oLXNhdGlyJyk7CiAgICBmb3IodmFyIGk9MDtpPHNhdGlybGFyLmxlbmd0aDtpKyspewogICAgICB2YXIgcz1zYXRpcmxhcltpXSxpbnA9cy5xdWVyeVNlbGVjdG9yQWxsKCdpbnB1dCcpLG1heD0rcy5nZXRBdHRyaWJ1dGUoJ2RhdGEtbWF4Jyk7CiAgICAgIHZhciBkPXNheWkoaW5wWzBdKSx5PXNheWkoaW5wWzFdKTsKICAgICAgdmFyIGhhdGE9ZCt5Pm1heDtpbnBbMF0uY2xhc3NMaXN0LnRvZ2dsZSgnaGF0YScsaGF0YSk7aW5wWzFdLmNsYXNzTGlzdC50b2dnbGUoJ2hhdGEnLGhhdGEpOwogICAgICB2YXIgbmV0PXl1dmFybGEoZC15LzQpOwogICAgICBzLnF1ZXJ5U2VsZWN0b3IoJy5uaC1uZXQnKS50ZXh0Q29udGVudD1uZXQ7CiAgICAgIG5ldGxlcltzLnF1ZXJ5U2VsZWN0b3IoJ2lucHV0JykuZ2V0QXR0cmlidXRlKCdhcmlhLWxhYmVsJyldPW5ldDsKICAgICAgcy5fX25ldD1uZXQ7CiAgICB9CiAgICBmdW5jdGlvbiB0b3Aoc2VjKXt2YXIgdD0wLHNzPWtvay5xdWVyeVNlbGVjdG9yQWxsKHNlYyk7Zm9yKHZhciBqPTA7ajxzcy5sZW5ndGg7aisrKXQrPXNzW2pdLl9fbmV0fHwwO3JldHVybiB5dXZhcmxhKHQpO30KICAgIHZhciBlbD1mdW5jdGlvbihpZCx2KXtkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpZCkudGV4dENvbnRlbnQ9djt9OwogICAgZWwoJ25oLXQtdHl0Jyx0b3AoJ1tkYXRhLWdydXA9InR5dCJdJykpOwogICAgdmFyIHI9a29rLnF1ZXJ5U2VsZWN0b3JBbGwoJ1tkYXRhLWdydXA9InR5dCJdJyk7ZWwoJ25oLXQtbWF0JyxyWzJdLl9fbmV0fHwwKTsKICAgIHZhciBhPWtvay5xdWVyeVNlbGVjdG9yQWxsKCdbZGF0YS1ncnVwPSJheXQiXScpO2Z1bmN0aW9uIGcoaXgpe3ZhciB0PTA7Zm9yKHZhciBrPTA7azxpeC5sZW5ndGg7aysrKXQrPWFbaXhba11dLl9fbmV0fHwwO3JldHVybiB5dXZhcmxhKHQpO30KICAgIGVsKCduaC10LXNheScsZyhbMCwxLDIsM10pKTtlbCgnbmgtdC1lYScsZyhbMCw0LDUsNl0pKTtlbCgnbmgtdC1zb3onLGcoWzQsNSw2LDcsOCw5LDEwXSkpOwogICAgLy8gLS0tIFRhaG1pbmkgcHVhbiAoMjAyNiBZS1MnZGVuIGhlc2FwbGFuYW4geWFrbGFzaWsga2F0c2F5aWxhcikgLS0tCiAgICB2YXIgdD1yLHRyPXRbMF0uX19uZXR8fDAsc289dFsxXS5fX25ldHx8MCxtYT10WzJdLl9fbmV0fHwwLGZlPXRbM10uX19uZXR8fDA7CiAgICBmdW5jdGlvbiBBKGkpe3JldHVybiBhW2ldLl9fbmV0fHwwO30KICAgIHZhciBLPXsKICAgICAgdHl0OlsxNTAuNzcsMi43MSwzLjEzLDMuMjUsMi41OF0sCiAgICAgIHNheTpbMTIxLjc3LDEuMjMsMS40MiwxLjQ3LDEuMTddLAogICAgICBlYTpbMTIzLjU5LDEuMjAsMS4zOCwxLjQzLDEuMTRdLAogICAgICBzb3o6WzEyMi44MywxLjE0LDEuMzIsMS4zNywxLjA5XQogICAgfTsKICAgIGZ1bmN0aW9uIHRhYmFuKGspe3JldHVybiBrWzBdK2tbMV0qdHIra1syXSpzbytrWzNdKm1hK2tbNF0qZmU7fQogICAgdmFyIHR5dEdlY2VybGk9KHRyPj0wLjV8fG1hPj0wLjUpOwogICAgdmFyIGF5dD17CiAgICAgIHNheTozLjAyKkEoMCkrMi41MypBKDEpKzIuNTIqQSgyKSsyLjYxKkEoMyksCiAgICAgIGVhOjIuOTQqQSgwKSszLjI4KkEoNCkrMi4zNypBKDUpKzIuNTUqQSg2KSwKICAgICAgc296OjMuMTMqQSg0KSsyLjI2KkEoNSkrMi40MypBKDYpKzMuMjQqQSg3KSsyLjkzKkEoOCkrNC4yMCpBKDkpKzEuOTkqQSgxMCkKICAgIH07CiAgICB2YXIgYXl0TmV0PXtzYXk6QSgwKStBKDEpK0EoMikrQSgzKSxlYTpBKDApK0EoNCkrQSg1KStBKDYpLHNvejpBKDQpK0EoNSkrQSg2KStBKDcpK0EoOCkrQSg5KStBKDEwKX07CiAgICB2YXIgZGlwPXBhcnNlRmxvYXQoKGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCduaC1kaXAnKS52YWx1ZXx8JycpLnJlcGxhY2UoJywnLCcuJykpOwogICAgdmFyIG9icD0oZGlwPj01MCYmZGlwPD0xMDApP2RpcCo1Kihkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbmgteWVyJykuY2hlY2tlZD8wLjA2OjAuMTIpOjA7CiAgICBmdW5jdGlvbiB5YXooaWQscCl7CiAgICAgIGlmKHAhPW51bGwpcD1NYXRoLm1pbig1MDAsTWF0aC5tYXgoMTAwLHApKTsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ25oLXAtJytpZCkudGV4dENvbnRlbnQ9cD09bnVsbD8nXHUyMDEzJzpwLnRvRml4ZWQoMik7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCduaC15LScraWQpLnRleHRDb250ZW50PShwPT1udWxsfHwhb2JwKT8nJzonT0JQIGlsZTogJysocCtvYnApLnRvRml4ZWQoMik7CiAgICB9CiAgICB5YXooJ3R5dCcsdHl0R2VjZXJsaT90YWJhbihLLnR5dCk6bnVsbCk7CiAgICB5YXooJ3NheScsdHl0R2VjZXJsaSYmYXl0TmV0LnNheT49MC41P3RhYmFuKEsuc2F5KStheXQuc2F5Om51bGwpOwogICAgeWF6KCdlYScsdHl0R2VjZXJsaSYmYXl0TmV0LmVhPj0wLjU/dGFiYW4oSy5lYSkrYXl0LmVhOm51bGwpOwogICAgeWF6KCdzb3onLHR5dEdlY2VybGkmJmF5dE5ldC5zb3o+PTAuNT90YWJhbihLLnNveikrYXl0LnNvejpudWxsKTsKICAgIHZhciB5ZD1rb2sucXVlcnlTZWxlY3RvcignW2RhdGEtZ3J1cD0ieWR0Il0nKSx5ZG49eWQ/KHlkLl9fbmV0fHwwKTowOwogICAgdmFyIGRpbD10eXRHZWNlcmxpJiZ5ZG4+PTAuNT8oMTA5LjY1KzEuNDIqdHIrMS42NCpzbysxLjcxKm1hKzEuMzUqZmUrMi41OSp5ZG4pOm51bGw7CiAgICB5YXooJ2RpbCcsZGlsKTsKICAgIHZhciBzaz17dHl0OnR5dEdlY2VybGk/dGFiYW4oSy50eXQpOm51bGwsc2F5OnR5dEdlY2VybGkmJmF5dE5ldC5zYXk+PTAuNT90YWJhbihLLnNheSkrYXl0LnNheTpudWxsLGVhOnR5dEdlY2VybGkmJmF5dE5ldC5lYT49MC41P3RhYmFuKEsuZWEpK2F5dC5lYTpudWxsLHNvejp0eXRHZWNlcmxpJiZheXROZXQuc296Pj0wLjU/dGFiYW4oSy5zb3opK2F5dC5zb3o6bnVsbCxkaWw6ZGlsfTsKICAgIHZhciBxPVtdLHJiPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCduaC1yb2JvdCcpOwogICAgZm9yKHZhciBrZXkgaW4gc2spe2lmKHNrW2tleV0hPW51bGwmJm9icClxLnB1c2goa2V5Kyc9JysoTWF0aC5taW4oNTAwLE1hdGgubWF4KDEwMCxza1trZXldKSkrb2JwKS50b0ZpeGVkKDIpKTt9CiAgICByYi5ocmVmPScvcC8yMDI3LXlrcy10ZXJjaWgtcm9ib3R1Lmh0bWwnKyhxLmxlbmd0aD8nPycrcS5qb2luKCcmJyk6JycpOwogICAgcmIuY2xhc3NMaXN0LnRvZ2dsZSgncGFzaWYnLCFxLmxlbmd0aCk7CiAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbmgtcm9ib3Qtbm90Jykuc3R5bGUuZGlzcGxheT1xLmxlbmd0aD8nbm9uZSc6J2Jsb2NrJzsKICB9CiAga29rLmFkZEV2ZW50TGlzdGVuZXIoJ2lucHV0JyxoZXNhcGxhKTtrb2suYWRkRXZlbnRMaXN0ZW5lcignY2hhbmdlJyxoZXNhcGxhKTsKICB2YXIgYnRuPWtvay5xdWVyeVNlbGVjdG9yQWxsKCcubmgtc2VrbWUgYnV0dG9uJyk7CiAgZm9yKHZhciBiPTA7YjxidG4ubGVuZ3RoO2IrKylidG5bYl0uYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLGZ1bmN0aW9uKCl7CiAgICBmb3IodmFyIGM9MDtjPGJ0bi5sZW5ndGg7YysrKWJ0bltjXS5jbGFzc0xpc3QudG9nZ2xlKCdha3RpZicsYnRuW2NdPT09dGhpcyk7CiAgICB2YXIgcD1rb2sucXVlcnlTZWxlY3RvckFsbCgnW2RhdGEtcGFuZWxdJyk7Zm9yKHZhciBxPTA7cTxwLmxlbmd0aDtxKyspcFtxXS5jbGFzc0xpc3QudG9nZ2xlKCduaC1naXpsaScscFtxXS5nZXRBdHRyaWJ1dGUoJ2RhdGEtcGFuZWwnKSE9PXRoaXMuZ2V0QXR0cmlidXRlKCdkYXRhLXNla21lJykpOwogIH0pOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCduaC10ZW1pemxlJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLGZ1bmN0aW9uKCl7dmFyIGlpPWtvay5xdWVyeVNlbGVjdG9yQWxsKCdpbnB1dCcpO2Zvcih2YXIgej0wO3o8aWkubGVuZ3RoO3orKyl7aWYoaWlbel0udHlwZT09PSdjaGVja2JveCcpaWlbel0uY2hlY2tlZD1mYWxzZTtlbHNlIGlpW3pdLnZhbHVlPScnO31oZXNhcGxhKCk7fSk7CiAgaGVzYXBsYSgpOwp9KSgpOwo="))</script>
