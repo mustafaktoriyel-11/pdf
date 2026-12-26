@@ -1,4 +1,4 @@
-"""AYT Dörtgenler konu özeti üreticisi. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Dörtgenler konu özeti üreticisi. Yeni düzen: sayfa başına bir konu. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os,sys,math
 D=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(D,'..','geo-akis'))
 from sekil import *
@@ -47,6 +47,10 @@ def K(P,u):return [(p[0]*u,-p[1]*u) for p in P]      # matematik koordinati -> s
 def yz(s):return s.replace('class="y"','class="y" style="line-height:18px"')
 def H1(t,s,y):return yz(hu(t,s,y))
 def iki(a,b):return f'<div class="ikili"><div>{a[0]}<div class="df">{a[1]}</div></div><div>{b[0]}<div class="df">{b[1]}</div></div></div>'
+
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'));sys.dont_write_bytecode=True
+from e_ortak import H1,ht,kutu,bitir
+H=H1
 
 # ---------- 1. Kosegenle alan ----------
 def capraz(e1,e2,f1,f2,th,u):
@@ -253,31 +257,56 @@ B7=kutu(7,'Dikdörtgende Katlama',ustu(f7,'Katlanan parça eştir',c('|AF| = |AD
  H1('Örnek 1: AE boyunca katla<br>|DE| = x = ?',o71,'|BF| = 6 , |FC| = 4<br>x² = 4² + (8 − x)² , x = 5')+H1('Örnek 2: AC boyunca katla<br>tan θ = ?',o72,'|AT| = |TC| = y<br>y² = 3² + (9 − y)² , y = 5<br>|DT| = 4 , tan θ = 4/3')
  +ht((h7(0),h7(1)),'|EF| = |EC|','<b>|EF| = |ED|</b>'))
 
-# ---------- 8. Sik tuzaklar ----------
-P=pk(10,6,30,13);A,B,C_,E=P;es(alan(P),30*13*13)
-o=cok(P)+yayc(A,B,E,24)+aciyazi(A,B,E,'30°',44,CC,11.5)+dis(A,B,'10',mer(P))+dis(B,C_,'6',mer(P))
-t1=kutuk(P,o,16,20,14,22)
-u=21;P=pk(6,4,60,u);A,B,C_,E=P;es(dist(A,C_),S(76)*u)
-o=cok(P)+yayc(A,B,E,18)+yaz((A[0]+37*cos(42),A[1]-37*sin(42)),'60°',CC,11)+ln(A,C_,CA,2)+dis(A,B,'6',mer(P))+dis(A,E,'4',mer(P))+yanina(A,C_,'?',.7,12,CA,14)
-t2=kutuk(P,o+ad(P,'ABCD',10),18,18,18,26)
-P,M=olcekli(12,9,74,12);A,B,C_,E=P
-o=cok(P)+cok(M,ACIK[1],CB,2)+ad(P,'ABCD',10)+ad(M,'KLMN',10)
-t3=kutuk(P,o,18,18,18,18)
-u=15;P=yam(12,4,5,3,u);A,B,C_,E=P;F,O,G_=paralel_kes(P);es(dist(F,G_),6*u)
-o=govde(P,2)+ln(F,G_,CB,2.4)+nk(F,O,G_)+dis(E,C_,'4',mer(P))+dis(A,B,'12',mer(P))+yaz((F[0]-11,F[1]),'E',KOY,11)+yaz((G_[0]+11,G_[1]),'F',KOY,11)+yaz((O[0],O[1]+13),'O',KOY,11)
-t4=kutuk(P,o,18,18,22,24)
-es(2*4*12/16,6)
-B8=kutu(8,'Sık Tuzaklar','',tz('Paralelkenarın alanı?',t1,'½ · 10 · 6 · ½ = 15','10 · 6 · sin 30° <b>= 30</b><br>½ yalnız köşegenlerde')
- +tz('|AC| = ?',t2,'AC² = 36 + 16 − 24<br>= 28','AC² = 36 + 16 <b>+</b> 24<br><b>AC = 2√19</b>')
- +tz('Alan(ABCD) = 72<br>Alan(KLMN) = ?',t3,'72 / 4 = 18','72 / 2 <b>= 36</b>')
- +tz('O’dan geçen EF ∥ AB, |EF| = ?',t4,'(4 + 12) / 2 = 8','2 · 4 · 12 / 16 <b>= 6</b>'),'iki')
+# ---------- yeni duzen: kural, neden, sen dene, sik hata ----------
+# cevap denetimi
+es(.5*6*8,24);es(.5*10*6*sin(30),15);es(.5*8*9*sin(150),18);es(dist((0,0),(5,12)),13)
+es(10*4*sin(30),20);es(6*4*sin(150),12);es(8*6*sin(60),24*S(3))
+es(25+64-80*cos(60),49);es(9+25-30*cos(120),49);es(36+64,2*(25+25))
+es((12-4)/2,4);es(2*6*3/9,4);es((13+7)/2,10);es((13-7)/2,3)
+es(dist((0,0),(4,2)),2*S(5));es(2/6,1/3);es(10*5/S(125),2*S(5));es((10/3)**2,4+(6-10/3)**2)
 
-H=ozet_sayfa('Dörtgenler','ayt-dortgenler-konu-ozeti',
- 'Köşegenle alan&nbsp;• Orta nokta dörtgeni&nbsp;• Paralelkenar&nbsp;• Yamuk&nbsp;• Kare&nbsp;• Katlama&nbsp;• Sık tuzaklar',
- '<b>Köşegeni çiz, açıyı seç.</b> Sinüs alanı, kosinüs uzunluğu verir.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-H=H.replace('TYT Geometri','AYT Geometri')
-H=H.replace('</style></head>','.k .b{font-size:15px}.k .o{font-size:15px;line-height:23px}.ust1{gap:6px}.h .y{text-align:center}.h .et{line-height:15px}'
- '.bk .ust1{padding:7px 16px 7px 12px}.bk .h{padding:5px 4px 6px}.bk .h .y{min-height:36px}.bk .h .et{margin-bottom:2px}.hata .s+.s{margin-top:4px}'
- '.ikili{display:grid;grid-template-columns:1fr 1fr;padding:6px 4px 6px}.ikili>div{text-align:center}.ikili>div+div{border-left:1px solid var(--kenar)}.df{font-size:13px;font-weight:700;line-height:20px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+E=[
+('Bir dörtgenin alanını <b>köşegenleri ve aralarındaki açı</b> ile bulursun.',
+ 'Köşegenler dörtgeni dört üçgene böler; her birinin alanı ½ · parça · parça · sin θ’dır. Toplayınca ½ · e · f · sin θ çıkar.',
+ [('Köşegenleri 6 ve 8 olan ve köşegenleri dik kesişen dörtgenin alanı kaçtır?','24'),('e = 10, f = 6 ve aradaki açı 30° ise alan kaçtır?','15'),
+  ('Alanı 18 olan dörtgende e = 8 ve köşegenler arası açı 150° ise f kaçtır?','9')],
+ [('Formüldeki θ hangi açıdır?','Formülde kenarlar değil köşegenler var.','kenarlar arası','köşegenler arası')]),
+('Bir dörtgenin kenar orta noktalarını birleştirince <b>paralelkenar</b> oluşur.',
+ 'ABC üçgeninde [KL] orta tabandır: AC’ye paraleldir ve yarısı kadardır. Karşı kenar da aynı köşegene bağlıdır.',
+ [('Köşegenleri 10 ve 14 olan dörtgenin orta nokta dörtgeninin çevresi kaçtır?','24'),('Alanı 50 olan dörtgenin orta nokta dörtgeninin alanı kaçtır?','25'),
+  ('Köşegenleri dik ve 10 ile 24 olan dörtgende orta nokta dörtgeninin köşegeni kaç birimdir?','13')],
+ [('Köşegenler eşitse (e = f) KLMN nedir?','Dört kenar da e/2 olur; dik açı gerekmez.','dikdörtgen','eşkenar dörtgen'),
+  ('Alan(ABCD) = 72 ise Alan(KLMN)?','Orta nokta dörtgeni alanın yarısıdır.','18','36')]),
+('<b>Paralelkenarın alanı</b>, iki komşu kenarla aradaki açının sinüsünden bulunur.',
+ 'Taban a, yükseklik b · sin α’dır; alan taban çarpı yüksekliktir.',
+ [('Kenarları 10 ve 4, bir açısı 30° olan paralelkenarın alanı kaçtır?','20'),('Kenarları 6 ve 4, bir açısı 150° olan paralelkenarın alanı kaçtır?','12'),
+  ('Kenarları 8 ve 6, alanı 24√3 olan paralelkenarın dar açısı kaç derecedir?','60°')],
+ [('Açı büyürse alan hep büyür mü?','sin α, 90°’den sonra küçülür.','büyür','en büyük 90°'),
+  ('Kenarları 10 ve 6, açısı 30° olan paralelkenarın alanı?','½ yalnız köşegenli formülde vardır.','15','30')]),
+('Paralelkenarda <b>köşegen uzunluğunu</b> kosinüs teoremiyle bulursun.',
+ 'Köşegen, iki komşu kenarla üçgen oluşturur. Komşu açılar 180°’ye tamamlandığından kosinüsleri zıt işaretlidir; toplayınca e² + f² = 2(a² + b²) kalır.',
+ [('a = 5, b = 8, α = 60° ise α’nın karşısındaki köşegen kaçtır?','7'),('Kenarları 3 ve 5 olan paralelkenarda 120°’nin karşısındaki köşegen kaçtır?','7'),
+  ('Köşegenleri 6 ve 8, bir kenarı 5 olan paralelkenarın komşu kenarı kaçtır?','5')],
+ [('Eksi işaretli formül hangi köşegeni verir?','Kosinüs teoremi açının karşısındaki kenarı verir.','öteki köşegen','α’nın karşısı'),
+  ('ABCD’de |AB| = 6, |AD| = 4, m(A) = 60° ise |AC|?','AC’nin karşısındaki açı 120°’dir: işaret artı olur.','2√7','2√19')]),
+('Yamukta köşegenlerin orta noktaları ve kesişim noktası için <b>iki özel uzunluk</b> vardır.',
+ '|KL|, a/2 ve c/2 uzunluklu iki orta tabanın farkıdır. |EF| için O’daki benzerlikten |EO| = ac / (a + c) çıkar; iki katı alınır.',
+ [('Tabanları 12 ve 4 olan yamukta köşegenlerin orta noktaları arası kaç birimdir?','4'),('Tabanları 6 ve 3 olan yamukta köşegen kesişiminden tabanlara paralel parça kaç birimdir?','4'),
+  ('Orta tabanı 10, köşegen orta noktaları arası 3 olan yamuğun büyük tabanı kaçtır?','13')],
+ [('Köşegen orta noktaları arası |KL|?','Toplamın yarısı orta tabandır; KL için fark alınır.','(a+c)/2','(a−c)/2'),
+  ('a = 12, c = 4, O’dan geçen |EF|?','O’dan geçen parça orta taban değildir.','8','6')]),
+('<b>Karede</b> orta noktalara giden doğrular eş üçgenler ve bilinen tanjantlar verir.',
+ 'ABM ve BCN üçgenleri eştir; BCN’yi 90° döndürünce ABM ile çakışır. Bu yüzden AM ile BN diktir.',
+ [('Kenarı 4 olan ABCD karesinde M, [BC]’nin orta noktasıdır. |AM| kaçtır?','2√5'),('Kenarı 6 olan karede E ∈ [BC] ve |BE| = 2 ise tan(BAE) kaçtır?','1/3'),
+  ('Kenarı 10 olan karede M, [BC]’nin orta noktasıdır. B’nin [AM]’ye uzaklığı kaçtır?','2√5')],
+ [('M, N orta noktalar: ∠MAN = θ 45° midir?','tan θ = 3/4, yani θ yaklaşık 37°’dir; 45° değildir.','θ = 45°','tan θ = 3/4')]),
+('<b>Katlamada</b> katlanan parça eski yerindeki parçaya eştir.',
+ 'Katlama bir simetridir: kat izine göre uzunluklar ve açılar korunur.',
+ [('Dikdörtgende |AD| = 12; D, [BC] üzerindeki F’ye gelecek şekilde AE boyunca katlanıyor. |AF| kaçtır?','12'),
+  ('|AB| = 3, |AD| = 5 dikdörtgeninde D, AE boyunca katlanınca [BC]’de F’ye geliyor. |FC| kaçtır?','1'),
+  ('|AB| = 6, |AD| = 10 dikdörtgeninde D, AE boyunca katlanınca [BC]’ye geliyor (E ∈ [DC]). |DE| kaçtır?','10/3')],
+ [('Katlamada |EF| hangi uzunluğa eşittir?','F, D’nin görüntüsüdür.','|EC|','|ED|')]),
+]
+bitir(D,'ayt-dortgenler-konu-ozeti','Dörtgenler',
+ ['Köşegenle alan','Orta nokta dörtgeni','Paralelkenar','Yamuk','Kare','Katlama'],[B1,B2,B3,B4,B5,B6,B7],E,
+ '.ikili{display:grid;grid-template-columns:1fr 1fr}.ikili>div{text-align:center}.ikili>div+div{border-left:1px solid var(--kenar)}.ikili .df{font-size:13px;font-weight:700;line-height:20px}.ikili svg{max-width:100%}')

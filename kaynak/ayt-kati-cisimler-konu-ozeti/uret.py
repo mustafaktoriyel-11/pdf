@@ -1,4 +1,4 @@
-"""AYT Katı Cisimler konu özeti üreticisi. Kullanım: python3 uret.py  ->  konu-ozeti.html
+"""AYT Katı Cisimler konu özeti üreticisi. Yeni düzen: sayfa başına bir konu. Kullanım: python3 uret.py  ->  konu-ozeti.html
 Cisimler dik izdüşümle çizilir (arkadaki ayrıtlar kesikli). Cisimlerin yüzleri boş bırakılır; yalnız anlatılan kesit boyanır,
 yazılar çizgiye ve dolguya değmeyecek yere konur. Her sayısal cevap assert ile denetlenir."""
 import os,sys,math
@@ -145,6 +145,11 @@ def yazi(t,p,m,dx=0,dy=0,c=KOY,z=12.5):return t.yz((p[0]+dx,p[1]+dy),m,c,z)
 def sira(*f,gap=8,al='flex-end'):return f'<div style="display:flex;gap:{gap}px;justify-content:space-around;align-items:{al};width:100%">{"".join(f)}</div>'
 def pan(svg_,ad,fm=''):return f'<div class="pn">{svg_}<div class="pa">{ad}</div>'+(f'<div class="pf">{fm}</div>' if fm else '')+'</div>'
 def ust(figs,fm,cumle):return f'<div class="ustk">{sira(*figs)}<div class="alt2"><span class="fm">{fm}</span><span class="cm">{cumle}</span></div></div>'
+
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'));sys.dont_write_bytecode=True
+from e_ortak import H1,ht,kutu,bitir
+H=H1
+hu=H1
 
 # ---------- 1. Cisim kesitleri ----------
 def kup_kesit(u,a,pts,noktalar=True,w=1.6):
@@ -449,27 +454,60 @@ B7=kutu(7,'Küre, Koni, Silindir',ust(g7,'l² = R² + h²','Eksen kesitini çiz,
  hu('Örnek 1: İç küre yarıçapı x?',o71,'x = 6 · 8 / (6 + 10)<br>= 3')+hu('Örnek 2: Silindirin yarıçapı x?',o72,'x / 6 = (15 − 5) / 15<br>x = 4')
  +ht((h7(0),h7(1)),'x / R = y / H','Tepeden ölç:<br><b>(H − y) / H</b>'))
 
-# ---------- 8. Sik tuzaklar ----------
-t,V,P=kup_kesit(19,4,buyut(alti,4),False);kdis(t,P,3,2,'8',orta(P));a_=pr(mul(alti[1],4),19);b_=pr(mul(alti[2],4),19);cizgi(t,a_,b_,CA,3);t.nk(a_).nk(b_)
-M=ara(a_,b_,.5);P1=t.svg();eq(dist(mul(alti[1],8),mul(alti[2],8)),4*S(2))
-k=7.2;top,bot,P_=(0,-13*k),(0,0),None
-y_=-25/13*k;x_=60/13*k;P_=(x_,y_);eq(dist(P_,bot),5*k);eq(dist(P_,top),12*k)
-t=T();t.cok([bot,P_,top],DOLU,CC,2);eksen(t,0,-13*k-24,8);G=(x_/3,-5*k)
-dis(t,top,P_,'12',G=G);dis(t,P_,bot,'5',G=G);yazi(t,(0,-6.5*k),'13',-13,0);P2=t.svg();eq(5*12/13,60/13)
-P3=fkoni_olcu(8,10,4,8,'10','4','','10').svg();eq(S(10**2-6**2),8)
-t,V,P,R=dis_kup_R(7,10);eq(R,5*S(3));yazi(t,(0,-R*7),'küp: a = 10',0,-11,KOY,12.5);P4=t.svg()
-B8=kutu(8,'Sık Tuzaklar','',tz('Altıgen kesitin kenarı?',P1,'8 / 2 = 4','(a / 2)·√2<br><b>= 4√2</b>')
- +tz('Hipotenüs çevresinde r?',P2,'r = 5','5 · 12 / 13<br><b>r = 60 / 13</b>')
- +tz('Kesik koninin yüksekliği?',P3,'h = 10','10² − 6² = h²<br><b>h = 8</b>')
- +tz('Küpün dış küresinin yarıçapı?',P4,'R = 10 / 2 = 5','a√3 / 2<br><b>R = 5√3</b>'),'iki')
+# ---------- yeni duzen: kural, neden, sen dene, sik hata ----------
+# cevap denetimi
+eq(2*2*S(2),4*S(2));eq((6*S(2))**2*S(3)/4,18*S(3));eq(3*S(3)*16/4,12*S(3))
+eq(S(3*16),4*S(3));eq(S(9+16+144),13);eq(6*S(3)/3,2*S(3))
+eq(6*S(6)/3,2*S(6));eq(4*4*S(3)/4,4*S(3));eq(216*S(2)/3,72*S(2))
+eq(S(16+9),5);eq(3*(9+3+1)/3,13);eq(4*(8+2)/2*S(16+9),100)
+eq(9*5,45);eq(9*4/3,12);eq((12/5)**2*5/3,48/5)
+eq(S(4+9+36)/2,7/2);eq(4*S(6)*S(6)/12,2)
+eq(9*6,54);eq(5*12/(5+13),10/3);eq(4*(12-3)/12,3)
 
-H=ozet_sayfa('Katı Cisimler','ayt-kati-cisimler-konu-ozeti',
- 'Kesit&nbsp;• Uzaklık ve Açı&nbsp;• Dörtyüzlü&nbsp;• Kesik Cisim&nbsp;• Dönel Cisim&nbsp;• İç ve Dış Küre',
- '<b>Uzaydaki soruyu bir düzlem şekline indir.</b> Sonra dik üçgeni bul.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-H=H.replace('TYT Geometri','AYT Geometri')
-H=H.replace('</style></head>','.ustk{padding:8px 8px 6px;display:flex;flex-direction:column;align-items:center}.pn{display:flex;flex-direction:column;align-items:center;text-align:center}'
- '.pn svg{margin:0 auto}.pa{font-size:11.5px;color:var(--lacivert);font-weight:700;margin-top:5px}.pf{font-size:13.5px;font-weight:700;line-height:18px;margin-top:2px}'
- '.alt2{display:flex;gap:18px;align-items:baseline;justify-content:center;margin-top:7px}.fm{font-size:13px;font-weight:700;color:var(--lacivert)}.cm{font-size:11.5px}'
- '.h .y{text-align:center;line-height:17px}.okc{color:#b85a1c;font-size:19px}.olc{font-size:12px;line-height:17px;text-align:center}.gn .bk .ustk{padding:20px 8px 16px}.k .b{margin:0}.kutu:not(.bk) .ustk{padding:4px 8px 3px}.kutu:not(.bk) .h{padding-top:4px;padding-bottom:4px}.kutu:not(.bk) .alt2{margin-top:3px}.kutu:not(.bk) .pa{margin-top:2px}.tz .z{margin-top:6px}.gn .bk .h{padding-top:10px;padding-bottom:14px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+E=[
+('Cismi düzlemle kesince oluşan şekil <b>kesittir</b>.',
+ 'Kesitin her kenarı bir yüzün üzerindedir; o yüzde dik üçgen kurup Pisagor uygularsın.',
+ [('Ayrıtı 2 olan küpün köşegen düzlemiyle kesitinin alanı kaçtır?','4√2'),('Ayrıtı 6 olan küpte bir köşenin üç komşusundan geçen kesitin alanı kaçtır?','18√3'),
+  ('Ayrıtı 4 olan küpte altı ayrıtın orta noktasından geçen altıgenin alanı kaçtır?','12√3')],
+ [('Küpün köşegen düzlemi kesitinin alanı?','Kesit kare değildir; bir kenarı yüz köşegenidir.','a²','a²√2'),
+  ('Ayrıtı 8 olan küpte altıgen kesitin kenarı?','Ardışık iki orta nokta bir yüzde dik üçgen oluşturur.','4','4√2')]),
+('Uzayda <b>uzaklık ve açıyı</b>, ilgili noktalardan geçen bir dik üçgende hesaplarsın.',
+ 'Cisim köşegeni, taban köşegeni ve yükseklik dik üçgen oluşturur: köşegen² = a² + b² + c².',
+ [('Ayrıtı 4 olan küpün cisim köşegeni kaç birimdir?','4√3'),('Ayrıtları 3, 4, 12 olan dikdörtgenler prizmasının cisim köşegeni kaçtır?','13'),
+  ('Ayrıtı 6 olan küpte bir köşenin, üç komşu köşesinden geçen düzleme uzaklığı kaçtır?','2√3')],
+ [('Cisim köşegeninin tabanla açısı hangi doğruyla ölçülür?','Açı, doğru ile taban üzerindeki izdüşümü arasındadır.','taban ayrıtı','taban köşegeni')]),
+('<b>Düzgün dörtyüzlü</b> dört, <b>düzgün sekizyüzlü</b> sekiz eşkenar üçgenden oluşur.',
+ 'Dörtyüzlüde tabanın ağırlık merkezi köşelere a√3 / 3 uzaktır; Pisagor’dan h² = a² − a² / 3 çıkar.',
+ [('Ayrıtı 6 olan düzgün dörtyüzlünün yüksekliği kaçtır?','2√6'),('Ayrıtı 2 olan düzgün dörtyüzlünün yüzey alanı kaçtır?','4√3'),
+  ('Ayrıtı 6 olan düzgün sekizyüzlünün hacmi kaçtır?','72√2')],
+ [('Düzgün dörtyüzlünün yüksekliği hangisidir?','a√3 / 2 yalnız bir yüzün yüksekliğidir.','a√3 / 2','a√6 / 3')]),
+('Piramit ya da koniyi tabana paralel kesip küçük parçayı atınca <b>kesik cisim</b> kalır.',
+ 'Küçük cisim büyüğüne benzerdir; hacim, büyük hacimden küçüğünü çıkarınca bulunur ve üç terimli formül buradan gelir.',
+ [('Yarıçapları 5 ve 2, yüksekliği 4 olan kesik koninin ana doğrusu kaçtır?','5'),('Yarıçapları 3 ve 1, yüksekliği 3 olan kesik koninin hacmi kaçtır?','13π'),
+  ('Taban ayrıtları 8 ve 2, yüksekliği 4 olan kare kesik piramidin yanal alanı kaçtır?','100')],
+ [('Kesik piramidin hacmi nasıl bulunur?','Ortalama alan yetmez.','h(A₁+A₂)/2','kök terimi, ÷3'),
+  ('R = 10, r = 4, ana doğru 10 ise kesik koninin yüksekliği?','Dik üçgenin tabanı R − r = 6’dır.','10','8')]),
+('Düzlemsel bir şekil bir eksen etrafında dönünce <b>dönel cisim</b> oluşur.',
+ 'Her nokta eksene dik düzlemde bir çember çizer; çemberin yarıçapı noktanın eksene dik uzaklığıdır.',
+ [('3 × 5 boyutlu dikdörtgen 5’lik kenarı etrafında dönerse hacim kaçtır?','45π'),('Dik kenarları 3 ve 4 olan üçgen 4’lük kenarı etrafında dönerse hacim kaçtır?','12π'),
+  ('3-4-5 üçgeni hipotenüsü etrafında döndürülürse hacim kaçtır?','48π/5')],
+ [('Hipotenüs etrafında dönmede r nedir?','Yarıçap eksene dik uzaklıktır: hipotenüse inen yükseklik.','dik kenar','yükseklik'),
+  ('5-12-13 üçgeni hipotenüs etrafında dönerse r?','r = 5 · 12 / 13 olur.','5','60/13')]),
+('<b>İç küre</b> yüzlere, <b>dış küre</b> köşelere değer; merkez bunlara eşit uzaklıktadır.',
+ 'Prizmada merkez cisim köşegenlerinin ortasıdır. Dörtyüzlü, merkezden dört eş piramide ayrılır; bu yüzden r = h / 4’tür.',
+ [('Ayrıtı 4 olan küpün iç küresinin yarıçapı kaçtır?','2'),('Ayrıtları 2, 3, 6 olan prizmanın dış küresinin yarıçapı kaçtır?','7/2'),
+  ('Ayrıtı 4√6 olan düzgün dörtyüzlünün iç küre yarıçapı kaçtır?','2')],
+ [('Düzgün dörtyüzlüde iç küre yarıçapı?','Merkez yüksekliği 3’e 1 böler.','h / 2','h / 4'),
+  ('Ayrıtı 10 olan küpün dış küre yarıçapı?','Dış küre köşelerden geçer; cisim köşegeninin yarısı alınır.','5','5√3')]),
+('Küre, koni ve silindir iç içeyse soruyu <b>eksen kesitinde</b> çöz.',
+ 'Eksenden geçen düzlem, cisimleri üçgen, dikdörtgen ve çembere indirir; benzerlik kurman yeter.',
+ [('Yarıçapı 3 olan küreyi saran silindirin hacmi kaçtır?','54π'),('Taban yarıçapı 5, yüksekliği 12 olan koninin iç küresinin yarıçapı kaçtır?','10/3'),
+  ('R = 4, H = 12 olan konide yüksekliği 3 olan iç silindirin hacmi kaçtır?','27π')],
+ [('Koni içindeki silindirde hangi oran doğru?','Benzer küçük üçgen silindirin üstündedir; yüksekliği H − y’dir.','x/R = y/H','x/R = (H−y)/H')]),
+]
+bitir(D,'ayt-kati-cisimler-konu-ozeti','Katı Cisimler',
+ ['Kesit','Uzaklık ve açı','Dörtyüzlü','Kesik cisim','Dönel cisim','İç ve dış küre'],[B1,B2,B3,B4,B5,B6,B7],E,
+ '.ustk{display:flex;flex-direction:column;align-items:center}.pn{display:flex;flex-direction:column;align-items:center;text-align:center}.pn svg{margin:0 auto}'
+ '.pa{font-size:12px;color:var(--lacivert);font-weight:700;margin-top:5px}.pf{font-size:13.5px;font-weight:700;line-height:18px;margin-top:2px}'
+ '.alt2{display:flex;gap:18px;align-items:baseline;justify-content:center;margin-top:7px}.fm{font-size:13px;font-weight:700;color:var(--lacivert)}.cm{font-size:12px}'
+ '.okc{color:#b85a1c;font-size:19px}.olc{font-size:12px;line-height:17px;text-align:center}.h .sk>div{justify-content:center}')

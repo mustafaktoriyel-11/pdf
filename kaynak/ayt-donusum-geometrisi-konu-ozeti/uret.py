@@ -1,10 +1,10 @@
-"""AYT Dönüşüm Geometrisi konu özeti üreticisi. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Dönüşüm Geometrisi konu özeti üreticisi. Yeni düzen: sayfa başına bir konu. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os,sys,math
 D=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(D,'..','geo-akis'))
 from sekil import *
 
 S=math.sqrt;dist=math.dist
-MAVI,TUR,YES=CA,CC,CB
+MAVI,TUR,YES='#2456c8',CC,CB
 DOLU,DOLG='#fde0c2','#dfe7ff'
 # ---------- donusumler (math koordinati: y yukari) ----------
 def otele(p,a,b):return (p[0]+a,p[1]+b)
@@ -80,6 +80,9 @@ def yan(*a):return f'<div style="display:flex;gap:8px;align-items:center">{"".jo
 def dizi(ogeler,n):
     s=''.join(f'<div class="dz"><b class="dt">{t}</b>{f}<div class="df">{m}</div></div>' for t,f,m in ogeler)
     return f'<div class="dizi" style="grid-template-columns:repeat({len(ogeler)},minmax(0,1fr))">{s}</div><div class="dn">{n}</div>'
+
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'));sys.dont_write_bytecode=True
+from e_ortak import H1,ht,kutu,bitir
 
 # ---------- 1. Oteleme ----------
 T=[(-4,1),(-1,1),(-4,3)];a,b=5,1;T2=[otele(p,a,b) for p in T]
@@ -313,30 +316,56 @@ B7=kutu(7,'Bileşke Dönüşüm ve En Kısa Yol',top7,
  +H1('Örnek 2: P, x ekseninde<br>en az |PA| + |PB| = ?',o72,'A′(0, −2)<br>|A′B| = √(6² + 8²) = 10')
  +ht((h7(0),h7(1)),'En az yol<br>= |AB|','En az yol<br>= <b>|A′B|</b>'))
 
-# ---------- 8. Sik tuzaklar ----------
-f=lambda x:2*x
-for x in(-1,0,2):es((x+3,2*x),(x+3,2*((x+3)-3)))
-d=Dz(-2,6,-2,5,15,o=(7,8)).dogru(2,0).t((4.5,4.3),'d: y = 2x',0,0,TUR).ok((1,2),(4,2)).t((2.5,2),'3',0,-9)
-t1=d.svg(8,10)
-A=(4,1);A2=dsim(A,1,1,0);assert es(A2,(-1,-4))
-d=Dz(-5,5,-5,5,12).dogru(-1,0,YES,1.8,'5 3').nk(A).t(A,'A(4, 1)',2,-11,TUR).t((-2,4.3),'y = −x',0,0,YES,10.5)
-t2=d.svg(12,10)
-A=(3,1);A2=don(A,90);assert es(A2,(-1,3)) and es(don(A,-90),(1,-3))
-d=Dz(-4,4,-1,4,17).seg((0,0),A,TUR,2).nk(A).t(A,'A(3, 1)',4,-11,TUR).yay((0,0),(1.5,.5),90).t((.5,1.8),'90°',5,-4,YES)
-t3=d.svg()
-A=(0,5);A2=dsim(A,1,-2,0);H=ara(A,A2,.5);assert es(A2,(4,-3)) and es(H,(2,1))
-d=Dz(-2,6,-4,6,10.5,o=(7,9)).dogru(.5,0,YES,1.8).nk(A).t(A,'A(0, 5)',28,-3,TUR).t((5,2.5),'x − 2y = 0',-6,-12,YES,10.5)
-t4=d.svg(8,14)
-B8=kutu(8,'Sık Tuzaklar','',tz('d, 3 birim sağa: yeni denklem?',t1,'y = 2(x + 3)','y = 2(x − 3)<br><b>y = 2x − 6</b>')
- +tz('A’nın y = −x’e göre simetriği?',t2,'(1, 4)','(−y, −x)<br><b>(−1, −4)</b>')
- +tz('A, O etrafında 90° döndürülürse?',t3,'(1, −3)','saatin tersine<br><b>(−1, 3)</b>')
- +tz('A’nın doğruya göre simetriği?',t4,'(2, 1)','(2, 1) dikme ayağı<br><b>A′(4, −3)</b>'),'iki')
+# ---------- yeni duzen: kural, neden, sen dene, sik hata ----------
+# cevap denetimi
+assert es(otele((2,-3),4,5),(6,2)) and 3*(0-2)+2+4==0
+assert es(dsim((-3,7),0,1,0),(-3,-7)) and es(dsim((2,5),1,-1,0),(5,2)) and es(dsim((2,-3),1,0,0),(-2,-3))
+for x in(0,2,5): q=dsim((x,2*x-4),1,-1,0); assert abs(q[1]-(q[0]/2+2))<1e-9
+assert es(nsim((1,2),(4,0)),(7,-2)) and es(dsim((5,3),1,0,-2),(-1,3))
+for x in(0,1,3): q=nsim((x,2*x+1),(1,2)); assert abs(q[1]-(2*q[0]-1))<1e-9
+assert es(dsim((3,0),1,-1,0),(0,3)) and es(dsim((2,1),1,1,0),(-1,-2)) and es(dsim((0,5),2,-1,0),(4,3))
+assert es(don((3,4),180),(-3,-4)) and es(don((5,2),90),(-2,5)) and es(don((5,1),270,(2,1)),(2,-2))
+assert es(dsim(otele((1,2),0,0),0,1,0),(1,-2)) and es(dsim(don((4,1),180),1,0,0),(4,-1)) and abs(dist((1,-3),(5,5))-4*S(5))<1e-9
 
-H=ozet_sayfa('Dönüşüm Geometrisi','ayt-donusum-geometrisi-konu-ozeti',
- 'Öteleme&nbsp;• Simetri&nbsp;• Dönme&nbsp;• Grafik dönüşümleri&nbsp;• Bileşke ve en kısa yol&nbsp;• Sık tuzaklar',
- '<b>Önce bir noktanın nereye gittiğini bul.</b> Şekil de denklem de aynı kurala uyar.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-H=H.replace('TYT Geometri','AYT Geometri')
-H=H.replace('</style></head>','.k .b{font-size:15px}.k .o{font-size:14px;line-height:21px}.ust1{gap:6px}.h .y{text-align:center}.h .et{line-height:15px}'
- '.dizi{display:grid;padding:8px 4px 0}.dz{text-align:center;display:flex;flex-direction:column}.dz+.dz{border-left:1px solid var(--kenar)}.dt{color:var(--lacivert);font-size:12.5px}.dz svg{margin:auto}.df{font-size:13px;font-weight:700;line-height:17px;text-align:center}.dn{text-align:center;font-size:11.5px;padding:7px 0 8px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+E=[
+('<b>Öteleme</b>, şekli döndürmeden ve ters çevirmeden kaydırmaktır.',
+ 'Yeni eğrideki (x, y) noktası eskiden (x − a, y − b) idi; eski denklemi o nokta sağladığı için x − a ve y − b yazarsın.',
+ [('A(2, −3) noktası 4 birim sağa, 5 birim yukarı ötelenirse hangi nokta olur?','(6, 2)'),('y = x² parabolü 2 birim sola, 1 birim aşağı ötelenirse denklemi ne olur?','y = (x + 2)² − 1'),
+  ('y = 3x + k doğrusu 2 birim sağa, 4 birim yukarı ötelenince orijinden geçiyor. k kaçtır?','2')],
+ [('y = 2x doğrusu 3 birim sağa ötelenirse?','Sağa a birim ötelemede x yerine x − a yazılır.','y = 2(x+3)','y = 2(x−3)')]),
+('Eksene, orijine ya da y = ±x doğrusuna göre simetride koordinatlar <b>yer veya işaret</b> değiştirir.',
+ 'Simetri ekseni, nokta ile görüntüsünü birleştiren parçanın orta dikmesidir; bu yüzden uzaklık korunur, yalnız yön ters döner.',
+ [('(−3, 7) noktasının x eksenine göre simetriği nedir?','(−3, −7)'),('(2, 5) noktasının y = x doğrusuna göre simetriği nedir?','(5, 2)'),
+  ('y = 2x − 4 doğrusunun y = x doğrusuna göre simetriğinin denklemi nedir?','y = x/2 + 2')],
+ [('x eksenine göre simetri hangisidir?','x eksenine göre yansımada apsis aynı kalır.','(−x, y)','(x, −y)'),
+  ('A(4, 1)’in y = −x’e göre simetriği?','y = −x için hem yer hem işaret değişir.','(1, 4)','(−1, −4)')]),
+('Noktaya göre simetride merkez, x = a ve y = b simetrisinde ise doğru <b>tam ortada</b> kalır.',
+ 'Orta nokta bağıntısı: (x + x′) / 2 = a olduğundan x′ = 2a − x çıkar.',
+ [('A(1, 2) noktasının P(4, 0) noktasına göre simetriği nedir?','(7, −2)'),('(5, 3) noktasının x = 2 doğrusuna göre simetriği nedir?','(−1, 3)'),
+  ('y = 2x + 1 doğrusunun P(1, 2) noktasına göre simetriğinin denklemi nedir?','y = 2x − 1')],
+ [('P(a, b)’ye göre simetri hangisidir?','P, [AA′]’nün orta noktasıdır.','(a−x, b−y)','(2a−x, 2b−y)')]),
+('Eğik bir doğruya göre simetride [AA′] doğruya <b>diktir</b> ve orta noktası doğrunun üstündedir.',
+ 'Doğru ayna gibidir: görüntü aynaya en kısa yoldan, yani dik doğrultuda, aynı uzaklıkta oluşur.',
+ [('A(3, 0) noktasının y = x doğrusuna göre simetriği nedir?','(0, 3)'),('A(2, 1) noktasının y = −x doğrusuna göre simetriği nedir?','(−1, −2)'),
+  ('A(0, 5) noktasının 2x − y = 0 doğrusuna göre simetriği nedir?','(4, 3)')],
+ [('A’nın görüntüsü doğruya göre nerede oluşur?','Eğik doğruda görüntü tam altta değil, dik doğrultudadır.','tam altında','dik yönde'),
+  ('A(0, 5)’in x − 2y = 0’a göre simetriği?','(2, 1) yalnız dikme ayağıdır; aynı yolu bir daha git.','(2, 1)','(4, −3)')]),
+('<b>Dönmede</b> her noktanın merkeze uzaklığı aynı kalır; yalnız açısı α kadar artar.',
+ 'Döndürme, eksenleri de birlikte döndürmek gibidir: (x, 0) → x(cos α, sin α), (0, y) → y(−sin α, cos α); ikisini toplarsın.',
+ [('(3, 4) noktası orijin etrafında 180° döndürülürse ne olur?','(−3, −4)'),('(5, 2) noktası orijin etrafında 90° döndürülürse ne olur?','(−2, 5)'),
+  ('A(5, 1) noktası P(2, 1) etrafında 270° döndürülürse ne olur?','(2, −2)')],
+ [('Merkez P iken doğrudan (−y, x) yazılır mı?','(−y, x) yalnız merkez orijinken geçerlidir.','yazılır','önce taşı'),
+  ('A(3, 1), O etrafında 90° döndürülürse?','Artı yön saat yönünün tersidir.','(1, −3)','(−1, 3)')]),
+('Grafiği dönüştürmek, üstündeki <b>her noktayı</b> aynı kurala göre taşımaktır.',
+ 'f(x − a) yazınca eski değer, x a kadar büyüyünce elde edilir; bu yüzden grafik sağa kayar.',
+ [('f(x) = x² grafiği 3 birim sağa, 2 birim yukarı ötelenirse kural ne olur?','(x − 3)² + 2'),('f grafiği (2, 5)’ten geçiyorsa y = f(−x) hangi noktadan geçer?','(−2, 5)'),
+  ('f’nin tepe noktası (1, 4) ise g(x) = −f(x − 2) + 1 fonksiyonunun tepe noktası nedir?','(3, −3)')],
+ [('y = f(−x) neye göre simetridir?','Değişen x’in işaretidir; nokta y ekseninin öbür yanına geçer.','x ekseni','y ekseni')]),
+('<b>Bileşke dönüşümde</b> adımlar sırayla uygulanır. <b>En kısa yol</b> için noktalardan birini yansıtırsın.',
+ 'P eksen üzerindeyken |PA| = |PA′| olur; A′, P ve B doğrusal olunca toplam en küçüktür.',
+ [('(1, 2) noktası x eksenine göre yansıtılıp 3 birim sağa ötelenirse ne olur?','(4, −2)'),('(4, 1) noktası O etrafında 180° döndürülüp y eksenine göre yansıtılırsa ne olur?','(4, −1)'),
+  ('A(1, 3), B(5, 5) ve P x ekseni üzerinde ise |PA| + |PB| en az kaçtır?','4√5')],
+ [('A ve B doğrunun aynı tarafında; en az |PA|+|PB|?','|AB| yolu doğruya uğramaz; A’yı yansıt.','|AB|','|A′B|')]),
+]
+bitir(D,'ayt-donusum-geometrisi-konu-ozeti','Dönüşüm Geometrisi',
+ ['Öteleme','Simetri','Dönme','Grafik dönüşümleri','Bileşke ve en kısa yol'],[B1,B2,B3,B4,B5,B6,B7],E)

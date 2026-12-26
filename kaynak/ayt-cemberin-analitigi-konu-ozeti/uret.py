@@ -1,4 +1,4 @@
-"""AYT Çemberin Analitiği konu özeti üreticisi. Kullanım: python3 uret.py  ->  konu-ozeti.html
+"""AYT Çemberin Analitiği konu özeti üreticisi. Yeni düzen: sayfa başına bir konu. Kullanım: python3 uret.py  ->  konu-ozeti.html
 Şekillerdeki her yazı, çizgi/çember/nokta/yazı çakışması hesaplanarak yerleştirilir; boş yer yoksa hata verir."""
 import os,sys,math,re
 from PIL import ImageFont
@@ -6,7 +6,7 @@ D=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(D,'.
 from sekil import *
 
 S=math.sqrt;dist=math.dist
-MAVI,TUR,YES=CA,CC,CB
+MAVI,TUR,YES='#2456c8',CC,CB
 GRI,EKS='#6f665e','#8a8178'
 def es(a,b):assert abs(a-b)<1e-9,(a,b);return True
 def uz_dogru(p,A,B,C):return abs(A*p[0]+B*p[1]+C)/math.hypot(A,B)
@@ -94,9 +94,13 @@ def dizi(og,n):
     s=''.join(f'<div class="dz"><b class="dt">{t}</b>{f}<div class="df">{m}</div></div>' for t,f,m in og)
     return f'<div class="dizi">{s}</div><div class="dn">{n}</div>'
 def H(t,s,y):return hu(t,s,f'<span>{y}</span>')
-M_='#1e3fd8'
+M_='#2456c8'
 def mavi(x):return f'<span style="color:{M_}">{x}</span>'
 def hata(a,fa,b,fb):return ht((fa,fb),a,b)
+
+sys.path.insert(0,os.path.join(D,'..','ayt-analitik-geometri-konu-ozeti'));sys.dont_write_bytecode=True
+from e_ortak import H1,ht,kutu,bitir
+H=H1
 
 # ========== 1. Cember denklemi ==========
 olcek(0.88)
@@ -295,32 +299,54 @@ B7=kutu(7,'Kiriş Uzunluğu',ust(f7,'Merkezden inen dikme kirişi ortalar',mavi(
  +H('Örnek 2: P(2, 1)’den geçen<br>en kısa kiriş? (x² + y² = 9)',o72,'OP² = 5<br>|AB| = 2 · √(9 − 5) = 4')
  +hata('|AB| =<br>√(r² − d²)',h7(0),'|AB| =<br>2 · √(r² − d²)',h7(1)))
 
-# ========== 8. Sik tuzaklar ==========
-olcek(0.69)
-M=(-3,2);d=Dz(-8,4,-3,7,15).cem(M,4).nk(M,TUR)
-t1=d.svg()
-M=(1,0);d=Dz(-3.2,5.4,-3.8,3.8,22,O=False).cem(M,3).seg(M,(1,3),YES,2.4).nk(M,TUR)
-d.t(M,'M(1, 0)',TUR,11,(5,13)).t((1,1.5),'r',YES,13,(11,0))
-t2=d.svg()
-M=(-2,3);r=S(16+36)/2;es(r*r,13);es(4+9,13)
-d=Dz(-6.6,3,-2,7.6,16,O=True).cem(M,r).nk(M,TUR)
-t3=d.svg()
-M,r=(0,0),5;P=(13,0);T=(25/13,60/13);es(dist(M,T),5);es(dist(P,T),12)
-d=Dz(-5.6,14,-5.6,6.2,13.5,False).cem(M,r).seg(M,P,GRI,1.4,'4 3').seg(M,T,TUR,2.2).seg(T,P,M_,2.6).dik(T,M,P).nk(M,TUR).nk(P,M_).nk(T)
-d.t(M,'M',TUR,12,(-10,7)).t(P,'P',M_,12,(8,-9)).t(T,'T',KOY,12,(0,-13)).t(ara(M,T,.5),'5',TUR,12,(-10,-3)).t((6.5,0),'13',GRI,12,(0,12))
-t4=d.svg()
-B8=kutu(8,'Sık Tuzaklar','',tz('(x + 3)² + (y − 2)² = 16<br>Merkez?',t1,'M(3, −2)','işaretler değişir<br><b>M(−3, 2)</b>')
- +tz('(x − 1)² + y² = 9<br>Yarıçap?',t2,'r = 9','sağ taraf r²<br><b>r = 3</b>')
- +tz('x² + y² + 4x − 6y = 0<br>Merkez?',t3,'(4, −6) ya da (2, −3)','(−D/2, −E/2)<br><b>M(−2, 3)</b>')
- +tz('r = 5, PM = 13<br>|PT| = ?',t4,'13 − 5 = 8','√(13² − 5²)<br><b>= 12</b>'),'iki')
+# ---------- yeni duzen: kural, neden, sen dene, sik hata ----------
+# cevap denetimi
+assert dist((-1,2),(5,10))==10 and ((-1+5)/2,(2+10)/2)==(2,6)
+es(S(4+1+4),3);es(S(9+4-(-12)),5);es((2-1)**2+(1-1)**2,1);es((2-5)**2+(1-5)**2,25)
+es((8-4)**2+9,25);es(dist((6,8),(0,0))+3,13);assert len([k for k in range(-20,21) if 4+k*k<13])==5
+es(uz_dogru((1,2),3,4,4),3);es(uz_dogru((1,0),3,-4,12),3);assert len([k for k in range(-50,51) if abs(k)/5<2])==19
+es(3*5+2,17);es((5-2)**2+(2-1)**2,10);es((2-1)*3+(5-2)*(-1),0);es(S(100-36),8);es(S(100-64),6);es(2*S(25-10),2*S(15))
 
-H_=ozet_sayfa('Çemberin Analitiği','ayt-cemberin-analitigi-konu-ozeti',
- 'Çember denklemi&nbsp;• Genel denklem&nbsp;• Eksenler&nbsp;• Nokta&nbsp;• Doğru&nbsp;• Teğet ve normal&nbsp;• Kiriş&nbsp;• Sık tuzaklar',
- '<b>Önce merkezi ve yarıçapı bul.</b> Her soru bu ikisiyle çözülür.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]])
-H_=H_.replace('TYT Geometri','AYT Geometri')
-H_=H_.replace('</style></head>','.k .b{font-size:15.5px}.k .o{font-size:15px;line-height:23px}.ust1,.bk .ust1{gap:10px;padding:10px 12px 10px 8px}.gn .bk .ust1{padding-top:10px;padding-bottom:10px}'
- '.kutu:not(.bk) .h{padding-top:4px;padding-bottom:4px}.kutu:not(.bk) .ust1{padding-top:6px;padding-bottom:6px}.kutu:not(.bk) .h .y{min-height:36px}'
- '.h .y{text-align:center;line-height:17px}.h .et{line-height:15px}.gn .bk .h{padding-top:9px;padding-bottom:10px}'
- '.dizi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:9px 4px 0}.dz{text-align:center;display:flex;flex-direction:column}.dz+.dz{border-left:1px solid var(--kenar)}.dt{color:var(--lacivert);font-size:13px}.dz svg{margin:auto}.df{font-size:14px;font-weight:700;text-align:center}.dn{text-align:center;font-size:12px;line-height:18px;padding:8px 0 10px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H_)
+E=[
+('Çember, düzlemde bir <b>merkeze</b> eşit uzaklıktaki noktaların kümesidir; bu uzaklık <b>yarıçaptır</b>.',
+ 'Denklem, P ile M arasındaki uzaklık formülünün karesi alınmış hâlidir: |PM| = r.',
+ [('Merkezi orijin, yarıçapı 5 olan çemberin denklemi nedir?','x² + y² = 25'),('(x − 2)² + (y + 1)² = 49 çemberinin yarıçapı kaçtır?','7'),
+  ('Bir çapının uçları A(−1, 2) ve B(5, 10) olan çemberin denklemi nedir?','(x − 2)² + (y − 6)² = 25')],
+ [('Çapı [AB] olan çemberde r nedir?','Yarıçap çapın yarısıdır.','|AB|','|AB| / 2')]),
+('Parantezleri açılmış denklemden <b>merkez ve yarıçapı</b> katsayılardan okursun.',
+ 'Denklemi x ve y için tam kareye tamamlarsan (x + D/2)² + (y + E/2)² = (D² + E² − 4F) / 4 olur.',
+ [('x² + y² − 4x + 2y − 4 = 0 çemberinin yarıçapı kaçtır?','3'),('x² + y² + 8x − 6y = 0 çemberinin merkezi nedir?','(−4, 3)'),
+  ('x² + y² − 6x + 4y + k = 0 çemberinin yarıçapı 5 ise k kaçtır?','−12')],
+ [('2x² + 2y² − 8x = 0 çemberinin merkezi?','x² ve y²’nin katsayısı 1 olmalı: önce 2’ye böl.','(4, 0)','(2, 0)'),
+  ('(x + 3)² + (y − 2)² = 16 çemberinin merkezi?','Parantezdeki işaretler değişir.','(3, −2)','(−3, 2)'),
+  ('x² + y² + 4x − 6y = 0 çemberinin merkezi?','Merkez (−D/2, −E/2): yarıya böl, işaret değiştir.','(4, −6)','(−2, 3)'),
+  ('(x − 1)² + y² = 9 çemberinin yarıçapı?','Sağ taraf r²’dir.','9','3')]),
+('Eksene <b>teğet</b> çemberde merkezin o eksene uzaklığı yarıçapa eşittir.',
+ 'Teğet noktasına giden yarıçap eksene diktir; merkezden x eksenine dik uzaklık |b|, y eksenine |a|’dır.',
+ [('M(−2, 5) merkezli, x eksenine teğet çemberin yarıçapı kaçtır?','5'),('(x − 3)² + (y − 4)² = 25 çemberinin y ekseninden ayırdığı kiriş kaç birimdir?','8'),
+  ('İki eksene teğet ve A(2, 1)’den geçen çemberlerin yarıçapları toplamı kaçtır?','6')],
+ [('M(a, b) merkezli çember y eksenine teğetse r?','y eksenine uzaklığı apsis verir.','|b|','|a|')]),
+('Bir noktanın yerini anlamak için <b>merkeze uzaklığını</b> yarıçapla karşılaştır.',
+ 'Merkez, nokta ve çember üzerindeki en yakın nokta aynı doğrudadır; bu yüzden yarıçap uzaklıktan çıkarılır veya eklenir.',
+ [('P(1, 1) noktası x² + y² = 4 çemberinin neresindedir?','içinde'),('P(6, 8) noktasının x² + y² = 9 çemberine en uzak uzaklığı kaçtır?','13'),
+  ('P(2, k), x² + y² = 13 çemberinin iç bölgesindeyse k kaç farklı tam sayı olabilir?','5')],
+ [('P içerideyse çembere en yakın uzaklık?','Uzaklık negatif olamaz; büyük olan r’dir.','PM − r','r − PM')]),
+('Doğrunun çemberi kaç noktada kestiğini <b>merkezin doğruya uzaklığı</b> belirler.',
+ 'Merkezden doğruya en kısa yol d’dir. Bu bile r’den uzunsa doğrunun hiçbir noktası çembere ulaşamaz.',
+ [('x = 5 doğrusunun x² + y² = 25 çemberine göre durumu nedir?','teğet'),('(x − 1)² + (y − 2)² = 9 merkezinin 3x + 4y + 4 = 0 doğrusuna uzaklığı kaçtır?','3'),
+  ('3x + 4y + k = 0 doğrusu x² + y² = 4 çemberini iki noktada kesiyorsa k kaç farklı tam sayı olabilir?','19')],
+ [('d uzaklığı nereden ölçülür?','Formülde orijin değil, çemberin merkezi yazılır.','orijinden','merkezden')]),
+('<b>Teğet</b> çembere bir noktada dokunur ve o noktadaki yarıçapa diktir.',
+ 'Teğet üzerindeki diğer noktalar çemberin dışındadır; merkeze en yakın nokta T olduğundan MT dikmedir.',
+ [('x² + y² = 25 çemberine T(3, 4) noktasında çizilen teğetin denklemi nedir?','3x + 4y = 25'),('Yarıçapı 6 olan çemberin merkezine 10 birim uzaktaki noktadan çizilen teğet parçası kaç birimdir?','8'),
+  ('(x − 2)² + (y − 1)² = 10 çemberine T(5, 2)’de çizilen teğet y eksenini hangi ordinatta keser?','17')],
+ [('Teğetin eğimi nedir?','Teğet MT’ye diktir.','m<sub>MT</sub>','−1 / m<sub>MT</sub>'),
+  ('r = 5, PM = 13 ise |PT|?','PMT dik üçgendir; çıkarma değil Pisagor yapılır.','8','12')]),
+('<b>Kiriş</b>, çemberin iki noktasını birleştirir; merkezden inilen dikme onu iki eş parçaya böler.',
+ 'MAB ikizkenar üçgendir (MA = MB = r), tabana inen yükseklik tabanı ortalar; sonrası Pisagor’dur.',
+ [('r = 5 ve merkezin kirişe uzaklığı 3 ise kiriş kaç birimdir?','8'),('r = 10 ve kiriş 16 birim ise merkezin kirişe uzaklığı kaçtır?','6'),
+  ('x² + y² = 25 çemberinde P(3, 1)’den geçen en kısa kiriş kaç birimdir?','2√15')],
+ [('Kiriş uzunluğu hangisi?','√(r² − d²) yarım kiriştir.','√(r²−d²)','2√(r²−d²)')]),
+]
+bitir(D,'ayt-cemberin-analitigi-konu-ozeti','Çemberin Analitiği',
+ ['Çember denklemi','Genel denklem','Eksenler','Nokta ve çember','Doğru ve çember','Teğet ve normal','Kiriş'],[B1,B2,B3,B4,B5,B6,B7],E)

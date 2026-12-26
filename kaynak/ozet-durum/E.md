@@ -4,11 +4,11 @@ Durum: [ ] bekliyor · [g] gönderildi, onay bekliyor · [x] yüklendi. Kalınan
 Bu dosyayı yalnız Sohbet E değiştirir.
 
 ## Grup 1
-- [ ] Analitik Geometri (`ayt-analitik-geometri-konu-ozeti`, şu an 4 sayfa)
-- [ ] Dönüşüm Geometrisi (`ayt-donusum-geometrisi-konu-ozeti`, şu an 4 sayfa)
-- [ ] Çemberin Analitiği (`ayt-cemberin-analitigi-konu-ozeti`, şu an 4 sayfa)
-- [ ] Dörtgenler (`ayt-dortgenler-konu-ozeti`, şu an 4 sayfa)
-- [ ] Katı Cisimler (`ayt-kati-cisimler-konu-ozeti`, şu an 4 sayfa)
+- [g] Analitik Geometri (`ayt-analitik-geometri-konu-ozeti`, şu an 4 sayfa)
+- [g] Dönüşüm Geometrisi (`ayt-donusum-geometrisi-konu-ozeti`, şu an 4 sayfa)
+- [g] Çemberin Analitiği (`ayt-cemberin-analitigi-konu-ozeti`, şu an 4 sayfa)
+- [g] Dörtgenler (`ayt-dortgenler-konu-ozeti`, şu an 4 sayfa)
+- [g] Katı Cisimler (`ayt-kati-cisimler-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 2
 - [ ] Çember ve Daire (`ayt-cember-ve-daire-konu-ozeti`, şu an 4 sayfa)

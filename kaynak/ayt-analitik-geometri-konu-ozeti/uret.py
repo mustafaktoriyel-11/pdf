@@ -1,4 +1,4 @@
-"""Analitik Geometri (nokta ve doğru) konu özeti üreticisi. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""Analitik Geometri (nokta ve doğru) konu özeti üreticisi. Yeni düzen: sayfa başına bir konu. Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os,sys,math
 D=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(D,'..','geo-akis'))
 from sekil import *
@@ -51,6 +51,10 @@ def aciy(m,r,a0,a1,c_=CC):
     p=(m[0]+r*math.cos(math.radians(a0)),m[1]-r*math.sin(math.radians(a0)));q=(m[0]+r*math.cos(math.radians(a1)),m[1]-r*math.sin(math.radians(a1)))
     return f'<path d="M{p[0]:.1f} {p[1]:.1f} A{r} {r} 0 0 0 {q[0]:.1f} {q[1]:.1f}" fill="none" stroke="{c_}" stroke-width="2"/>'
 def der(m):return math.degrees(math.atan(m))%180
+
+sys.path.insert(0,D);sys.dont_write_bytecode=True
+from e_ortak import H1,ht,kutu,bitir
+from math import isclose, sqrt
 
 # ---------- 1. Nokta ve uzaklik ----------
 g=Duz(19,-3,3,-2.6,2.6,O=False,pad=(8,8,10,6))
@@ -282,32 +286,57 @@ B7=kutu(7,'Alan',ustu(yan(g1,g2,8),'Üç köşeden veya eksen kesenlerinden alan
  H1('Örnek 1: ABC üçgeninin alanı?',o71,'½ |1·(−4) + 7·5 + 3·(−1)|<br>= 14')+H1('Örnek 2: Boyalı alan?',o72,'a = −10 , b = 4<br>|−10 · 4| / 2 = 20')
  +ht((h7(0),h7(1)),'a &lt; 0 ise<br>alan = a · b / 2','Mutlak değer:<br><b>|a · b| / 2</b>'))
 
-# ---------- 8. Sik tuzaklar ----------
-A,B=(1,2),(5,10);assert egim(A,B)==2
-g=Duz(11,-1.4,9,-1.4,11.4,w=280)
-g.l(A,B,Y,2);g.n(A);g.n(B);g.t(A,'A(1, 2)',22,6);g.t(B,'B(5, 10)',31,0)
-t1=g.svg()
-g=Duz(27,-1.4,4.6,-1,3.4,w=280)
-g.l((-1.2,2.8),(4.2,-.8),Y,2);g.xs(3);g.t((0,2),'2',8,-7,z=10);g.n((3,0));g.n((0,2))
-t2=g.svg()
-assert abs(-8-2)/5==2 and (6/2,8/2,4/2)==(3,4,2)
-g=Duz(23,-3,5.4,-1.8,3.4,w=280,O=False)
-g.l((-1.2,2.9),(4.8,-1.6),CA,2);g.l((-2.8,1.6),(1.73,-1.8),CB,2)
-g.t((2,.5),'3x + 4y − 8 = 0',44,-9,CA,10.5);g.t((-1,.25),'6x + 8y + 4 = 0',-44,13,CB,10.5)
-t3=g.svg()
-A,B,P=(1,1),(11,6),(5,3);assert egim(A,P)==egim(A,B) and dist(A,P)/dist(P,B)==dist((0,0),(2,0))/3
-g=Duz(16,-1,12.8,-1.4,7.4,w=280)
-g.l(A,B,Y,2);g.n(A);g.n(B);g.n(P);g.t(A,'A(1, 1)',16,10);g.t(B,'B(11, 6)',-6,-12);g.t(P,'P',-2,-12,CA,12,'Serif')
-t4=g.svg()
-B8=kutu(8,'Sık Tuzaklar','',tz('AB doğrusunun eğimi?',t1,'m = Δx / Δy = 1/2','m = Δy / Δx<br><b>= 8 / 4 = 2</b>')
- +tz('2x + 3y − 6 = 0’ın eğimi?',t2,'m = a / b = 2/3','m = −a / b<br><b>= −2/3</b>')
- +tz('Paralel doğrular arası uzaklık?',t3,'|−8 − 4| / 5<br>= 12/5','Önce 2’ye böl:<br>3x + 4y + 2 = 0<br><b>|−8 − 2| / 5 = 2</b>')
- +tz('|AP| / |PB| = 2/3, P’nin apsisi?',t4,'1 + 10 · 2/3<br>= 23/3','|AP| / |AB| = 2/5<br><b>1 + 10 · 2/5 = 5</b>'),'iki')
+# ---------- yeni duzen: kural, neden, sen dene, sik hata ----------
+# cevap denetimi
+assert dist((1,2),(4,6))==5 and dist((3,0),(1,4))==dist((3,0),(7,2))
+assert ((1+4+7)/3,(2+0+7)/3)==(4,3) and (1+7-5,1+6-2)==(3,5)
+assert egim((2,1),(5,10))==3 and isclose(math.tan(math.radians(120)),-sqrt(3)) and egim((1,2),(3,6))==egim((3,6),(6,12))
+assert 3*1-1==2 and 2*6+3*0-12==0 and -2*1+8==6 and -2*3+8==2 and isclose(dist((4,0),(0,8)),4*sqrt(5))
+assert all(F(a,3)==F(2,a+1) for a in (2,-3))
+assert F(abs(-10),5)==2 and F(abs(5-(-10)),10)==F(3,2) and abs(4*2-3*F(19,3)+1)/5==2
+alan=lambda A,B,C: abs(A[0]*(B[1]-C[1])+B[0]*(C[1]-A[1])+C[0]*(A[1]-B[1]))/2
+assert alan((0,0),(4,0),(1,5))==10 and alan((1,1),(5,3),(3,7))==10 and alan((1,1),(5,3),(23,7))==10
 
-H=ozet_sayfa('Analitik Geometri','ayt-analitik-geometri-konu-ozeti',
- 'Nokta ve uzaklık&nbsp;• Bölen nokta&nbsp;• Eğim&nbsp;• Doğru denklemi&nbsp;• İki&nbsp;doğru&nbsp;• Uzaklık&nbsp;• Alan&nbsp;• Sık tuzaklar',
- '<b>Noktaları düzleme yerleştir, şekli çiz.</b> Sonra eğime ve dik üçgene bak.',
- [[B1,B2],[B3,B4],[B5,B6],[B7,B8]]).replace('TYT Geometri','AYT Geometri')
-H=H.replace('</style></head>','.k .b{font-size:15.5px}.k .o{font-size:14px;line-height:21px}.kck{font-size:11.5px}.ust1{gap:6px}.h .y{text-align:center}'
- '.dizi{display:grid;padding:8px 4px 0}.dz{text-align:center;display:flex;flex-direction:column}.dz+.dz{border-left:1px solid var(--kenar)}.dt{color:var(--lacivert);font-size:12.5px}.dz svg{margin:auto}.df{font-size:12.5px;font-weight:700;white-space:nowrap}.dn{text-align:center;font-size:11.5px;padding:7px 0 8px}</style></head>')
-open(os.path.join(D,'konu-ozeti.html'),'w',encoding='utf-8').write(H)
+E=[
+('Analitik düzlemde her nokta <b>(x, y)</b> sıralı ikilisidir. İki nokta arasındaki uzaklığı yatay ve düşey farklardan bulursun.',
+ '[AB] bir dik üçgenin hipotenüsüdür; dik kenarları Δx ve Δy’dir. Formül Pisagor’dan başka bir şey değildir.',
+ [('A(1, 2) ve B(4, 6) ise |AB| kaçtır?','5'),('P(−7, 3) noktasının x eksenine uzaklığı kaç birimdir?','3'),
+  ('x ekseni üzerindeki P noktası A(1, 4) ve B(7, 2) noktalarına eşit uzaklıktaysa P’nin apsisi kaçtır?','3')],
+ [('P(a, b) noktasının x eksenine uzaklığı nedir?','x eksenine uzaklık düşey ölçülür, onu ordinat verir.','|a|','|b|')]),
+('Bir doğru parçasını bölen noktayı bulurken x’leri ve y’leri <b>ayrı ayrı</b> işlersin.',
+ 'Bölen nokta doğru üzerinde hangi oranda ilerlerse, x ve y farklarında da aynı oranda ilerler (Thales).',
+ [('A(2, −1) ile B(6, 5) noktalarının orta noktası nedir?','(4, 2)'),('A(1, 2), B(4, 0), C(7, 7) üçgeninin ağırlık merkezi nedir?','(4, 3)'),
+  ('A(1, 1), B(5, 2), C(7, 6) veriliyor. ABCD paralelkenarında D köşesi nedir?','(3, 5)')],
+ [('Paralelkenarda köşe bağıntısı hangisidir?','Köşegenler birbirini ortalar; karşı köşeler toplanır.','A+B=C+D','A+C=B+D'),
+  ('|AP| / |PB| = 2/3, A(1, 1), B(11, 6) ise P’nin apsisi?','Parça : parça oranını parça : bütün oranına çevir: |AP| / |AB| = 2/5.','23/3','5')]),
+('<b>Eğim</b>, doğrunun dikliğidir: x bir birim artınca y’nin ne kadar değiştiğini söyler.',
+ 'Δy / Δx oranı, eğim üçgeninde karşı dik kenar / komşu dik kenardır; bu da tan α’dır.',
+ [('A(2, 1) ve B(5, 10) noktalarından geçen doğrunun eğimi kaçtır?','3'),('x ekseniyle pozitif yönde 120° açı yapan doğrunun eğimi kaçtır?','−√3'),
+  ('A(1, 2), B(3, k), C(6, 12) noktaları doğrusal ise k kaçtır?','6')],
+ [('Eğim açısı α hangi açıdır?','α, x ekseninin pozitif yönünden saat yönünün tersine ölçülür.','negatif yönle','pozitif yönle'),
+  ('A(1, 2), B(5, 10) ise AB’nin eğimi?','Payda x farkı, pay y farkıdır: m = Δy / Δx.','1/2','2')]),
+('Bir doğruyu yazmak için <b>bir nokta ve eğim</b> (ya da iki nokta) yeter.',
+ 'Doğrunun her noktası, verilen noktayla aynı eğimi verir: (y − y₁) / (x − x₁) = m. İçler dışlar yapınca denklem çıkar.',
+ [('A(1, 2) noktasından geçen ve eğimi 3 olan doğrunun denklemi nedir?','y = 3x − 1'),('2x + 3y − 12 = 0 doğrusu x eksenini hangi apsiste keser?','6'),
+  ('(1, 6) ve (3, 2) noktalarından geçen doğrunun eksenleri kestiği iki nokta arası kaç birimdir?','4√5')],
+ [('x = 3 doğrusu nasıl bir doğrudur?','x sabit, y her değeri alır.','yatay','düşey'),
+  ('2x + 3y − 6 = 0 doğrusunun eğimi?','y’yi yalnız bırak: y = −(2/3)x + 2.','2/3','−2/3')]),
+('İki doğrunun durumunu önce <b>eğimlerine</b> bakarak anlarsın.',
+ 'Paralel doğrular x eksenine aynı açıyı yapar, eğimleri eşittir. Dik doğruda açı 90° artar: tan(α + 90°) = −1 / tan α.',
+ [('y = 2x + 1 doğrusuna paralel bir doğrunun eğimi kaçtır?','2'),('y = 3x − 2 doğrusuna dik bir doğrunun eğimi kaçtır?','−1/3'),
+  ('ax + 2y − 5 = 0 ile 3x + (a + 1)y + 1 = 0 paralel ise a’nın alabileceği değerlerin toplamı kaçtır?','−1')],
+ [('Dik iki doğrunun eğimleri için hangisi doğru?','İşaret değişir ve sayı ters çevrilir.','m₂ = −m₁','m₁ · m₂ = −1')]),
+('Bir noktanın doğruya uzaklığı, doğruya indirilen <b>dikmenin</b> boyudur.',
+ 'Noktadan doğruya giden yolların en kısası diktir. Paydadaki √(a² + b²), denklemin kaç katla yazıldığını dengeler.',
+ [('Orijinin 3x + 4y − 10 = 0 doğrusuna uzaklığı kaçtır?','2'),('6x + 8y + 5 = 0 ile 3x + 4y − 5 = 0 doğruları arası kaç birimdir?','3/2'),
+  ('P(2, k) noktasının 4x − 3y + 1 = 0 doğrusuna uzaklığı 2 ve k &gt; 0 ise k kaçtır?','19/3')],
+ [('Noktadan doğruya uzaklık nasıl ölçülür?','Düşey uzunluk, doğru eğikse uzaklıktan büyüktür.','düşey','dik'),
+  ('3x+4y−8=0 ile 6x+8y+4=0 arası?','Önce katsayıları eşitle: 3x + 4y + 2 = 0.','12/5','2')]),
+('Köşeleri bilinen üçgenin alanını <b>koordinatlardan</b> doğrudan hesaplarsın.',
+ 'Formül, üçgeni çevreleyen dikdörtgenden köşedeki dik üçgenleri çıkarmanın kısa yazılışıdır. Mutlak değer, köşe sırasından gelen eksi işaretini siler.',
+ [('Eksenleri 6 ve 4 noktalarında kesen doğrunun eksenlerle oluşturduğu üçgenin alanı kaçtır?','12'),('O(0, 0), A(4, 0), B(1, 5) üçgeninin alanı kaçtır?','10'),
+  ('A(1, 1), B(5, 3), C(k, 7) üçgeninin alanı 10 ise k’nin alabileceği değerlerin toplamı kaçtır?','26')],
+ [('Eksen kesenleri a ve b, a &lt; 0 ise alan?','Alan negatif olamaz.','a · b / 2','|a · b| / 2')]),
+]
+bitir(D,'ayt-analitik-geometri-konu-ozeti','Analitik Geometri',
+ ['Nokta ve uzaklık','Bölen nokta','Eğim','Doğru denklemi','İki doğru','Uzaklık','Alan'],[B1,B2,B3,B4,B5,B6,B7],E)
