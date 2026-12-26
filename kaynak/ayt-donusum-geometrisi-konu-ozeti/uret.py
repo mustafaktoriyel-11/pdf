@@ -367,5 +367,14 @@ E=[
   ('A(1, 3), B(5, 5) ve P x ekseni üzerinde ise |PA| + |PB| en az kaçtır?','4√5')],
  [('A ve B doğrunun aynı tarafında; en az |PA|+|PB|?','|AB| yolu doğruya uğramaz; A’yı yansıt.','|AB|','|A′B|')]),
 ]
+# ---------- sen dene sekilleri ----------
+SK={}
+d=Dz(-1,8,-4,4,9).nk((2,-3)).nk((6,2),MAVI).seg((2,-3),(6,-3),YES,1.4,'4 3').seg((6,-3),(6,2),YES,1.4,'4 3').t((2,-3),'A(2, −3)',-22,0,TUR,10).t((4,-3),'4',0,-7,YES,10).t((6,-.5),'5',8,0,YES,10).t((6,2),'A′',11,-4,MAVI);SK[1,1]=d.svg(8,14)
+d=Dz(-2,6,-5,5,9).dogru(1,0,YES,1.6,'5 3').dogru(2,-4).t((4.4,4.4),'y = x',17,6,YES,10).t((0,-4),'y = 2x − 4',30,3,TUR,10);SK[2,3]=d.svg(8,22)
+d=Dz(-1,8,-4,4,9).nk((1,2)).nk((4,0),YES).t((1,2),'A(1, 2)',2,-9,TUR,10).t((4,0),'P(4, 0)',8,-9,YES,10);SK[3,1]=d.svg(8,14)
+d=Dz(-2,6,-1,6,11,o=(7,9)).dogru(2,0,YES,1.8).nk((0,5)).t((0,5),'A(0, 5)',-25,0,TUR,10).t((2.6,5.2),'2x − y = 0',30,6,YES,10);SK[4,3]=d.svg(30,44)
+d=Dz(-1,7,-3,3,12).seg((2,1),(5,1),TUR,1.8).nk((5,1)).nk((2,1),YES).yay((2,1),(3.4,1),270).t((5,1),'A(5, 1)',2,-10,TUR,10).t((2,1),'P(2, 1)',20,12,YES,10).t((1.2,-.8),'270°',-14,4,YES,10);SK[5,3]=d.svg(8,14)
+d=Dz(-2,4,-1,5,11).egri(lambda x:4-(x-1)**2,-1,3).nk((1,4)).t((1,4),'(1, 4)',21,-2,TUR,10).t((3,0),'f',9,-6,TUR,11);SK[6,3]=d.svg(8,14)
+d=Dz(-1,7,-1,6,11).nk((1,3)).nk((5,5)).seg((1,3),(2.4,0),TUR,1.8,'5 3').seg((2.4,0),(5,5),TUR,1.8,'5 3').nk((2.4,0),YES).t((1,3),'A(1, 3)',4,-10,TUR,10).t((5,5),'B(5, 5)',-6,-10,TUR,10).t((2.4,0),'P',7,9,YES,10);SK[7,3]=d.svg(8,14)
 bitir(D,'ayt-donusum-geometrisi-konu-ozeti','Dönüşüm Geometrisi',
- ['Öteleme','Simetri','Dönme','Grafik dönüşümleri','Bileşke ve en kısa yol'],[B1,B2,B3,B4,B5,B6,B7],E)
+ ['Öteleme','Simetri','Dönme','Grafik dönüşümleri','Bileşke ve en kısa yol'],[B1,B2,B3,B4,B5,B6,B7],E,sekiller=SK)

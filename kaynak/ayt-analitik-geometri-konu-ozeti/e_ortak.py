@@ -27,7 +27,21 @@ def hata2(*satir):
     return h.replace('Sık hata</b>', 'Sık hata</b>', 1)
 
 
-def bitir(klasor, pid, konu, altlar, konular, ekler, ek_css=''):
+def denemeler(soru_cevap, sekil):
+    """ozet_yeni.denemeler gibi; sekil = {soru no: svg} olanlarda şekil işlem alanının sağında durur."""
+    h = Y.denemeler(*soru_cevap)
+    kutular = h.split('İşlem alanın</span>')
+    assert len(kutular) == 4
+    out = kutular[0]
+    for i in (1, 2, 3):
+        out += 'İşlem alanın</span>'
+        if i in sekil:
+            out += f'<div class="ds">{sekil[i]}</div>'
+        out += kutular[i]
+    return out
+
+
+def bitir(klasor, pid, konu, altlar, konular, ekler, ek_css='', sekiller={}):
     """konular: kutu() çıktıları; ekler: her konu için (kural, neden, denemeler, hatalar)."""
     assert len(konular) == len(ekler)
     kutular = []
@@ -35,7 +49,7 @@ def bitir(klasor, pid, konu, altlar, konular, ekler, ek_css=''):
         kutular.append(
             f'<div class="kutu"><div class="bas">{i}. {ad}</div><div class="ic">'
             f'<div class="ust-k"><div class="kural">{kural}</div><div class="eski">{ust}</div>{Y.neden(ned)}</div>'
-            f'<div class="iki">{hucre}</div>{Y.denemeler(*dene)}{hata2(*hatalar)}</div></div>')
+            f'<div class="iki">{hucre}</div>{denemeler(dene, {q: s for (k, q), s in sekiller.items() if k == i})}{hata2(*hatalar)}</div></div>')
     Y.yaz_ozet(klasor, pid, konu, altlar, kutular, sinav='AYT', geometri=True)
     yol = os.path.join(klasor, 'konu-ozeti.html')
     h = open(yol, encoding='utf-8').read()
@@ -49,6 +63,7 @@ def bitir(klasor, pid, konu, altlar, konular, ekler, ek_css=''):
            '.dn{text-align:center;font-size:12px;padding-top:5px}.kck{font-size:11.5px}'
            '.h{align-items:stretch;text-align:center}.h .et{text-align:left}.h p{font-weight:700;margin:0 0 3px}.h .sk{margin:auto 0;font-size:12px}'
            '.h .sk svg{display:block;margin:0 auto}.h .y{margin-top:4px;font-size:13px;line-height:18px}'
+           'div:has(>.ds){flex:1 0 auto!important;min-height:auto!important}.ds{align-self:flex-end;margin:-14px 14px 2px 0}.ds svg{display:block;width:auto;height:auto;max-height:96px}.sayfa:first-child .h .sk svg{max-height:100px;width:auto;height:auto}.sayfa:first-child .eski svg{max-height:104px;width:auto;height:auto}.sayfa:first-child .ds svg{max-height:72px}.ikili svg{max-height:118px;width:auto;height:auto}'
            '.hata+.hata{border-top:1px dashed #efc4c4}') + ek_css
     h = h.replace('</style>', css + '</style>', 1)
     open(yol, 'w', encoding='utf-8').write(h)

@@ -307,6 +307,23 @@ E=[
   ('|AB| = 6, |AD| = 10 dikdörtgeninde D, AE boyunca katlanınca [BC]’ye geliyor (E ∈ [DC]). |DE| kaçtır?','10/3')],
  [('Katlamada |EF| hangi uzunluğa eşittir?','F, D’nin görüntüsüdür.','|EC|','|ED|')]),
 ]
+# ---------- sen dene sekilleri ----------
+SK={}
+def sv(P,o,pay=15):return kutuk(P,o,pay,pay,pay,pay)
+P=capraz(62,70,34,44,150,.8);A,B,C_,E_=P
+SK[1,3]=sv(P,cok(P,ACIK[0])+ln(A,C_,CA,1.8)+ln(B,E_,CB,1.8)+yayc((0,0),C_,E_,11)+yaz((13,-15),'150°',CC,10)+yaz((-20,11),'e = 8',CA,10.5)+yaz((E_[0]-27,E_[1]+1),'f = ?',CB,10.5)+ad(P,'ABCD',9))
+P=K([(-5,0),(0,-3),(5,0),(0,4)],12);M_o=ortalar(P);A,B,C_,E_=P
+SK[2,3]=sv(P,cok(P)+cok(M_o,ACIK[1],CB,2)+ln(A,C_,CA,1.3,'5 3')+ln(B,E_,CA,1.3,'5 3')+ln(M_o[0],M_o[2],CC,2.2)+da((0,0),C_,E_,6)+yaz((-33,-8),'10',CA,10.5)+yaz((9,19),'24',CA,10.5)+ad(P,'ABCD',9))
+P=pk(104,74,60,1);A,B,C_,E_=P
+SK[3,3]=sv(P,cok(P,ACIK[0])+yayc(A,B,E_,15)+aciyazi(A,B,E_,'α',26,CC,12)+dis(A,B,'8',mer(P))+dis(A,E_,'6',mer(P))+ad(P,'ABCD',9),20)
+P=pk(70,108,60,1);A,B,C_,E_=P
+SK[4,1]=sv(P,cok(P,ACIK[0])+yayc(A,B,E_,13)+aciyazi(A,B,E_,'60°',25,CC,10)+ln(B,E_,CA,2)+dis(A,B,'5',mer(P))+dis(A,E_,'8',mer(P))+yaz(ara(B,E_,.5),'   e',CA,12),20)
+P=yam(150,66,70,26);A,B,C_,E_=P;Mo,No=orta_kos(P)
+SK[5,3]=sv(P,govde(P,1.8)+ln(Mo,No,CA,2.6)+nk(Mo,No)+yaz((ara(Mo,No,.5)[0],Mo[1]-9),'3',CA,11)+ad(P,'ABCD',9),18)
+P=kare(92);A,B,C_,E_=P;M2=ara(B,C_,.5);H2=ayak_(B,A,M2) if False else ara(A,M2,.8)
+SK[6,3]=sv(P,cok(P,ACIK[0])+ln(A,M2,CA,2)+ln(B,H2,CB,2)+da(H2,A,B,7)+nk(H2)+ad(P,'ABCD',9)+yaz((M2[0],11),'M',KOY,11)+yaz((-10,-46),'10')+yaz((ara(B,H2,.5)[0]-3,ara(B,H2,.5)[1]-8),'?',CB,12),18)
+A,B,C_,E_,P5,F5=K([(0,0),(6,0),(6,10),(0,10),(10/3,10),(6,8)],10.5)
+SK[7,3]=sv([A,B,C_,E_],cok([A,F5,P5],ACIK[0],'none',0)+ln(A,E_,GR,1.3,'5 3')+ln(E_,P5,GR,1.3,'5 3')+ln(A,B,Y,2)+ln(B,C_,Y,2)+ln(C_,P5,Y,2)+ln(P5,A,CA,2)+ln(A,F5,CC,2)+ln(P5,F5,CC,2)+ad([A,B,C_,E_],'ABCD',9)+yaz((P5[0],P5[1]-9),'E',KOY,10.5)+yaz((F5[0]+9,F5[1]),'F',KOY,10.5)+yaz((31,11),'6')+yaz((-11,-52),'10')+yaz((17,-116),'?',CA,12),18)
 bitir(D,'ayt-dortgenler-konu-ozeti','Dörtgenler',
  ['Köşegenle alan','Orta nokta dörtgeni','Paralelkenar','Yamuk','Kare','Katlama'],[B1,B2,B3,B4,B5,B6,B7],E,
- '.ikili{display:grid;grid-template-columns:1fr 1fr}.ikili>div{text-align:center}.ikili>div+div{border-left:1px solid var(--kenar)}.ikili .df{font-size:13px;font-weight:700;line-height:20px}.ikili svg{max-width:100%}')
+ '.ikili{display:grid;grid-template-columns:1fr 1fr}.ikili>div{text-align:center}.ikili>div+div{border-left:1px solid var(--kenar)}.ikili .df{font-size:13px;font-weight:700;line-height:20px}.ikili svg{max-width:100%}',sekiller=SK)

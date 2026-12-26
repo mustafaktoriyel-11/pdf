@@ -338,5 +338,18 @@ E=[
   ('A(1, 1), B(5, 3), C(k, 7) üçgeninin alanı 10 ise k’nin alabileceği değerlerin toplamı kaçtır?','26')],
  [('Eksen kesenleri a ve b, a &lt; 0 ise alan?','Alan negatif olamaz.','a · b / 2','|a · b| / 2')]),
 ]
+# ---------- sen dene sekilleri ----------
+def sd(u,x0,x1,y0,y1,**k):return Duz(u,x0,x1,y0,y1,pad=(16,16,10,8),**k)
+SK={}
+g=sd(12,-.6,5.4,-.6,6.8);g.l((1,2),(4,6),CA,2.4);g.iz((1,2),'1','2');g.iz((4,6),'4','6');g.n((1,2),'A',-9,-3);g.n((4,6),'B',9,-3);g.t((2.5,4),'?',-9,-4,CC,13);SK[1,1]=g.svg()
+g=sd(12,-.6,8.6,-.6,7);P4=[(1,1),(5,2),(7,6),(3,5)];g.o+=cok([g.p(*p) for p in P4],'none',Y,1.8)
+for p,s_,dx,dy in zip(P4,('A(1, 1)','B(5, 2)','C(7, 6)','D = ?'),(14,16,0,-4),(9,8,-9,-9)):g.n(p);g.t(p,s_,dx,dy,z=10)
+SK[2,3]=g.svg()
+g=sd(12,-4,4,-1,6);g.l((2.6,-.6),(-.9,5.46),CA,2.4);g.o+=aciy(g.p(2.25,0),12,0,120);g.t((2.25,0),'120°',17,-17,CC,11);SK[3,2]=g.svg()
+g=sd(9,-1,7,-1,9.4);g.l((-.4,8.8),(4.5,-1),Y,2);g.l((0,8),(4,0),CA,3);g.n((1,6),'(1, 6)',17,-4);g.n((3,2),'(3, 2)',17,-4);g.n((0,8));g.n((4,0));SK[4,3]=g.svg()
+g=sd(13,-2,4.6,-2.4,3.6,O=False);g.l((-.1,-2.3),(1.8,3.4),CA,2.4);g.l((-2,1.67),(4.4,-.47),CB,2.4,'6 4');g.o+=da(g.p(.8,.4),g.p(1.8,3.4),g.p(4.4,-.8),7);g.pad=(16,56,14,8);g.t((1.8,3.4),'y = 3x − 2',31,3,CA,10.5);g.t((4.4,-.47),'?',8,0,CB,13);SK[5,2]=g.svg()
+g=sd(1,-10,90,-10,70,eksen=False);g.l((0,40),(70,0),CA,2.2);g.l((14,66),(92,21.4),CB,2.2);P0=(35,20);g.l(P0,ayak(P0,-4,-7,0) if False else (49.6,45.6),CC,2);g.o+=da(g.p(35,20),g.p(70,0),g.p(49.6,45.6),6);g.t((42,33),'?',9,2,CC,13)
+g.pad=(20,30,18,14);g.t((14,12),'3x + 4y − 5 = 0',0,4,CA,9.5);g.t((62,62),'6x + 8y + 5 = 0',0,0,CB,9.5);SK[6,2]=g.svg()
+g=sd(14,-1,5.6,-.8,5.8);g.o+=cok([g.p(0,0),g.p(4,0),g.p(1,5)],'#fde9d6',Y,2);g.n((4,0),'A(4, 0)',6,11);g.n((1,5),'B(1, 5)',24,-3);SK[7,2]=g.svg()
 bitir(D,'ayt-analitik-geometri-konu-ozeti','Analitik Geometri',
- ['Nokta ve uzaklık','Bölen nokta','Eğim','Doğru denklemi','İki doğru','Uzaklık','Alan'],[B1,B2,B3,B4,B5,B6,B7],E)
+ ['Nokta ve uzaklık','Bölen nokta','Eğim','Doğru denklemi','İki doğru','Uzaklık','Alan'],[B1,B2,B3,B4,B5,B6,B7],E,sekiller=SK)

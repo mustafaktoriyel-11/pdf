@@ -348,5 +348,20 @@ E=[
   ('x² + y² = 25 çemberinde P(3, 1)’den geçen en kısa kiriş kaç birimdir?','2√15')],
  [('Kiriş uzunluğu hangisi?','√(r² − d²) yarım kiriştir.','√(r²−d²)','2√(r²−d²)')]),
 ]
+# ---------- sen dene sekilleri ----------
+SK={}
+olcek(1)
+d=Dz(-5,5,-5,5,9,False).cem((0,0),4).seg((-2.4,-3.2),(2.4,3.2),M_,2.4).nk((0,0),TUR,3).nk((-2.4,-3.2),M_).nk((2.4,3.2),M_)
+d.t((-2.4,-3.2),'A(−1, 2)',M_,10,(-27,4)).t((2.4,3.2),'B(5, 10)',M_,10,(27,-4));SK[1,3]=d.svg(8)
+d=Dz(-2,9,-1.6,10,8).cem((3,4),5).seg((0,0),(0,8),M_,3).nk((3,4),TUR).nk((0,0),M_).nk((0,8),M_)
+d.t((3,4),'M(3, 4)',TUR,10,(6,-10)).t((0,4),'?',M_,13,(-9,-6));SK[3,2]=d.svg(8)
+d=Dz(-6,12,-6,10,7.5,O=False).cem((0,0),3).seg((-1.8,-2.4),(6,8),GRI,1.4,'4 3').nk((0,0),TUR,3).nk((6,8),M_).nk((-1.8,-2.4),YES)
+d.t((6,8),'P(6, 8)',M_,10,(26,0)).t((2.6,3.5),'?',YES,13,(10,4));SK[4,2]=d.svg(8)
+d=Dz(-6,6,-3,3.6,15).cem((0,0),2).seg((-1.2,2.9),(2.9,-.175),M_,2.2).nk((0,0),TUR,3)
+SK[5,3]=d.svg(8)
+d=Dz(-3.6,11,-3.6,3.6,11,False).cem((0,0),3).seg((0,0),(5,0),GRI,1.4,'4 3').seg((0,0),(1.8,2.4),TUR,2).seg((1.8,2.4),(5,0),M_,2.6).dik((1.8,2.4),(0,0),(5,0),7).nk((0,0),TUR,3).nk((5,0),M_).nk((1.8,2.4))
+d.t((2.5,0),'10',GRI,10.5,(0,10)).t((.9,1.2),'6',TUR,11,(-9,-3)).t((3.4,1.2),'?',M_,13,(8,-7)).t((5,0),'P',M_,11,(10,0));SK[6,2]=d.svg(10)
+d=Dz(-6,6,-6,6,7.6,False).cem((0,0),5).seg((-4,-3),(4,-3),M_,2.6).seg((0,0),(0,-3),YES,2).seg((0,0),(4,-3),TUR,2).dik((0,-3),(0,0),(4,-3),6).nk((0,0),TUR,3).nk((-4,-3)).nk((4,-3))
+d.t((0,-1.5),'3',YES,11,(-9,0)).t((2,-1.5),'5',TUR,11,(6,-8)).t((0,-3),'?',M_,13,(-14,11));SK[7,1]=d.svg(8)
 bitir(D,'ayt-cemberin-analitigi-konu-ozeti','Çemberin Analitiği',
- ['Çember denklemi','Genel denklem','Eksenler','Nokta ve çember','Doğru ve çember','Teğet ve normal','Kiriş'],[B1,B2,B3,B4,B5,B6,B7],E)
+ ['Çember denklemi','Genel denklem','Eksenler','Nokta ve çember','Doğru ve çember','Teğet ve normal','Kiriş'],[B1,B2,B3,B4,B5,B6,B7],E,sekiller=SK)

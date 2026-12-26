@@ -505,9 +505,19 @@ E=[
   ('R = 4, H = 12 olan konide yüksekliği 3 olan iç silindirin hacmi kaçtır?','27π')],
  [('Koni içindeki silindirde hangi oran doğru?','Benzer küçük üçgen silindirin üstündedir; yüksekliği H − y’dir.','x/R = y/H','x/R = (H−y)/H')]),
 ]
+# ---------- sen dene sekilleri ----------
+SK={}
+t,V,P=kup_kesit(17,4,buyut(alti,4),True);kdis(t,P,3,2,'4',orta(P));SK[1,3]=t.svg()
+t=T();V,F=kup(3);P=[pr(v,23) for v in V];K3=V[7];N=[V[4],V[6],V[3]];t.cok([pr(p,23) for p in N],DOLU,CC,2);cokyuz(t,V,F,23,dol=False,w=1.6);t.nk(pr(K3,23));kdis(t,P,3,2,'6',orta(P));yazi(t,pr(K3,23),'K',-10,-3);SK[2,3]=t.svg()
+t,V,P,O=dortyuz(27,3,hs='?',as_='6');bos_yaz(t,ara(P[3],O,.6),'?',CC);SK[3,1]=t.svg()
+t,V,P,G=kpir(10,8,2,4,hs='4');q=ara(pr((0,0,0),10),pr((0,4,0),10),.5);bos_yaz(t,q,'4',CC);kdis(t,P,3,2,'8',G,d=11);kdis(t,P,4,5,'2',G,d=10);SK[4,3]=t.svg()
+k=17;top,bot,P_=(0,-5*k),(0,0),(2.4*k,-1.8*k);eq(dist(P_,bot),3*k);eq(dist(P_,top),4*k)
+t=T();t.cok([bot,P_,top],DOLU,CC,2);eksen(t,0,-5*k-18,8);Gm=(.8*k,-2.3*k);dis(t,top,P_,'4',G=Gm);dis(t,P_,bot,'3',G=Gm);yazi(t,(0,-2.5*k),'5',-10,0);SK[5,3]=t.svg()
+t,V,P,O=dortyuz(29,3,as_='4√6');gm=pr((0,dortyuz_v(3)[2]/4,0),29);cizgi(t,gm,O,CC,2.6);t.nk(gm).nk(O);bos_yaz(t,ara(gm,O,.5),'?',CC);SK[6,3]=t.svg()
+t,x=koni_sil(8.5,4,12,3,'','12','3','4');SK[7,3]=t.svg()
 bitir(D,'ayt-kati-cisimler-konu-ozeti','Katı Cisimler',
  ['Kesit','Uzaklık ve açı','Dörtyüzlü','Kesik cisim','Dönel cisim','İç ve dış küre'],[B1,B2,B3,B4,B5,B6,B7],E,
  '.ustk{display:flex;flex-direction:column;align-items:center}.pn{display:flex;flex-direction:column;align-items:center;text-align:center}.pn svg{margin:0 auto}'
  '.pa{font-size:12px;color:var(--lacivert);font-weight:700;margin-top:5px}.pf{font-size:13.5px;font-weight:700;line-height:18px;margin-top:2px}'
  '.alt2{display:flex;gap:18px;align-items:baseline;justify-content:center;margin-top:7px}.fm{font-size:13px;font-weight:700;color:var(--lacivert)}.cm{font-size:12px}'
- '.okc{color:#b85a1c;font-size:19px}.olc{font-size:12px;line-height:17px;text-align:center}.h .sk>div{justify-content:center}')
+ '.sayfa:first-child .pn svg{max-height:66px;width:auto;height:auto}.sayfa:first-child .ds svg{max-height:66px}.okc{color:#b85a1c;font-size:19px}.olc{font-size:12px;line-height:17px;text-align:center}.h .sk>div{justify-content:center}',sekiller=SK)
