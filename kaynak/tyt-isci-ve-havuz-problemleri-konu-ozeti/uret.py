@@ -45,7 +45,7 @@ K=lambda t:f'<div class="kural">{t}</div>'
 
 
 # ===== yeni düzen: sayfa başına bir konu (kaynak/DEVIR-OZET-YENILEME.md) =====
-import sys, itertools
+import sys, itertools, re
 from fractions import Fraction as Q
 sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
 import ayt_ozet as A
@@ -166,6 +166,18 @@ if 8 not in KUTU:
     while d.count('</div>') > d.count('<div'):
         d = d[:d.rfind('</div>')]
     KUTU[8] = ('Sık Tuzaklar', 'Bu dört tuzağa sınavda çok düşülür; ✗ yanlış, ✓ doğru.', d, '', '', None)
+# Problem özetleri yeşil temalıdır (ortak dosyalara dokunmadan, yalnız bu özet için)
+RENK.clear()
+YESIL_CSS = """<style>:root{--lacivert:#0f5c3a;--mavi:#1b8a5a;--mavi-k:#0c4a2f;--mavi-a:#1fa463;--zemin:#fbfffd;--kenar:#c3e4d3;--mz1:#eef8f2;--mz2:#dcf1e6;--sol:#2f6b4f}
+.baslik-kutusu{background:linear-gradient(135deg,#fcfffd,#e9f6ef)}.bolum .t{color:#c9f2dc}.formul{border-color:#b4ddc8}
+.ust-k .tb td,.ust-k .tb th,.tb td,.tb th{border-color:#c3e4d3}</style>"""
+def yesile(klasor):
+    yol = os.path.join(klasor, 'konu-ozeti.html')
+    h = open(yol, encoding='utf-8').read()
+    h = h.replace('</style></head>', '</style>' + YESIL_CSS + '</head>')
+    h = re.sub(r'<meta name="ust-yazi" content="([^"]*)">', lambda m: f'<meta name="ust-yazi" content="<span style=\'color:#0f5c3a\'>{m.group(1)}</span>">', h)
+    open(yol, 'w', encoding='utf-8').write(h)
+
 def sayfa(n, neden, dene, nedeni='', on=''):
     ad, kural, ust, o1, o2, h = KUTU[n]
     alt = YN.denemeler(*dene)
@@ -234,3 +246,4 @@ sayfa(8, 'Her şeyi aynı birime çevirip “birim zamanda ne yapılıyor?” di
 ]
 S[0] = EKCSS + S[0]
 YN.yaz_ozet(D, PID, 'İşçi ve Havuz Problemleri', ['İş ve zaman', 'Birlikte çalışma', 'Sonradan katılma ve ayrılma', 'Sırayla çalışma', 'Hız oranı', 'İşçi × gün × saat', 'Havuz', 'Sık tuzaklar'], S)
+yesile(D)
