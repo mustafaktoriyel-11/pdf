@@ -584,9 +584,41 @@ for _j in (1, 2):
 
 MANTIK = [M1, M2, M3, M4, M5, M6, M7, M8]
 AYT_ = [A1, A2, A3, A4, A5, A6, A7, A8]
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
+
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+B8 = (B8[0], 'Teğet Eğriler', 'Teğet eğrilerde değme noktasında hem değerler hem eğimler eşittir.') + tuple(B8[3:])
+KUTULAR = [B1, B2, B3, B4, B5, B6, B7, B8]
+_U = {1: B1[3], 2: B2[3], 3: formul('f′(x) = m', 'Paralel: m = m<sub>d</sub>', 'Dik: m · m<sub>d</sub> = −1', 'Doğru–parabol teğet: Δ = 0'),
+      4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: formul('f(a) = g(a) ve f′(a) = g′(a)', '(f²)′ = 2f · f′')}
+_P = [
+    tahta('f(x) = x², x = 3’teki teğet', ('f(3) = 9', 'nokta'), ('f′(x) = 2x, f′(3) = 6', 'eğim'), ('y − 9 = 6(x − 3)', 'nokta–eğim'), ('y = 6x − 9', 'teğet')),
+    tahta('f(x) = x², x = 1’deki normal', ('nokta (1, 1)', ''), ('teğet eğimi f′(1) = 2', ''), (f"normal eğimi −{kesir(1, 2)}", 'çarpımları −1'), (f"y − 1 = −{kesir(1, 2)}(x − 1)", 'normal')),
+    tahta('y = x² − 4x’in y = 2x’e paralel teğeti', ('2x − 4 = 2', 'f′(x) = m'), ('x = 3, y = −3', 'değme noktası'), ('y + 3 = 2(x − 3)', ''), ('y = 2x − 9', 'teğet')),
+    tahta('f(x) = x³ − 3x', ('f′(x) = 3x² − 3 = 0', 'x = −1, x = 1'), ('x &lt; −1: f′ &gt; 0', 'artan'), ('−1 &lt; x &lt; 1: f′ &lt; 0', 'azalan'), ('x &gt; 1: f′ &gt; 0', 'artan')),
+    tahta('Aynı fonksiyon: f(x) = x³ − 3x', ('x = −1: f′ + → −', 'yerel maks.'), ('f(−1) = 2', 'maks. değeri'), ('x = 1: f′ − → +', 'yerel min.'), ('f(1) = −2', 'min. değeri')),
+    tahta('f′ grafiğine bakarken', ('f′ eksenin üstünde', 'f artan'), ('f′ eksenin altında', 'f azalan'), ('f′ ekseni keser', 'ekstremum var'), ('f′ eksene değip döner', 'ekstremum yok')),
+    tahta('f(x) = x² − 6x + 9', ('f′(x) = 2x − 6 = 0', 'yatay teğet'), ('x = 3', ''), ('f(3) = 0', 'eğri x eksenine teğet')),
+    tahta('y = x² ile y = 2x − 1, x = 1', ('1 = 2 · 1 − 1 = 1', 'değerler eşit'), ('2x → 2 ve 2', 'eğimler eşit'), ('x = 1’de teğetler', '')),
+]
+MANTIK = [tsayfa(i + 1, KUTULAR[i], EK[i][0], _P[i], _U[i + 1]) for i in range(8)]
+
 SAYFALAR = []
 for i in range(8):
     SAYFALAR += [MANTIK[i], soru_sayfa(i, KUTULAR[i], AYT_[i], GRAFIK6 if i == 5 else '')]
 yaz(D, PID, 'Türev 2', 'Türev 2 – Konu Özeti',
-    ['Teğet', 'Normal', 'Eğimi verilen teğet', 'Artan–azalan', 'Yerel ekstremum', 'f′ grafiği', 'Yatay teğetler', 'Teğet eğriler, en dik nokta'],
+    ['Teğet', 'Normal', 'Eğimi verilen teğet', 'Artan–azalan', 'Yerel ekstremum', 'f′ grafiği', 'Yatay teğetler', 'Teğet eğriler'],
     '', 'TÜREV 2', [[s] for s in SAYFALAR])

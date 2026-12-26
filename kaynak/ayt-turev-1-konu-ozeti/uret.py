@@ -652,6 +652,38 @@ A8 = ayt('iki parabol', f"f(x) = {parcali(('x² + ax + b', 'x &lt; 2'), ('6x −
 
 MANTIK = [M1, M2, M3, M4, M5, M6, M7, M8]
 ORNEK_AYT = [A1, A2, A3, A4, A5, A6, A7, A8]
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
+
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+_U = {1: B1[3],
+      2: formul(f"Ortalama = {kesir('s(b) − s(a)', 'b − a')}", 'Hız: v(t) = s′(t)', 'İvme: a(t) = v′(t)'),
+      3: B3[3], 4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: formul('1) g(a) = k(a)', '2) g′(a) = k′(a)')}
+_P = [
+    tahta('f(x) = x², x = 1’de türev', (f"f′(1) = {lim('h→0')} {kesir('f(1+h) − f(1)', 'h')}", 'tanımı yaz'), (f"= {lim('h→0')} {kesir('2h + h²', 'h')}", 'yerine koy'), (f"= {lim('h→0')} (2 + h)", 'h ile sadeleştir'), ('= 2', 'teğetin eğimi')),
+    tahta('s(t) = t² + 2t (m), t saniye', (f"{kesir('s(3) − s(1)', '3 − 1')} = {kesir('15 − 3', '2')} = 6 m/s", '[1, 3] ortalama hız'), ('v(t) = s′(t) = 2t + 2', 'anlık hız'), ('v(1) = 4 m/s', 't = 1 anında'), ('a(t) = v′(t) = 2 m/s²', 'ivme')),
+    tahta('Terim terim türet', ('f(x) = 3x⁴ − 2x² + 5x − 7', ''), ('f′(x) = 12x³ − 4x + 5', 'üs öne iner, 1 azalır'), (f"g(x) = {kok('x')} = x<sup>1/2</sup>", 'kökü üslü yaz'), (f"g′(x) = {kesir(1, '2' + kok('x'))}", '')),
+    tahta('Örnekle', ('[x² · (x + 1)]′', 'çarpım'), ('= 2x(x + 1) + x² · 1 = 3x² + 2x', 'birinciyi türet + ikinciyi türet'), (f"[{kesir('x', 'x + 1')}]′", 'bölüm'), (f"= {kesir('1 · (x + 1) − x · 1', '(x + 1)²')} = {kesir(1, '(x + 1)²')}", 'sıra önemli: eksi var')),
+    tahta('f(x) = (2x + 1)³', ('dış: ( )³, iç: 2x + 1', 'ayır'), ('f′(x) = 3(2x + 1)² · 2', 'dışın türevi · için türevi'), ('= 6(2x + 1)²', 'düzenle')),
+    tahta('Grafikten türev okuma', ('f′(a) = teğetin eğimi', 'eğri'), ('f′(a) = o parçanın eğimi', 'doğru parçası'), ('tepe ve çukurda f′ = 0', 'teğet yatay'), ('köşede türev yok', 'iki farklı eğim')),
+    tahta('f(x) = |x − 2|, x = 2', ('soldan: f(x) = 2 − x, eğim −1', ''), ('sağdan: f(x) = x − 2, eğim 1', ''), ('−1 ≠ 1', 'x = 2’de türev yok'), ('f sürekli', 'süreklilik yetmez')),
+    tahta('g(x) = x² (x ≤ 1), k(x) = 2x − 1 (x &gt; 1)', ('g(1) = 1, k(1) = 1', 'sürekli'), ('g′(1) = 2, k′(1) = 2', 'eğimler eşit'), ('x = 1’de türevli', 'iki şart da sağlandı')),
+]
+_bs = (B1, B2, B3, B4, B5, B6, B7, B8)
+MANTIK = [tsayfa(i + 1, _bs[i], EK[i][0], _P[i], _U[i + 1]) for i in range(8)]
+
 SAYFALAR = []
 for i, (parca, m, a) in enumerate(zip(KUTULAR, MANTIK, ORNEK_AYT)):
     SAYFALAR += [m, soru_sayfa(i, parca, a)]

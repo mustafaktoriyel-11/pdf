@@ -621,9 +621,63 @@ A8 = ayt('fiyat adede bağlı', 'x ürünün tanesi (120 − 2x) TL’den satıl
 
 MANTIK = [M1, M2, M3, M4, M5, M6, M7, M8]
 AYT_ = [A1, A2, A3, A4, A5, A6, A7, A8]
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
+
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+# ikinci türev, çukurluk ve büküm programda yok: çıkarıldı
+def _ornek2(b, no, ad, kural, o1, o2):
+    return (no, ad, kural, b[3], o1, o2, b[6])
+
+
+_b6 = (B6[0], 'f ve f′ İlişkisi', 'f′ işaret değiştirirse f’de ekstremum olur.', B6[3],
+       ornek(1, 'f′(x) = x² − 6x ise f’nin azalan olduğu aralıkta kaç x tam sayısı vardır?', ['x² − 6x &lt; 0: 0 &lt; x &lt; 6', '1, 2, 3, 4, 5'], '5'), B6[5], B6[6])
+_b8 = (B8[0], 'Ekonomi Problemleri', 'Kâr = gelir − maliyet; en büyük ya da en küçük değer için türevi sıfırla.', B8[3],
+       ornek(1, 'x ürünün toplam maliyeti x² + 10x + 400 TL’dir. Birim maliyet en az kaç TL olur?', [f"C(x)/x = x + 10 + {kesir(400, 'x')}", f"1 − {kesir(400, 'x²')} = 0, x = 20"], '50 TL'), B8[5], B8[6])
+assert 20 + 10 + 400 / 20 == 50
+_sec = [(B1, 0), (B2, 1), (B3, 2), (_b6, 5), (B7, 6), (_b8, 7)]
+_ek = [EK[i] for _, i in _sec]
+_ek[3] = ('f′, f’nin eğimini verir: artı ise f artar, eksi ise azalır.', _ek[3][1],
+          [_ek[3][2][0], ('f′(x) = x² − 4x ise f’nin yerel maksimum apsisi kaçtır?', '0'), ('f′(x) = x² − 6x + 5 ise f’nin azalan olduğu aralıkta kaç tam sayı vardır?', '3')])
+_ek[5] = ('Kârı tek değişkenli fonksiyon yazınca en büyük değeri türevin sıfır olduğu yerde aranır.', _ek[5][1],
+          [('x ürünün geliri 80x − x² TL’dir. Gelir en çok kaç TL olur?', '1600 TL')] + list(_ek[5][2][1:]))
+_f = lambda x: -x ** 3 / 3 + 2 * x * x + 1
+assert yakin(_f(0) + _f(4), 38 / 3)
+_a6 = ayt('f′’den f’ye', 'f′(x) = −x² + 4x ve f(0) = 1 ise f’nin yerel minimum ve yerel maksimum değerlerinin toplamı kaçtır?',
+          (f"f(x) = −{kesir('x³', 3)} + 2x² + 1", 'f′ = 0: x = 0 (min), x = 4 (maks)', f"f(0) + f(4) = 1 + {kesir(35, 3)} = <b class=\"cv\">{kesir(38, 3)}</b>"))
+AYT_ = [AYT_[0], AYT_[1], AYT_[2], _a6, AYT_[6], AYT_[7]]
+EK = _ek
+KUTULAR = [(k + 1,) + tuple(b[1:]) for k, (b, _) in enumerate(_sec)]
+_svg = _re.findall(r'<svg.*?</svg>', B6[3], flags=_re.S)
+_U = [B1[3], formul('1. Değişken seç: x ve aralığı', '2. Fonksiyon kur: tek değişken', '3. Türevi sıfırla: f′(x) = 0', '4. Kontrol et: işaret tablosu, uçlar'), B3[3],
+      '<div style="display:flex;gap:16px;align-items:center;text-align:center;font-weight:700">' + ''.join(f'<div>{_re.sub(chr(60) + r"text[^>]*>büküm</text>", "", s)}<div>{t}</div></div>' for s, t in ((_svg[0], 'f'), (_svg[1], 'f′'))) + '</div>',
+      formul('v(t) = s′(t)', 'a(t) = v′(t)', 'Toplam yol = |s(t₁) − s(0)| + |s(t₂) − s(t₁)| + |s(b) − s(t₂)|'),
+      formul('Gelir = birim fiyat · adet', 'Kâr = gelir − maliyet', f"Birim maliyet = {kesir('C(x)', 'x')}")]
+_P = [
+    tahta('f(x) = x³ − 3x, [0, 3]', ('f′(x) = 3x² − 3 = 0, x = 1', 'aday'), ('f(0) = 0, f(3) = 18', 'uçlar'), ('f(1) = −2', ''), ('en büyük 18, en küçük −2', 'karşılaştır')),
+    tahta('Çevresi 20 olan dikdörtgenin en büyük alanı', ('kenarlar x ve 10 − x', 'değişken'), ('A(x) = 10x − x²', 'fonksiyon'), ('A′(x) = 10 − 2x = 0', 'x = 5'), ('A = 25', 'en büyük')),
+    tahta('12 cm’lik kare kartondan üstü açık kutu', ('V(x) = x(12 − 2x)²', 'x: kesilen kare'), ('V′(x) = (12 − 2x)(12 − 6x) = 0', ''), ('x = 2', '0 &lt; x &lt; 6'), ('V = 2 · 8² = 128 cm³', 'en büyük')),
+    tahta('f(x) = x³ − 3x²', ('f′(x) = 3x² − 6x = 0', 'x = 0, x = 2'), ('x = 0: f′ + → −', 'yerel maks. f = 0'), ('x = 2: f′ − → +', 'yerel min. f = −4')),
+    tahta('s(t) = t³ − 6t² + 9t', ('v(t) = 3t² − 12t + 9', 'hız'), ('v = 0: t = 1, t = 3', 'yön değiştirir'), ('a(t) = 6t − 12', 'ivme'), ('s(1) = 4, s(3) = 0', 'konumlar')),
+    tahta('Tanesi (50 − x) TL, maliyet 10x + 100 TL', ('K(x) = x(50 − x) − 10x − 100', 'kâr'), ('K(x) = −x² + 40x − 100', ''), ('K′(x) = 40 − 2x = 0', 'x = 20'), ('K(20) = 300 TL', 'en büyük kâr')),
+]
+MANTIK = [tsayfa(i + 1, KUTULAR[i], EK[i][0], _P[i], _U[i]) for i in range(6)]
+
 SAYFALAR = []
-for i in range(8):
+for i in range(6):
     SAYFALAR += [MANTIK[i], soru_sayfa(i, KUTULAR[i], AYT_[i])]
 yaz(D, PID, 'Türev 3', 'Türev 3 – Konu Özeti',
-    ['En büyük–en küçük', 'Optimizasyon', 'Geometri', 'Çukurluk', 'Büküm', 'f–f′–f″', 'Hareket', 'Ekonomi'],
+    ['En büyük–en küçük', 'Optimizasyon', 'Geometri', 'f–f′ ilişkisi', 'Hareket', 'Ekonomi'],
     '', 'TÜREV 3', [[s] for s in SAYFALAR])
