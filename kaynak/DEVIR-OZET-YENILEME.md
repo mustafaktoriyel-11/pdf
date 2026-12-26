@@ -49,7 +49,10 @@ Aynı anda 3 sohbet çalışabilir. Mustafa hangi harfi yazdıysa yalnız o list
 - **B:** TYT Matematik, kalan 14 → `kaynak/ozet-durum/B.md`
 - **C:** TYT Geometri, 13 → `kaynak/ozet-durum/C.md`
 Kalınan yer: kendi durum dosyandaki ilk `[x]` olmayan satır. Grubu gönderince `[g]`, yükleyince `[x]` yap ve commit + push et.
-AYT (29 özet) TYT bitince bölünecek.
+AYT (Mustafa sırada TYT'den sonraya koydu; o başlatınca yapılır):
+- **D:** AYT Matematik, 22 → `kaynak/ozet-durum/D.md`
+- **E:** AYT Geometri, 7 → `kaynak/ozet-durum/E.md`
+`yaz_ozet(..., sinav='AYT')` kullanılır.
 
 ## Çakışma kuralları (paralel çalışma)
 - Yalnız kendi özet klasörlerine ve kendi durum dosyana yaz. `kaynak/ortak/`, `sablon.css`, `geometri.css`, `araclar/` DEĞİŞTİRME;
