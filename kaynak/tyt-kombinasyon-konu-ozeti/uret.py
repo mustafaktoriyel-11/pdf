@@ -1,332 +1,292 @@
-"""TYT Kombinasyon konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
-import os, sys
-from itertools import combinations, permutations, product
-from math import comb, perm, factorial
+"""Kombinasyon Konu Özeti – yeni düzen (sayfa başına bir konu). eski.json: önceki sürümden korunan kural, şekil, örnek ve sık hata."""
+import os, sys, json, re
+from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(D, '..', 'ortak'))
-sys.dont_write_bytecode = True
-from ayt_ozet import *
-import ayt_ozet
-
-PID = 'tyt-kombinasyon-konu-ozeti'
-ayt_ozet.CSS += '''.formul{font-size:15.5px;line-height:21px;padding:2px 12px}
-.ust-k{padding:3px 10px;gap:3px}.h p{margin-bottom:3px}'''
-
-ACIK, PEMBE = '#e6eafc', '#fdeede'
-
-
-# ---------- SVG yardımcıları ----------
-def svg(w, h, g):
-    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">' + ''.join(g) + '</svg>'
-
-
-def yz(x, y, m, renk=LACIVERT, boy=13, hiza='middle'):
-    return (f'<text x="{x}" y="{y}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
-            f'font-weight="700" fill="{renk}">{m}</text>')
-
-
-def cz(a, b, c, d, renk='#222', k=1.4, kesik=False):
-    ek = ' stroke-dasharray="4 3"' if kesik else ''
-    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{renk}" stroke-width="{k}"{ek}/>'
-
-
-def dk(x, y, w, h, dolgu=ACIK, renk=MAVI, k=1.5, r=6):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def dr(x, y, r, dolgu=MAVI, renk=MAVI, k=1.8):
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def rk(x):
-    return f'<span>{x}</span>'
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+from ozet_yeni import *
+k = kesir
+ESKI = json.load(open(os.path.join(D, 'eski.json'), encoding='utf-8'))
+EK = '''<style>
+.kural{font-size:14.5px;line-height:21px;align-self:stretch}
+.tb th{color:var(--lacivert)}
+.tb td,.tb th{height:auto;padding:2px 13px}.tb td{height:25px}
+.tb.sol td:first-child{font-weight:400;text-align:left}.tb.sol td:last-child{font-weight:700;color:var(--lacivert)}
+.tb.yatay td:first-child,.tb td:first-child b{color:var(--lacivert)}
+.tb .frac{font-size:.8em}
+.cev{border-collapse:collapse;font-size:13.5px}
+.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
+.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
+.alt-not{text-align:center;font-size:13px;color:#5a628f}
+.ust-k .yan:has(table){display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.ust-k .yan .tb td,.ust-k .yan .tb th{padding:2px 9px}
+.soz{text-align:center;font-size:13px;line-height:18px;margin:2px 0 6px;min-height:36px;font-weight:400}
+.fark{text-align:center;font-weight:700;font-size:14.5px;margin-top:5px}
+.akis{display:flex;align-items:center;justify-content:center;gap:10px}
+.dg{border:1.5px solid var(--mavi);background:var(--mz1);border-radius:8px;padding:3px 14px;text-align:center;font-size:12px;min-width:78px}
+.dg b{display:block;font-size:16px;color:var(--lacivert)}
+.ok_{display:flex;flex-direction:column;align-items:center;font-size:11.5px;line-height:14px;color:#5a628f}
+.ok_ i{font-style:normal;font-size:18px;color:var(--mavi);line-height:18px}
+.akis-not{text-align:center;font-size:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}
+.tz{padding:4px 10px;text-align:center;font-size:13px;line-height:19px}
+.tz:nth-child(even){border-left:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
+.tz .et{display:block;text-align:left;font-size:12.5px}.tz p{margin:2px 0 4px;text-align:left}
+.tz .s{font-weight:700}.tz .yanlis{background:#fff5f5;border-radius:6px}.tz .dogru{background:var(--mz1);border-radius:6px}
+.fml{display:flex;justify-content:center;gap:16px}.fml>span{border:1.5px solid var(--kenar);background:var(--mz1);border-radius:8px;padding:3px 16px;font-weight:700;font-size:16px;color:var(--lacivert);display:flex;align-items:center;gap:5px}
+.pist{display:flex;justify-content:center;gap:90px}.tz .n{font-size:12px;color:#5a628f}
+.tz svg{display:block;margin:0 auto}.tz .sc{display:flex;gap:18px;justify-content:center;font-weight:700;background:#fff5f5;border-radius:6px;padding:2px}
+</style>'''
 
 
-# ===== 1. Seçme =====
-g = []
-H = 'ABCD'
-for i, h in enumerate(H):
-    g.append(yz(50 + i * 48, 13, h, '#222', 14))
-    g.append(yz(10, 34 + i * 25, h, '#222', 14))
-    for j, k in enumerate(H):
-        x, y = 28 + j * 48, 19 + i * 25
-        if j > i:
-            g.append(dk(x, y, 44, 22)); g.append(yz(x + 22, y + 16, h + k))
-        elif j < i:
-            g.append(dk(x, y, 44, 22, '#f2f2f4', '#c4c6d4', 1)); g.append(yz(x + 22, y + 16, h + k, GRI))
-        else:
-            g.append(cz(x + 13, y + 11, x + 31, y + 11, '#c4c6d4', 1.4))
-assert len(list(combinations(H, 2))) == 6 == comb(4, 2) and perm(4, 2) == 12
-G1 = svg(220, 120, g)
-tek = sum(1 for p in combinations(range(1, 10), 2) if sum(p) % 2)
-assert tek == 20 == 5 * 4
-assert len(list(combinations(range(7), 3))) == 35 and len(list(permutations(range(7), 3))) == 210
-assert len(list(combinations(range(6), 2))) == 15
-B1 = kutu(1, 'Seçme: Kombinasyon', 'Sıra önemli değilse kombinasyon, sıra ya da görev farkı varsa permütasyon kullan.',
-    yandan((rk(f"C(n, r) = {kesir('n!', 'r!·(n−r)!')} (0 ≤ r ≤ n)"), 'Mavi: C(4, 2) = 6 seçim', 'Sıralı olsa: P(4, 2) = 12'), G1),
-    ornek(1, '1’den 9’a kadar numaralı 9 karttan aynı anda 2 kart çekiliyor. Toplam tek olan kaç çekiliş vardır?',
-          ['Biri tek (5), biri çift (4) olmalı.', 'C(5, 1) · C(4, 1) = 5 · 4'], '20'),
-    ornek(2, '7 farklı kitaptan 3’ü çantaya kaç türlü konur? 3’ü rafa yan yana kaç türlü dizilir?',
-          ['Çanta: C(7, 3) = 35', 'Raf: P(7, 3) = 7 · 6 · 5'], '35 ve 210'),
-    hata('6 kişiden 2 nöbetçi', '6 · 5 = 30', rk(f"{kesir('6 · 5', '2 · 1')} = 15")))
+def blok(s, i):
+    d = 0
+    for m in re.finditer(r'<div\b|</div>', s[i:]):
+        d += 1 if m.group() != '</div>' else -1
+        if d == 0:
+            return s[i:i + m.end()]
+    raise ValueError
 
-# ===== 2. Özellikler =====
-g = []
-for i in range(7):
-    g.append(dr(40 + i * 40, 15, 13, MAVI if i < 2 else '#fff', MAVI if i < 2 else TURUNCU, 2.4))
-def ayrac(a, b, y, renk):
-    return f'<path d="M{a} {y}v6H{b}v-6" fill="none" stroke="{renk}" stroke-width="1.8"/>'
-g += [ayrac(27, 93, 32, MAVI), ayrac(107, 293, 32, TURUNCU), yz(60, 55, '2’sini al', MAVI, 13),
-      yz(200, 55, '5’ini bırak', TURUNCU, 13), yz(336, 21, 'C(7, 2) = C(7, 5)', LACIVERT, 15, 'start')]
-assert comb(7, 2) == comb(7, 5)
-G2 = svg(490, 60, g)
-assert comb(9, 7) == 36
-assert [n for n in range(3, 100) if comb(n, 3) == 2 * comb(n, 2)] == [8]
-assert all(comb(n, r) + comb(n, r + 1) == comb(n + 1, r + 1) for n in range(12) for r in range(n))
-assert [x for x in range(11) if comb(10, x) == comb(10, 4)] == [4, 6]
-B2 = kutu(2, 'C(n, r) Özellikleri', 'r tanesini seçmek, kalan n − r tanesini dışarıda bırakmaktır (0 ≤ r ≤ n).',
-    G2 + '<style>.oz .formul{font-size:13.5px;line-height:18px;padding:1px 9px}.oz{display:flex;flex-direction:column;gap:4px}</style><div class="oz">'
-    + formul('C(n, r) = C(n, n − r)', 'C(n, 0) = C(n, n) = 1', 'C(n, 1) = n')
-    + formul('C(n, a) = C(n, b) ⇒ a = b veya a + b = n', 'C(n, r) + C(n, r+1) = C(n+1, r+1) (r &lt; n)') + '</div>',
-    ornek(1, 'Bir sınavda 9 sorudan 7’si cevaplanacaktır. Sorular kaç farklı biçimde seçilir?',
-          ['C(9, 7) = C(9, 2)', rk(f"{kesir('9 · 8', '2')}")], '36'),
-    ornek(2, 'C(n, 3) = 2 · C(n, 2) ise n kaçtır? (n ≥ 3)',
-          [rk(f"{kesir('n(n−1)(n−2)', '6')} = n(n − 1)"), 'n − 2 = 6'], '8'),
-    hata('C(10, x) = C(10, 4)', 'yalnız x = 4', 'x = 4 veya x = 6'))
 
-# ===== 3. Dâhil / hariç =====
-def kisi(x, y, renk, dolgu):
-    return (dr(x, y, 9, dolgu, renk, 2)
-            + f'<path d="M{x-14} {y+32}v-6a14 12 0 0 1 28 0v6z" fill="{dolgu}" stroke="{renk}" stroke-width="2"/>')
-def satir(y, ad, ilk, not_):
-    g = [yz(8, y + 17, ad, LACIVERT, 14, 'start')]
-    g.append(kisi(102, y, ilk[0], ilk[1]))
-    g.append(yz(102, y + 48, ilk[2], ilk[0], 12))
-    g.append(dk(150, y - 14, 208, 52, 'none', GRI, 1.2, 10))
-    g += [kisi(174 + i * 40, y, MAVI, ACIK) for i in range(5)]
-    g.append(yz(372, y + 17, not_, '#222', 13, 'start'))
-    return g
-g = (satir(24, 'Dâhil', (YESIL, '#d9f2e5', 'kesin var'), '5 kişiden r − 1 seç')
-     + satir(96, 'Hariç', (KIRMIZI, '#fde2e2', 'kesin yok'), '5 kişiden r seç'))
-G3 = svg(520, 150, g)
-a3 = [s for s in combinations(range(1, 9), 4) if min(s) == 3]
-assert len(a3) == 10 == comb(5, 3)
-a4 = [s for s in combinations(range(8), 3) if (0 in s) == (1 in s)]
-assert len(a4) == 26 == comb(6, 1) + comb(6, 3)
-assert len([s for s in combinations(range(7), 3) if 0 in s]) == comb(6, 2) == 15 and comb(7, 2) == 21
-B3 = kutu(3, 'Dâhil ve Hariç', 'Kesin seçileni yerine koy, kesin seçilmeyeni listeden sil, kalanlardan seç.',
-    formul('1 kişi dâhil: C(n−1, r−1) (r ≥ 1)', '1 kişi hariç: C(n−1, r) (r &lt; n)') + G3,
-    ornek(1, '{1, 2, …, 8} kümesinin 4 elemanlı alt kümelerinin kaçında en küçük eleman 3’tür?',
-          ['3 alınır, 1 ve 2 atılır.', '4, 5, 6, 7, 8 içinden C(5, 3)'], '10'),
-    ornek(2, '8 kişiden 3’ü geziye gidecek. Ece ile Can ya birlikte gidecek ya da ikisi de kalacak. Kaç seçim olur?',
-          ['İkisi gider: C(6, 1) = 6', 'İkisi kalır: C(6, 3) = 20'], '26'),
-    hata('7 kişiden 3 kişi, Ali kesin var', 'C(7, 2) = 21', 'C(6, 2) = 15'))
+def ust_parca(i):
+    u = ESKI[i]['ust']
+    if '<div class="tz">' in u:
+        return '<div class="dort">' + ''.join(blok(u, m.start()) for m in re.finditer(r'<div class="tz">', u)) + '</div>'
+    if u.startswith(('<div class="ust-k">', '<div class="ust">', '<div class="govde">')):
+        u = u[u.index('>') + 1:-6]
+    return u
 
-# ===== 4. En az / en çok =====
-say = [sum(1 for s in combinations(range(7), 3) if sum(i < 4 for i in s) == k) for k in range(4)]
-assert say == [1, 12, 18, 4] and sum(say) == 35
-g = [cz(40, 150, 420, 150)]
-for k, v in enumerate(say):
-    x = 70 + k * 90
-    h = v * 6
-    g.append(dk(x, 150 - h, 50, h, PEMBE if k == 0 else ACIK, TURUNCU if k == 0 else MAVI, 1.6, 0))
-    g.append(yz(x + 25, 144 - h, v, TURUNCU if k == 0 else MAVI, 14))
-    g.append(yz(x + 25, 168, f'{k} kız', '#222', 13))
-g += [f'<path d="M160 180v8H390v-8" fill="none" stroke="{MAVI}" stroke-width="1.8"/>',
-      yz(275, 206, 'en az 1 kız = 35 − 1 = 34', MAVI, 14),
-      yz(432, 50, '4 kız, 3 erkekten', '#222', 13, 'start'), yz(432, 70, '3 kişilik ekip', '#222', 13, 'start'),
-      yz(432, 96, 'toplam C(7, 3) = 35', LACIVERT, 13, 'start')]
-G4 = svg(600, 214, g)
-kit = [s for s in combinations(range(9), 3) if sum(i >= 5 for i in s) <= 1]
-assert len(kit) == 50 == comb(5, 3) + comb(4, 1) * comb(5, 2)
-top = [s for s in combinations(range(10), 3) if len({i < 6 for i in s}) == 2]
-assert len(top) == 96 == comb(10, 3) - comb(6, 3) - comb(4, 3)
-B4 = kutu(4, 'En Az, En Çok', '“En az 1” için tüm seçimlerden hiç olmayanları çıkar; “en çok” için durumları topla.',
-    G4,
-    ornek(1, '5 farklı roman ve 4 farklı şiir kitabından 3 kitap alınacak. En çok 1’i şiir olacaksa kaç seçim vardır?',
-          ['0 şiir: C(5, 3) = 10', '1 şiir: 4 · C(5, 2) = 40'], '50'),
-    ornek(2, '6 kırmızı ve 4 beyaz farklı bilyeden 3’ü alınıyor. İki renkten de bilye bulunan kaç seçim vardır?',
-          ['Tümü − hep kırmızı − hep beyaz', '120 − 20 − 4'], '96'),
-    hata('“En az 2 kız” isteniyor', 'tümü − (0 kız)', 'tümü − (0 kız) − (1 kız)'))
 
-# ===== 5. Gruplara ayırma =====
-def takim(x, y, harfler):
-    return [dk(x, y, 76, 32), yz(x + 38, y + 21, harfler)]
-g = [yz(8, 16, 'A, B, C, D → ikişerli iki grup', '#222', 13, 'start')]
-ayr = [('A B', 'C D'), ('A C', 'B D'), ('A D', 'B C')]
-for i, (p, q) in enumerate(ayr):
-    x = 14 + i * 196
-    g += takim(x, 30, p) + takim(x + 82, 30, q)
-    g += takim(x, 94, q) + takim(x + 82, 94, p)
-    g.append(cz(x + 79, 68, x + 79, 88, GRI, 1.4, True))
-g += [yz(300, 148, 'İsimsiz grup: alt ve üst aynı ayırma → 3', MAVI, 13),
-      yz(300, 170, 'İsimli grup (1. ve 2. masa): 6 farklı durum', TURUNCU, 13)]
-assert len({frozenset([s, tuple(sorted(set(range(4)) - set(s)))]) for s in combinations(range(4), 2)}) == 3
-G5 = svg(600, 178, g)
-tek5 = [s for s in combinations(range(8), 5) if (0 in s) == (1 in s)]
-assert len(tek5) == 26 == comb(6, 3) + comb(6, 5)
-ay = set()
-for p in permutations(range(7)):
-    ay.add(frozenset([frozenset(p[:3]), frozenset(p[3:5]), frozenset(p[5:])]))
-assert len(ay) == 105 == comb(7, 3) * comb(4, 2) // 2
-B5 = kutu(5, 'Gruplara Ayırma', 'Grupları sırayla seçip çarp; isimsiz ve eşit büyüklükte k grup varsa k!’e böl.',
-    formul(rk(f"n = a + b + c, gruplar isimli: C(n, a) · C(n−a, b) · C(c, c)")) + G5,
-    ornek(1, '8 kişi, 5 ve 3 kişilik iki tekneye binecek. Ali ile Veli aynı teknede olacaksa kaç yerleşim vardır?',
-          ['5’likte: C(6, 3) = 20', '3’lükte: C(6, 1) = 6'], '26'),
-    ornek(2, '7 farklı oyuncak; 3, 2 ve 2’lik isimsiz paketlere kaç farklı biçimde ayrılır?',
-          [rk('C(7, 3) · C(4, 2) · C(2, 2) = 210'), 'İki tane 2’lik paket: 210 : 2!'], '105'),
-    hata('6 kişi: isimsiz 4 + 2', 'C(6, 4) : 2! = 7,5', 'C(6, 4) = 15'))
+def sayfa(i, nd, dene, hn, hata_=None, on='', ust=None, ornekler=None):
+    o = ESKI[i]
+    h = hata_ or o['hata']
+    orn = ornekler or o['ornek']
+    iki = f'<div class="iki">{"".join(orn)}</div>' if orn else ''
+    return (f'<div class="kutu"><div class="bas">{i + 1}. {o["ad"]}</div><div class="ic"><div class="ust-k">{on}{ust or ust_parca(i)}{neden(nd)}</div>'
+            f'{iki}{denemeler(*dene)}{sik_hata(h[0], hn, h[1], h[2])}</div></div>')
 
-# ===== 6. Özdeş nesneler =====
-g = [yz(300, 16, '6 özdeş top, 3 farklı kutu: toplar + 2 ayraç', '#222', 13)]
-def dizi(y, m, ad):
+
+def bitir(pid, konu, altlar, sayfalar):
+    assert len(sayfalar) == len(ESKI), 'konu düştü'
+    yaz_ozet(D, pid, konu, altlar, sayfalar)
+    y = os.path.join(D, 'konu-ozeti.html')
+    h = open(y, encoding='utf-8').read().replace('</head>', EK + '</head>', 1)
+    open(y, 'w', encoding='utf-8').write(h)
+
+
+
+
+# ---- cevap denetimi ----
+from itertools import combinations, product
+from math import comb as C
+def say(u, k=lambda x: True): return sum(1 for x in u if k(x))
+assert C(5, 2) == 10 and C(4, 2) == 6 and C(5, 2)*C(4, 1) + C(5, 3) == 50
+assert C(7, 5) == 21 == C(7, 2) and [n for n in range(2, 40) if C(n, 2) == C(n, 3)] == [5] and C(5, 2)+C(5, 3) == 20 and C(6, 3) == 20
+assert say(combinations(range(6), 3), lambda s: 0 in s) == 10 and say(combinations(range(7), 3), lambda s: 0 not in s) == 20
+assert say(combinations(range(8), 4), lambda s: (0 in s) != (1 in s)) == 40
+assert say(combinations('EEEEKKK', 2), lambda s: 'K' in s) == 15
+assert say(combinations('EEEEEKKKK', 3), lambda s: s.count('K') >= 2) == 34
+assert say(combinations('MMMMFFF', 3), lambda s: len(set(s)) == 2) == 30
+assert C(5, 2) == 10 and C(6, 3)//2 == 10 and C(6, 2)*C(4, 2)//6 == 15
+def dag(n, r, a=0): return say(product(range(n+1), repeat=r), lambda p: sum(p) == n and min(p) >= a)
+assert dag(3, 2) == 4 and dag(5, 3, 1) == 6 and dag(6, 3) == 28
+assert C(5, 2) == 10 and C(6, 3) - C(4, 3) == 16 and C(4, 1)*C(3, 2) + C(3, 1)*C(4, 2) == C(7, 3) - C(4, 3) - C(3, 3) == 30
+assert C(6, 2)-6 == 9 and C(5, 2) == 10 and [n for n in range(4, 30) if C(n, 2)-n == 20] == [8]
+assert C(3, 2)*C(3, 2) == 9 and C(4, 2) == 6 and C(4, 2)*C(4, 2) == 36
+assert sum(C(4, i) for i in range(5)) == 16 and C(5, 2) == 10 and C(6, 3)*2**3 == 160
+
+S = [
+ sayfa(0, 'Seçimde aynı grubun sıraları tek sayılır; bu yüzden permütasyon r!’e bölünür.',
+  (('5 kişiden 2’si kaç türlü seçilir?', '10'), ('4 farklı meyveden 2’siyle kaç çeşit salata yapılır?', '6'),
+   ('5 kız ve 4 erkekten; 2 kız 1 erkek ya da 3 kız olacak biçimde kaç ekip kurulur?', '50')),
+  'Nöbetçiler arasında sıra yoktur: 2! ile bölünür.'),
+ sayfa(1, 'Her seçim, dışarıda kalanların da seçimidir; bu yüzden C(n, r) = C(n, n − r) olur.',
+  (('C(7, 5) kaçtır?', '21'), ('C(n, 2) = C(n, 3) ise n kaçtır?', '5'), ('C(5, 2) + C(5, 3) toplamı kaçtır?', '20')),
+  'Toplamları 10 olan iki alt küme sayısı da eşittir.'),
+ sayfa(2, 'Kesinleşen kişi için karar verilmiştir; yalnız kalan yerler ve kalan adaylar sayılır.',
+  (('6 kişiden 3’ü seçilecek, Ali kesin seçilecekse kaç seçim vardır?', '10'), ('7 kişiden 3’ü seçilecek, Ece seçilmeyecekse kaç seçim vardır?', '20'),
+   ('8 kişiden 4’ü seçilecek; A ile B’den yalnız biri olacaksa kaç seçim vardır?', '40')),
+  'Ali yerini aldı: 6 aday ve 2 yer kalır.'),
+ sayfa(3, '“En az” durumların çoğunu kapsar; istenmeyen azı tümünden çıkarmak kısa yoldur.',
+  (('4 erkek, 3 kızdan 2 kişi seçilecek. En az 1 kız olan kaç seçim vardır?', '15'), ('5 erkek, 4 kızdan 3 kişi seçilecek. En az 2 kız olan kaç seçim vardır?', '34'),
+   ('4 matematik ve 3 fizik kitabından, her iki dersten de bulunan 3 kitap kaç türlü seçilir?', '30')),
+  '1 kızlı seçimler de “en az 2”ye girmez.'),
+ sayfa(4, 'Grupların adı yoksa yer değiştirmeleri yeni bir ayrım vermez.',
+  (('5 kişi 3 ve 2 kişilik iki gruba kaç türlü ayrılır?', '10'), ('6 kişi 3’er kişilik iki isimsiz gruba kaç türlü ayrılır?', '10'),
+   ('6 kişi 2’şer kişilik üç isimsiz takıma kaç türlü ayrılır?', '15')),
+  'Gruplar farklı büyüklükte olduğundan 2!’e bölünmez.'),
+ sayfa(5, 'Nesneler özdeş olduğundan dağıtımı yıldızların arasına ayraç koymak gibi sayarsın.',
+  (('3 özdeş kalem 2 çocuğa kaç türlü dağıtılır?', '4'), ('5 özdeş top 3 kutuya, her kutuda en az 1 top olacak biçimde kaç türlü dağıtılır?', '6'),
+   ('x + y + z = 6 denkleminin doğal sayılarda kaç çözümü vardır?', '28')),
+  'Özdeş toplarda yalnız kutudaki adet önemlidir.'),
+ sayfa(6, 'İki nokta bir doğru belirler; aynı doğrudaki noktalar hep aynı doğruyu verir.',
+  (('Hiçbir üçü doğrusal olmayan 5 nokta kaç doğru belirtir?', '10'), ('4’ü doğrusal 6 nokta ile kaç üçgen çizilir?', '16'),
+   ('Paralel iki doğrudan birinde 4, ötekinde 3 nokta vardır. Bu noktalarla kaç üçgen çizilir?', '30')),
+  'Ortak doğru bir kez geri eklenir.'),
+ sayfa(7, 'n noktanın ikililerinden n tanesi kenardır; geriye köşegenler kalır.',
+  (('Altıgenin kaç köşegeni vardır?', '9'), ('5 takım birbiriyle birer kez oynarsa kaç maç yapılır?', '10'),
+   ('Köşegen sayısı 20 olan çokgen kaç kenarlıdır?', '8')),
+  '10 ikilinin 5’i beşgenin kenarıdır.'),
+ sayfa(8, 'Dikdörtgeni iki yatay ve iki düşey çizgi belirler; en kısa yolda yalnız adımların sırası değişir.',
+  (('2 × 2 birim kareli şekilde kaç dikdörtgen vardır?', '9'), ('2 sağ ve 2 yukarı adımla kaç farklı en kısa yol vardır?', '6'),
+   ('3 × 3 birim kareli şekilde kaç dikdörtgen vardır?', '36')),
+  'Adımların yeri seçilir, adımlar çarpılmaz.'),
+ sayfa(9, '(x + y)ⁿ çarpımında her parantezden x ya da y alınır; y’yi hangi r parantezden aldığını seçersin.',
+  (('Pascal üçgeninde n = 4 satırının toplamı kaçtır?', '16'), ('(x + y)⁵ açılımında x³y² teriminin katsayısı kaçtır?', '10'),
+   ('(x + 2)⁶ açılımında x³’lü terimin katsayısı kaçtır?', '160')),
+  'Katsayılar toplamı için değişkene 1 yazılır.'),
+]
+
+# ---- "Sen dene" şekilleri (işlem alanının sağında) ----
+def sekilli(s, sekiller):
+    par = s.split('İşlem alanın</span>')
+    assert len(par) == 4
+    for i, g in sekiller.items():
+        par[i + 1] = f'<div style="align-self:flex-end;margin:-18px 8px 2px 0;line-height:0">{g}</div>' + par[i + 1]
+    return 'İşlem alanın</span>'.join(par)
+
+
+C, A_, Z = '#1e3fd8', '#0b1a7a', '#f3f5ff'
+
+
+def sv(w, h, *g):
+    return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="DejaVu Sans" font-size="11">{"".join(g)}</svg>'
+
+
+def t(x, y, m, r=A_, a='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{a}" fill="{r}" font-weight="700">{m}</text>'
+
+
+def ln(a, b, c, d, r=A_, k=1.6):
+    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{r}" stroke-width="{k}"/>'
+
+
+def ok(a, b, c, d, r=C):
+    import math
+    u = math.atan2(d - b, c - a)
+    uc = ' '.join(f'{c - 7 * math.cos(u + s):.1f},{d - 7 * math.sin(u + s):.1f}' for s in (.45, -.45))
+    return ln(a, b, c, d, r) + f'<polygon points="{c},{d} {uc}" fill="{r}"/>'
+
+
+def dr(x, y, rr=4, dolu=C):
+    return f'<circle cx="{x}" cy="{y}" r="{rr}" fill="{dolu}" stroke="{C}" stroke-width="1.5"/>'
+
+
+def kt(x, y, w, h, m=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{Z}" stroke="{C}" stroke-width="1.4"/>' + (t(x + w / 2, y + h / 2 + 4, m) if m else '')
+
+
+def sema(sol, sag, oklar, W=150):
+    """Ok şeması: sol ve sağ elemanlar, oklar (i, j)."""
+    n = max(len(sol), len(sag))
+    H = 16 * n + 14
+    g = [f'<ellipse cx="{x}" cy="{H/2}" rx="20" ry="{H/2-1}" fill="{Z}" stroke="{C}"/>' for x in (24, W - 24)]
+    yy = lambda L, i: H / 2 + (i - (len(L) - 1) / 2) * 16
+    g += [t(24, yy(sol, i) + 4, v) for i, v in enumerate(sol)] + [t(W - 24, yy(sag, i) + 4, v) for i, v in enumerate(sag)]
+    g += [ok(34, yy(sol, i), W - 34, yy(sag, j)) for i, j in oklar]
+    return sv(W, H, *g)
+
+
+def cubuk(n, dolu=0, ad='', alt='', w=150, x0=0):
+    b = w / n
+    g = [f'<rect x="{2+i*b:.1f}" y="14" width="{b:.1f}" height="14" fill="{"#b7c4ff" if x0 <= i < x0+dolu else Z}" stroke="{C}"/>' for i in range(n)]
+    return sv(w + 4, 42, *g, t(2 + w / 2, 10, ad), t(2 + w / 2, 39, alt))
+
+
+def satirlar(*s):
+    """(ad, [parça yazıları]) satırları: çubuk modeli."""
     g = []
-    for i, c in enumerate(m):
-        x = 100 + i * 40
-        g.append(dr(x, y, 12) if c == 'o' else dk(x - 4, y - 18, 8, 36, TURUNCU, TURUNCU, 1, 2))
-    g.append(yz(445, y + 5, ad, LACIVERT, 14, 'start'))
-    return g
-for y, m in ((50, 'oo|ooo|o'), (100, '|oooo|oo')):
-    n = [len(p) for p in m.split('|')]
-    assert sum(n) == 6 and len(n) == 3
-    g += dizi(y, m, f'{n[0]} + {n[1]} + {n[2]}')
-g.append(yz(300, 144, '8 yerden 2’sine ayraç: C(8, 2) = 28', MAVI, 14))
-assert sum(1 for a in product(range(7), repeat=3) if sum(a) == 6) == comb(8, 2) == 28
-G6 = svg(600, 154, g)
-assert sum(1 for e in product(range(5), repeat=3) for a in product(range(3), repeat=3) if sum(e) == 4 and sum(a) == 2) == 15 * 6 == 90
-assert sum(1 for x, y, z in product(range(11), repeat=3) if x + y + z == 10 and x >= 2 and y >= 1) == comb(9, 2) == 36
-assert sum(1 for a in range(5) for b in range(5) if a + b == 4) == 5
-B6 = kutu(6, 'Özdeş Nesne Dağıtımı', 'n özdeş nesne r farklı kutuya dağıtılırken yalnız kutulardaki adetler sayılır.',
-    formul('Boş kutu olabilir: C(n+r−1, r−1)', 'Her kutuda en az 1: C(n−1, r−1) (n ≥ r)') + G6,
-    ornek(1, '4 özdeş elma ve 2 özdeş armut 3 çocuğa kaç türlü dağıtılır? (Meyve almayan olabilir.)',
-          ['Elma: C(6, 2) = 15, armut: C(4, 2) = 6', '15 · 6'], '90'),
-    ornek(2, 'x, y, z doğal sayı, x ≥ 2, y ≥ 1 ve x + y + z = 10 ise kaç farklı (x, y, z) üçlüsü vardır?',
-          ['a = x − 2, b = y − 1 ⇒ a + b + z = 7', 'C(9, 2)'], '36'),
-    hata('4 özdeş top, 2 farklı kutu (boş olabilir)', rk('2<sup>4</sup> = 16'), 'C(5, 1) = 5'))
+    for j, (ad, par) in enumerate(s):
+        y = 2 + j * 20
+        g.append(t(46, y + 12, ad, A_, 'end'))
+        x = 52
+        for p in par:
+            g.append(kt(x, y, 30, 16, p))
+            x += 30
+    return sv(56 + 30 * max(len(p) for _, p in s), 20 * len(s) + 2, *g)
 
 
-# ===== 7. Doğru ve üçgen =====
-g = [cz(20, 160, 400, 160, TURUNCU, 2.4)]
-alt = [(60, 160), (130, 160), (200, 160), (270, 160), (340, 160)]
-ust = [(90, 40), (210, 18), (330, 66)]
-g.append(f'<polygon points="{ust[1][0]},{ust[1][1]} 130,160 270,160" fill="{ACIK}" stroke="{MAVI}" stroke-width="2"/>')
-g += [dr(x, y, 6, TURUNCU, TURUNCU) for x, y in alt] + [dr(x, y, 6) for x, y in ust]
-g += [yz(420, 48, '8 nokta,', '#222', 13, 'start'), yz(420, 70, 'yalnız 5’i doğrusal', '#222', 13, 'start'),
-      yz(420, 100, 'doğru: 28 − 10 + 1 = 19', LACIVERT, 13, 'start'),
-      yz(420, 130, 'üçgen: 56 − 10 = 46', MAVI, 13, 'start'),
-      yz(200, 188, 'aynı doğrudaki 3 nokta üçgen vermez', TURUNCU, 13)]
-def alan2(p, q, r):
-    return (q[0] - p[0]) * (r[1] - p[1]) - (r[0] - p[0]) * (q[1] - p[1])
-def ucgen(P):
-    return sum(1 for t in combinations(P, 3) if alan2(*t))
-def dogrular(P):
-    return len({frozenset(r for r in P if alan2(p, q, r) == 0) for p, q in combinations(P, 2)})
-assert ucgen(alt + ust) == 46 and dogrular(alt + ust) == 19
-G7 = f'<svg class="graf" viewBox="0 0 600 196" width="515" height="168.2">' + ''.join(g) + '</svg>'
-genel = [(i, i * i) for i in range(8)]
-assert ucgen(genel) == comb(8, 3) and sum(1 for t in combinations(genel, 3) if genel[0] in t) == 21
-# üçgen (0,0),(12,0),(0,12): kenarlarda köşeler hariç 2, 3, 4 nokta
-kenar = [(3, 0), (7, 0)] + [(0, 2), (0, 5), (0, 9)] + [(11, 1), (8, 4), (5, 7), (2, 10)]
-assert ucgen(kenar) == 79 == comb(9, 3) - comb(3, 3) - comb(4, 3)
-B7 = kutu(7, 'Doğru ve Üçgen Sayısı', 'Doğru için 2, üçgen için doğrusal olmayan 3 nokta seç.',
-    formul('Yalnız k’si doğrusal, doğru: C(n,2) − C(k,2) + 1', 'üçgen: C(n,3) − C(k,3)') + G7,
-    ornek(1, 'Hiçbir üçü doğrusal olmayan 8 noktanın biri A’dır. Köşesi A olan kaç üçgen çizilir?',
-          ['A hazır, 7 noktadan 2 köşe seç.', 'C(7, 2)'], '21'),
-    ornek(2, 'Bir üçgenin kenarlarında, köşeler dışında 2, 3 ve 4 nokta var. Bu 9 noktayla kaç üçgen çizilir?',
-          ['C(9, 3) − C(3, 3) − C(4, 3)', '84 − 1 − 4'], '79'),
-    hata('6 nokta, yalnız 3’ü doğrusal: doğru sayısı', '15 − 3 = 12', '15 − 3 + 1 = 13'))
-
-# ===== 8. Köşegen ve kesişim =====
-import math
-g = []
-P = [(130 + 82 * math.cos(math.radians(a)), 92 + 82 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
-for i, j in combinations(range(6), 2):
-    kn = (j - i) in (1, 5)
-    g.append(cz(*[round(v, 1) for v in P[i] + P[j]], MAVI if kn else TURUNCU, 2.6 if kn else 1.4, not kn))
-g += [dr(round(x, 1), round(y, 1), 5) for x, y in P]
-g += [yz(250, 72, '15 ikili = 6 kenar + 9 köşegen', LACIVERT, 14, 'start'),
-      cz(252, 98, 282, 98, MAVI, 2.6), yz(290, 103, 'kenar', MAVI, 13, 'start'),
-      cz(252, 122, 282, 122, TURUNCU, 1.6, True), yz(290, 127, 'köşegen', TURUNCU, 13, 'start')]
-assert comb(6, 2) - 6 == 9
-G8 = f'<svg class="graf" viewBox="0 0 580 186" width="550" height="176.4">' + ''.join(g) + '</svg>'
-# 7 doğru, 3'ü birbirine paralel, diğerleri genel konumda (y = m x + c)
-L = [(0, 0), (0, 1), (0, 5), (1, 0), (2, 3), (3, 11), (5, 37)]
-from fractions import Fraction
-kes = {(Fraction(c2 - c1, m1 - m2), m1 * Fraction(c2 - c1, m1 - m2) + c1)
-       for (m1, c1), (m2, c2) in combinations(L, 2) if m1 != m2}
-assert len(kes) == 18 == comb(7, 2) - comb(3, 2)
-assert sum(1 for a, b in combinations(range(14), 2) if a // 2 != b // 2) == 84 == comb(14, 2) - 7
-B8 = kutu(8, 'Köşegen ve Kesişim', 'Her ikili bir doğru parçası, bir tokalaşma ya da en çok bir kesişim verir.',
-    formul(rk(f"Köşegen: C(n, 2) − n = {kesir('n(n − 3)', '2')}&nbsp;(n ≥ 3)"), 'Birer maç / tokalaşma: C(n, 2)') + G8,
-    ornek(1, 'Düzlemde 7 farklı doğrudan yalnız 3’ü birbirine paraleldir. Bunlar en çok kaç noktada kesişir?',
-          ['Paralel ikililer kesişmez.', 'C(7, 2) − C(3, 2) = 21 − 3'], '18'),
-    ornek(2, '7 evli çiftin katıldığı yemekte herkes, eşi dışındaki herkesle birer kez tokalaşıyor. Kaç tokalaşma olur?',
-          ['Tüm ikililer − eş ikilileri', 'C(14, 2) − 7 = 91 − 7'], '84'),
-    hata('Beşgenin köşegen sayısı', 'C(5, 2) = 10', '10 − 5 = 5'))
+def zincir(kutular, oklar):
+    g, x = [], 2
+    for i, m in enumerate(kutular):
+        w = 9 * max(len(m), 2) + 8
+        g.append(kt(x, 14, w, 22, m))
+        x += w
+        if i < len(oklar):
+            g += [ok(x + 3, 25, x + 41, 25), t(x + 22, 12, oklar[i])]
+            x += 44
+    return sv(x + 2, 40, *g)
 
 
-# ===== 9. Dikdörtgen ve yol =====
-def izgara(x0, y0, sut, sat, b):
-    g = [cz(x0 + i * b, y0, x0 + i * b, y0 + sat * b, '#8b93bd', 1.2) for i in range(sut + 1)]
-    g += [cz(x0, y0 + j * b, x0 + sut * b, y0 + j * b, '#8b93bd', 1.2) for j in range(sat + 1)]
-    return g
-g = [dk(50, 50, 90, 60, ACIK, 'none', 0, 0)] + izgara(20, 20, 5, 4, 30)
-g += [cz(x, 20, x, 140, MAVI, 3) for x in (50, 140)] + [cz(20, y, 170, y, TURUNCU, 3) for y in (50, 110)]
-g += [yz(95, 166, '2 düşey × 2 yatay çizgi', LACIVERT, 13)]
-# yol ızgarası: 5 sağ, 3 yukarı
-b, x0, y0 = 46, 270, 16
-g += izgara(x0, y0, 5, 3, b)
-nk = lambda i, j: (x0 + i * b, y0 + (3 - j) * b)
-for (i, j), ad, dx, dy in (((0, 0), 'A', -14, 6), ((5, 3), 'B', 14, 6)):
-    x, y = nk(i, j)
-    g += [dr(x, y, 5.5), yz(x + dx, y + dy, ad, LACIVERT, 14)]
-g.append(yz(385, 178, 'en kısa yol: yalnız sağa ve yukarı', '#222', 13))
-G9 = svg(540, 186, g)
-dik = [(a, c) for a in combinations(range(6), 2) for c in combinations(range(4), 2)]
-assert len(dik) == 90 and sum(1 for a, c in dik if a[1] - a[0] == c[1] - c[0]) == 26
-assert sum(1 for yuk in combinations(range(8), 3) if all(b - a > 1 for a, b in zip(yuk, yuk[1:]))) == 20 == comb(6, 3)
-assert comb(5, 2) == 10
-B9 = kutu(9, 'Dikdörtgen ve Kareli Yol', 'Dikdörtgende kenar çizgilerini, yolda “yukarı” adımların sırasını seç.',
-    formul('Dikdörtgen: C(yatay, 2) · C(düşey, 2)', 's sağ, y yukarı: C(s+y, y) yol') + G9,
-    ornek(1, '5 sütun, 3 satırlık birim kareli dikdörtgende kare olmayan kaç dikdörtgen vardır?',
-          ['Tümü: C(6, 2) · C(4, 2) = 90', 'Kareler: 15 + 8 + 3 = 26'], '64'),
-    ornek(2, 'Şekildeki A’dan B’ye en kısa yolların kaçında art arda iki yukarı adım yoktur?',
-          ['5 sağ adımın arası ve uçları: 6 yer', '3 yukarı adıma yer seç: C(6, 3)'], '20'),
-    hata('3 sağ, 2 yukarı: yol sayısı', '3 · 2 = 6', 'C(5, 2) = 10'))
+def tab(*satir):
+    r = ''.join('<tr>' + ''.join(f'<td style="border:1px solid #b7c4ff;padding:0 9px;text-align:center">{v}</td>' for v in s) + '</tr>' for s in satir)
+    return f'<table style="border-collapse:collapse;font-size:10.5px;line-height:14px;background:#fff">{r}</table>'
 
-# ===== 10. Pascal ve binom =====
-g = []
-for n in range(6):
-    y = 8 + n * 34
-    g.append(yz(62, y + 19, f'n = {n}', GRI, 12, 'start'))
-    for r in range(n + 1):
-        x = 300 - n * 27 + r * 54
-        vurgu = (n, r) in ((4, 1), (4, 2))
-        top_ = (n, r) == (5, 2)
-        g.append(dk(x - 22, y, 44, 27, PEMBE if vurgu else ('#c9d2fb' if top_ else ACIK),
-                    TURUNCU if vurgu else MAVI, 2 if vurgu or top_ else 1.1))
-        g.append(yz(x, y + 19, comb(n, r), LACIVERT, 14))
-g += [yz(478, 120, 'C(4,1) + C(4,2)', TURUNCU, 13, 'start'), yz(478, 142, '= C(5,2)', MAVI, 13, 'start'),
-      yz(478, 36, 'satır toplamı', '#222', 13, 'start'), yz(478, 56, '2ⁿ', '#222', 14, 'start')]
-assert all(sum(comb(n, r) for r in range(n + 1)) == 2 ** n for n in range(10))
-G10 = svg(610, 208, g)
-# (x² + 1/x)^6 sabit terim
-assert sum(1 for s in product((2, -1), repeat=6) if sum(s) == 0) == 15
-# (a − b)^7, baştan 4. terim
-kats = {}
-for s in product((0, 1), repeat=7):
-    kats[sum(s)] = kats.get(sum(s), 0) + (-1) ** sum(s)
-assert kats[3] == -35
-assert (2 * 1 - 1) ** 3 == 1
-B10 = kutu(10, 'Pascal Üçgeni ve Binom', 'Pascal’da her sayı üstündeki ikisinin toplamıdır; satırlar binom katsayılarıdır.',
-    formul(rk('(x+y)<sup>n</sup> açılımı: n+1 terim (n doğal sayı)'), rk('(r+1). terim: C(n, r) · x<sup>n−r</sup> · y<sup>r</sup> (0≤r≤n)')) + G10,
-    ornek(1, f"{rk('(x² + ' + kesir(1, 'x') + ')<sup>6</sup>')} açılımında (x ≠ 0) sabit terim kaçtır?",
-          [rk('x üssü: 2(6 − r) − r = 0 ⇒ r = 4'), 'C(6, 4)'], '15'),
-    ornek(2, '(a − b)<sup>7</sup> açılımında a’nın azalan kuvvetlerine göre baştan 4. terim nedir?',
-          [rk('r = 3: C(7, 3) · a<sup>4</sup> · (−b)<sup>3</sup>')], rk('−35a<sup>4</sup>b<sup>3</sup>')),
-    hata('(2x − 1)³ katsayılar toplamı', rk('2<sup>3</sup> = 8'), rk('x = 1: 1<sup>3</sup> = 1')))
 
-yaz(D, PID, 'Kombinasyon', 'Kombinasyon – Konu Özeti',
-    ['Kombinasyon', 'C(n, r) özellikleri', 'Koşullu seçim', 'Gruplama ve dağıtım', 'Geometrik sayma',
-     'Pascal üçgeni ve binom'],
-    '', 'KOMBİNASYON', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+def yol(sol, sag, ust, yon2=-1, x2=206):
+    return sv(220, 50, ln(8, 34, 212, 34), dr(14, 34), dr(x2, 34), ok(14, 24, 48, 24), ok(x2, 24, x2 + 34 * yon2, 24),
+              t(31, 16, sol), t(x2 + 17 * yon2, 16, sag), t(110, 47, ust))
+
+
+def cizgi(uclar, araliklar=()):
+    """Zaman çizgisi: (x, alt yazı) noktaları, (x1, x2, üst yazı) okları."""
+    g = [ln(8, 24, 212, 24)]
+    for x, m in uclar:
+        g += [dr(x, 24), t(x, 41, m)]
+    for a, b, m in araliklar:
+        g += [ok(a + 5, 14, b - 5, 14), t((a + b) / 2, 10, m)]
+    return sv(220, 44, *g)
+
+
+def depo(*d):
+    g = []
+    for i, (oran, ad, alt) in enumerate(d):
+        x = 8 + i * 66
+        h = 34 * oran
+        g += [f'<rect x="{x}" y="{4+34-h:.1f}" width="42" height="{h:.1f}" fill="#b7c4ff"/>', f'<path d="M{x} 4v34h42V4" fill="none" stroke="{A_}" stroke-width="1.6"/>',
+              t(x + 21, 17, ad), t(x + 21, 50, alt)]
+    return sv(66 * len(d) + 4, 54, *g)
+
+
+def cark(a, b, ra, rb):
+    def bir(x, r, m):
+        return (f'<circle cx="{x}" cy="32" r="{r}" fill="{Z}" stroke="{C}" stroke-width="5" stroke-dasharray="3 3"/>'
+                f'<circle cx="{x}" cy="32" r="{r-3}" fill="{Z}" stroke="{C}"/>' + t(x, 36, m))
+    return sv(16 + 2 * (ra + rb), 64, bir(6 + ra, ra, a), bir(10 + 2 * ra + rb, rb, b))
+
+def yuva(n, ic=()):
+    return sv(30 * n + 4, 24, *[kt(2 + 30 * i, 2, 26, 20, ic[i] if i < len(ic) else '') for i in range(n)])
+
+
+def nokta_(*p):
+    return ''.join(dr(x, y, 3) for x, y in p)
+
+
+def izgara(n, m, b=18):
+    g = [ln(4, 4 + i * b, 4 + n * b, 4 + i * b) for i in range(m + 1)] + [ln(4 + j * b, 4, 4 + j * b, 4 + m * b) for j in range(n + 1)]
+    return sv(n * b + 8, m * b + 8, *g)
+
+
+def masa_(n):
+    import math
+    g = [f'<circle cx="34" cy="34" r="20" fill="{Z}" stroke="{C}" stroke-width="1.5"/>']
+    g += [dr(round(34 + 28 * math.cos(2 * math.pi * i / n), 1), round(34 + 28 * math.sin(2 * math.pi * i / n), 1), 4, '#fff') for i in range(n)]
+    return sv(68, 68, *g)
+
+
+def cubuk_uz(uz, a, b, ad):
+    X = lambda v: 12 + v * 160 / uz
+    return sv(188, 38, ln(X(0), 18, X(uz), 18), f'<line x1="{X(a)}" y1="18" x2="{X(b)}" y2="18" stroke="{C}" stroke-width="6" opacity=".5"/>',
+              dr(X(0), 18, 3), dr(X(uz), 18, 3), t(X(0), 33, '0'), t(X(uz), 33, str(uz)), t((X(a) + X(b)) / 2, 10, ad))
+
+
+def top(*renk):
+    return sv(18 * len(renk) + 12, 30, f'<path d="M3 4v18q0 5 5 5h{18*len(renk)-4}q5 0 5-5V4" fill="none" stroke="{A_}" stroke-width="1.5"/>',
+              *[f'<circle cx="{15+18*i}" cy="17" r="8" fill="{"#b7c4ff" if r in "KB" else "#fff"}" stroke="{C}"/>' + t(15 + 18 * i, 21, r) for i, r in enumerate(renk)])
+
+S[5] = sekilli(S[5], {0: yuva(3, ['★', '★', '★']), 1: top(' ', ' ', ' ', ' ', ' ')})
+S[6] = sekilli(S[6], {0: sv(90, 56, nokta_((14, 40), (30, 10), (60, 8), (78, 34), (48, 48))),
+    1: sv(120, 46, ln(4, 36, 116, 36), nokta_((14, 36), (42, 36), (70, 36), (98, 36), (40, 12), (80, 8))),
+    2: sv(120, 46, ln(4, 8, 116, 8), ln(4, 38, 116, 38), nokta_((16, 8), (44, 8), (72, 8), (100, 8), (30, 38), (60, 38), (90, 38)))})
+S[7] = sekilli(S[7], {0: sv(70, 62, f'<polygon points="20,4 50,4 66,31 50,58 20,58 4,31" fill="{Z}" stroke="{C}" stroke-width="1.5"/>')})
+S[8] = sekilli(S[8], {0: izgara(2, 2), 1: sv(62, 56, izgara(2, 2, 22), t(5, 55, 'A'), t(58, 10, 'B')), 2: izgara(3, 3, 16)})
+bitir('tyt-kombinasyon-konu-ozeti', 'Kombinasyon',
+      ['Seçme', 'Özellikler', 'Gruplama', 'Dağıtım', 'Geometri', 'Binom'], S)

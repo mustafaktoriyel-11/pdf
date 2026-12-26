@@ -1,287 +1,300 @@
-"""TYT Permütasyon konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
-import os, sys
-from itertools import permutations as perm, product
-from math import factorial as F
+"""Permütasyon Konu Özeti – yeni düzen (sayfa başına bir konu). eski.json: önceki sürümden korunan kural, şekil, örnek ve sık hata."""
+import os, sys, json, re
+from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(D, '..', 'ortak'))
-sys.dont_write_bytecode = True
-from ayt_ozet import *
-
-PID = 'tyt-permutasyon-konu-ozeti'
-ACIK, KOYU_T = '#eef1ff', '#a65003'
-
-
-# ---------- SVG yardımcıları ----------
-def svg(w, h, *g):
-    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(g)}</svg>'
-
-
-def T(x, y, m, renk=LACIVERT, boy=14, hiza='middle'):
-    return (f'<text x="{x}" y="{y}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
-            f'font-weight="700" fill="{renk}">{m}</text>')
-
-
-def R(x, y, w, h, dolgu=ACIK, renk=MAVI, rx=7, k=1.8, ek=''):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" {ek}/>'
-
-
-def L(a, b, c, d, renk=MAVI, k=1.8, ek=''):
-    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{renk}" stroke-width="{k}" {ek}/>'
-
-
-def C(x, y, r, dolgu='#fff', renk=MAVI, k=1.8):
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def harf(x, y, m, renk=MAVI, dolgu='#fff', r=17):
-    return C(x, y, r, dolgu, renk, 2.2) + T(x, y + 5.5, m, LACIVERT, 15)
-
-
-KES = 'stroke-dasharray="5 4"'
-
-# ================= 1. Toplama ve çarpma =================
-g = [C(36, 72, 6, LACIVERT, LACIVERT)]
-yaprak = 0
-for ad, y in (('G₁', 32), ('G₂', 92)):
-    g += [L(36, 72, 150, y), R(150, y - 13, 44, 26), T(172, y + 5, ad)]
-    for j, p in enumerate(('P₁', 'P₂', 'P₃')):
-        yy = y + (j - 1) * 20
-        g += [L(194, y, 290, yy, MAVI, 1.4), R(290, yy - 9, 40, 18, ACIK, MAVI, 5), T(310, yy + 4.5, p, boy=12)]
-        yaprak += 1
-for ad, y in (('E₁', 136), ('E₂', 159)):
-    g += [L(36, 72, 150, y, TURUNCU), R(150, y - 10, 44, 20, '#fff6ec', TURUNCU, 5), T(172, y + 5, ad, KOYU_T, 13)]
-    yaprak += 1
-assert yaprak == 2 * 3 + 2
-g += [T(352, 36, 'gömlek VE pantolon', MAVI, 14, 'start'), T(352, 58, '2 · 3 = 6', LACIVERT, 16, 'start'),
-      T(352, 106, 'YA DA elbise', KOYU_T, 14, 'start'), T(352, 128, '+ 2', LACIVERT, 16, 'start'),
-      T(352, 162, 'toplam 8 kıyafet', LACIVERT, 15, 'start')]
-S1 = svg(540, 170, *g)
-kit = ['r'] * 4 + ['o'] * 3 + ['s'] * 2
-c1 = sum(1 for i in range(9) for j in range(i + 1, 9) if kit[i] != kit[j]); assert c1 == 26
-kiy = [(a, b) for a in range(5) for b in range(3)] + ['t1', 't2', 't3', 't4']; assert len(kiy) == 19
-B1 = kutu(1, 'Toplama ve Çarpma Kuralı', 'Ayrı seçenekleri (ya da) topla, art arda yapılan adımları (ve) çarp.',
-    S1,
-    ornek(1, '5 çanta ve 3 şapkadan birer tane ya da yalnızca 4 atkıdan biri alınacak. Kaç seçim var?',
-          ['Çanta ve şapka: 5 · 3 = 15', 'Atkı ayrı durum: 15 + 4'], f'{len(kiy)}'),
-    ornek(2, '4 roman, 3 öykü, 2 şiir kitabı (hepsi farklı) arasından türleri farklı 2 kitap kaç türlü seçilir?',
-          ['roman-öykü, roman-şiir, öykü-şiir', '4·3 + 4·2 + 3·2'], f'{c1}'),
-    hata('3 tost ya da 2 poğaçadan biri', '3 · 2 = 6', '3 + 2 = 5'))
-
-# ================= 2. Tekrarlı seçim ve boyama =================
-g = [T(100, 17, '5 renk, komşular farklı')]
-for x, y, w, ad, n in ((30, 24, 70, 'A', '5'), (100, 24, 70, 'B', '4'), (30, 66, 140, 'C', '3')):
-    g += [R(x, y, w, 42, ACIK, MAVI, 0), T(x + w / 2 - 12, y + 27, ad), T(x + w / 2 + 12, y + 28, n, TURUNCU, 20)]
-g += [T(100, 134, '5 · 4 · 3 = 60', MAVI, 16), L(230, 8, 230, 136, '#c9d1f5', 1.5),
-      T(400, 17, 'tekrar serbest: 5 harften 3’lü dizi')]
-for i in range(3):
-    x = 310 + i * 68
-    g += [R(x, 34, 46, 46), T(x + 23, 64, '5', TURUNCU, 20)]
-    if i < 2:
-        g.append(T(x + 57, 63, '·', LACIVERT, 22))
-g += [T(400, 107, '5 · 5 · 5 = 125', MAVI, 16), T(400, 134, 'r seçim, her birinde n seçenek: nʳ', KOYU_T, 13)]
-S2 = svg(570, 142, *g)
-assert sum(1 for a, b, c in product(range(5), repeat=3) if len({a, b, c}) == 3) == 60
-assert len(list(product(range(5), repeat=3))) == 125
-durak = sum(1 for d in product(range(3), repeat=4) if d.count(0) == 1); assert durak == 32
-lamba = sum(1 for d in product((0, 1), repeat=5) if any(d)); assert lamba == 31
-B2 = kutu(2, 'Tekrarlı Seçim ve Boyama', 'Her adımın seçeneğini ayrı say: tekrar serbestse sayı azalmaz, yasaksa azalır.',
-    S2,
-    ornek(1, '4 yolcu 3 durakta inecek. İlk durakta tam 1 yolcu inecekse kaç farklı iniş olur?',
-          ['İlk durakta inen: 4 seçenek', 'Diğer 3 yolcu 2 durakta: 4 · 2<sup>3</sup>'], f'{durak}'),
-    ornek(2, '5 farklı lambanın en az biri açık olacak biçimde kaç farklı durum vardır?',
-          ['Her lamba açık/kapalı: 2<sup>5</sup> = 32', 'Hepsi kapalı çıkar: 32 − 1'], f'{lamba}'),
-    hata('2 kişinin her biri 3 kapıdan birini seçiyor', '2³ = 8', '3² = 9'))
-
-# ================= 3. Faktöriyel =================
-g = []
-for r, n in enumerate((5, 4, 3)):
-    y = 14 + r * 46
-    g.append(T(60, y + 24, f'{n}!', LACIVERT, 18, 'end'))
-    g.append(T(80, y + 24, '=', LACIVERT, 18))
-    for i, v in enumerate(range(5, 0, -1)):
-        if v <= n:
-            g += [R(98 + i * 58, y, 48, 36, '#fff6ec' if v == n else ACIK, TURUNCU if v == n else MAVI), T(122 + i * 58, y + 24, v, LACIVERT, 17)]
-    g.append(T(400, y + 24, f'= {F(n)}', MAVI, 17, 'start'))
-g += [T(238, 164, '5! = 5 · 4!   ve   4! = 4 · 3!', KOYU_T, 15)]
-S3 = svg(480, 176, *g)
-c3 = (F(8) - F(7)) // F(6); assert c3 == 49
-c4 = sum(F(k) for k in range(1, 21)) % 10; assert c4 == 3
-B3 = kutu(3, 'Faktöriyel', 'n doğal sayı; n!, 1’den n’ye kadar sayıların çarpımıdır ve 0! = 1 kabul edilir.',
-    formul('n! = n · (n − 1)!  (n ≥ 1)', '0! = 1! = 1') + S3,
-    ornek(1, f"{kesir('8! − 7!', '6!')} işleminin sonucu kaçtır?",
-          ['8! = 8 · 7 · 6!,  7! = 7 · 6!', '8 · 7 − 7'], f'{c3}'),
-    ornek(2, '1! + 2! + 3! + … + 20! toplamının birler basamağı kaçtır?',
-          ['5! ve sonrası 0 ile biter.', '1 + 2 + 6 + 24 = 33'], f'{c4}'),
-    hata('2! · 3! işlemi', '6! = 720', '2 · 6 = 12'))
-
-# ================= 4. Permütasyon =================
-g = [T(20, 33, '5 kart:', LACIVERT, 14, 'start')]
-for i, h_ in enumerate('ABCDE'):
-    g.append(harf(120 + i * 52, 28, h_))
-for i, n in enumerate((5, 4)):
-    x = 173 + i * 90
-    g += [R(x, 82, 64, 54), T(x + 32, 117, n, TURUNCU, 24), T(x + 32, 157, f'{i+1}. yer', LACIVERT, 13)]
-g += [T(250, 116, '·', LACIVERT, 24), T(355, 115, '= 20', MAVI, 20, 'start'),
-      T(242, 69, 'sırayla 2 yere diz', GRI, 13)]
-S4 = svg(480, 168, *g)
-assert len(list(perm('ABCDE', 2))) == 20
-kisi = 'N123456'
-c5 = sum(1 for p in perm(kisi, 3) if p[0] != 'N'); assert c5 == 180
-c6 = sum(1 for p in perm(range(1, 7), 3) if 1 not in p); assert c6 == 60
-B4 = kutu(4, 'Permütasyon: Sıralama', 'n farklı nesneden r tanesini sırayla dizmek permütasyondur (0 ≤ r ≤ n).',
-    formul(f"<span>P(n, r) = {kesir('n!', '(n − r)!')}</span>", 'P(n, n) = n!') + S4,
-    ornek(1, '7 kişiden başkan, yazman ve sayman seçilecek. Nil başkan olmayacaksa kaç seçim var?',
-          ['Başkan 6 seçenek', 'Sonra 6 · 5: 6 · 6 · 5'], f'{c5}'),
-    ornek(2, 'Yan yana 6 sandalyeye 3 kişi oturacak. En soldaki sandalye boş kalacaksa kaç oturuş var?',
-          ['Kalan 5 sandalyeden sırayla: P(5, 3)', '5 · 4 · 3'], f'{c6}'),
-    hata('P(9, 2)', '9 · 2 = 18', '9 · 8 = 72'))
-
-# ================= 5. Rakamlar =================
-g = [T(240, 20, '0, 1, 2, …, 9 ile rakamları farklı üç basamaklı sayı')]
-for i, (n, ad, ac) in enumerate((('9', 'yüzler', '0 gelemez'), ('9', 'onlar', '0 serbest'), ('8', 'birler', '2 rakam gitti'))):
-    x = 80 + i * 130
-    g += [R(x, 38, 70, 66, '#fff6ec' if i == 0 else ACIK, TURUNCU if i == 0 else MAVI), T(x + 35, 81, n, LACIVERT, 28),
-          T(x + 35, 127, ad), T(x + 35, 147, ac, KIRMIZI if i == 0 else GRI, 12)]
-g += [T(180, 79, '·', LACIVERT, 26), T(310, 79, '·', LACIVERT, 26), T(420, 79, '= 648', MAVI, 18, 'start')]
-S5 = svg(500, 156, *g)
-assert sum(1 for x in range(100, 1000) if len(set(str(x))) == 3) == 648
-c7 = sum(1 for x in range(100, 1000) if set(str(x)) <= set('012345') and str(x) == str(x)[::-1]); assert c7 == 30
-c8 = sum(1 for p in perm((1, 2, 3, 4, 5), 3) if p[0] % 2 != p[1] % 2 and p[1] % 2 != p[2] % 2); assert c8 == 18
-B5 = kutu(5, 'Rakamlarla Sayı Yazma', 'Her basamağa bir kutu çiz ve önce koşulu olan basamağı doldur.',
-    formul('en soldaki basamak ≠ 0', 'çift sayı → birler çift') + S5,
-    ornek(1, '0, 1, 2, 3, 4, 5 ile tersten okunuşu da aynı olan kaç üç basamaklı sayı yazılır?',
-          ['Yüzler 0 olamaz: 5; onlar: 6', 'Birler = yüzler: 5 · 6 · 1'], f'{c7}'),
-    ornek(2, '1, 2, 3, 4, 5 ile rakamları farklı, tek ve çift rakamları sırayla değişen kaç üç basamaklı sayı yazılır?',
-          ['Tek-çift-tek: 3 · 2 · 2 = 12', 'Çift-tek-çift: 2 · 3 · 1 = 6'], f'{c8}'),
-    hata('0, 1, 2 ile rakamları farklı iki basamaklı sayılar', '3 · 2 = 6', '2 · 2 = 4'))
-
-# ================= 6. Yan yana =================
-g = [R(36, 22, 112, 52, '#fff6ec', TURUNCU, 26, 2, KES)]
-for x, h_ in ((66, 'A'), (118, 'B')):
-    g.append(harf(x, 48, h_, TURUNCU))
-for x, h_ in ((194, 'C'), (250, 'D'), (306, 'E')):
-    g.append(harf(x, 48, h_))
-g += [T(92, 98, 'tek öğe say', KOYU_T), T(250, 98, '+ 3 kişi', MAVI), T(362, 45, '4 öğe: 4!', LACIVERT, 16, 'start'),
-      T(362, 68, 'blok içi: 2!', KOYU_T, 16, 'start'), harf(150, 138, 'A', TURUNCU), harf(188, 138, 'B', TURUNCU),
-      T(232, 143, 'ya da', GRI, 13), harf(278, 138, 'B', TURUNCU), harf(316, 138, 'A', TURUNCU)]
-S6 = svg(500, 164, *g)
-assert sum(1 for p in perm('ABCDE') if abs(p.index('A') - p.index('B')) == 1) == F(4) * 2 == 48
-c9 = sum(1 for p in perm('ABCDE') if (lambda i: 0 < i < 4 and {p[i-1], p[i+1]} == {'B', 'C'})(p.index('A'))); assert c9 == 12
-c10 = 0
-for p in perm(range(6)):          # 0,1: Ali ile Can; 0 ve 1 yan yana, blok başta
-    if {p[0], p[1]} == {0, 1}: c10 += 1
-assert c10 == 48
-B6 = kutu(6, 'Yan Yana Olanlar', 'Yan yana duracakları tek öğe say, sonra bloğun kendi içini de sırala.',
-    formul('k kişi yan yana (n kişi): (n − k + 1)! · k!  (1 ≤ k ≤ n)') + S6,
-    ornek(1, 'A, B, C, D, E sıralanacak. B, A, C yan yana olacak ve A ortada kalacaksa kaç sıra var?',
-          ['Blok + D + E: 3! = 6', 'Blok içi BAC, CAB: 6 · 2'], f'{c9}'),
-    ornek(2, '6 kişilik sırada Ali ile Can yan yana ve sıranın en başında olacaksa kaç sıra var?',
-          ['İlk iki yer: 2! = 2', 'Kalan 4 kişi: 2 · 4!'], f'{c10}'),
-    hata('3 kişi sırada, K ile M yan yana', '2! = 2', '2! · 2! = 4'))
-
-# ================= 7. Yan yana olmasın =================
-g = []
-for i in range(5):
-    g += [R(40 + i * 96, 48, 34, 34, '#fff6ec', TURUNCU, 6, 1.8, KES), T(57 + i * 96, 71, '?', KOYU_T, 16)]
-for i, h_ in enumerate(('E₁', 'E₂', 'E₃', 'E₄')):
-    g.append(harf(105 + i * 96, 65, h_))
-g += [T(250, 25, 'Önce diğerlerini diz, ayrılacakları boşluklara koy'), T(250, 112, '4 kişi → 5 boşluk', KOYU_T, 15),
-      T(250, 140, 'Her boşluğa en fazla 1 kişi', GRI, 13)]
-S7 = svg(500, 152, *g)
-c11 = sum(1 for p in perm(range(7))
-          if all(not (a > 3 and b > 3) for a, b in zip(p, p[1:]))); assert c11 == 1440
-c12 = sum(1 for p in perm(['K1', 'K2', 'K3', 'E1', 'E2']) if all(a[0] != b[0] for a, b in zip(p, p[1:]))); assert c12 == 12
-B7 = kutu(7, 'Yan Yana Olmasın', 'Ayrı duracak kişileri, diğerlerinin arasındaki ve uçlardaki boşluklara yerleştir.',
-    formul('iki kişi için: tüm sıralar − yan yana olanlar') + S7,
-    ornek(1, '4 erkek ve 3 kız, hiçbir iki kız yan yana gelmeyecek biçimde kaç türlü sıralanır?',
-          ['Erkekler 4! = 24, kızlar 5 · 4 · 3 = 60', '24 · 60'], f'{c11}'),
-    ornek(2, '3 kız ve 2 erkek, bir kız bir erkek düzeninde kaç türlü sıralanır?',
-          ['Düzen K E K E K olmalı.', '3! · 2!'], f'{c12}'),
-    hata('3 kişiden A ile B yan yana olmasın', '3! − 2! = 4', '3! − 2! · 2! = 2'))
-
-# ================= 8. Belirli yer ve sıra =================
-g = [T(140, 20, 'Belirli yer: önce onu koy')]
-for i in range(5):
-    u = i in (0, 4)
-    g += [R(20 + i * 50, 38, 40, 44, '#fff5f5' if u else ACIK, KIRMIZI if u else MAVI), T(40 + i * 50, 66, '✗' if u else 'A?', KIRMIZI if u else LACIVERT, 15)]
-g += [T(140, 108, 'A uçta değil: 3 yer', MAVI), T(140, 132, 'kalan 4 kişi: 4!', LACIVERT), L(285, 10, 285, 145, '#c9d1f5', 1.5),
-      T(400, 20, 'Belirli sıra: yarısı')]
-for y, a, b, ok in ((55, 'A', 'B', True), (105, 'B', 'A', False)):
-    g += [harf(340, y, a, TURUNCU), harf(382, y, 'C'), harf(424, y, b, TURUNCU),
-          T(468, y + 7, '✓' if ok else '✗', YESIL if ok else KIRMIZI, 22)]
-g.append(T(400, 142, 'A, B’nin solunda', GRI, 13))
-S8 = svg(500, 152, *g)
-c13 = sum(1 for p in perm(range(6)) if p[0] != 0 and p[-1] != 0); assert c13 == 480
-c14 = sum(1 for p in perm(range(6)) if p.index(0) < p.index(1)); assert c14 == 360
-B8 = kutu(8, 'Belirli Yer ve Sıra', 'Yeri kısıtlı olanı önce yerleştir; iki kişinin sırası belliyse tüm sıraların yarısını al.',
-    formul(f"<span>A, B’nin solunda: {kesir('n!', '2')}  (n ≥ 2)</span>") + S8,
-    ornek(1, '6 kişilik sırada Ada başta ya da sonda olmayacaksa kaç sıra var?',
-          ['Ada için 4 yer, diğerleri 5!', '4 · 120'], f'{c13}'),
-    ornek(2, '6 koşucu yan yana dizilecek. Efe, Mira’nın solunda (bitişik olması gerekmez) kaç dizilişte bulunur?',
-          ['Her dizilişin Efe–Mira takaslı eşi var.', '6! / 2'], f'{c14}'),
-    hata('4 kişide A, B’nin solunda', '3! = 6', '4! / 2 = 12'))
-
-# ================= 9. Tekrarlı permütasyon =================
-g = [T(95, 18, '2 kırmızı, 1 mavi')]
-for r, dz in enumerate(('KKM', 'KMK', 'MKK')):
-    for i, ch in enumerate(dz):
-        g.append(C(55 + i * 40, 42 + r * 35, 16, '#ffd9d9' if ch == 'K' else '#cfd9ff', KIRMIZI if ch == 'K' else MAVI, 2.2))
-        g.append(T(55 + i * 40, 47 + r * 35, ch))
-g.append(T(95, 150, '3! / 2! = 3', MAVI, 16))
-assert len(set(perm('KKM'))) == 3
-ax, ay, a_ = 250, 124, 45
-for i in range(5):
-    g.append(L(ax + i * a_, ay, ax + i * a_, ay - 2 * a_, GRI, 1.4))
-for j in range(3):
-    g.append(L(ax, ay - j * a_, ax + 4 * a_, ay - j * a_, GRI, 1.4))
-g += [C(ax, ay, 6, KIRMIZI, KIRMIZI), C(ax + 4 * a_, ay - 2 * a_, 6, YESIL, YESIL),
-      T(ax - 16, ay + 6, 'A'), T(ax + 4 * a_ + 16, ay - 2 * a_ - 4, 'B'), T(ax + 2 * a_, 154, 'en kısa yol: 4 sağ, 2 yukarı → 6! / (4! · 2!)', GRI, 13)]
-pts = [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (3, 2), (4, 2)]
-for (i, j), (k, m) in zip(pts, pts[1:]):
-    g.insert(-6, L(ax + i * a_, ay - j * a_, ax + k * a_, ay - m * a_, TURUNCU, 4))
-S9 = svg(490, 160, *g)
-c15 = len({p for p in perm('0112') if p[0] != '0'}); assert c15 == 9
-bayrak = {p for p in perm('SSSYY')}
-c16 = sum(1 for p in bayrak if 'YY' not in ''.join(p)); assert len(bayrak) == 10 and c16 == 6
-assert len(set(perm('SSSSYY'))) == 15
-B9 = kutu(9, 'Tekrarlı Permütasyon', 'n nesnede aynı olanların kendi aralarındaki yer değişimi yeni diziliş vermez.',
-    formul(f"<span>{kesir('n!', 'n₁! · n₂! · …')}</span>", '<span>(n₁, n₂: aynı nesne sayıları)</span>') + S9,
-    ornek(1, '0, 1, 1, 2 rakamlarının tümüyle kaç farklı dört basamaklı sayı yazılır?',
-          [f"Tüm dizilişler {kesir('4!', '2!')} = 12", f"0 başta: {kesir('3!', '2!')} = 3 → 12 − 3"], f'{c15}'),
-    ornek(2, '3 özdeş sarı ve 2 özdeş yeşil bayrak yan yana dizilecek. Yeşiller yan yana gelmeyecekse kaç diziliş olur?',
-          [f"Tümü {kesir('5!', '3! · 2!')} = 10", f"Yeşiller yan yana {kesir('4!', '3!')} = 4 → 10 − 4"], f'{c16}'),
-    hata('1, 1, 1, 2 ile dört basamaklı sayılar', '4! = 24', '4! / 3! = 4'))
-
-# ================= 10. Dairesel =================
-import math
-g = []
-for k, dz in enumerate(('ABCD', 'DABC', 'CDAB')):
-    cx = 75 + k * 165
-    g.append(C(cx, 74, 28, '#f3e6cf', '#c9a96b', 2))
-    for i, h_ in enumerate(dz):
-        t = math.radians(-90 + 90 * i)
-        g.append(harf(round(cx + 50 * math.cos(t), 1), round(74 + 50 * math.sin(t), 1), h_, TURUNCU if h_ == 'A' else MAVI, r=15))
-    if k < 2:
-        g.append(T(cx + 82, 81, '=', LACIVERT, 24))
-g.append(T(240, 156, 'Döndürünce aynı oturuş: bir kişiyi sabitle', GRI, 13))
-S10 = svg(480, 162, *g)
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+from ozet_yeni import *
+k = kesir
+ESKI = json.load(open(os.path.join(D, 'eski.json'), encoding='utf-8'))
+EK = '''<style>
+.kural{font-size:14.5px;line-height:21px;align-self:stretch}
+.tb th{color:var(--lacivert)}
+.tb td,.tb th{height:auto;padding:2px 13px}.tb td{height:25px}
+.tb.sol td:first-child{font-weight:400;text-align:left}.tb.sol td:last-child{font-weight:700;color:var(--lacivert)}
+.tb.yatay td:first-child,.tb td:first-child b{color:var(--lacivert)}
+.tb .frac{font-size:.8em}
+.cev{border-collapse:collapse;font-size:13.5px}
+.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
+.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
+.alt-not{text-align:center;font-size:13px;color:#5a628f}
+.ust-k .yan:has(table){display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.ust-k .yan .tb td,.ust-k .yan .tb th{padding:2px 9px}
+.soz{text-align:center;font-size:13px;line-height:18px;margin:2px 0 6px;min-height:36px;font-weight:400}
+.fark{text-align:center;font-weight:700;font-size:14.5px;margin-top:5px}
+.akis{display:flex;align-items:center;justify-content:center;gap:10px}
+.dg{border:1.5px solid var(--mavi);background:var(--mz1);border-radius:8px;padding:3px 14px;text-align:center;font-size:12px;min-width:78px}
+.dg b{display:block;font-size:16px;color:var(--lacivert)}
+.ok_{display:flex;flex-direction:column;align-items:center;font-size:11.5px;line-height:14px;color:#5a628f}
+.ok_ i{font-style:normal;font-size:18px;color:var(--mavi);line-height:18px}
+.akis-not{text-align:center;font-size:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}
+.tz{padding:4px 10px;text-align:center;font-size:13px;line-height:19px}
+.tz:nth-child(even){border-left:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
+.tz .et{display:block;text-align:left;font-size:12.5px}.tz p{margin:2px 0 4px;text-align:left}
+.tz .s{font-weight:700}.tz .yanlis{background:#fff5f5;border-radius:6px}.tz .dogru{background:var(--mz1);border-radius:6px}
+.fml{display:flex;justify-content:center;gap:16px}.fml>span{border:1.5px solid var(--kenar);background:var(--mz1);border-radius:8px;padding:3px 16px;font-weight:700;font-size:16px;color:var(--lacivert);display:flex;align-items:center;gap:5px}
+.pist{display:flex;justify-content:center;gap:90px}.tz .n{font-size:12px;color:#5a628f}
+.tz svg{display:block;margin:0 auto}.tz .sc{display:flex;gap:18px;justify-content:center;font-weight:700;background:#fff5f5;border-radius:6px;padding:2px}
+</style>'''
 
 
-def daire(n):
-    """n kişinin yuvarlak masa oturuşları (0 numaralı kişi sabit)."""
-    return [(0,) + p for p in perm(range(1, n))]
+def blok(s, i):
+    d = 0
+    for m in re.finditer(r'<div\b|</div>', s[i:]):
+        d += 1 if m.group() != '</div>' else -1
+        if d == 0:
+            return s[i:i + m.end()]
+    raise ValueError
 
 
-c17 = sum(1 for p in daire(6) if (p.index(1) - p.index(0)) % 6 == 3); assert c17 == 24
-c18 = sum(1 for p in daire(6) if all((p[i] < 3) != (p[(i + 1) % 6] < 3) for i in range(6))); assert c18 == 12
-B10 = kutu(10, 'Dairesel Permütasyon', 'Döndürünce aynı olan dizilişler bir sayılır; ters çevrilebiliyorsa yarısı alınır.',
-    formul('masa: (n − 1)!', f"<span>bileklik: {kesir('(n − 1)!', '2')} (n ≥ 3, farklı boncuk)</span>") + S10,
-    ornek(1, '6 kişilik eşit aralıklı yuvarlak masada Ali ile Veli karşılıklı oturacaksa kaç oturuş var?',
-          ['Ali’yi sabitle: Veli’nin yeri 1 tane.', 'Kalan 4 kişi: 4!'], f'{c17}'),
-    ornek(2, '3 kadın ve 3 erkek yuvarlak masaya bir kadın bir erkek düzeninde kaç türlü oturur?',
-          ['Kadınlar: (3 − 1)! = 2', 'Erkekler aralara 3!: 2 · 6'], f'{c18}'),
-    hata('4 farklı boncuklu bileklik', '3! = 6', '3! / 2 = 3'))
+def ust_parca(i):
+    u = ESKI[i]['ust']
+    if '<div class="tz">' in u:
+        return '<div class="dort">' + ''.join(blok(u, m.start()) for m in re.finditer(r'<div class="tz">', u)) + '</div>'
+    if u.startswith(('<div class="ust-k">', '<div class="ust">', '<div class="govde">')):
+        u = u[u.index('>') + 1:-6]
+    return u
 
-yaz(D, PID, 'Permütasyon', 'Permütasyon – Konu Özeti',
-    ['Toplama ve çarpma', 'Faktöriyel', 'Permütasyon', 'Sayı yazma', 'Yan yana ve ayrı', 'Tekrarlı permütasyon', 'Dairesel permütasyon'],
-    '', 'PERMÜTASYON', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+def sayfa(i, nd, dene, hn, hata_=None, on='', ust=None, ornekler=None):
+    o = ESKI[i]
+    h = hata_ or o['hata']
+    orn = ornekler or o['ornek']
+    iki = f'<div class="iki">{"".join(orn)}</div>' if orn else ''
+    return (f'<div class="kutu"><div class="bas">{i + 1}. {o["ad"]}</div><div class="ic"><div class="ust-k">{on}{ust or ust_parca(i)}{neden(nd)}</div>'
+            f'{iki}{denemeler(*dene)}{sik_hata(h[0], hn, h[1], h[2])}</div></div>')
+
+
+def bitir(pid, konu, altlar, sayfalar):
+    assert len(sayfalar) == len(ESKI), 'konu düştü'
+    yaz_ozet(D, pid, konu, altlar, sayfalar)
+    y = os.path.join(D, 'konu-ozeti.html')
+    h = open(y, encoding='utf-8').read().replace('</head>', EK + '</head>', 1)
+    open(y, 'w', encoding='utf-8').write(h)
+
+
+
+
+# ---- cevap denetimi ----
+from itertools import product, permutations
+from math import factorial as f, perm
+def say(u, k): return sum(1 for x in u if k(x))
+def yan(p, a, b): return abs(p.index(a) - p.index(b)) == 1
+assert 4*3 == 12 and 3*4+5 == 17 and 4*3 + 4*2 + 3*2 == 26
+assert 2**4 == 16 and 3*2*2 == 12 and say(product(range(3), repeat=4), lambda p: len(set(p)) == 3) == 36
+assert f(5)//f(3) == 20 and f(6)+f(5) == 7*f(5) and [n for n in range(1, 40) if f(n+1)//f(n-1) == 56] == [7]
+assert perm(5, 2) == 20 and perm(6, 3) == 120 and [n for n in range(2, 30) if perm(n, 2) == 72] == [9]
+assert perm(4, 3) == 24
+assert say(permutations(range(5), 3), lambda p: p[0] and p[2] % 2 == 0) == 30
+assert say(permutations(range(6), 3), lambda p: p[0] and p[2] in (0, 5)) == 36
+assert say(permutations('ABCD'), lambda p: yan(p, 'A', 'B')) == 12
+assert say(permutations(range(5)), lambda p: max(p.index(i) for i in (0, 1, 2)) - min(p.index(i) for i in (0, 1, 2)) == 2) == 36
+assert say(permutations(range(6)), lambda p: yan(p, 0, 1) and yan(p, 2, 3)) == 96
+assert say(permutations('ABCD'), lambda p: not yan(p, 'A', 'B')) == 12
+assert say(permutations(range(5)), lambda p: not yan(p, 0, 1)) == 72
+assert say(permutations(range(6)), lambda p: all(not(p[i] < 3 and p[i+1] < 3) for i in range(5))) == 144
+assert say(permutations(range(4)), lambda p: p[0] == 0) == 6 and say(permutations(range(5)), lambda p: {p[0], p[4]} == {0, 1}) == 12
+assert say(permutations(range(5)), lambda p: p.index(0) < p.index(1) < p.index(2)) == 20
+assert len(set(permutations('AAB'))) == 3 and len(set(permutations('KAPAK'))) == 30
+assert say(set(permutations('11222')), lambda p: p == p[::-1]) == 2
+def masa(n, k=lambda p: True): return say(permutations(range(n)), lambda p: p[0] == 0 and k(p))
+assert masa(4) == 6 and masa(5, lambda p: p[1] == 1 or p[4] == 1) == 12 and masa(6, lambda p: 1 not in (p[1], p[5])) == 72
+
+S = [
+ sayfa(0, '“Ya da” ile ayrılan durumlar birbirinin yerine geçer, toplanır; “ve” ile bağlanan adımların her seçeneği ötekinin her seçeneğiyle eşleşir, çarpılır.',
+  (('4 gömlek ve 3 pantolondan birer tane kaç türlü giyilir?', '12'), ('A’dan B’ye 3, B’den C’ye 4 yol, A’dan C’ye ayrıca 5 doğrudan yol vardır. A’dan C’ye kaç yolla gidilir?', '17'),
+   ('5 çorba, 4 ana yemek ve 3 tatlıdan, türleri farklı 2 yemek kaç türlü seçilir?', '47')),
+  '“Ya da” dendiği için durumlar toplanır.'),
+ sayfa(1, 'Tekrar serbestse bir seçim sonrakini etkilemez; yasaksa kullanılan seçenek listeden düşer.',
+  (('4 soruluk doğru–yanlış testi kaç farklı biçimde yanıtlanır?', '16'), ('Yan yana 3 bölme, 3 renkle komşu bölmeler farklı renkte olacak biçimde kaç türlü boyanır?', '12'),
+   ('4 öğrenci 3 kulübe, her kulüpte en az 1 öğrenci olacak biçimde kaç türlü yazılır?', '36')),
+  'Her kişi 3 kapıdan birini seçer: 3 · 3.'),
+ sayfa(2, 'n! içinde daha küçük faktöriyeller hazır durur; büyük olanı küçüğe kadar açınca sadeleşir.',
+  ((f"{k('5!', '3!')} işleminin sonucu kaçtır?", '20'), (f"{k('6! + 5!', '5!')} kaçtır?", '7'), (f"{k('(n + 1)!', '(n − 1)!')} = 56 ise n kaçtır?", '7')),
+  'Faktöriyeller çarpılınca sayılar toplanmaz; her birini ayrı hesapla.'),
+ sayfa(3, 'İlk yer için n, sonraki için bir eksik seçenek kalır; r yer dolana kadar çarparsın.',
+  (('5 kişiden 1 başkan ve 1 yardımcı kaç türlü seçilir?', '20'), ('6 yarışmacının katıldığı yarışta ilk üç derece kaç farklı biçimde oluşur?', '120'),
+   ('P(n, 2) = 72 ise n kaçtır?', '9')),
+  'P(n, r), n’den geriye r tane ardışık sayının çarpımıdır.'),
+ sayfa(4, 'Koşullu basamağı önce doldurursan sonraki seçenek sayısı duruma göre değişmez.',
+  (('1, 2, 3, 4 ile rakamları farklı kaç üç basamaklı sayı yazılır?', '24'), ('0, 1, 2, 3, 4 ile rakamları farklı kaç üç basamaklı çift sayı yazılır?', '30'),
+   ('0, 1, 2, 3, 4, 5 ile rakamları farklı, 5’e bölünen kaç üç basamaklı sayı yazılır?', '36')),
+  'En soldaki basamağa 0 gelemez.'),
+ sayfa(5, 'Blok bir öğe gibi dizilir; bloğun içindeki her sıra ise ayrı bir diziliştir.',
+  (('4 kişi sıralanacak; A ile B yan yana olacaksa kaç sıra vardır?', '12'), ('5 farklı kitaptan belirli 3’ü yan yana olacak biçimde kaç diziliş yapılır?', '36'),
+   ('6 kişilik sırada A–B yan yana ve C–D yan yana olacaksa kaç sıra vardır?', '96')),
+  'Bloğun iki iç sırası daha vardır.'),
+ sayfa(6, 'Önce ötekileri dizersen oluşan boşluklar birbirinden ayrıdır; her boşluğa bir kişi koymak yan yanalığı önler.',
+  (('4 kişilik sırada A ile B yan yana olmayacaksa kaç sıra vardır?', '12'), ('5 kişilik sırada A ile B yan yana olmayacaksa kaç sıra vardır?', '72'),
+   ('3 farklı matematik ve 3 farklı fizik kitabı, matematik kitapları yan yana gelmeyecek biçimde kaç türlü dizilir?', '144')),
+  'Çıkarılan durumda A–B bloğunun iç sırası da sayılır.'),
+ sayfa(7, 'Kısıtlı kişi en az seçeneğe sahiptir. Sıra koşulunda ise her dizilişin yer değiştirmiş bir eşi vardır.',
+  (('4 kişilik sırada A en başta olacaksa kaç sıra vardır?', '6'), ('5 kişilik sırada A ile B iki uçta olacaksa kaç sıra vardır?', '12'),
+   ('5 kişilik sırada A, B’nin; B de C’nin solunda olacaksa (bitişik olmaları gerekmez) kaç sıra vardır?', '20')),
+  'Tüm sıraların yarısında A, B’nin solundadır.'),
+ sayfa(8, 'Aynı nesneleri kendi aralarında değiştirmek görüntüyü değiştirmez; bu fazla sayımı bölerek silersin.',
+  (('AAB harfleriyle kaç farklı diziliş yapılır?', '3'), ('KAPAK sözcüğünün harfleriyle kaç farklı diziliş yapılır?', '30'),
+   ('1, 1, 2, 2, 2 rakamlarıyla yazılan beş basamaklı sayıların kaçı tersten de aynı okunur?', '2')),
+  'Üç özdeş 1 kendi arasında 3! kez fazla sayılır.'),
+ sayfa(9, 'Yuvarlak masada başlangıç yeri yoktur; bir kişiyi sabitleyince kalanlar sıralanır.',
+  (('4 kişi yuvarlak masaya kaç türlü oturur?', '6'), ('5 kişilik yuvarlak masada A ile B yan yana olacaksa kaç oturuş vardır?', '12'),
+   ('6 kişilik yuvarlak masada A ile B yan yana olmayacaksa kaç oturuş vardır?', '72')),
+  'Çevrilebilen bileklikte her diziliş iki kez sayılır.'),
+]
+
+# ---- "Sen dene" şekilleri (işlem alanının sağında) ----
+def sekilli(s, sekiller):
+    par = s.split('İşlem alanın</span>')
+    assert len(par) == 4
+    for i, g in sekiller.items():
+        par[i + 1] = f'<div style="align-self:flex-end;margin:-18px 8px 2px 0;line-height:0">{g}</div>' + par[i + 1]
+    return 'İşlem alanın</span>'.join(par)
+
+
+C, A_, Z = '#1e3fd8', '#0b1a7a', '#f3f5ff'
+
+
+def sv(w, h, *g):
+    return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="DejaVu Sans" font-size="11">{"".join(g)}</svg>'
+
+
+def t(x, y, m, r=A_, a='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{a}" fill="{r}" font-weight="700">{m}</text>'
+
+
+def ln(a, b, c, d, r=A_, k=1.6):
+    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{r}" stroke-width="{k}"/>'
+
+
+def ok(a, b, c, d, r=C):
+    import math
+    u = math.atan2(d - b, c - a)
+    uc = ' '.join(f'{c - 7 * math.cos(u + s):.1f},{d - 7 * math.sin(u + s):.1f}' for s in (.45, -.45))
+    return ln(a, b, c, d, r) + f'<polygon points="{c},{d} {uc}" fill="{r}"/>'
+
+
+def dr(x, y, rr=4, dolu=C):
+    return f'<circle cx="{x}" cy="{y}" r="{rr}" fill="{dolu}" stroke="{C}" stroke-width="1.5"/>'
+
+
+def kt(x, y, w, h, m=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{Z}" stroke="{C}" stroke-width="1.4"/>' + (t(x + w / 2, y + h / 2 + 4, m) if m else '')
+
+
+def sema(sol, sag, oklar, W=150):
+    """Ok şeması: sol ve sağ elemanlar, oklar (i, j)."""
+    n = max(len(sol), len(sag))
+    H = 16 * n + 14
+    g = [f'<ellipse cx="{x}" cy="{H/2}" rx="20" ry="{H/2-1}" fill="{Z}" stroke="{C}"/>' for x in (24, W - 24)]
+    yy = lambda L, i: H / 2 + (i - (len(L) - 1) / 2) * 16
+    g += [t(24, yy(sol, i) + 4, v) for i, v in enumerate(sol)] + [t(W - 24, yy(sag, i) + 4, v) for i, v in enumerate(sag)]
+    g += [ok(34, yy(sol, i), W - 34, yy(sag, j)) for i, j in oklar]
+    return sv(W, H, *g)
+
+
+def cubuk(n, dolu=0, ad='', alt='', w=150, x0=0):
+    b = w / n
+    g = [f'<rect x="{2+i*b:.1f}" y="14" width="{b:.1f}" height="14" fill="{"#b7c4ff" if x0 <= i < x0+dolu else Z}" stroke="{C}"/>' for i in range(n)]
+    return sv(w + 4, 42, *g, t(2 + w / 2, 10, ad), t(2 + w / 2, 39, alt))
+
+
+def satirlar(*s):
+    """(ad, [parça yazıları]) satırları: çubuk modeli."""
+    g = []
+    for j, (ad, par) in enumerate(s):
+        y = 2 + j * 20
+        g.append(t(46, y + 12, ad, A_, 'end'))
+        x = 52
+        for p in par:
+            g.append(kt(x, y, 30, 16, p))
+            x += 30
+    return sv(56 + 30 * max(len(p) for _, p in s), 20 * len(s) + 2, *g)
+
+
+def zincir(kutular, oklar):
+    g, x = [], 2
+    for i, m in enumerate(kutular):
+        w = 9 * max(len(m), 2) + 8
+        g.append(kt(x, 14, w, 22, m))
+        x += w
+        if i < len(oklar):
+            g += [ok(x + 3, 25, x + 41, 25), t(x + 22, 12, oklar[i])]
+            x += 44
+    return sv(x + 2, 40, *g)
+
+
+def tab(*satir):
+    r = ''.join('<tr>' + ''.join(f'<td style="border:1px solid #b7c4ff;padding:0 9px;text-align:center">{v}</td>' for v in s) + '</tr>' for s in satir)
+    return f'<table style="border-collapse:collapse;font-size:10.5px;line-height:14px;background:#fff">{r}</table>'
+
+
+def yol(sol, sag, ust, yon2=-1, x2=206):
+    return sv(220, 50, ln(8, 34, 212, 34), dr(14, 34), dr(x2, 34), ok(14, 24, 48, 24), ok(x2, 24, x2 + 34 * yon2, 24),
+              t(31, 16, sol), t(x2 + 17 * yon2, 16, sag), t(110, 47, ust))
+
+
+def cizgi(uclar, araliklar=()):
+    """Zaman çizgisi: (x, alt yazı) noktaları, (x1, x2, üst yazı) okları."""
+    g = [ln(8, 24, 212, 24)]
+    for x, m in uclar:
+        g += [dr(x, 24), t(x, 41, m)]
+    for a, b, m in araliklar:
+        g += [ok(a + 5, 14, b - 5, 14), t((a + b) / 2, 10, m)]
+    return sv(220, 44, *g)
+
+
+def depo(*d):
+    g = []
+    for i, (oran, ad, alt) in enumerate(d):
+        x = 8 + i * 66
+        h = 34 * oran
+        g += [f'<rect x="{x}" y="{4+34-h:.1f}" width="42" height="{h:.1f}" fill="#b7c4ff"/>', f'<path d="M{x} 4v34h42V4" fill="none" stroke="{A_}" stroke-width="1.6"/>',
+              t(x + 21, 17, ad), t(x + 21, 50, alt)]
+    return sv(66 * len(d) + 4, 54, *g)
+
+
+def cark(a, b, ra, rb):
+    def bir(x, r, m):
+        return (f'<circle cx="{x}" cy="32" r="{r}" fill="{Z}" stroke="{C}" stroke-width="5" stroke-dasharray="3 3"/>'
+                f'<circle cx="{x}" cy="32" r="{r-3}" fill="{Z}" stroke="{C}"/>' + t(x, 36, m))
+    return sv(16 + 2 * (ra + rb), 64, bir(6 + ra, ra, a), bir(10 + 2 * ra + rb, rb, b))
+
+def yuva(n, ic=()):
+    return sv(30 * n + 4, 24, *[kt(2 + 30 * i, 2, 26, 20, ic[i] if i < len(ic) else '') for i in range(n)])
+
+
+def nokta_(*p):
+    return ''.join(dr(x, y, 3) for x, y in p)
+
+
+def izgara(n, m, b=18):
+    g = [ln(4, 4 + i * b, 4 + n * b, 4 + i * b) for i in range(m + 1)] + [ln(4 + j * b, 4, 4 + j * b, 4 + m * b) for j in range(n + 1)]
+    return sv(n * b + 8, m * b + 8, *g)
+
+
+def masa_(n):
+    import math
+    g = [f'<circle cx="34" cy="34" r="20" fill="{Z}" stroke="{C}" stroke-width="1.5"/>']
+    g += [dr(round(34 + 28 * math.cos(2 * math.pi * i / n), 1), round(34 + 28 * math.sin(2 * math.pi * i / n), 1), 4, '#fff') for i in range(n)]
+    return sv(68, 68, *g)
+
+
+def cubuk_uz(uz, a, b, ad):
+    X = lambda v: 12 + v * 160 / uz
+    return sv(188, 38, ln(X(0), 18, X(uz), 18), f'<line x1="{X(a)}" y1="18" x2="{X(b)}" y2="18" stroke="{C}" stroke-width="6" opacity=".5"/>',
+              dr(X(0), 18, 3), dr(X(uz), 18, 3), t(X(0), 33, '0'), t(X(uz), 33, str(uz)), t((X(a) + X(b)) / 2, 10, ad))
+
+
+def top(*renk):
+    return sv(18 * len(renk) + 12, 30, f'<path d="M3 4v18q0 5 5 5h{18*len(renk)-4}q5 0 5-5V4" fill="none" stroke="{A_}" stroke-width="1.5"/>',
+              *[f'<circle cx="{15+18*i}" cy="17" r="8" fill="{"#b7c4ff" if r in "KB" else "#fff"}" stroke="{C}"/>' + t(15 + 18 * i, 21, r) for i, r in enumerate(renk)])
+
+S[0] = sekilli(S[0], {1: zincir(['A', 'B', 'C'], ['3 yol', '4 yol'])})
+S[1] = sekilli(S[1], {1: yuva(3)})
+S[3] = sekilli(S[3], {0: tab(['başkan', 'yardımcı'], ['', ''])})
+S[4] = sekilli(S[4], {1: yuva(3, ['≠0', '', 'çift']), 2: yuva(3, ['≠0', '', '0/5'])})
+S[5] = sekilli(S[5], {0: sv(110, 26, kt(2, 2, 46, 20, 'A B'), kt(52, 2, 26, 20, 'C'), kt(82, 2, 26, 20, 'D'))})
+S[6] = sekilli(S[6], {2: sv(150, 26, *[t(12 + 40 * i, 18, '∧', C) for i in range(4)], *[kt(20 + 40 * i, 2, 24, 20, 'F') for i in range(3)])})
+S[7] = sekilli(S[7], {0: yuva(4, ['A']), 1: yuva(5, ['', '', '', '', ''])})
+S[9] = sekilli(S[9], {0: masa_(4), 1: masa_(5), 2: masa_(6)})
+bitir('tyt-permutasyon-konu-ozeti', 'Permütasyon',
+      ['Sayma kuralları', 'Faktöriyel', 'Sıralama', 'Yan yana', 'Tekrarlı', 'Dairesel'], S)

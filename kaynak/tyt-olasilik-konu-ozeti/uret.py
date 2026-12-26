@@ -1,259 +1,300 @@
-"""TYT Olasılık konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
-import os, sys, math
+"""Olasılık Konu Özeti – yeni düzen (sayfa başına bir konu). eski.json: önceki sürümden korunan kural, şekil, örnek ve sık hata."""
+import os, sys, json, re
 from fractions import Fraction as F
-from itertools import product, permutations, combinations
 D = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(D, '..', 'ortak'))
-sys.dont_write_bytecode = True
-from ayt_ozet import *
-
-PID = 'tyt-olasilik-konu-ozeti'
-import ayt_ozet
-ayt_ozet.CSS += '''.formul{font-size:16px;line-height:22px;padding:3px 13px}
-.ust-k{padding:2px 10px;gap:2px}.h{padding:2px 12px 4px}.h p{margin:0 0 3px}.formul{padding:2px 13px}.hata{min-height:34px;padding:1px 12px}'''
-W = 640
-ACIK, TA = '#dfe5ff', '#ffe2c2'
-
-
-def rk(x):
-    return f'<span>{x}</span>'
-
-
-def T(x, y, m, renk=LACIVERT, boy=15, hiza='middle'):
-    return (f'<text x="{x}" y="{y}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
-            f'font-weight="700" fill="{renk}">{m}</text>')
-
-
-def L(a, b, c, d, renk=MAVI, k=2):
-    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def R(x, y, w, h, dolgu='#fff', renk=MAVI, k=1.6, r=0):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def C(x, y, r, dolgu='#fff', renk=MAVI, k=2):
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}"/>'
-
-
-def S(h, *g, w=W, goster=None):
-    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{goster or h}">' + ''.join(g) + '</svg>'
+sys.path.insert(0, os.path.join(D, '..', 'ortak')); sys.dont_write_bytecode = True
+from ozet_yeni import *
+k = kesir
+ESKI = json.load(open(os.path.join(D, 'eski.json'), encoding='utf-8'))
+EK = '''<style>
+.kural{font-size:14.5px;line-height:21px;align-self:stretch}
+.tb th{color:var(--lacivert)}
+.tb td,.tb th{height:auto;padding:2px 13px}.tb td{height:25px}
+.tb.sol td:first-child{font-weight:400;text-align:left}.tb.sol td:last-child{font-weight:700;color:var(--lacivert)}
+.tb.yatay td:first-child,.tb td:first-child b{color:var(--lacivert)}
+.tb .frac{font-size:.8em}
+.cev{border-collapse:collapse;font-size:13.5px}
+.cev td{padding:0 10px;height:22px;border-bottom:1px solid var(--kenar)}.cev tr:last-child td{border-bottom:0}
+.cev .ok{color:var(--mavi);font-weight:700}.cev .m{font-weight:700;color:var(--lacivert);min-width:110px}
+.alt-not{text-align:center;font-size:13px;color:#5a628f}
+.ust-k .yan:has(table){display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.ust-k .yan .tb td,.ust-k .yan .tb th{padding:2px 9px}
+.soz{text-align:center;font-size:13px;line-height:18px;margin:2px 0 6px;min-height:36px;font-weight:400}
+.fark{text-align:center;font-weight:700;font-size:14.5px;margin-top:5px}
+.akis{display:flex;align-items:center;justify-content:center;gap:10px}
+.dg{border:1.5px solid var(--mavi);background:var(--mz1);border-radius:8px;padding:3px 14px;text-align:center;font-size:12px;min-width:78px}
+.dg b{display:block;font-size:16px;color:var(--lacivert)}
+.ok_{display:flex;flex-direction:column;align-items:center;font-size:11.5px;line-height:14px;color:#5a628f}
+.ok_ i{font-style:normal;font-size:18px;color:var(--mavi);line-height:18px}
+.akis-not{text-align:center;font-size:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;align-self:stretch}
+.tz{padding:4px 10px;text-align:center;font-size:13px;line-height:19px}
+.tz:nth-child(even){border-left:1px solid var(--kenar)}.tz:nth-child(n+3){border-top:1px solid var(--kenar)}
+.tz .et{display:block;text-align:left;font-size:12.5px}.tz p{margin:2px 0 4px;text-align:left}
+.tz .s{font-weight:700}.tz .yanlis{background:#fff5f5;border-radius:6px}.tz .dogru{background:var(--mz1);border-radius:6px}
+.fml{display:flex;justify-content:center;gap:16px}.fml>span{border:1.5px solid var(--kenar);background:var(--mz1);border-radius:8px;padding:3px 16px;font-weight:700;font-size:16px;color:var(--lacivert);display:flex;align-items:center;gap:5px}
+.pist{display:flex;justify-content:center;gap:90px}.tz .n{font-size:12px;color:#5a628f}
+.tz svg{display:block;margin:0 auto}.tz .sc{display:flex;gap:18px;justify-content:center;font-weight:700;background:#fff5f5;border-radius:6px;padding:2px}
+</style>'''
 
 
-def olas(uzay, kosul):
-    u = list(uzay)
-    return F(sum(1 for s in u if kosul(s)), len(u))
+def blok(s, i):
+    d = 0
+    for m in re.finditer(r'<div\b|</div>', s[i:]):
+        d += 1 if m.group() != '</div>' else -1
+        if d == 0:
+            return s[i:i + m.end()]
+    raise ValueError
 
 
+def ust_parca(i):
+    u = ESKI[i]['ust']
+    if '<div class="tz">' in u:
+        return '<div class="dort">' + ''.join(blok(u, m.start()) for m in re.finditer(r'<div class="tz">', u)) + '</div>'
+    if u.startswith(('<div class="ust-k">', '<div class="ust">', '<div class="govde">')):
+        u = u[u.index('>') + 1:-6]
+    return u
+
+
+def sayfa(i, nd, dene, hn, hata_=None, on='', ust=None, ornekler=None):
+    o = ESKI[i]
+    h = hata_ or o['hata']
+    orn = ornekler or o['ornek']
+    iki = f'<div class="iki">{"".join(orn)}</div>' if orn else ''
+    return (f'<div class="kutu"><div class="bas">{i + 1}. {o["ad"]}</div><div class="ic"><div class="ust-k">{on}{ust or ust_parca(i)}{neden(nd)}</div>'
+            f'{iki}{denemeler(*dene)}{sik_hata(h[0], hn, h[1], h[2])}</div></div>')
+
+
+def bitir(pid, konu, altlar, sayfalar):
+    assert len(sayfalar) == len(ESKI), 'konu düştü'
+    yaz_ozet(D, pid, konu, altlar, sayfalar)
+    y = os.path.join(D, 'konu-ozeti.html')
+    h = open(y, encoding='utf-8').read().replace('</head>', EK + '</head>', 1)
+    open(y, 'w', encoding='utf-8').write(h)
+
+
+
+
+# ---- cevap denetimi ----
+from itertools import product, combinations, permutations
+from fractions import Fraction as F
+def P(u, k, b=lambda x: True):
+    u = [x for x in u if b(x)]; return F(sum(1 for x in u if k(x)), len(u))
 Z = range(1, 7)
-IKIZAR = list(product(Z, Z))
+assert P(Z, lambda x: x % 2 == 0) == F(1, 2) and P(range(1, 21), lambda x: x % 4 == 0) == F(1, 4) and P(product('YT', repeat=3), lambda p: p.count('T') == 2) == F(3, 8)
+assert 1-F(3, 10) == F(7, 10) and P(product('YT', repeat=3), lambda p: 'T' in p) == F(7, 8) and P(product(Z, Z), lambda p: 6 in p) == F(11, 36)
+assert P(product(Z, Z), lambda p: p[0] == p[1]) == F(1, 6) and P(product(Z, Z), lambda p: sum(p) == 7) == F(1, 6) and P(product(Z, Z), lambda p: (p[0]*p[1]) % 2 == 0) == F(3, 4)
+assert P(Z, lambda x: x < 3 or x > 5) == F(1, 2) and P(range(1, 11), lambda x: x % 2 == 0 or x % 5 == 0) == F(3, 5) and F(1, 3)+F(1, 2)-F(2, 3) == F(1, 6)
+assert F(1, 2)*F(1, 3) == F(1, 6) and F(1, 2)**2 == F(1, 4) and 1-F(1, 3)*F(1, 4) == F(11, 12)
+def cek(t): return permutations(t, 2)
+assert P(cek('KKKMM'), lambda p: p == ('K', 'K')) == F(3, 10) and P(cek('KKKMM'), lambda p: p[0] != p[1]) == F(3, 5) and P(cek('AAAASS'), lambda p: p[1] == 'S') == F(1, 3)
+assert P(combinations('ABCD', 2), lambda s: 'A' in s) == F(1, 2) and P(combinations('KKKEE', 2), lambda s: s == ('E', 'E')) == F(1, 10)
+assert P(permutations('ABCD'), lambda p: abs(p.index('A')-p.index('B')) == 1) == F(1, 2)
+assert P(Z, lambda x: x == 2, lambda x: x % 2 == 0) == F(1, 3) and F(6, 10) == F(3, 5)
+assert P(product(Z, Z), lambda p: 6 in p, lambda p: sum(p) == 9) == F(1, 2)
+assert F(3, 8) == F(3-0, 8) and F(10-4, 10) == F(3, 5) and F(60-45, 60) == F(1, 4)
+assert F(1, 4) == F(90, 360) and F(36-16, 36) == F(5, 9)
 
-# ===== 1. Örnek uzay =====
-g = [R(20, 4, 440, 80, '#fff', LACIVERT, 1.8, 12), T(42, 30, 'E', LACIVERT, 19),
-     f'<ellipse cx="371" cy="44" rx="78" ry="34" fill="{ACIK}" stroke="{MAVI}" stroke-width="2"/>', T(371, 24, 'A', MAVI, 15)]
-for i, n in enumerate(Z):
-    x = 82 + 54 * i if n < 5 else 344 + 54 * (n - 5)
-    g += [C(x, 47, 17, '#fff', LACIVERT), T(x, 53, n, LACIVERT, 16)]
-g += [T(480, 30, 'zar atışı', '#222', 13, 'start'), T(480, 49, 's(E) = 6', LACIVERT, 14, 'start'), T(480, 68, 'A = {5, 6}', MAVI, 14, 'start')]
-assert olas(Z, lambda n: n > 4) == F(2, 6)
-harf = 'MATEMATİK'
-assert olas(harf, lambda h: h in 'AEİ') == F(4, 9)
-assert olas(range(10, 100), lambda n: str(n)[0] == str(n)[1]) == F(1, 10)
-assert olas(product('YT', repeat=2), lambda s: set(s) == {'Y', 'T'}) == F(1, 2)
-B1 = kutu(1, 'Örnek Uzay ve Olay', 'Tüm sonuçların kümesi örnek uzay E, istenen sonuçların kümesi olay A’dır.',
-    S(88, *g, goster=82) + formul(rk(f"P(A) = {kesir('s(A)', 's(E)')}"), rk('0 ≤ P(A) ≤ 1'), rk('Koşul: eş olasılık')),
-    ornek(1, 'MATEMATİK sözcüğünün harfleri ayrı kartlara yazılıyor. Rastgele çekilen kartta sesli harf olma olasılığı kaçtır?',
-          ['Sesliler: A, E, A, İ → 4 kart', 'Tüm kartlar: 9'], kesir(4, 9)),
-    ornek(2, 'Rastgele seçilen iki basamaklı bir doğal sayının rakamlarının aynı olma olasılığı?',
-          ['11, 22, …, 99 → 9 sayı', 's(E) = 99 − 10 + 1 = 90'], kesir(1, 10)),
-    hata('2 para: bir yazı, bir tura', kesir(1, 3), kesir(2, 4) + ' (YT, TY)'))
+S = [
+ sayfa(0, 'Sonuçların şansı eşitse olasılık, istenen sonuçların tüm sonuçlar içindeki payıdır.',
+  (('Hilesiz zarda çift sayı gelme olasılığı kaçtır?', k(1, 2)), ('1’den 20’ye numaralı kartlardan çekilenin 4’ün katı olma olasılığı kaçtır?', k(1, 4)),
+   ('3 hilesiz para atılıyor. Tam iki tura gelme olasılığı kaçtır?', k(3, 8))),
+  'YT ile TY ayrı sonuçlardır.'),
+ sayfa(1, 'Bir olay ya gerçekleşir ya gerçekleşmez; iki olasılığın toplamı bu yüzden 1’dir.',
+  (('Yağmur yağma olasılığı 0,3 ise yağmama olasılığı kaçtır?', '0,7'), ('3 para atışında en az bir tura gelme olasılığı kaçtır?', k(7, 8)),
+   ('İki zar atılıyor. En az birinin 6 gelme olasılığı kaçtır?', k(11, 36))),
+  '“En az bir olsun”un tersi “hiç olmasın”dır.'),
+ sayfa(2, 'İlk aşamanın her sonucu ikinci aşamanın her sonucuyla eşleşir.',
+  (('İki zarın aynı gelme olasılığı kaçtır?', k(1, 6)), ('İki zarın toplamının 7 gelme olasılığı kaçtır?', k(1, 6)),
+   ('İki zarın çarpımının çift gelme olasılığı kaçtır?', k(3, 4))),
+  '(1, 2) ile (2, 1) ayrı durumlardır.'),
+ sayfa(3, 'İki olayın ortak sonuçları iki toplamda da yer alır; bir kopyasını çıkarırsın.',
+  (('Zarda 3’ten küçük ya da 5’ten büyük gelme olasılığı kaçtır?', k(1, 2)), ('1’den 10’a kadar bir sayının 2’ye veya 5’e bölünme olasılığı kaçtır?', k(3, 5)),
+   (f"P(A) = {k(1, 3)}, P(B) = {k(1, 2)}, P(A ∪ B) = {k(2, 3)} ise P(A ∩ B) kaçtır?", k(1, 6))),
+  'Ortak kısım iki kez sayılmıştır.'),
+ sayfa(4, 'Bağımsız olaylarda biri, ötekinin örnek uzayını daraltmaz; oranlar doğrudan çarpılır.',
+  (('Para tura ve zar 5 ya da 6 gelsin. Olasılık kaçtır?', k(1, 6)), ('İki para atışının ikisinin de tura gelme olasılığı kaçtır?', k(1, 4)),
+   (f"Bir hedefi Ali {k(2, 3)}, Ece {k(3, 4)} olasılıkla vuruyor. İkisi birer atış yaparsa hedefin vurulma olasılığı kaçtır?", k(11, 12))),
+  'Paranın hafızası yoktur; her atış yeniden yarı yarıyadır.'),
+ sayfa(5, 'Çekilen geri konmayınca torba değişir; ikinci dalın oranı ilk sonuca göre yazılır.',
+  (('3 kırmızı, 2 mavi toptan geri atmadan 2 top çekiliyor. İkisinin de kırmızı olma olasılığı kaçtır?', k(3, 10)), ('Aynı torbadan çekilen iki topun farklı renkte olma olasılığı kaçtır?', k(3, 5)),
+   ('4 sağlam, 2 bozuk ampulden geri atmadan 2 ampul alınıyor. İkincinin bozuk olma olasılığı kaçtır?', k(1, 3))),
+  'İlk top alınınca hem S hem toplam bir azalır.'),
+ sayfa(6, 'Pay ve payda aynı örnek uzaydan sayılırsa oran doğru çıkar.',
+  (('A, B, C, D’den 2 kişi seçiliyor. A’nın seçilme olasılığı kaçtır?', k(1, 2)), ('3 kız, 2 erkekten seçilen 2 kişinin ikisinin de erkek olma olasılığı kaçtır?', k(1, 10)),
+   ('4 kişi sıraya giriyor. A ile B’nin yan yana olma olasılığı kaçtır?', k(1, 2))),
+  '3 ikiliden 2’sinde A vardır.'),
+ sayfa(7, 'Verilen bilgi bazı sonuçları imkânsız yapar; yeni örnek uzay yalnız B’dir.',
+  (('Zarın çift geldiği biliniyor. 2 olma olasılığı kaçtır?', k(1, 3)), ('10 gözlüklünün 6’sı kızdır. Seçilen gözlüklünün kız olma olasılığı kaçtır?', k(3, 5)),
+   ('İki zarın toplamı 9 gelmiştir. Zarlardan birinin 6 olma olasılığı kaçtır?', k(1, 2))),
+  'Paydaya bütün uzay değil, B yazılır.'),
+ sayfa(8, 'Sürekli bir aralıkta sonuçlar sayılamaz; şans uzunlukla orantılıdır.',
+  (('8 cm’lik çubukta rastgele noktanın ilk 3 cm’de olma olasılığı kaçtır?', k(3, 8)), ('[0, 10] aralığından seçilen x’in 4’ten büyük olma olasılığı kaçtır?', k(3, 5)),
+   ('Otobüs saat başlarında kalkıyor. Rastgele bir anda gelen yolcunun en çok 15 dk bekleme olasılığı kaçtır?', k(1, 4))),
+  'Gerçek sayılar sayılmaz, uzunluk ölçülür.'),
+ sayfa(9, 'Nokta her küçük bölgeye alanı kadar şansla düşer.',
+  (('4 eş parçalı hedefte 1 parça boyalı. Boyalıya isabet olasılığı kaçtır?', k(1, 4)), ('Daire şeklindeki çarkta 90°’lik dilime gelme olasılığı kaçtır?', k(1, 4)),
+   ('Kenarı 6 olan karenin ortasında kenarı 4 olan kare var. Seçilen noktanın iki kare arasında olma olasılığı kaçtır?', k(5, 9))),
+  'Alan yarıçapın karesiyle büyür.'),
+]
 
-# ===== 2. Tümleyen =====
-g = [R(150, 2, 340, 70, TA, LACIVERT, 1.8, 10), C(280, 37, 30, ACIK), T(280, 44, 'A', MAVI, 19),
-     T(420, 44, 'A′', TURUNCU, 19), T(170, 23, 'E', LACIVERT, 17),
-     L(90, 97, 550, 97, '#222', 1.6)]
-for x, ust, alt in ((90, '0', 'imkânsız'), (320, '1/2', ''), (550, '1', 'kesin')):
-    g += [L(x, 91, x, 103, '#222', 1.8), T(x, 87, ust, LACIVERT, 14)]
-    if alt:
-        g.append(T(x, 119, alt, MAVI, 13))
-assert olas(permutations(range(3)), lambda p: any(p[i] == i for i in range(3))) == F(2, 3)
-assert F(1, 4) + 3 * F(1, 4) == 1
-B2 = kutu(2, 'Tümleyen Olay', 'A′, “A gerçekleşmez” olayıdır; A ile A′ birlikte E’yi doldurur.',
-    S(123, *g, goster=112) + formul(rk('P(A′) = 1 − P(A)'), 'P(E) = 1', 'P(∅) = 0'),
-    ornek(1, 'Olmama olasılığı, olma olasılığının 3 katıysa olma olasılığı?',
-          ['P(A) + 3 · P(A) = 1', '4 · P(A) = 1'], kesir(1, 4)),
-    ornek(2, '3 mektup, 3 adresli zarfa birer tane rastgele konuyor. En az biri doğru zarfta olma olasılığı?',
-          ['Hiç doğru yok: 6’da 2 diziliş', '1 − ' + kesir(2, 6)], kesir(2, 3)),
-    hata('“En az bir” olayının tümleyeni', '“En çok bir”', '“Hiç”'))
+# ---- "Sen dene" şekilleri (işlem alanının sağında) ----
+def sekilli(s, sekiller):
+    par = s.split('İşlem alanın</span>')
+    assert len(par) == 4
+    for i, g in sekiller.items():
+        par[i + 1] = f'<div style="align-self:flex-end;margin:-18px 8px 2px 0;line-height:0">{g}</div>' + par[i + 1]
+    return 'İşlem alanın</span>'.join(par)
 
-# ===== 3. İki aşamalı =====
-g = [T(350, 14, '2. zar →', MAVI, 13), T(140, 110, '1. zar ↓', TURUNCU, 13)]
-x0, y0, w, h = 224, 40, 42, 22
-for j in Z:
-    g.append(T(x0 + (j - 1) * w + w / 2, 34, j, MAVI, 14))
-    g.append(T(x0 - 14, y0 + (j - 1) * h + 16, j, TURUNCU, 14))
-for a, b in IKIZAR:
-    x, y = x0 + (b - 1) * w, y0 + (a - 1) * h
-    g += [R(x, y, w, h, ACIK if a == b else '#fff', '#9fb0ee', 1), T(x + w / 2, y + 16, f'{a},{b}', LACIVERT if a == b else '#4a5280', 12)]
-g += [R(496, 90, 18, 14, ACIK, '#9fb0ee', 1), T(522, 102, 'aynı: 6 durum', LACIVERT, 12, 'start')]
-assert olas(IKIZAR, lambda s: s[0] > s[1]) == F(5, 12)
-assert olas(product('YT', Z), lambda s: s[0] == 'Y' and s[1] > 4) == F(1, 6)
-assert olas(IKIZAR, lambda s: sum(s) == 3) == F(2, 36)
-B3 = kutu(3, 'İki Aşamalı Deneyler', 'İki aşamalı deneyde s(E), aşamaların sonuç sayıları çarpılarak bulunur.',
-    S(174, *g) + formul(rk('İki zar: 6 · 6 = 36'), rk('n madeni para: 2<sup>n</sup>')),
-    ornek(1, 'Hilesiz iki zar atılıyor. Birinci zarın ikinciden büyük gelme olasılığı kaçtır?',
-          ['(36 − 6) : 2 = 15 durum', kesir(15, 36)], kesir(5, 12)),
-    ornek(2, 'Hilesiz bir para ve zar atılıyor. Paranın yazı, zarın 4’ten büyük gelme olasılığı kaçtır?',
-          ['s(E) = 2 · 6 = 12', '(Y, 5), (Y, 6) → 2 durum'], kesir(1, 6)),
-    hata('İki zarda toplam 3', kesir(1, 36), kesir(2, 36) + ' : (1,2), (2,1)'))
 
-# ===== 4. Birleşim =====
-g = [R(100, 4, 440, 170, '#fff', LACIVERT, 1.8, 12), T(124, 30, 'E', LACIVERT, 19),
-     f'<circle cx="268" cy="90" r="74" fill="{ACIK}" stroke="{MAVI}" stroke-width="2.4"/>',
-     f'<circle cx="372" cy="90" r="74" fill="{TA}" fill-opacity=".6" stroke="{TURUNCU}" stroke-width="2.4"/>',
-     T(230, 96, 'A', MAVI, 22), T(410, 96, 'B', TURUNCU, 22), T(320, 96, 'A∩B', LACIVERT, 15)]
-assert F(14 + 11 - 5, 25) == F(4, 5)
-assert F(1, 4) + F(1, 3) == F(7, 12)
-assert F(5, 10) + F(4, 10) - F(2, 10) == F(7, 10)
-B4 = kutu(4, '“Veya” Olasılığı', '“A veya B” için olasılıkları topla, iki kez sayılan ortak kısmı bir kez çıkar.',
-    S(178, *g) + formul(rk('P(A ∪ B) = P(A) + P(B) − P(A ∩ B)'))
-    + formul(rk('Ayrık olaylar (A ∩ B = ∅): P(A ∪ B) = P(A) + P(B)')),
-    ornek(1, '25 kişiden 14’ü gitar, 11’i keman, 5’i ikisini de çalıyor. Seçilen kişinin en az birini çalma olasılığı kaçtır?',
-          ['14 + 11 − 5 = 20 kişi', kesir(20, 25)], kesir(4, 5)),
-    ornek(2, f"A ve B ayrık olaylardır. P(A) = {kesir(1, 4)} ve P(A ∪ B) = {kesir(7, 12)} ise P(B) kaçtır?",
-          [f"P(B) = {kesir(7, 12)} − {kesir(1, 4)}"], kesir(1, 3)),
-    hata('P(A)=0,5; P(B)=0,4; P(A∩B)=0,2 ise P(A∪B)', '0,9', '0,7'))
+C, A_, Z = '#1e3fd8', '#0b1a7a', '#f3f5ff'
 
-# ===== 5. Bağımsız =====
-x0, y0, w, h = 250, 26, 250, 129
-g = [R(x0, y0, w, h, '#fff', LACIVERT, 1.8), R(x0, y0, w * 3 / 5, h, ACIK), R(x0, y0, w, h / 3, TA, TURUNCU),
-     R(x0, y0, w * 3 / 5, h / 3, '#c9a9dd', LACIVERT), T(x0 + w * .3, y0 + 31, 'A ∩ B', LACIVERT, 16),
-     L(x0, 14, x0 + w * .6, 14), L(x0, 9, x0, 19), L(x0 + w * .6, 9, x0 + w * .6, 19),
-     T(x0 + w * .6 + 8, 19, 'P(A) = 3/5', MAVI, 14, 'start'),
-     L(x0 - 12, y0, x0 - 12, y0 + h / 3, TURUNCU), L(x0 - 17, y0, x0 - 7, y0, TURUNCU), L(x0 - 17, y0 + h / 3, x0 - 7, y0 + h / 3, TURUNCU),
-     T(x0 - 22, y0 + 31, 'P(B) = 1/3', TURUNCU, 14, 'end'),
-     T(x0 + w * .3, y0 + 93, 'yalnız A', MAVI, 13),
-     T(x0, y0 + h + 20, 'mor alan: 3/5 · 1/3 = 1/5', LACIVERT, 14, 'start')]
-assert F(1, 4) * F(2, 5) == F(1, 10)
-assert olas(product('SSMMM', 'SSSSMM'), lambda s: s[0] == s[1]) == F(7, 15)
-assert olas(product('YT', repeat=4), lambda s: s[:3] == ('T',) * 3 and s[3] == 'T') / olas(product('YT', repeat=4), lambda s: s[:3] == ('T',) * 3) == F(1, 2)
-B5 = kutu(5, 'Bağımsız Olaylar', 'Biri ötekinin olasılığını değiştirmiyorsa olaylar bağımsızdır: “ve” için çarp.',
-    S(181, *g) + formul(rk('A, B bağımsız ⇔ P(A ∩ B) = P(A) · P(B)')),
-    ornek(1, f"A ve B bağımsız olaylardır. P(A) = {kesir(1, 4)}, P(A ∩ B) = {kesir(1, 10)} ise P(B) kaçtır?",
-          [f"{kesir(1, 4)} · P(B) = {kesir(1, 10)}"], kesir(2, 5)),
-    ornek(2, 'I. torbada 2 sarı 3 mor, II. torbada 4 sarı 2 mor top var. Her torbadan birer top çekiliyor. Aynı renk olma olasılığı?',
-          [f"SS: {kesir(2, 5)} · {kesir(4, 6)}, MM: {kesir(3, 5)} · {kesir(2, 6)}", f"{kesir(8, 30)} + {kesir(6, 30)}"], kesir(7, 15)),
-    hata('Hilesiz para 3 kez tura geldi; 4. atışta tura', kesir(1, 16), kesir(1, 2)))
 
-# ===== 6. Ağaç =====
-g = [C(96, 104, 5, MAVI)]
-for a, b, c, d in ((96, 104, 232, 54), (96, 104, 232, 154), (264, 54, 420, 26), (264, 54, 420, 82), (264, 154, 420, 126), (264, 154, 420, 182)):
-    g.append(L(a, b, c, d))
-for x, y, m in ((248, 54, 'S'), (248, 154, 'M'), (436, 26, 'S'), (436, 82, 'M'), (436, 126, 'S'), (436, 182, 'M')):
-    g += [C(x, y, 15, TA if m == 'S' else ACIK), T(x, y + 6, m, LACIVERT, 16)]
-for x, y, m in ((150, 62, '4/6'), (150, 156, '2/6'), (326, 30, '3/5'), (326, 90, '2/5'), (326, 130, '4/5'), (326, 190, '1/5')):
-    g.append(T(x, y, m, TURUNCU, 14))
-for y, m in ((31, 'SS: 4/6 · 3/5'), (87, 'SM: 4/6 · 2/5'), (131, 'MS: 2/6 · 4/5'), (187, 'MM: 2/6 · 1/5')):
-    g.append(T(470, y, m, LACIVERT, 14, 'start'))
-g += [T(10, 24, 'Torbada', '#222', 13, 'start'), T(10, 43, '4 sarı (S)', '#222', 13, 'start'), T(10, 62, '2 mor (M)', '#222', 13, 'start')]
-assert F(4, 6) * F(3, 5) + F(4, 6) * F(2, 5) + F(2, 6) * F(4, 5) + F(2, 6) * F(1, 5) == 1
-assert olas(permutations(range(7)), lambda p: p[2] == 0) == F(1, 7)
-assert olas(permutations('MMMMYYYYY', 2), lambda s: s[1] == 'M') == F(4, 9)
-B6 = kutu(6, 'Geri Atmadan Çekme', 'Dal boyunca olasılıkları çarp, istenen farklı yolları topla.',
-    S(200, *g, goster=180) + formul(rk('Geri atılmazsa sonraki dalda toplam sayı 1 azalır.')),
-    ornek(1, '7 anahtardan yalnız biri kapıyı açıyor. Rastgele denenen yanlış anahtar ayrılıyor. Kapının 3. denemede açılma olasılığı kaçtır?',
-          [f"{kesir(6, 7)} · {kesir(5, 6)} · {kesir(1, 5)}"], kesir(1, 7)),
-    ornek(2, '4 mor, 5 yeşil toptan geri atmadan 2 top çekiliyor. İkinci topun mor olma olasılığı kaçtır?',
-          [f"{kesir(4, 9)} · {kesir(3, 8)} + {kesir(5, 9)} · {kesir(4, 8)}", f"{kesir(12, 72)} + {kesir(20, 72)}"], kesir(4, 9)),
-    hata('İlk top S iken ikincinin S olması (üstteki torba)', kesir(4, 6), kesir(3, 5)))
+def sv(w, h, *g):
+    return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="DejaVu Sans" font-size="11">{"".join(g)}</svg>'
 
-# ===== 7. Sayma =====
-g = [T(150, 16, 'Seçim: C(4, 2) = 6', MAVI, 15)]
-P4 = {'K': (80, 52), 'L': (220, 52), 'M': (220, 148), 'N': (80, 148)}
-for p, q in combinations('KLMN', 2):
-    g.append(L(*P4[p], *P4[q], TURUNCU if 'K' in (p, q) else MAVI, 3 if 'K' in (p, q) else 1.6))
-for ad, (x, y) in P4.items():
-    g += [C(x, y, 17), T(x, y + 6, ad, LACIVERT, 16)]
-g += [T(150, 184, 'turuncu: K’nin olduğu 3 ikili', TURUNCU, 13), L(318, 10, 318, 186, '#b9c4f2', 1.4),
-      T(480, 16, 'Sıralama: 3! = 6', MAVI, 15)]
-for i, s in enumerate(permutations('KLM')):
-    x, y = 368 + 120 * (i % 2), 40 + 40 * (i // 2)
-    k = s[0] == 'K'
-    g += [R(x, y, 104, 30, TA if k else '#fff', TURUNCU if k else MAVI, 1.6, 6), T(x + 52, y + 21, ' '.join(s), LACIVERT, 15)]
-g.append(T(480, 184, 'turuncu: K başta olan 2 dizi', TURUNCU, 13))
-assert olas(permutations(['An', 'Ba', 1, 2, 3]), lambda p: {p[0], p[-1]} == {'An', 'Ba'}) == F(1, 10)
-assert olas(combinations(['m'] * 5 + ['t'] * 3, 2), lambda s: s[0] == s[1]) == F(13, 28)
-assert olas(combinations('ABC', 2), lambda s: 'A' in s) == F(2, 3)
-B7 = kutu(7, 'Sayma ile Olasılık', 'Sıra önemsizse seçim, önemliyse sıralama say: pay ve paydada aynısını.',
-    S(194, *g, goster=182) + formul(rk(f"C(n, r) = {kesir('n!', 'r! · (n − r)!')} (0 ≤ r ≤ n)"), rk('n farklı nesne: n! diziliş')),
-    ornek(1, 'Anne, baba ve 3 çocuk yan yana rastgele diziliyor. Anne ile babanın iki uçta olma olasılığı kaçtır?',
-          ['Uygun: 2! · 3! = 12', 'Tüm: 5! = 120'], kesir(1, 10)),
-    ornek(2, '5 roman, 3 şiir kitabından rastgele 2 kitap seçiliyor. İkisinin aynı türden olma olasılığı kaçtır?',
-          ['C(5, 2) + C(3, 2) = 10 + 3 = 13', 'C(8, 2) = 28'], kesir(13, 28)),
-    hata('A, B, C’den 2 kişi seçilirken A’nın seçilmesi', kesir(2, 6), kesir(2, 3)))
 
-# ===== 8. Koşullu =====
-g = [R(100, 4, 440, 168, '#fff', GRI, 1.4, 12), T(124, 30, 'E', GRI, 19),
-     f'<circle cx="262" cy="88" r="70" fill="none" stroke="{GRI}" stroke-width="2"/>',
-     f'<circle cx="368" cy="88" r="74" fill="{ACIK}" stroke="{MAVI}" stroke-width="3"/>',
-     f'<path d="M312.28 39.3A70 70 0 0 1 312.28 136.7A74 74 0 0 1 312.28 39.3Z" fill="{TA}" stroke="{TURUNCU}" stroke-width="2"/>',
-     T(224, 94, 'A', GRI, 22), T(404, 94, 'B', MAVI, 22), T(313, 94, 'A∩B', LACIVERT, 14),
-     T(547, 84, 'yeni örnek', MAVI, 12, 'start'), T(547, 100, 'uzay: B', MAVI, 12, 'start')]
-# A∩B merceğinin kesişim noktaları hesapla doğrulanır
-xk = (106 ** 2 + 70 ** 2 - 74 ** 2) / (2 * 106)
-assert abs(262 + xk - 312.28) < .01 and abs(88 - (70 ** 2 - xk ** 2) ** .5 - 39.3) < .01
-assert olas([n for n in Z if n > 2], lambda n: n % 2) == F(1, 2)
-bes = [s for s in IKIZAR if 5 in s]
-assert len(bes) == 11 and olas(bes, lambda s: sum(s) > 8) == F(5, 11)
-B8 = kutu(8, 'Koşullu Olasılık', '“B olduğu bilindiğine göre” denirse artık yalnız B’nin sonuçlarına bak.',
-    S(176, *g, goster=158) + formul(rk(f"P(A | B) = {kesir('s(A ∩ B)', 's(B)')} (B ≠ ∅)")),
-    ornek(1, 'Atılan hilesiz bir zarın 2’den büyük geldiği biliniyor. Tek sayı olma olasılığı kaçtır?',
-          ['B = {3, 4, 5, 6}', 'A ∩ B = {3, 5}'], kesir(1, 2)),
-    ornek(2, 'Hilesiz iki zardan en az birinin 5 geldiği biliniyor. Toplamın 8’den büyük olma olasılığı kaçtır?',
-          ['En az bir 5: 11 durum', '(4,5), (5,4), (5,5), (5,6), (6,5)'], kesir(5, 11)),
-    hata('s(E)=30, s(B)=12, s(A∩B)=3: P(A|B)', kesir(3, 30), kesir(3, 12)))
+def t(x, y, m, r=A_, a='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{a}" fill="{r}" font-weight="700">{m}</text>'
 
-# ===== 9. Uzunluk =====
-X = lambda t: 50 + t * 45
-g = [L(X(0), 62, X(12), 62, '#222', 1.6), L(X(2), 62, X(5), 62, TURUNCU, 9)]
-for t in range(13):
-    g += [L(X(t), 55, X(t), 69, '#222', 1.4), T(X(t), 92, t, '#222', 13)]
-g += [L(X(2), 40, X(5), 40, TURUNCU), L(X(2), 34, X(2), 46, TURUNCU), L(X(5), 34, X(5), 46, TURUNCU),
-      T(X(3.5), 24, 'istenen: 3 birim', TURUNCU, 15),
-      L(X(0), 112, X(12), 112), L(X(0), 105, X(0), 119), L(X(12), 105, X(12), 119), T(X(6), 138, 'tümü: 12 birim  →  P = 3/12', MAVI, 15)]
-assert F(sum(1 for i in range(10000) if min((i + .5) / 1000, 10 - (i + .5) / 1000) >= 3), 10000) == F(2, 5)
-assert F(sum(1 for i in range(12000) if (i + .5) / 1000 > 2 * (12 - (i + .5) / 1000)), 12000) == F(1, 3)
-B9 = kutu(9, 'Geometrik Olasılık: Uzunluk', 'Sonuçlar bir doğru parçası ya da süre üzerindeyse uzunlukları oranla.',
-    S(146, *g) + formul(rk(f"P = {kesir('istenen uzunluk', 'toplam uzunluk')}")),
-    ornek(1, '10 metrelik ip rastgele bir noktasından kesiliyor. İki parçanın da en az 3 m olma olasılığı kaçtır?',
-          ['Kesim yeri 3. ile 7. metre arası', kesir(4, 10)], kesir(2, 5)),
-    ornek(2, '|AB| = 12 cm olan [AB] üzerinde rastgele bir P noktası seçiliyor. |PA| > 2|PB| olma olasılığı kaçtır?',
-          ['|PA| > 2(12 − |PA|) → |PA| > 8', kesir(4, 12)], kesir(1, 3)),
-    hata('[0, 5]’ten seçilen gerçek x için x ≤ 2', kesir(3, 6) + ' (tam sayı saymak)', kesir(2, 5)))
 
-# ===== 10. Alan =====
-g = []
-for i, j in product(range(6), range(4)):
-    g.append(R(100 + 38 * i, 8 + 38 * j, 38, 38, ACIK if (j == 3 and i < 5) or (i == 0 and j > 0) else '#fff', MAVI, 1.4))
-assert len({(i, j) for i, j in product(range(6), range(4)) if (j == 3 and i < 5) or (i == 0 and j > 0)}) == 7
-g.append(T(214, 186, 'boyalı 7 kare / 24 kare', LACIVERT, 14))
-cx, cy, r = 470, 84, 76
-sx, sy = round(cx + r * math.sin(math.radians(120)), 2), round(cy - r * math.cos(math.radians(120)), 2)
-g += [C(cx, cy, r), f'<path d="M{cx} {cy}L{cx} {cy-r}A{r} {r} 0 0 1 {sx} {sy}Z" fill="{TA}" stroke="{TURUNCU}" stroke-width="2"/>',
-      T(cx + 34, cy - 14, '120°', TURUNCU, 14), T(cx, 186, 'boyalı 120° / 360°', LACIVERT, 14)]
-assert abs(math.pi * 3 ** 2 / 6 ** 2 - math.pi / 4) < 1e-12
-n = 500
-assert F(sum(1 for i in range(n) for j in range(n)
-             if min((i + .5) * 5 / n, (j + .5) * 5 / n, 5 - (i + .5) * 5 / n, 5 - (j + .5) * 5 / n) >= 1), n * n) == F(9, 25)
-B10 = kutu(10, 'Geometrik Olasılık: Alan', 'Rastgele nokta bir bölgeye düşüyorsa alanları (daire diliminde açıları) oranla.',
-    S(194, *g) + formul(rk(f"P = {kesir('istenen alan', 'toplam alan')}")),
-    ornek(1, 'Kenarı 6 cm olan karenin içine, kenarlarına teğet daire çiziliyor. Karede rastgele seçilen noktanın dairede olma olasılığı kaçtır?',
-          ['r = 3 → daire alanı 9π', kesir('9π', 36)], kesir('π', 4)),
-    ornek(2, 'Kenarı 5 birim olan karede rastgele bir nokta seçiliyor. Her kenara uzaklığının en az 1 birim olma olasılığı?',
-          ['Uygun bölge: kenarı 3 olan kare', kesir('3 · 3', '5 · 5')], kesir(9, 25)),
-    hata('r = 4 dairede rastgele noktanın, içteki r = 2 dairede olması', kesir(2, 4), kesir('4π', '16π') + ' = ' + kesir(1, 4)))
+def ln(a, b, c, d, r=A_, k=1.6):
+    return f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{r}" stroke-width="{k}"/>'
 
-yaz(D, PID, 'Olasılık', 'Olasılık – Konu Özeti',
-    ['Örnek uzay', 'Tümleyen', '“Veya” ve “ve”', 'Ağaç şeması',
-     'Sayma', 'Koşullu olasılık', 'Geometrik olasılık'],
-    '', 'OLASILIK', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]], sinav='TYT')
+
+def ok(a, b, c, d, r=C):
+    import math
+    u = math.atan2(d - b, c - a)
+    uc = ' '.join(f'{c - 7 * math.cos(u + s):.1f},{d - 7 * math.sin(u + s):.1f}' for s in (.45, -.45))
+    return ln(a, b, c, d, r) + f'<polygon points="{c},{d} {uc}" fill="{r}"/>'
+
+
+def dr(x, y, rr=4, dolu=C):
+    return f'<circle cx="{x}" cy="{y}" r="{rr}" fill="{dolu}" stroke="{C}" stroke-width="1.5"/>'
+
+
+def kt(x, y, w, h, m=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{Z}" stroke="{C}" stroke-width="1.4"/>' + (t(x + w / 2, y + h / 2 + 4, m) if m else '')
+
+
+def sema(sol, sag, oklar, W=150):
+    """Ok şeması: sol ve sağ elemanlar, oklar (i, j)."""
+    n = max(len(sol), len(sag))
+    H = 16 * n + 14
+    g = [f'<ellipse cx="{x}" cy="{H/2}" rx="20" ry="{H/2-1}" fill="{Z}" stroke="{C}"/>' for x in (24, W - 24)]
+    yy = lambda L, i: H / 2 + (i - (len(L) - 1) / 2) * 16
+    g += [t(24, yy(sol, i) + 4, v) for i, v in enumerate(sol)] + [t(W - 24, yy(sag, i) + 4, v) for i, v in enumerate(sag)]
+    g += [ok(34, yy(sol, i), W - 34, yy(sag, j)) for i, j in oklar]
+    return sv(W, H, *g)
+
+
+def cubuk(n, dolu=0, ad='', alt='', w=150, x0=0):
+    b = w / n
+    g = [f'<rect x="{2+i*b:.1f}" y="14" width="{b:.1f}" height="14" fill="{"#b7c4ff" if x0 <= i < x0+dolu else Z}" stroke="{C}"/>' for i in range(n)]
+    return sv(w + 4, 42, *g, t(2 + w / 2, 10, ad), t(2 + w / 2, 39, alt))
+
+
+def satirlar(*s):
+    """(ad, [parça yazıları]) satırları: çubuk modeli."""
+    g = []
+    for j, (ad, par) in enumerate(s):
+        y = 2 + j * 20
+        g.append(t(46, y + 12, ad, A_, 'end'))
+        x = 52
+        for p in par:
+            g.append(kt(x, y, 30, 16, p))
+            x += 30
+    return sv(56 + 30 * max(len(p) for _, p in s), 20 * len(s) + 2, *g)
+
+
+def zincir(kutular, oklar):
+    g, x = [], 2
+    for i, m in enumerate(kutular):
+        w = 9 * max(len(m), 2) + 8
+        g.append(kt(x, 14, w, 22, m))
+        x += w
+        if i < len(oklar):
+            g += [ok(x + 3, 25, x + 41, 25), t(x + 22, 12, oklar[i])]
+            x += 44
+    return sv(x + 2, 40, *g)
+
+
+def tab(*satir):
+    r = ''.join('<tr>' + ''.join(f'<td style="border:1px solid #b7c4ff;padding:0 9px;text-align:center">{v}</td>' for v in s) + '</tr>' for s in satir)
+    return f'<table style="border-collapse:collapse;font-size:10.5px;line-height:14px;background:#fff">{r}</table>'
+
+
+def yol(sol, sag, ust, yon2=-1, x2=206):
+    return sv(220, 50, ln(8, 34, 212, 34), dr(14, 34), dr(x2, 34), ok(14, 24, 48, 24), ok(x2, 24, x2 + 34 * yon2, 24),
+              t(31, 16, sol), t(x2 + 17 * yon2, 16, sag), t(110, 47, ust))
+
+
+def cizgi(uclar, araliklar=()):
+    """Zaman çizgisi: (x, alt yazı) noktaları, (x1, x2, üst yazı) okları."""
+    g = [ln(8, 24, 212, 24)]
+    for x, m in uclar:
+        g += [dr(x, 24), t(x, 41, m)]
+    for a, b, m in araliklar:
+        g += [ok(a + 5, 14, b - 5, 14), t((a + b) / 2, 10, m)]
+    return sv(220, 44, *g)
+
+
+def depo(*d):
+    g = []
+    for i, (oran, ad, alt) in enumerate(d):
+        x = 8 + i * 66
+        h = 34 * oran
+        g += [f'<rect x="{x}" y="{4+34-h:.1f}" width="42" height="{h:.1f}" fill="#b7c4ff"/>', f'<path d="M{x} 4v34h42V4" fill="none" stroke="{A_}" stroke-width="1.6"/>',
+              t(x + 21, 17, ad), t(x + 21, 50, alt)]
+    return sv(66 * len(d) + 4, 54, *g)
+
+
+def cark(a, b, ra, rb):
+    def bir(x, r, m):
+        return (f'<circle cx="{x}" cy="32" r="{r}" fill="{Z}" stroke="{C}" stroke-width="5" stroke-dasharray="3 3"/>'
+                f'<circle cx="{x}" cy="32" r="{r-3}" fill="{Z}" stroke="{C}"/>' + t(x, 36, m))
+    return sv(16 + 2 * (ra + rb), 64, bir(6 + ra, ra, a), bir(10 + 2 * ra + rb, rb, b))
+
+def yuva(n, ic=()):
+    return sv(30 * n + 4, 24, *[kt(2 + 30 * i, 2, 26, 20, ic[i] if i < len(ic) else '') for i in range(n)])
+
+
+def nokta_(*p):
+    return ''.join(dr(x, y, 3) for x, y in p)
+
+
+def izgara(n, m, b=18):
+    g = [ln(4, 4 + i * b, 4 + n * b, 4 + i * b) for i in range(m + 1)] + [ln(4 + j * b, 4, 4 + j * b, 4 + m * b) for j in range(n + 1)]
+    return sv(n * b + 8, m * b + 8, *g)
+
+
+def masa_(n):
+    import math
+    g = [f'<circle cx="34" cy="34" r="20" fill="{Z}" stroke="{C}" stroke-width="1.5"/>']
+    g += [dr(round(34 + 28 * math.cos(2 * math.pi * i / n), 1), round(34 + 28 * math.sin(2 * math.pi * i / n), 1), 4, '#fff') for i in range(n)]
+    return sv(68, 68, *g)
+
+
+def cubuk_uz(uz, a, b, ad):
+    X = lambda v: 12 + v * 160 / uz
+    return sv(188, 38, ln(X(0), 18, X(uz), 18), f'<line x1="{X(a)}" y1="18" x2="{X(b)}" y2="18" stroke="{C}" stroke-width="6" opacity=".5"/>',
+              dr(X(0), 18, 3), dr(X(uz), 18, 3), t(X(0), 33, '0'), t(X(uz), 33, str(uz)), t((X(a) + X(b)) / 2, 10, ad))
+
+
+def top(*renk):
+    return sv(18 * len(renk) + 12, 30, f'<path d="M3 4v18q0 5 5 5h{18*len(renk)-4}q5 0 5-5V4" fill="none" stroke="{A_}" stroke-width="1.5"/>',
+              *[f'<circle cx="{15+18*i}" cy="17" r="8" fill="{"#b7c4ff" if r in "KB" else "#fff"}" stroke="{C}"/>' + t(15 + 18 * i, 21, r) for i, r in enumerate(renk)])
+
+def venn(sol='', orta='', sag='', A='A', B='B'):
+    return sv(150, 62, f'<rect x="1" y="1" width="148" height="60" fill="none" stroke="{A_}"/>', t(10, 13, 'E'),
+              f'<circle cx="58" cy="33" r="27" fill="{C}" fill-opacity=".08" stroke="{C}"/><circle cx="94" cy="33" r="27" fill="{C}" fill-opacity=".08" stroke="{C}"/>',
+              t(27, 58, A), t(125, 58, B), t(47, 37, sol), t(76, 37, orta), t(106, 37, sag))
+
+
+S[3] = sekilli(S[3], {2: venn('', '?', '')})
+S[5] = sekilli(S[5], {0: top('K', 'K', 'K', 'M', 'M'), 2: top('S', 'S', 'S', 'S', 'B', 'B')})
+S[8] = sekilli(S[8], {0: cubuk_uz(8, 0, 3, 'istenen'), 1: cubuk_uz(10, 4, 10, 'x &gt; 4')})
+S[9] = sekilli(S[9], {0: sv(48, 48, f'<rect x="4" y="4" width="20" height="20" fill="#b7c4ff"/>', izgara(2, 2, 20)),
+    1: sv(56, 56, f'<circle cx="28" cy="28" r="25" fill="{Z}" stroke="{C}"/>', f'<path d="M28 28V3A25 25 0 0 1 53 28z" fill="#b7c4ff" stroke="{C}"/>'),
+    2: sv(86, 60, kt(4, 2, 56, 56), f'<rect x="13" y="11" width="38" height="38" fill="#fff" stroke="{C}"/>', t(32, 33, '4'), t(73, 33, '6'))})
+bitir('tyt-olasilik-konu-ozeti', 'Olasılık',
+      ['Tümleyen', '“Veya”', 'Bağımsız', 'Koşullu', 'Geometrik olasılık'], S)
