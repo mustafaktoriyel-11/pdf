@@ -118,7 +118,7 @@
    "konu_yazi": "tyt-permutasyon-kombinasyon",
    "zorluk": 2,
    "cevap": "B",
-   "cozum": "En kısa yol $4$ sağa ve $3$ yukarı adımdan oluşur: $\\binom{7}{3}=35$ yol vardır. $C$'den geçen yolların sayısı $\\binom{3}{1}\\cdot\\binom{4}{2}=3\\cdot 6=18$. $C$'den geçmeyen yollar $35-18=17$ tanedir."
+   "cozum": "3 öğrenci ve 5 boş koltuk vardır. 5 boş koltuk yan yana düşünülürse aralarında ve uçlarında $6$ yer oluşur. Öğrenciler bu yerlerden farklı üçüne oturursa aralarında en az bir boş koltuk kalır: $\\binom63=20$. Öğrenciler kendi aralarında $3!=6$ biçimde sıralanır. $20\\cdot 6=120$."
   },
   {
    "no": 15,
@@ -282,11 +282,11 @@
   },
   {
    "no": 35,
-   "konu": "Üçgende Benzerlik",
-   "konu_yazi": "tyt-ucgende-benzerlik",
+   "konu": "Dik Üçgen ve Pisagor",
+   "konu_yazi": "tyt-dik-ucgen-ve-pisagor",
    "zorluk": 2,
    "cevap": "B",
-   "cozum": "Karenin bir kenarı $x$ olsun. $[NM]\\parallel[BC]$ olduğundan ANM ve ABC üçgenleri benzerdir: $\\dfrac{x}{12}=\\dfrac{6-x}{6}$, $x=4$. Üçgenin alanı $\\dfrac{12\\cdot 6}{2}=36$, karenin alanı $16$'dır. Fark $36-16=20$."
+   "cozum": "Öklid bağıntısından $|AH|^2=|BH|\\cdot|HC|=9\\cdot 16=144$, yani $|AH|=12$. ADHE dörtgeninin A, D ve E açıları dik olduğundan bu dörtgen bir dikdörtgendir. Dikdörtgenin köşegenleri eşit olduğundan $|DE|=|AH|=12$."
   },
   {
    "no": 36,

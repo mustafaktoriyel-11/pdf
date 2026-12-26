@@ -24,7 +24,7 @@ def person(x,y,h=46,c=M): return ci(x,y-h+7,7,c,c,1)+path(f'M{x-8} {y-h*.3}V{y-h
 def axes(x0,y0,x1,y1,xl,yl): return ln(x0,y0,x1,y0)+ln(x0,y0,x0,y1)+tx(x0+8,y1+2,yl,13,L,'start')+tx(x1+6,y0+5,xl,13,L,'start')
 def vt(rows): return table(rows)
 
-CSS=open('/home/claude/deneme/stil.css').read()+'''body{font-size:15px;line-height:1.55}.f{margin:6px 0 11px}.o span{font-size:14px;padding:6px}.o span.uz{font-size:11.5px;gap:4px;padding:7px 4px}.q{padding-top:14px}.f svg{zoom:.88;max-width:640px}.vt{font-size:14px}.vt td,.vt th{padding:6px 18px}
+CSS=open('/home/claude/deneme/stil.css').read()+'''body{font-size:15px;line-height:1.55}.f{margin:6px 0 11px}.o>span{font-size:14px;padding:6px}.o>span.uz{font-size:11.5px;gap:4px;padding:7px 4px}.q{padding-top:14px}.f svg{zoom:.88;max-width:640px}.vt{font-size:14px}.vt td,.vt th{padding:6px 18px}
 .s{font-size:12px}
 .kp2{width:210mm;height:296.5mm;position:relative;overflow:hidden;background:#fff}.kp2 .ic{padding:15mm 18mm 0}.kp2 .ic>img{height:17mm}
 .kp2 h1{font-size:60px;line-height:1.08;margin:15mm 0 0;color:#0b1a7a;letter-spacing:-1.5px}.kp2 .sv{margin-top:6mm;font-size:21px;font-weight:700;color:var(--v)}
@@ -70,21 +70,21 @@ class Ex(Exam):
         return f'<svg viewBox="0 0 900 500" preserveAspectRatio="xMidYMid slice">{b}</svg>'
     def build(s):
         assert len(s.Q)==40,len(s.Q)
-        name=f'TYT Matematik Denemesi {s.no}'
-        head=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="ust-yazi" content="TYT Matematik • Deneme {s.no}"><link rel="stylesheet" href="file:///home/claude/pdf/kaynak/sablon.css"><style>{CSS}</style>'
+        name=f'{getattr(s,"SN","TYT")} Matematik Denemesi {s.no}'
+        head=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="ust-yazi" content="{getattr(s,'SN','TYT')} Matematik • Deneme {s.no}"><link rel="stylesheet" href="file:///home/claude/pdf/kaynak/sablon.css"><style>{CSS}</style>'
         def block(i):
             q=s.Q[i]
-            return (f'<section class="q{" g" if q["geo"] else ""}"><div class="n">{i+1}</div><div class="b">'+(q['text'] if '<div' in q['text'] else f'<p>{q["text"]}</p>')
-              +(f'<div class="f">{q["fig"]}</div>' if q['fig'] else '')+f'<p class="a">{q["ask"]}</p><div class="o">'+''.join(f'<span{chr(32)+"class=uz" if max(len(x) for x in q["o"])>10 else ""}><i>{c}</i>{v}</span>' for c,v in zip('ABCDE',q['o']))+'</div><div class="bos"></div></div></section>')
+            return (f'<section class="q{" g" if q["geo"] else ""}{" sade" if getattr(s,"SN","") and "<svg" not in q["fig"]+q["text"] else ""}"><div class="n">{i+1}</div><div class="b">'+(q['text'] if '<div' in q['text'] or q['text'].startswith('<p') else f'<p>{q["text"]}</p>')
+              +(f'<div class="f">{q["fig"]}</div>' if q['fig'] else '')+f'<p class="a">{q["ask"]}</p><div class="o'+(' gen' if q.get('genis') else '')+'">'+''.join(f'<span{chr(32)+"class=uz" if max(len(re.sub("<[^>]+>","",x)) for x in q["o"])>10 else ""}><i>{c}</i>{v}</span>' for c,v in zip('ABCDE',q['o']))+'</div><div class="bos"></div></div></section>')
         pages=''.join('<div class="pg"><div class="qs">'+block(i)+block(i+1)+'</div></div>' for i in range(0,40,2))
         key=''.join('<tr>'+''.join(f'<th>{a+j+1}</th>' for j in range(10))+'</tr><tr>'+''.join(f'<td>{s.Q[a+j]["h"]}</td>' for j in range(10))+'</tr>' for a in range(0,40,10))
         pages+=(f'<div class="son"><div class="baslik-kutusu kisa"><img class="logo-tam" src="{LOGO}"><div><h1>Cevap Anahtarı ve Kısa Çözümler</h1><div class="alt">{name}</div></div></div><table class="anahtar">{key}</table>'
           +''.join(f'<div class="s"><b>{i+1}. ({q["h"]})</b> <em>{q["konu"]}</em> — {q["sol"]}</div>' for i,q in enumerate(s.Q))+'</div>')
         pages+='''<script>document.querySelectorAll('.q').forEach(q=>{const b=q.querySelector('.bos'),v=[...q.querySelectorAll('.f svg')];if(!v.length)return;const W=Math.max(...v.map(e=>+e.getAttribute('width')));let z=Math.min(.88,640/W);const fit=()=>v.forEach(e=>e.style.zoom=z);fit();
 while(z<1.3&&b.getBoundingClientRect().height>78&&W*(z+.03)<640){z+=.03;fit()}})</script>'''
-        d=f'/home/claude/deneme/d{s.no}'; os.makedirs(d,exist_ok=True); open(d+'/s.html','w').write(head+pages)
-        open(d+'/k.html','w').write(head+f'<style>:root{{--v:{s.color}}}</style><div class="kp2"><div class="ic"><img src="{LOGO}"><h1>TYT Matematik<br>Denemesi {s.no}</h1><div class="sv">40 soru • 60 dakika</div></div><div class="ar">{s.cover()}</div>'
-          '<div class="alt2"><div class="yz">Ad Soyad:<span></span><br>Tarih:<span></span></div><div style="text-align:right"><b>30 matematik, 10 geometri</b><br>mustafaktoriyel.com</div></div></div>')
+        d=f'/home/claude/deneme/{getattr(s,"SN","TYT")[0].lower().replace("t","d")}{s.no}'; os.makedirs(d,exist_ok=True); open(d+'/s.html','w').write(head+pages)
+        open(d+'/k.html','w').write(head+f'<style>:root{{--v:{s.color}}}</style><div class="kp2"><div class="ic"><img src="{LOGO}"><h1>{getattr(s,"SN","TYT")} Matematik<br>Denemesi {s.no}</h1><div class="sv">{getattr(s,"SURE","40 soru • 60 dakika")}</div></div><div class="ar">{s.cover()}</div>'
+          '<div class="alt2"><div class="yz">Ad Soyad:<span></span><br>Tarih:<span></span></div><div style="text-align:right"><b>'+getattr(s,"DAG","30 matematik, 10 geometri")+'</b><br>mustafaktoriyel.com</div></div></div>')
         open(d+'/pr.js','w').write("""const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:702,height:1000}});
 await p.goto('file://'+__dirname+'/s.html');await p.evaluate(()=>document.fonts.ready);
 console.log(await p.evaluate(()=>JSON.stringify({bos:[...document.querySelectorAll('.bos')].map((e,i)=>[i+1,Math.round(e.getBoundingClientRect().height)]).filter(a=>a[1]<14||a[1]>190),
