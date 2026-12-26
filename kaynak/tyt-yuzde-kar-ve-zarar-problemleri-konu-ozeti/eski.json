@@ -1,0 +1,99 @@
+[
+ {
+  "ad": "Yüzde Hesabı",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>%30’u 72 olan sayının %45’i kaçtır?</p><div class=\"y\">x · 0,30 = 72 , x = 240<br>240 · 0,45 = 108<div class=\"cv\">108</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>40 kişilik bir sınıfta 14 öğrenci gözlüklüdür. Gözlüklüler sınıfın yüzde kaçıdır?</p><div class=\"y\"><span class=\"frac\"><span>14</span><span>40</span></span> · 100 = 35<div class=\"cv\">%35</div></div></div>"
+  ],
+  "hata": [
+   "“16, 64’ün yüzde kaçıdır?”",
+   "%400",
+   "%25"
+  ],
+  "ust": "<div class=\"kural\">a sayısının <b>%b’si</b>: a · <span class=\"frac\"><span>b</span><span>100</span></span><br>%b’si A olan sayı: <b>A : <span class=\"frac\"><span>b</span><span>100</span></span></b></div><div class=\"kural ek_\">A, B’nin yüzde kaçı: <span class=\"frac\"><span>A</span><span>B</span></span> · 100</div><table class=\"tb yatay\"><tr><td><b>Yüzde</b></td><td>%10</td><td>%20</td><td>%25</td><td>%50</td><td>%75</td></tr><tr><td><b>Kesir</b></td><td><span class=\"frac\"><span>1</span><span>10</span></span></td><td><span class=\"frac\"><span>1</span><span>5</span></span></td><td><span class=\"frac\"><span>1</span><span>4</span></span></td><td><span class=\"frac\"><span>1</span><span>2</span></span></td><td><span class=\"frac\"><span>3</span><span>4</span></span></td></tr></table>"
+ },
+ {
+  "ad": "Yüzde Artış ve Azalış",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Fiyatı 600 TL olan bir monta %15 zam yapılıyor. Yeni fiyat kaç TL olur?</p><div class=\"y\">600 · 1,15 = 690<div class=\"cv\">690 TL</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir mahalledeki bisiklet sayısı 250’den 310’a çıkıyor. Artış yüzde kaçtır?</p><div class=\"y\">310 − 250 = 60<br><span class=\"frac\"><span>60</span><span>250</span></span> · 100 = 24<div class=\"cv\">%24</div></div></div>"
+  ],
+  "hata": [
+   "Fiyat 40 TL’den 50 TL’ye çıktı.",
+   "<span class=\"frac\"><span>10</span><span>50</span></span> → %20",
+   "<span class=\"frac\"><span>10</span><span>40</span></span> → %25"
+  ],
+  "ust": "<div class=\"kural\">Artış ve azalışı tek <b>çarpanla</b> yaz.<br>Değişim yüzdesi = <span class=\"frac\"><span>fark</span><span><b>ilk</b> değer</span></span> · 100</div><table class=\"tb \"><tr><th>Değişim</th><th>Çarpan</th><th>Yeni değer</th></tr><tr><td>%20 artış</td><td>1,20</td><td>1,20 · x</td></tr><tr><td>%15 azalış</td><td>0,85</td><td>0,85 · x</td></tr><tr><td>%40 azalış</td><td>0,60</td><td>0,60 · x</td></tr></table>"
+ },
+ {
+  "ad": "Art Arda Değişim",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir ürüne önce %10, sonra %30 zam yapılıyor. Toplam artış yüzde kaçtır?</p><div class=\"y\">1,10 · 1,30 = 1,43<div class=\"cv\">%43</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Önce %25 indirim, sonra %20 zam gören bir ayakkabı 720 TL oluyor. İlk fiyatı kaç TL’dir?</p><div class=\"y\">x · 0,75 · 1,20 = 720<br>0,90x = 720<div class=\"cv\">x = 800 TL</div></div></div>"
+  ],
+  "hata": [
+   "%30 indirim, ardından %10 indirim",
+   "toplam %40",
+   "toplam %37"
+  ],
+  "ust": "<div class=\"kural\">Art arda değişimlerde <b>çarpanlar çarpılır</b>, yüzdeler toplanmaz.<br>Her yeni yüzde, bir önceki sonuçtan alınır.</div><div class=\"akis\"><div class=\"dg\"><span>Başlangıç</span><b>100</b></div><div class=\"ok_\"><span>%20 zam</span><i>→</i><span>· 1,20</span></div><div class=\"dg\"><span>Zamlı</span><b>120</b></div><div class=\"ok_\"><span>%20 indirim</span><i>→</i><span>· 0,80</span></div><div class=\"dg\"><span>Son</span><b>96</b></div></div><div class=\"akis-not\">%20 zam + %20 indirim = <b>%4 azalış</b></div>"
+ },
+ {
+  "ad": "Alış, Satış, Kâr, Zarar",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Alışı 350 TL olan bir saat %18 kârla kaç TL’ye satılır?</p><div class=\"y\">350 · 1,18 = 413<div class=\"cv\">413 TL</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir çanta 510 TL’ye satılınca %15 zarar ediliyor. Çantanın alış fiyatı kaç TL’dir?</p><div class=\"y\">0,85x = 510<div class=\"cv\">x = 600 TL</div></div></div>"
+  ],
+  "hata": [
+   "%20 zararla 320 TL’ye satılan malın alışı",
+   "320 · 1,20 = 384",
+   "320 : 0,80 = 400"
+  ],
+  "ust": "<div class=\"kural\"><b>Satış = Alış + Kâr</b> &nbsp;,&nbsp; <b>Satış = Alış − Zarar</b><br>Aksi söylenmedikçe kâr ve zarar yüzdesi <b>alıştan</b> (maliyetten) hesaplanır.<br>“Satış fiyatı üzerinden” denirse yüzdeyi satıştan al.</div><table class=\"tb \"><tr><th>Durum</th><th>Alış</th><th>Satış</th></tr><tr><td>%30 kâr</td><td>100x</td><td>130x</td></tr><tr><td>%10 zarar</td><td>100x</td><td>90x</td></tr><tr><td>Satış üzerinden %20 kâr</td><td>80x</td><td>100x</td></tr></table>"
+ },
+ {
+  "ad": "Etiket ve İndirim",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Etiketi 900 TL olan ürün %30 indirimle satılınca %5 kâr ediliyor. Alış fiyatı kaç TL’dir?</p><div class=\"y\">Satış: 900 · 0,70 = 630<br>1,05x = 630<div class=\"cv\">x = 600 TL</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Alışın %60 fazlasıyla etiketlenen bir ürün %25 indirimle satılıyor. Kâr yüzde kaçtır?</p><div class=\"y\">Alış 100x, etiket 160x<br>160x · 0,75 = 120x<div class=\"cv\">%20 kâr</div></div></div>"
+  ],
+  "hata": [
+   "Alışın %40 fazlası etiket, sonra %40 indirim",
+   "ne kâr ne zarar",
+   "%16 zarar"
+  ],
+  "ust": "<div class=\"kural\"><b>İndirim</b> etiket fiyatından, <b>kâr</b> alış fiyatından hesaplanır.<br>Alış fiyatı verilmemişse 100x seç.</div><div class=\"akis\"><div class=\"dg\"><span>Alış</span><b>100x</b></div><div class=\"ok_\"><span>%50 fazlası</span><i>→</i><span>· 1,50</span></div><div class=\"dg\"><span>Etiket</span><b>150x</b></div><div class=\"ok_\"><span>%20 indirim</span><i>→</i><span>· 0,80</span></div><div class=\"dg\"><span>Satış</span><b>120x</b></div></div><div class=\"akis-not\">Kâr: 120x − 100x = 20x → <b>%20 kâr</b></div>"
+ },
+ {
+  "ad": "Birden Çok Mal",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Kilosu 20 TL’den 50 kg elma alan manav, 30 kg’ını %40 kârla, kalanını %10 zararla satıyor. Toplam kâr yüzde kaçtır?</p><div class=\"y\">Maliyet: 1000 TL<br>Satış: 840 + 360 = 1200 TL<div class=\"cv\">%20 kâr</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Alış fiyatları aynı olan ürünlerinin <span style=\"white-space:nowrap\"><span class=\"frac\"><span>3</span><span>5</span></span>’ini</span> %25 kârla satan satıcı, toplamda %7 kâr etmek için kalanını yüzde kaç zararla satmalıdır?</p><div class=\"y\">Maliyet 500x, hedef satış 535x<br>İlk 3’ü 375x, kalan 2’si 160x<br>200x − 160x = 40x<div class=\"cv\">%20 zarar</div></div></div>"
+  ],
+  "hata": [
+   "Aynı fiyata biri %20 kârlı, biri %20 zararlı",
+   "ne kâr ne zarar",
+   "%4 zarar"
+  ],
+  "ust": "<div class=\"kural\"><b>Toplam kâr = toplam satış − toplam maliyet</b><br>Kâr yüzdesini toplam maliyetten hesapla.<br>İki malı da 600 TL’ye sat: birinde %20 kâr, diğerinde %20 zarar olsun.</div><table class=\"tb \"><tr><th></th><th>Alış</th><th>Satış</th></tr><tr><td>%20 kârlı mal</td><td>500 TL</td><td>600 TL</td></tr><tr><td>%20 zararlı mal</td><td>750 TL</td><td>600 TL</td></tr><tr><td><b>Toplam</b></td><td><b>1250 TL</b></td><td><b>1200 TL</b></td></tr></table><div class=\"akis-not\">50 TL zarar: 1250’nin <b>%4’ü</b></div>"
+ },
+ {
+  "ad": "Fire, KDV ve Komisyon",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Kilosu 12 TL’den alınan 100 kg domatesin %20’si çürüyor. Toplamda %20 kâr için kalanın kilosu kaç TL’ye satılmalıdır?</p><div class=\"y\">Maliyet 1200, hedef satış 1440<br>Kalan 80 kg , 1440 : 80<div class=\"cv\">18 TL</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>KDV oranı %20 olsun. KDV dahil fiyatı 840 TL olan üründeki KDV kaç TL’dir?</p><div class=\"y\">840 : 1,20 = 700<br>840 − 700 = 140<div class=\"cv\">140 TL</div></div></div>"
+  ],
+  "hata": [
+   "KDV %10 olsun. KDV dahil 220 TL’nin KDV’sizi",
+   "220 · 0,90 = 198",
+   "220 : 1,10 = 200"
+  ],
+  "ust": "<div class=\"kural\">Bu üçünde yüzdenin <b>neyin üzerinden</b> alındığına bak.</div><table class=\"tb acik\"><tr><td><b>Fire</b></td><td>Maliyet alınan malın tümünden, satış geliri yalnız kalan maldan hesaplanır.</td></tr><tr><td><b>KDV</b></td><td>KDV’li fiyat = KDV’siz fiyat · (1 + oran). Geri dönerken <b>bölersin</b>.</td></tr><tr><td><b>Komisyon</b></td><td>Hangi tutardan alındığını sorudan oku. Satıştan %5 ise 400 TL’lik satışta 20 TL komisyon çıkar, satıcıya 380 TL kalır.</td></tr></table>"
+ },
+ {
+  "ad": "Sık Tuzaklar",
+  "ornek": [],
+  "hata": null,
+  "ust": "<div class=\"ic\"><div class=\"dort\"><div class=\"tz\"><b class=\"et\">Tuzak 1</b><p>%50 azalan bir değer eski hâline dönmek için yüzde kaç artmalı?</p><div class=\"sc\"><div><b style=\"color:#d02a2a\">✗</b> %50</div><div><b style=\"color:#12894f\">✓</b> <b>%100</b></div></div><div class=\"ac\">100 → 50 → 100<br>50’yi 50 artırman gerekir.</div></div><div class=\"tz\"><b class=\"et\">Tuzak 2</b><p>A, B’den %25 fazlaysa B, A’dan yüzde kaç azdır?</p><div class=\"sc\"><div><b style=\"color:#d02a2a\">✗</b> %25</div><div><b style=\"color:#12894f\">✓</b> <b>%20</b></div></div><div class=\"ac\">B = 100, A = 125<br>Fark 25, bu kez 125’e bölünür.</div></div><div class=\"tz\"><b class=\"et\">Tuzak 3</b><p>%20’si 30 olan sayı kaçtır?</p><div class=\"sc\"><div><b style=\"color:#d02a2a\">✗</b> 30 · 0,20 = 6</div><div><b style=\"color:#12894f\">✓</b> <b>30 : 0,20 = 150</b></div></div><div class=\"ac\">Aranan sayı bütündür,<br>30’dan büyük olmalı.</div></div><div class=\"tz\"><b class=\"et\">Tuzak 4</b><p>Satış fiyatı üzerinden %20 kârla 400 TL’ye satılan malın alışı kaç TL’dir?</p><div class=\"sc\"><div><b style=\"color:#d02a2a\">✗</b> 400 : 1,20</div><div><b style=\"color:#12894f\">✓</b> <b>400 · 0,80 = 320</b></div></div><div class=\"ac\">Kâr satışın %20’si: 80 TL<br>Alış: 400 − 80</div></div></div></div>"
+ }
+]

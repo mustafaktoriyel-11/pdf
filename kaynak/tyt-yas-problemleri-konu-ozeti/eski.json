@@ -1,0 +1,99 @@
+[
+ {
+  "ad": "Geçmiş ve Gelecek",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Ali’nin 6 yıl sonraki yaşı, 4 yıl önceki yaşının 2 katıdır. Ali bugün kaç yaşındadır?</p><div class=\"y\">x + 6 = 2(x − 4)<br>x + 6 = 2x − 8<div class=\"cv\">x = 14</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Selin’in 3 yıl önceki yaşı 12’dir. Selin’in 5 yıl sonraki yaşı kaçtır?</p><div class=\"y\">x − 3 = 12 , x = 15<br>15 + 5<div class=\"cv\">20</div></div></div>"
+  ],
+  "hata": [
+   "“5 yıl önceki yaşının 3 katı”",
+   "3x − 5",
+   "3(x − 5)"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Bugünkü yaşa <b>x</b> de.<br>Geçmişe giderken <b>çıkar</b>, geleceğe giderken <b>ekle</b>.</div><table class=\"tb \"><tr><th></th><th>t yıl önce</th><th>Bugün</th><th>t yıl sonra</th></tr><tr><td>Yaş</td><td>x − t</td><td>x</td><td>x + t</td></tr><tr><td>Örnek (t = 4)</td><td>11</td><td>15</td><td>19</td></tr></table></div>"
+ },
+ {
+  "ad": "Yaşlar Toplamı",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>4 kardeşin yaşları toplamı 46’dır. Bu toplam 3 yıl sonra kaç olur?</p><div class=\"y\">Artış: 4 · 3 = 12<br>46 + 12<div class=\"cv\">58</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>3 arkadaşın yaşları toplamı 51’dir. Kaç yıl sonra toplam 72 olur?</p><div class=\"y\">51 + 3t = 72<br>3t = 21<div class=\"cv\">t = 7</div></div></div>"
+  ],
+  "hata": [
+   "3 kişinin toplamı T ise 5 yıl sonra?",
+   "T + 5",
+   "T + 15"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\"><b>n</b> kişinin yaşları toplamı <b>t</b> yılda <b>n · t</b> değişir.<br>Sonrası için ekle, öncesi için çıkar.</div><table class=\"tb \"><tr><th></th><th>Anne</th><th>Baba</th><th>Çocuk</th><th>Toplam</th></tr><tr><td>Bugün</td><td>38</td><td>41</td><td>9</td><td>88</td></tr><tr><td>4 yıl sonra</td><td>42</td><td>45</td><td>13</td><td>88 + 3 · 4 = 100</td></tr></table></div>"
+ },
+ {
+  "ad": "Yaş Farkı",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir baba ile kızının yaş farkı 28’dir. Babanın yaşı kızının yaşının 3 katı olduğunda kız kaç yaşında olur?</p><div class=\"y\">Kız k , baba 3k<br>3k − k = 28 , 2k = 28<div class=\"cv\">k = 14</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Ağabey 19, kardeşi 7 yaşındadır. Kaç yıl sonra ağabeyin yaşı kardeşininkinin 2 katı olur?</p><div class=\"y\">Fark: 19 − 7 = 12<br>2 kat olunca kardeş 12 yaşında<br>12 − 7<div class=\"cv\">5 yıl</div></div></div>"
+  ],
+  "hata": [
+   "Fark bugün 8. 10 yıl sonra fark?",
+   "8 + 10 = 18",
+   "8"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">İki kişinin <b>yaş farkı hiç değişmez.</b><br>Yaşların oranı ise zamanla değişir.</div><table class=\"tb \"><tr><th></th><th>Abla</th><th>Kardeş</th><th>Fark</th><th>Oran</th></tr><tr><td>Bugün</td><td>17</td><td>11</td><td><b>6</b></td><td><span class=\"frac\"><span>17</span><span>11</span></span></td></tr><tr><td>10 yıl sonra</td><td>27</td><td>21</td><td><b>6</b></td><td><span class=\"frac\"><span>27</span><span>21</span></span></td></tr></table><div class=\"alt-not\">Soruda fark verildiyse ya da bulunabiliyorsa önce onu yaz.</div></div>"
+ },
+ {
+  "ad": "Kat ve Oran",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir baba oğlunun 4 katı yaşındadır. 5 yıl sonra 3 katı yaşında olacaktır. Oğul bugün kaç yaşındadır?</p><div class=\"y\">4x + 5 = 3(x + 5)<br>4x + 5 = 3x + 15<div class=\"cv\">x = 10</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Ece ile Mert’in yaşlarının oranı <span style=\"white-space:nowrap\"><span class=\"frac\"><span>3</span><span>5</span></span>’tir</span>. 4 yıl sonra oran <span class=\"frac\"><span>2</span><span>3</span></span> olacaktır. Mert bugün kaç yaşındadır?</p><div class=\"y\">3(3k + 4) = 2(5k + 4)<br>k = 4<div class=\"cv\">5 · 4 = 20</div></div></div>"
+  ],
+  "hata": [
+   "“5 yıl sonra 2 katı olacak”",
+   "3x + 5 = 2x",
+   "3x + 5 = 2(x + 5)"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">“Katı” hangi zaman için söylendiyse o zamanın yaşlarını yaz.<br>Oran verildiyse yaşlara <b>3k, 5k</b> gibi değer ver.</div><table class=\"tb sol\"><tr><th>Cümle</th><th>Matematik</th></tr><tr><td>Anne kızının 3 katı yaşında</td><td>kız x , anne 3x</td></tr><tr><td>5 yıl sonra 2 katı olacak</td><td>3x + 5 = 2(x + 5)</td></tr><tr><td>Yaşlarının oranı <span class=\"frac\"><span>3</span><span>5</span></span></td><td>3k ve 5k</td></tr></table></div>"
+ },
+ {
+  "ad": "“Ben Senin Yaşındayken”",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>“Ben senin yaşındayken sen 4 yaşındaydın.” Bugün ikisinin yaşları toplamı 32 ise büyük olan kaç yaşındadır?</p><div class=\"y\">x − y = y − 4 , x = 2y − 4<br>3y − 4 = 32 , y = 12<div class=\"cv\">x = 20</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>25 yaşındaki Arda: “Sen benim yaşıma geldiğinde ben 35 olacağım.” Arda’nın konuştuğu kişi kaç yaşındadır?</p><div class=\"y\">Fark: 35 − 25 = 10<br>25 − 10<div class=\"cv\">15</div></div></div>"
+  ],
+  "hata": [
+   "Sen 4 yaşındayken benim yaşım?",
+   "x",
+   "x − (y − 4)"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">İki zamanı tabloya yaz.<br><b>Fark her sütunda aynıdır.</b></div><div class=\"yan\"><div><div class=\"soz\">“Ben senin yaşındayken sen <b>a</b> yaşındaydın.”</div><table class=\"tb \"><tr><th></th><th>O zaman</th><th>Bugün</th></tr><tr><td>Ben (büyük)</td><td>y</td><td>x</td></tr><tr><td>Sen (küçük)</td><td>a</td><td>y</td></tr></table><div class=\"fark\">x − y = y − a</div></div><div><div class=\"soz\">“Sen benim yaşıma geldiğinde ben <b>b</b> olacağım.”</div><table class=\"tb \"><tr><th></th><th>Bugün</th><th>O zaman</th></tr><tr><td>Ben (büyük)</td><td>x</td><td>b</td></tr><tr><td>Sen (küçük)</td><td>y</td><td>x</td></tr></table><div class=\"fark\">x − y = b − x</div></div></div></div>"
+ },
+ {
+  "ad": "Doğum Yılı",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>2009 doğumlu Elif ile 2013 doğumlu kardeşinin 2031 yılındaki yaşları toplamı kaçtır?</p><div class=\"y\">2031 − 2009 = 22<br>2031 − 2013 = 18<div class=\"cv\">22 + 18 = 40</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Anne, baba ve 6 yaşındaki çocuğun yaşları toplamı bugün 76’dır. 10 yıl önce ailenin yaşları toplamı kaçtı?</p><div class=\"y\">Anne + baba = 76 − 6 = 70<br>10 yıl önce çocuk yoktu.<br>70 − 2 · 10<div class=\"cv\">50</div></div></div>"
+  ],
+  "hata": [
+   "Örnek 2’de 10 yıl önceki toplam",
+   "76 − 3 · 10 = 46",
+   "70 − 2 · 10 = 50"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\"><b>Yaş = bulunulan yıl − doğum yılı</b><br>Doğum yılı küçük olan daha büyüktür.</div><table class=\"tb \"><tr><th></th><th>Doğum yılı</th><th>2020’deki yaşı</th><th>2030’daki yaşı</th></tr><tr><td>Deniz</td><td>2012</td><td>8</td><td>18</td></tr><tr><td>Can</td><td>2021</td><td>doğmadı</td><td>9</td></tr></table><div class=\"alt-not\"><b>Doğmamış kişiye eksi yaş yazma.</b> O yılın toplamına onu katma.</div></div>"
+ },
+ {
+  "ad": "Aile ve Ortalama",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Anne, baba ve iki çocuğun yaş ortalaması 24’tür. Anne ile babanın yaş ortalaması 39 ise çocukların yaş ortalaması kaçtır?</p><div class=\"y\">Toplam: 4 · 24 = 96<br>Anne + baba: 2 · 39 = 78<br>(96 − 78) : 2<div class=\"cv\">9</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir anne, iki çocuğunun yaşları toplamının 3 katı yaşındadır. 4 yıl sonra bu toplamın 2 katı yaşında olacaktır. Anne kaç yaşındadır?</p><div class=\"y\">Toplam s , anne 3s<br>3s + 4 = 2(s + 8) , s = 12<div class=\"cv\">3s = 36</div></div></div>"
+  ],
+  "hata": [
+   "4 kişinin ortalaması 5 yıl sonra?",
+   "5 · 4 = 20 artar",
+   "5 artar"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\"><b>Toplam = yaş ortalaması · kişi sayısı</b><br>Ortalama verildiyse önce toplamı bul.</div><table class=\"tb sol\"><tr><th>t yıl sonra (kimse ayrılmaz, katılmazsa)</th><th>Değişim</th></tr><tr><td>Her kişinin yaşı</td><td>t artar</td></tr><tr><td>n kişinin yaş toplamı</td><td>n · t artar</td></tr><tr><td>Yaş ortalaması</td><td>t artar</td></tr></table></div>"
+ },
+ {
+  "ad": "Sık Tuzaklar",
+  "ornek": [],
+  "hata": null,
+  "ust": "<div class=\"ic dort\"><div class=\"tz\"><b class=\"et\">1) Tek kişiyi büyütmek</b><p>Anne 30, kızı 4 yaşında. Kaç yıl sonra anne kızının 3 katı yaşında olur?</p><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 30 + t = 3 · 4</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 30 + t = 3(4 + t) , t = 9</div><div class=\"n\">Zaman herkes için geçer.</div></div><div class=\"tz\"><b class=\"et\">2) Soruyu yarıda bırakmak</b><p>Baba 32, oğlu 8 yaşında. Baba oğlunun 2 katı olduğunda oğul kaç yaşında olur?</p><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 16</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 8 + 16 = 24</div><div class=\"n\">t süredir, yaş değildir.</div></div><div class=\"tz\"><b class=\"et\">3) Kişi sayısını unutmak</b><p>İki kardeşin yaşları toplamı 20’dir. Kaç yıl sonra toplam 34 olur?</p><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 20 + t = 34 , t = 14</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 20 + 2t = 34 , t = 7</div><div class=\"n\">Her kardeş t yaş büyür.</div></div><div class=\"tz\"><b class=\"et\">4) Farkı bir yaşa eşitlemek</b><p>Yaşlarının oranı <span class=\"frac\"><span>2</span><span>5</span></span> olan iki kişinin yaş farkı 18’dir. k kaçtır?</p><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 5k = 18</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 5k − 2k = 18 , k = 6</div><div class=\"n\">Fark, iki yaşın farkıdır.</div></div></div>"
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "ad": "Cümleden Denkleme",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir sayının 3 katının 5 fazlası, aynı sayının 5 katından 7 eksiktir. Bu sayı kaçtır?</p><div class=\"y\">3x + 5 = 5x − 7<br>12 = 2x<div class=\"cv\">x = 6</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Toplamları 52 olan iki sayıdan büyüğü, küçüğünün 3 katından 4 eksiktir. Büyük sayı kaçtır?</p><div class=\"y\">x + (3x − 4) = 52<br>4x = 56 , x = 14<div class=\"cv\">3 · 14 − 4 = 38</div></div></div>"
+  ],
+  "hata": [
+   "“Bir sayının 4 fazlasının 2 katı”",
+   "2x + 4",
+   "2(x + 4)"
+  ],
+  "ust": "<div class=\"kural\">Aranana <b>x</b> de, cümleyi söylendiği sırayla çevir.</div><table class=\"cev\"><tr><td>Bir sayının 3 katının 5 fazlası</td><td class=\"ok\">→</td><td class=\"m\">3x + 5</td></tr><tr><td>Bir sayının 5 fazlasının 3 katı</td><td class=\"ok\">→</td><td class=\"m\">3(x + 5)</td></tr><tr><td>Bir sayının yarısının 4 eksiği</td><td class=\"ok\">→</td><td class=\"m\"><span class=\"frac\"><span>x</span><span>2</span></span> − 4</td></tr><tr><td>Toplamları 40 olan iki sayı</td><td class=\"ok\">→</td><td class=\"m\">x ve 40 − x</td></tr></table>"
+ },
+ {
+  "ad": "Bütünün ve Kalanın Kesri",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Ece parasının <span style=\"white-space:nowrap\"><span class=\"frac\"><span>2</span><span>5</span></span>’ini</span> harcayınca geriye 90 TL kalıyor. Ece’nin başta kaç TL’si vardı?</p><div class=\"y\">Para 5x, harcanan 2x<br>3x = 90 , x = 30<div class=\"cv\">5x = 150 TL</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Can bir kitabın önce <span style=\"white-space:nowrap\"><span class=\"frac\"><span>1</span><span>4</span></span>’ünü</span>, sonra kalanın <span style=\"white-space:nowrap\"><span class=\"frac\"><span>2</span><span>3</span></span>’ünü</span> okuyunca 45 sayfa kalıyor. Kitap kaç sayfadır?</p><div class=\"y\">Kitap 12x, kalan 9x<br>9x − 6x = 45 , x = 15<div class=\"cv\">12x = 180 sayfa</div></div></div>"
+  ],
+  "hata": [
+   "Paranın <span style=\"white-space:nowrap\"><span class=\"frac\"><span>1</span><span>3</span></span>’ü</span>, sonra kalanın <span style=\"white-space:nowrap\"><span class=\"frac\"><span>1</span><span>2</span></span>’si</span> gitti. Kalan?",
+   "1 − <span class=\"frac\"><span>1</span><span>3</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>1</span><span>6</span></span>",
+   "<span class=\"frac\"><span>2</span><span>3</span></span> · <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>"
+  ],
+  "ust": "<div class=\"kural\">Bütüne paydalara bölünebilen bir değer ver (5x, 12x gibi).<br><b>“Kalanın”</b> kesri, bütünden değil kalandan alınır.</div><svg viewBox=\"0 0 388 70\" width=\"380\" height=\"69\"><rect x=\"2\" y=\"20\" width=\"64\" height=\"26\" fill=\"#1e3fd8\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"66\" y=\"20\" width=\"64\" height=\"26\" fill=\"#1e3fd8\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"130\" y=\"20\" width=\"64\" height=\"26\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"194\" y=\"20\" width=\"64\" height=\"26\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"258\" y=\"20\" width=\"64\" height=\"26\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"322\" y=\"20\" width=\"64\" height=\"26\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><path d=\"M5 19V14H127V19\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.2\"/><text x=\"66.0\" y=\"9\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0b1a7a\">önce 1/3’ü</text><path d=\"M133 19V14H383V19\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"9\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0b1a7a\">kalan</text><path d=\"M133 47V52H191V47\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.2\"/><text x=\"162.0\" y=\"67\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0b1a7a\">kalanın 1/4’ü</text><path d=\"M197 47V52H383V47\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.2\"/><text x=\"290.0\" y=\"67\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0b1a7a\">son kalan</text></svg>"
+ },
+ {
+  "ad": "Ardışık Sayılar",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Ardışık üç tek sayının toplamı 87’dir. En büyük sayı kaçtır?</p><div class=\"y\">Sayılar x − 2, x, x + 2<br>3x = 87 , x = 29<div class=\"cv\">x + 2 = 31</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>6’nın katı olan ardışık dört sayının toplamı 180’dir. En küçük sayı kaçtır?</p><div class=\"y\">x + (x+6) + (x+12) + (x+18) = 180<br>4x + 36 = 180<div class=\"cv\">x = 36</div></div></div>"
+  ],
+  "hata": [
+   "Ardışık üç tek sayı",
+   "x, x + 1, x + 3",
+   "x, x + 2, x + 4"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Ardışık sayılar arasındaki <b>fark sabittir</b>: ilkine x de, farkı ekleyerek ilerle.</div><svg viewBox=\"0 0 300 76\" width=\"300\" height=\"76\"><rect x=\"8\" y=\"42\" width=\"64\" height=\"30\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"40\" y=\"62\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"14\" font-weight=\"700\" fill=\"#0b1a7a\">x</text><rect x=\"118\" y=\"42\" width=\"64\" height=\"30\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"150\" y=\"62\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"14\" font-weight=\"700\" fill=\"#0b1a7a\">x + 1</text><rect x=\"228\" y=\"42\" width=\"64\" height=\"30\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"260\" y=\"62\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"14\" font-weight=\"700\" fill=\"#0b1a7a\">x + 2</text><path d=\"M48 36Q95 10 142 36\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><path d=\"M133 34L142 36L140 27\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"95\" y=\"16\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">+1</text><path d=\"M158 36Q205 10 252 36\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><path d=\"M243 34L252 36L250 27\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"205\" y=\"16\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">+1</text></svg><table class=\"tb\"><tr><td>Ardışık sayılar</td><td>x, x + 1, x + 2</td></tr><tr><td>Ardışık çift ya da ardışık tek</td><td>x, x + 2, x + 4</td></tr><tr><td>Ardışık 5’in katları</td><td>x, x + 5, x + 10</td></tr></table><div class=\"ip\">Ardışık üç tek ya da çift sayıda ortadakine x de: <b>(x − 2) + x + (x + 2) = 3x</b></div></div>"
+ },
+ {
+  "ad": "Paylaştırma ve Gruplama",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Kalemler öğrencilere 4’er dağıtılırsa 13 kalem artıyor, 6’şar dağıtmak için 9 kalem daha gerekiyor. Kaç kalem vardır?</p><div class=\"y\">4x + 13 = 6x − 9<br>x = 11 (öğrenci)<div class=\"cv\">4 · 11 + 13 = 57 kalem</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Öğrenciler sıralara 2’şer oturursa 6 kişi ayakta kalıyor, 3’er oturursa 4 sıra boş kalıyor. Kaç öğrenci vardır?</p><div class=\"y\">2x + 6 = 3(x − 4)<br>x = 18 (sıra)<div class=\"cv\">2 · 18 + 6 = 42 öğrenci</div></div></div>"
+  ],
+  "hata": [
+   "3’er oturulunca 2 sıra boş (x sıra)",
+   "3x − 2",
+   "3(x − 2)"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Değişmeyen çokluğu <b>iki farklı yoldan</b> yaz ve eşitle.</div><table class=\"tb\"><tr><th>Cümle</th><th>Toplam</th></tr><tr><td>x kişiye 4’er veriliyor, 7 tane artıyor</td><td>4x + 7</td></tr><tr><td>x kişiye 6’şar vermek için 5 tane eksik</td><td>6x − 5</td></tr><tr><td>x sıraya 3’er oturuluyor, 4 kişi ayakta</td><td>3x + 4</td></tr><tr><td>x sıraya 4’er oturuluyor, 2 sıra boş</td><td>4(x − 2)</td></tr></table><div class=\"ip\">Artan ve açıkta kalan <b>eklenir</b>. Eksik olan <b>çıkarılır</b>. Boş sıra önce <b>sıra sayısından</b> düşülür.</div></div>"
+ },
+ {
+  "ad": "Adet ve Değer",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Kumbaradaki 5 TL ve 10 TL’lik 30 paranın toplamı 205 TL’dir. Kaç tane 10 TL’lik vardır?</p><div class=\"y\">10x + 5(30 − x) = 205<br>5x + 150 = 205<div class=\"cv\">x = 11</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Tavuk ve koyunların bulunduğu bir çiftlikte 35 hayvan, 94 ayak vardır. Koyun sayısı kaçtır?</p><div class=\"y\">4x + 2(35 − x) = 94<br>2x + 70 = 94<div class=\"cv\">x = 12</div></div></div>"
+  ],
+  "hata": [
+   "Toplam 30 para, x tanesi 5 TL’lik. Kalanı?",
+   "x − 30",
+   "30 − x"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Toplam adet n ise bir türe <b>x</b>, ötekine <b>n − x</b> de. Denklemi <b>değer</b> (TL, ayak) üzerinden kur.</div><table class=\"tb\"><tr><th>Örnek: 20 para</th><th>Adet</th><th>Birim değer</th><th>Toplam değer</th></tr><tr><td>5 TL’lik</td><td>x</td><td>5</td><td>5x</td></tr><tr><td>10 TL’lik</td><td>20 − x</td><td>10</td><td>10(20 − x)</td></tr><tr><td><b>Toplam</b></td><td><b>20</b></td><td></td><td><b>5x + 10(20 − x)</b></td></tr></table><div class=\"ip\">Toplam değer = <b>adet · birim değer</b> çarpımlarının toplamı</div></div>"
+ },
+ {
+  "ad": "Alıp Verme ve Eşitleme",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Ali’nin 80, Veli’nin 44 bilyesi var. Ali, Veli’ye kaç bilye verirse bilyeleri eşit olur?</p><div class=\"y\">80 − x = 44 + x<br>36 = 2x<div class=\"cv\">x = 18</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>120 TL’si olan Elif haftada 35 TL, 300 TL’si olan Mert haftada 15 TL biriktiriyor. Kaç hafta sonra paraları eşit olur?</p><div class=\"y\">120 + 35t = 300 + 15t<br>20t = 180<div class=\"cv\">t = 9 hafta</div></div></div>"
+  ],
+  "hata": [
+   "Fark 24 bilye. Eşitlemek için kaç bilye verilir?",
+   "24",
+   "24 : 2 = 12"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Aktarmada <b>toplam değişmez</b>; biri a azalır, öteki a artar.</div><svg viewBox=\"0 0 410 80\" width=\"410\" height=\"80\"><rect x=\"10\" y=\"30\" width=\"110\" height=\"44\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"290\" y=\"30\" width=\"110\" height=\"44\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"65\" y=\"57\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0b1a7a\">A − a</text><text x=\"345\" y=\"57\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"15\" font-weight=\"700\" fill=\"#0b1a7a\">B + a</text><path d=\"M134 52H276\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"2\"/><path d=\"M266 45L276 52L266 59\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"2\"/><text x=\"205\" y=\"40\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">a kadar verir</text><text x=\"65\" y=\"20\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">veren</text><text x=\"345\" y=\"20\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">alan</text></svg><table class=\"tb\"><tr><td>Aktarmayla eşitlik</td><td>A − a = B + a</td></tr><tr><td>Eşitlemek için aktarılan</td><td>farkın yarısı</td></tr><tr><td>t hafta sonra birikim</td><td>başlangıç + t · haftalık miktar</td></tr></table><div class=\"ip\">Birikimde para dışarıdan gelir: <b>toplam artar</b>.</div></div>"
+ },
+ {
+  "ad": "Kesir Uygulamaları",
+  "ornek": [
+   "<div class=\"h\"><b class=\"et\">Örnek 1</b><p>Bir ipin ucundan <span style=\"white-space:nowrap\"><span class=\"frac\"><span>2</span><span>7</span></span>’si</span> kesilince orta noktası 6 cm kayıyor. İpin ilk boyu kaç cm’dir?</p><div class=\"y\">İp 7x, kesilen 2x<br>Kayma 2x : 2 = x = 6<div class=\"cv\">7x = 42 cm</div></div></div>",
+   "<div class=\"h\"><b class=\"et\">Örnek 2</b><p>Bir kap <span style=\"white-space:nowrap\"><span class=\"frac\"><span>1</span><span>3</span></span>’ü</span> su doluyken 9 kg, <span style=\"white-space:nowrap\"><span class=\"frac\"><span>3</span><span>4</span></span>’ü</span> su doluyken 14 kg’dır. Boş kap kaç kg’dır?</p><div class=\"y\">Tam su 12x: 9x − 4x = 14 − 9<br>x = 1 , üçte bir su 4 kg<div class=\"cv\">9 − 4 = 5 kg</div></div></div>"
+  ],
+  "hata": [
+   "Boş kap 2 kg, yarısı su doluyken 10 kg. Tam dolusu?",
+   "2 · 10 = 20",
+   "10 + 8 = 18"
+  ],
+  "ust": "<div class=\"ust\"><div class=\"kural\">Her parçayı <b>bütünün kesri</b> olarak yaz.<br>İpin bir ucundan k kadar kesilirse orta nokta <b>k/2</b> kayar.</div><svg viewBox=\"0 0 420 76\" width=\"420\" height=\"76\"><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">ip: boyu L</text><path d=\"M20 40H300\" fill=\"none\" stroke=\"#1e3fd8\" stroke-width=\"5\"/><path d=\"M300 40H400\" fill=\"none\" stroke=\"#b9c4f2\" stroke-width=\"5\"/><text x=\"350\" y=\"22\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">kesilen k</text><path d=\"M160 31V49\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"2\"/><path d=\"M210 31V49\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"2\"/><text x=\"102\" y=\"68\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12\" font-weight=\"700\" fill=\"#0b1a7a\">yeni orta</text><text x=\"268\" y=\"68\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12\" font-weight=\"700\" fill=\"#0b1a7a\">eski orta</text><path d=\"M160 55V64H144\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><path d=\"M210 55V64H226\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/></svg><table class=\"tb\"><tr><td>Boyanan direk, kesilen ip</td><td>boyasız (kalan) = boy − parçalar</td></tr><tr><td>Depoya su ekleme</td><td>eklenen = (son kesir − ilk kesir) · hacim</td></tr><tr><td>Sulu kap</td><td>ağırlık = boş kap + su</td></tr></table></div>"
+ },
+ {
+  "ad": "Sık Tuzaklar",
+  "ornek": [],
+  "hata": null,
+  "ust": "<div class=\"dort\"><div class=\"tz\"><b class=\"et\">“Eksiği” sırası</b><p>Bir sayının 5 eksiği</p><svg viewBox=\"0 0 250 70\" width=\"250\" height=\"70\"><rect x=\"20\" y=\"8\" width=\"210\" height=\"20\" rx=\"3\" fill=\"#f3f5ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"125\" y=\"23\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">x</text><rect x=\"20\" y=\"40\" width=\"150\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"95\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">x − 5</text><text x=\"200\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12\" font-weight=\"700\" fill=\"#0b1a7a\">5 eksik</text></svg><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 5 − x</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> x − 5</div></div><div class=\"tz\"><b class=\"et\">Kesri verilen sayı</b><p>Bir sayının <span style=\"white-space:nowrap\"><span class=\"frac\"><span>2</span><span>3</span></span>’ü</span> 24 ise sayı kaçtır?</p><svg viewBox=\"0 0 250 70\" width=\"250\" height=\"70\"><rect x=\"35\" y=\"8\" width=\"60\" height=\"22\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.3\"/><rect x=\"95\" y=\"8\" width=\"60\" height=\"22\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.3\"/><rect x=\"155\" y=\"8\" width=\"60\" height=\"22\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.3\"/><path d=\"M38 36V42H152V36\" fill=\"none\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"95\" y=\"59\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">24</text><text x=\"185\" y=\"59\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"12\" font-weight=\"700\" fill=\"#0b1a7a\">her parça 12</text></svg><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> 24 · <span class=\"frac\"><span>2</span><span>3</span></span> = 16</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 24 · <span class=\"frac\"><span>3</span><span>2</span></span> = 36</div></div><div class=\"tz\"><b class=\"et\">“Fazla” hangi tarafta?</b><p>a sayısı b’den 6 fazladır.</p><svg viewBox=\"0 0 250 70\" width=\"250\" height=\"70\"><text x=\"35\" y=\"23\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">b</text><rect x=\"55\" y=\"8\" width=\"110\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"35\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">a</text><rect x=\"55\" y=\"40\" width=\"110\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"165\" y=\"40\" width=\"60\" height=\"20\" rx=\"3\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"195\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">6</text></svg><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> a + 6 = b</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> a = b + 6</div></div><div class=\"tz\"><b class=\"et\">Sorulan x mi?</b><p>Büyük sayı küçüğün 2 katından 1 fazla, toplamları 28. Büyük sayı?</p><svg viewBox=\"0 0 250 70\" width=\"250\" height=\"70\"><text x=\"50\" y=\"23\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">küçük</text><rect x=\"95\" y=\"8\" width=\"50\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">x</text><text x=\"50\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">büyük</text><rect x=\"95\" y=\"40\" width=\"50\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"145\" y=\"40\" width=\"50\" height=\"20\" rx=\"3\" fill=\"#b7c4ff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><rect x=\"195\" y=\"40\" width=\"22\" height=\"20\" rx=\"3\" fill=\"#fff\" stroke=\"#0b1a7a\" stroke-width=\"1.4\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">x</text><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">x</text><text x=\"206\" y=\"55\" text-anchor=\"middle\" font-family=\"DejaVu Sans\" font-size=\"13\" font-weight=\"700\" fill=\"#0b1a7a\">1</text></svg><div class=\"s\"><b style=\"color:#d02a2a\">✗</b> x = 9 (küçük sayı)</div><div class=\"s\"><b style=\"color:#12894f\">✓</b> 2 · 9 + 1 = 19</div></div></div>"
+ }
+]
