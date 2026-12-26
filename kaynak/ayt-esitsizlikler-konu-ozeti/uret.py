@@ -1,4 +1,4 @@
-"""AYT Eşitsizlikler konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Eşitsizlikler konu özeti (mavi tema, 10 konu, 10 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as Fr
 from math import isclose
@@ -6,6 +6,25 @@ D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-esitsizlikler-konu-ozeti'
 IZGARA = [Fr(i, 8) for i in range(-160, 161)]            # -20..20, 1/8 adım
@@ -369,7 +388,87 @@ B10 = kutu(10, 'Geometri ve Modeller', 'Sözü eşitsizliğe çevir, çöz, sonr
           ['(x + 1)² &lt; (x − 1)² + x²', 'x² &gt; 4x, x &gt; 4'], '5'),
     hata('Kenar x için x(x − 6) ≥ 0', 'x ≤ 0 veya x ≥ 6', 'x ≥ 6'))
 
-yaz(D, PID, 'Eşitsizlikler', 'Eşitsizlikler – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+tam = list(range(-200, 201))
+def say_(k): return len([x for x in tam if k(x)])
+assert (-3 * 5, -3 * 2) == (-15, -6) and (4 - 3, 4 - -1) == (1, 5)
+assert len({v for v in range(0, 20) if 0 <= v < 9}) == 9
+assert ayni(lambda x: 3 * x - 4 > 11, lambda x: x > 5) and say_(lambda x: -1 <= 2 * x + 3 < 9) == 5
+assert sum(x for x in tam if 2 * x - 1 > 5 and x + 4 <= 12) == 30
+assert ayni(lambda x: abs(x - 3) < 2, lambda x: 1 < x < 5) and ayni(lambda x: abs(2 * x + 1) >= 5, lambda x: x <= -3 or x >= 2)
+assert say_(lambda x: abs(x + 2) + abs(x - 4) <= 8) == 9
+assert ayni(lambda x: x * x - 5 * x + 6 < 0, lambda x: 2 < x < 3) and say_(lambda x: x * x <= 9) == 7
+assert sum(x for x in tam if -x * x + 2 * x + 8 > 0) == 5
+assert min(k for k in tam if 16 - 4 * k < 0) == 5 and len([k for k in tam if k * k - 36 <= 0]) == 13
+assert len([m for m in tam if (m - 2) ** 2 - 16 < 0]) == 7
+assert ayni(lambda x: (x - 2) * (x + 5) <= 0, lambda x: -5 <= x <= 2)
+assert ayni(lambda x: (x - 1) / (x + 3) <= 0, lambda x: -3 < x <= 1)
+assert say_(lambda x: (x + 1) * (x - 2) ** 2 * (x - 5) < 0) == 4
+assert ayni(lambda x: 3 / (x - 1) > 0, lambda x: x > 1) and say_(lambda x: x != 2 and (x + 4) / (x - 2) <= 0) == 6
+assert say_(lambda x: x != 3 and Fr(2 * x - 1, x - 3) < 1) == 4
+assert say_(lambda x: x > 1 and x < 6) == 4 and ayni(lambda x: x * x - 4 < 0 and x > 0, lambda x: 0 < x < 2)
+assert sum(x for x in tam if x * x - 7 * x + 10 <= 0 and x * x - 9 > 0) == 9
+assert len([m for m in tam if 36 - 4 * m > 0 and m > 0]) == 8
+assert say_(lambda x: 9 - 4 < x < 9 + 4) == 7
+assert [t for t in range(0, 5) if 20 * t - 5 * t * t >= 15] == [1, 2, 3]
+assert max(x for x in range(1, 10) if x * (10 - x) >= 21) == 7
+
+EK = [
+ ('−1 ile çarpınca sayılar 0’ın öbür yanına yansır: sağdaki sola geçer, sıra tersine döner.',
+  'Negatif sayılarda kare alınca sıra bozulabilir.',
+  [('2 &lt; x &lt; 5 ise −3x hangi aralıktadır?', '(−15, −6)'),
+   ('−1 &lt; x &lt; 3 ise 4 − x hangi aralıktadır?', '(1, 5)'),
+   ('−3 &lt; x &lt; 2 ise x² kaç farklı tam sayı değeri alabilir?', '9')]),
+ ('İki tarafa aynı sayıyı eklemek sırayı bozmaz. Sistemde ise x bütün koşulları birden sağlamalıdır.',
+  '−2’ye bölünce yön değişir.',
+  [('3x − 4 &gt; 11 eşitsizliğini çöz.', 'x &gt; 5'),
+   ('−1 ≤ 2x + 3 &lt; 9 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '5'),
+   ('2x − 1 &gt; 5 ve x + 4 ≤ 12 sisteminin tam sayı çözümlerinin toplamı kaçtır?', '30')]),
+ ('“Uzaklık b’den küçük” demek x’in a’ya yakın olması, “büyük” demek a’dan iki yöne doğru uzaklaşması demektir.',
+  'Mutlak değer en az 0’dır; −4’ten her zaman büyüktür.',
+  [('|x − 3| &lt; 2 eşitsizliğini çöz.', '1 &lt; x &lt; 5'),
+   ('|2x + 1| ≥ 5 eşitsizliğini çöz.', 'x ≤ −3 veya x ≥ 2'),
+   ('|x + 2| + |x − 4| ≤ 8 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '9')]),
+ ('İkinci dereceden ifade yalnız köklerde işaret değiştirebilir; köklerden uzakta işareti ax² belirler.',
+  'Karekök alınca |x| &gt; 4 olur; negatif taraf unutulmaz.',
+  [('x² − 5x + 6 &lt; 0 eşitsizliğini çöz.', '(2, 3)'),
+   ('x² ≤ 9 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '7'),
+   ('−x² + 2x + 8 &gt; 0 eşitsizliğinin tam sayı çözümlerinin toplamı kaçtır?', '5')]),
+ ('Parabol x eksenine hiç değmiyorsa bütün grafik eksenin tek tarafında kalır; hangi taraf olduğunu a söyler.',
+  'Kollar aşağı ve eksen kesilmiyorsa grafik hep alttadır.',
+  [('Her x için x² + 4x + k &gt; 0 ise k’nin en küçük tam sayı değeri kaçtır?', '5'),
+   ('Her x için x² − kx + 9 ≥ 0 ise k kaç tam sayı değeri alır?', '13'),
+   ('Her x için −x² + (m − 2)x − 4 &lt; 0 ise m kaç tam sayı değeri alır?', '7')]),
+ ('Tek katlı kökte o çarpan işaret değiştirir. Çift katlı kökte kare negatif olmadığından işaret aynı kalır.',
+  'x = 7’de ifade 0 olur ve ≥ 0 koşulunu sağlar.',
+  [('(x − 2)(x + 5) ≤ 0 eşitsizliğini çöz.', '[−5, 2]'),
+   (f"{kesir('x − 1', 'x + 3')} ≤ 0 eşitsizliğini çöz.", '(−3, 1]'),
+   ('(x + 1)(x − 2)²(x − 5) &lt; 0 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '4')]),
+ ('Paydanın işaretini bilmeden onunla çarparsan eşitsizliğin yönünü de bilemezsin.',
+  'x negatifse çarpınca yön değişirdi; bu yüzden tek kesir kur.',
+  [(f"{kesir(3, 'x − 1')} &gt; 0 eşitsizliğini çöz.", 'x &gt; 1'),
+   (f"{kesir('x + 4', 'x − 2')} ≤ 0 eşitsizliğini sağlayan kaç x tam sayısı vardır?", '6'),
+   (f"{kesir('2x − 1', 'x − 3')} &lt; 1 eşitsizliğini sağlayan kaç x tam sayısı vardır?", '4')]),
+ ('Sistem “ve” demektir: bir sayının çözüm olması için bütün eşitsizlikleri aynı anda sağlaması gerekir.',
+  '5 iki aralıkta da bulunur.',
+  [('x &gt; 1 ve x &lt; 6 sistemini sağlayan kaç x tam sayısı vardır?', '4'),
+   ('x² − 4 &lt; 0 ve x &gt; 0 sistemini çöz.', '(0, 2)'),
+   ('x² − 7x + 10 ≤ 0 ve x² − 9 &gt; 0 sisteminin tam sayı çözümlerinin toplamı kaçtır?', '9')]),
+ ('Çarpım negatifse köklerin işaretleri farklıdır; pozitifse aynıdır ve hangisi olduğunu toplam söyler.',
+  'Δ &lt; 0 iken gerçek kök yoktur; toplam ve çarpım yine pozitif olabilir.',
+  [('x² − 3x − 10 = 0 denkleminin köklerinin işaretleri için ne söylersin?', 'ters işaretli'),
+   ('x² − 6x + m − 2 = 0 denkleminin ters işaretli iki kökü varsa m’nin aralığı nedir?', 'm &lt; 2'),
+   ('x² − 6x + m = 0 denkleminin iki farklı pozitif kökü varsa m kaç tam sayı değeri alır?', '8')]),
+ ('Uzunluk, süre ve adet negatif olamaz; eşitsizliğin çözümünü bu gerçek koşullarla kesiştirirsin.',
+  'Kenar pozitiftir; x ≤ 0 kolu atılır.',
+  [('Kenarları 4, 9 ve x olan üçgende x kaç tam sayı değeri alır?', '7'),
+   ('h(t) = 20t − 5t² (m) ise top kaç saniye boyunca en az 15 m yüksekte kalır?', '2'),
+   ('Çevresi 20 m olan dikdörtgenin alanı en az 21 m² ise bir kenarı en çok kaç m olabilir?', '7')]),
+]
+assert len(EK) == 10
+
+yaz_ozet(D, PID, 'Eşitsizlikler',
     ['Özellikler', '1. derece', 'Mutlak değer', '2. derece', 'Her x için', 'Çarpım/bölüm',
      'Kesirli', 'Sistemler', 'Kök işareti', 'Modeller'],
-    '', 'EŞİTSİZLİKLER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8, B9, B10], EK)], sinav='AYT')

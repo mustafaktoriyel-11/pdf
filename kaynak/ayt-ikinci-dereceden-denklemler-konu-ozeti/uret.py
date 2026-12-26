@@ -1,10 +1,29 @@
-"""AYT İkinci Dereceden Denklemler konu özeti (mavi tema, 8 kutu, 4 sayfa). python3 uret.py -> konu-ozeti.html"""
+"""AYT İkinci Dereceden Denklemler konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). python3 uret.py -> konu-ozeti.html"""
 import os, sys
 from math import sqrt, isqrt
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-ikinci-dereceden-denklemler-konu-ozeti'
 
@@ -240,10 +259,82 @@ B8 = kutu(8, 'Denklem Kurma', 'Bilinmeyene x de, eşitliği kur, çöz, anlamsı
           [f"{kesir(24, 'v + 2')} + {kesir(24, 'v − 2')} = 5", '5v² − 48v − 20 = 0, v &gt; 2'], 'v = 10'),
     hata('Uzunluk x: x = −8 veya x = 5', 'İki değer de cevap', 'Yalnız x = 5'))
 
-ek = '<style>.tk td,.tk th{height:25px!important;padding:0 12px}</style>'
-B5 = B5.replace('<div class="ust-k">', '<div class="ust-k">' + ek, 1)
 
-yaz(D, PID, 'İkinci Dereceden Denklemler', '<span style="font-size:18px">İkinci Dereceden Denklemler – Konu Özeti</span>',
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+tam = range(-200, 201)
+assert ayni(kokler(1, -9, 20), [4, 5]) and ayni(kokler(2, -5, -3), [-.5, 3])
+assert [x for x in tam if (x - 2) * (x + 3) == 14] == [-5, 4]
+assert 16 - 4 == 12 and [k for k in tam if 36 - 4 * k == 0] == [9]
+assert len([k for k in tam if (k - 1) ** 2 - 16 < 0]) == 7
+assert ayni(kokler(1, -2, -1), [1 - sqrt(2), 1 + sqrt(2)])
+assert ayni(kokler(1, 3, 1), [(-3 - sqrt(5)) / 2, (-3 + sqrt(5)) / 2])
+assert yakin(kokler(1, -4, 1)[1] - kokler(1, -4, 1)[0], 2 * sqrt(3))
+assert 7 + 10 == 17 and yakin(sum(r * r for r in kokler(1, -4, 1)), 14)
+assert [m for m in tam if (k := kokler(1, -6, m)) and len(k) == 2 and yakin(k[1], 2 * k[0])] == [8]
+assert ayni(kokler(1, -9, 14), [2, 7]) and ayni(kokler(1, -2, -2), [1 - sqrt(3), 1 + sqrt(3)])
+assert ayni(kokler(1, -7, 8), [r + 1 for r in kokler(1, -5, 2)])
+assert [m for m in tam if (k := kokler(1, m - 3, -16)) and yakin(k[0] + k[1], 0)] == [3]
+assert [m for m in tam if (k := kokler(1, -12, m)) and len(k) == 2 and yakin(k[1], 3 * k[0])] == [27]
+assert sum(k for k in tam if sum(any(yakin(a, b) for b in kokler(1, k, -6)) for a in (1, 3)) == 1) == 4
+assert [x for x in tam if x ** 4 - 5 * x * x + 4 == 0] == [-2, -1, 1, 2]
+assert [x for x in tam if (x + 1) ** 2 - 5 * (x + 1) + 6 == 0] == [1, 2]
+assert [x for x in tam if x ** 4 - 3 * x * x - 4 == 0] == [-2, 2]
+assert [n for n in range(1, 100) if n * (n + 1) == 72] == [8] and [a for a in range(1, 100) if a * (a + 4) == 45] == [5]
+assert [n for n in range(1, 100) if yakin(600 / n - 600 / (n + 5), 20)] == [10]
+
+EK = [
+ ('Çarpımın 0 olması için çarpanlardan en az biri 0 olmalıdır. Bu kural yalnız sağ taraf 0 iken işler.',
+  'x’e bölersen x = 0 kökünü kaybedersin.',
+  [('x² − 9x + 20 = 0 denkleminin kökleri nelerdir?', '4 ve 5'),
+   ('2x² − 5x − 3 = 0 denkleminin kökleri nelerdir?', f"−{kesir(1, 2)} ve 3"),
+   ('(x − 2)(x + 3) = 14 denkleminin çözüm kümesi nedir?', '{−5, 4}')]),
+ ('Kök formülünde Δ’nın karekökü alınır: Δ pozitifse iki değer, sıfırsa tek değer çıkar; negatifin reel karekökü yoktur.',
+  'c negatif olduğundan −4ac pozitiftir.',
+  [('x² − 4x + 1 = 0 denkleminin Δ değeri kaçtır?', '12'),
+   ('x² + 6x + k = 0 denkleminin çakışık iki kökü varsa k kaçtır?', '9'),
+   ('x² + (k − 1)x + 4 = 0 denkleminin reel kökü yoksa k kaç tam sayı değeri alır?', '7')]),
+ ('Formül, denklemi tam kareye tamamlayınca elde edilir; bu yüzden çarpanlarına ayıramadığın denklemde de çalışır.',
+  'Payda 2a, −b’nin de altındadır.',
+  [('x² − 2x − 1 = 0 denklemini çöz.', f"1 ± {kok('2')}"),
+   ('x² + 3x + 1 = 0 denklemini çöz.', kesir('−3 ± ' + kok('5'), 2)),
+   ('y = x² ile y = 4x − 1 grafiklerinin kesim noktalarının apsisleri farkı (mutlak değerce) kaçtır?', f"2{kok('3')}")]),
+ ('a(x − x₁)(x − x₂) çarpımını açıp ax² + bx + c ile karşılaştırınca kökler toplamı ve çarpımı ortaya çıkar.',
+  'Toplam −b/a’dır; b = 12 olduğu için sonuç negatiftir.',
+  [('x² − 7x + 10 = 0 için x₁ + x₂ + x₁x₂ kaçtır?', '17'),
+   ('x² − 4x + 1 = 0 için x₁² + x₂² kaçtır?', '14'),
+   ('x² − 6x + m = 0 denkleminin bir kökü diğerinin 2 katı ise m kaçtır?', '8')]),
+ ('Kökleri x₁, x₂ olan denklem (x − x₁)(x − x₂) = 0’dır; parantezleri açınca x² − Sx + P elde edilir.',
+  'x’in katsayısı −S’dir; S = 5 olduğundan −5x yazılır.',
+  [('Kökleri 2 ve 7 olan, başkatsayısı 1 olan denklem nedir?', 'x² − 9x + 14 = 0'),
+   (f"Kökleri 1 − {kok('3')} ve 1 + {kok('3')} olan, başkatsayısı 1 olan denklem nedir?", 'x² − 2x − 2 = 0'),
+   ('x² − 5x + 2 = 0 köklerinin 1’er fazlasını kök kabul eden denklem nedir?', 'x² − 7x + 8 = 0')]),
+ ('Kökler arasındaki bağ fazladan bir denklem verir; toplamda ya da çarpımda tek harf kalır.',
+  'Toplam 0 olur; −b/a = 0 için b = 0 gerekir.',
+  [('x² + (m − 3)x − 16 = 0 denkleminin simetrik iki kökü varsa m kaçtır?', '3'),
+   ('x² − 12x + m = 0 denkleminin bir kökü diğerinin 3 katı ise m kaçtır?', '27'),
+   ('x² − 4x + 3 = 0 ile x² + kx − 6 = 0 yalnız bir ortak köke sahipse k’nin alabileceği değerlerin toplamı kaçtır?', '4')]),
+ ('Tekrar eden ifadeye tek harf verince denklem ikinci dereceye iner; ama aranan t değil x’tir.',
+  'Hiçbir reel sayının karesi negatif olamaz.',
+  [('x⁴ − 5x² + 4 = 0 denkleminin kaç reel kökü vardır?', '4'),
+   ('(x + 1)² − 5(x + 1) + 6 = 0 denkleminin kökleri nelerdir?', '1 ve 2'),
+   ('x⁴ − 3x² − 4 = 0 denkleminin reel köklerinin çarpımı kaçtır?', '−4')]),
+ ('Sözdeki bağıntı denkleme dönüşür; ama denklemin her kökü sorudaki duruma uymayabilir.',
+  'Uzunluk negatif olamaz.',
+  [('Ardışık iki pozitif tam sayının çarpımı 72 ise küçük olanı kaçtır?', '8'),
+   ('Uzun kenarı kısa kenarından 4 cm fazla olan dikdörtgenin alanı 45 cm². Kısa kenar kaç cm’dir?', '5'),
+   ('600 TL eşit paylaşılacaktır. 5 kişi daha katılınca kişi başı 20 TL azalıyor. Başta kaç kişi vardı?', '10')]),
+]
+assert len(EK) == 8
+
+yaz_ozet(D, PID, 'İkinci Dereceden Denklemler',
     ['Çarpanlara ayırma', 'Diskriminant', 'Kök formülü', 'Kök–katsayı', 'Denklem yazma',
      'Özel kökler', 'Dönüşümler', 'Problemler'],
-    '', 'İKİNCİ DERECEDEN DENKLEMLER', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_h = _h.replace('<br>İkinci Dereceden Denklemler – Konu Özeti</h1>',
+                '<br><span style="font-size:17px">İkinci Dereceden Denklemler – Konu Özeti</span></h1>')
+assert 'font-size:17px">İkinci' in _h
+open(_yol, 'w', encoding='utf-8').write(_h)

@@ -1,9 +1,28 @@
-"""AYT Fonksiyonlar 2 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Fonksiyonlar 2 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-fonksiyonlar-2-konu-ozeti'
 S = lambda t: f'<span>{t}</span>'
@@ -249,8 +268,70 @@ B8 = kutu(8, 'Grafikte Bileşke ve Ters', 'Ters fonksiyonun grafiği, y = x doğ
           ['x² − 4 = −3: x = ±1', 'x² − 4 = 5: x = ±3'], '9'),
     hata('f(x) = x + 4 ise f⁻¹(x)', '1 : (x + 4)', 'x − 4'))
 
-yaz(D, PID, 'Fonksiyonlar 2', 'Fonksiyonlar 2 – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+tam = range(-200, 201)
+g1 = lambda x: (x + 3) ** 2 - 2 * (x + 3) + 1
+assert g1(1) == 9 and all(g1(x) == x * x + 4 * x + 4 for x in tam)
+assert -(-5) == 5 and 2 * 3 == 6 - 0 and 2 * -3 + 6 == 0 + 0 and 2 * -(3) + 6 == 0
+f2 = lambda x: x * x - 6 * x + 8
+assert max(tam, key=lambda x: -f2(-x)) == -3 and -f2(3) == 1
+assert 2 * 4 == 8 and (-6 / 3, 9 / 3) == (-2, 3) and 12 / 2 == 6
+assert sum(x for x in tam if abs(x - 7) == 2) == 14 and [x for x in tam if 2 * abs(x) - 8 == 0] == [-4, 4]
+assert len({s * v ** .5 for v in (7, 1) for s in (1, -1)}) == 4 and all(abs(x - 4) == 3 for x in (7, 1))
+assert min(x * x - 6 * x + 11 for x in tam) == 2 and 2 * (0 - 2) ** 2 - 3 == 5
+assert [c for c in tam if max(-x * x + 4 * x + c for x in tam) == 9] == [5]
+assert max(x * (10 - x) for x in tam) == 25 and max(x * x - 4 * x + 1 for x in range(0, 6)) == 6
+assert max(x * (40 - 2 * x) for x in range(0, 21)) == 200
+assert [x for x in tam if x * x == 3 * x + 4] == [-1, 4]
+assert [k for k in tam if 16 - 4 * k == 0] == [4] and [m for m in range(1, 50) if (m + 1) ** 2 == 16] == [3]
+assert 2 * 0 - 8 == -8 and 2 * 4 - 8 == 0 and sum(x for x in tam if (x + 1) in (2, 6)) == 6
+
+EK = [
+ ('f(x − a)’da eski yüksekliği elde etmek için x’in a kadar büyük olması gerekir; bu yüzden grafik sağa kayar.',
+  'x + 5 = 0 için x = −5 olur: tepe sola gider.',
+  [('y = x² grafiği 4 birim sağa ötelenirse yeni kural ne olur?', 'y = (x − 4)²'),
+   ('y = |x| grafiği 2 birim sağa, 5 birim aşağı ötelenirse yeni kural ne olur?', 'y = |x − 2| − 5'),
+   ('f(x) = x² − 2x grafiği 3 birim sola, 1 birim yukarı ötelenip g elde ediliyor. g(1) kaçtır?', '9')]),
+ ('−f(x) her y’nin, f(−x) ise her x’in işaretini değiştirir; noktalar karşı tarafa aynalanır.',
+  'f(−x)’te değişen apsistir: x = −2 için f(2) = 7 olur.',
+  [('(3, −5) noktası f üzerindedir. y = −f(x) grafiğinde hangi nokta bulunur?', '(3, 5)'),
+   ('f(x) = 2x + 6 ise y = f(−x) grafiği x eksenini hangi apsiste keser?', '3'),
+   ('f(x) = x² − 6x + 8 ve g(x) = −f(−x) ise g’nin tepe noktası nedir?', '(−3, 1)')]),
+ ('y = f(kx) grafiği, f’nin x’te aldığı değeri x/k’de alır; k · f(x) ise yalnız yüksekliği değiştirir.',
+  'f(2x) = f(8) olması için x = 4 gerekir.',
+  [('(3, 4) noktası f üzerindedir. y = 2f(x) grafiğinde hangi nokta bulunur?', '(3, 8)'),
+   ('f’nin tanım kümesi [−6, 9] ise f(3x)’in tanım kümesi nedir?', '[−2, 3]'),
+   ('f(x) = 0 denkleminin köklerinin toplamı 12 ise f(2x) = 0 denkleminin köklerinin toplamı kaçtır?', '6')]),
+ ('|f(x)| negatif y’leri pozitif yapar. f(|x|)’te x ile −x aynı sayıya dönüştüğü için iki taraf aynı görünür.',
+  'Mutlak değeri 5 olan iki sayı vardır: 5 ve −5.',
+  [('f(x) = x − 7 ise |f(x)| = 2 denkleminin köklerinin toplamı kaçtır?', '14'),
+   ('f(x) = 2x − 8 ise f(|x|) = 0 denkleminin kökleri nelerdir?', '−4 ve 4'),
+   ('|x² − 4| = 3 denkleminin kaç farklı reel kökü vardır?', '4')]),
+ ('a(x − r)² + k yazımında kare en az 0’dır; a pozitifse en küçük, negatifse en büyük değer x = r’de oluşur.',
+  '−b/2a en küçük değer değil, onu veren x’tir.',
+  [('f(x) = x² − 6x + 11 fonksiyonunun en küçük değeri kaçtır?', '2'),
+   ('Tepesi (2, −3) olan parabol (0, 5) noktasından geçiyorsa a kaçtır?', '2'),
+   ('f(x) = −x² + 4x + c fonksiyonunun en büyük değeri 9 ise c kaçtır?', '5')]),
+ ('Parabol tepenin iki yanında tek yönde gider; aralıktaki en büyük ve en küçük değer ya tepede ya uçlarda çıkar.',
+  'x = 5 aralıkta değildir; ona en yakın uç x = 3’tür.',
+  [('Toplamları 10 olan iki sayının çarpımı en çok kaçtır?', '25'),
+   ('f(x) = x² − 4x + 1 fonksiyonunun [0, 5] aralığındaki en büyük değeri kaçtır?', '6'),
+   ('Bir kenarı duvar olan dikdörtgen bahçenin üç kenarına 40 m tel çekiliyor. Alan en çok kaç m² olur?', '200')]),
+ ('Kesişim noktasında iki grafiğin y’si aynıdır; eşitlikten çıkan denklemin kök sayısı ortak nokta sayısıdır.',
+  'Δ’ya bakmadan önce bütün terimler bir tarafta toplanır.',
+  [('y = x² ile y = 3x + 4 grafiklerinin kesişim apsisleri nelerdir?', '−1 ve 4'),
+   ('y = x² + k parabolü y = 4x doğrusuna teğet ise k kaçtır?', '4'),
+   ('y = mx − 1 doğrusu y = x² − x + 3 parabolüne teğet ve m &gt; 0 ise m kaçtır?', '3')]),
+ ('f(a) = b ise f⁻¹(b) = a’dır. Her noktanın koordinatları yer değiştirir; bu da y = x’e göre yansımadır.',
+  'Ters fonksiyon çarpmaya göre ters değildir; 4 eklemenin tersi 4 çıkarmaktır.',
+  [('f bire bir ve örten, grafiği (2, 5) noktasından geçiyor. f⁻¹(5) kaçtır?', '2'),
+   ('f(x) = 2x − 8 ise y = f⁻¹(x) grafiği y eksenini hangi noktada keser?', '(0, 4)'),
+   ('f’nin kökleri yalnız 2 ve 6, g(x) = x + 1 ise (f ∘ g)(x) = 0 köklerinin toplamı kaçtır?', '6')]),
+]
+assert len(EK) == 8
+
+yaz_ozet(D, PID, 'Fonksiyonlar 2',
     ['Öteleme', 'Yansıma', 'Genişleme ve daralma', '|f(x)| ve f(|x|)', 'İkinci dereceden fonksiyon',
      'Maksimum–minimum', 'Parabol ve doğru', 'Bileşke ve ters'],
-    '',
-    'FONKSİYONLAR 2', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')

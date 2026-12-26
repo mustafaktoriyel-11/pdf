@@ -1,10 +1,29 @@
-"""AYT Fonksiyonlar 1 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Fonksiyonlar 1 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys, math
 from fractions import Fraction
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-fonksiyonlar-1-konu-ozeti'
 tara = lambda a, b, n=1000: [a + (b - a) * i / (n * 1.0) for i in range(n + 1)]
@@ -252,8 +271,76 @@ B8 = kutu(8, 'Bileşke, Ters ve Periyot',
           ['f(7) = 1, yani f⁻¹(1) = 7', 'f(3) = 7, yani f⁻¹(7) = 3'], '3'),
     hata('Periyot T = 5 ise f(19)', 'f(3) (bölüm)', 'f(4) (kalan)'))
 
-yaz(D, PID, 'Fonksiyonlar 1', 'Fonksiyonlar 1 – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+tam = range(-200, 201)
+iz = [i / 100 for i in range(-200, 301)]
+assert (2 * -2 + 1, 2 * 3 + 1) == (-3, 7)
+iz2 = [i / 100 for i in range(-100, 401)]
+assert (min(x * x - 2 for x in iz2), max(x * x - 2 for x in iz2)) == (-2, 14)
+assert (3 * 1 - 1, 3 * 5 - 1) == (2, 14)
+assert min(m for m in tam if m - 3 > 0) == 4
+assert max(x for x in tam if 3 * x - 2 < x + 6) == 3
+assert min(m for m in tam if m + 1 < 2 * m - 4) == 6
+assert (3 * 9 - 7 - (3 * 2 - 7)) / 7 == 3 and ((16 + 8) - (1 + 2)) / 3 == 7
+assert [a for a in tam if (((a + 2) ** 2 - 4 * (a + 2)) - (a * a - 4 * a)) / 2 == 6] == [4]
+assert [x for x in tam if x * x < 4] == [-1, 0, 1] and min(x for x in tam if 2 * x - 6 > x + 1) == 8 and 2 * 4 == 8
+assert min(x for x in tam if 2 * x - 6 >= 0) == 3 and [x for x in tam if x * x - 9 == 0] == [-3, 3]
+assert len([x for x in tam if 5 - x >= 0 and x + 2 > 0]) == 7
+p6 = lambda x: x * x if x < 1 else 4 * x - 1
+q6 = lambda x: x + 5 if x < 0 else x - 2
+r6 = lambda x: 3 - x if x < 1 else x * x
+assert p6(-3) + p6(2) == 16 and q6(q6(1)) == 4 and sum(a for a in tam if r6(a) == 4) == 1
+assert sum(x for x in tam if abs(x - 4) == 3) == 8 and len([x for x in tam if abs(x + 2) <= 5]) == 11
+assert len([x for x in tam if abs(x - 1) + abs(x - 6) <= 7]) == 8
+P = {1: 4, 3: -2}
+assert 2 * 4 + 3 == 11 and 3 * 4 - 5 == 7 and P[25 % 6] + P[45 % 6] == 2
+
+EK = [
+ ('Grafikteki her noktanın bir x’i, bir y’si vardır. Noktaları x eksenine indirince kullanılan girdiler, y eksenine taşıyınca çıkan değerler görünür.',
+  'Tepe aralığın içindeyse uç değerlerden biri tepede çıkar.',
+  [('f: [−2, 3] → ℝ, f(x) = 2x + 1 ise görüntü kümesi nedir?', '[−3, 7]'),
+   ('f: [−1, 4] → ℝ, f(x) = x² − 2 ise görüntü kümesi nedir?', '[−2, 14]'),
+   ('f: [1, a] → [2, 14], f(x) = 3x − 1 fonksiyonu örten ise a kaçtır?', '5')]),
+ ('Artan fonksiyonda büyük x büyük y verdiği için eşitsizlik yön değiştirmez; azalanda sıra tersine döner.',
+  'Maksimum, noktanın x’i değil y değeridir.',
+  [('f(x) = (m − 3)x + 5 artan ise m’nin en küçük tam sayı değeri kaçtır?', '4'),
+   ('f artandır. f(3x − 2) &lt; f(x + 6) sağlayan en büyük x tam sayısı kaçtır?', '3'),
+   ('f, ℝ’de azalandır. f(m + 1) &gt; f(2m − 4) ise m’nin en küçük tam sayı değeri kaçtır?', '6')]),
+ ('y’nin ne kadar değiştiğini x’in ne kadar ilerlediğine bölersin; bu tam olarak AB doğrusunun eğimidir.',
+  'y’deki değişim, x’teki değişime bölünür.',
+  [('f(x) = 3x − 7 fonksiyonunun [2, 9] aralığındaki ortalama değişim hızı kaçtır?', '3'),
+   ('f(x) = x² + 2x fonksiyonunun [1, 4] aralığındaki ortalama değişim hızı kaçtır?', '7'),
+   ('f(x) = x² − 4x fonksiyonunun [a, a + 2] aralığındaki ortalama değişim hızı 6 ise a kaçtır?', '4')]),
+ ('x ekseni üzerinde y = 0’dır. Bu yüzden grafik eksenin üstündeyken y pozitif, altındayken negatiftir.',
+  'f(x) &gt; 0 yüksekliğin işaretini anlatır, grafiğin yönünü değil.',
+  [('y = x² grafiği y = 4 doğrusunun altında kalırken x kaç tam sayı değeri alır?', '3'),
+   ('f(x) = 2x − 6, g(x) = x + 1 ise f(x) &gt; g(x) sağlayan en küçük x tam sayısı kaçtır?', '8'),
+   ('f çift fonksiyon, f(0) = 5 ve f(x) = 0’ın tam 4 pozitif kökü var. Toplam kaç reel kökü vardır?', '8')]),
+ ('Sıfıra bölme tanımsızdır. Hiçbir reel sayının karesi negatif olmadığından çift dereceli kökün içi de negatif olamaz.',
+  'Kök paydada olduğu için içi 0 olamaz.',
+  [(f"f(x) = {kok('2x − 6')} fonksiyonunun en geniş tanım kümesi nedir?", '[3, ∞)'),
+   (f"f(x) = {kesir(5, 'x² − 9')} fonksiyonunun en geniş tanım kümesi nedir?", 'ℝ − {−3, 3}'),
+   (f"f(x) = {kesir(kok('5 − x'), kok('x + 2'))} fonksiyonunun tanım kümesinde kaç tam sayı vardır?", '7')]),
+ ('Her kural yalnız kendi aralığında geçerlidir; x hangi aralıktaysa y’yi o kural üretir.',
+  '3, x ≥ 3 aralığındadır; ikinci kural kullanılır.',
+  [(f"f(x) = {parcali(('x²', 'x &lt; 1'), ('4x − 1', 'x ≥ 1'))} ise f(−3) + f(2) kaçtır?", '16'),
+   (f"f(x) = {parcali(('x + 5', 'x &lt; 0'), ('x − 2', 'x ≥ 0'))} ise f(f(1)) kaçtır?", '4'),
+   (f"f(x) = {parcali(('3 − x', 'x &lt; 1'), ('x²', 'x ≥ 1'))} ve f(a) = 4 ise a’nın alabileceği değerlerin toplamı kaçtır?", '1')]),
+ ('Mutlak değer uzaklıktır ve uzaklık negatif olmaz. İçindeki ifadenin işaret değiştirdiği yerde grafik kırılır.',
+  'Mutlak değer hiçbir zaman negatif olamaz.',
+  [('|x − 4| = 3 denkleminin köklerinin toplamı kaçtır?', '8'),
+   ('|x + 2| ≤ 5 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '11'),
+   ('|x − 1| + |x − 6| ≤ 7 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '8')]),
+ ('Ters fonksiyon f’nin yaptığı işi geri alır: girdi ile çıktı yer değiştirir. Bu yüzden grafikte (a, b) noktası (b, a) olur.',
+  'Bölüm değil kalan alınır: 19 = 3 · 5 + 4.',
+  [('f(x) = x + 3 ve g(x) = 2x ise (f ∘ g)(4) kaçtır?', '11'),
+   ('f(x) = 3x − 5 ise f⁻¹(7) kaçtır?', '4'),
+   ('f’nin periyodu 6, f(1) = 4 ve f(3) = −2 ise f(25) + f(45) kaçtır?', '2')]),
+]
+assert len(EK) == 8
+
+yaz_ozet(D, PID, 'Fonksiyonlar 1',
     ['Tanım ve görüntü', 'Artan–azalan', 'Değişim hızı', 'İşaret inceleme', 'Tanım kümesi',
      'Parçalı fonksiyon', 'Mutlak değer', 'Bileşke ve ters'],
-    '',
-    'FONKSİYONLAR 1', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')

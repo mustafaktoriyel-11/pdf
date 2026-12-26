@@ -1,10 +1,29 @@
-"""AYT Parabol konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Parabol konu özeti (mavi tema, 10 konu, 10 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as Fr
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-parabol-konu-ozeti'
 DELTA = lambda a, b, c: b * b - 4 * a * c
@@ -280,8 +299,82 @@ B10 = kutu(10, 'Parabol ve Eşitsizlikler', 'f(x) &gt; 0: grafik x ekseninin üs
           ['m &lt; 0 ve 36 − 4m² &lt; 0', 'm² &gt; 9'], 'm &lt; −3'),
     hata('x² − 4 &gt; 0', 'x &gt; 2', 'x &lt; −2 veya x &gt; 2'))
 
-yaz(D, PID, 'Parabol', 'Parabol – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+tam = list(range(-200, 201))
+assert max(m for m in tam if m - 4 < 0) == 3 and [m for m in tam if 2 * m - 6 == 0] == [3] and 2 * 2 + 3 == 7
+assert -(-10) / 2 == 5 and (2, -4 + 8 + 1) == (2, 5)
+assert [b for b in tam if 4 + 2 * b == 64 + 8 * b] == [-10]
+assert 2 * (0 - 1) * (0 - 5) == 10 and 2 * (4 - 2) ** 2 - 1 == 7 and 2 * (0 - 2) ** 2 - 1 == 7
+assert DELTA(1, -4, 4) == 0 and max(m for m in tam if DELTA(1, -6, m) > 0) == 8
+assert [k for k in range(1, 100) if DELTA(1, -(k + 1), 9) == 0] == [5]
+assert [x for x in tam if x * x - 6 * x + 5 == 0] == [1, 5]
+assert [x for x in tam if x * x - 2 * x - 8 == 0] == [-2, 4] and 6 * 8 / 2 == 24
+assert [x for x in tam if x * x - 1 == 3] == [-2, 2] and [n for n in tam if 4 + 4 * n == 0] == [-1]
+assert yakin(sum(x for x in tam if x * x - 3 * x - 4 == 0) / 2, 1.5)
+assert all((x + 4 - 3) ** 2 - 4 + 4 == (x + 1) ** 2 for x in tam) and (0 + 1) ** 2 == 1
+assert min(x * x - 8 * x + 20 for x in tam) == 4 and max(x * (12 - x) for x in tam) == 36
+assert max((40 + x) * (100 - 2 * x) for x in range(0, 51)) == 4050
+assert max(20 * t - 5 * t * t for t in tam) == 20 and [t for t in range(1, 50) if 40 * t - 5 * t * t == 0] == [8]
+assert 9 - 4 ** 2 / 4 == 5 and 9 - 6 ** 2 / 4 == 0
+assert [x for x in tam if x * x - x - 6 < 0] == [-1, 0, 1, 2] and len([x for x in tam if -x * x + 4 >= 0]) == 5
+assert min(m for m in tam if m > 0 and DELTA(m, 4, m) < 0) == 3
+
+EK = [
+ ('x = 0 yazınca ax² ve bx yok olur, geriye c kalır. |a| büyüdükçe aynı x’te y daha hızlı büyür.',
+  'Darlığı a’nın işareti değil büyüklüğü belirler.',
+  [('y = 2x² − 3x + 5 parabolü y eksenini hangi noktada keser?', '(0, 5)'),
+   ('y = (m − 4)x² parabolünün kolları aşağı ise m en büyük hangi tam sayıdır?', '3'),
+   ('f(x) = x² + (2m − 6)x + m parabolünün tepesi y ekseni üzerindeyse f(2) kaçtır?', '7')]),
+ ('Simetri eksenine eşit uzaklıktaki iki x aynı y’yi verir; tepe de bu iki noktanın tam ortasındadır.',
+  'Formüldeki eksiyi unutma: r = −b/2a.',
+  [('y = x² − 10x + 7 parabolünün simetri ekseni x = r ise r kaçtır?', '5'),
+   ('y = −x² + 4x + 1 parabolünün tepe noktası nedir?', '(2, 5)'),
+   ('f(x) = x² + bx + c parabolünde f(2) = f(8) ise b kaçtır?', '−10')]),
+ ('Tepe ya da kökler bilindiğinde ifadenin biçimi hazırdır; geriye yalnız kolların açıklığını belirleyen a kalır.',
+  'Aynı kökleri olan sonsuz parabol vardır; a yazılmazsa biri seçilmiş olur.',
+  [('Tepesi (1, 2) ve a = 1 olan parabolün denklemi nedir?', 'y = (x − 1)² + 2'),
+   ('Kökleri 1 ve 5 olan parabol (0, 10) noktasından geçiyorsa a kaçtır?', '2'),
+   ('Tepesi (2, −1) olan parabol (4, 7) noktasından geçiyor. f(0) kaçtır?', '7')]),
+ ('x ekseninde y = 0’dır; kesişim sayısı ax² + bx + c = 0 denkleminin farklı kök sayısıdır.',
+  'c negatif olduğundan −4ac pozitif olur.',
+  [('y = x² − 4x + 4 parabolü x ekseniyle kaç ortak noktaya sahiptir?', '1'),
+   ('y = x² − 6x + m parabolü x eksenini iki noktada kesiyorsa m en büyük hangi tam sayıdır?', '8'),
+   ('y = x² − (k + 1)x + 9 parabolü x eksenine teğet ve k &gt; 0 ise k kaçtır?', '5')]),
+ ('Parabolün x eksenini kestiği apsisler denklemin kökleridir; toplam ve çarpım formülleri aynen geçerlidir.',
+  '−b/a’da b = −5 olduğu için sonuç 5’tir.',
+  [('y = x² − 8x + 12 parabolünün x eksenini kestiği apsislerin çarpımı kaçtır?', '12'),
+   ('y = x² − 6x + 5 parabolünün x eksenini kestiği iki nokta arası kaç birimdir?', '4'),
+   ('y = x² − 2x − 8 parabolünün eksenleri kestiği üç noktayla oluşan üçgenin alanı kaçtır?', '24')]),
+ ('Ortak noktada iki y eşittir. İkinci derece denklemde tek kök çıkıyorsa doğru parabole teğettir.',
+  'Düşey doğru parabolü bir kez keser ama teğet değildir.',
+  [('y = x² − 1 parabolü ile y = 3 doğrusunun kesim noktalarının apsisleri nelerdir?', '−2 ve 2'),
+   ('y = 2x + n doğrusu y = x² parabolüne teğet ise n kaçtır?', '−1'),
+   ('y = x² − 2x ile y = x + 4 grafikleri A ve B’de kesişiyor. [AB]’nin orta noktasının apsisi kaçtır?', kesir(3, 2))]),
+ ('Tepe (0, 0)’dan (r, k)’ye taşınır; grafiğin her noktası aynı miktarda kayar, şekli değişmez.',
+  'x + 4 = 0 için x = −4 olur: tepe sola gider.',
+  [('y = x² grafiği 2 birim sola, 3 birim yukarı ötelenirse denklemi ne olur?', 'y = (x + 2)² + 3'),
+   ('y = (x − 1)² + 4 parabolünün tepe noktası nedir?', '(1, 4)'),
+   ('y = x² − 6x + 5 grafiği 4 birim sola, 4 birim yukarı ötelenirse y eksenini hangi ordinatta keser?', '1')]),
+ ('Parabolün en uç noktası tepesidir; istenen niceliği ikinci derece yazınca aradığın değer k olur.',
+  '3, en büyük değeri veren x’tir; değer f(3)’tür.',
+  [('x² − 8x + 20 ifadesinin en küçük değeri kaçtır?', '4'),
+   ('Çevresi 24 cm olan dikdörtgenin alanı en çok kaç cm² olur?', '36'),
+   ('Bir bilet 40 TL iken 100 kişi alıyor; her 1 TL zamda 2 kişi azalıyor. Gelir en çok kaç TL olur?', '4050')]),
+ ('Parabolik atışta yükseliş ve iniş simetriktir; aynı yüksekliğe tepe anından eşit süre önce ve sonra ulaşılır.',
+  'Yere düşünce yükseklik 0 olur; tepe anında cisim en yüksektedir.',
+  [('h(t) = 20t − 5t² (m) ise top en çok kaç m yükselir?', '20'),
+   ('h(t) = 40t − 5t² (m) ise top atıldıktan kaç saniye sonra yere düşer?', '8'),
+   ('Parabol biçimli kemerin yerdeki açıklığı 12 m, yüksekliği 9 m. Ortadan 4 m uzakta yükseklik kaç m’dir?', '5')]),
+ ('“f(x) &gt; 0” sorusu “grafik hangi x’lerde eksenin üstünde?” demektir; cevabı grafikten okursun.',
+  'Negatif tarafta da x², 4’ten büyük olur.',
+  [('x² − x − 6 &lt; 0 eşitsizliğini çöz.', '(−2, 3)'),
+   ('−x² + 4 ≥ 0 eşitsizliğini sağlayan kaç x tam sayısı vardır?', '5'),
+   ('Her x için mx² + 4x + m &gt; 0 ise m’nin en küçük tam sayı değeri kaçtır?', '3')]),
+]
+assert len(EK) == 10
+
+yaz_ozet(D, PID, 'Parabol',
     ['Grafik', 'Tepe noktası', 'Denklem', 'Diskriminant', 'Kökler', 'Parabol–doğru', 'Öteleme',
      'En büyük–en küçük', 'Modelleme', 'Eşitsizlik'],
-    '',
-    'PARABOL', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8, B9, B10], EK)], sinav='AYT')
