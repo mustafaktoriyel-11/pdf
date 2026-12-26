@@ -82,12 +82,12 @@ G1 = g.svg().replace('viewBox="0 0', f'viewBox="{-sol} 0')
 
 assert ters(lambda x: x * x + 3 * x + 5, lambda x: 2 * x + 3) and 1 + 3 + 5 == 9
 assert ters(lambda x: x ** 3 + 5 * x * x, lambda x: 3 * x * x + 10 * x)
-B1 = kutu(1, 'Ters Türev (İlkel Fonksiyon)',
-    'Türevi f olan her F, f’nin bir ters türevidir; hepsi yalnız sabit kadar farklıdır.',
+B1 = kutu(1, 'Belirsiz İntegral',
+    'Türevi f olan F, f’nin bir ters türevidir; belirsiz integral: F(x) + c.',
     formul('F′(x) = f(x) ⇔ ∫ f(x) dx = F(x) + c', 'f′ = g′ ⇒ f − g sabit') + G1,
-    ornek(1, 'F ve G aynı f fonksiyonunun ters türevleri, F(x) = x² + 3x ve G(1) = 9 ise G(x) nedir?',
+    ornek(1, 'F′ = G′ = f, F(x) = x² + 3x ve G(1) = 9 ise G(x) nedir?',
           ['G(x) = x² + 3x + c', 'G(1) = 4 + c = 9, c = 5'], 'x² + 3x + 5'),
-    ornek(2, 'F(x) = x³ + ax², f(x) = 3x² + 10x’in bir ters türevi ise a kaçtır?',
+    ornek(2, 'F(x) = x³ + ax², ∫ (3x² + 10x) dx = F(x) + c ise a kaçtır?',
           ['F′(x) = 3x² + 2ax', '2a = 10'], 'a = 5'),
     hata('∫ 3x² dx', 'x³', 'x³ + c'))
 
@@ -267,10 +267,10 @@ B8 = kutu(8, 'f′ Grafiğinden f’yi Bulma',
 
 EK = [
 ('Sabitin türevi sıfırdır; türevde kaybolan sabit geri dönerken bilinemez, bu yüzden c yazılır.',
- 'c’yi yazmazsan sonsuz ters türevden yalnız birini vermiş olursun.',
+ 'c’yi yazmazsan sonsuz çözümden yalnız birini vermiş olursun.',
  [('∫ 2x dx integrali nedir?', 'x² + c'),
   ('F ve G aynı f’nin ters türevleridir. F(1) − G(1) = 3 ise F(5) − G(5) kaçtır?', '3'),
-  ('F(x) = x³ + ax, f’nin bir ters türevi ve f(1) = 7 ise a kaçtır?', '4')]),
+  ('∫ f(x) dx = x³ + ax + c ve f(1) = 7 ise a kaçtır?', '4')]),
 ('Kuralı türevle sınayabilirsin: xⁿ⁺¹/(n + 1)’in türevi xⁿ’dir. Toplam ve sabit çarpan da türevdeki gibi ayrılır.',
  'Çarpımın integrali, integrallerin çarpımı değildir; önce çarp, sonra integral al.',
  [('∫ (4x³ + 3) dx integrali nedir?', 'x⁴ + 3x + c'),
@@ -281,7 +281,7 @@ EK = [
  [(f'{kesir("d", "dx")} [ ∫ (x³ − x) dx ] nedir?', 'x³ − x'),
   ('∫ f(x) dx = x⁴ − 2x + c ise f(1) kaçtır?', '2'),
   ('∫ f′(x) dx = x² + 3x + c ve f(0) = −1 ise f(2) kaçtır?', '9')]),
-('Ters türevlerin grafikleri birbirinin düşey kaydırılmışıdır; verilen noktadan yalnız biri geçer.',
+('F(x) + c grafikleri birbirinin düşey kaydırılmışıdır; verilen noktadan yalnız biri geçer.',
  '1² + c = 4 olduğundan c = 3’tür; verilen değeri doğrudan c sanma.',
  [('f′(x) = 3x² ve f(0) = 2 ise f(2) kaçtır?', '10'),
   ('f′(x) = 2x ve f’nin grafiği şekildeki noktadan geçiyor. f(3) kaçtır?', '10'),
@@ -375,7 +375,7 @@ _g.egri(lambda x: .12 * x * x + .7, -.4, 5.2, TURUNCU)
 _g.parca((1, .82), (1, 2.32), GRI, 1.6, True); _g.isaret_x(1)
 _g.yazi(1, 1.55, '3', LACIVERT, 12, 'start', dx=4, dy=4)
 _g.yazi(2.5, 3.6, 'F', MAVI, 12); _g.yazi(4, 1.7, 'G', TURUNCU, 12)
-sk_koy(1, 2, 'F ve G aynı f’nin ters türevleridir; x = 1’deki düşey uzaklık 3’tür. F(5) − G(5) kaçtır?', _g.svg())
+sk_koy(1, 2, 'F′ = G′ = f’dir; x = 1’deki düşey uzaklık 3’tür. F(5) − G(5) kaçtır?', _g.svg())
 _g = sk_g(lambda x: x * x + 1, -1.6, 1.8, -2.4, 2.8, -.6, 4.4, 24, 15)
 _g.nokta(1, 2); _g.kilavuz(1, 2); _g.isaret_x(1); _g.isaret_y(2)
 sk_koy(4, 2, 'f′(x) = 2x ve f’nin grafiği şekildeki noktadan geçiyor. f(3) kaçtır?', _g.svg())
@@ -582,7 +582,7 @@ M8 = sayfa_m(7, '<div>' + _buyuk + '</div>',
         ('x = 2: + → −', 'yerel maksimum')),
     ust=formul('f′ &gt; 0: f artar, &nbsp;f′ &lt; 0: f azalır', 'İşaret değişimi: ekstremum'))
 
-A1 = ayt('sabit fark', 'F ve G aynı f’nin ters türevleri; F(2) = 5, G(2) = 1 ve F(4) = 11 ise G(4) kaçtır?',
+A1 = ayt('sabit fark', 'F′ = G′ = f; F(2) = 5, G(2) = 1 ve F(4) = 11 ise G(4) kaçtır?',
     ('F(x) − G(x) sabittir', 'x = 2: fark 5 − 1 = 4', 'G(4) = F(4) − 4 = <b class="cv">7</b>'))
 assert yakin(turev(lambda x: x ** 3 / 3 - x * x + 4 * x, 1.3), (1.3 ** 3 + 8) / 3.3)
 A2 = ayt('önce sadeleştir', f"∫ {kesir('x³ + 8', 'x + 2')} dx integrali nedir?",
@@ -617,5 +617,5 @@ def _kucult(s, k=.72):
     return re.sub(r'width="([\d.]+)" height="([\d.]+)"', lambda m: f'width="{float(m[1])*k:.0f}" height="{float(m[2])*k:.0f}"', s, count=1)
 GR = {7: '<div style="padding-top:6px">' + yanyana((_kucult(Gs), 'Grafik I: sabit parçalar'), (_kucult(Gl), 'Grafik II: doğru')) + '</div>'}
 
-bitir('İntegral 1', ['Ters türev', 'İntegral kuralları', 'Türev–integral ilişkisi', 'Başlangıç koşulu', 'Değişken değiştirme', 'Hareket problemleri', 'Değişim hızı', 'f′ grafiği'],
+bitir('İntegral 1', ['Belirsiz integral', 'İntegral kuralları', 'Türev–integral ilişkisi', 'Başlangıç koşulu', 'Değişken değiştirme', 'Hareket problemleri', 'Değişim hızı', 'f′ grafiği'],
       'İNTEGRAL 1', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8], GR)

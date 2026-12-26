@@ -108,12 +108,12 @@ assert yakin(S(lambda x: 3 * x ** .5, 1, 4), 14) and F(4) - F(1) == 14
 k = 6
 assert yakin(S(lambda x: 2 * x + 1, 1, k) / (k - 1), 8)
 B2 = kutu(2, 'İntegralin Temel Teoremi', 'F′ = f ise üst sınırdaki F değerinden alt sınırdakini çıkar; sabit c sadeleşir.',
-    sira((f"<span>{I('a', 'b')} f = F(b) − F(a)</span>", f"<span>ort = {kesir(1, 'b − a')} {I('a', 'b')} f</span>"),
-         (Ga, 'Alan: F(b) − F(a)'), (Go, 'ort: aynı alanlı dikdörtgen')),
+    sira((f"<span>{I('a', 'b')} f = F(b) − F(a)</span>"),
+         (Ga, 'Alan: F(b) − F(a)')),
     ornek(1, f"{I(1, 4)} 3{kok('x')} dx kaçtır?",
           [f"F(x) = 2x{kok('x')}", 'F(4) − F(1) = 16 − 2'], '14'),
-    ornek(2, 'f(x) = 2x + 1 fonksiyonunun [1, k] aralığındaki ortalama değeri 8 ise k kaçtır? (k &gt; 1)',
-          [f"{kesir('k² + k − 2', 'k − 1')} = k + 2", 'k + 2 = 8'], 'k = 6'),
+    ornek(2, f"{I(1, 'k')} (2x + 1) dx = 18 ise k kaçtır? (k &gt; 1)",
+          ['k² + k − 2 = 18', '(k − 4)(k + 5) = 0'], 'k = 4'),
     hata(f"{I(0, 2)} 3x² dx", 'F(0) − F(2) = −8', 'F(2) − F(0) = 8'))
 
 # ================= 3. Özellikler =================
@@ -253,16 +253,15 @@ F7 = lambda x: S(lambda t: t * t + 1, x, 5)
 assert yakin(turev(F7, 3), -10)
 F8 = lambda x: S(lambda t: t ** 3 + 1, 1, x)
 assert yakin(F8(1), 0) and yakin(turev(F8, 1), 2)
-B7 = kutu(7, 'İntegralin Türevi', 'Üst sınırı t yerine yaz, sınırın türeviyle çarp; alt sınır değişkense işaret eksi.',
-    formul(f"{kesir('d', 'dx')} {I('a', 'g(x)')} f(t) dt = f(g(x)) · g′(x)",
-           f"{kesir('d', 'dx')} {I('x', 'a')} f(t) dt = −f(x)")
+B7 = kutu(7, 'İntegralin Türevi', 'Üst sınırı x olan integralin türevi, t yerine x yazılmış fonksiyondur.',
+    formul(f"F(x) = {I('a', 'x')} f(t) dt ⇒ F′(x) = f(x)")
     + '<div style="text-align:center;font-weight:700;color:#0b1a7a">F(x) = ' + I('a', 'x')
     + ' f(t) dt: f’nin işaret değiştirdiği yerde F’nin yerel uç noktası var.</div>' + Gf,
-    ornek(1, f"F(x) = {I('x', 5)} (t² + 1) dt ise F′(3) kaçtır?",
-          ['F′(x) = −(x² + 1)', 'F′(3) = −(9 + 1)'], '−10'),
+    ornek(1, f"F(x) = {I(0, 'x')} (t² + 1) dt ise F′(3) kaçtır?",
+          ['F′(x) = x² + 1', 'F′(3) = 9 + 1'], '10'),
     ornek(2, f"F(x) = {I(1, 'x')} (t³ + 1) dt eğrisinin x = 1’deki teğetinin denklemi nedir?",
           ['F(1) = 0', 'F′(x) = x³ + 1, F′(1) = 2'], 'y = 2x − 2'),
-    hata(f"{kesir('d', 'dx')} {I(0, 'x²')} f(t) dt", 'f(x²)', 'f(x²) · 2x'))
+    hata(f"F(x) = {I(0, 'x')} (t² + 1) dt ise F′(x)", f"{kesir('x³', 3)} + x", 'x² + 1'))
 
 # ================= 8. Değişken değiştirme =================
 def eksenler():
@@ -437,7 +436,7 @@ EK = [
  ('F biriken alanı ölçtüğü için F(b) − F(a) yalnız a ile b arasında birikeni verir; + c iki terimde de olduğundan sadeleşir.',
   'Sıra her zaman üst eksi alttır.',
   [(f"{I(1, 3)} 2x dx kaçtır?", '8'), (f"{I(0, 2)} (3x² + 1) dx kaçtır?", '10'),
-   ('f(x) = 3x² fonksiyonunun [0, k] aralığındaki ortalama değeri 9 ise k kaçtır? (k &gt; 0)', '3')]),
+   (f"{I(0, 'k')} 3x² dx = 27 ise k kaçtır?", '3')]),
  ('İntegral ince şeritlerin toplamıdır; toplamda sabit dışarı alınır, parçalar uç uca eklenir.',
   'Sınırları sayı olan integral bir sayıdır; sayının türevi sıfırdır.',
   [(f"{I(2, 5)} f = 4 ise {I(2, 5)} 3f kaçtır?", '12'), (f"{I(1, 6)} f = 10 ve {I(1, 3)} f = 4 ise {I(3, 6)} f kaçtır?", '6'),
@@ -456,15 +455,15 @@ EK = [
   'Simetri kısa yolu yalnız sınırlar −a ve a iken çalışır.',
   [(f"{I(-2, 2)} x³ dx kaçtır?", '0'), (f"{I(-1, 1)} (3x² + x⁵) dx kaçtır?", '2'),
    (f"f tek, {I(0, 5)} f = 7 ve {I(0, 2)} f = 3 ise {I(-2, 5)} f kaçtır?", '4')]),
- ('Üst sınır ilerleyince alana f yüksekliğinde ince bir şerit eklenir; sınır g(x) ise ilerleme hızı g′(x) ile çarpılır.',
-  'Üst sınır x olmadığı için zincir kuralı gerekir.',
+ ('Üst sınır ilerleyince alana f(x) yüksekliğinde ince bir şerit eklenir.',
+  'Türev, integrali geri alır; yeniden integral alınmaz.',
   [(f"F(x) = {I(0, 'x')} (t² + 3) dt ise F′(2) kaçtır?", '7'),
-   (f"F(x) = {I(1, 'x²')} t dt ise F′(2) kaçtır?", '16'),
+   (f"F(x) = {I(1, 'x')} (3t² − 1) dt ise F′(2) kaçtır?", '11'),
    (f"F(x) = {I(0, 'x')} (t² − 4t + 3) dt fonksiyonunun yerel maksimum değeri kaçtır?", kesir(4, 3))]),
  ('u = g(x) yeni bir eksendir; integralin uçları da bu eksende ölçülmelidir.',
   'x = 0 iken u = −1, x = 2 iken u = 3 olur.',
   [(f"{I(0, 1)} 2x (x² + 1)³ dx kaçtır?", kesir(15, 4)),
-   (f"{I(1, 'e')} {kesir('ln x', 'x')} dx kaçtır?", kesir(1, 2)),
+   (f"{I(0, 4)} x · {kok('x² + 9')} dx kaçtır?", kesir(98, 3)),
    (f"{I(0, 8)} f = 12 ise {I(0, 2)} x² · f(x³) dx kaçtır?", '4')]),
 ]
 
@@ -487,8 +486,9 @@ M1 = mantik_sayfa(0, B1, not_('y = x²/4 + 1, [0, 4]: dikdörtgen sayısını ar
     + tablo_(('n', '4', '8', '16', '→ ∞'), ('sol uç toplamı', sayi(_R[4][1]), sayi(_R[8][1]), sayi(_R[16][1]), f'<b style="color:{KIRMIZI}">{kesir(28, 3)} ≈ 9,33</b>')),
     ust=formul(f"Δx = {kesir('b − a', 'n')}", f"<span>Σ f(x<sub>i</sub>) Δx → {I('a', 'b')} f</span>") + yanyana((riemann(0), 'Sol uç: artanda eksik'), (riemann(1), 'Sağ uç: artanda fazla')))
 assert abs(sum((k / 3000) ** 2 for k in range(1, 3001)) / 3000 - 1 / 3) < 1e-3
-A1 = ayt('toplamdan integrale', f"n → ∞ iken {kesir(1, 'n')} · [ ({kesir(1, 'n')})² + ({kesir(2, 'n')})² + … + ({kesir('n', 'n')})² ] neye yaklaşır?",
-    (f"Δx = {kesir(1, 'n')}, x<sub>k</sub> = {kesir('k', 'n')}: aralık [0, 1]", 'Toplam, f(x) = x² için sağ uç toplamıdır', f"{I(0, 1)} x² dx = <b class=\"cv\">{kesir(1, 3)}</b>"))
+A1 = ayt('sağ uç toplamı', 'f(x) = x², [0, 2] aralığı 4 eşit parça. Sağ uç toplamı kaçtır?',
+    (f"Δx = {kesir(1, 2)}", f"{kesir(1, 2)} · ({kesir(1, 4)} + 1 + {kesir(9, 4)} + 4)", f"<b class=\"cv\">{kesir(15, 4)}</b>"))
+assert .5 * (.25 + 1 + 2.25 + 4) == 3.75
 # 2. alan farkı
 def _fark(a, b):
     f = lambda t: .45 * t + .8
@@ -496,7 +496,7 @@ def _fark(a, b):
                yazilar=[(1, 0, 'a', LACIVERT, 'middle', 0, 16), (3.5, 0, 'b', LACIVERT, 'middle', 0, 16)])
 M2 = mantik_sayfa(1, B2, not_('F(x): 0’dan x’e kadar biriken alan olsun.')
     + izgara(3, kart('F(b)', _fark(0, 3.5), 'b’ye kadar'), kart('− F(a)', _fark(0, 1), 'a’ya kadar'), kart('= aradaki alan', _fark(1, 3.5), f'<b>{I("a", "b")} f</b>')).replace('gap:8px', 'gap:4px'),
-    ust=formul(f"<span>{I('a', 'b')} f = F(b) − F(a)</span>", f"<span>ort = {kesir(1, 'b − a')} {I('a', 'b')} f</span>") + yanyana((Ga, 'Alan: F(b) − F(a)'), (Go, 'ort: aynı alanlı dikdörtgen')))
+    ust=formul(f"<span>{I('a', 'b')} f = F(b) − F(a)</span>") + yanyana((Ga, 'Alan: F(b) − F(a)')))
 assert yakin(sayim(lambda x: 2 * x - 2, 1, 4), 9)
 A2 = ayt('sınır bilinmiyor', f"a &gt; 1 ve {I(1, 'a')} (2x − 2) dx = 9 ise a kaçtır?",
     ('F(x) = x² − 2x', 'F(a) − F(1) = a² − 2a + 1 = (a − 1)²', '(a − 1)² = 9 → a = <b class="cv">4</b>'))
@@ -556,10 +556,10 @@ _u7 = sek(-.6, 5.8, 70, 130, [(fy, 0, 5.2, KIRMIZI)], [(fy, sifir, 0, 1.2, ACIKM
 _a7 = sek(-.6, 5.8, 70, 130, [(_Fy, 0, 5.2, MAVI)], noktalar=[(1.2, _Fy(1.2), TURUNCU), (4.2, _Fy(4.2), TURUNCU)], dikme=(1.2, 4.2), ad_y='F')
 M7 = mantik_sayfa(6, B7, not_(f'F(x) = {I("a", "x")} f(t) dt: sınırı azıcık ilerletince alana f(x) yüksekliğinde ince bir şerit eklenir. Yani F′ = f.')
     + '<div>' + _u7 + _a7 + '</div>' + not_('f’nin işaret değiştirdiği yerde F’nin yerel uç noktası var.<br>x₁: F yerel maks. (f: + → −) • x₂: F yerel min. (f: − → +)'),
-    ust=formul(f"{kesir('d', 'dx')} {I('a', 'g(x)')} f(t) dt = f(g(x)) · g′(x)", f"{kesir('d', 'dx')} {I('x', 'a')} f(t) dt = −f(x)").replace('class="formul"', 'class="formul" style="font-size:14px"'))
-assert abs(sayim(lambda t: t ** 3 + 1, 2, 2.0001) / .0001 - 9) < 1e-2
-A7 = ayt('limit kılığında türev', f"x → 2 iken {kesir(1, 'x − 2')} · {I(2, 'x')} (t³ + 1) dt neye yaklaşır?",
-    (f"F(x) = {I(2, 'x')} (t³ + 1) dt, F(2) = 0", f"İfade {kesir('F(x) − F(2)', 'x − 2')}: bu F′(2)", 'F′(2) = 8 + 1 = <b class="cv">9</b>'))
+    ust=formul(f"F(x) = {I('a', 'x')} f(t) dt ⇒ F′(x) = f(x)").replace('class="formul"', 'class="formul" style="font-size:14px"'))
+A7 = ayt('en küçük değer', f"F(x) = {I(0, 'x')} (2t − 4) dt fonksiyonunun en küçük değeri kaçtır?",
+    ('F′(x) = 2x − 4 = 0 → x = 2', f"F(2) = {I(0, 2)} (2t − 4) dt", '<b class="cv">−4</b>'))
+assert yakin(sayim(lambda t: 2 * t - 4, 0, 2), -4)
 # 8. aynı alan
 _x8 = lambda x: 2 * x * (x * x) / 2
 _u8 = lambda u: u / 2

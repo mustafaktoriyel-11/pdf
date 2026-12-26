@@ -98,11 +98,11 @@ G2 = g.svg()
 assert 12 - 5 == 7
 assert yakin(I(lambda x: 2 * (x - 1) * (4 - x), 1, 4), 9) and 2 * 3 ** 3 / 6 == 9
 B2 = kutu(2, 'İki Eğri Arası Alan', 'Kesişimleri bul, üstten altı çıkar; üstteki değişirse oradan böl.',
-    yandan((f"A = {integ('x₁', 'x₂')} (üst − alt) dx", f"<span style=\"display:flex;flex-direction:column;align-items:center;font-size:14px\"><span>Parabol–doğru (a: x² katsayısı)</span><span>A = {kesir('|a| · (x₂ − x₁)³', 6)}</span></span>"), G2),
+    yandan((f"A = {integ('x₁', 'x₂')} (üst − alt) dx",), G2),
     ornek(1, f"f ve g grafikleri x = 1 ve x = 4’te kesişiyor, arada f üstte. Aradaki alan 7, {integ(1, 4)} g(x) dx = 5 ise {integ(1, 4)} f(x) dx kaçtır?",
           [f"7 = {integ(1, 4)} f(x) dx − 5"], '12'),
-    ornek(2, 'x²’li teriminin katsayısı −2 olan bir parabol, bir doğruyu x = 1 ve x = 4’te kesiyor. Arada kalan alan kaçtır?',
-          [f"A = {kesir('|−2| · (4 − 1)³', 6)}"], '9'),
+    ornek(2, 'y = x² parabolü ile y = 2x + 3 doğrusu arasında kalan alan kaçtır?',
+          ['Kesişim: x = −1 ve x = 3', f"{integ(-1, 3)} (2x + 3 − x²) dx"], kesir(32, 3)),
     hata('Üstteki eğri hangisi?', 'Alt − üst: alan negatif', 'Üst − alt: alan pozitif'))
 
 # ================= 3. Parametreli alan =================
@@ -132,8 +132,8 @@ assert yakin(I(lambda x: x * x + 4, 0, 3), 21)
 L, R = I(lambda x: 3 * x * x, 0, 1), I(lambda x: 3 * x * x, 1, 2)
 assert yakin(R, 7 * L)
 B3 = kutu(3, 'Parametreli Alan Soruları', 'Sınırları harfe bağlı bul, alanı yaz, verilen sayıya eşitle.',
-    yanyana((Ga, f"y = x² − ax ile x ekseni (a &gt; 0):&nbsp; A = {kesir('a³', 6)}"),
-            (Gk, f"y = kx² ile y = 4 (k &gt; 0):&nbsp; A = {kesir('32', '3' + kok('k'))}")),
+    yanyana((Ga, f"y = x² − ax ile x ekseni (a &gt; 0)"),
+            (Gk, f"y = kx² ile y = 4 (k &gt; 0)")),
     ornek(1, 'k &gt; 0 olmak üzere y = x² + k, x = 0, x = 3 ve x ekseni arasındaki alan 21 ise k kaçtır?',
           [f"{integ(0, 3)} (x² + k) dx = 9 + 3k", '9 + 3k = 21'], 'k = 4'),
     ornek(2, f"0 &lt; a &lt; 2 olmak üzere x = a doğrusu, y = 3x², x = 2 ve x ekseni arasındaki bölgeyi ikiye ayırıyor. Sağ parça solun 7 katı ise a kaçtır?",
@@ -496,8 +496,8 @@ def _a3(a):
     g.w += 8
     return g.svg()
 M3 = mantik_sayfa(2, B3, not_('y = x² − ax: a büyüdükçe bölge hem genişler hem derinleşir.')
-    + izgara(3, kart('a = 1', _a3(1), f'A = {kesir(1, 6)}'), kart('a = 2', _a3(2), f'A = {kesir(8, 6)}'), kart('a = 3', _a3(3), f'A = {kesir(27, 6)}')).replace('gap:8px', 'gap:4px')
-    + not_('a 2 katına çıkınca alan 8 katına çıkar: A = a³/6.'))
+    + izgara(3, kart('a = 1', _a3(1), f'alan {kesir(1, 6)}'), kart('a = 2', _a3(2), f'alan {kesir(4, 3)}'), kart('a = 3', _a3(3), f'alan {kesir(9, 2)}')).replace('gap:8px', 'gap:4px')
+    + not_('Her a için alan: 0’dan a’ya (ax − x²) integrali.'))
 assert yakin(sayim(lambda x: 9 - x * x, -3, 3), 36)
 A3 = ayt('alandan parametre', 'a &gt; 0 olmak üzere y = x² ile y = a² arasında kalan alan 36 ise a kaçtır?',
     ('Kesişim x = ±a', f"{integ('−a', 'a')} (a² − x²) dx = {kesir('4a³', 3)}", '4a³ = 108 → a = <b class="cv">3</b>'))
