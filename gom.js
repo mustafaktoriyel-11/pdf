@@ -295,42 +295,16 @@
       });
     }).catch(function(){});
   }
-  /* Soru bankası yazılarındaki soru sayısı, yayındaki yazılardan sayılır: her yazı "... N çözümlü soru" diye başlar.
-     Yeni yazı yayımlandıkça toplam kendiliğinden artar. */
-  function bankaSorulari(hepsiBirden){
-    var oo=ortaSayfa(),top=0;
-    function al(bas){
-      return fetch('/feeds/posts/summary/-/'+encodeURIComponent('Soru Bankası')+'?alt=json&max-results=150&start-index='+bas)
-      .then(function(r){if(!r.ok)throw new Error('feed');return r.json();})
-      .then(function(j){
-        var E=j.feed.entry||[],hepsi=+((j.feed.openSearch$totalResults||{}).$t||0);
-        E.forEach(function(e){
-          var o=(e.category||[]).some(function(c){return c.term==='LGS'||/^[5-8]\. Sınıf$/.test(c.term);});
-          var m=/([\d.]+) çözümlü soru/.exec(e.summary?e.summary.$t:'');
-          if(m&&(hepsiBirden||o===oo))top+=+m[1].replace(/\./g,'');
-        });
-        return E.length&&bas+E.length<=hepsi?al(bas+E.length):top;
-      });
-    }
-    return al(1);
-  }
-  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): PDF'ler liste.json'dan, çevrim içi sorular soru bankasından sayılır. */
+  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): özet ve test sayıları liste.json'dan gelir. */
   function sayilar(){
     var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
     function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
-    /* Temadaki eski sayı görünmesin: son hesaplanan toplam (ilk ziyarette aşağıdaki değer) hemen yazılır,
-       sonra güncel toplam hesaplanıp onun yerine geçer. */
-    /* İki ana sayfada da (lise ve ortaokul) bütün soruların toplamı yazar. */
-    var oo=ortaSayfa(),ad='mf-soru-toplam',son=0;
-    try{son=+localStorage.getItem(ad)||0;}catch(e){}
-    yaz({soru:son||7530});
-    var bankadan=bankaSorulari(true);bankadan.catch(function(){});
+    /* Toplam soru sayısı yazılmaz: iki ana sayfada da "binlerce soru" (Mustafa'nın isteği, 27 Aralık 2026). */
+    [].forEach.call(b,function(e){if(e.getAttribute('data-mf-sayi')==='soru')e.textContent='binlerce';});
     yukle().then(function(liste){
-      var n={ozet:0,test:0},soru=0;
+      var n={ozet:0,test:0};
       ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
-      liste.forEach(function(p){if(p.tur!=='Konu özeti')soru+=p.soru||0;});
       yaz(n);
-      return bankadan.then(function(s){yaz({soru:soru+s});try{localStorage.setItem(ad,soru+s);}catch(e){}});
     }).catch(function(){});
   }
   function basla(){
