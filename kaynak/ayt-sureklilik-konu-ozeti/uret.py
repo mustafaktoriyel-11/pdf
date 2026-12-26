@@ -413,8 +413,6 @@ def _sade(h):
     return _re.sub(r'<svg.*?</svg>', '', h, flags=_re.S)
 _bs = [B1, B2, B3, B4, B5, B6, B7, B8]
 _U = [b[3] for b in _bs]
-_U[3] = formul('P(a) ≠ 0, Q(a) = 0: sonsuz süreksizlik', 'P(a) = 0, sadeleşince payda ≠ 0: kaldırılabilir', 'Paydada Δ &lt; 0 ise her yerde sürekli')
-_U[5] = formul('f(a) = lim f(x) = L', 'Payda → 0, limit sonlu ⇒ pay → 0', 'x² − a² = (x − a)(x + a)', 'x³ − a³ = (x − a)(x² + ax + a²)', 'Köklü: eşlenik')
 _l = lim
 _P = [
     tahta('f(x) = x² + 1, x = 2', ('f(2) = 5', '1) tanımlı'), (f"sol limit = sağ limit = 5", '2) limit var'), ('limit = f(2)', '3) eşit'), ('x = 2’de sürekli', '')),

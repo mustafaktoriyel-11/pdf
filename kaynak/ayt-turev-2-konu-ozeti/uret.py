@@ -602,8 +602,8 @@ def tsayfa(no, parca, neden_, pano, ust):
             f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
 B8 = (B8[0], 'Teğet Eğriler', 'Teğet eğrilerde değme noktasında hem değerler hem eğimler eşittir.') + tuple(B8[3:])
 KUTULAR = [B1, B2, B3, B4, B5, B6, B7, B8]
-_U = {1: B1[3], 2: B2[3], 3: formul('f′(x) = m', 'Paralel: m = m<sub>d</sub>', 'Dik: m · m<sub>d</sub> = −1', 'Doğru–parabol teğet: Δ = 0'),
-      4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: formul('f(a) = g(a) ve f′(a) = g′(a)', '(f²)′ = 2f · f′')}
+_U = {1: B1[3], 2: B2[3], 3: B3[3],
+      4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: formul('f(a) = g(a) ve f′(a) = g′(a)', '(f²)′ = 2f · f′') + _re.findall(r'<svg.*?</svg>', B8[3], flags=_re.S)[0]}
 _P = [
     tahta('f(x) = x², x = 3’teki teğet', ('f(3) = 9', 'nokta'), ('f′(x) = 2x, f′(3) = 6', 'eğim'), ('y − 9 = 6(x − 3)', 'nokta–eğim'), ('y = 6x − 9', 'teğet')),
     tahta('f(x) = x², x = 1’deki normal', ('nokta (1, 1)', ''), ('teğet eğimi f′(1) = 2', ''), (f"normal eğimi −{kesir(1, 2)}", 'çarpımları −1'), (f"y − 1 = −{kesir(1, 2)}(x − 1)", 'normal')),

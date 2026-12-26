@@ -661,9 +661,9 @@ AYT_ = [AYT_[0], AYT_[1], AYT_[2], _a6, AYT_[6], AYT_[7]]
 EK = _ek
 KUTULAR = [(k + 1,) + tuple(b[1:]) for k, (b, _) in enumerate(_sec)]
 _svg = _re.findall(r'<svg.*?</svg>', B6[3], flags=_re.S)
-_U = [B1[3], formul('1. Değişken seç: x ve aralığı', '2. Fonksiyon kur: tek değişken', '3. Türevi sıfırla: f′(x) = 0', '4. Kontrol et: işaret tablosu, uçlar'), B3[3],
+_U = [B1[3], B2[3], B3[3],
       '<div style="display:flex;gap:16px;align-items:center;text-align:center;font-weight:700">' + ''.join(f'<div>{_re.sub(chr(60) + r"text[^>]*>büküm</text>", "", s)}<div>{t}</div></div>' for s, t in ((_svg[0], 'f'), (_svg[1], 'f′'))) + '</div>',
-      formul('v(t) = s′(t)', 'a(t) = v′(t)', 'Toplam yol = |s(t₁) − s(0)| + |s(t₂) − s(t₁)| + |s(b) − s(t₂)|'),
+      B7[3],
       formul('Gelir = birim fiyat · adet', 'Kâr = gelir − maliyet', f"Birim maliyet = {kesir('C(x)', 'x')}")]
 _P = [
     tahta('f(x) = x³ − 3x, [0, 3]', ('f′(x) = 3x² − 3 = 0, x = 1', 'aday'), ('f(0) = 0, f(3) = 18', 'uçlar'), ('f(1) = −2', ''), ('en büyük 18, en küçük −2', 'karşılaştır')),

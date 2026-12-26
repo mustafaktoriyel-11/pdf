@@ -108,7 +108,7 @@ assert yakin(S(lambda x: 3 * x ** .5, 1, 4), 14) and F(4) - F(1) == 14
 k = 6
 assert yakin(S(lambda x: 2 * x + 1, 1, k) / (k - 1), 8)
 B2 = kutu(2, 'İntegralin Temel Teoremi', 'F′ = f ise üst sınırdaki F değerinden alt sınırdakini çıkar; sabit c sadeleşir.',
-    sira((f"<span>{I('a', 'b')} f = F(b) − F(a)</span>"),
+    sira((f"<span>{I('a', 'b')} f = F(b) − F(a)</span>",),
          (Ga, 'Alan: F(b) − F(a)')),
     ornek(1, f"{I(1, 4)} 3{kok('x')} dx kaçtır?",
           [f"F(x) = 2x{kok('x')}", 'F(4) − F(1) = 16 − 2'], '14'),
@@ -570,5 +570,34 @@ M8 = mantik_sayfa(7, B8, not_(f'{I(0, 2)} x³ dx ile {I(0, 4)} u/2 du: u = x² i
 assert yakin(sayim(lambda x: x * (x * x + 16) ** .5, 0, 3), 61 / 3)
 A8 = ayt('köklü ifade', f"{I(0, 3)} x · {kok('x² + 16')} dx kaçtır?",
     ('u = x² + 16, du = 2x dx; sınırlar 16 ve 25', f"{kesir(1, 2)} {I(16, 25)} {kok('u')} du = {kesir(1, 3)} (125 − 64)", f"<b class=\"cv\">{kesir(61, 3)}</b>"))
+
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
+
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+
+_P = [
+    tahta('f(x) = x², [0, 2], 4 eşit parça', ('Δx = 0,5', ''), ('sol uç: 0,5 · (0 + 0,25 + 1 + 2,25) = 1,75', ''), ('sağ uç: 0,5 · (0,25 + 1 + 2,25 + 4) = 3,75', ''), ('1,75 &lt; alan &lt; 3,75', 'f artan')),
+    tahta(f"{I(1, 3)} 2x dx", ('F(x) = x²', 'ters türev'), ('F(3) − F(1)', 'üst − alt'), ('= 9 − 1 = 8', '')),
+    tahta(f"{I(1, 4)} f = 5 ve {I(4, 6)} f = 2 ise", (f"{I(1, 6)} f = 5 + 2 = 7", 'parçalar eklenir'), (f"{I(4, 1)} f = −5", 'sınır döndü'), (f"{I(1, 4)} 3f = 15", 'sabit dışarı')),
+    tahta('f(x) = x − 2, [0, 4]', (f"{I(0, 4)} (x − 2) dx = 0", 'integral: üst − alt'), ('alan = 2 + 2 = 4', 'alan: üst + alt')),
+    tahta(f"{I(0, 3)} |x − 1| dx", ('x = 1’de kural değişir', 'böl'), (f"{I(0, 1)} (1 − x) dx = {kesir(1, 2)}", ''), (f"{I(1, 3)} (x − 1) dx = 2", ''), (f"toplam {kesir(5, 2)}", '')),
+    tahta('Sınırlar −2 ve 2', (f"{I(-2, 2)} x³ dx = 0", 'tek'), (f"{I(-2, 2)} 3x² dx = 2 · {I(0, 2)} 3x² dx = 16", 'çift')),
+    tahta(f"F(x) = {I(0, 'x')} (t² − 4) dt", ('F′(x) = x² − 4', ''), ('F′(3) = 5', ''), ('x = −2: + → −', 'yerel maks.'), ('x = 2: − → +', 'yerel min.')),
+    tahta(f"{I(0, 1)} 2x (x² + 1)³ dx", ('u = x² + 1, du = 2x dx', ''), ('x = 0 → u = 1, x = 1 → u = 2', 'sınırları çevir'), (f"{I(1, 2)} u³ du = {kesir(15, 4)}", '')),
+]
+M1, M2, M3, M4, M5, M6, M7, M8 = [tsayfa(i + 1, KUTULAR[i], EK[i][0], _P[i], KUTULAR[i][3]) for i in range(8)]
 bitir('İntegral 2', ['Riemann toplamı', 'Temel teorem', 'Özellikler', 'İşaretli alan', 'Mutlak değer', 'Simetri', 'İntegralin türevi', 'Sınır değiştirme'],
       'İNTEGRAL 2', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8])

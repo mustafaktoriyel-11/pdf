@@ -669,8 +669,8 @@ def tsayfa(no, parca, neden_, pano, ust):
             f'<div class="kural">{parca[2]}</div>{ust}{pano}'
             f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
 _U = {1: B1[3],
-      2: formul(f"Ortalama = {kesir('s(b) − s(a)', 'b − a')}", 'Hız: v(t) = s′(t)', 'İvme: a(t) = v′(t)'),
-      3: B3[3], 4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: formul('1) g(a) = k(a)', '2) g′(a) = k′(a)')}
+      2: B2[3],
+      3: B3[3], 4: B4[3], 5: B5[3], 6: B6[3], 7: B7[3], 8: B8[3]}
 _P = [
     tahta('f(x) = x², x = 1’de türev', (f"f′(1) = {lim('h→0')} {kesir('f(1+h) − f(1)', 'h')}", 'tanımı yaz'), (f"= {lim('h→0')} {kesir('2h + h²', 'h')}", 'yerine koy'), (f"= {lim('h→0')} (2 + h)", 'h ile sadeleştir'), ('= 2', 'teğetin eğimi')),
     tahta('s(t) = t² + 2t (m), t saniye', (f"{kesir('s(3) − s(1)', '3 − 1')} = {kesir('15 − 3', '2')} = 6 m/s", '[1, 3] ortalama hız'), ('v(t) = s′(t) = 2t + 2', 'anlık hız'), ('v(1) = 4 m/s', 't = 1 anında'), ('a(t) = v′(t) = 2 m/s²', 'ivme')),

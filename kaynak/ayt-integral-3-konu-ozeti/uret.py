@@ -570,5 +570,34 @@ M8 = mantik_sayfa(7, B8, not_('Alttaki eğri depodaki fazlalık: giriş çıkı�
 assert max(range(41), key=lambda x: 80 * x - 2 * x * x) == 20 and yakin(sayim(lambda x: 80 - 4 * x, 0, 20), 800)
 A8 = ayt('marjinal gelir ve maliyet', 'R′(x) = 100 − 2x ve C′(x) = 20 + 2x (TL). Üretim 0’dan en kârlı düzeye çıkınca kâr kaç TL artar?',
     ('En kârlı düzey: R′ = C′ → x = 20', f"Artış = {integ(0, 20)} (80 − 4x) dx", '80·20 − 2·20² = <b class="cv">800 TL</b>'))
+
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
+
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+
+_P = [
+    tahta('y = x² − 4x + 3, [0, 3]', ('kökler: x = 1 (ve 3)', ''), (f"{integ(0, 1)} f dx = {kesir(4, 3)}", 'eksen üstü'), (f"{integ(1, 3)} f dx = −{kesir(4, 3)}", 'eksen altı'), (f"alan = {kesir(8, 3)}", 'mutlak değerleri topla')),
+    tahta('y = x + 2 ile y = x²', ('x² = x + 2: x = −1, x = 2', 'kesişim'), (f"{integ(-1, 2)} (x + 2 − x²) dx", 'üst − alt'), (f"= {kesir(9, 2)}", '')),
+    tahta('y = ax − x² ile x ekseni arası 36 (a &gt; 0)', ('kökler 0 ve a', ''), (f"{integ(0, 'a')} (ax − x²) dx = {kesir('a³', 2)} − {kesir('a³', 3)}", ''), (f"{kesir('a³', 6)} = 36", ''), ('a = 6', '')),
+    tahta('x = y², y ekseni, 0 ≤ y ≤ 2', ('yatay şerit: boy y²', 'sağ − sol'), (f"{integ(0, 2)} y² dy = {kesir(8, 3)}", '')),
+    tahta('y = x², x = 2’deki teğet, x ekseni', ('teğet: y = 4x − 4', ''), (f"eğri altı: {integ(0, 2)} x² dx = {kesir(8, 3)}", ''), ('üçgen: (1 · 4) / 2 = 2', 'çıkar'), (f"alan = {kesir(2, 3)}", '')),
+    tahta('Şekil tanıdıksa', (f"{integ(-2, 2)} {kok('4 − x²')} dx = 2π", 'yarım daire'), (f"{integ(0, 3)} (x − 1) dx = −{kesir(1, 2)} + 2 = {kesir(3, 2)}", 'iki üçgen')),
+    tahta('v(t) = 2t − 4, 0 ≤ t ≤ 5', ('v = 0: t = 2', 'yön değişir'), (f"{integ(0, 2)} v dt = −4", 'geri'), (f"{integ(2, 5)} v dt = 9", 'ileri'), ('yer değiştirme 5, yol 13', '')),
+    tahta('Depoda 20 L; giriş 8 L/dk, çıkış 2t L/dk', ('net hız: 8 − 2t', ''), ('M(t) = 20 + 8t − t²', ''), ('8 − 2t = 0: t = 4', 'en dolu an'), ('M(4) = 36 L', '')),
+]
+M1, M2, M3, M4, M5, M6, M7, M8 = [tsayfa(i + 1, KUTULAR[i], EK[i][0], _P[i], KUTULAR[i][3]) for i in range(8)]
 bitir('İntegral 3', ['Eğri–eksen alanı', 'İki eğri arası', 'Parametreli alan', 'y eksenine göre', 'Teğet ve bileşik bölge', 'Geometrik yorum', 'Yer değiştirme ve yol', 'Birikim'],
       'İNTEGRAL 3', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8])

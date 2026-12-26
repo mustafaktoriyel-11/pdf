@@ -617,5 +617,10 @@ def _kucult(s, k=.72):
     return re.sub(r'width="([\d.]+)" height="([\d.]+)"', lambda m: f'width="{float(m[1])*k:.0f}" height="{float(m[2])*k:.0f}"', s, count=1)
 GR = {7: '<div style="padding-top:6px">' + yanyana((_kucult(Gs), 'Grafik I: sabit parçalar'), (_kucult(Gl), 'Grafik II: doğru')) + '</div>'}
 
+M4 = M4.replace(formul('f(x) = ∫ f′(x) dx', 'f(a) = b ⇒ c', 'Teğet eğimi = f′(x)', 'Ekstremum: f′(x₀) = 0'), B4[3])
+assert G4 in M4
+M6 = M6.replace('<div class="kural">' + B6[2] + '</div>', '<div class="kural">' + B6[2] + '</div>' + G6, 1)
+M7 = M7.replace(formul('M(t) = ∫ M′(t) dt, &nbsp;sabit: M(0)', 'Artış = M(b) − M(a)'), B7[3])
+assert G6 in M6 and Ga in M7
 bitir('İntegral 1', ['Belirsiz integral', 'İntegral kuralları', 'Türev–integral ilişkisi', 'Başlangıç koşulu', 'Değişken değiştirme', 'Hareket problemleri', 'Değişim hızı', 'f′ grafiği'],
       'İNTEGRAL 1', [M1, M2, M3, M4, M5, M6, M7, M8], [A1, A2, A3, A4, A5, A6, A7, A8], GR)

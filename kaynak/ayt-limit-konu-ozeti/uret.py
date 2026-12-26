@@ -393,7 +393,6 @@ def _sade(h):
     return _re.sub(r'<svg.*?</svg>', '', h, flags=_re.S)
 _bs = [B1, B2, B3, B4, B5, B6, B7, B8]
 _U = [b[3] for b in _bs]
-_U[5] = formul('a² − b² = (a − b)(a + b)', 'a³ − b³ = (a − b)(a² + ab + b²)', 'a³ + b³ = (a + b)(a² − ab + b²)', 'Payda → 0 iken limit sonluysa pay → 0')
 _l = lim
 _P = [
     tahta('x → 2 iken f(x) = x² + 1', ('f(1,9) = 4,61', 'soldan yaklaş'), ('f(1,99) = 4,9601', ''), ('f(2,01) = 5,0401', 'sağdan yaklaş'), (f"{_l('x→2')} (x² + 1) = 5", 'iki yan 5’e gidiyor')),
