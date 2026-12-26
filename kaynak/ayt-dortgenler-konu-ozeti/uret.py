@@ -311,7 +311,7 @@ E=[
 SK={}
 def sv(P,o,pay=15):return kutuk(P,o,pay,pay,pay,pay)
 P=capraz(62,70,34,44,150,.8);A,B,C_,E_=P
-SK[1,3]=sv(P,cok(P,ACIK[0])+ln(A,C_,CA,1.8)+ln(B,E_,CB,1.8)+yayc((0,0),C_,E_,11)+yaz((13,-15),'150°',CC,10)+yaz((-20,11),'e = 8',CA,10.5)+yaz((E_[0]-27,E_[1]+1),'f = ?',CB,10.5)+ad(P,'ABCD',9))
+SK[1,3]=sv(P,cok(P,ACIK[0])+ln(A,C_,CA,1.8)+ln(B,E_,CB,1.8)+yayc((0,0),C_,E_,11)+yaz((13,-15),'150°',CC,10)+yaz((-20,11),'e = 8',CA,10.5)+yaz((E_[0]-27,E_[1]+1),'f = ?',CB,10.5)+ad(P,'ABCD',9),34)
 P=K([(-5,0),(0,-3),(5,0),(0,4)],12);M_o=ortalar(P);A,B,C_,E_=P
 SK[2,3]=sv(P,cok(P)+cok(M_o,ACIK[1],CB,2)+ln(A,C_,CA,1.3,'5 3')+ln(B,E_,CA,1.3,'5 3')+ln(M_o[0],M_o[2],CC,2.2)+da((0,0),C_,E_,6)+yaz((-33,-8),'10',CA,10.5)+yaz((9,19),'24',CA,10.5)+ad(P,'ABCD',9))
 P=pk(104,74,60,1);A,B,C_,E_=P
