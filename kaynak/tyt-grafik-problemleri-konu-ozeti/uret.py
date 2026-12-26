@@ -311,7 +311,7 @@ sayfa(7, 'Bütün biliniyorsa eksik parça, bilinen parçalar bütünden çıkar
    ('Yürüyerek gelen 50 öğrenci varsa otobüsle gelen kaç öğrenci vardır?','60')],
   '48 kişi 120°’lik dilimdir; tümü 360°’ye karşılık gelir.'),
 sayfa(8, 'Grafik aynı veriyi abartılı gösterebilir; gerçek değeri eksenin başı, birimi ve toplam belirler.',
-  [('Ekseni 40’tan başlayan grafikte sütunlar 45 ve 50’yi gösteriyor. Gerçek fark kaçtır?','5'),
+  [('Ekseni 40’tan başlayan bu grafikte A ile B arasındaki gerçek fark kaçtır?<svg width="152" height="84" viewBox="0 0 152 84" style="display:block;margin:3px auto 1px;font-family:inherit"><line x1="36" y1="66" x2="140" y2="66" stroke="#0f5c3a" stroke-width="1.4"/><line x1="36" y1="6" x2="36" y2="66" stroke="#0f5c3a" stroke-width="1.4"/><text x="30" y="70" text-anchor="end" font-size="10" font-weight="700" fill="#0f5c3a">40</text><rect x="48" y="41" width="28" height="25" rx="0" fill="#9fd4bb" stroke="#1b8a5a" stroke-width="1.4"/><text x="62" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#0f5c3a">45</text><text x="62" y="79" text-anchor="middle" font-size="10" font-weight="700" fill="#0f5c3a">A</text><rect x="94" y="16" width="28" height="50" rx="0" fill="#9fd4bb" stroke="#1b8a5a" stroke-width="1.4"/><text x="108" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#0f5c3a">50</text><text x="108" y="79" text-anchor="middle" font-size="10" font-weight="700" fill="#0f5c3a">B</text><path d="M30 60 L42 56 M30 55 L42 51" fill="none" stroke="#d96a0b" stroke-width="1.6"/></svg>','5'),
    ('Birikimli grafikte 1, 2, 3. gün sütunları 15, 40, 70. Üçüncü gün kaç sayfa okunmuştur?','30'),
    ('400 kişinin %30’u mu, 200 kişinin %50’si mi daha çoktur? Fark kaç kişidir?','%30’luk, 20')]),
 ]
