@@ -4,11 +4,11 @@ Durum: [ ] bekliyor · [g] gönderildi, onay bekliyor · [x] yüklendi. Kalınan
 Bu dosyayı yalnız Sohbet D değiştirir.
 
 ## Grup 1
-- [g] Fonksiyonlar 1 (`ayt-fonksiyonlar-1-konu-ozeti`, şu an 4 sayfa)
-- [g] Fonksiyonlar 2 (`ayt-fonksiyonlar-2-konu-ozeti`, şu an 4 sayfa)
-- [g] İkinci Dereceden Denklemler (`ayt-ikinci-dereceden-denklemler-konu-ozeti`, şu an 4 sayfa)
-- [g] Eşitsizlikler (`ayt-esitsizlikler-konu-ozeti`, şu an 5 sayfa)
-- [g] Parabol (`ayt-parabol-konu-ozeti`, şu an 5 sayfa)
+- [x] Fonksiyonlar 1 (`ayt-fonksiyonlar-1-konu-ozeti`, şu an 4 sayfa)
+- [x] Fonksiyonlar 2 (`ayt-fonksiyonlar-2-konu-ozeti`, şu an 4 sayfa)
+- [x] İkinci Dereceden Denklemler (`ayt-ikinci-dereceden-denklemler-konu-ozeti`, şu an 4 sayfa)
+- [x] Eşitsizlikler (`ayt-esitsizlikler-konu-ozeti`, şu an 5 sayfa)
+- [x] Parabol (`ayt-parabol-konu-ozeti`, şu an 5 sayfa)
 
 ## Grup 2
 - [ ] Polinomlar (`ayt-polinomlar-konu-ozeti`, şu an 4 sayfa)
