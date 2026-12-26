@@ -12,11 +12,11 @@ Bu dosyayı yalnız Sohbet A değiştirir.
 - [x] Grafik Problemleri (`tyt-grafik-problemleri-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 2
-- [ ] Temel Kavramlar 2 (`tyt-temel-kavramlar-2-konu-ozeti`, şu an 4 sayfa)
-- [ ] Sayı Basamakları (`tyt-sayi-basamaklari-konu-ozeti`, şu an 4 sayfa)
-- [ ] Bölme ve Bölünebilme (`tyt-bolme-ve-bolunebilme-konu-ozeti`, şu an 5 sayfa)
-- [ ] EBOB – EKOK (`tyt-ebob-ekok-konu-ozeti`, şu an 5 sayfa)
-- [ ] Rasyonel Sayılar (`tyt-rasyonel-sayilar-konu-ozeti`, şu an 5 sayfa)
+- [g] Temel Kavramlar 2 (`tyt-temel-kavramlar-2-konu-ozeti`, şu an 4 sayfa)
+- [g] Sayı Basamakları (`tyt-sayi-basamaklari-konu-ozeti`, şu an 4 sayfa)
+- [g] Bölme ve Bölünebilme (`tyt-bolme-ve-bolunebilme-konu-ozeti`, şu an 5 sayfa)
+- [g] EBOB – EKOK (`tyt-ebob-ekok-konu-ozeti`, şu an 5 sayfa)
+- [g] Rasyonel Sayılar (`tyt-rasyonel-sayilar-konu-ozeti`, şu an 5 sayfa)
 
 ## Grup 3
 - [ ] Basit Eşitsizlikler (`tyt-basit-esitsizlikler-konu-ozeti`, şu an 5 sayfa)
