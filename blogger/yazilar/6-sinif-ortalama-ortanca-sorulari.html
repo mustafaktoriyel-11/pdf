@@ -1,0 +1,584 @@
+<p>6. sınıf ortalama, ortanca ve tepe değer konusundan 53 çözümlü soru, 6 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="6-ortalama-ortanca" data-zor="Kolay,Orta,Orta,Orta,Zor,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Aritmetik ortalama, verilerin toplamının veri sayısına bölümüdür.</li>
+<li>Ortanca için veriyi sırala. Veri sayısı çiftse ortadaki iki sayının ortalamasını al.</li>
+<li>Tepe değer en çok tekrar eden veridir.</li>
+<li>Kök-yaprak gösteriminde <span class="m">3 | 5</span> yazımı genellikle <span class="m">35</span> sayısını anlatır; anahtara mutlaka bak.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s6-0025" data-t="0" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">4, 7, 9, 12, 13</span> veri grubunun aritmetik ortalaması kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">12</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">45,</span> veri sayısı <span class="m">5;</span> ortalama <span class="m">9</span> bulunur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0029" data-t="0" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Aşağıdaki kök-yaprak gösteriminde kaç veri vardır? Kök 1: yapraklar 2 5 8; Kök 2: yapraklar 0 3 3 9; Kök 3: yapraklar 4 7.</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yaprakları sayarız: <span class="m">3 + 4 + 2 = 9</span> veri vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0288" data-t="0" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kök-yaprak gösterimi, bir grup öğrencinin bir oyunda aldığı puanları göstermektedir. Kaç öğrencinin puanı <span class="m">50'den</span> büyüktür?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">2  5  5  9</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">0  1  7</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">5</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">3  6  6</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">6</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">1  4</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 3 | 2 = 32</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>3</span></button><button type="button" class="mfs-b"><b>B</b><span>4</span></button><button type="button" class="mfs-b"><b>C</b><span>7</span></button><button type="button" class="mfs-b"><b>D</b><span>5</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Veriler: <span class="m">32,</span> <span class="m">35,</span> <span class="m">35,</span> <span class="m">39,</span> <span class="m">40,</span> <span class="m">41,</span> <span class="m">47,</span> <span class="m">53,</span> <span class="m">56,</span> <span class="m">56,</span> <span class="m">61</span> ve <span class="m">64.</span> <span class="m">50'den</span> büyük olanlar <span class="m">53, 56, 56, 61</span> ve <span class="m">64</span> olup <span class="m">5</span> tanedir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0281" data-t="0" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir bilgi yarışmasında <span class="m">9</span> öğrencinin doğru yanıt sayıları sırasıyla <span class="m uz">7, 5, 8, 7, 6, 5, 9, 4, 10'dur.</span> Bu verinin tepe değerleri aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span>Tepe değer yoktur.</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span> ve <span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5</span> ve <span class="m">7</span> ikişer kez, diğer değerler birer kez yazılmıştır. En çok tekrar eden değer tepe değerdir; iki değer de aynı sıklıkta olduğundan tepe değerler <span class="m">5</span> ve <span class="m">7'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0289" data-t="0" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Kök-yaprak gösterimi, bir turnuvada yarışmacıların aldığı puanları göstermektedir. En büyük puan kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 114"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="90" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">8</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">1  1  4  6</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">9</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">0  2  2  5</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">10</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">3  7</text><text x="12" y="108" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 10 | 3 = 103</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>10</span></button><button type="button" class="mfs-b"><b>B</b><span>107</span></button><button type="button" class="mfs-b"><b>C</b><span>95</span></button><button type="button" class="mfs-b"><b>D</b><span>7</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En büyük kök <span class="m">10,</span> onun en büyük yaprağı <span class="m">7'dir.</span> Anahtara göre bu veri <span class="m">107'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0282" data-t="0" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir öğrencinin altı gün boyunca kitap okuduğu süreler (dakika) sırasıyla <span class="m uz">40, 25, 35, 60, 30, 25'tir.</span> Bu verinin ortancası kaç dakikadır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">47,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">32,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">35</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıralarsak <span class="m uz">25, 25, 30, 35, 40, 60</span> olur. Veri sayısı çift olduğundan ortanca ortadaki iki verinin ortalamasıdır: <span class="m uz">(30 + 35) ÷ 2 = 32,5.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0407" data-t="0" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kök-yaprak gösteriminde <span class="m">10</span> öğrencinin aldığı puanlar verilmiştir. Puanı <span class="m">70</span> ve üzerinde olan öğrenciler grubun yüzde kaçıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">5</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">4  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">6</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">1  5  9</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">7</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">0  2  6</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">8</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">3  7</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 5 | 4 = 54</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">%5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">%50</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">%40</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">%30</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">70,</span> <span class="m">72,</span> <span class="m">76,</span> <span class="m">83,</span> <span class="m">87</span> olmak üzere <span class="m">5</span> öğrenci vardır. <span class="m"><span class="mfs-k"><span>5</span><span>10</span></span>,</span> yani <span class="m">%50.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0524" data-t="0" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">5,7</span> ; <span class="m">5,07</span> ; <span class="m">5 + 7 · <span class="mfs-k"><span>1</span><span>100</span></span></span> ; <span class="m">5,070</span> ; <span class="m">5,007</span> sayılarından oluşan veri grubunun tepe değeri kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5,007</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5,7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,693</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5,07</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5 + 7 · <span class="mfs-k"><span>1</span><span>100</span></span> = 5,07</span> ve <span class="m">5,070 = 5,07'dir.</span> Böylece <span class="m">5,07</span> üç kez yinelenir; tepe değer <span class="m">5,07'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0630" data-t="1" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Dört uzun atlamanın uzunlukları sırasıyla <span class="m">1,4</span> m, <span class="m">2,05</span> m, <span class="m">1,68</span> m ve <span class="m">1,9</span> m'dir. Bu veri grubunun açıklığı kaç santimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">65</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">110</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">50</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En uzun atlama <span class="m">205</span> cm, en kısa <span class="m">140</span> cm'dir. Açıklık <span class="m">205 − 140 = 65</span> cm'dir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0026" data-t="1" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">4, 9, 6, 12, 8, 10</span> veri grubunun ortancası (medyanı) kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">8,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7,5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıralı hâli <span class="m">4, 6, 8, 9, 10, 12.</span> Ortadaki iki terim <span class="m">8</span> ve <span class="m">9</span> olduğundan ortanca <span class="m">8,5'tir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0027" data-t="1" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Beş sayının aritmetik ortalaması <span class="m">14'tür.</span> Bu sayılardan dördü <span class="m">10, 12, 15</span> ve <span class="m">18</span> olduğuna göre beşinci sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">16</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">5 · 14 = 70.</span> Dört sayının toplamı <span class="m">55</span> olduğundan beşinci sayı <span class="m">15</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0030" data-t="1" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Kök 1: yapraklar 2 5 8; Kök 2: yapraklar 0 3 3 9; Kök 3: yapraklar 4 7. Bu kök-yaprak gösterimine göre en büyük veri ile en küçük verinin farkı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">35</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En büyük veri <span class="m">37,</span> en küçük veri <span class="m">12'dir.</span> Fark <span class="m">25</span> bulunur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0031" data-t="1" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Kök 1: yapraklar 4 6 6 9; Kök 2: yapraklar 0 3 6 6 6; Kök 3: yapraklar 1 5. Bu verilerin tepe değeri (modu) kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">26</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">23</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">36</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">26</span> verisi <span class="m">3</span> kez geçtiğinden tepe değer <span class="m">26'dır.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0034" data-t="1" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir okulda yalnızca basketbol kulübündeki <span class="m">30</span> öğrenciye “En sevdiğin spor nedir?” diye sorulmuş ve çoğunluk basketbol demiştir. “Okulda en sevilen spor basketboldur.” yorumu neden hatalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Örneklem okuldaki tüm öğrencileri temsil etmediği için</span></button><button type="button" class="mfs-b"><b>B</b><span>Öğrenci sayısı çift olduğu için</span></button><button type="button" class="mfs-b"><b>C</b><span>Spor soruları kategorik olamayacağı için</span></button><button type="button" class="mfs-b"><b>D</b><span>Veriler tabloya düzenlenmediği için</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yalnızca basketbol kulübündeki öğrencilere sorulduğundan örneklem yanlıdır; sonuç tüm okula genellenemez. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0035" data-t="1" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir gazete, iki aya ait satış sayılarını <span class="m">48</span> ve <span class="m">52</span> olarak sütun grafiğiyle vermiş, dikey ekseni <span class="m">46'dan</span> başlatmıştır. Bu grafik için hangisi söylenebilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Grafik doğrudur, çünkü sütunlar eşit görünür.</span></button><button type="button" class="mfs-b"><b>B</b><span>İkinci sütun birinciden çok daha büyük görünür; fark olduğundan büyük algılanır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Satışlar iki ayda da <span class="m">46'dır.</span></span></button><button type="button" class="mfs-b"><b>D</b><span>Dikey eksenin başlangıcı hiçbir etki yapmaz.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eksen sıfırdan başlamayınca küçük fark büyük görünür. Gerçekte fark <span class="m">4,</span> yani yaklaşık <span class="m">%8'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0631" data-t="1" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Kök-yaprak gösteriminde bir grup öğrencinin topladığı puanlar verilmiştir. Kaç öğrencinin puanı <span class="m">5</span> ile kalansız bölünür?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">2  5  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">0  4  5  5</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">1  6</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">0</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 2 = 12</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yaprağı <span class="m">0</span> ya da <span class="m">5</span> olan puanlar <span class="m">15,</span> <span class="m">20,</span> <span class="m">25,</span> <span class="m">25</span> ve <span class="m">40'tır;</span> beş öğrenci eder. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0036" data-t="1" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir sınıftaki <span class="m">20</span> öğrencinin <span class="m">8'i</span> gözlüklüdür. Bu duruma göre hangi yorum doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Sınıfın yarısı gözlüklüdür.</span></button><button type="button" class="mfs-b"><b>B</b><span>Sınıfın <span class="m">%80'i</span> gözlüklüdür.</span></button><button type="button" class="mfs-b"><b>C</b><span>Gözlüksüz öğrenci sayısı <span class="m">8'dir.</span></span></button><button type="button" class="mfs-b"><b>D</b><span>Sınıfın <span class="m">%40'ı</span> gözlüklüdür.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>8</span><span>20</span></span> = <span class="mfs-k"><span>40</span><span>100</span></span> = %40</span> olur. Gözlüksüz öğrenci sayısı <span class="m">12'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0285" data-t="2" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Ayşe, Burak, Cem ve Deniz'in bilye sayıları sırasıyla <span class="m">9, 15, 21</span> ve <span class="m">7'dir.</span> Bilyeler dört kişiye eşit olacak biçimde yeniden paylaştırılırsa Cem kaç bilye vermiş olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>8</span></button><button type="button" class="mfs-b"><b>B</b><span>14</span></button><button type="button" class="mfs-b"><b>C</b><span>13</span></button><button type="button" class="mfs-b"><b>D</b><span>6</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m uz">9 + 15 + 21 + 7 = 52</span> bilye vardır. Eşit paylaşımda herkes <span class="m">52 ÷ 4 = 13</span> bilye alır. Cem <span class="m">21 − 13 = 8</span> bilye verir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0283" data-t="2" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Sütun grafiği, altı öğrencinin bir sınavda çözdüğü soru sayısını göstermektedir. Verinin tepe değeri ile ortancası arasındaki fark kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Çözülen soru sayısı</text><rect x="24.3" y="74" width="26" height="76" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="37.3" y="71" font-size="9" text-anchor="middle" fill="var(--baslik)">12</text><rect x="71" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="84" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">18</text><rect x="117.7" y="86.7" width="26" height="63.3" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="130.7" y="83.7" font-size="9" text-anchor="middle" fill="var(--baslik)">10</text><rect x="164.3" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="177.3" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">18</text><rect x="211" y="61.3" width="26" height="88.7" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="224" y="58.3" font-size="9" text-anchor="middle" fill="var(--baslik)">14</text><rect x="257.7" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="270.7" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">18</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="37.3" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Ali</text><text x="84" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Bora</text><text x="130.7" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Cem</text><text x="177.3" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Deniz</text><text x="224" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Efe</text><text x="270.7" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Gül</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>13</span></button><button type="button" class="mfs-b"><b>B</b><span>2</span></button><button type="button" class="mfs-b"><b>C</b><span>1</span></button><button type="button" class="mfs-b"><b>D</b><span>4</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıralı veri: <span class="m uz">10, 12, 14, 18, 18, 18.</span> Tepe değer <span class="m">18'dir.</span> Ortanca ortadaki <span class="m">14</span> ve <span class="m">18'in</span> ortalaması <span class="m">16'dır.</span> Fark <span class="m">18 − 16 = 2'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0293" data-t="2" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Beş öğrencinin sınav notlarının ortalaması <span class="m">80'dir.</span> Ece “Her öğrenci en az <span class="m">70</span> almıştır.” yorumunu yapıyor. Aşağıdaki not gruplarından hangisi Ece'nin yorumunun yanlış olduğunu gösterir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">80, 80, 80, 80, 80</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">70, 75, 80, 85, 90</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">72, 78, 80, 82, 88</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m uz">100, 100, 100, 60, 40</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortalama <span class="m">80</span> iken bazı notlar <span class="m">70'in</span> altında olabilir. <span class="m uz">100, 100, 100, 60, 40</span> grubunda ortalama <span class="m">400 ÷ 5 = 80'dir</span> ama iki öğrenci <span class="m">70'ten</span> azdır. Diğer gruplarda herkes en az <span class="m">70</span> almıştır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0284" data-t="2" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Tabloda, <span class="m">20</span> öğrencinin bir ayda okuduğu kitap sayısı verilmiştir. Bu verinin ortancası kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kitap sayısı</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Öğrenci</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">1</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="75" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="215" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2,65</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıklıklar <span class="m">4, 6, 5, 3, 2</span> ile toplam <span class="m">20</span> veri vardır. Sıralı veride <span class="m">1</span>-<span class="m">4.</span> veriler <span class="m">1,</span> <span class="m">5</span>-<span class="m">10.</span> veriler <span class="m">2,</span> <span class="m">11</span>-<span class="m">15.</span> veriler <span class="m">3'tür.</span> <span class="m">10.</span> ve <span class="m">11.</span> veriler <span class="m">2</span> ve <span class="m">3</span> olduğundan ortanca <span class="m">2,5'tir.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0294" data-t="2" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir bakkal, “Satışlarım arttı.” demek için sütun grafiği çiziyor. Mart ayında <span class="m">120,</span> nisan ayında <span class="m">130</span> ürün satmıştır. Dikey eksen <span class="m">100'den</span> başlatılmıştır. Grafikte nisan sütunu, mart sütununun kaç katı yüksekliğinde görünür?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yaklaşık <span class="m">1,1</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1,3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>2</span><span>3</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Eksen <span class="m">100'den</span> başladığı için görünen yükseklikler <span class="m">120 − 100 = 20</span> ve <span class="m">130 − 100 = 30</span> birimdir; nisan sütunu <span class="m">30 ÷ 20 = 1,5</span> katı görünür. Gerçekte nisan satışı mart satışının yalnızca yaklaşık <span class="m">1,1</span> katıdır. Grafik artışı olduğundan büyük gösterir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0290" data-t="2" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kök-yaprak gösterimi, bir grup öğrencinin bir haftada çözdüğü soru sayısını göstermektedir. Bu verinin ortancası kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 114"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="90" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">2  5  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">1  4  5  6</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">0  2  9</text><text x="12" y="108" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 2 = 12</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Veriler küçükten büyüğe: <span class="m">12,</span> <span class="m">15,</span> <span class="m">18,</span> <span class="m">21,</span> <span class="m">24,</span> <span class="m">25,</span> <span class="m">26,</span> <span class="m">30,</span> <span class="m">32</span> ve <span class="m">39.</span> <span class="m">10</span> veri olduğundan ortanca <span class="m">5.</span> ve <span class="m">6.</span> verinin ortalamasıdır: <span class="m uz">(24 + 25) ÷ 2 = 24,5.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0403" data-t="2" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir sporcunun beş koşudaki süreleri (saniye) <span class="m">9,8;</span> <span class="m">9,75;</span> <span class="m">9,805;</span> <span class="m">9,07</span> ve <span class="m">9,9</span> olarak ölçülmüştür. Bu verinin ortancası kaçtır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">9,805</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">9,9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9,8025</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">9,8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıralama <span class="m">9,07;</span> <span class="m">9,75;</span> <span class="m">9,8;</span> <span class="m">9,805;</span> <span class="m">9,9</span> biçimindedir. Ortadaki değer <span class="m">9,8'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0291" data-t="2" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Kök-yaprak gösterimi, bir bahçedeki fidanların boylarını (cm) göstermektedir. Verinin tepe değeri ile açıklığının toplamı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 114"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="90" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">2  5  5  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">5</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">0  3  5  5  5  9</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">6</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">1  4</text><text x="12" y="108" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 4 | 2 = 42</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>77</span></button><button type="button" class="mfs-b"><b>B</b><span>69</span></button><button type="button" class="mfs-b"><b>C</b><span>64</span></button><button type="button" class="mfs-b"><b>D</b><span>27</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En çok tekrar eden veri <span class="m">55'tir</span> (<span class="m">3</span> kez), tepe değer <span class="m">55.</span> En büyük veri <span class="m">64,</span> en küçük <span class="m">42;</span> açıklık <span class="m">64 − 42 = 22.</span> Toplam <span class="m">55 + 22 = 77.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0404" data-t="2" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Dört öğrencinin boyları <span class="m">1,43</span> m, <span class="m">138</span> cm, <span class="m">15</span> dm ve <span class="m">1330</span> mm olarak yazılmıştır. Bu öğrencilerin boy ortalaması kaç santimetredir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">140,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">141</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">440,25</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">478,5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Boylar <span class="m">143,</span> <span class="m">138,</span> <span class="m">150</span> ve <span class="m">133</span> cm'dir. Toplam <span class="m">564,</span> ortalama <span class="m">564 : 4 = 141</span> cm. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0408" data-t="3" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Kök-yaprak gösteriminde uzun atlama denemelerinin uzunlukları santimetre olarak verilmiştir. Bu verinin açıklığı kaç metredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">9</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">10</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">5  6  9</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">11</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">2  4</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">12</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">3</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 9 | 8 = 98</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,07</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En uzun atlama <span class="m">123</span> cm, en kısa <span class="m">98</span> cm'dir. Açıklık <span class="m">25</span> cm <span class="m">= 0,25</span> m. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0410" data-t="3" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Tabloda iki dükkânın satışları verilmiştir. A dükkânının sahibi “Artış yüzdemiz daha büyük, demek ki satışımız B'den çok arttı.” diyor. Bu yorum için hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Dükkân</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Geçen ay</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Bu ay</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">200</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">220</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yanlıştır; iki dükkânın artışı da <span class="m">10</span> üründür.</span></button><button type="button" class="mfs-b"><b>B</b><span>Doğrudur; <span class="m">%50,</span> <span class="m">%10'dan</span> büyüktür.</span></button><button type="button" class="mfs-b"><b>C</b><span>Yanlıştır; A'da artış <span class="m">2,</span> B'de <span class="m">20</span> üründür.</span></button><button type="button" class="mfs-b"><b>D</b><span>Doğrudur; A'nın satışı yarısı kadar arttığı için <span class="m">100</span> ürün artmıştır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>A'da artış <span class="m">6 − 4 = 2,</span> B'de <span class="m">220 − 200 = 20</span> üründür. Büyük yüzde, büyük miktar anlamına gelmeyebilir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0411" data-t="3" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir sinema, tablodaki oylamaya dayanarak “İzleyicilerimiz filme orta düzeyde, <span class="m">3</span> puan verdi.” diyor. Bu açıklama için hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 90"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Puan</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kişi sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">1</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">0</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ortalama <span class="m">3'tür</span> ama kimse <span class="m">3</span> vermemiştir; görüşler iki uçtadır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Ortalama <span class="m">3</span> olamaz, çünkü tabloda <span class="m">3</span> puan veren yoktur.</span></button><button type="button" class="mfs-b"><b>C</b><span>Veriler iki uçta olduğu için ortalama <span class="m">6'dır.</span></span></button><button type="button" class="mfs-b"><b>D</b><span>Ortalama <span class="m">3</span> olduğundan izleyicilerin çoğu <span class="m">3</span> puan vermiştir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortalama <span class="m uz">(20 · 1 + 20 · 5) : 40</span> <span class="m">= 3'tür.</span> Ancak herkes <span class="m">1</span> ya da <span class="m">5</span> vermiştir; tek başına ortalama yanıltıcıdır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0412" data-t="3" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Grafikte bir kırtasiyenin ocak ayındaki ve şubat-nisan arasındaki üç ayın toplam defter satışı verilmiştir. “Şubat-nisan döneminde satışlar ocağa göre arttı.” yorumu için hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Defter satışı</text><rect x="71" y="93" width="26" height="57" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="84" y="90" font-size="9" text-anchor="middle" fill="var(--baslik)">300</text><rect x="211" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="224" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">600</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="84" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Ocak</text><text x="224" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">Şub-Nis</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Doğrudur; her ay <span class="m">300</span> defter fazla satılmıştır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Doğrudur; <span class="m">600,</span> <span class="m">300'den</span> büyüktür.</span></button><button type="button" class="mfs-b"><b>C</b><span>Yanıltıcıdır; iki dönemde aylık satış ortalaması eşittir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Yanıltıcıdır; aylık ortalama <span class="m">300'den</span> <span class="m">200'e</span> düşmüştür.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ocakta <span class="m">300</span> defter satılmıştır. Sonraki dönemin aylık ortalaması <span class="m">600 : 3 = 200'dür;</span> eşit süreler karşılaştırılmalıdır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0525" data-t="3" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Nokta grafiği, bir oyuncak kurbağanın sıçrayış uzunluklarını desimetre olarak göstermektedir. Sıçrayış uzunluklarının aritmetik ortalaması kaç santimetredir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 86"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Uzunluk (dm)</text><line x1="8" y1="64" x2="292" y2="64" stroke="var(--baslik)" stroke-width="1.5"/><line x1="20" y1="61" x2="20" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="20" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><line x1="63.3" y1="61" x2="63.3" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="63.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><circle cx="63.3" cy="55" r="4" fill="var(--link)"/><circle cx="63.3" cy="44" r="4" fill="var(--link)"/><circle cx="63.3" cy="33" r="4" fill="var(--link)"/><line x1="106.7" y1="61" x2="106.7" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="106.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><circle cx="106.7" cy="55" r="4" fill="var(--link)"/><circle cx="106.7" cy="44" r="4" fill="var(--link)"/><line x1="150" y1="61" x2="150" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="150" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><line x1="193.3" y1="61" x2="193.3" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="193.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><circle cx="193.3" cy="55" r="4" fill="var(--link)"/><circle cx="193.3" cy="44" r="4" fill="var(--link)"/><circle cx="193.3" cy="33" r="4" fill="var(--link)"/><circle cx="193.3" cy="22" r="4" fill="var(--link)"/><line x1="236.7" y1="61" x2="236.7" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="236.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><circle cx="236.7" cy="55" r="4" fill="var(--link)"/><line x1="280" y1="61" x2="280" y2="67" stroke="var(--baslik)" stroke-width="1"/><text x="280" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">50</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">48</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4,8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m uz">3 · 3 + 2 · 4 + 4 · 6 + 7</span> <span class="m">= 48</span> dm, sıçrayış sayısı <span class="m">10'dur.</span> Ortalama <span class="m">4,8</span> dm <span class="m">= 48</span> cm olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0527" data-t="3" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kök-yaprak gösterimi bir oyundaki puanları vermektedir. Asal sayı olan puanlardan oluşan veri grubunun ortancası kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">3  5  9</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">1  7</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">1  3  7  9</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">3</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 3 = 13</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">31</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">28,6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">29</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Asal puanlar <span class="m">13,</span> <span class="m">19,</span> <span class="m">31,</span> <span class="m">37</span> ve <span class="m">43'tür.</span> Sıralı beş verinin ortadakisi <span class="m">31'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0528" data-t="3" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Kök-yaprak gösteriminde verilen sayıların tepe değeri ile en büyüğünün ortak katlarının en küçüğü kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">6  9</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">4  4  4  7</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">0  5</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">2</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 6 = 16</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1008</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">336</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">168</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En çok yinelenen sayı <span class="m">24,</span> en büyük sayı <span class="m">42'dir.</span> <span class="m">24 = 2 · 2 · 2 · 3</span> ve <span class="m">42 = 2 · 3 · 7</span> olduğundan ilk ortak kat <span class="m">168'dir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0529" data-t="3" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda iki okçunun beş atıştaki puanları verilmiştir. Mert, “Ortalamaları eşit olduğuna göre ikisinin puanları aynı ölçüde değişmiştir.” diyor. Bu yorumla ilgili doğru değerlendirme hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Atış</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ali</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ece</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">1</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">6</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">8</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text><text x="51.7" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">5</text><text x="145" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">7</text><text x="238.3" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">10</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yanlıştır; ortalamalar eşit ama Ece'nin açıklığı Ali'ninkinden <span class="m">4</span> fazladır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Yanlıştır; <span class="m">10</span> puanı olduğu için Ece'nin ortalaması Ali'ninkinden büyüktür.</span></button><button type="button" class="mfs-b"><b>C</b><span>Doğrudur; iki ortalama da <span class="m">7</span> olduğu için puanların değişimi de aynıdır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Doğrudur; iki okçunun ortancası da <span class="m">7</span> olduğu için açıklıkları eşittir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İkisinin de ortalaması <span class="m">7'dir.</span> Açıklık Ali için <span class="m">8 − 6 = 2,</span> Ece için <span class="m">10 − 4 = 6'dır;</span> Ece'nin puanları daha çok değişmiştir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0405" data-t="3" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Derya her biri <span class="m">25</span> soruluk dört testin ilk üçünde <span class="m">18,</span> <span class="m">21</span> ve <span class="m">17</span> doğru yapmıştır. Dört testteki doğru sayısı ortalamasının bir testin <span class="m">%80'i</span> olması için dördüncü testte kaç doğru yapmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">80</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Hedef ortalama <span class="m">25'in</span> <span class="m">%80'i</span> olan <span class="m">20'dir.</span> Toplam <span class="m">4 · 20 = 80</span> olmalı; <span class="m">80 − 56 = 24.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Zor</span></h3>
+<section class="mfs-q" id="s6-0639" data-t="4" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Dört ipten üçünün uzunluğu <span class="m">1,3</span> m, <span class="m">95</span> cm ve <span class="m">1,05</span> m'dir. Dört ipin uzunluk ortalaması <span class="m">112</span> cm olduğuna göre dördüncü ip kaç santimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">118</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">112</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">235</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">4 · 112 = 448</span> cm'dir. Bilinen üç ip <span class="m uz">130 + 95 + 105 = 330</span> cm eder; dördüncü <span class="m">448 − 330 = 118</span> cm'dir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0028" data-t="4" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Altı sayının aritmetik ortalaması <span class="m">12'dir.</span> Bu gruba bir sayı eklenince ortalama <span class="m">13</span> oluyor. Eklenen sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">13</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">19</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">18</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk toplam <span class="m">72,</span> yeni toplam <span class="m">7 · 13 = 91.</span> Eklenen sayı <span class="m">91 − 72 = 19'dur.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0032" data-t="4" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Kök 1: yapraklar 2 5 5 8; Kök 2: yapraklar 0 2 6; Kök 3: yapraklar 4 6. Bu verilerin aritmetik ortalaması kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Veriler <span class="m uz">12, 15, 15, 18, 20, 22, 26, 34, 36;</span> toplam <span class="m">198,</span> veri sayısı <span class="m">9.</span> Ortalama <span class="m">198 : 9 = 22</span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0640" data-t="4" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir kantinci, tabloda sonuçları verilen ankete bakarak “Öğrencilerin çoğu tost istiyor.” diyor. Her öğrenci bir seçim yaptığına göre hangi değerlendirme doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Yiyecek</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Öğrenci sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Tost</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">12</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Simit</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">10</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Meyve</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">Poğaça</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yanıltıcıdır; öğrencilerin yalnız <span class="m">%12'si</span> tost istemiş.</span></button><button type="button" class="mfs-b"><b>B</b><span>Doğrudur; tost isteyenler diğer üç seçeneğin toplamından fazladır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Doğrudur; tost tepe değer olduğundan öğrencilerin yarıdan çoğu istemiş.</span></button><button type="button" class="mfs-b"><b>D</b><span>Yanıltıcıdır; tost en çok seçilse de öğrencilerin <span class="m">%30'u</span> istemiş.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">40</span> öğrencinin <span class="m">12'si</span> tost istemiştir; bu <span class="m">%30'dur.</span> Tost en çok seçilendir ama öğrencilerin çoğunluğu değildir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0033" data-t="4" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Beş kişilik bir grubun aylık harçlıkları <span class="m">3, 4, 4, 5, 24</span> (yüz TL) olarak verilmiştir. Aşağıdaki yorumlardan hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ortalama <span class="m">4</span> olduğundan grubun en iyi temsilcisidir.</span></button><button type="button" class="mfs-b"><b>B</b><span>Ortanca <span class="m">24</span> olduğundan grup çok zengindir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Tepe değer <span class="m">24'tür.</span></span></button><button type="button" class="mfs-b"><b>D</b><span>Ortalama <span class="m">8</span> olup verinin çoğunu temsil etmez; ortanca daha uygundur.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortalama <span class="m"><span class="mfs-k"><span>40</span><span>5</span></span> = 8</span> ve uç değer <span class="m">24</span> tarafından yukarı çekilmiştir. Ortanca <span class="m">4</span> olup grubu daha iyi temsil eder. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0646" data-t="4" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Kök-yaprak gösteriminde bir yarışmadaki puanlar verilmiştir. Puanı, en yüksek puanın <span class="m">%60'ından</span> fazla olan kaç yarışmacı vardır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">4  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">3  7  7  9</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">1</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">0  5</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 4 = 14</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En yüksek puan <span class="m">45,</span> bunun <span class="m">%60'ı</span> <span class="m">27'dir.</span> <span class="m">27'den</span> büyük puanlar <span class="m">29,</span> <span class="m">31,</span> <span class="m">40,</span> <span class="m">45'tir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0286" data-t="4" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Beş öğrencinin yaptığı şınav sayıları <span class="m">8, 10, 12, 14</span> ve <span class="m">26</span> olarak kaydedilmiştir. Daha sonra <span class="m">26</span> değerinin yanlış yazıldığı, doğrusunun <span class="m">14</span> olduğu anlaşılıyor. Bu düzeltme yapılınca aritmetik ortalama, ortanca ve açıklık için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ortanca değişmez; ortalama ve açıklık azalır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Yalnızca açıklık azalır; ortalama ve ortanca değişmez.</span></button><button type="button" class="mfs-b"><b>C</b><span>Ortalama, ortanca ve açıklığın üçü de azalır.</span></button><button type="button" class="mfs-b"><b>D</b><span>Yalnızca ortalama azalır; ortanca ve açıklık değişmez.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Önce: ortalama <span class="m">14,</span> ortanca <span class="m">12,</span> açıklık <span class="m">26 − 8 = 18.</span> Sonra veri <span class="m">8, 10, 12, 14, 14:</span> ortalama <span class="m">11,6,</span> ortanca <span class="m">12,</span> açıklık <span class="m">14 − 8 = 6.</span> Ortanca ortadaki değer olduğu için değişmez. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0836" data-t="4" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda Arda'nın beş günde çözdüğü soru sayıları verilmiştir; <span class="m"><i>x</i></span> bir doğal sayıdır. Bu verilerin aritmetik ortalaması, ortancasından kaç fazladır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Gün</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Soru sayısı</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Pazartesi</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">x + 7</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Salı</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">x</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Çarşamba</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">x + 3</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">Perşembe</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">x + 8</text><text x="75" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">Cuma</text><text x="215" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">x + 2</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortanca <span class="m"><i>x</i> + 3'tür.</span> Ortalama için <span class="m"><i>x</i>'e</span> eklenen sayıların ortalaması <span class="m uz">(0 + 2 + 3 + 7 + 8) ÷ 5</span> <span class="m">= 4</span> olduğundan ortalama <span class="m"><i>x</i> + 4'tür.</span> Fark <span class="m">1'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0287" data-t="4" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir emlakçı, bir sokaktaki yedi evin fiyatlarını (bin TL) <span class="m uz">900, 950, 1000, 1050, 1100, 1200</span> ve <span class="m">5000</span> olarak listelemiştir. Müşterisine sokaktaki evlerin tipik fiyatını söylemek istiyor. Aşağıdakilerden hangisi bu amaç için en uygun ölçü ve değerdir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ortanca: <span class="m">1 050</span> bin TL</span></button><button type="button" class="mfs-b"><b>B</b><span>Açıklık: <span class="m">4 100</span> bin TL</span></button><button type="button" class="mfs-b"><b>C</b><span>Aritmetik ortalama: <span class="m">1 600</span> bin TL</span></button><button type="button" class="mfs-b"><b>D</b><span>En büyük değer: <span class="m">5 000</span> bin TL</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Fiyatlardan biri (<span class="m">5000)</span> diğerlerinden çok büyüktür. Ortalama <span class="m">11 200 ÷ 7 = 1 600</span> olur ve evlerin çoğundan yüksektir. Ortanca ortadaki değer olan <span class="m">1 050'dir</span> ve uç değerden etkilenmez; tipik fiyatı en iyi o gösterir. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s6-0292" data-t="5" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Kök-yaprak gösteriminde <span class="m">8</span> verinin aritmetik ortalaması <span class="m">23'tür.</span> <span class="m">2</span> kökünün satırındaki silinen yaprağın yerine hangi rakam yazılmalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 114"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="90" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">4  7  9</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">0  ?  5</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">3</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">2  3</text><text x="12" y="108" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 4 = 14</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>1</span></button><button type="button" class="mfs-b"><b>B</b><span>4</span></button><button type="button" class="mfs-b"><b>C</b><span>24</span></button><button type="button" class="mfs-b"><b>D</b><span>3</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">23 · 8 = 184</span> olmalıdır. Bilinen veriler <span class="m uz">14, 17, 19, 20, 25, 32, 33</span> ve toplamları <span class="m">160'tır.</span> Silinen veri <span class="m">184 − 160 = 24,</span> yaprağı <span class="m">4'tür.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0409" data-t="5" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Kök-yaprak gösteriminde <span class="m">10</span> kişinin bir ayda yaptığı gönüllü çalışma saatleri verilmiştir. Aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:348px" viewBox="0 0 240 134"><text x="50" y="16" font-size="12" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kök</text><text x="96" y="16" font-size="12" text-anchor="start" fill="var(--baslik)" font-weight="bold">Yaprak</text><line x1="12" y1="22" x2="230" y2="22" stroke="var(--baslik)" stroke-width="1.5"/><line x1="80" y1="4" x2="80" y2="110" stroke="var(--baslik)" stroke-width="1.5"/><text x="50" y="40" font-size="13" text-anchor="middle" fill="var(--baslik)">1</text><text x="96" y="40" font-size="13" text-anchor="start" fill="var(--baslik)">2  4  5  6  8</text><text x="50" y="60" font-size="13" text-anchor="middle" fill="var(--baslik)">2</text><text x="96" y="60" font-size="13" text-anchor="start" fill="var(--baslik)">1  3  5</text><text x="50" y="80" font-size="13" text-anchor="middle" fill="var(--baslik)">4</text><text x="96" y="80" font-size="13" text-anchor="start" fill="var(--baslik)">8</text><text x="50" y="100" font-size="13" text-anchor="middle" fill="var(--baslik)">5</text><text x="96" y="100" font-size="13" text-anchor="start" fill="var(--baslik)">8</text><text x="12" y="128" font-size="11" text-anchor="start" fill="var(--baslik)">Anahtar: 1 | 2 = 12</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ortalama <span class="m">25</span> olduğundan kişilerin yarısı <span class="m">25</span> saatten fazla çalışmıştır.</span></button><button type="button" class="mfs-b"><b>B</b><span>Ortadaki satırın kökü <span class="m">2</span> olduğundan ortanca <span class="m">25'tir.</span></span></button><button type="button" class="mfs-b"><b>C</b><span>Ortalama ortancadan büyüktür; kişilerin yarıdan fazlası ortalamanın altındadır.</span></button><button type="button" class="mfs-b"><b>D</b><span>En büyük iki veri çıkarılırsa ortalama değişmez.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">250,</span> ortalama <span class="m">25;</span> ortanca <span class="m uz">(18 + 21) : 2 = 19,5'tir.</span> <span class="m">25'ten</span> az çalışan <span class="m">7</span> kişi vardır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0295" data-t="5" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir fabrika, <span class="m">6</span> çalışanının maaşlarının (bin TL) <span class="m">25, 26, 27, 28, 29</span> ve <span class="m">165</span> olduğunu, ortalama maaşın <span class="m">50</span> bin TL olduğunu duyurmuştur. Aşağıdaki ifadelerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>En yüksek maaş çıkarılırsa ortalama değişmez.</span></button><button type="button" class="mfs-b"><b>B</b><span>Ortalama <span class="m">50</span> olduğundan en az bir çalışan tam <span class="m">50</span> bin TL alır.</span></button><button type="button" class="mfs-b"><b>C</b><span>Çalışanlardan beşi ortalamanın çok altında maaş alır; ortanca <span class="m">27,5</span> bin TL'dir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Çalışanların yarısı ortalama olan <span class="m">50</span> bin TL'nin üstünde alır.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ortalama <span class="m">300 ÷ 6 = 50'dir</span> ama <span class="m">165</span> çok büyük bir değerdir. Diğer beş maaşın en büyüğü <span class="m">29'dur;</span> ortanca <span class="m uz">(27 + 28) ÷ 2 = 27,5'tir.</span> <span class="m">165</span> çıkarılırsa ortalama <span class="m">135 ÷ 5 = 27</span> olur ve değişir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0648" data-t="5" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Grafik Derin'in dört günde çektiği şut sayılarını göstermektedir. Beşinci gün <span class="m">15'ten</span> fazla şut çekiyor ve beş günün ortalaması ortancasına eşit oluyor. Beşinci gün kaç şut çekmiştir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Şut sayısı</text><rect x="36" y="82.9" width="26" height="67.1" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="49" y="79.9" font-size="9" text-anchor="middle" fill="var(--baslik)">10</text><rect x="106" y="56.1" width="26" height="93.9" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="119" y="53.1" font-size="9" text-anchor="middle" fill="var(--baslik)">14</text><rect x="176" y="49.4" width="26" height="100.6" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="189" y="46.4" font-size="9" text-anchor="middle" fill="var(--baslik)">15</text><rect x="246" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="259" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">17</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="49" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">1. gün</text><text x="119" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">2. gün</text><text x="189" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">3. gün</text><text x="259" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">4. gün</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">29</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">19</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">14</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Beşinci sayı <span class="m">15'ten</span> büyükse ortanca <span class="m">15</span> olur. Toplam <span class="m">5 · 15 = 75</span> gerekir; <span class="m">75 − 56 = 19.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0406" data-t="5" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Beş doğal sayının ortalaması <span class="m">16,</span> ortancası <span class="m">15,</span> tek tepe değeri <span class="m">12'dir.</span> En büyük sayı <span class="m">3</span> ile kalansız bölünebildiğine göre en büyük sayı en çok kaç olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">24</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">21</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">27</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sıralı sayılar <span class="m">12,</span> <span class="m">12,</span> <span class="m">15,</span> <span class="m"><i>x</i>,</span> <span class="m"><i>y</i>'dir</span> ve <span class="m uz"><i>x</i> + <i>y</i> = 80 − 39 = 41.</span> <span class="m"><i>x</i></span> en az <span class="m">16</span> olunca <span class="m"><i>y</i> ≤ 25;</span> <span class="m">3'ün</span> katı en çok <span class="m">24'tür.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0649" data-t="5" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">800</span> öğrencili bir okulda kitap okumayı sevenlerin sayısı tahmin edilecektir. İki anketin sonucu tablodadır. Okulu temsil eden ankete göre tahmin kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sorulan grup</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sorulan</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Seven</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Kitap kulübü</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">40</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">36</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Okuldan rastgele</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">200</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">70</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">70</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">280</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">500</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">720</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kulüp üyeleri okulu temsil etmez. Rastgele seçilen <span class="m">200</span> kişide sevenlerin oranı <span class="m">%35'tir:</span> <span class="m">800'ün</span> <span class="m">%35'i</span> <span class="m">280'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0526" data-t="5" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Birbirinden farklı beş sayının her biri <span class="m">36'nın</span> pozitif çarpanıdır. Bu sayılardan oluşan veri grubunun ortancası <span class="m">9</span> olduğuna göre sayıların toplamı en çok kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">99</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">42</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">73</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">81</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">9'dan</span> büyük iki çarpan <span class="m">18</span> ve <span class="m">36,</span> küçük iki çarpan <span class="m">6</span> ve <span class="m">4</span> seçilir. Toplam <span class="m">4 + 6 + 9 + 18 + 36</span> <span class="m">= 73</span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0837" data-t="5" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda Nil'in ilk dört sınav puanı verilmiştir. Nil, beş sınavın ortalamasının ilk dört sınavın ortalamasından <span class="m">%10</span> fazla olmasını istiyor. Beşinci sınavdan kaç puan almalıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Sınav</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Puan</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">1</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">52</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">2</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">68</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">3</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">56</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">4</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">64</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">66</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">72</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">90</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">24</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk ortalama <span class="m">240 ÷ 4 = 60'tır.</span> <span class="m">%10</span> fazlası <span class="m">66'dır.</span> Beş sınavın toplamı <span class="m">66 · 5 = 330</span> olmalıdır. <span class="m">330 − 240 = 90.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0530" data-t="5" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir muhtar <span class="m">200</span> kişiye “Parkı istiyor musunuz?” diye soruyor. Yalnız <span class="m">50</span> kişi yanıtlıyor, <span class="m">35'i</span> “evet” diyor. Muhtar “Bu <span class="m">200</span> kişinin <span class="m">%70'i</span> parkı istiyor.” sonucuna varıyor. Herkesin görüşü evet ya da hayır ise hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Gerçek oran kesinlikle <span class="m">%70'tir;</span> yanıtlamayanlar da aynı oranda evet der.</span></button><button type="button" class="mfs-b"><b>B</b><span>Gerçek oran en az <span class="m">%35'tir;</span> çünkü <span class="m">35</span> kişi evet demiştir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Gerçek oran <span class="m">%17,5</span> ile <span class="m">%92,5</span> arasında olabilir; <span class="m">%70</span> kesin değildir.</span></button><button type="button" class="mfs-b"><b>D</b><span>Gerçek oran en çok <span class="m">%75'tir;</span> yanıtlamayan <span class="m">150</span> kişi daha fazla artıramaz.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kesin bilinen <span class="m">35</span> evet vardır: <span class="m">35 : 200 = %17,5.</span> Kalan <span class="m">150</span> kişinin hepsi evet derse <span class="m">185 : 200 = %92,5</span> olur. Arada bir değer mümkündür. <strong>Cevap: C</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">53 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/6-sinif-istatistik-ortalama-ortanca-ve.html">istatistik konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/6-sinif-matematik.html">6. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
