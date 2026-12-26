@@ -22,13 +22,13 @@ Bu dosyayı yalnız Sohbet D değiştirir.
 - [x] Aritmetik Dizi (`ayt-aritmetik-dizi-konu-ozeti`, şu an 4 sayfa)
 - [x] Geometrik Dizi (`ayt-geometrik-dizi-konu-ozeti`, şu an 4 sayfa)
 - [x] Sayma ve Olasılık (`ayt-sayma-ve-olasilik-konu-ozeti`, şu an 5 sayfa)
-- [x] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa)
+- [g] Limit (`ayt-limit-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
 
 ## Grup 4
 - [g] Süreklilik (`ayt-sureklilik-konu-ozeti`, şu an 4 sayfa)
-- [x] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa)
-- [x] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa)
-- [x] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa)
+- [g] Türev 1 (`ayt-turev-1-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
+- [g] Türev 2 (`ayt-turev-2-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
+- [g] Türev 3 (`ayt-turev-3-konu-ozeti`, şu an 4 sayfa) — yeni tahta düzeni onay bekliyor, sitede eski sürüm
 - [g] İntegral 1 (`ayt-integral-1-konu-ozeti`, şu an 4 sayfa)
 
 ## Grup 5

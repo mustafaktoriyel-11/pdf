@@ -57,7 +57,7 @@ assert y(sol(p1, 4), 8) and y(sag(p1, 4), 8) and p1(4) == 9
 assert 2 * 5 - 1 == 9
 B1 = kutu(1, 'Süreklilik Tanımı', 'x = a’da üç şart birden sağlanırsa grafik kopmaz.',
     yandan((f"Sürekli ⇔ {LIM()} f(x) = f(a)", '<span style="text-align:left">1) f(a) tanımlı<br>2) Sol limit = sağ limit<br>3) Limit = f(a)</span>'), G1)
-    + '<div class="kural" style="font-size:12.5px;line-height:16px">Polinom, |x|, sin x, cos x her yerde; rasyonel fonksiyon tanım kümesinde süreklidir.</div>',
+    + '<div class="kural" style="font-size:12.5px;line-height:16px">Polinom ve |x| her yerde; rasyonel fonksiyon tanım kümesinde süreklidir.</div>',
     ornek(1, f"f(x) = {parcali(('x² − 2x', 'x &lt; 4'), ('9', 'x = 4'), ('3x − 4', 'x &gt; 4'))} için x = 4’te hangi şart bozulur?",
           ['Sol limit 8, sağ limit 8, f(4) = 9', 'Limit var ama f(4)’e eşit değil.'], '3. şart: süreksiz'),
     ornek(2, f"f sürekli ve {lim('x→3')} [2f(x) − 1] = 9 ise f(3) kaçtır?",
@@ -374,15 +374,71 @@ _g.egri(lambda x: 3, 3, 5.4); _g.nokta(3, 1, bos=True); _g.nokta(3, 3, bos=True)
 _g.kilavuz(3, 3); _g.isaret_x(3); _g.isaret_y(1); _g.isaret_y(3)
 sk_koy(8, 2, f'Şekil y = {kesir("|x − a|", "x − a")} + b grafiğidir. a + b kaçtır?', _g.svg())
 
-KONU = 'Süreklilik'
-yaz_ozet(D, PID, KONU,
-    ['Süreklilik tanımı', 'Grafikte süreklilik', 'Süreksizlik türleri', 'Rasyonel', 'Parçalı',
-     '0/0', 'İşlemler', 'Mutlak değer'],
-    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
 
-# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
-_yol = os.path.join(D, 'konu-ozeti.html')
-_h = open(_yol, encoding='utf-8').read()
-_eski = f'<br>{KONU} – Konu Özeti</h1>'
-assert _eski in _h
-open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Süreklilik – Konu Özeti' + '</h1>'))
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+
+
+def adim(no, metin):
+    return (f'<div style="display:flex;gap:8px;align-items:baseline;text-align:left"><b style="background:{MAVI};color:#fff;border-radius:50%;width:19px;height:19px;'
+            f'display:inline-block;text-align:center;line-height:19px;font-size:12px;flex:none">{no}</b><span>{metin}</span></div>')
+
+
+def ayt_ornek(baslik, soru, *adimlari):
+    return ('<div style="border-top:1px solid var(--kenar);padding:6px 12px;display:flex;flex-direction:column;gap:5px">'
+            f'<b class="et">AYT tipi örnek: {baslik}</b><div>{soru}</div>' + ''.join(adim(i, x) for i, x in enumerate(adimlari, 1)) + '</div>')
+
+
+def soru_sayfa(i, parca, ornek_ayt):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    _, gerekce, sorular = EK[i]
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Sorular</div><div class="ic"><div class="iki" style="border-top:0">{o1}{o2}</div>'
+            f'{ornek_ayt}{denemeler(*sorular)}{sik_hata(durum, gerekce, yanlis, dogru)}</div></div>')
+
+
+def _sade(h):
+    return _re.sub(r'<svg.*?</svg>', '', h, flags=_re.S)
+_bs = [B1, B2, B3, B4, B5, B6, B7, B8]
+_U = [b[3] for b in _bs]
+_U[3] = formul('P(a) ≠ 0, Q(a) = 0: sonsuz süreksizlik', 'P(a) = 0, sadeleşince payda ≠ 0: kaldırılabilir', 'Paydada Δ &lt; 0 ise her yerde sürekli')
+_U[5] = formul('f(a) = lim f(x) = L', 'Payda → 0, limit sonlu ⇒ pay → 0', 'x² − a² = (x − a)(x + a)', 'x³ − a³ = (x − a)(x² + ax + a²)', 'Köklü: eşlenik')
+_l = lim
+_P = [
+    tahta('f(x) = x² + 1, x = 2', ('f(2) = 5', '1) tanımlı'), (f"sol limit = sağ limit = 5", '2) limit var'), ('limit = f(2)', '3) eşit'), ('x = 2’de sürekli', '')),
+    tahta('Grafiğe bakarken', ('dolu nokta', 'f(a) orada'), ('boş nokta', 'o değer alınmıyor'), ('iki yan farklı yükseklik', 'limit yok'), ('delik, limit var', 'yine süreksiz')),
+    tahta('Üç örnek', (kesir('x² − 1', 'x − 1') + ', x = 1', 'kaldırılabilir'), (kesir('|x|', 'x') + ', x = 0', 'sıçrama'), (kesir(1, 'x') + ', x = 0', 'sonsuz')),
+    tahta(f"f(x) = {kesir('x + 1', 'x² − 5x + 6')}", ('x² − 5x + 6 = 0', 'paydayı sıfırla'), ('(x − 2)(x − 3) = 0', ''), ('x = 2 ve x = 3', 'süreksiz olduğu noktalar')),
+    tahta('f(x) = x + a (x &lt; 2), x² (x ≥ 2)', ('sol limit: 2 + a', ''), ('sağ limit ve f(2): 4', ''), ('2 + a = 4, a = 2', 'sürekli olması için')),
+    tahta(f"f(x) = {kesir('x² − 9', 'x − 3')} (x ≠ 3), f(3) = k", (f"{_l('x→3')} (x + 3) = 6", 'limit'), ('k = 6', 'deliği doldur')),
+    tahta('f(x) = x², g(x) = x − 2', ('f + g ve f · g', 'her yerde sürekli'), (kesir('f', 'g') + ' = ' + kesir('x²', 'x − 2'), 'x = 2’de süreksiz')),
+    tahta(f"f(x) = {kesir('|x − 3|', 'x − 3')}", ('sol limit −1', ''), ('sağ limit 1', ''), ('sıçrama: 1 − (−1) = 2', 'hiçbir f(3) kapatmaz')),
+]
+_A = [
+    ayt_ornek('süreklilikten değer', f"f sürekli ve {_l('x→1')} f(x) = 4 ise f(1) + [f(1)]² kaçtır?", 'Sürekli: f(1) = limit = 4', '4 + 16 = <b class="cv">20</b>'),
+    ayt_ornek('üç kurallı fonksiyon', 'f(x) = x + 2 (x &lt; 1), 4 (x = 1), 5 − 2x (x &gt; 1) fonksiyonu x = 1’de sürekli midir?', 'Sol: 3, sağ: 3, limit 3', 'f(1) = 4 ≠ 3: <b class="cv">süreksiz</b>'),
+    ayt_ornek('türü belirle', f"f(x) = {kesir('x − 2', 'x² − 4')} fonksiyonunun kaldırılabilir süreksiz olduğu noktada limiti kaçtır?", 'x = 2 ve x = −2’de tanımsız', f"x ≠ 2: {kesir(1, 'x + 2')}; x = 2 kaldırılabilir", f"Limit <b class=\"cv\">{kesir(1, 4)}</b>"),
+    ayt_ornek('her yerde sürekli', f"f(x) = {kesir(1, 'x² − 4x + k')} her gerçek sayıda sürekli ise k’nin en küçük tam sayı değeri kaçtır?", 'Payda hiç sıfır olmamalı: Δ &lt; 0', '16 − 4k &lt; 0, k &gt; 4', '<b class="cv">k = 5</b>'),
+    ayt_ornek('iki bilinmeyen', 'f(x) = ax + 1 (x &lt; 1), 3 (x = 1), x² + b (x &gt; 1) sürekli ise a · b kaçtır?', 'a + 1 = 3, a = 2', '1 + b = 3, b = 2', 'a · b = <b class="cv">4</b>'),
+    ayt_ornek('pay da sıfır', f"f(x) = {kesir('x² + ax − 2', 'x − 1')} (x ≠ 1), f(1) = b sürekli ise a + b kaçtır?", 'Pay → 0: 1 + a − 2 = 0, a = 1', 'Sadeleşince x + 2, b = 3', 'a + b = <b class="cv">4</b>'),
+    ayt_ornek('süreksiz çarpan', 'f(x) = x − 1; g(x) = 1 (x ≥ 1), −1 (x &lt; 1). f · g, x = 1’de sürekli midir?', 'İki yandan limit 0 · (±1) = 0', '(f · g)(1) = 0: <b class="cv">süreklidir</b>'),
+    ayt_ornek('sıçramayı kapat', f"g(x) = (x − k) · {kesir('|x − 5|', 'x − 5')} fonksiyonunun x = 5’te limiti varsa k kaçtır?", 'Sol: −(5 − k), sağ: 5 − k', '−(5 − k) = 5 − k → <b class="cv">k = 5</b>'),
+]
+
+MANTIK = [tsayfa(i + 1, _bs[i], EK[i][0], _P[i], _U[i]) for i in range(8)]
+SAYFALAR = []
+for i in range(8):
+    SAYFALAR += [MANTIK[i], soru_sayfa(i, _bs[i], _A[i])]
+yaz(D, PID, 'Süreklilik', 'Süreklilik – Konu Özeti', ['Süreklilik tanımı', 'Grafikte süreklilik', 'Süreksizlik türleri', 'Rasyonel', 'Parçalı', '0/0', 'İşlemler', 'Mutlak değer'], '', 'SÜREKLİLİK', [[s] for s in SAYFALAR])

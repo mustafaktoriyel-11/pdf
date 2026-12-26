@@ -140,7 +140,7 @@ assert yakin((2 * 8 + 3 ** 2) ** .5, 5)
 h0 = lambda x: abs(x) / x
 assert solL(h0, 0) == -1 and sagL(h0, 0) == 1
 B4 = kutu(4, 'Limit Özellikleri', 'Limitler varsa işlemler limitin dışına çıkar.',
-    ozl + formul('sınırlı ifade × (0’a giden ifade) → 0'),
+    ozl,
     ornek(1, f"{lim('x→1')} [f(x) + g(x)] = 7 ve {lim('x→1')} [f(x) − g(x)] = 1 ise f · g’nin x → 1 limiti kaçtır?",
           ['Toplayıp çıkar: lim f = 4, lim g = 3', '4 · 3'], '12'),
     ornek(2, f"f’nin x → 3 limiti vardır. {lim('x→3')} {kok('2f(x) + x²')} = 5 ise {lim('x→3')} f(x) kaçtır?",
@@ -354,14 +354,71 @@ g.yazi(1, 2, 'f', MAVI, 13, 'end', dx=-4, dy=-4)
 sk_koy(8, 1, f"Şekildeki f için {lim('x→2⁺')} f(f(x)) kaçtır?", g.svg())
 assert len(EK) == 8
 
-KONU = 'Limit'
-yaz_ozet(D, PID, KONU,
-    [x.replace(' ', '&nbsp;') for x in ADLAR],
-    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+# ================= tahta düzeni: anlatım sayfaları =================
+import re as _re
 
-# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
-_yol = os.path.join(D, 'konu-ozeti.html')
-_h = open(_yol, encoding='utf-8').read()
-_eski = f'<br>{KONU} – Konu Özeti</h1>'
-assert _eski in _h
-open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Limit – Konu Özeti' + '</h1>'))
+
+def tahta(baslik, *satirlar):
+    ic = ''.join(f'<div style="font-size:17px;font-weight:700;color:#111;white-space:nowrap">{a}</div>'
+                 f'<div style="font-size:13px;color:var(--mavi);text-align:left">{b}</div>' for a, b in satirlar)
+    return ('<div style="align-self:stretch;background:#fff;border:1px solid var(--kenar);border-radius:10px;padding:12px 14px">'
+            f'<div style="font-weight:700;color:var(--lacivert);font-size:14px;margin-bottom:10px;text-align:left">{baslik}</div>'
+            f'<div style="display:grid;grid-template-columns:auto auto;gap:13px 20px;align-items:center;justify-content:center">{ic}</div></div>')
+
+
+def tsayfa(no, parca, neden_, pano, ust):
+    return (f'<div class="kutu"><div class="bas">{no}. {parca[1]}: Mantığı</div><div class="ic" style="padding:6px 12px;gap:10px;justify-content:space-evenly;align-items:center">'
+            f'<div class="kural">{parca[2]}</div>{ust}{pano}'
+            f'<div class="kural" style="font-size:13px;font-weight:400;color:#222"><b style="color:var(--mavi)">Neden?</b> {neden_}</div></div></div>')
+
+
+def adim(no, metin):
+    return (f'<div style="display:flex;gap:8px;align-items:baseline;text-align:left"><b style="background:{MAVI};color:#fff;border-radius:50%;width:19px;height:19px;'
+            f'display:inline-block;text-align:center;line-height:19px;font-size:12px;flex:none">{no}</b><span>{metin}</span></div>')
+
+
+def ayt_ornek(baslik, soru, *adimlari):
+    return ('<div style="border-top:1px solid var(--kenar);padding:6px 12px;display:flex;flex-direction:column;gap:5px">'
+            f'<b class="et">AYT tipi örnek: {baslik}</b><div>{soru}</div>' + ''.join(adim(i, x) for i, x in enumerate(adimlari, 1)) + '</div>')
+
+
+def soru_sayfa(i, parca, ornek_ayt):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    _, gerekce, sorular = EK[i]
+    return (f'<div class="kutu"><div class="bas">{no}. {ad}: Sorular</div><div class="ic"><div class="iki" style="border-top:0">{o1}{o2}</div>'
+            f'{ornek_ayt}{denemeler(*sorular)}{sik_hata(durum, gerekce, yanlis, dogru)}</div></div>')
+
+
+def _sade(h):
+    return _re.sub(r'<svg.*?</svg>', '', h, flags=_re.S)
+_bs = [B1, B2, B3, B4, B5, B6, B7, B8]
+_U = [b[3] for b in _bs]
+_U[5] = formul('a² − b² = (a − b)(a + b)', 'a³ − b³ = (a − b)(a² + ab + b²)', 'a³ + b³ = (a + b)(a² − ab + b²)', 'Payda → 0 iken limit sonluysa pay → 0')
+_l = lim
+_P = [
+    tahta('x → 2 iken f(x) = x² + 1', ('f(1,9) = 4,61', 'soldan yaklaş'), ('f(1,99) = 4,9601', ''), ('f(2,01) = 5,0401', 'sağdan yaklaş'), (f"{_l('x→2')} (x² + 1) = 5", 'iki yan 5’e gidiyor')),
+    tahta('f(x) = x + 1 (x &lt; 2), 5 − x (x &gt; 2)', (f"{_l('x→2⁻')} (x + 1) = 3", 'sol kural'), (f"{_l('x→2⁺')} (5 − x) = 3", 'sağ kural'), (f"{_l('x→2')} f(x) = 3", 'eşitler: limit var')),
+    tahta(f"f(x) = {kesir('x² − 1', 'x − 1')} (x ≠ 1), f(1) = 5", (f"{_l('x→1')} f(x) = {_l('x→1')} (x + 1) = 2", 'yaklaşılan değer'), ('f(1) = 5', 'o noktadaki değer'), ('2 ≠ 5', 'limit var, sürekli değil')),
+    tahta('lim f = 2 ve lim g = −3 ise', ('lim (f + g) = −1', ''), ('lim (f · g) = −6', ''), (f"lim {kesir('f²', 'g')} = −{kesir(4, 3)}", 'payda limiti 0 değil')),
+    tahta(f"f(x) = {kesir('|x − 3|', 'x − 3')}, x = 3", ('x &lt; 3: f(x) = −1', 'sol limit −1'), ('x &gt; 3: f(x) = 1', 'sağ limit 1'), ('−1 ≠ 1', 'limit yok')),
+    tahta(f"{_l('x→2')} {kesir('x² − 4', 'x − 2')}", (kesir(0, 0), 'yerine koyunca'), (f"= {kesir('(x − 2)(x + 2)', 'x − 2')}", 'çarpanlara ayır'), ('= x + 2', 'sadeleştir'), ('limit 4', 'yerine koy')),
+    tahta(f"{_l('x→4')} {kesir(kok('x') + ' − 2', 'x − 4')}", (f"{kesir('(' + kok('x') + ' − 2)(' + kok('x') + ' + 2)', '(x − 4)(' + kok('x') + ' + 2)')}", 'eşlenikle çarp'), (f"= {kesir(1, kok('x') + ' + 2')}", 'x − 4 sadeleşir'), (f"limit {kesir(1, 4)}", 'yerine koy')),
+    tahta('s(t) = t², t = 3’teki anlık hız', (f"{_l('h→0')} {kesir('(3 + h)² − 9', 'h')}", 'tanım'), (f"= {_l('h→0')} (6 + h)", 'sadeleştir'), ('= 6 m/s', 'anlık hız')),
+]
+_A = [
+    ayt_ornek('katsayı bulma', f"{_l('x→3')} (x² + ax) = 15 ise a kaçtır?", 'Polinomda x yerine 3 yaz: 9 + 3a', '9 + 3a = 15 → <b class="cv">a = 2</b>'),
+    ayt_ornek('limitin var olması', f"f(x) = x² + a (x &lt; 1), 3x − a (x ≥ 1) fonksiyonunun x = 1’de limiti varsa bu limit kaçtır?", 'Sol: 1 + a, sağ: 3 − a', '1 + a = 3 − a → a = 1', 'Limit <b class="cv">2</b>'),
+    ayt_ornek('sürekli fonksiyon', f"f sürekli ve {_l('x→2')} [f(x) + 3x] = 10 ise f(2) kaçtır?", f"{_l('x→2')} f(x) + 6 = 10", 'Sürekli olduğundan f(2) = limit = <b class="cv">4</b>'),
+    ayt_ornek('iki bilinmeyen limit', f"x → 1 iken lim (2f − g) = 7 ve lim (f + g) = 5 ise lim (f · g) kaçtır?", 'Taraf tarafa topla: 3 · lim f = 12', 'lim f = 4, lim g = 1', 'Çarpım <b class="cv">4</b>'),
+    ayt_ornek('mutlak değerli toplam', f"{_l('x→2')} (|x − 2| + x²) kaçtır?", '|x − 2| iki yandan da 0’a gider', '0 + 4 = <b class="cv">4</b>'),
+    ayt_ornek('pay sıfır olmalı', f"{_l('x→3')} {kesir('x² + ax − 6', 'x − 3')} = L gerçek sayı ise a + L kaçtır?", 'Payda → 0, o hâlde pay → 0: 9 + 3a − 6 = 0, a = −1', 'x² − x − 6 = (x − 3)(x + 2), L = 5', 'a + L = <b class="cv">4</b>'),
+    ayt_ornek('köklü limit', f"{_l('x→0')} {kesir(kok('x + 9') + ' − 3', 'x')} kaçtır?", f"Eşlenik: {kesir('x + 9 − 9', 'x (' + kok('x + 9') + ' + 3)')}", f"= {kesir(1, kok('x + 9') + ' + 3')} → <b class=\"cv\">{kesir(1, 6)}</b>"),
+    ayt_ornek('bileşke', f"f(x) = x + 1 (x &lt; 4), 10 − x (x ≥ 4) ise {_l('x→2⁺')} f(x²) kaçtır?", 'x → 2⁺ iken t = x² → 4⁺', 't ≥ 4 kuralı: 10 − 4 = <b class="cv">6</b>'),
+]
+assert (9 + 3 * 2 == 15) and 1 + 1 == 3 - 1 and 9 + 3 * -1 - 6 == 0
+
+MANTIK = [tsayfa(i + 1, _bs[i], EK[i][0], _P[i], _U[i]) for i in range(8)]
+SAYFALAR = []
+for i in range(8):
+    SAYFALAR += [MANTIK[i], soru_sayfa(i, _bs[i], _A[i])]
+yaz(D, PID, 'Limit', 'Limit – Konu Özeti', [x.replace(' ', '&nbsp;') for x in ADLAR], '', 'LİMİT', [[s] for s in SAYFALAR])
