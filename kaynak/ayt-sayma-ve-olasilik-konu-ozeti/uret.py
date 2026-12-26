@@ -1,9 +1,28 @@
-"""AYT Sayma ve Olasılık konu özeti (mavi tema, 10 kutu, 5 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Sayma ve Olasılık konu özeti (mavi tema, 10 konu, 10 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 from itertools import permutations as perm, combinations as comb, product
 from fractions import Fraction as Fr
 from math import factorial as fk, comb as C
@@ -319,8 +338,175 @@ B10 = kutu(10, 'Koşullu ve Toplam Olasılık',
           f"{frc(2, 3)} · {frc(2, 4)} + {frc(1, 3)} · {frc(1, 4)} = {frc(5, 12)}"),
     hata('P(A ∩ B) = 0,2 ve P(B) = 0,5 ise P(A | B)', '0,2', '0,4'))
 
-yaz(D, PID, 'Sayma ve Olasılık', 'Sayma ve Olasılık – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 4 * 3 == 12 and 3 * 2 * 1 * 2 == 12
+assert sum(1 for p in perm('01234', 3) if p[0] != '0' and p[2] in '024') == 30
+assert fk(5) == 120 and len(list(perm(range(6), 2))) == 30 and sum(1 for p in perm('ABCDE') if 'A' in (p[0], p[-1])) == 48
+assert len(set(perm('ANNE'))) == 12 and fk(5) == 120
+assert sum(1 for p in perm('ABCDE') if p[0] == 'A' and 'B' in (p[1], p[4])) == 12
+assert C(7, 2) == 21 and C(8, 3) == 56 and C(5, 2) * 4 == 40 and C(7, 3) == 35
+assert C(3, 2) * 4 + C(4, 2) * 3 == 30 and C(3, 2) * C(4, 2) == 18
+assert C(5, 2) == 10 and C(3, 1) * C(4, 2) == 18
+assert sum(1 for p in product(range(1, 9), repeat=3) if sum(p) == 8) == 21
+assert C(5, 2) * 4 == 40 and C(6, 3) == 20 and 2 ** 7 == 128 and C(5, 1) + C(5, 2) == 15 and C(7, 2) + C(7, 3) == 56
+assert Fr(C(5, 2), C(8, 2)) == Fr(5, 14) and Fr(sum(1 for i in range(1, 7) for j in range(1, 7) if i + j == 7), 36) == Fr(1, 6)
+assert yakin(.4 * .5 + .6 * .2, .32) and yakin(.2 / .32, 5 / 8)
+
+EK = [
+ ('“Ve” durumunda ilk işin her seçeneğine ikinci işin bütün seçenekleri gelir; bu yüzden sayılar çarpılır.',
+  'Sıfır başta olamaz; kısıtlı basamaktan başla.',
+  [('4 gömlek ve 3 pantolonla kaç farklı şekilde giyinilir?', '12'),
+   ('A’dan C’ye gidip, gidişte kullanmadığın yollardan kaç farklı biçimde dönersin?', '12'),
+   ('0, 1, 2, 3, 4 ile rakamları farklı üç basamaklı kaç çift sayı yazılır?', '30')]),
+ ('İlk yere n seçenek kalır, sonrakine bir eksiği; hepsini çarpınca faktöriyel çıkar.',
+  'Bloktaki iki kişi kendi arasında da yer değiştirir.',
+  [('5 kişi bir sıraya kaç farklı biçimde dizilir?', '120'),
+   ('6 kişiden bir birinci ve bir ikinci kaç farklı biçimde seçilir?', '30'),
+   ('5 kişilik sırada Ali başta ya da sonda olacak biçimde kaç dizilim vardır?', '48')]),
+ ('Özdeş harfler yer değiştirince yeni dizi oluşmaz; yuvarlak masada dönme de yeni oturuş oluşturmaz.',
+  'Yuvarlak masada başlangıç yeri yoktur.',
+  [('ANNE kelimesinin harfleriyle 4 harfli kaç dizi yazılır?', '12'),
+   ('6 kişi yuvarlak masaya kaç farklı biçimde oturur?', '120'),
+   ('5 kişi yuvarlak masada, A ile B yan yana olacak biçimde kaç farklı oturur?', '12')]),
+ ('Sıralı saymada aynı grup r! kez sayılır; r!’e bölünce her grup bir kez kalır.',
+  'Görevler farklıysa sıra önemlidir.',
+  [('7 kişiden 2 kişilik kaç takım seçilir?', '21'),
+   ('8 farklı kitaptan 3’ü kaç farklı biçimde seçilir?', '56'),
+   ('5 kız ve 4 erkekten 2 kız, 1 erkek kaç farklı biçimde seçilir?', '40')]),
+ ('Şekli belirleyen noktaları ya da çizgileri seçmek yeter; hangi sırayla seçtiğin şekli değiştirmez.',
+  'Doğrusal üç nokta üçgen oluşturmaz.',
+  [('Köşeleri bu noktalar olan kaç üçgen çizilir?', '35'),
+   ('Köşeleri bu noktalar olan kaç üçgen çizilir?', '30'),
+   ('Şekilde kaç dikdörtgen vardır?', '18')]),
+ ('Her en kısa yol sağ ve yukarı adımların bir dizilişidir; yukarı adımların yerini seçmek yeter.',
+  '“Ve sonra” ile bağlanan yollar çarpılır.',
+  [('A’dan B’ye kaç farklı en kısa yol vardır?', '10'),
+   ('C’den geçen kaç en kısa yol vardır?', '18'),
+   ('8 özdeş bilye 3 çocuğa, her birine en az 1 tane düşecek biçimde kaç farklı dağıtılır?', '21')]),
+ ('n parantezin her birinden x ya da y seçilir; y’nin kaç parantezden geldiği C(n, r) yolla belirlenir.',
+  'Katsayılar toplamında değişkenlere 1 yazılır.',
+  [('(x + y)⁷ açılımında kaç terim vardır?', '8'),
+   ('(x + 2)⁵ açılımında x³’ün katsayısı kaçtır?', '40'),
+   (f"(x + {kesir(1, 'x')})⁶ açılımında sabit terim kaçtır?", '20')]),
+ ('Bir eleman ya seçilir ya seçilmez; bu iki durum üstteki iki sayıya karşılık gelir.',
+  'Satır numarası 0’dan başlar, n. satırda n + 1 sayı vardır.',
+  [('Pascal üçgeninin n = 7 satırındaki sayıların toplamı kaçtır?', '128'),
+   ('Şekildeki a + b kaçtır?', '15'),
+   ('C(7, 2) + C(7, 3) toplamı kaçtır?', '56')]),
+ ('Sonuçlar eş olasılıklıysa olasılık, istenen sonuçların bütün sonuçlar içindeki payıdır.',
+  'YT ve TY iki ayrı sonuçtur.',
+  [('Ok durduğunda asal sayı gösterme olasılığı kaçtır?', kesir(1, 2)),
+   ('3 kırmızı, 5 mavi toptan aynı anda 2 top çekiliyor. İkisinin de mavi olma olasılığı kaçtır?', kesir(5, 14)),
+   ('İki zar atılıyor. Toplamın 7 olma olasılığı kaçtır?', kesir(1, 6))]),
+ ('Bilgi gelince örnek uzay daralır: yalnız verilen olayın içindeki sonuçlar sayılır.',
+  'Kesişim, koşul olayının olasılığına bölünür.',
+  [('Ağaca göre P(B) kaçtır?', '0,32'),
+   ('Bir zarın çift geldiği biliniyor. 2 olma olasılığı kaçtır?', kesir(1, 3)),
+   ('Aynı ağaçta B’nin gerçekleştiği biliniyorsa A’nın olasılığı kaçtır?', kesir(5, 8))]),
+]
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+import math as _m
+sk_koy(1, 2, 'A’dan C’ye gidip, gidişte kullanmadığın yollardan kaç farklı biçimde dönersin?', sk_svg(170, 66,
+       sk_p('M14 33Q48 -6 82 33', MAVI), sk_l(14, 33, 82, 33, MAVI, 2), sk_p('M14 33Q48 72 82 33', MAVI),
+       sk_p('M82 33Q116 4 150 33', TURUNCU), sk_p('M82 33Q116 62 150 33', TURUNCU),
+       sk_nokta(14, 33, LACIVERT), sk_nokta(82, 33, LACIVERT), sk_nokta(150, 33, LACIVERT),
+       sk_t(6, 37, 'A'), sk_t(82, 22, 'B'), sk_t(161, 37, 'C')))
+ic = [f'<circle cx="50" cy="50" r="40" fill="none" stroke="{GRI}" stroke-width="1.3"/>']
+ic += [sk_nokta(*sk_uc(50, 50, 40, 90 + 360 * i_ / 7), KIRMIZI) for i_ in range(7)]
+sk_koy(5, 1, 'Çember üzerindeki şekildeki noktalardan köşe seçerek kaç üçgen çizilir?', sk_svg(100, 100, *ic))
+ic = [sk_l(6, 18, 140, 18, '#222', 1.3), sk_l(6, 70, 140, 70, '#222', 1.3)]
+ic += [sk_nokta(x_, 18, KIRMIZI) for x_ in (30, 70, 110)] + [sk_nokta(x_, 70, KIRMIZI) for x_ in (20, 52, 88, 122)]
+sk_koy(5, 2, 'Paralel iki doğru üzerindeki noktalardan köşe seçerek kaç üçgen çizilir?', sk_svg(146, 84, *ic))
+ic = [sk_l(6, y_, 134, y_, LACIVERT, 1.6) for y_ in (14, 42, 70)] + [sk_l(x_, 6, x_, 78, LACIVERT, 1.6) for x_ in (20, 54, 88, 122)]
+sk_koy(5, 3, 'Şekildeki çizgilerle kaç dikdörtgen oluşur?', sk_svg(140, 84, *ic))
+
+
+def izgara_(m, n, c=None):
+    w_, h_ = 30 * m + 36, 26 * n + 20
+    ic = [sk_l(18 + 30 * i_, 10, 18 + 30 * i_, 10 + 26 * n, GRI, 1.2) for i_ in range(m + 1)]
+    ic += [sk_l(18, 10 + 26 * j_, 18 + 30 * m, 10 + 26 * j_, GRI, 1.2) for j_ in range(n + 1)]
+    ic += [sk_nokta(18, 10 + 26 * n, KIRMIZI), sk_nokta(18 + 30 * m, 10, YESIL),
+           sk_t(8, 14 + 26 * n, 'A'), sk_t(28 + 30 * m, 14, 'B')]
+    if c:
+        ic += [sk_nokta(18 + 30 * c[0], 10 + 26 * (n - c[1]), TURUNCU), sk_t(27 + 30 * c[0], 6 + 26 * (n - c[1]), 'C', TURUNCU)]
+    return sk_svg(w_, h_, *ic)
+
+
+sk_koy(6, 1, 'Yalnız sağa ve yukarı giderek A’dan B’ye kaç farklı yol vardır?', izgara_(3, 2))
+sk_koy(6, 2, 'Yalnız sağa ve yukarı giderek A’dan B’ye, C’den geçen kaç yol vardır?', izgara_(4, 3, (2, 1)))
+ic = []
+for n_, row in enumerate((('1',), ('1', '1'), ('1', '2', '1'), ('1', '3', '3', '1'), ('1', '4', '6', '4', '1'), ('1', 'a', 'b', '10', '5', '1'))):
+    ic += [sk_t(90 - n_ * 13 + r_ * 26, 13 + 15 * n_, v_, TURUNCU if v_ in 'ab' else LACIVERT) for r_, v_ in enumerate(row)]
+sk_koy(8, 2, 'Şekildeki Pascal üçgeninde a + b kaçtır?', sk_svg(180, 94, *ic))
+ic = []
+for i_ in range(8):
+    p_, q_ = sk_uc(52, 52, 46, 45 * i_), sk_uc(52, 52, 46, 45 * i_ + 45)
+    ic.append(sk_p(f'M52 52L{p_[0]:.1f} {p_[1]:.1f}A46 46 0 0 0 {q_[0]:.1f} {q_[1]:.1f}Z', MAVI, 1.3, '#eef1ff' if i_ % 2 else '#fff'))
+    x_, y_ = sk_uc(52, 52, 32, 45 * i_ + 22.5)
+    ic.append(sk_t(x_, y_ + 4, i_ + 1))
+ic += [sk_l(52, 52, *sk_uc(52, 52, 22, 112), TURUNCU, 3), sk_nokta(52, 52, '#222')]
+sk_koy(9, 1, 'Eş dilimli çarkta ok durduğunda asal sayı gösterme olasılığı kaçtır?', sk_svg(104, 104, *ic))
+sk_koy(10, 1, 'Şekildeki olasılık ağacına göre P(B) kaçtır?', sk_svg(176, 96,
+       sk_l(8, 48, 66, 24, MAVI), sk_l(8, 48, 66, 72, MAVI), sk_l(86, 22, 152, 10, MAVI), sk_l(86, 24, 152, 36, MAVI),
+       sk_l(86, 72, 152, 60, MAVI), sk_l(86, 74, 152, 86, MAVI),
+       sk_t(76, 27, 'A'), sk_t(76, 77, 'A′'), sk_t(162, 14, 'B'), sk_t(162, 40, 'B′'), sk_t(162, 64, 'B'), sk_t(162, 90, 'B′'),
+       sk_t(30, 28, '0,4', TURUNCU, 11), sk_t(30, 76, '0,6', TURUNCU, 11), sk_t(114, 11, '0,5', TURUNCU, 11), sk_t(114, 60, '0,2', TURUNCU, 11)))
+assert len(EK) == 10
+
+KONU = 'Sayma ve Olasılık'
+yaz_ozet(D, PID, KONU,
     ['Çarpma ilkesi', 'Permütasyon', 'Tekrarlı ve dairesel permütasyon', 'Kombinasyon ve geometri', 'En kısa yol',
      'Binom açılımı', 'Pascal üçgeni', 'Olasılık', 'Koşullu olasılık'],
-    '',
-    'SAYMA VE OLASILIK', [[B1, B2], [B3, B4], [B5, B6], [B7, B8], [B9, B10]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8, B9, B10], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Sayma ve Olasılık – Konu Özeti' + '</h1>'))

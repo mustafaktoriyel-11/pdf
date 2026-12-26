@@ -1,9 +1,28 @@
-"""AYT Limit konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Limit konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-limit-konu-ozeti'
 E = 1e-7
@@ -211,4 +230,138 @@ B8 = kutu(8, 'Bileşke ve Anlık Değişim', 'f(g(x))’te önce g(x)’in hangi
 
 ADLAR = ['Limit kavramı', 'Tek yönlü limit', 'Limit ve f(a)', 'Özellikler', 'Parçalı fonksiyon',
          '0/0 belirsizliği', 'Eşlenik', 'Bileşke']
-yaz(D, PID, 'Limit', 'Limit – Konu Özeti', [x.replace(' ', '&nbsp;') for x in ADLAR], '', 'LİMİT', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 3 * 2 + 1 == 7 and (-1) ** 2 - 3 + 4 == 2 and 1 + 4 == 5 and 2 * 1 + 3 == 1 + 4
+assert 3 * 1 + 2 == 5 and 7 + 2 == 9 and 3 * -2 == -6 and 4 ** 2 + 4 ** .5 == 18 and (2 * 5 - 3, 5 + 3) == (7, 8)
+assert 2 ** 2 + 1 == 3 * 2 - 1
+iki_yan(lambda x: (x * x - 9) / (x - 3), 3, 6)
+iki_yan(lambda x: (x * x + 2 * x - 3) / (x - 1), 1, 4)
+iki_yan(lambda x: (x * x + 3 * x - 10) / (x - 2), 2, 7)
+assert abs((9.000001 ** .5 - 3) / .000001 - 1 / 6) < 1e-4 and abs((4.000001 ** .5 - 2) / .000001 - .25) < 1e-4
+assert abs(.000001 / (4.000001 ** .5 - 2) - 4) < 1e-4
+_f = lambda x: x + 1 if x < 3 else x - 2
+assert yakin(_f(_f(2 + E)), 1) and yakin(_f(2 + 1e-4 ** 2), 3) and yakin(turev(lambda t: t * t, 3), 6)
+
+EK = [
+ ('Limit, a noktasındaki değere değil yakınındaki değerlerin neye yaklaştığına bakar.',
+  'f(a) limiti belirlemez.',
+  [(f"{lim('x→2')} (3x + 1) kaçtır?", '7'),
+   (f"{lim('x→1')} f(x) kaçtır?", '3'),
+   (f"{lim('x→−1')} (x² + ax + 4) = 2 ise a kaçtır?", '3')]),
+ ('İki taraftan farklı sayılara yaklaşılıyorsa yaklaşılan tek bir değer yoktur.',
+  'Dolu nokta limiti belirlemez; iki yan farklıysa limit yoktur.',
+  [(f"Soldan limit − sağdan limit (x → 2) kaçtır?", '3'),
+   (f"f(x) = {parcali(('x + k', 'x &lt; 1'), ('2x + 3', 'x ≥ 1'))} için x → 1 limiti varsa k kaçtır?", '4'),
+   (f"{lim('x→0⁻')} {kesir('|x|', 'x')} kaçtır?", '−1')]),
+ ('Limit yaklaşılan yüksekliktir; f(a) ise o noktaya sonradan verilmiş herhangi bir değer olabilir.',
+  'Limit, fonksiyon tanımsızken de bulunabilir.',
+  [(f"{lim('x→2')} f(x) + f(2) kaçtır?", '8'),
+   (f"f(x) = {parcali(('3x + 2', 'x ≠ 1'), ('k', 'x = 1'))} x = 1’de sürekli ise k kaçtır?", '5'),
+   (f"f, x = 2’de sürekli ve {lim('x→2')} (f(x) + x) = 9 ise f(2) kaçtır?", '7')]),
+ ('f L’ye, g M’ye yaklaşıyorsa toplamları, çarpımları da L + M ve L · M’ye yaklaşır.',
+  'İki limit yokken toplamlarının limiti yine olabilir.',
+  [(f"x → a iken lim f = 3, lim g = −2 ise lim (f · g) kaçtır?", '−6'),
+   (f"x → a iken lim f = 4 ise lim (f² + {kok('f')}) kaçtır?", '18'),
+   (f"x → a iken lim (2f − g) = 7 ve lim (f + g) = 8 ise lim {kesir('f', 'g')} kaçtır?", kesir(5, 3))]),
+ ('Kritik noktanın solunda bir kural, sağında başka kural geçerlidir; her yan kendi kuralıyla hesaplanır.',
+  'Limit, noktanın değerine değil iki yandaki kurallara bakar.',
+  [(f"f(x) = {parcali(('x² + 1', 'x &lt; 2'), ('ax − 1', 'x ≥ 2'))} için x → 2 limiti varsa a kaçtır?", '3'),
+   (f"f(x) = {kesir('|x − 3|', 'x − 3')} için sağdan limit − soldan limit (x → 3) kaçtır?", '2'),
+   ('f’nin limiti kaç noktada yoktur?', '2')]),
+ ('x, a’ya eşit olmadığından x − a sıfır değildir; bu yüzden sadeleştirmek serbesttir.',
+  '0/0 bir sonuç değil, devam et işaretidir.',
+  [(f"{lim('x→3')} {kesir('x² − 9', 'x − 3')} kaçtır?", '6'),
+   (f"{lim('x→1')} {kesir('x² + 2x − 3', 'x − 1')} kaçtır?", '4'),
+   (f"{lim('x→2')} {kesir('x² + ax − 10', 'x − 2')} limiti bir reel sayı ise limit kaçtır?", '7')]),
+ ('Eşlenikle çarpınca iki kare farkı kök işaretini kaldırır ve sıfır yapan çarpan görünür.',
+  'Kesrin değeri değişmesin diye ikisi de çarpılır.',
+  [(f"{lim('x→9')} {kesir(kok('x') + ' − 3', 'x − 9')} kaçtır?", kesir(1, 6)),
+   (f"{lim('x→0')} {kesir(kok('x + 4') + ' − 2', 'x')} kaçtır?", kesir(1, 4)),
+   (f"{lim('x→3')} {kesir('x − 3', kok('x + 1') + ' − 2')} kaçtır?", '4')]),
+ ('İçteki fonksiyonun hangi yönden yaklaştığı, dıştakinin hangi tek yanlı limitine bakacağını belirler.',
+  'g(x)’in yaklaşma yönü x’inkiyle aynı olmayabilir.',
+  [(f"{lim('x→2⁺')} f(f(x)) kaçtır?", '1'),
+   (f"Aynı f için {lim('x→0')} f(2 + x²) kaçtır?", '3'),
+   ('s(t) = t² (m) ise t = 3 anındaki anlık hız kaç m/sn’dir?', '6')]),
+]
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+g = sk_g(lambda x: x + 2, -.6, 2.6, -1, 3.6, -.8, 5.4, 28, 14)
+g.nokta(1, 3, bos=True); g.kilavuz(1, 3); g.isaret_x(1); g.isaret_y(3)
+sk_koy(1, 2, f"Şekildeki f grafiğine göre {lim('x→1')} f(x) kaçtır?", g.svg())
+g = sk_g(lambda x: x + 2, -.4, 2, -1, 4.6, -.8, 5.4, 24, 14)
+g.egri(lambda x: x - 1, 2, 4.2, TURUNCU)
+g.nokta(2, 4, bos=True); g.nokta(2, 1, TURUNCU); g.isaret_x(2); g.isaret_y(4); g.isaret_y(1); g.kilavuz(2, 4)
+sk_koy(2, 1, f"Şekildeki f için x → 2 iken soldan limit − sağdan limit kaçtır?", g.svg())
+g = sk_g(lambda x: x + 1, -.6, 3.8, -1, 4.6, -.8, 6.2, 24, 13)
+g.nokta(2, 3, bos=True); g.nokta(2, 5); g.kilavuz(2, 5); g.isaret_x(2); g.isaret_y(3); g.isaret_y(5); g.parca((0, 3), (2, 3), GRI, 1, True)
+sk_koy(3, 1, f"Şekildeki f için {lim('x→2')} f(x) + f(2) kaçtır?", g.svg())
+g = Graf(-.6, 6.4, -.8, 5.2, 25, 14, pay=12)
+g.parca((-.4, 1), (1, 2)); g.parca((1, 4), (4, 2)); g.parca((4, 3), (6, 4.5))
+g.nokta(1, 2, bos=True); g.nokta(1, 4); g.nokta(2.5, 3, bos=True); g.nokta(4, 2); g.nokta(4, 3, bos=True)
+for x_ in (1, 2.5, 4):
+    g.isaret_x(x_, str(x_).replace('.', ','))
+sk_koy(5, 3, 'Şekildeki f’nin (0, 6) aralığında limiti kaç noktada yoktur?', g.svg())
+g = sk_g(lambda x: x + 1, -.6, 3, -1.2, 6.4, -.8, 4.8, 20, 16)
+g.egri(lambda x: x - 2, 3, 6, TURUNCU)
+g.nokta(3, 4, bos=True); g.nokta(3, 1, TURUNCU); g.isaret_x(3); g.isaret_y(4); g.isaret_y(1); g.kilavuz(3, 4)
+g.yazi(1, 2, 'f', MAVI, 13, 'end', dx=-4, dy=-4)
+sk_koy(8, 1, f"Şekildeki f için {lim('x→2⁺')} f(f(x)) kaçtır?", g.svg())
+assert len(EK) == 8
+
+KONU = 'Limit'
+yaz_ozet(D, PID, KONU,
+    [x.replace(' ', '&nbsp;') for x in ADLAR],
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Limit – Konu Özeti' + '</h1>'))

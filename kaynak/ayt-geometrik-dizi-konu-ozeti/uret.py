@@ -1,10 +1,29 @@
-"""AYT Geometrik Dizi konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Geometrik Dizi konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as F
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-geometrik-dizi-konu-ozeti'
 DOLGU, KOYU_DOLGU = '#e8ecff', '#b9c4f2'
@@ -207,7 +226,148 @@ B8 = kutu(8, 'Geometrik Desenler', 'Her adımda çarpan r aynıysa: 1. adım a�
           [f"Çevre de {kesir(2, 3)} ile çarpılır.", f"108 · ({kesir(2, 3)})²"], '48 cm'),
     hata('Karenin kenarı yarıya inerse', f"Alan × {kesir(1, 2)}", f"Alan × {kesir(1, 4)}"))
 
-yaz(D, PID, 'Geometrik Dizi', 'Geometrik Dizi – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 5 * 9 == 45 and (2 + 2) ** 2 == 2 * (2 + 6) and 2 * 27 == 54 and 3 * 2 ** 5 == 96 and 3 * 4 == 12 and 3 * 32 == 96
+assert 10 ** 2 == 4 * 25 and 6 / 3 + 6 + 6 * 3 == 26 and 2 * 6 * 18 == 216
+assert 500 * 16 == 8000 and yakin(200 * 1.1 ** 2, 242) and 36 * 1.5 == 54
+assert 80 / 8 == 10 and yakin(1000 * .8 ** 2, 640) and 64 / 2 ** 3 == 8
+assert yakin(81 * (2 / 3) ** 3, 24) and 16 + 2 * (8 + 4) == 40 and yakin(16 * (3 / 4) ** 2, 9)
+assert sum(3 ** i for i in range(5)) == 121 and sum(4 * 2 ** i for i in range(5)) == 124 and sum(3 ** i for i in range(4)) == 10 * sum(3 ** i for i in range(2))
+assert 64 / 2 ** 3 == 8 and 3 ** 4 == 81 and (8 / 4) ** 2 == 4
+
+EK = [
+ ('Her terim öncekinin aynı sayı katıdır; bu yüzden art arda iki terimi bölünce hep r çıkar.',
+  'Geometrik dizide fark değil oran sabittir.',
+  [('3, 6, 12, … geometrik dizisinin ortak çarpanı kaçtır?', '2'),
+   (f"a₁ = 5, r = −3 ise a₃ kaçtır?", '45'),
+   ('x, x + 2, x + 6 bir geometrik dizinin ardışık terimleri ise x kaçtır?', '2')]),
+ ('Birinci terimden n. terime n − 1 adım vardır ve her adımda r ile çarpılır.',
+  '5. terime 4 adımda varılır.',
+  [('a₁ = 2, r = 3 olan geometrik dizide a₄ kaçtır?', '54'),
+   ('a₆ kaçtır?', '96'),
+   ('a₃ = 12, a₆ = 96 olan geometrik dizide a₁ kaçtır?', '3')]),
+ ('Ortadaki terime göre biri rᵏ’ye bölünmüş, öbürü rᵏ ile çarpılmıştır; çarpınca rᵏ’ler sadeleşir.',
+  'Kare alındığı için iki işaret de mümkündür.',
+  [('4, x, 25 geometrik dizinin ardışık terimleri ve x &gt; 0 ise x kaçtır?', '10'),
+   ('a₅ = 6 olan geometrik dizide a₃ · a₇ kaçtır?', '36'),
+   ('Artan geometrik dizinin ardışık üç teriminin çarpımı 216, toplamı 26’dır. En büyüğü kaçtır?', '18')]),
+ ('Artış her seferinde yeni miktar üzerinden hesaplanır; bu da aynı çarpanla art arda çarpmak demektir.',
+  'Eski miktar da kalır: çarpan 1 + p/100 olur.',
+  [('500 bakteri her saat 2 katına çıkıyor. 4 saat sonra kaç olur?', '8000'),
+   ('200 TL’lik ürüne art arda iki kez %10 zam yapılıyor. Son fiyat kaç TL olur?', '242'),
+   ('4. sütunun değeri kaç olur?', '54')]),
+ ('Her dönem bir öncekinin belli bir oranı kalır; kalan miktar o oranın kuvvetiyle küçülür.',
+  'Çarpan azalan oran değil kalan orandır.',
+  [('80 L suyun her gün yarısı kullanılıyor. 3 gün sonra kaç L kalır?', '10'),
+   ('1000 TL’lik eşya her yıl %20 değer kaybediyor. 2 yıl sonra kaç TL eder?', '640'),
+   ('Yarı ömrü 6 saat olan 64 mg ilaçtan 18 saat sonra kaç mg kalır?', '8')]),
+ ('Her sıçrayış öncekinin r katıdır; top o yüksekliği hem çıkar hem iner.',
+  'İlk düşüş tek, sonraki yükseklikler iki kez sayılır.',
+  [(f"81 m’den bırakılan top önceki yüksekliğin {kesir(2, 3)}’ü kadar sıçrıyor. 3. sıçrayışta kaç m yükselir?", '24'),
+   ('3. yere çarpışa kadar toplam kaç m yol alır?', '40'),
+   (f"Top önceki yüksekliğin {kesir(3, 4)}’ü kadar çıkıyor; 2. sıçrayışta 9 m’ye ulaşıyor. Kaç m’den bırakılmıştır?", '16')]),
+ ('rSₙ ile Sₙ’nin ortak terimleri çıkarmada yok olur; yalnız ilk ve son uç kalır.',
+  '1 de bir terimdir: 2⁰.',
+  [('1 + 3 + 9 + 27 + 81 toplamı kaçtır?', '121'),
+   ('a₁ = 4, r = 2 olan geometrik dizide ilk 5 terimin toplamı kaçtır?', '124'),
+   (f"r &gt; 0 ve {kesir('S₄', 'S₂')} = 10 ise r kaçtır?", '3')]),
+ ('Her adım aynı işlemi tekrarladığı için sayı, kenar ya da alan sabit bir çarpanla değişir.',
+  'Alan, kenar oranının karesiyle değişir.',
+  [('Alanı 64 olan karede 3. içteki karenin alanı kaçtır?', '8'),
+   ('5. şekilde kaç boyalı üçgen olur?', '81'),
+   ('İlk karenin kenarı 8’dir ve her adımda kenar yarıya iniyor. 3. karenin alanı kaçtır?', '4')]),
+]
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+g = Graf(-.6, 4.6, -2, 15, 26, 6.5, pay=12)
+for n_, v_ in ((1, 3), (2, 6), (3, 12)):
+    g.nokta(n_, v_); g.kilavuz(n_, v_); g.isaret_x(n_); g.isaret_y(v_)
+g.g = [e.replace('>x</text>', '>n</text>').replace('>y</text>', '>aₙ</text>') for e in g.g]
+sk_koy(2, 2, 'Şekilde bir geometrik dizinin ilk üç terimi veriliyor. a₆ kaçtır?', g.svg())
+ic = [sk_l(8, 78, 146, 78, '#222', 1.2)]
+for i_, (v_, ad_) in enumerate(((16, '16'), (24, '24'), (36, '36'), (54, '?'))):
+    x_ = 18 + 32 * i_
+    ic += [f'<rect x="{x_}" y="{78 - v_}" width="22" height="{v_}" fill="{"#fff" if ad_ == "?" else "#d7eedf"}" stroke="{YESIL}"' + (' stroke-dasharray="4 3"' if ad_ == '?' else '') + '/>',
+           sk_t(x_ + 11, 78 - v_ - 5, ad_)]
+sk_koy(4, 3, 'Sütun yükseklikleri geometrik dizi oluşturuyor. 4. sütunun değeri kaçtır?', sk_svg(152, 86, *ic))
+sk_koy(6, 2, f"Şekildeki top 16 m’den bırakılıyor ve her seferinde yarı yüksekliğe çıkıyor. 3. yere çarpışa kadar toplam kaç m yol alır?", sk_svg(160, 96,
+       sk_l(8, 84, 156, 84, '#222', 1.3), sk_l(20, 12, 20, 84, TURUNCU, 2), sk_nokta(20, 12, LACIVERT),
+       sk_p('M20 84Q55 -2 90 84', MAVI, 1.6), sk_p('M90 84Q115 40 140 84', MAVI, 1.6),
+       sk_t(33, 22, '16'), sk_t(55, 34, '8'), sk_t(115, 56, '4')))
+ic = [f'<rect x="4" y="4" width="88" height="88" fill="#dfe5ff" stroke="{LACIVERT}" stroke-width="1.6"/>']
+pts_ = [(4, 4), (92, 4), (92, 92), (4, 92)]
+for k_ in range(3):
+    pts_ = [((pts_[i_][0] + pts_[(i_ + 1) % 4][0]) / 2, (pts_[i_][1] + pts_[(i_ + 1) % 4][1]) / 2) for i_ in range(4)]
+    ic.append(sk_p('M' + 'L'.join(f'{x_} {y_}' for x_, y_ in pts_) + 'Z', MAVI, 1.6, ('#fff', '#c3cdf7', '#fff')[k_]))
+sk_koy(8, 1, 'Alanı 64 olan karenin kenar orta noktaları art arda birleştiriliyor. 3. adımda oluşan karenin alanı kaçtır?', sk_svg(96, 96, *ic))
+
+
+def ucg(x, y, a, d):
+    h_ = a * .866
+    if d == 0:
+        return [sk_p(f'M{x:.1f} {y:.1f}h{a:.1f}l{-a / 2:.1f} {-h_:.1f}Z', MAVI, .8, '#8fa2ee')]
+    return ucg(x, y, a / 2, d - 1) + ucg(x + a / 2, y, a / 2, d - 1) + ucg(x + a / 4, y - h_ / 2, a / 2, d - 1)
+
+
+ic = []
+for k_ in range(3):
+    ic += ucg(4 + 58 * k_, 52, 50, k_) + [sk_t(29 + 58 * k_, 66, f'{k_ + 1}.', '#222', 10)]
+sk_koy(8, 2, 'Şekiller aynı kurala göre ilerliyor. 5. şekilde kaç boyalı üçgen olur?', sk_svg(176, 70, *ic))
+assert len(EK) == 8
+
+KONU = 'Geometrik Dizi'
+yaz_ozet(D, PID, KONU,
     ['Ortak çarpan', 'Genel terim', 'Orta terim', 'Büyüme ve azalma', 'Sıçrayan top', 'İlk n terim toplamı',
      'Geometrik desenler'],
-    '', 'GEOMETRİK DİZİ', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Geometrik Dizi – Konu Özeti' + '</h1>'))

@@ -1,10 +1,29 @@
-"""AYT Üstel–Logaritmik 2 konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Üstel–Logaritmik 2 konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from math import log, log2, log10, floor
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-ustel-logaritmik-2-konu-ozeti'
 L = lambda a, x: log(x) / log(a)
@@ -263,8 +282,140 @@ B8 = kutu(8, 'Logaritmik Ölçekler', 'log N’deki 1 birimlik artış, N’nin 
           ['M = log 50 000 = log 5 + log 10⁴', 'M ≈ 0,7 + 4'], 'M ≈ 4,7'),
     hata('10⁶ kaç basamaklıdır?', 'log 10⁶ = 6 basamak', '6 + 1 = 7 basamak'))
 
-yaz(D, PID, 'Üstel–Logaritmik 2', 'Üstel–Logaritmik 2 – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+_lg = lambda a, x: log(x) / log(a)
+assert yakin(_lg(2, 8), 3) and yakin(_lg(2, 4 + 4) + 2, 5) and 3 ** 2 == 9 and yakin(_lg(3, 27), 3)
+assert yakin(2 ** (_lg(2, 9 - 1) + 3 - 3) + 1, 9) and 2 ** (5 - 1) == 16
+assert all(4 ** x - 5 * 2 ** x + 4 == 0 for x in (0, 2)) and all(5 ** (2 * x) - 30 * 5 ** x + 125 == 0 for x in (1, 2))
+assert yakin(log10(5) + log10(2), 1) and yakin(_lg(2, 4) ** 2 - 5 * _lg(2, 4) + 6, 0) and yakin(_lg(2, 8) ** 2 - 5 * _lg(2, 8) + 6, 0)
+assert [x for x in range(-20, 21) if 4 ** x - 6 * 2 ** x + 8 <= 0] == [1, 2] and (1 / 3) ** (-1 - 1) >= 9 - 1e-9
+assert [x for x in range(2, 40) if _lg(2, x - 1) < 3 - 1e-9] == list(range(2, 9))
+assert [x for x in range(1, 40) if _lg(1 / 3, x) >= -2 - 1e-9] == list(range(1, 10))
+assert [x for x in range(3, 40) if _lg(2, x - 2) + _lg(2, x) <= 3 + 1e-9] == [3, 4]
+assert yakin(1000 * 1.2 ** 2, 1440) and 50 * 2 ** 4 == 800 and 80 / 2 ** 4 == 5 and 10 ** (6 - 4) == 100 and len(str(3 ** 20)) == 10
+
+EK = [
+ ('Logaritma yalnız pozitif sayılar için tanımlıdır; a⁰ = 1 ve a¹ = a olduğundan grafik (1, 0) ile (a, 1)’den geçer.',
+  'Asimptot, logaritmanın içini sıfır yapan yerdedir.',
+  [(f"f(x) = log{al(3)}(x − 2) fonksiyonunun tanım kümesi nedir?", '(2, ∞)'),
+   ('a kaçtır?', '2'),
+   (f"f(x) = log{al(2)}(x + 4) + k grafiği (4, 5) noktasından geçiyorsa k kaçtır?", '2')]),
+ ('y = aˣ üzerindeki (m, n) noktasının yeri değişince (n, m) olur; bu nokta logaritma grafiğindedir.',
+  'Ters fonksiyon 1/f(x) değildir.',
+  [(f"f(x) = 3ˣ ise f{us('−1')}(x) nedir?", f"log{al(3)}x"),
+   (f"f{us('−1')}(27) kaçtır?", '3'),
+   (f"f(x) = log{al(2)}(x − 1) + 3 ise f{us('−1')}(x) nedir?", f"2{us('x−3')} + 1")]),
+ ('Üstel fonksiyon bire birdir: aynı tabanlı iki kuvvet eşitse üsleri de eşittir.',
+  'aˣ her zaman pozitiftir.',
+  [(f"2{us('x−1')} = 16 ise x kaçtır?", '5'),
+   (f"4ˣ − 5 · 2ˣ + 4 = 0 denkleminin köklerinin toplamı kaçtır?", '2'),
+   (f"5{us('2x')} − 30 · 5ˣ + 125 = 0 denkleminin köklerinin toplamı kaçtır?", '3')]),
+ ('Logaritmanın içi ve tabanı koşul getirir; dönüşümlerden sonra çıkan her kök bu koşulu sağlamayabilir.',
+  'Koşulu sağlamayan kök atılır.',
+  [(f"log{al(2)}(x + 3) = 4 ise x kaçtır?", '13'),
+   ('log x + log(x − 3) = 1 ise x kaçtır?', '5'),
+   (f"(log{al(2)}x)² − 5 log{al(2)}x + 6 = 0 denkleminin köklerinin çarpımı kaçtır?", '32')]),
+ ('a &gt; 1 iken üstel fonksiyon artar, sıra korunur; 0 &lt; a &lt; 1 iken azalır, sıra tersine döner.',
+  'Taban 1’den küçük olduğu için yön değişir.',
+  [('2ˣ &gt; 8 eşitsizliğinin çözümü nedir?', 'x &gt; 3'),
+   (f"({kesir(1, 3)}){us('x−1')} ≥ 9 eşitsizliğini çöz.", 'x ≤ −1'),
+   ('4ˣ − 6 · 2ˣ + 8 ≤ 0 eşitsizliğini kaç tam sayı sağlar?', '2')]),
+ ('Logaritma da tabanı 1’den büyükse artar, küçükse azalır; ayrıca içi pozitif kalmalıdır.',
+  'İçin pozitif olma koşulu unutulmaz.',
+  [(f"log{al(2)}(x − 1) &lt; 3 eşitsizliğini kaç tam sayı sağlar?", '7'),
+   (f"log{al('1/3')}x ≥ −2 eşitsizliğini kaç tam sayı sağlar?", '9'),
+   (f"log{al(2)}(x − 2) + log{al(2)}x ≤ 3 eşitsizliğini sağlayan tam sayıların toplamı kaçtır?", '7')]),
+ ('Her dönemde değer aynı oranla değiştiği için çarpan art arda tekrarlanır: bu bir kuvvettir.',
+  'Kalan oran çarpan olur: 1 − r.',
+  [('1000 TL, yıllık %20 bileşik faizle 2 yılda kaç TL olur?', '1440'),
+   ('Bakteri sayısı şekildeki gibi üstel artıyor. 12. saatte kaç olur?', '800'),
+   ('Yarı ömrü 8 gün olan 80 g madde kaç günde 5 g kalır?', '32')]),
+ ('Ölçek, sayının kendisini değil 10’un kaçıncı kuvveti olduğunu gösterir; 1 adım 10 kat demektir.',
+  'Basamak sayısı tam kısmın 1 fazlasıdır.',
+  [(f"[H⁺] = 10{us('−5')} mol/L ise pH kaçtır?", '5'),
+   ('Büyüklüğü 6 olan depremin genliği, büyüklüğü 4 olanınkinin kaç katıdır?', '100'),
+   (f"log 3 ≈ 0,477 ise 3{us(20)} sayısı kaç basamaklıdır?", '10')]),
+]
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+g = sk_g(lambda x: _lg(2, x), .2, 9, -.8, 9.6, -2.6, 3.8, 17, 15)
+g.nokta(8, 3); g.kilavuz(8, 3); g.isaret_x(8); g.isaret_y(3); g.isaret_x(1); g.nokta(1, 0)
+sk_koy(1, 2, f"Şekilde y = log{al('a')}x grafiği veriliyor. a kaçtır?", g.svg())
+g = sk_g(lambda x: 3 ** x, -2, 2.15, -2.4, 3.4, -1, 11.5, 27, 8)
+g.nokta(2, 9); g.kilavuz(2, 9); g.isaret_x(2); g.isaret_y(9)
+sk_koy(2, 2, f"Şekilde f(x) = aˣ grafiği veriliyor. f{us('−1')}(27) kaçtır?", g.svg())
+g = sk_g(lambda x: 2 ** x, -2, 3.3, -2.4, 4.2, -1, 10.5, 24, 9)
+g.parca((-2.2, 8), (4, 8), TURUNCU, 2); g.yazi(-2.2, 8, 'y = 8', TURUNCU, 11, 'start', dy=-5)
+g.yazi(2.9, 9.9, 'y = 2ˣ', MAVI, 11, 'end', dx=-4)
+sk_koy(5, 1, 'Şekildeki grafiğe göre 2ˣ &gt; 8 eşitsizliğinin çözümü nedir?', g.svg())
+g = sk_g(lambda t: 50 * 2 ** (t / 3), 0, 7, -1.9, 8, -40, 310, 18, .34)
+for t_, n_ in ((0, 50), (3, 100), (6, 200)):
+    g.nokta(t_, n_); g.isaret_y(n_)
+    if t_:
+        g.kilavuz(t_, n_); g.isaret_x(t_)
+g.g = [e.replace('>x</text>', '>t</text>').replace('>y</text>', '>N</text>') for e in g.g]
+sk_koy(7, 2, 'Bakteri sayısı şekildeki gibi üstel artıyor (t: saat). 12. saatte kaç olur?', g.svg())
+ic = [sk_l(10, 30, 180, 30, '#222', 1.3)]
+for i_, v_ in enumerate((3, 4, 5, 6, 7)):
+    x_ = 22 + 36 * i_
+    ic += [sk_nokta(x_, 30, TURUNCU if v_ in (4, 6) else MAVI), sk_t(x_, 47, v_)]
+ic += [sk_p('M58 24Q76 6 94 24', TURUNCU, 1.6), sk_p('M94 24Q112 6 130 24', TURUNCU, 1.6), sk_t(94, 11, '?', TURUNCU, 13), sk_t(94, 60, 'büyüklük', '#222', 10)]
+sk_koy(8, 2, 'Büyüklüğü 6 olan depremin genliği, büyüklüğü 4 olanınkinin kaç katıdır?', sk_svg(190, 64, *ic))
+assert len(EK) == 8
+
+KONU = 'Üstel–Logaritmik 2'
+yaz_ozet(D, PID, KONU,
     ['Log grafiği', 'Ters fonksiyon', 'Üstel denklem', 'Log denklem', 'Üstel eşitsizlik',
      'Log eşitsizlik', 'Büyüme–azalma', 'Log ölçekler'],
-    '',
-    'ÜSTEL–LOGARİTMİK 2', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Üstel–Logaritmik 2 – Konu Özeti' + '</h1>'))

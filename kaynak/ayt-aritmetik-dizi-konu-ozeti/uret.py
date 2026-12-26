@@ -1,10 +1,29 @@
-"""AYT Aritmetik Dizi konu özeti (mavi tema, 8 kutu, 4 sayfa). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
+"""AYT Aritmetik Dizi konu özeti (mavi tema, 8 konu, 8 sayfa: yeni düzen). Kullanım: python3 uret.py  ->  konu-ozeti.html"""
 import os, sys
 from fractions import Fraction as Fr
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..', 'ortak'))
 sys.dont_write_bytecode = True
 from ayt_ozet import *
+
+# ---------- yeni düzen: kutular önce parça olarak tutulur, her biri ayrı sayfa olur ----------
+import ayt_ozet as _A
+from ozet_yeni import neden, denemeler, sik_hata, yaz_ozet
+
+
+def hata(durum, yanlis, dogru):
+    return (durum, yanlis, dogru)
+
+
+def kutu(*p):
+    return p
+
+
+def sayfa(parca, ek):
+    no, ad, kural, ust, o1, o2, (durum, yanlis, dogru) = parca
+    nd, gerekce, sorular = ek
+    return _A.kutu(no, ad, kural, ust + neden(nd), o1, o2, denemeler(*sorular) + sik_hata(durum, gerekce, yanlis, dogru))
+
 
 PID = 'ayt-aritmetik-dizi-konu-ozeti'
 N = range(1, 2001)
@@ -247,8 +266,143 @@ B8 = kutu(8, 'Sₙ’den Genel Terim', f'{A("n")}’yi bulmak için n terimin to
           [f'{A("n")} = 26 − 4n &gt; 0, n ≤ 6', f'{"S" + s(6)} = 3 · (22 + 2)'], '72'),
     hata(f'{"S" + s("n")} = n² + 2 ise {A(1)}', f'{A("n")} = 2n − 1’den 1', f'{A(1)} = {"S" + s(1)} = 3'))
 
-yaz(D, PID, 'Aritmetik Dizi', 'Aritmetik Dizi – Konu Özeti',
+
+# ---------- yeni düzen: Neden?, Sen dene, sık hata gerekçesi ----------
+assert 3 * 7 + 1 == 22 and sum(1 for n in range(1, 99) if (n + 12) % n == 0) == 6 and sum(1 for n in range(1, 99) if n * n - 7 * n + 6 < 0) == 4
+assert 4 * 3 == 2 * 6 and all((n - 2) ** 2 == n * n - 4 * n + 4 for n in range(1, 9))
+_a = [2]
+for _ in range(4): _a.append(2 * _a[-1] - 1)
+assert _a[-1] == 17 and 3 + 3 * 5 == 18
+_f = [1, 1]
+for _ in range(5): _f.append(_f[-1] + _f[-2])
+assert _f[6] == 13 and 4 + 9 * 3 == 31 and 5 + 8 * 2 == 21 and 10 + 17 * 4 == 78
+assert (5 - 1) + (5 + 5) == 14 and 6 ** 2 + 8 ** 2 == 10 ** 2 and (24 - 4) / 5 == 4 and 2 + 3 * (30 - 2) / 7 == 14
+assert len([n for n in range(100, 201) if n % 7 == 0]) == 14
+assert sum(range(1, 21)) == 210 and 10 * (3 + 39) / 2 == 210 and sum(12 + 2 * i for i in range(15)) == 390
+_S = lambda n: n * n + 3 * n
+assert _S(1) == 4 and _S(5) - _S(4) == 12 and max(20 * n - n * n for n in range(1, 40)) == 100
+
+EK = [
+ ('Dizide girdi sıra numarasıdır; sıra 1, 2, 3, … olduğundan yalnız pozitif tam sayı n’ler terim verir.',
+  'n negatif olamaz; sıra numarası pozitiftir.',
+  [(f"{A('n')} = 3n + 1 ise {A(7)} kaçtır?", '22'),
+   (f"{A('n')} = {kesir('n + 12', 'n')} dizisinin kaç terimi tam sayıdır?", '6'),
+   (f"{A('n')} = n² − 7n + 6 dizisinin kaç terimi negatiftir?", '4')]),
+ ('Terim n’e bağlı değilse dizi sabittir; bu yüzden n’li kısım yok olmalı ya da sadeleşmelidir.',
+  'Sabitlik her n için aranır, ilk iki terim yetmez.',
+  [(f"{A('n')} = (k − 3)n + k sabit dizi ise {A(10)} kaçtır?", '3'),
+   (f"{A('n')} = {kesir('4n + k', '2n + 3')} sabit dizi ise k kaçtır?", '6'),
+   (f"{A('n')} = (n − 2)² ile b{s('n')} = n² − 4n + k eşit diziler ise k kaçtır?", '4')]),
+ ('Kural yalnız bir önceki adımdan sonrakine geçişi söyler; bu yüzden terimleri sırayla üretirsin.',
+  'a₂ için kuralda n = 1 yazılır.',
+  [(f"{A(1)} = 3, {A('n+1')} = {A('n')} + 5 ise {A(4)} kaçtır?", '18'),
+   (f"{A(1)} = 2, {A('n+1')} = 2{A('n')} − 1 ise {A(5)} kaçtır?", '17'),
+   (f"{A(1)} = {A(2)} = 1, {A('n+2')} = {A('n+1')} + {A('n')} ise {A(7)} kaçtır?", '13')]),
+ ('Birinci terimden n. terime n − 1 adım vardır ve her adımda d eklenir.',
+  '10. terime 9 adımda varılır.',
+  [(f"{A(1)} = 4, d = 3 olan aritmetik dizide {A(10)} kaçtır?", '31'),
+   (f"{A(10)} kaçtır?", '21'),
+   (f"Aritmetik dizide {A(3)} = 10, {A(8)} = 30 ise {A(20)} kaçtır?", '78')]),
+ ('Ortadaki terimden bir yana k·d çıkar, öbür yana k·d eklenir; toplamda d’ler birbirini götürür.',
+  'İndisler toplanmaz; indisleri toplamı eşit olan terim çiftleri eşittir.',
+  [('x − 1, 7, x + 5 bir aritmetik dizinin ardışık terimleriyse x kaçtır?', '5'),
+   (f"Aritmetik dizide {A(3)} + {A(7)} = 20 ise {A(5)} kaçtır?", '10'),
+   ('Kenarları aritmetik dizi oluşturan dik üçgenin çevresi 24 ise alanı kaçtır?', '24')]),
+ ('k terim araya girince a’dan b’ye k + 1 adım atılır; toplam fark bu adımlara eşit paylaşılır.',
+  'Terim sayısı aralık sayısından 1 fazladır.',
+  [('4 ile 24 arasına 4 terim yerleştirilirse ortak fark kaç olur?', '4'),
+   ('Yerleştirilen 3. terim kaçtır?', '14'),
+   ('100 ile 200 arasında 7’ye tam bölünen kaç doğal sayı vardır?', '14')]),
+ ('Toplamı bir de tersten yazarsan her sütun a₁ + aₙ eder; n sütunun yarısı aradığın toplamdır.',
+  'Önce terim sayısını doğru bul.',
+  [('1 + 2 + 3 + … + 20 toplamı kaçtır?', '210'),
+   (f"{A(1)} = 3, {A(10)} = 39 olan aritmetik dizide ilk 10 terimin toplamı kaçtır?", '210'),
+   ('Toplam 15 sıra var. Salonda kaç koltuk vardır?', '390')]),
+ ('n terimin toplamı ile n − 1 terimin toplamı arasındaki tek fark n. terimdir.',
+  'İlk terim, ilk toplamın kendisidir.',
+  [(f"{'S' + s('n')} = n² + 3n ise {A(1)} kaçtır?", '4'),
+   (f"{'S' + s('n')} = n² + 3n ise {A(5)} kaçtır?", '12'),
+   (f"{'S' + s('n')} = 20n − n² ise {'S' + s('n')} en çok kaç olur?", '100')]),
+]
+# ---------- Sen dene şekilleri ----------
+def sk_svg(w, h, *ic):
+    return f'<svg class="graf" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{"".join(ic)}</svg>'
+
+
+def sk_l(x1, y1, x2, y2, renk=LACIVERT, k=1.8, kesik=False):
+    ek = ' stroke-dasharray="4 3"' if kesik else ''
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{renk}" stroke-width="{k}"{ek}/>'
+
+
+def sk_t(x, y, m, renk=LACIVERT, boy=12, hiza='middle'):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{hiza}" font-family="DejaVu Sans" font-size="{boy}" '
+            f'font-weight="700" fill="{renk}">{m}</text>')
+
+
+def sk_p(d, renk=MAVI, k=2, dolgu='none'):
+    return f'<path d="{d}" fill="{dolgu}" stroke="{renk}" stroke-width="{k}" stroke-linejoin="round"/>'
+
+
+def sk_nokta(x, y, renk=MAVI):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{renk}"/>'
+
+
+def sk_uc(x, y, r, a):
+    import math
+    return x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a))
+
+
+def sk_yay(x, y, r, a, b, renk=TURUNCU, k=1.8):
+    p, q = sk_uc(x, y, r, a), sk_uc(x, y, r, b)
+    return sk_p(f'M{p[0]:.1f} {p[1]:.1f}A{r} {r} 0 {int(b - a > 180)} 0 {q[0]:.1f} {q[1]:.1f}', renk, k)
+
+
+def sk_koy(i, j, metin, sekil):
+    """i. sayfanın j. Sen dene sorusu: metin solda, şekil sağda; cevap değişmez."""
+    cevap = EK[i - 1][2][j - 1][1]
+    EK[i - 1][2][j - 1] = ('<span style="display:flex;align-items:center;justify-content:space-between;gap:8px">'
+                           f'<span style="flex:1">{metin}</span>{sekil}</span>', cevap)
+
+
+def sk_g(f, a, b, x0, x1, y0, y1, bx, by, renk=MAVI):
+    g = Graf(x0, x1, y0, y1, bx, by, pay=12)
+    g.egri(f, a, b, renk)
+    return g
+
+g = Graf(-.8, 7.6, -1.5, 15, 19, 7, pay=12)
+g.parca((2, 5), (6, 13), GRI, 1.4, True)
+for n_, v_ in ((2, 5), (6, 13)):
+    g.nokta(n_, v_); g.kilavuz(n_, v_); g.isaret_x(n_); g.isaret_y(v_)
+g.g = [e.replace('>x</text>', '>n</text>').replace('>y</text>', '>aₙ</text>') for e in g.g]
+sk_koy(4, 2, f"Şekilde bir aritmetik dizinin iki terimi veriliyor. {A(10)} kaçtır?", g.svg())
+sk_koy(5, 3, 'Kenarları aritmetik dizi oluşturan şekildeki dik üçgenin çevresi 24’tür. Alanı kaçtır?', sk_svg(140, 96,
+       sk_p('M24 76L124 76L24 6Z', MAVI, 2, '#eef1ff'), sk_p('M24 66H34V76', LACIVERT, 1.2),
+       sk_t(12, 45, 'a−d'), sk_t(74, 91, 'a'), sk_t(92, 36, 'a+d')))
+ic = [sk_l(10, 34, 200, 34, '#222', 1.3)]
+for i_ in range(8):
+    x_ = 16 + 26 * i_
+    ic.append(sk_nokta(x_, 34, MAVI if i_ in (0, 7) else TURUNCU))
+ic += [sk_t(16, 54, '2'), sk_t(198, 54, '30'), sk_t(94, 22, '?', TURUNCU, 14)]
+sk_koy(6, 2, '2 ile 30 arasına şekildeki gibi 6 terim yerleştirilip aritmetik dizi yapılıyor. 3. yerleştirilen terim kaçtır?', sk_svg(210, 62, *ic))
+ic = []
+for r_, (n_, ad_) in enumerate(((5, '12'), (6, '14'), (7, '16'))):
+    y_ = 14 + 22 * r_
+    for i_ in range(n_):
+        ic.append(f'<rect x="{68 - n_ * 7 + i_ * 14}" y="{y_ - 9}" width="11" height="11" rx="2" fill="#c3cdf7" stroke="{MAVI}"/>')
+    ic.append(sk_t(140, y_, ad_, TURUNCU))
+ic += [sk_t(68, 80, '⋮', LACIVERT, 14)]
+sk_koy(7, 3, 'Bir salonda ilk sıralardaki koltuk sayıları şekildeki gibi artıyor. Toplam 15 sırada kaç koltuk vardır?', sk_svg(156, 86, *ic))
+assert len(EK) == 8
+
+KONU = 'Aritmetik Dizi'
+yaz_ozet(D, PID, KONU,
     ['Dizi kavramı', 'Sabit ve eşit diziler', 'İndirgemeli diziler', 'Aritmetik dizi', 'Orta terim',
      'Araya terim yerleştirme', 'İlk n terim toplamı', 'Sₙ’den genel terim'],
-    '',
-    'ARİTMETİK DİZİ', [[B1, B2], [B3, B4], [B5, B6], [B7, B8]])
+    [sayfa(b, e) for b, e in zip([B1, B2, B3, B4, B5, B6, B7, B8], EK)], sinav='AYT')
+
+# uzun konu adı başlık kutusuna sığsın: eski özetin başlık biçimi korunur
+_yol = os.path.join(D, 'konu-ozeti.html')
+_h = open(_yol, encoding='utf-8').read()
+_eski = f'<br>{KONU} – Konu Özeti</h1>'
+assert _eski in _h
+open(_yol, 'w', encoding='utf-8').write(_h.replace(_eski, '<br>' + 'Aritmetik Dizi – Konu Özeti' + '</h1>'))
