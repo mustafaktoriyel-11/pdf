@@ -1,0 +1,393 @@
+<p>6. sınıf göreli sıklık konusundan 29 çözümlü soru, 3 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="6-goreli-siklik" data-zor="Kolay,Orta,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Göreli sıklık, olayın sayısının toplam tekrar sayısına bölümüdür.</li>
+<li>Göreli sıklık kesir, ondalık ya da yüzde olarak yazılabilir.</li>
+<li>Bütün çıktıların göreli sıklıkları toplamı <span class="m">1’dir.</span></li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s6-0041" data-t="0" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir zar <span class="m">60</span> kez atıldığında <span class="m">5</span> sayısı <span class="m">12</span> kez gelmiştir. <span class="m">5'in</span> göreli sıklığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>12</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>12</span><span>60</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span></span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0119" data-t="0" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir madeni para <span class="m">80</span> kez atıldığında <span class="m">35</span> kez yazı gelmiştir. Yazının göreli sıklığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>16</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>2</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>7</span><span>16</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>35</span><span>80</span></span> = <span class="mfs-k"><span>7</span><span>16</span></span>'dır.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0120" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir torbadan geri koyarak <span class="m">25</span> kez top çekilmiş ve <span class="m">5</span> kez mavi top gelmiştir. Mavi topun göreli sıklığı yüzde olarak kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">%20</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">%50</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">%5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">%25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>5</span><span>25</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span> = <span class="mfs-k"><span>20</span><span>100</span></span></span> olduğundan göreli sıklık <span class="m">%20'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0121" data-t="0" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir olayın göreli sıklığı <span class="m">0,045</span> ise bu değer yüzde olarak nasıl yazılır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">%0,45</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">%4,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">%45</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">%0,045</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ondalık sayıyı <span class="m">100</span> ile çarparız: <span class="m">0,045 · 100 = 4,5.</span> Bu da <span class="m">%4,5</span> demektir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0301" data-t="0" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir deneyde bir olay <span class="m">200</span> kez denenmiş ve <span class="m">34</span> kez gerçekleşmiştir. Bu olayın göreli sıklığı yüzde olarak kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">%0,17</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">%1,7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">%34</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">%17</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m">34 ÷ 200 = 0,17'dir.</span> Yüzde olarak <span class="m">%17</span> yazılır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0302" data-t="0" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir zar <span class="m">90</span> kez atılmış ve <span class="m">6</span> sayısı <span class="m">18</span> kez gelmiştir. <span class="m">6'nın</span> göreli sıklığı sadeleşmiş kesir olarak kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık, olayın gerçekleşme sayısının deney sayısına oranıdır: <span class="m"><span class="mfs-k"><span>18</span><span>90</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0418" data-t="0" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Beraberliğin olmadığı bir oyunda Mert'in oynadığı bütün oyunlardaki kazanma göreli sıklığı <span class="m">0,<span class="mfs-ust">4</span>'tür.</span> Buna göre kaybetme göreli sıklığı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>4</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>13</span><span>9</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">0,<span class="mfs-ust">4</span> = <span class="mfs-k"><span>4</span><span>9</span></span>'dur;</span> Mert her <span class="m">9</span> oyunun <span class="m">4'ünü</span> kazanmıştır. Kaybetme göreli sıklığı <span class="m">1 − <span class="mfs-k"><span>4</span><span>9</span></span> = <span class="mfs-k"><span>5</span><span>9</span></span></span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0532" data-t="0" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Yüzlerinde <span class="m">1,</span> <span class="m">2,</span> <span class="m">3</span> ve <span class="m">4</span> yazan bir topaç defalarca çevrilmiş, sonuçlar grafikte gösterilmiştir. <span class="m">3</span> gelmesinin göreli sıklığı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:435px" viewBox="0 0 300 168"><text x="150" y="11" font-size="10" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Topaç sonuçları</text><rect x="36" y="61.3" width="26" height="88.7" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="49" y="58.3" font-size="9" text-anchor="middle" fill="var(--baslik)">14</text><rect x="106" y="93" width="26" height="57" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="119" y="90" font-size="9" text-anchor="middle" fill="var(--baslik)">9</text><rect x="176" y="36" width="26" height="114" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="189" y="33" font-size="9" text-anchor="middle" fill="var(--baslik)">18</text><rect x="246" y="93" width="26" height="57" fill="var(--link)" stroke="var(--baslik)" stroke-width="0.8"/><text x="259" y="90" font-size="9" text-anchor="middle" fill="var(--baslik)">9</text><line x1="14" y1="150" x2="294" y2="150" stroke="var(--baslik)" stroke-width="1.5"/><line x1="14" y1="150" x2="14" y2="30" stroke="var(--baslik)" stroke-width="1.5"/><text x="49" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">1</text><text x="119" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">2</text><text x="189" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">3</text><text x="259" y="163" font-size="10" text-anchor="middle" fill="var(--baslik)">4</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,36</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,5625</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,25</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam çevirme <span class="m uz">14 + 9 + 18 + 9 = 50'dir.</span> <span class="m">3'ün</span> göreli sıklığı <span class="m">18 : 50 = 0,36</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0042" data-t="0" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir torbadan <span class="m">40</span> çekilişte <span class="m">12</span> kez mavi top gelmiştir. Mavi topun göreli sıklığı ondalık olarak kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,12</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,03</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>12</span><span>40</span></span> = 0,3</span> bulunur. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0043" data-t="1" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir fabrikada rastgele seçilen <span class="m">500</span> üründen <span class="m">15'i</span> kusurludur. Bu oranla <span class="m">4000</span> üretimde yaklaşık kaç ürünün kusurlu olması beklenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">15</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">60</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">150</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">120</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>15</span><span>500</span></span> = <span class="mfs-k"><span>3</span><span>100</span></span>.</span> <span class="m">4000 · <span class="mfs-k"><span>3</span><span>100</span></span> = 120</span> ürün beklenir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0122" data-t="1" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir okçu <span class="m">50</span> atışın <span class="m">38'inde</span> hedefi vurmuştur. Aynı başarı oranıyla <span class="m">200</span> atışta yaklaşık kaç isabet beklenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">152</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">76</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">190</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">160</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>38</span><span>50</span></span>'dir.</span> <span class="m">200</span> atış, <span class="m">50</span> atışın <span class="m">4</span> katı olduğundan <span class="m">38 · 4 = 152</span> isabet beklenir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0123" data-t="1" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Son <span class="m">30</span> günün <span class="m">12'sinde</span> yağmur yağmıştır. Bu oran değişmezse <span class="m">90</span> günlük bir dönemde yaklaşık kaç gün yağmur yağması beklenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">60</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>12</span><span>30</span></span> = <span class="mfs-k"><span>2</span><span>5</span></span>'tir.</span> <span class="m">90 · <span class="mfs-k"><span>2</span><span>5</span></span> = 36</span> gün. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0124" data-t="1" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir madeni para <span class="m">10</span> kez atıldığında <span class="m">6</span> yazı, <span class="m">100</span> kez atıldığında <span class="m">52</span> yazı gelmiştir. Bu iki sonuçla ilgili hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>İkisi de olasılığı kesin olarak verir.</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span> atışlık sonuç daha güvenilirdir.</span></button><button type="button" class="mfs-b"><b>C</b><span>Göreli sıklıklar hep eşit çıkar.</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">100</span> atışlık sonuç, tekrar sayısı fazla olduğu için olasılığı tahmin etmede daha güvenilirdir.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Tekrar sayısı arttıkça göreli sıklık olasılığa yaklaşma eğilimindedir; bu nedenle <span class="m">100</span> atış daha güvenilir bir tahmin verir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0125" data-t="1" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir zar <span class="m">60</span> kez atılmış ve <span class="m">1</span> için <span class="m">8,</span> <span class="m">2</span> için <span class="m">11,</span> <span class="m">3</span> için <span class="m">9,</span> <span class="m">4</span> için <span class="m">12,</span> <span class="m">5</span> için <span class="m">10,</span> <span class="m">6</span> için <span class="m">10</span> kez gelmiştir. Göreli sıklığı en büyük olan sayı ve değeri hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span> ve <span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span> ve <span class="m"><span class="mfs-k"><span>11</span><span>60</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span> ve <span class="m"><span class="mfs-k"><span>2</span><span>15</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">4</span> ve <span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En çok gelen sayı <span class="m">4'tür</span> (<span class="m">12</span> kez). Göreli sıklığı <span class="m"><span class="mfs-k"><span>12</span><span>60</span></span> = <span class="mfs-k"><span>1</span><span>5</span></span>'tir.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0126" data-t="1" data-c="0">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir torbadan <span class="m">60</span> çekilişte kırmızı topun göreli sıklığı <span class="m">0,45</span> bulunmuştur. Her çekilişte yalnızca kırmızı veya sarı top geldiğine göre kaç kez sarı top çekilmiştir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">33</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">27</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">45</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">55</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kırmızı top <span class="m">60 · 0,45 = 27</span> kez gelmiştir. Sarı top <span class="m">60 − 27 = 33</span> kez gelmiştir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0303" data-t="1" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Dört okçu hedefe atış yapmış ve sonuçlar tabloda verilmiştir. Göreli sıklığı en büyük olan okçu, yani isabet oranı en yüksek olan okçu kimdir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Okçu</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Atış</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">İsabet</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Ali</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">40</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">33</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Beste</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">50</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">42</text><text x="51.7" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">Cem</text><text x="145" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">60</text><text x="238.3" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">48</text><text x="51.7" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">Deniz</text><text x="145" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">72</text><text x="238.3" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">60</text></svg></div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Ali</span></button><button type="button" class="mfs-b"><b>B</b><span>Deniz</span></button><button type="button" class="mfs-b"><b>C</b><span>Beste</span></button><button type="button" class="mfs-b"><b>D</b><span>Cem</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklıklar: Ali <span class="m"><span class="mfs-k"><span>33</span><span>40</span></span> = 0,825,</span> Beste <span class="m"><span class="mfs-k"><span>42</span><span>50</span></span> = 0,84,</span> Cem <span class="m"><span class="mfs-k"><span>48</span><span>60</span></span> = 0,8,</span> Deniz <span class="m"><span class="mfs-k"><span>60</span><span>72</span></span> ≈ 0,833.</span> En büyük Beste'dir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0304" data-t="1" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir fabrikada <span class="m">A</span> makinesi <span class="m">250</span> ürün üretmiş ve <span class="m">15'i</span> kusurlu çıkmıştır. <span class="m">B</span> makinesi <span class="m">400</span> ürün üretmiş ve <span class="m">22'si</span> kusurlu çıkmıştır. <span class="m">A'nın</span> kusurlu ürün göreli sıklığı, <span class="m">B'ninkinden</span> yüzde kaç puan fazladır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">11,5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">A:</span> <span class="m uz">15 ÷ 250 = 0,06 = %6.</span> <span class="m">B:</span> <span class="m">22 ÷ 400</span> <span class="m">= 0,055</span> <span class="m">= %5,5.</span> Fark <span class="m">6 − 5,5 = 0,5</span> yüzde puandır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0305" data-t="1" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Bir raptiye çok kez atılarak sivri ucunun yukarı gelme sayısı kaydedilmiş ve sonuçlar tabloda verilmiştir. Bu verilere göre sivri ucun yukarı gelme olasılığı için en uygun tahmin hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Atış sayısı</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Yukarı gelen</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">13</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">100</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">62</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">500</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">301</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">2000</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">1203</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,65</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklıklar <span class="m">0,65,</span> <span class="m">0,62,</span> <span class="m">0,602</span> ve <span class="m">0,6015'tir.</span> Deneme sayısı arttıkça değer <span class="m">0,6'ya</span> yaklaşmaktadır; olasılık için en uygun tahmin <span class="m">0,6'dır.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0306" data-t="1" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir tarım uzmanı, rastgele seçtiği <span class="m">200</span> tohumdan <span class="m">170'inin</span> çimlendiğini görmüştür. Aynı oranın geçerli olduğu <span class="m">1500</span> tohumluk bir partide yaklaşık kaç tohumun ÇİMLENMEMESİ beklenir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>30</span></button><button type="button" class="mfs-b"><b>B</b><span>225</span></button><button type="button" class="mfs-b"><b>C</b><span>1275</span></button><button type="button" class="mfs-b"><b>D</b><span>1330</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Çimlenmeyen <span class="m">200 − 170 = 30</span> tohumdur; göreli sıklık <span class="m"><span class="mfs-k"><span>30</span><span>200</span></span> = 0,15.</span> <span class="m">1500 · 0,15 = 225</span> tohumun çimlenmemesi beklenir. <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Zor</span></h3>
+<section class="mfs-q" id="s6-0415" data-t="2" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s">Bir kargo şirketi incelediği <span class="m">80</span> paketin <span class="m">6'sının</span> hasarlı olduğunu görüyor ve her hasarlı paket için <span class="m">15</span> TL ödüyor. Aynı göreli sıklık geçerli olursa <span class="m">1200</span> paket için yaklaşık kaç TL ödenir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">1350</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">18 000</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1080</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">90</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklık <span class="m"><span class="mfs-k"><span>6</span><span>80</span></span> = <span class="mfs-k"><span>3</span><span>40</span></span>'tır.</span> <span class="m">1200 · <span class="mfs-k"><span>3</span><span>40</span></span> = 90</span> paket, ödeme <span class="m">90 · 15 = 1350</span> TL. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0417" data-t="2" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir torbadan top çekme deneyinde beyaz top gelmesinin göreli sıklığı tam olarak <span class="m">%15</span> bulunmuştur. Bu deneyde yapılan çekiliş sayısı aşağıdakilerden hangisi OLAMAZ?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">50</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">40</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">20</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">60</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">%15 = <span class="mfs-k"><span>3</span><span>20</span></span></span> olduğundan çekiliş sayısı <span class="m">20'nin</span> katıdır. <span class="m">50'nin</span> <span class="m">%15'i</span> <span class="m">7,5</span> eder; beyaz gelme sayısı kesirli olamaz. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0533" data-t="2" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s">Bir köprüden geçen araçlar gözleniyor. Gözlem sonunda kamyonların göreli sıklığı <span class="m">0,24</span> bulunuyor ve <span class="m">30</span> kamyon sayıldığı biliniyor. Gözlemde kamyon dışında kaç araç sayılmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">22,8</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">95</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">125</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">76</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">0,24,</span> <span class="m">%24</span> demektir ve <span class="m">30</span> araca karşılık gelir. <span class="m">%4</span> için <span class="m">5</span> araç düşer; kalan <span class="m">%76</span> için <span class="m">19 · 5 = 95</span> araç sayılmıştır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0044" data-t="2" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir madeni para <span class="m">30</span> kez atıldığında <span class="m">12</span> kez yazı gelmiştir. Bundan sonraki atışların hepsinde yazı gelirse yazının göreli sıklığının <span class="m">0,5</span> olması için en az kaç atış daha yapılmalıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklığın <span class="m">0,5</span> olması için yazı sayısı tura sayısına eşit olmalıdır. Tura <span class="m">30 − 12 = 18</span> kez gelmiştir; yazının da <span class="m">18</span> olması için <span class="m">18 − 12 = 6</span> atış daha gerekir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0127" data-t="2" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Bir deneyde dört olayın göreli sıklıkları <span class="m">A : 0,2;</span> <span class="m">B : 0,35;</span> <span class="m">C : 0,15</span> olarak bulunmuş, <span class="m">D'nin</span> göreli sıklığı ise silinmiştir. Deney <span class="m">120</span> kez yapılmıştır ve her seferinde bu dört olaydan yalnızca biri gerçekleşmiştir. D olayı kaç kez gerçekleşmiştir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">30</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">36</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">42</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklıkların toplamı <span class="m">1'dir.</span> <span class="m">D'nin</span> göreli sıklığı <span class="m uz">1 − (0,2 + 0,35 + 0,15)</span> <span class="m">= 0,3'tür.</span> <span class="m">D</span> olayı <span class="m">120 · 0,3 = 36</span> kez gerçekleşmiştir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0128" data-t="2" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">20</span> atışta <span class="m">6</span> kez tura gelen bir madeni para, yeni atışlarla toplam göreli sıklığı <span class="m">0,4</span> yapmak istiyor. Toplam atış sayısı <span class="m">40</span> olacaksa yeni <span class="m">20</span> atışta kaç kez tura gelmelidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">8</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">40</span> atışta tura sayısı <span class="m">40 · 0,4 = 16</span> olmalıdır. Zaten <span class="m">6</span> tura geldiğinden yeni atışlarda <span class="m">16 − 6 = 10</span> tura gelmelidir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0307" data-t="2" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir çark, her biri ya mavi ya da mavi olmayan <span class="m">10</span> eş dilimden oluşmaktadır. Çark çok kez çevrilip okun mavi bölgede durma sayısı tabloya yazılmıştır. Tablodaki sonuçlar göz önüne alındığında çarkta en olası mavi dilim sayısı kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Çevirme</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Mavi</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">20</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">9</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">100</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">42</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">500</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">203</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">2000</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">802</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>5</span></button><button type="button" class="mfs-b"><b>B</b><span>4</span></button><button type="button" class="mfs-b"><b>C</b><span>9</span></button><button type="button" class="mfs-b"><b>D</b><span>40</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Göreli sıklıklar <span class="m">0,45,</span> <span class="m">0,42,</span> <span class="m">0,406</span> ve <span class="m">0,401'dir;</span> değer <span class="m">0,4'e</span> yaklaşmaktadır. Mavi dilimlerin oranı <span class="m"><span class="mfs-k"><span>4</span><span>10</span></span></span> olmalıdır; <span class="m">10</span> dilimden <span class="m">4'ü</span> mavidir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0315" data-t="2" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Bir torbadaki toplardan rastgele biri çekilip rengi not edildikten sonra torbaya geri atılıyor. İlk <span class="m">40</span> çekilişte kırmızı topun göreli sıklığı <span class="m">0,35</span> bulunuyor. Deneye <span class="m">20</span> çekiliş daha eklenince, <span class="m">60</span> çekilişin tamamında kırmızı topun göreli sıklığı <span class="m">%40</span> oluyor. Son <span class="m">20</span> çekilişin kaçında kırmızı top gelmiştir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>6</span></button><button type="button" class="mfs-b"><b>B</b><span>24</span></button><button type="button" class="mfs-b"><b>C</b><span>10</span></button><button type="button" class="mfs-b"><b>D</b><span>8</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk <span class="m">40</span> çekilişte kırmızı sayısı <span class="m">40 · 0,35 = 14.</span> <span class="m">60</span> çekilişte <span class="m">60 · <span class="mfs-k"><span>40</span><span>100</span></span> = 24.</span> Son <span class="m">20</span> çekilişte <span class="m">24 − 14 = 10</span> kez gelmiştir. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0416" data-t="2" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">İki arkadaş aynı raptiyeyle yaptıkları denemelerde raptiyenin dik düşme göreli sıklığını tablodaki gibi buluyor. Sonuçlar birleştirilirse <span class="m">400</span> atışta raptiyenin yaklaşık kaç kez dik düşmesi beklenir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 70"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="98.3" y1="5" x2="98.3" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="191.7" y1="5" x2="191.7" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><text x="51.7" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kişi</text><text x="145" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Atış</text><text x="238.3" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Göreli sıklık</text><text x="51.7" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">Efe</text><text x="145" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">40</text><text x="238.3" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">0,30</text><text x="51.7" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">Nil</text><text x="145" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">60</text><text x="238.3" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">0,55</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">340</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">220</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">170</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">180</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Dik düşme <span class="m">40 · 0,3 = 12</span> ve <span class="m">60 · 0,55 = 33</span> kezdir. Birleşik sıklık <span class="m">45 : 100 = 0,45;</span> <span class="m">400 · 0,45 = 180.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0650" data-t="2" data-c="1">
+<p class="mfs-n">Soru 10</p>
+<div class="mfs-s">Bir torbada yalnız kırmızı ve mavi olmak üzere <span class="m">40</span> top vardır. Geri koyarak yapılan <span class="m">150</span> çekilişin <span class="m">90'ında</span> mavi gelmiştir. Sonuca göre renk sayılarının eşit olması için yaklaşık kaç kırmızı top eklenmelidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">16</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">8</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">30</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Mavi için göreli sıklık <span class="m"><span class="mfs-k"><span>90</span><span>150</span></span> = 0,6'dır.</span> Tahminen <span class="m">24</span> mavi, <span class="m">16</span> kırmızı top vardır; <span class="m">24 − 16 = 8</span> kırmızı eklenir. <strong>Cevap: B</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">29 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/6-sinif-deneysel-olasilik-goreli-siklik.html">deneysel olasılık konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/6-sinif-matematik.html">6. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>

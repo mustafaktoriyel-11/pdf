@@ -1,0 +1,570 @@
+<p>6. sınıf ondalık gösterim ve bölme konusundan 54 çözümlü soru, 6 teste bölünmüş ve kolaydan zora sıralı. Şıkka dokun, sonucu hemen gör, takılırsan çözümü aç. </p>
+<!-- mf-soru-bankasi -->
+<style>
+.mfs{--dg:#168A52;--dz:#E8F7EF;--yn:#C62828;--yz:#FDECEC;--gr:#C9D0EA;--f2:#D96A00;font:400 17px/1.6 Roboto,sans-serif;color:var(--metin);margin:0 0 24px}
+html.mf-gece .mfs{--dg:#4CD08A;--dz:#16382B;--yn:#FF8A8A;--yz:#45202B;--gr:#36417F;--f2:#FFB066}
+.mfs *{box-sizing:border-box}
+.mfs i{font-style:italic}.mfs .m{white-space:nowrap}.mfs .m.uz{white-space:normal}
+.mfs .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}
+.mfs .mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.mfs button{font-family:Roboto,sans-serif;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}
+.mfs button:focus-visible,.mfs summary:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
+/* test seçimi */
+.mfs .mfs-ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mfs .mfs-ts button{display:block;min-height:62px;padding:8px 4px 9px;border-radius:14px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--metin);font-size:15px;font-weight:700;line-height:1.25;text-align:center}
+.mfs .mfs-ts button:hover{background:var(--kart)}
+.mfs .mfs-ts small{display:block;font-size:13px;font-weight:400;color:var(--metin2)}
+.mfs .mfs-ts em{display:block;height:4px;border-radius:4px;background:var(--cubuk);margin:6px 8px 0;overflow:hidden}
+.mfs .mfs-ts em u{display:block;height:100%;width:0;background:var(--dg);border-radius:4px}
+.mfs .mfs-ts button[aria-pressed=true]{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-ts button[aria-pressed=true] small{color:#E4F4F7}
+.mfs .mfs-ts button[aria-pressed=true] em{background:rgba(255,255,255,.28)}
+.mfs .mfs-ts button[aria-pressed=true] em u{background:#fff}
+/* soru kartı */
+.mfs .mfs-kart{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;overflow:hidden;box-shadow:var(--golge)}
+.mfs .mfs-no{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));padding:6px 8px;background:var(--mavi-z)}
+.mfs .mfs-no button{display:grid;place-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--metin)}
+.mfs .mfs-no button:hover{background:none}
+.mfs .mfs-no span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:700;line-height:1;border:1.5px solid var(--gr);background:var(--kart)}
+.mfs .mfs-no .d span{background:#168A52;border-color:#168A52;color:#fff}
+.mfs .mfs-no .y span{background:#C62828;border-color:#C62828;color:#fff}
+.mfs .mfs-no [aria-current] span{box-shadow:0 0 0 2px var(--mavi-z),0 0 0 4.5px var(--turuncu)}
+.mfs .mfs-no button:disabled{opacity:.35;cursor:default}
+.mfs .mfs-q{padding:16px 18px 4px;margin:0;border:0;background:none}
+.mfs .mfs-n{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-s{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--baslik)}
+.mfs .mfs-f{margin:0 0 16px;text-align:center}
+.mfs .mfs-g{display:block;width:100%;height:auto;margin:0 auto}
+.mfs-g .iz{stroke:var(--gr);stroke-width:.7;fill:none}.mfs-g .ek{stroke:var(--baslik);stroke-width:1.5;fill:none}.mfs-g .ok{fill:var(--baslik)}
+.mfs-g .ks{stroke:var(--metin2);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.mfs-g .f1,.mfs-g .f2{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}.mfs-g .f1{stroke:var(--link)}.mfs-g .f2{stroke:var(--f2)}
+.mfs-g .nk{fill:var(--turuncu);stroke:var(--kart);stroke-width:1.4}
+.mfs-g text{font-family:Roboto,sans-serif;fill:var(--baslik);paint-order:stroke;stroke:var(--kart);stroke-width:3px;stroke-linejoin:round}
+.mfs-g .tk{font-size:11.5px}.mfs-g .ad{font-size:14px;font-style:italic}.mfs-g .et{font-size:14px;font-weight:700}
+.mfs-g .c1{fill:var(--link)}.mfs-g .c2{fill:var(--f2)}
+.mfs .mfs-t{display:table;border-collapse:collapse;width:100%;max-width:340px;margin:0 auto;table-layout:fixed}
+.mfs .mfs-t th,.mfs .mfs-t td{border:1.5px solid var(--gr);padding:9px 4px;text-align:center;background:none;color:var(--baslik)}
+.mfs .mfs-t th{background:var(--mavi-z);font-weight:700}
+.mfs .mfs-a{text-align:left;max-width:340px;margin:0 auto;padding:12px 12px 12px 38px;border-radius:12px;background:var(--mavi-z);list-style:decimal}
+.mfs .mfs-a li{list-style:decimal;margin:0;padding:2px 0}.mfs .mfs-a .ic{padding-left:20px}
+.mfs .mfs-o{display:grid;gap:8px}
+.mfs .mfs-o.kisa{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mfs .mfs-b{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);font-size:17px;font-weight:500;line-height:1.35;text-align:left}
+.mfs .mfs-b:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-b b{flex:none;font-size:14px;font-weight:700;color:var(--metin2)}
+.mfs .kisa .mfs-b{flex-direction:column;justify-content:center;gap:1px;min-height:66px;padding:6px 2px;text-align:center;font-size:18px}
+.mfs .mfs-b.d{background:var(--dz);border-color:var(--dg);box-shadow:inset 0 0 0 1px var(--dg);font-weight:700}
+.mfs .mfs-b.y{background:var(--yz);border-color:var(--yn)}.mfs .mfs-b.y>span{text-decoration:line-through;text-decoration-color:var(--yn)}
+.mfs .mfs-b.d b{color:var(--dg)}.mfs .mfs-b.y b{color:var(--yn)}
+.mfs .mfs-d{margin:12px 0 0;font-weight:700;min-height:1.6em;line-height:1.6}
+.mfs .mfs-d.d{color:var(--dg)}.mfs .mfs-d.y{color:var(--yn)}
+.mfs .mfs-c{margin:0;border:0;padding:0;background:none}
+.mfs .mfs-c summary{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--link);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.mfs .mfs-c summary::-webkit-details-marker{display:none}
+.mfs .mfs-c div{background:var(--mavi-z);border-radius:14px;padding:12px 14px;margin:2px 0 12px;font-size:16px;line-height:1.75}
+.mfs .mfs-c strong{white-space:nowrap}
+.mfs .mfs-alt{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px 18px 18px}
+.mfs .mfs-dg{min-height:50px;padding:10px 18px;border-radius:14px;font-size:17px;font-weight:700;border:1.5px solid var(--gr);background:var(--kart);color:var(--metin);line-height:1.25}
+.mfs .mfs-dg:hover{background:var(--kart);border-color:var(--link)}
+.mfs .mfs-dg.ana,.mfs .mfs-dg.ana:hover{background:#007A91;border-color:#007A91;color:#fff}
+.mfs .mfs-dg:disabled{opacity:.4;cursor:default}
+/* sonuç */
+.mfs .mfs-r{padding:24px 18px 20px;text-align:center}
+.mfs .mfs-r p{margin:0 0 6px}
+.mfs .mfs-p{font-size:56px;font-weight:900;line-height:1;color:var(--baslik)}
+.mfs .mfs-p small{font-size:24px;font-weight:700;color:var(--metin2)}
+.mfs .mfs-r .mfs-dg{display:block;width:100%;max-width:360px;margin:10px auto 0}
+.mfs .mfs-l{display:flex;justify-content:center;margin:12px 0 0}
+.mfs .mfs-l button:hover{background:none}
+.mfs .mfs-l button{min-height:44px;border:0;background:none;color:var(--link);font-size:16px;font-weight:700;padding:6px 12px}
+.mfs .mfs-h{margin:28px 0 8px;font-size:22px;font-weight:900;color:var(--baslik)}.mfs .mfs-h span{font-size:16px;font-weight:400;color:var(--metin2)}
+.mfs [hidden]{display:none!important}
+.mfs sup,.mfs sub,.mfs-sin small,.mfs-lim small{font-size:.72em;line-height:1}
+.mfs sup{vertical-align:baseline;position:relative;top:-.5em}.mfs sup.yk{top:-1.15em}.mfs sub{vertical-align:baseline;position:relative;top:.28em}
+.mfs-sin{display:inline-flex;flex-direction:column;justify-content:space-between;vertical-align:middle;height:1.7em;margin:0 1px;line-height:1}
+.mfs-lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px;transform:translateY(.32em)}
+.mfs-int{display:inline-block;transform:scaleY(1.55);margin:0 1px}
+.mfs-kk{display:inline-flex;align-items:stretch;vertical-align:middle;line-height:1.25;margin:0 1px}
+.mfs .mfs-kk>b{font-weight:400;display:inline-block;transform-origin:50% 60%;font-size:1em;color:inherit}
+.mfs-kk>span{border-top:1.5px solid currentColor;padding:0 2px;margin-left:-1px}
+.mfs-kk.by>b{align-self:center;transform:scaleY(1.9)}
+.mfs .mfs-kk .kd{top:-.35em;margin-right:-.45em}
+.mfs-ust{border-top:1.5px solid currentColor;display:inline-block;line-height:1.05}
+.mfs-pr{display:inline-block;transform:scaleY(1.85);vertical-align:middle;line-height:1.2}
+.mfs-ok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.8}
+.mfs-m{display:block;width:100%;height:auto;margin:0 auto}.mfs-m text{font-family:Roboto,sans-serif}
+.mfs .mfs-s,.mfs .mfs-c div{overflow-x:auto;overflow-y:hidden}
+.mfs .mfs-k.bn>span:first-child{border:0}
+.mfs-s:has(.mfs-lim),.mfs-c div:has(.mfs-lim){padding-bottom:.45em}
+/* tek tek / liste görünümü. JS yoksa liste görünür. */
+.mfs.tek .mfs-h,.mfs.tek .mfs-q:not(.acik){display:none}
+.mfs:not(.tek) .mfs-ts,.mfs:not(.tek) .mfs-no,.mfs:not(.tek) .mfs-alt,.mfs:not(.tek) .mfs-r{display:none}
+.mfs:not(.tek) .mfs-kart{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.mfs:not(.tek) .mfs-q{background:var(--kart);border:1px solid var(--kenar);border-radius:20px;margin:0 0 14px;padding-bottom:12px}
+.mfs:not(.js) .mfs-l{display:none}
+.mfs .mfs-oz{border:1.5px solid var(--kenar);border-radius:16px;margin:0 0 16px;padding:0 16px;background:var(--kart)}
+.mfs .mfs-oz summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;cursor:pointer;color:var(--metin);list-style:none}
+.mfs .mfs-oz summary::-webkit-details-marker{display:none}
+.mfs .mfs-oz summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.mfs .mfs-oz[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.mfs .mfs-oz ul{margin:0 0 16px;padding:0 0 0 20px;list-style:disc}.mfs .mfs-oz li{list-style:disc;margin:0 0 6px}
+@media(min-width:721px){.mfs .mfs-q{padding:22px 28px 6px}.mfs .mfs-alt{padding:8px 28px 24px}.mfs .mfs-s{font-size:20px}.mfs .mfs-no span{width:32px;height:32px}}
+@media(max-width:400px){.mfs .mfs-no{padding:6px 4px}.mfs .mfs-no span{width:26px;height:26px;font-size:13px}}
+@media(max-width:359px){.mfs .mfs-no span{width:22px;height:22px}.mfs .kisa .mfs-b{font-size:16px}}
+</style>
+<div class="mfs" id="mfs" data-ad="6-ondalik-gosterim" data-zor="Kolay,Kolay,Orta,Orta,Orta,Zor">
+<details class="mfs-oz"><summary>Önce kısa bir hatırlatma</summary>
+
+<ul>
+<li>Virgülün sağındaki basamaklar sırayla onda birler, yüzde birler ve binde birlerdir.</li>
+<li>Kesir bir bölmedir: <span class="m"><span class="mfs-k"><span>3</span><span>8</span></span> = 3÷8 = 0,375.</span></li>
+<li>Bölme bitiyorsa gösterim sonlu, bir rakam ya da grup hep tekrar ediyorsa devirlidir.</li>
+</ul>
+</details>
+<div class="mfs-ts" role="group" aria-label="Test seç"></div>
+<div class="mfs-kart">
+<div class="mfs-no" role="group" aria-label="Soru seç"></div>
+<h3 class="mfs-h">Test 1 <span>Kolay</span></h3>
+<section class="mfs-q" id="s6-0056" data-t="0" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">4,305</span> sayısında rakamı <span class="m">3</span> olan basamağın basamak değeri kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,03</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,003</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3</span> rakamı onda birler basamağındadır; basamak değeri <span class="m"><span class="mfs-k"><span>3</span><span>10</span></span> = 0,3'tür.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0057" data-t="0" data-c="1">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">5,08</span> sayısının çözümlenmiş hâli aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5 + <span class="mfs-k"><span>8</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5 + <span class="mfs-k"><span>8</span><span>100</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">50 + <span class="mfs-k"><span>8</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5 + <span class="mfs-k"><span>80</span><span>100</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5</span> birler, <span class="m">0</span> onda birler, <span class="m">8</span> yüzde birler basamağındadır: <span class="m">5 + <span class="mfs-k"><span>0</span><span>10</span></span> + <span class="mfs-k"><span>8</span><span>100</span></span>.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0146" data-t="0" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">6,072</span> sayısının çözümlenmiş hâli aşağıdakilerden hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6 + <span class="mfs-k"><span>7</span><span>100</span></span> + <span class="mfs-k"><span>2</span><span>1000</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">6 + <span class="mfs-k"><span>7</span><span>10</span></span> + <span class="mfs-k"><span>2</span><span>100</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">60 + <span class="mfs-k"><span>7</span><span>100</span></span> + <span class="mfs-k"><span>2</span><span>1000</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">6 + <span class="mfs-k"><span>72</span><span>10</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Birler basamağı <span class="m">6,</span> onda birler <span class="m">0,</span> yüzde birler <span class="m">7,</span> binde birler <span class="m">2'dir.</span> Bu yüzden <span class="m">6 + <span class="mfs-k"><span>7</span><span>100</span></span> + <span class="mfs-k"><span>2</span><span>1000</span></span></span> yazılır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0147" data-t="0" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Aşağıdaki sayılardan hangisi <span class="m">0,3</span> ile <span class="m">0,4</span> arasındadır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,299</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,039</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,35</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,45</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">0,3 = 0,300</span> ve <span class="m">0,4 = 0,400</span> olduğundan <span class="m">0,35 = 0,350</span> bu ikisinin arasındadır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0148" data-t="0" data-c="1">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">25,308</span> sayısı aşağıdakilerden hangisi gibi okunur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Yirmi beş tam onda üç yüz sekiz</span></button><button type="button" class="mfs-b"><b>B</b><span>Yirmi beş tam binde üç yüz sekiz</span></button><button type="button" class="mfs-b"><b>C</b><span>Yirmi beş tam yüzde üç yüz sekiz</span></button><button type="button" class="mfs-b"><b>D</b><span>Yüz yirmi beş tam binde sekiz</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Virgülden sonra üç basamak olduğundan kesir kısmı “binde” okunur: <span class="m">308</span> binde, yani “binde üç yüz sekiz”. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0155" data-t="0" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>7</span><span>8</span></span></span> kesrinin ondalık gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,78</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,87</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1,143</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,875</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">7 : 8</span> bölmesi yapılırsa <span class="m">0,875</span> bulunur. Bu bölme sonlanır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0156" data-t="0" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Aşağıdaki kesirlerden hangisinin ondalık gösterimi sonludur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>2</span><span>7</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>6</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3 : 8 = 0,375</span> bulunur ve bölme sonlanır. <span class="m"><span class="mfs-k"><span>1</span><span>3</span></span> = 0,<span class="mfs-ust">3</span>,</span> <span class="m"><span class="mfs-k"><span>5</span><span>6</span></span> = 0,8<span class="mfs-ust">3</span></span> ve <span class="m"><span class="mfs-k"><span>2</span><span>7</span></span> = 0,<span class="mfs-ust">285714</span></span> devirlidir. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0157" data-t="0" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m">3</span> pizza <span class="m">4</span> arkadaş arasında eşit paylaştırılıyor. Her arkadaşa düşen pizza miktarı hangi kesirle gösterilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>4</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>3</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>1</span><span>4</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">3</span> pizzanın <span class="m">4</span> kişiye eşit bölüşülmesi <span class="m">3 : 4</span> işlemidir ve bu işlemin sonucu <span class="m"><span class="mfs-k"><span>3</span><span>4</span></span></span> pizzadır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0158" data-t="0" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Aşağıdaki sayılardan hangisi <span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span> kesrine eşit DEĞİLDİR?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>60</span><span>100</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>6</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,06</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>3</span><span>5</span></span></span> <span class="m">= <span class="mfs-k"><span>6</span><span>10</span></span></span> <span class="m">= 0,6</span> <span class="m">= <span class="mfs-k"><span>60</span><span>100</span></span>'dür.</span> <span class="m">0,06 = <span class="mfs-k"><span>6</span><span>100</span></span></span> olduğundan eşit değildir. <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 2 <span>Kolay</span></h3>
+<section class="mfs-q" id="s6-0249" data-t="1" data-c="3">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">40,618</span> sayısındaki <span class="m">1</span> rakamı hangi basamaktadır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Birler</span></button><button type="button" class="mfs-b"><b>B</b><span>Binde birler</span></button><button type="button" class="mfs-b"><b>C</b><span>Onda birler</span></button><button type="button" class="mfs-b"><b>D</b><span>Yüzde birler</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Virgülden sonra sırasıyla onda birler (<span class="m">6),</span> yüzde birler (<span class="m">1)</span> ve binde birler (<span class="m">8)</span> basamakları gelir. <span class="m">1</span> yüzde birler basamağındadır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0250" data-t="1" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">207</span> tane <span class="m"><span class="mfs-k"><span>1</span><span>1000</span></span>'lik</span> parçanın toplamı hangi ondalık sayıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,207</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,27</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2,07</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,0207</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">207 × <span class="mfs-k"><span>1</span><span>1000</span></span> = <span class="mfs-k"><span>207</span><span>1000</span></span></span> olur ve <span class="m">0,207</span> yazılır. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0256" data-t="1" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">13 : 5</span> işleminin sonucu aşağıdakilerden hangisine eşittir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>13</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2<span class="mfs-k"><span>3</span><span>13</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3<span class="mfs-k"><span>2</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2<span class="mfs-k"><span>3</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">13 = 2 · 5 + 3</span> olduğundan <span class="m">13 : 5 = 2<span class="mfs-k"><span>3</span><span>5</span></span> = <span class="mfs-k"><span>13</span><span>5</span></span></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0257" data-t="1" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Bir bölme işleminin sonucu <span class="m">0,35'tir.</span> Bu işlem aşağıdakilerden hangisi olabilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">20 : 7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3 : 5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">7 : 20</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">35 : 10</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">7 : 20</span> <span class="m">= <span class="mfs-k"><span>7</span><span>20</span></span></span> <span class="m">= <span class="mfs-k"><span>35</span><span>100</span></span></span> <span class="m">= 0,35</span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0258" data-t="1" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Ayşe, <span class="m">5</span> metrelik bir kurdeleyi <span class="m">4</span> eş parçaya ayırıyor. Her parçanın uzunluğunu kesir ve ondalık olarak gösteren ifade hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>5</span></span></span> m, <span class="m">0,8</span> m</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>5</span><span>4</span></span></span> m, <span class="m">0,125</span> m</span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>4</span></span></span> m, <span class="m">1,4</span> m</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>4</span></span></span> m, <span class="m">1,25</span> m</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her parça <span class="m">5 : 4 = <span class="mfs-k"><span>5</span><span>4</span></span></span> metredir. <span class="m">5 : 4 = 1,25</span> olduğundan ondalık gösterim <span class="m">1,25</span> m'dir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0423" data-t="1" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Bir kalasın uzunluğu <span class="m uz">3 + 4 · <span class="mfs-k"><span>1</span><span>10</span></span> + 7 · <span class="mfs-k"><span>1</span><span>1000</span></span></span> metredir. Bu uzunluk kaç milimetredir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">340,7</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3047</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3407</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3470</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Uzunluk <span class="m">3,407</span> m'dir. <span class="m">1</span> m <span class="m">= 1000</span> mm olduğundan <span class="m">3407</span> mm eder. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0537" data-t="1" data-c="1">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Uzunluğu <span class="m">1475</span> mm olan bir masanın metre cinsinden uzunluğunun çözümlenmiş hâli hangisidir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m uz">1 · 1 + 4 · <span class="mfs-k"><span>1</span><span>100</span></span> + 7 · <span class="mfs-k"><span>1</span><span>1000</span></span> + 5 · <span class="mfs-k"><span>1</span><span>10000</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m uz">1 · 1 + 4 · <span class="mfs-k"><span>1</span><span>10</span></span> + 7 · <span class="mfs-k"><span>1</span><span>100</span></span> + 5 · <span class="mfs-k"><span>1</span><span>1000</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m uz">1 · <span class="mfs-k"><span>1</span><span>10</span></span> + 4 · <span class="mfs-k"><span>1</span><span>100</span></span> + 7 · <span class="mfs-k"><span>1</span><span>1000</span></span> + 5 · <span class="mfs-k"><span>1</span><span>10000</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m uz">1 · 10 + 4 · 1 + 7 · <span class="mfs-k"><span>1</span><span>10</span></span> + 5 · <span class="mfs-k"><span>1</span><span>100</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> m <span class="m">= 1000</span> mm olduğundan <span class="m">1475</span> mm <span class="m">= 1,475</span> m'dir. Bu sayı <span class="m">1</span> birlik, <span class="m">4</span> onda bir, <span class="m">7</span> yüzde bir ve <span class="m">5</span> binde birden oluşur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0633" data-t="1" data-c="2">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda dört koşucunun süreleri saniye olarak verilmiştir. Hangi koşucunun süresinde yüzde birler basamağındaki rakam asal sayıdır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Koşucu</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Süre (sn)</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">12,47</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">12,54</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">C</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">31,64</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">D</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">17,08</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span>B</span></button><button type="button" class="mfs-b"><b>B</b><span>C</span></button><button type="button" class="mfs-b"><b>C</b><span>A</span></button><button type="button" class="mfs-b"><b>D</b><span>D</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yüzde birler basamağı virgülden sonraki ikinci rakamdır: <span class="m">7,</span> <span class="m">4,</span> <span class="m">4</span> ve <span class="m">8.</span> Yalnız <span class="m">7</span> asaldır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0839" data-t="1" data-c="0">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">4,5</span> m uzunluğundaki bir telden, her birinin uzunluğu <span class="m"><span class="mfs-k"><span>5</span><span>2</span></span></span> cm olan parçalar kesiliyor. Tel artmadığına göre kaç parça elde edilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">180</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">1 125</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1,8</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">18</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">4,5</span> m <span class="m">= 450</span> cm'dir. <span class="m">450 ÷ <span class="mfs-k"><span>5</span><span>2</span></span></span> <span class="m">= 450 · <span class="mfs-k"><span>2</span><span>5</span></span></span> <span class="m">= 180</span> parça. <strong>Cevap: A</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 3 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0058" data-t="2" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m uz">3 · 10 + 4 · <span class="mfs-k"><span>1</span><span>10</span></span> + 7 · <span class="mfs-k"><span>1</span><span>1000</span></span></span> çözümlemesi hangi ondalık sayıya aittir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">30,407</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">34,7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30,47</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3,407</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Onlar <span class="m">3,</span> birler <span class="m">0,</span> onda birler <span class="m">4,</span> yüzde birler <span class="m">0,</span> binde birler <span class="m">7:</span> <span class="m">30,407.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0059" data-t="2" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m">0,45,</span> <span class="m">0,405,</span> <span class="m">0,5</span> ve <span class="m">0,054</span> sayıları büyükten küçüğe doğru sıralanırsa hangisi elde edilir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,5</span> <span class="m">&gt; 0,45</span> <span class="m">&gt; 0,405</span> <span class="m">&gt; 0,054</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,5</span> <span class="m">&gt; 0,405</span> <span class="m">&gt; 0,45</span> <span class="m">&gt; 0,054</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,054</span> <span class="m">&gt; 0,405</span> <span class="m">&gt; 0,45</span> <span class="m">&gt; 0,5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,45</span> <span class="m">&gt; 0,5</span> <span class="m">&gt; 0,405</span> <span class="m">&gt; 0,054</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Binde birlere göre yazalım: <span class="m">500, 450, 405, 54.</span> Sıralama <span class="m">0,5</span> <span class="m">&gt; 0,45</span> <span class="m">&gt; 0,405</span> <span class="m">&gt; 0,054.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0149" data-t="2" data-c="0">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m">5 + <span class="mfs-k"><span>3</span><span>100</span></span> + <span class="mfs-k"><span>9</span><span>1000</span></span></span> çözümlemesi hangi ondalık sayıya aittir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5,039</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">53,9</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5,0309</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5,39</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yüzde birler basamağı <span class="m">3,</span> binde birler basamağı <span class="m">9,</span> onda birler basamağı <span class="m">0</span> olur: <span class="m">5,039.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0150" data-t="2" data-c="1">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m">12,586</span> sayısında <span class="m">5</span> rakamının basamak değeri ile <span class="m">8</span> rakamının basamak değeri arasındaki fark kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,13</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,42</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,58</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,38</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5</span> onda birler basamağındadır, değeri <span class="m">0,5.</span> <span class="m">8</span> yüzde birler basamağındadır, değeri <span class="m">0,08.</span> Fark <span class="m">0,5 − 0,08 = 0,42'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0151" data-t="2" data-c="3">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Birler basamağında <span class="m">3,</span> onda birler basamağında <span class="m">0,</span> yüzde birler basamağında <span class="m">7,</span> binde birler basamağında <span class="m">4</span> bulunan ondalık sayı aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3,704</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3,47</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">30,74</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3,074</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Basamaklar sırasıyla yazılırsa <span class="m">3,074</span> elde edilir. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0152" data-t="2" data-c="2">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">0,7</span> sayısına kaç yüzde bir (<span class="m"><span class="mfs-k"><span>1</span><span>100</span></span>)</span> eklenirse <span class="m">0,95</span> sayısı elde edilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2,5</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">25</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">95</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">0,7 = 0,70</span> olduğundan <span class="m">0,95 − 0,70 = 0,25</span> fark vardır. <span class="m">0,25,</span> <span class="m">25</span> tane <span class="m"><span class="mfs-k"><span>1</span><span>100</span></span>'tür.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0159" data-t="2" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>5</span><span>6</span></span></span> kesrinin ondalık gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,83</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,<span class="mfs-ust">83</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,<span class="mfs-ust">8</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,8<span class="mfs-ust">3</span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5 : 6</span> bölmesinde <span class="m">0,8333…</span> bulunur; yalnızca <span class="m">3</span> rakamı tekrar eder. Bu <span class="m">0,8<span class="mfs-ust">3</span></span> biçiminde yazılır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0160" data-t="2" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span>, 0,38, <span class="mfs-k"><span>2</span><span>5</span></span>, <span class="mfs-k"><span>7</span><span>20</span></span></span> sayılarından en küçüğü hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>3</span><span>8</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>7</span><span>20</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,38</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Ondalık gösterimleri <span class="m">0,375;</span> <span class="m">0,38;</span> <span class="m">0,4</span> ve <span class="m">0,35'tir.</span> En küçüğü <span class="m">0,35 = <span class="mfs-k"><span>7</span><span>20</span></span>'dir.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0161" data-t="2" data-c="3">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s">Aşağıdaki kesirlerden hangisinin ondalık gösterimi <span class="m">0,<span class="mfs-ust">4</span>'tür?</span></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>4</span><span>11</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>2</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>4</span><span>90</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>4</span><span>9</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz">4 : 9 = 0,444… = 0,<span class="mfs-ust">4</span>'tür.</span> <span class="m"><span class="mfs-k"><span>2</span><span>5</span></span> = 0,4</span> sonludur; <span class="m"><span class="mfs-k"><span>4</span><span>11</span></span> = 0,<span class="mfs-ust">36</span></span> olur. <strong>Cevap: D</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 4 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0162" data-t="3" data-c="1">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">17</span> litre süt, <span class="m">4</span> eş şişeye boşluk kalmayacak biçimde dolduruluyor. Her şişede kaç litre süt vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">4,5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4,25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4,2</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">13,25</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">17 : 4 = 4,25</span> olduğundan her şişede <span class="m"><span class="mfs-k"><span>17</span><span>4</span></span> = 4<span class="mfs-k"><span>1</span><span>4</span></span> = 4,25</span> litre süt vardır. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0163" data-t="3" data-c="0">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Bir kesir çizgisi (örneğin <span class="m"><span class="mfs-k"><span><i>a</i></span><span><i>b</i></span></span></span> yazılışındaki çizgi) hangi işlemi gösterir?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span>Bölme</span></button><button type="button" class="mfs-b"><b>B</b><span>Çıkarma</span></button><button type="button" class="mfs-b"><b>C</b><span>Toplama</span></button><button type="button" class="mfs-b"><b>D</b><span>Çarpma</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span><i>a</i></span><span><i>b</i></span></span></span> kesri, <span class="m"><i>a</i></span> sayısının <span class="m"><i>b</i>'ye</span> bölünmesi anlamına gelir: <span class="m"><i>a</i> : <i>b</i>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0164" data-t="3" data-c="2">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>7</span><span>9</span></span></span> kesrinin ondalık gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,<span class="mfs-ust">97</span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,<span class="mfs-ust">79</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,<span class="mfs-ust">7</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>1</span><span>9</span></span> = 0,<span class="mfs-ust">1</span>,</span> <span class="m"><span class="mfs-k"><span>2</span><span>9</span></span> = 0,<span class="mfs-ust">2</span></span> örüntüsüne göre <span class="m"><span class="mfs-k"><span>7</span><span>9</span></span> = 0,<span class="mfs-ust">7</span></span> olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0168" data-t="3" data-c="3">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Hesap makinesinde <span class="m">13 : 6</span> işlemi yapıldığında <span class="m">2,1666…</span> sonucu görülüyor. <span class="m"><span class="mfs-k"><span>13</span><span>6</span></span></span> kesrinin ondalık gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">2,16</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2,<span class="mfs-ust">16</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">2,<span class="mfs-ust">6</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2,1<span class="mfs-ust">6</span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz"><span class="mfs-k"><span>13</span><span>6</span></span> = 13 : 6 = 2,1666…</span> olur. Yalnızca <span class="m">6</span> rakamı tekrar ettiği için <span class="m">2,1<span class="mfs-ust">6</span></span> yazılır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0251" data-t="3" data-c="2">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m">6,25</span> sayısında <span class="m">2</span> ile <span class="m">5</span> rakamlarının yerleri değiştirilirse sayı ne kadar artar?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,027</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,03</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,27</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2,7</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Yeni sayı <span class="m">6,52'dir.</span> <span class="m">6,52 − 6,25 = 0,27</span> artar. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0252" data-t="3" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">8,075</span> <span class="m uz">= 8 + 7 · <span class="mfs-k"><span>1</span><span>□</span></span> + 5 · <span class="mfs-k"><span>1</span><span>□</span></span></span> eşitliğinde kutulara sırasıyla hangi sayılar yazılmalıdır?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10</span> ve <span class="m">1000</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">10</span> ve <span class="m">100</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1000</span> ve <span class="m">100</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">100</span> ve <span class="m">1000</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">8,075</span> sayısında onda birler basamağı <span class="m">0'dır.</span> <span class="m">7</span> yüzde birler basamağında (<span class="m"><span class="mfs-k"><span>1</span><span>100</span></span>),</span> <span class="m">5</span> binde birler basamağındadır (<span class="m"><span class="mfs-k"><span>1</span><span>1000</span></span>).</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0253" data-t="3" data-c="2">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s">Bir ondalık sayıda onda birler basamağındaki rakam <span class="m">2</span> artırılıyor, yüzde birler basamağındaki rakam <span class="m">3</span> azaltılıyor. Sayı toplam ne kadar artmıştır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,1</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,197</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,17</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,23</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Onda birler <span class="m">2</span> artınca <span class="m">0,2</span> artar. Yüzde birler <span class="m">3</span> azalınca <span class="m">0,03</span> azalır. Toplam değişim <span class="m">0,2 − 0,03 = 0,17</span> artıştır. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0259" data-t="3" data-c="3">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Tabloda dört kesrin, en çok <span class="m">7</span> basamak gösteren bir hesap makinesindeki sonuçları verilmiştir. Bu kesirlerden kaçının ondalık gösterimi devirlidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kesir</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Ekran</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">9/40</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">0,225</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5/12</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">0,4166667</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">7/15</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">0,4666667</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">11/25</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">0,44</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">1</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>9</span><span>40</span></span> = 0,225</span> ve <span class="m"><span class="mfs-k"><span>11</span><span>25</span></span> = 0,44</span> sonludur. <span class="m"><span class="mfs-k"><span>5</span><span>12</span></span> = 0,41<span class="mfs-ust">6</span></span> ve <span class="m"><span class="mfs-k"><span>7</span><span>15</span></span> = 0,4<span class="mfs-ust">6</span></span> devirlidir; ekrandaki son <span class="m">7</span> yuvarlanmıştır. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0254" data-t="3" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">0,</span> <span class="m">2,</span> <span class="m">5</span> ve <span class="m">9</span> rakamlarının her biri bir kez kullanılarak virgülden sonra üç basamaklı bir ondalık sayı yazılacaktır. Birler basamağı <span class="m">0</span> olmayacağına göre yazılabilecek en küçük sayı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,259</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2,059</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9,520</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2,590</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Birler basamağı <span class="m">0</span> olamayacağından en küçük rakam olan <span class="m">2</span> birler basamağına yazılır. Kalan <span class="m">0,</span> <span class="m">5,</span> <span class="m">9</span> küçükten büyüğe sıralanır: <span class="m">2,059.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 5 <span>Orta</span></h3>
+<section class="mfs-q" id="s6-0260" data-t="4" data-c="2">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">0,1272727…</span> biçiminde sonsuza kadar devam eden sayının devirli gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,<span class="mfs-ust">127</span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,12<span class="mfs-ust">7</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,1<span class="mfs-ust">27</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,<span class="mfs-ust">12</span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">1</span> yalnız bir kez yazılır, sonra <span class="m">27</span> tekrar eder. Devir <span class="m">27'dir:</span> <span class="m">0,1<span class="mfs-ust">27</span>.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0261" data-t="4" data-c="3">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s">Ela, hesap makinesinde <span class="m">5 : 9</span> işlemini yapıp ekranda <span class="m">0,5555556</span> görüyor. <span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span> sayısı ile ekrandaki sayı için aşağıdakilerden hangisi doğrudur?</div>
+<div class="mfs-o uzun"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span>,</span> ekrandaki sayıya eşittir.</span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span>'un</span> ondalık gösterimi <span class="m">0,<span class="mfs-ust">56</span>'dır.</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span>,</span> ekrandaki sayıdan büyüktür.</span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>9</span></span>,</span> ekrandaki sayıdan küçüktür.</span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m uz"><span class="mfs-k"><span>5</span><span>9</span></span> = 0,<span class="mfs-ust">5</span> = 0,5555555…</span> sayısıdır. Ekran son basamakta yuvarlanmıştır ve <span class="m">0,5555556</span> bundan büyüktür; yani <span class="m"><span class="mfs-k"><span>5</span><span>9</span></span></span> ekrandaki sayıdan küçüktür. <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0262" data-t="4" data-c="3">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>1</span><span>11</span></span> = 0,<span class="mfs-ust">09</span>,</span> <span class="m"><span class="mfs-k"><span>2</span><span>11</span></span> = 0,<span class="mfs-ust">18</span>,</span> <span class="m"><span class="mfs-k"><span>3</span><span>11</span></span> = 0,<span class="mfs-ust">27</span></span> ve <span class="m"><span class="mfs-k"><span>4</span><span>11</span></span> = 0,<span class="mfs-ust">36</span></span> olduğuna göre <span class="m"><span class="mfs-k"><span>8</span><span>11</span></span></span> kesrinin ondalık gösterimi aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,<span class="mfs-ust">89</span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,<span class="mfs-ust">63</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,<span class="mfs-ust">80</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,<span class="mfs-ust">72</span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Her adımda devir <span class="m">9</span> artıyor: pay <span class="m"><i>n</i></span> ise devir <span class="m"><i>n</i> × 9</span> olur. <span class="m">8 × 9 = 72</span> olduğundan <span class="m"><span class="mfs-k"><span>8</span><span>11</span></span> = 0,<span class="mfs-ust">72</span>.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0424" data-t="4" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s">Üç öğrenci aynı bulmacayı <span class="m">12,</span> <span class="m">14</span> ve <span class="m">15</span> dakikada çözmüştür. Sürelerin aritmetik ortalamasının ondalık gösterimi hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">13,<span class="mfs-ust">2</span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">14</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">13,<span class="mfs-ust">6</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">13,6</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Toplam <span class="m">41'dir.</span> <span class="m">41 : 3</span> <span class="m">= 13,666…</span> <span class="m">= 13,<span class="mfs-ust">6</span></span> dakika. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0643" data-t="4" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s">Aşağıdaki bölme işlemlerinden hangisinin sonucu devirli ondalık gösterimdir ve devreden rakamı bir asal sayıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">7 : 9</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7 : 4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4 : 9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">2 : 3</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">7 : 9 = 0,<span class="mfs-ust">7</span></span> olur; devreden <span class="m">7</span> asaldır. <span class="m">4 : 9</span> ve <span class="m">2 : 3'te</span> devreden rakam asal değildir, <span class="m">7 : 4</span> ise devirli değildir. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0538" data-t="4" data-c="1">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s">Tablodaki bölme işlemlerinin sonuçlarından bir veri grubu oluşturuluyor. Bu veri grubunun açıklığının ondalık gösterimi hangisidir?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 110"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Kart</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">İşlem</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">K</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">17 : 6</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">L</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">8 : 3</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">M</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">23 : 9</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">N</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">14 : 5</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,3</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,2<span class="mfs-ust">7</span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,1<span class="mfs-ust">6</span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,<span class="mfs-ust">27</span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En büyük sonuç <span class="m">17 : 6 = 2,8<span class="mfs-ust">3</span>,</span> en küçük <span class="m">23 : 9 = 2,<span class="mfs-ust">5</span>'tir.</span> Fark <span class="m uz"><span class="mfs-k"><span>17</span><span>6</span></span> − <span class="mfs-k"><span>23</span><span>9</span></span> = <span class="mfs-k"><span>5</span><span>18</span></span> = 0,2<span class="mfs-ust">7</span></span> olur. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0848" data-t="4" data-c="0">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m uz">5 + A · <span class="mfs-k"><span>1</span><span>10</span></span> + 3 · <span class="mfs-k"><span>1</span><span>100</span></span></span> biçiminde çözümlenen ondalık gösterimde <span class="m">A</span> bir rakamdır. Virgül kaldırılınca oluşan üç basamaklı sayı <span class="m">9</span> ile kalansız bölünebildiğine göre bu ondalık gösterim aşağıdakilerden hangisidir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5,13</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5,31</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5,93</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5,43</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sayı <span class="m">5,A3</span> biçimindedir. <span class="m">5 + A + 3</span> toplamı <span class="m">9'un</span> katı olmalıdır; <span class="m">A = 1</span> olur. Gösterim <span class="m">5,13'tür</span> ve <span class="m">513 = 9 · 57'dir.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0644" data-t="4" data-c="0">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s">Beş paketin her biri <span class="m">3</span> kg'den ağırdır. Tabloda paketlerin <span class="m">3</span> kg'yi aşan kısımları çözümlenmiş olarak verilmiştir. Paket kütlelerinin (kg) ortancası kaçtır?</div>
+<div class="mfs-f"><svg class="mfs-m" style="max-width:420px" viewBox="0 0 290 130"><rect x="5" y="5" width="280" height="20" fill="var(--metin2)" fill-opacity=".3" stroke="none"/><line x1="5" y1="5" x2="285" y2="5" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="25" x2="285" y2="25" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="45" x2="285" y2="45" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="65" x2="285" y2="65" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="85" x2="285" y2="85" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="105" x2="285" y2="105" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="125" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="5" y1="5" x2="5" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="145" y1="5" x2="145" y2="125" stroke="var(--baslik)" stroke-width="1"/><line x1="285" y1="5" x2="285" y2="125" stroke="var(--baslik)" stroke-width="1"/><text x="75" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">Paket</text><text x="215" y="19" font-size="11" text-anchor="middle" fill="var(--baslik)" font-weight="bold">3 kg'den fazlası</text><text x="75" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">A</text><text x="215" y="39" font-size="11" text-anchor="middle" fill="var(--baslik)">2 onda bir + 5 binde bir</text><text x="75" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">B</text><text x="215" y="59" font-size="11" text-anchor="middle" fill="var(--baslik)">5 onda bir</text><text x="75" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">C</text><text x="215" y="79" font-size="11" text-anchor="middle" fill="var(--baslik)">2 yüzde bir + 5 binde bir</text><text x="75" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">D</text><text x="215" y="99" font-size="11" text-anchor="middle" fill="var(--baslik)">2 onda bir + 5 yüzde bir</text><text x="75" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">E</text><text x="215" y="119" font-size="11" text-anchor="middle" fill="var(--baslik)">5 yüzde bir + 2 binde bir</text></svg></div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">3,205</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3,25</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">3,052</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">3,025</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Kütleler <span class="m">3,205;</span> <span class="m">3,5;</span> <span class="m">3,025;</span> <span class="m">3,25;</span> <span class="m">3,052'dir.</span> Sıralanınca üçüncü değer <span class="m">3,205</span> olur. <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0060" data-t="4" data-c="2">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">2, 4</span> ve <span class="m">7</span> rakamları birer kez kullanılarak virgülden sonra iki basamaklı ondalık sayılar yazılıyor. En büyük sayı ile en küçük sayının farkı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5,25</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4,05</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4,95</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5,05</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>En büyük <span class="m">7,42,</span> en küçük <span class="m">2,47.</span> Fark <span class="m">7,42 − 2,47 = 4,95.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<h3 class="mfs-h">Test 6 <span>Zor</span></h3>
+<section class="mfs-q" id="s6-0153" data-t="5" data-c="0">
+<p class="mfs-n">Soru 1</p>
+<div class="mfs-s"><span class="m">0,35</span> sayısında <span class="m">5</span> rakamının basamak değeri, <span class="m">3</span> rakamının basamak değerinin kaçta kaçıdır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m"><span class="mfs-k"><span>1</span><span>6</span></span></span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m"><span class="mfs-k"><span>1</span><span>10</span></span></span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m"><span class="mfs-k"><span>1</span><span>5</span></span></span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m"><span class="mfs-k"><span>5</span><span>3</span></span></span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">5'in</span> basamak değeri <span class="m">0,05,</span> <span class="m">3'ün</span> basamak değeri <span class="m">0,3'tür.</span> <span class="m"><span class="mfs-k"><span>0,05</span><span>0,3</span></span> = <span class="mfs-k"><span>5</span><span>30</span></span> = <span class="mfs-k"><span>1</span><span>6</span></span>.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0154" data-t="5" data-c="2">
+<p class="mfs-n">Soru 2</p>
+<div class="mfs-s"><span class="m"><i>a</i> = 3 + <span class="mfs-k"><span>4</span><span>10</span></span> + <span class="mfs-k"><span>5</span><span>1000</span></span></span> ve <span class="m"><i>b</i> = 3,45</span> sayıları veriliyor. <span class="m"><i>b</i> − <i>a</i></span> farkı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">0,4</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">0,05</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">0,045</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0,405</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><i>a</i> = 3,405'tir</span> (<span class="m"><span class="mfs-k"><span>4</span><span>10</span></span></span> onda birler, <span class="m"><span class="mfs-k"><span>5</span><span>1000</span></span></span> binde birler basamağıdır). <span class="m uz">3,450 − 3,405 = 0,045.</span> <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0165" data-t="5" data-c="1">
+<p class="mfs-n">Soru 3</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>5</span><span>11</span></span></span> kesrinin ondalık gösterimi <span class="m">0,<span class="mfs-ust">45</span>'tir.</span> Virgülden sonraki <span class="m">21.</span> basamakta hangi rakam vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Rakamlar <span class="m">4, 5, 4, 5, …</span> biçiminde tekrar eder. Tek sıradaki basamaklarda <span class="m">4,</span> çift sıradakilerde <span class="m">5</span> vardır. <span class="m">21</span> tek olduğundan rakam <span class="m">4'tür.</span> <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0166" data-t="5" data-c="2">
+<p class="mfs-n">Soru 4</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span><i>a</i></span><span>12</span></span></span> kesrinin ondalık gösterimi sonlu olacaksa <span class="m"><i>a</i></span> aşağıdakilerden hangisi olabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">11</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">9</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m"><span class="mfs-k"><span>9</span><span>12</span></span> = <span class="mfs-k"><span>3</span><span>4</span></span> = 0,75</span> sonludur. <span class="m"><span class="mfs-k"><span>5</span><span>12</span></span>, <span class="mfs-k"><span>7</span><span>12</span></span>, <span class="mfs-k"><span>11</span><span>12</span></span></span> sadeleşmez ve paydalarında <span class="m">3</span> çarpanı kaldığı için devirli olur. <strong>Cevap: C</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0167" data-t="5" data-c="0">
+<p class="mfs-n">Soru 5</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>4</span><span>15</span></span></span> kesrinin ondalık gösterimi <span class="m">0,2<span class="mfs-ust">6</span>'dır.</span> Virgülden sonraki <span class="m">30.</span> basamakta hangi rakam vardır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">2</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">4</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">0</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>İlk basamak <span class="m">2'dir;</span> sonraki bütün basamaklar <span class="m">6'dır.</span> <span class="m">30.</span> basamak <span class="m">2'den</span> sonra geldiğinden rakam <span class="m">6'dır.</span> <strong>Cevap: A</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0255" data-t="5" data-c="3">
+<p class="mfs-n">Soru 6</p>
+<div class="mfs-s"><span class="m">2,</span> <span class="m">4,</span> <span class="m">5</span> ve <span class="m">8</span> rakamlarının her biri bir kez kullanılarak virgülden önce iki, virgülden sonra iki basamaklı ondalık sayılar yazılıyor. Sayı <span class="m">40</span> ile <span class="m">50</span> arasında ve yüzde birler basamağındaki rakam <span class="m">5</span> ise, bu koşulu sağlayan en büyük sayı ile en küçük sayının farkı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">6,6</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">5,94</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">6</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">5,4</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Sayı <span class="m">40</span> ile <span class="m">50</span> arasındaysa onlar basamağı <span class="m">4,</span> yüzde birler basamağı <span class="m">5'tir.</span> Kalan <span class="m">2</span> ve <span class="m">8</span> birler ile onda birlere yazılır: en büyük <span class="m">48,25,</span> en küçük <span class="m">42,85.</span> Fark <span class="m">5,4.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0263" data-t="5" data-c="3">
+<p class="mfs-n">Soru 7</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span>3</span><span>11</span></span></span> kesrinin ondalık gösterimi <span class="m">0,<span class="mfs-ust">27</span>'dir.</span> Bu gösterimde virgülden sonraki ilk <span class="m">50</span> basamakta yazan rakamların toplamı kaçtır?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">450</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">7</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">216</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">225</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div>Devir iki basamaklıdır, <span class="m">50</span> basamakta <span class="m">25</span> tekrar vardır. Bir tekrarda rakam toplamı <span class="m">2 + 7 = 9</span> olduğundan toplam <span class="m">25 × 9 = 225.</span> <strong>Cevap: D</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0425" data-t="5" data-c="1">
+<p class="mfs-n">Soru 8</p>
+<div class="mfs-s"><span class="m"><span class="mfs-k"><span><span class="mfs-ust">5A</span></span><span>6</span></span></span> kesrinde pay iki basamaklı bir sayıdır. Bu kesrin ondalık gösteriminde devreden rakam olmaması için <span class="m">A</span> yerine kaç farklı rakam yazılabilir?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">10</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">3</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">5</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">1</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">6 = 2 · 3;</span> <span class="m">2'ye</span> bölme sonlu biter, <span class="m">3</span> çarpanı payla sadeleşmelidir. <span class="m">3'ün</span> katları <span class="m">51,</span> <span class="m">54,</span> <span class="m">57:</span> <span class="m">3</span> rakam. <strong>Cevap: B</strong></div></details>
+</section>
+<section class="mfs-q" id="s6-0651" data-t="5" data-c="1">
+<p class="mfs-n">Soru 9</p>
+<div class="mfs-s"><span class="m">13 : 11</span> işleminin sonucu ondalık gösterimle yazılıyor. Virgülden sonraki ilk kaç rakamın toplamı tam <span class="m">100</span> olur?</div>
+<div class="mfs-o kisa"><button type="button" class="mfs-b"><b>A</b><span><span class="m">12</span></span></button><button type="button" class="mfs-b"><b>B</b><span><span class="m">23</span></span></button><button type="button" class="mfs-b"><b>C</b><span><span class="m">22</span></span></button><button type="button" class="mfs-b"><b>D</b><span><span class="m">11</span></span></button></div>
+<p class="mfs-d" role="status"></p>
+<details class="mfs-c"><summary>Çözümü göster</summary><div><span class="m">13 : 11 = 1,<span class="mfs-ust">18</span>'dir.</span> Her <span class="m">18</span> çiftinin toplamı <span class="m">9'dur;</span> <span class="m">11</span> çift <span class="m">99</span> eder. Sıradaki <span class="m">1</span> ile <span class="m">100</span> olur: <span class="m">22 + 1 = 23</span> rakam. <strong>Cevap: B</strong></div></details>
+</section>
+
+<div class="mfs-alt"><button type="button" class="mfs-dg" data-is="geri">Önceki</button><button type="button" class="mfs-dg ana" data-is="ileri">Sonraki soru</button></div>
+<div class="mfs-r" hidden></div>
+</div>
+<div class="mfs-l"><button type="button" data-is="liste">54 soruyu birden listele</button></div>
+</div>
+<script>
+(function(){
+var K=document.getElementById('mfs');if(!K){return;}
+var AD='mf-soru-'+K.getAttribute('data-ad'),ZOR=K.getAttribute('data-zor').split(','),N=K.querySelectorAll('.mfs-q').length;
+var S=[].slice.call(K.querySelectorAll('.mfs-q')),T=ZOR.map(function(_,t){return S.filter(function(s){return +s.getAttribute('data-t')===t;});});
+var ts=K.querySelector('.mfs-ts'),no=K.querySelector('.mfs-no'),alt=K.querySelector('.mfs-alt'),r=K.querySelector('.mfs-r'),kart=K.querySelector('.mfs-kart');
+var geri=alt.children[0],ileri=alt.children[1],liste=K.querySelector('.mfs-l button');
+// d.c[id] = basılan şıklar sırayla ; ilk basılan sonucu belirler
+var d={t:0,k:0,c:{}},tekrar=null;
+try{var e=JSON.parse(localStorage.getItem(AD));if(e&&e.c&&T[e.t]){d={t:e.t,k:Math.min(Math.max(e.k|0,0),T[e.t].length-1),c:e.c};}}catch(x){}
+function yaz(){try{localStorage.setItem(AD,JSON.stringify(d));}catch(x){}}
+function dogru(s){return +s.getAttribute('data-c');}
+function son(s){var c=d.c[s.id];return c&&c.length?(c[0]===dogru(s)?'d':'y'):'';}
+function bitti(s){return (d.c[s.id]||[]).indexOf(dogru(s))>=0;}
+function say(t,x){return T[t].filter(function(s){return x?son(s)===x:son(s);}).length;}
+ts.style.gridTemplateColumns='repeat('+(ZOR.length<6?ZOR.length:Math.ceil(ZOR.length/2))+',minmax(0,1fr))';
+ZOR.forEach(function(z,t){var b=document.createElement('button');b.type='button';b.innerHTML='Test '+(t+1)+'<small>'+z+'</small><em><u></u></em>';
+  b.onclick=function(){tekrar=null;d.t=t;var i=0;while(i<T[t].length-1&&son(T[t][i])){i++;}d.k=say(t)===T[t].length?0:i;goster(say(t)===T[t].length);};ts.appendChild(b);});
+T.reduce(function(a,b){return b.length>a.length?b:a;}).forEach(function(_,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span>'+(i+1)+'</span>';b.onclick=function(){d.k=i;goster();};no.appendChild(b);});
+function boya(s){var c=d.c[s.id]||[],m=s.querySelector('.mfs-d'),z=dogru(s);
+  [].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.classList.toggle('d',i===z&&c.indexOf(i)>=0);b.classList.toggle('y',i!==z&&c.indexOf(i)>=0);});
+  m.className='mfs-d'+(c.length?(bitti(s)?' d':' y'):'');
+  m.textContent=!c.length?'':c[0]===z?'Doğru!':bitti(s)?'Bu kez doğru buldun.':'Olmadı. Bir daha dene ya da çözümü aç.';}
+function serit(){[].forEach.call(ts.children,function(b,t){b.setAttribute('aria-pressed',t===d.t);b.querySelector('u').style.width=say(t)*100/T[t].length+'%';});
+  [].forEach.call(no.children,function(b,i){var s=T[d.t][i];b.hidden=!s;if(!s){return;}var x=son(s);b.className=x;b.disabled=!!tekrar&&tekrar.indexOf(i)<0;
+    b.setAttribute('aria-label',(i+1)+'. soru'+(x==='d'?', doğru':x==='y'?', yanlış':''));if(i===d.k&&r.hidden){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});}
+function sira(){return tekrar||T[d.t].map(function(_,i){return i;});}
+function dugme(){var q=sira(),i=q.indexOf(d.k);geri.disabled=i<=0;ileri.textContent=i===q.length-1?'Sonucu gör':son(T[d.t][d.k])?'Sonraki soru':'Boş bırak, geç';ileri.className='mfs-dg'+(son(T[d.t][d.k])?' ana':'');}
+function goster(sonuc){S.forEach(function(s){s.classList.remove('acik');});r.hidden=!sonuc;alt.hidden=!!sonuc;
+  if(sonuc){bitir();}else{T[d.t][d.k].classList.add('acik');dugme();}
+  serit();yaz();
+  if(kart.getBoundingClientRect().top<0){kart.scrollIntoView({block:'start'});}}
+function bitir(){var n=T[d.t].length,g=say(d.t,'d'),y=[],bos=[];T[d.t].forEach(function(s,i){if(son(s)==='y'){y.push(i);}if(!son(s)){bos.push(i);}});
+  r.innerHTML='<p><b>Test '+(d.t+1)+' sonucu</b></p><p class="mfs-p">'+g+'<small> / '+n+'</small></p><p>'+g+' doğru, '+y.length+' yanlış'+(bos.length?', '+bos.length+' boş':'')+'</p>';
+  function ek(ad,ana,f){var b=document.createElement('button');b.type='button';b.className='mfs-dg'+(ana?' ana':'');b.textContent=ad;b.onclick=f;r.appendChild(b);}
+  var a=true;
+  if(bos.length){ek('Boşları çöz',a,function(){tekrar=bos;d.k=bos[0];goster();});a=false;}
+  if(y.length){ek('Yanlışlarımı tekrar çöz',a,function(){y.forEach(function(i){sil(T[d.t][i]);});tekrar=y;d.k=y[0];goster();});a=false;}
+  if(d.t<T.length-1){ek('Test '+(d.t+2)+'’'+['ye','e','e','e','ya','ye'][d.t]+' geç',a,function(){ts.children[d.t+1].click();});}
+  ek('Testi baştan çöz',false,function(){T[d.t].forEach(sil);tekrar=null;d.k=0;goster();});}
+function sil(s){delete d.c[s.id];s.querySelector('details').open=false;boya(s);}
+S.forEach(function(s){boya(s);[].forEach.call(s.querySelectorAll('.mfs-b'),function(b,i){b.onclick=function(){if(bitti(s)){return;}var c=d.c[s.id]=d.c[s.id]||[];if(c.indexOf(i)<0){c.push(i);}boya(s);serit();dugme();yaz();};});});
+geri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i>0){d.k=q[i-1];goster();}};
+ileri.onclick=function(){var q=sira(),i=q.indexOf(d.k);if(i<q.length-1){d.k=q[i+1];goster();}else{tekrar=null;goster(true);}};
+liste.onclick=function(){var tek=K.classList.toggle('tek');liste.textContent=tek?N+' soruyu birden listele':'Tek tek çözmeye dön';if(tek){goster();}K.scrollIntoView({block:'start'});};
+K.classList.add('js','tek');goster(say(d.t)===T[d.t].length);
+})();
+</script>
+
+<p>Konuyu baştan çalışmak istersen <a href="https://www.mustafaktoriyel.com/2026/12/6-sinif-kesirler-ve-ondalik-gosterim.html">kesirler ve ondalık gösterim konu anlatımına</a>, diğer konular için <a href="https://www.mustafaktoriyel.com/p/6-sinif-matematik.html">6. Sınıf Matematik</a> sayfasına bak. Her gün 5 yeni soru çözmek istersen <a href="https://odak.mustafaktoriyel.com/">MF Odak</a> uygulamasındaki Matematiğin İzinde bölümü bunun için.</p>
