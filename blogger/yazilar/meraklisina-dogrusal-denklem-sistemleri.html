@@ -1,0 +1,39 @@
+<p style="text-align:center"><a href="https://pdf.mustafaktoriyel.com/k/meraklisina-dogrusal-denklem-sistemleri-konu-ozeti/"><img src="https://pdf.mustafaktoriyel.com/gorsel/meraklisina-dogrusal-denklem-sistemleri.jpg" alt="Doğrusal Denklem Sistemleri konu özeti ve 20 soruluk test" width="1200" height="630" style="width:100%;max-width:720px;height:auto;border-radius:16px" /></a></p>
+<p>Birkaç denklemi aynı anda sağlayan sayıları bulmak, mühendislikten ekonomiye her yerde karşına çıkar. Bu yazıda üç yol var: Gauss yok etme, ters matris ve Cramer kuralı.</p>
+<div class="mf-pdf" data-pdf="meraklisina-dogrusal-denklem-sistemleri-konu-ozeti"></div>
+<div class="mf-pdf" data-pdf="meraklisina-dogrusal-denklem-sistemleri-test"></div>
+
+<h2>Kaç çözüm olabilir?</h2>
+<p style="text-align:center"><img src="https://pdf.mustafaktoriyel.com/gorsel/meraklisina-dogrusal-denklem-sistemleri-1.png" alt="İki doğru kesişirse tek çözüm, paralelse çözüm yok, çakışıksa sonsuz çözüm" width="1776" height="546" loading="lazy" style="width:100%;max-width:592px;height:auto;border-radius:12px" /></p>
+<p>İki bilinmeyenli her denklem bir doğrudur. Doğrular kesişirse <strong>tek</strong> çözüm vardır. Paralelse çözüm <strong>yoktur</strong>, üst üsteyse <strong>sonsuz</strong> çözüm vardır. Başka olasılık yoktur.</p>
+
+<h2>Gauss yok etme yöntemi</h2>
+<p style="text-align:center"><img src="https://pdf.mustafaktoriyel.com/gorsel/meraklisina-dogrusal-denklem-sistemleri-2.png" alt="Üç denklemli sistemin satır işlemleriyle merdiven biçimine getirilmesi" width="1776" height="504" loading="lazy" style="width:100%;max-width:592px;height:auto;border-radius:12px" /></p>
+<p>Katsayıları ve sabitleri bir tabloya yaz. Satır işlemleriyle köşegenin altını sıfırla. Son satırdan başlayıp yukarı doğru çöz. Büyük sistemlerde bilgisayarlar da bu yolu kullanır.</p>
+
+<h2>Cramer kuralı</h2>
+<div style="background:var(--mavi-z,#fcf1f3);border-radius:12px;padding:10px 14px;margin:1em 0;text-align:center;font-weight:700;line-height:2.5">x = <span style="white-space:nowrap"><span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.25;font-size:.88em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">Dx</span><span style="display:block;padding:0 3px">D</span></span>,</span> &nbsp; y = <span style="white-space:nowrap"><span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.25;font-size:.88em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">Dy</span><span style="display:block;padding:0 3px">D</span></span></span></div>
+<p>D, katsayıların determinantıdır. Dx’i bulmak için x’in sütununa sabitleri yaz. D = 0 ise bu kural kullanılamaz.</p>
+
+<h2>Çözümlü örnekler</h2>
+
+<h3>Örnek 1</h3>
+<p><strong>Soru:</strong> <span style="display:inline-grid;vertical-align:middle;border-left:1.6px solid;border-radius:.5em 0 0 .5em;padding:1px .5em;line-height:1.45;margin:0 2px"><span>3x + 2y = 12</span><span>x − y = −1</span></span> sisteminde x ve y kaçtır?</p><p><strong>Çözüm:</strong> D = <span style="display:inline-grid;grid-template-columns:repeat(2,auto);column-gap:.75em;vertical-align:middle;border-left:1.6px solid;border-right:1.6px solid;padding:1px .45em;line-height:1.35;text-align:center;margin:0 2px"><span>3</span><span>2</span><span>1</span><span>−1</span></span> = −5, Dx = <span style="display:inline-grid;grid-template-columns:repeat(2,auto);column-gap:.75em;vertical-align:middle;border-left:1.6px solid;border-right:1.6px solid;padding:1px .45em;line-height:1.35;text-align:center;margin:0 2px"><span>12</span><span>2</span><span>−1</span><span>−1</span></span> = −10, Dy = <span style="display:inline-grid;grid-template-columns:repeat(2,auto);column-gap:.75em;vertical-align:middle;border-left:1.6px solid;border-right:1.6px solid;padding:1px .45em;line-height:1.35;text-align:center;margin:0 2px"><span>3</span><span>12</span><span>1</span><span>−1</span></span> = −15.</p><p><strong>Sonuç:</strong> x = 2, y = 3</p>
+
+<h3>Örnek 2</h3>
+<p><strong>Soru:</strong> <span style="display:inline-grid;vertical-align:middle;border-left:1.6px solid;border-radius:.5em 0 0 .5em;padding:1px .5em;line-height:1.45;margin:0 2px"><span>x + y + z = 6</span><span>x + 2y − z = 2</span><span>2x − y + z = 3</span></span> sisteminde z kaçtır?</p><p><strong>Çözüm:</strong> 2. − 1.: y − 2z = −4. 3. − 2 · 1.: −3y − z = −9. İlkinin 3 katını ikinciye ekle: −7z = −21.</p><p><strong>Sonuç:</strong> z = 3 (x = 1, y = 2)</p>
+
+<h3>Örnek 3</h3>
+<p><strong>Soru:</strong> <span style="display:inline-grid;vertical-align:middle;border-left:1.6px solid;border-radius:.5em 0 0 .5em;padding:1px .5em;line-height:1.45;margin:0 2px"><span>2x + 6y = 5</span><span>x + ky = 4</span></span> sisteminin çözümü yoksa k kaçtır?</p><p><strong>Çözüm:</strong> <span style="white-space:nowrap"><span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.25;font-size:.88em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">2</span><span style="display:block;padding:0 3px">1</span></span></span> = <span style="white-space:nowrap"><span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.25;font-size:.88em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">6</span><span style="display:block;padding:0 3px">k</span></span></span> ≠ <span style="white-space:nowrap"><span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.25;font-size:.88em;margin:0 2px"><span style="display:block;border-bottom:1.5px solid currentColor;padding:0 3px">5</span><span style="display:block;padding:0 3px">4</span></span></span> olmalı.</p><p><strong>Sonuç:</strong> k = 3</p>
+
+<h2>Nerede karşına çıkar?</h2>
+<p>%10 ve %40’lık iki tuzlu sudan %20’lik 30 litre karışım yapmak istiyorsun. x + y = 30 ve 0,1x + 0,4y = 6 sistemini çözünce 20 litre ve 10 litre çıkar. Kimyada tepkime denkleştirmek de aynı iştir.</p>
+
+<h2>Sık yapılan hatalar</h2>
+<ul><li>Satır işlemini sabit terime uygulamayı unutmak.</li><li>D = 0 görünce hemen “çözüm yok” demek; sonsuz çözüm de olabilir.</li><li>Cramer kuralında sabitleri yanlış sütuna yazmak.</li></ul>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Hangi yöntemi seçmeliyim?</h3>
+<p>İki bilinmeyende yok etme ya da Cramer kısadır. Üç ve daha çok bilinmeyende Gauss daha az işlem ister. Sağ taraf sık değişiyorsa ters matrisi bir kez bulmak kazançlıdır.</p>
+<p>Önceki konu: <a href="https://www.mustafaktoriyel.com/2026/12/determinant.html">Determinant</a>. Diğer konular için <a href="https://www.mustafaktoriyel.com/p/meraklisina.html">Meraklısına Matematik</a> sayfasına bakabilirsin.</p>
