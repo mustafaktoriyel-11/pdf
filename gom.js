@@ -179,8 +179,8 @@
   var YENI_SAYI=8;
   function anaSayfa(){
     var y=location.pathname;if(y!=='/'&&y!=='')return false;
-    var q=location.search.replace(/^\?/,'').split('&').filter(function(x){return x&&!/^m=/.test(x);});
-    return !q.length;
+    /* Instagram, reklam gibi yerlerin eklediği izleme parametreleri (fbclid, igsh, utm…) ana sayfayı değiştirmez. */
+    return !/[?&](q|updated-max|updated-min|max-results|start|label)=/.test(location.search);
   }
   function yeniKutular(liste,suz,sayi){
     var K={},sira=[],gor={};

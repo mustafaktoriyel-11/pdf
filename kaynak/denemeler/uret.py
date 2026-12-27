@@ -30,7 +30,7 @@ for n in NN:
 </ul>
 {b}
 <h2>Sırada ne var?</h2>
-<p>Netini aldıysan <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a> sayfasında puanını gör. Diğer denemeler: {dig}. Hepsi <a href="{S}{HEP}">AYT Matematik Denemeleri</a> sayfasında.</p>
+<p>Netini aldıysan <a href="{S}/p/yks-puan-hesaplama.html">YKS Puan Simülatörü</a> sayfasında puanını gör. Diğer denemeler: {dig}. Hepsi <a href="{S}{HEP}">AYT Matematik Denemeleri</a> sayfasında.</p>
 '''
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/ayt-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(n,len(o)//1024,'KB',len(k),'konu')
 import subprocess; subprocess.check_call([sys.executable,K+'/liste_sayfasi.py',KOK+'/blogger/sayfalar'])

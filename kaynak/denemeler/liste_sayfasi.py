@@ -19,6 +19,6 @@ for t in('tyt','ayt'):
 </style>
 <div class="mfdl">
 <p>Ücretsiz, 40 soruluk denemeler. Kapağa dokun, PDF’i çöz, optik formda netini gör.</p>
-{bolum('tyt')}{bolum('ayt')}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a></p>
+{bolum('tyt')}{bolum('ayt')}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/yks-puan-hesaplama.html">YKS Puan Simülatörü</a></p>
 </div>
 ''')

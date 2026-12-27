@@ -15,8 +15,8 @@ for y in c["yeni"]:
 sha = lambda x: hashlib.sha256(x.strip().encode()).hexdigest()
 for g in c.get("guncelle", []):
     s = istek(f"/blogs/{bid}/{g.get('tur','pages')}/{v[S + g['yol']]['id']}", a); g["s"] = s; g["yeni"] = open(g["dosya"], encoding="utf-8").read()
-    g["ayni"] = sha(s["content"]) == sha(g["yeni"])
-    if not g["ayni"] and sha(s["content"]) != g["eski_sha"]: print("HATA: canlı içerik beklenen değil", g["yol"]); kotu += 1
+    g["bas"] = g.get("title") or s["title"]; ayni = sha(s["content"]) == sha(g["yeni"]); g["ayni"] = ayni and g["bas"] == s["title"]
+    if not ayni and sha(s["content"]) != g["eski_sha"]: print("HATA: canlı içerik beklenen değil", g["yol"]); kotu += 1
     for h in set(re.findall(r'href="(' + re.escape(S) + r'/[^"#]+)', g["yeni"])):
         if h not in v and h not in hedef: print("ÖLÜ BAĞLANTI", g["yol"], h); kotu += 1
     print("ZATEN" if g["ayni"] else "GÜNCELLENECEK", g["yol"])
@@ -33,6 +33,6 @@ for y in c["yeni"]:
     if not ok: sys.exit(1)
 for g in c.get("guncelle", []):
     if g["ayni"]: continue
-    r = istek(f"/blogs/{bid}/{g.get('tur','pages')}/{g['s']['id']}", a, "PATCH", {"content": g["yeni"]}); ok = r["content"].strip() == g["yeni"].strip() and r["url"] == g["s"]["url"] and r["title"] == g["s"]["title"]
+    r = istek(f"/blogs/{bid}/{g.get('tur','pages')}/{g['s']['id']}", a, "PATCH", {"title": g["bas"], "content": g["yeni"]}); ok = r["content"].strip() == g["yeni"].strip() and r["url"] == g["s"]["url"] and r["title"] == g["bas"]
     print("TAMAM" if ok else "FARK", r["url"])
     if not ok: sys.exit(1)

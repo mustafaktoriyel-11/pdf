@@ -4,7 +4,7 @@
   var izgara=document.getElementById('izgara'),bos=document.getElementById('bos'),hata=document.getElementById('hata'),
       ara=document.getElementById('ara'),durum=document.getElementById('durum'),cipler=document.getElementById('cipler');
   var liste=[],filtre='';
-  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf','6. Sınıf':'6. Sınıf','7. Sınıf':'7. Sınıf'};
+  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf','6. Sınıf':'6. Sınıf','7. Sınıf':'7. Sınıf','8. Sınıf':'8. Sınıf'};
   /* Ortaokul: LGS (8. sınıf) ve sınıf adıyla kayıtlı konular. ?s=LGS hepsini, ?s=5. Sınıf yalnız o sınıfı gösterir. */
   function orta(s){return s==='LGS'||/^[5-8]\. Sınıf$/.test(s);}
   function tr(s){return String(s||'').toLocaleLowerCase('tr');}
@@ -31,7 +31,7 @@
     izgara.textContent='';
     liste.forEach(function(p){
       if(orta(p.sinav)!==orta(filtre))return;   /* ortaokul ve lise hiç karışmaz */
-      if(filtre&&filtre!=='LGS'&&p.sinav!==filtre)return;
+      if(filtre&&filtre!=='LGS'&&p.sinav!==(filtre==='8. Sınıf'?'LGS':filtre))return;
       if(q){var h=tr([p.baslik,p.unite,p.ders,p.tur,p.sinav,p.sinif?p.sinif+'. sınıf':''].concat(p.bolumler||[]).join(' '));if(h.indexOf(q)<0)return;}
       if(p.sinav!==son){son=p.sinav;var gl=el('li','grup');gl.appendChild(el('h2','',GRUP[p.sinav]||p.sinav));izgara.appendChild(gl);}
       izgara.appendChild(kart(p));n++;
@@ -40,13 +40,13 @@
     durum.textContent=n+' PDF listeleniyor';
   }
   cipler.addEventListener('click',function(e){
-    var b=e.target.closest('.cip');if(!b)return;
+    var b=e.target.closest('button.cip');if(!b)return;
     sec(b.dataset.s);
     try{var u=new URL(location.href);if(filtre)u.searchParams.set('s',filtre);else u.searchParams.delete('s');history.replaceState(null,'',u);}catch(e){}
   });
   function sec(s){
     filtre=s||'';
-    [].forEach.call(cipler.children,function(c){c.setAttribute('aria-pressed',c.dataset.s===filtre?'true':'false');});
+    [].forEach.call(cipler.querySelectorAll('button'),function(c){c.setAttribute('aria-pressed',c.dataset.s===filtre?'true':'false');});
     ciz();
   }
   ara.addEventListener('input',ciz);
@@ -54,7 +54,11 @@
   if(orta(filtre)){
     var ob=filtre==='LGS'?'Ortaokul · LGS PDF\'leri':filtre+' Matematik PDF\'leri';
     document.documentElement.classList.add('mf-lgs');
-    cipler.hidden=true;
+    /* Ortaokul tarafının kendi düğmeleri; "Lise" öbür tarafa götürür. */
+    cipler.textContent='';
+    [['Tümü','LGS'],['5. Sınıf','5. Sınıf'],['6. Sınıf','6. Sınıf'],['7. Sınıf','7. Sınıf'],['8. Sınıf','8. Sınıf'],['Lise','']].forEach(function(x){
+      var a=el('a','cip',x[0]);a.href=x[1]?'?s='+encodeURIComponent(x[1]):'./';if(x[1]===filtre)a.setAttribute('aria-current','page');cipler.appendChild(a);
+    });
     var h1=document.querySelector('main h1'),alt=document.querySelector('main .alt'),logo=document.querySelector('.logo');
     if(h1)h1.textContent=ob;
     if(alt)alt.textContent='Konu özetleri ve yeni nesil testler. Tarayıcıda oku ya da indir.';

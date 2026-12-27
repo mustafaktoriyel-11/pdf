@@ -31,7 +31,8 @@ h1{font-weight:900;font-size:clamp(24px,5vw,34px);margin:6px 0 4px;letter-spacin
 .ara input::placeholder{color:var(--yazi2)}
 .cipler{display:flex;gap:8px;flex-wrap:wrap}
 .cip{min-height:40px;padding:0 18px;border-radius:999px;border:1.5px solid var(--kenar);background:var(--kart);color:var(--yazi);font:inherit;font-weight:700;cursor:pointer}
-.cip[aria-pressed=true]{background:var(--mavi);border-color:var(--mavi);color:#fff}
+a.cip{display:inline-flex;align-items:center;text-decoration:none;box-sizing:border-box}
+.cip[aria-pressed=true],.cip[aria-current]{background:var(--mavi);border-color:var(--mavi);color:#fff}
 .izgara{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;list-style:none;margin:0;padding:0}
 @media(min-width:720px){.izgara{grid-template-columns:repeat(3,1fr);gap:16px}}
 @media(min-width:1000px){.izgara{grid-template-columns:repeat(4,1fr)}}

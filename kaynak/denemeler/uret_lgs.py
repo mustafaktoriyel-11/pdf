@@ -39,7 +39,7 @@ for n in NN:
 </ul>
 {b}
 <h2>Sırada ne var?</h2>
-<p>Diğer denemeler: {dig}. Tahmini puanın için <a href="{S}/p/lgs-puan-simulatoru.html">LGS puan simülatörü</a>.</p>
+<p>Diğer denemeler: {dig}. Tahmini puanın için <a href="{S}/p/lgs-puan-simulatoru.html">LGS Puan Simülatörü</a>.</p>
 '''
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/lgs-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(i,say,p['boyut_kb'],'KB',A)
 json.dump(L_,open(KOK+'/liste.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); open(KOK+'/liste.json','a').write('\n')
@@ -52,6 +52,6 @@ open(KOK+'/blogger/sayfalar/lgs-denemeleri.html','w',encoding='utf-8').write(f''
 </style>
 <div class="mfdl">
 <p>Ücretsiz, 20 soruluk matematik denemeleri. Kapağa dokun, PDF’i çöz, optik formda netini gör.</p>
-{gr('1. dönem konuları',(1,2))}{gr('Bütün konular',(3,4,5))}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/lgs-puan-simulatoru.html">LGS puan simülatörü</a></p>
+{gr('1. dönem konuları',(1,2))}{gr('Bütün konular',(3,4,5))}<p class="mfdl-n">Netini puana çevir: <a href="{S}/p/lgs-puan-simulatoru.html">LGS Puan Simülatörü</a></p>
 </div>
 ''')

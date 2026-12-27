@@ -42,7 +42,7 @@ for n in NN:
 </ul>
 {b}
 <h2>Sırada ne var?</h2>
-<p>Netini aldıysan <a href="{S}/p/yks-puan-hesaplama.html">YKS puan hesaplama</a> sayfasında puanını gör. Diğer denemeler: {dig}. Hepsi <a href="{S}{HEP}">TYT Matematik Denemeleri</a> sayfasında.</p>
+<p>Netini aldıysan <a href="{S}/p/yks-puan-hesaplama.html">YKS Puan Simülatörü</a> sayfasında puanını gör. Diğer denemeler: {dig}. Hepsi <a href="{S}{HEP}">TYT Matematik Denemeleri</a> sayfasında.</p>
 '''
     assert '@@' not in o; open(f'{KOK}/blogger/yazilar/tyt-matematik-denemesi-{n}.html','w',encoding='utf-8').write(o); print(i,say,'sayfa',p['boyut_kb'],'KB',len(k),'konu',p['bolumler'])
 json.dump(L_,open(KOK+'/liste.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); open(KOK+'/liste.json','a').write('\n')
