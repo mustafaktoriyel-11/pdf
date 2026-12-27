@@ -7,7 +7,7 @@ def oklar(yon):
     ox,oy,r=60,200,150; a,b_=72,22; P=lambda t,k=1:(ox+k*r*c_(t),oy-k*r*s_(t)); pa,pb=P(a),P(b_); u=(pa[0]+pb[0]-ox,pa[1]+pb[1]-oy)
     b=ln(20,oy,400,oy,'#444',1.3)+ln(ox,oy+14,ox,-52,'#444',1.3)+tx(410,oy+5,'x',13,'#444')+tx(ox-10,-44,'y',13,'#444')
     b+=ln(*pa,*u,'#c9a5af',1.6,'5 4')+ln(*pb,*u,'#c9a5af',1.6,'5 4')+ok(ox,oy,*u,TR,3.4)+ok(ox,oy,*pa,K)+ok(ox,oy,*pb,K)
-    b+=yay(ox,oy,34,0,b_,K,1.6)+yay(ox,oy,52,0,a,K,1.6)+tx(ox+46,oy-7,'b',13.5,K)+tx(ox+52,oy-38,'a',13.5,K)+tx(pa[0]-14,pa[1]-6,'1',14,K)+tx(pb[0]+12,pb[1]+14,'1',14,K)
+    b+=yay(ox,oy,84,0,b_,K,1.6)+yay(ox,oy,36,0,a,K,1.6)+tx(ox+98,oy-12,'b',13.5,K)+tx(ox+47,oy-28,'a',13.5,K)+tx(pa[0]-14,pa[1]-6,'1',14,K)+tx(pb[0]+12,pb[1]+14,'1',14,K)
     if yon=='y': b+=ln(ox,u[1],*u,'#e0b27a',1.3,'3 3')+tx(ox-8,u[1]+5,'sin a + sin b',13,TR,'end')
     else: b+=ln(u[0],oy,*u,'#e0b27a',1.3,'3 3')+tx(u[0],oy+18,'cos a + cos b',13,TR)
     b+=tx(330,40,'yön: a ile b’nin ortası',13.5,TR,'start')+tx(330,60,'uzunluk: 2 · cos (yarı fark)',13.5,TR,'start')
@@ -82,7 +82,7 @@ O.sayfa('Yarım Açı Formülleri','Önce kareyi bul, işareti x/2’nin bölges
 assert yak(t_(15),2-q(3)) and yak(.6/1.8,1/3) and yak(t_(22.5),q(2)-1) and yak((8/17)/(1+15/17),1/4) and tst(lambda x:(1-C(4*x))/S(4*x),lambda x:math.tan(2*x))
 ox,oy,r=230,140,120; th=56; p=(ox+r*c_(th),oy-r*s_(th)); a0=(ox-r,oy)
 b=yay(ox,oy,r,0,180,'#c9a5af',2)+ln(a0[0]-12,oy,ox+r+14,oy,'#444',1.4)+pg([a0,p,(p[0],oy)],'#fcf1f3',K,2.4)+ln(ox,oy,*p,TR,2)+ln(p[0]-9,oy-9,p[0],oy-9,K,1.4)+ln(p[0]-9,oy-9,p[0]-9,oy,K,1.4)+yay(ox,oy,24,0,th,TR,1.8)+yay(*a0,42,0,th/2,K,1.8)
-b+=tx(ox+36,oy-12,'x',15,TR)+tx(a0[0]+60,oy-9,'x/2',13,K)+tx(p[0]+30,oy-46,'sin x',14.5,K)+tx((a0[0]+ox)/2,oy+18,'1',14,D)+tx((ox+p[0])/2,oy+18,'cos x',14,D)+tx(ox+24,oy-62,'1',14,TR)+ci(ox,oy,3,D,D)+tx(385,60,'tan(x/2) = karşı ÷ komşu',14.5,D,'start')+tx(385,86,'= sin x ÷ (1 + cos x)',14.5,TR,'start')
+b+=tx(ox+36,oy-12,'x',15,TR)+tx(a0[0]+60,oy-9,'x/2',13,K)+tx(p[0]+24,oy-18,'sin x',13.5,K)+tx((a0[0]+ox)/2,oy+18,'1',14,D)+tx((ox+p[0])/2,oy+18,'cos x',14,D)+tx(ox+24,oy-62,'1',14,TR)+ci(ox,oy,3,D,D)+tx(385,60,'tan(x/2) = karşı ÷ komşu',14.5,D,'start')+tx(385,86,'= sin x ÷ (1 + cos x)',14.5,TR,'start')
 O.sayfa('tan(x/2) için Pratik Yol','Karekökle uğraşma: sin x ve cos x yeter',svg((90,14,500,150),b,490),['tan {x|2} = {sin x|1 + cos x}','tan {x|2} = {1 − cos x|sin x}'],2,
 ('Yeni açı','tan 15° kaçtır?',[('{sin 30°|1 + cos 30°} = {1|2 + √3}','x = 30°'),('2 − √3','paydayı eşlenikle')]),
 ('Sayıyla','x dar açı ve sin x = {3|5} ise tan {x|2} kaçtır?',[('cos x = {4|5}','3-4-5 üçgeni'),('{3/5|1 + 4/5} = {1|3}','formül')]),
