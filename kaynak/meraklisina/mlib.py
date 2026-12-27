@@ -20,4 +20,24 @@ class TestM(Test2):
         s.Q.append((T(m),fig,T(ask),list(range(5)),lambda i:[T(M(z)) for z in pool[:i]+[ans]+pool[i:]],T(coz)))
     def qs(s,m,ans,pool,coz,fig='',ask=''):       # sözlü şıklar
         assert len(set(pool+[ans]))==5; s.Q.append((T(m),fig,T(ask),list(range(5)),lambda i:[T(z) for z in pool[:i]+[ans]+pool[i:]],T(coz)))
-Sg=lambda a,b='∞':f'∑<span style="display:inline-block;vertical-align:middle;font-size:.68em;line-height:1.2;text-align:left;margin:0 3px 0 2px">{b}<br>{a}</span>'
+    def qc(s,m,ans,dog,pool,coz,fig='',ask=''):     # sırasız matematik şıkları (karmaşık sayı vb.)
+        chk(ans,dog); H=[oku(p) for p in pool]+[oku(ans)]; assert len(H)==5 and all(not esit(H[i],H[j]) for i in range(5) for j in range(i)),m
+        s.Q.append((T(m),fig,T(ask),list(range(5)),lambda i:[T(z) for z in pool[:i]+[ans]+pool[i:]],T(coz)))
+Sg=lambda a,b='∞':f'<span style="white-space:nowrap">∑<span style="display:inline-block;vertical-align:middle;font-size:.68em;line-height:1.2;text-align:left;margin:0 3px 0 2px">{b}<br>{a}</span></span>'
+Pr=lambda a,b='n':Sg(a,b).replace('∑','∏')
+def tablo(x0,y0,rows,w=34,h=28,c=K,sz=15,bas=True,hl=()):   # kenarlıklı tablo; ilk satır/sütun başlık
+    b=''
+    for i,r in enumerate(rows):
+        for j,v in enumerate(r): b+=rc(x0+j*w,y0+i*h,w,h,'#f7dfe5' if bas and (i==0 or j==0) else ('#fff0c9' if (i,j) in hl else '#fff'),'#d9a3b1',1.2)+tx(x0+j*w+w/2,y0+i*h+h/2+sz*.36,str(v),sz,D if bas and (i==0 or j==0) else c)
+    return b
+def taban(n,b):
+    r=''
+    while n: r='0123456789ABCDEF'[n%b]+r; n//=b
+    return r or '0'
+bs=lambda n,b:f'({taban(n,b) if isinstance(n,int) else n})<sub>{b}</sub>'
+def par(p,fx,fy,a,b,c=K,k=2.6,n=120):     # parametrik eğri
+    q=[(fx(a+(b-a)*i/n),fy(a+(b-a)*i/n)) for i in range(n+1)]; p.b+=path('M'+' L'.join(f'{p.X(u):.1f} {p.Y(v):.1f}' for u,v in q),s=c,k=k); return p
+def ekle(z,*t): return z.replace('</svg>',''.join(yz(*i) for i in t)+'</svg>')
+def et(O,A,B,t): return (A[0]+(B[0]-A[0])*t,A[1]+(B[1]-A[1])*t)
+def kes(A,B,C,Q):      # AB ile CQ kesişimi
+    (a,b),(c,d),(e,f),(g,h)=A,B,C,Q; D_=(a-c)*(f-h)-(b-d)*(e-g); u=a*d-b*c; v=e*h-f*g; return ((u*(e-g)-(a-c)*v)/D_,(u*(f-h)-(b-d)*v)/D_)

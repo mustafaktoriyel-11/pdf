@@ -31,7 +31,7 @@ def oku(s):
     e=re.sub(r'<sup>(.*?)</sup>',r'**(\1)',e); e=re.sub(r'\{([^{}|]*)\|([^{}|]*)\}',r'((\1)/(\2))',e)
     e=re.sub(r'\|([^|]+)\|',r'(\1)',e)
     e=re.sub(r'√(\d+|[a-z])',r'√(\1)',e).replace('√','sqrt')
-    o=_cev(e)
+    e=re.sub(r'(?<![a-zA-Zçğışöü])i(?![a-zA-Zçğışöü])','I',e); o=_cev(e)
     o=o.replace('xy','x*y'); o=re.sub(r'(?<![a-z])e(?![a-z])','E',o)
     return parse_expr(o,local_dict={'x':x,'y':y,'E':sp.E},transformations=standard_transformations+(implicit_multiplication,))
 NOK=[(.31,1.7),(.73,.6),(.52,2.3)]
