@@ -8,7 +8,7 @@ import json, os, shutil, html, datetime
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://pdf.mustafaktoriyel.com/'
 BLOG = 'https://www.mustafaktoriyel.com'
-GRUP = {'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS', '5. Sınıf': '5. Sınıf Matematik', '6. Sınıf': '6. Sınıf Matematik', '7. Sınıf': '7. Sınıf Matematik'}
+GRUP = {'Meraklısına': 'Meraklısına', 'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS', '5. Sınıf': '5. Sınıf Matematik', '6. Sınıf': '6. Sınıf Matematik', '7. Sınıf': '7. Sınıf Matematik'}
 ORTA = ('LGS', '5. Sınıf', '6. Sınıf', '7. Sınıf', '8. Sınıf')     # ortaokul: liseyle karışmaz
 KONU = ('TYT', 'AYT') + ORTA
 e = lambda s: html.escape(str(s), quote=True)
@@ -25,7 +25,7 @@ def yazili_adi(p):                                   # "1. Dönem 2. Yazılı" -
 
 def aciklama(p):
     ne = {'Konu özeti': 'konu özeti', 'Test': 'yeni nesil test', 'Yazılı testi': 'yazılıya hazırlık testi'}.get(p['tur'], p['tur'].lower())
-    if p.get('sinav') in ('AYT', 'TYT') and p['tur'] == 'Test' and p['baslik'].endswith(' – Test'): ne = 'test'
+    if p.get('sinav') in ('AYT', 'TYT', 'Meraklısına') and p['tur'] == 'Test' and p['baslik'].endswith(' – Test'): ne = 'test'
     bas = (f"{p['sinif']}. sınıf {p['ders']} {yazili_adi(p)}ya hazırlık {'testi' if p['tur'] == 'Yazılı testi' else ne}, {ogretim_yili(p)}" if p.get('sinif')
            else f"{p['sinav']} {p['ders']} {p['unite']} {ne}")
     ek = []
@@ -91,9 +91,9 @@ def sayfa(p, L):
         {"@type": "ListItem", "position": 2, "name": GRUP.get(p['sinav'], p['sinav']), "item": SITE + '?s=' + p['sinav']},
         {"@type": "ListItem", "position": 3, "name": p['baslik'], "item": url}]}
     bol = ''.join(f'<li>{e(b)}</li>' for b in p.get('bolumler', []))
-    sinif_ = ' class="mf-lgs"' if p['sinav'] in ORTA else ''
-    css_ = '?v=251226b' if sinif_ else ''
-    kok = '../../?s=LGS' if p['sinav'] in ORTA else '../../'
+    sinif_ = ' class="mf-lgs"' if p['sinav'] in ORTA else ' class="mf-mm"' if p['sinav'] == 'Meraklısına' else ''
+    css_ = '?v=271226m' if sinif_ else ''
+    kok = '../../?s=LGS' if p['sinav'] in ORTA else '../../?s=Meraklısına' if p['sinav'] == 'Meraklısına' else '../../'
     bilgi = [e(p['tur'])] + ([f"{p['soru']} soru"] if p.get('soru') else []) + ([f"{p['sure_dk']} dk"] if p.get('sure_dk') else []) + [f"{p['sayfa']} sayfa"]
     diger = ''.join(f'<li><a href="../{e(q["id"])}/">{e(q["baslik"])}</a></li>' for q in grup)
     return f'''<!DOCTYPE html>

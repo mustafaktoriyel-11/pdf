@@ -4,9 +4,12 @@
   var izgara=document.getElementById('izgara'),bos=document.getElementById('bos'),hata=document.getElementById('hata'),
       ara=document.getElementById('ara'),durum=document.getElementById('durum'),cipler=document.getElementById('cipler');
   var liste=[],filtre='';
-  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf','6. Sınıf':'6. Sınıf','7. Sınıf':'7. Sınıf','8. Sınıf':'8. Sınıf'};
+  var GRUP={TYT:'TYT',AYT:'AYT','Yazılı':'Yazılıya hazırlık',LGS:'8. Sınıf · LGS','5. Sınıf':'5. Sınıf','6. Sınıf':'6. Sınıf','7. Sınıf':'7. Sınıf','8. Sınıf':'8. Sınıf','Meraklısına':'Meraklısına'};
   /* Ortaokul: LGS (8. sınıf) ve sınıf adıyla kayıtlı konular. ?s=LGS hepsini, ?s=5. Sınıf yalnız o sınıfı gösterir. */
   function orta(s){return s==='LGS'||/^[5-8]\. Sınıf$/.test(s);}
+  /* Meraklısına (müfredat dışı) üçüncü taraf: lise ve ortaokulla karışmaz. ?s=Meraklısına&k=Türev tek konu grubunu gösterir. */
+  var konu='';
+  function yan(s){return s==='Meraklısına'?'mm':orta(s)?'oo':'lise';}
   function tr(s){return String(s||'').toLocaleLowerCase('tr');}
   function boyut(kb){return kb>=1024?(kb/1024).toLocaleString('tr',{maximumFractionDigits:1})+' MB':kb+' KB';}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
@@ -30,10 +33,12 @@
     var q=tr(ara.value.trim()),n=0,son=null;
     izgara.textContent='';
     liste.forEach(function(p){
-      if(orta(p.sinav)!==orta(filtre))return;   /* ortaokul ve lise hiç karışmaz */
+      if(yan(p.sinav)!==yan(filtre))return;   /* taraflar hiç karışmaz */
+      if(konu&&p.ders!==konu)return;
       if(filtre&&filtre!=='LGS'&&p.sinav!==(filtre==='8. Sınıf'?'LGS':filtre))return;
       if(q){var h=tr([p.baslik,p.unite,p.ders,p.tur,p.sinav,p.sinif?p.sinif+'. sınıf':''].concat(p.bolumler||[]).join(' '));if(h.indexOf(q)<0)return;}
-      if(p.sinav!==son){son=p.sinav;var gl=el('li','grup');gl.appendChild(el('h2','',GRUP[p.sinav]||p.sinav));izgara.appendChild(gl);}
+      var gr=yan(p.sinav)==='mm'?p.ders:p.sinav;
+      if(gr!==son){son=gr;var gl=el('li','grup');gl.appendChild(el('h2','',GRUP[gr]||gr));izgara.appendChild(gl);}
       izgara.appendChild(kart(p));n++;
     });
     bos.hidden=n>0;bos.textContent=liste.length?'Aramana uygun PDF bulunamadı.':'Henüz PDF eklenmedi.';
@@ -50,7 +55,7 @@
     ciz();
   }
   ara.addEventListener('input',ciz);
-  (function(){var u=new URLSearchParams(location.search);var s=u.get('s');if(s&&GRUP[s])filtre=s;if(u.get('q'))ara.value=u.get('q');})();
+  (function(){var u=new URLSearchParams(location.search);var s=u.get('s');if(s&&GRUP[s])filtre=s;if(filtre==='Meraklısına')konu=u.get('k')||'';if(u.get('q'))ara.value=u.get('q');})();
   if(orta(filtre)){
     var ob=filtre==='LGS'?'Ortaokul · LGS PDF\'leri':filtre+' Matematik PDF\'leri';
     document.documentElement.classList.add('mf-lgs');
@@ -65,7 +70,25 @@
     if(logo)logo.href='https://www.mustafaktoriyel.com/p/'+(filtre==='LGS'?'lgs':filtre.charAt(0)+'-sinif-matematik')+'.html';
     document.title=ob+' | MustaFaktoriyel';
   }
+  /* Meraklısına tarafı: düğmeler listedeki konu gruplarından (Trigonometri, Türev…) kendiliğinden gelir. */
+  function merakliKur(){
+    var D=[['Tümü','?s='+encodeURIComponent('Meraklısına'),'']];
+    liste.forEach(function(p){if(yan(p.sinav)==='mm'&&!D.some(function(x){return x[2]===p.ders;}))D.push([p.ders,'?s='+encodeURIComponent('Meraklısına')+'&k='+encodeURIComponent(p.ders),p.ders]);});
+    cipler.textContent='';
+    D.concat([['Lise','./',null]]).forEach(function(x){var a=el('a','cip',x[0]);a.href=x[1];if(x[2]===konu)a.setAttribute('aria-current','page');cipler.appendChild(a);});
+  }
+  if(yan(filtre)==='mm'){
+    document.documentElement.classList.add('mf-mm');cipler.textContent='';
+    var mb='Meraklısına PDF\'leri';
+    document.querySelector('main h1').textContent=mb;
+    document.querySelector('main .alt').textContent='Üniversite 1. sınıf ve lise programından kalkan konular. Tarayıcıda oku ya da indir.';
+    document.querySelector('.logo').href='https://www.mustafaktoriyel.com/p/meraklisina.html';
+    document.title=mb+' | MustaFaktoriyel';
+  }
   fetch('liste.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
-    liste=j.pdfler||[];sec(filtre);
+    liste=j.pdfler||[];
+    if(yan(filtre)==='mm')merakliKur();
+    else if(!orta(filtre)&&liste.some(function(p){return yan(p.sinav)==='mm';})){var ma=el('a','cip','Meraklısına');ma.href='?s='+encodeURIComponent('Meraklısına');cipler.appendChild(ma);}
+    sec(filtre);
   }).catch(function(){hata.hidden=false;});
 })();

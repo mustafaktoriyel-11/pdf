@@ -83,6 +83,10 @@ html.mf-gece .yol a,html.mf-gece .tanit-il a,html.mf-gece .tanit-diger a{color:#
 html.mf-lgs{--lac:#00525F;--mavi:#007A91;--mavi-k:#00525F;--mavi-a:#0E93A8;--tur:#5EEAD4;--tur-y:#006478;--bg:#ECF6F8;--kart:#F9FEFF;--kenar:#C4E3E8;--acik:#E4F4F7;--yazi:#10343B;--yazi2:#476970}
 html.mf-lgs.mf-gece{--lac:#00363F;--bg:#08222A;--kart:#0E323B;--kenar:#1D505B;--acik:#143F49;--yazi:#E2F4F6;--yazi2:#A3C9CF;--tur-y:#5EEAD4}
 html.mf-lgs .kart-t{color:var(--tur-y);background:rgba(0,122,145,.13)}
+html.mf-mm{--lac:#4A0E1C;--mavi:#8E1838;--mavi-k:#6B1029;--mavi-a:#B8285A;--tur:#F2B84B;--tur-y:#8A5A06;--bg:#F8EFF1;--kart:#FFFCFC;--kenar:#F0D7DD;--acik:#FBEEF1;--yazi:#3A1620;--yazi2:#6B434E;--lac-y:#F6DCE2}
+html.mf-mm.mf-gece{--lac:#2B0C14;--bg:#1A0A0E;--kart:#2E141B;--kenar:#5A2A37;--acik:#401C26;--yazi:#FAEBEE;--yazi2:#DDBDC5;--tur-y:#F7CF85}
+html.mf-mm .kart-t{color:var(--tur-y);background:rgba(242,184,75,.2)}
+html.mf-mm .dgm-c,html.mf-mm.mf-gece .dgm-c{color:var(--yazi)}
 html.mf-lgs .dgm-c,html.mf-lgs.mf-gece .dgm-c{color:var(--yazi)}
 
 /* Sol üstteki amblem: ana sitedekiyle aynı (yazıyla çizilen "M!" yerine) */

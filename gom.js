@@ -75,7 +75,15 @@
   /* Ortaokul (LGS) ve lise PDF'leri karışmaz: tema ortaokul sayfalarında <html>'e mf-oo sınıfını koyar. */
   function ortaPdf(p){return p.sinav==='LGS'||/^[5-8]\. Sınıf$/.test(p.sinav||'');}
   function ortaSayfa(){return document.documentElement.classList.contains('mf-oo');}
-  function ayni(L){return L.filter(function(p){return ortaPdf(p)===ortaSayfa();});}
+  function merakliPdf(p){return p.sinav==='Meraklısına';}
+  function ayni(L){var mm=document.documentElement.classList.contains('mf-mm');return L.filter(function(p){return mm?merakliPdf(p):!merakliPdf(p)&&ortaPdf(p)===ortaSayfa();});}
+  /* Meraklısına menüsü: yeni konu grubu buraya eklenir, temayı yeniden yüklemek gerekmez. */
+  var MERAKLI=[['trigonometri','Trigonometri']];
+  function merakliMenu(){
+    var n=document.getElementById('mf-menu-mm');if(!n)return;var son=n.querySelector('.mf-mm-pdf');
+    MERAKLI.forEach(function(g){var h='/p/meraklisina.html#'+g[0];if(n.querySelector('a[href="'+h+'"]'))return;
+      var a=el('a','',g[1]);a.href=h;n.insertBefore(a,son);});
+  }
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function stil(){if(document.getElementById('mf-pdf-stil'))return;var s=document.createElement('style');s.id='mf-pdf-stil';s.textContent=CSS;document.head.appendChild(s);}
   function yukle(){
@@ -216,8 +224,8 @@
     return ul;
   }
   function yeniPdfler(){
-    var lgs=location.pathname==='/p/lgs.html';
-    if((!anaSayfa()&&!lgs)||document.getElementById('mf-ypdf'))return;
+    var lgs=location.pathname==='/p/lgs.html',mm=location.pathname==='/p/meraklisina.html';
+    if((!anaSayfa()&&!lgs&&!mm)||document.getElementById('mf-ypdf'))return;
     /* Yer: temada #mf-yeni-pdf varsa orası; MF temasında "Sınıfına göre konular"ın altı; yoksa yazı listesinin üstü. */
     var yer=document.getElementById('mf-yeni-pdf'),sonra=yer?null:document.getElementById(lgs?'mf-lgs-siniflar':'mf-siniflar'),
         once=yer||sonra?null:(document.querySelector('.blog-posts')||document.querySelector('#Blog1')||document.querySelector('main'));
@@ -227,7 +235,7 @@
       var L=yeniKutular(ayni(liste));if(!L.length)return;
       var kut=el('section','mf-ypdf'+(sonra?'':' mf-ypdf-tek'));kut.id='mf-ypdf';kut.setAttribute('aria-labelledby','mf-ypdf-h');
       var bas=el('div','mf-baslik-satir'),h=el('h2','','Son eklenenler');h.id='mf-ypdf-h';bas.appendChild(h);
-      var tum=el('a','','Tümü');tum.href=TABAN+(lgs?'?s=LGS':'');bas.appendChild(tum);kut.appendChild(bas);
+      var tum=el('a','','Tümü');tum.href=TABAN+(lgs?'?s=LGS':mm?'?s='+encodeURIComponent('Meraklısına'):'');bas.appendChild(tum);kut.appendChild(bas);
       var ul=kutuListesi(L);
       kut.appendChild(ul);
       if(yer){yer.textContent='';yer.appendChild(kut);}
@@ -312,6 +320,7 @@
     }).catch(function(){});
   }
   function basla(){
+    try{merakliMenu();}catch(e){}
     try{sayilar();}catch(e){}
     try{sinifSayfasi();}catch(e){}
     try{kartKapaklari();}catch(e){}
