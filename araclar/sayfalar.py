@@ -92,7 +92,7 @@ def sayfa(p, L):
         {"@type": "ListItem", "position": 3, "name": p['baslik'], "item": url}]}
     bol = ''.join(f'<li>{e(b)}</li>' for b in p.get('bolumler', []))
     sinif_ = ' class="mf-lgs"' if p['sinav'] in ORTA else ' class="mf-mm"' if p['sinav'] == 'Meraklısına' else ''
-    css_ = '?v=271226m' if sinif_ else ''
+    css_ = '?v=271226n' if sinif_ else ''
     kok = '../../?s=LGS' if p['sinav'] in ORTA else '../../?s=Meraklısına' if p['sinav'] == 'Meraklısına' else '../../'
     bilgi = [e(p['tur'])] + ([f"{p['soru']} soru"] if p.get('soru') else []) + ([f"{p['sure_dk']} dk"] if p.get('sure_dk') else []) + [f"{p['sayfa']} sayfa"]
     diger = ''.join(f'<li><a href="../{e(q["id"])}/">{e(q["baslik"])}</a></li>' for q in grup)
