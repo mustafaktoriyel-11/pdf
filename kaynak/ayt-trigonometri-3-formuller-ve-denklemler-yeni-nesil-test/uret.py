@@ -59,7 +59,7 @@ def kutup(ox, oy, r, t):
 
 
 T = Test('ayt-trigonometri-3-formuller-ve-denklemler-yeni-nesil-test', 'Trigonometri 3: Formüller ve Denklemler',
-         ['Toplam–fark formülleri', 'İki kat ve yarım açı', 'Dönüşüm formülleri', 'a sin x + b cos x',
+         ['Toplam–fark formülleri', 'İki kat ve yarım açı', 'Sadeleştirme', 'a sin x + b cos x',
           'Trigonometrik denklemler', 'Grafik yorumlama'], sure=50)
 
 # 1
@@ -92,7 +92,7 @@ T.soru('tan 15° değeri kaçtır?',
 # 7
 T.soru('sin 75° + sin 15° toplamının değeri kaçtır?',
        [(k_(kok(2), 2), R2 / 2), ('1', 1), (k_(kok(6), 2), R6 / 2), (kok(3), R3), ('2', 2)],
-       dogru=S(75) + S(15), cozum=f"2 · sin 45° · cos 30° = {k_(kok(6), 2)}.")
+       dogru=S(75) + S(15), cozum=f"{k_(kok(6) + ' + ' + kok(2), 4)} + {k_(kok(6) + ' − ' + kok(2), 4)} = {k_('2' + kok(6), 4)} = {k_(kok(6), 2)}.")
 # 8
 KLM = dict(K=S(15) * C(15), L=C(22.5) ** 2 - S(22.5) ** 2, M=2 * C(15) ** 2 - 1)
 sira = ' &lt; '.join(sorted(KLM, key=KLM.get))
@@ -145,12 +145,12 @@ T.soru(f"sin x − cos x = {k_(1, 3)} olduğuna göre sin 2x kaçtır?",
        [('−' + k_(8, 9), -8 / 9), (k_(1, 9), 1 / 9), (k_(1, 3), 1 / 3), (k_(2, 3), 2 / 3), (k_(8, 9), 8 / 9)],
        dogru=sin(2 * x), cozum=f"Kare alınır: 1 − sin 2x = {k_(1, 9)} → sin 2x = {k_(8, 9)}.")
 # 13
-f = lambda t: (sin(5 * t) + sin(t)) / (cos(5 * t) + cos(t))
-adaylar = [('tan 2x', lambda t: tan(2 * t)), ('cot 3x', lambda t: 1 / tan(3 * t)), ('tan 3x', lambda t: tan(3 * t)),
-           ('tan 6x', lambda t: tan(6 * t)), ('cot 2x', lambda t: 1 / tan(2 * t))]
-T.soru(f"Tanımlı olduğu değerler için {k_('sin 5x + sin x', 'cos 5x + cos x')} ifadesinin en sade biçimi hangisidir?",
+f = lambda t: (sin(3 * t) * cos(t) - cos(3 * t) * sin(t)) / (cos(t) ** 2 - sin(t) ** 2)
+adaylar = [('sin 2x', lambda t: sin(2 * t)), ('cot 2x', lambda t: 1 / tan(2 * t)), ('tan 2x', lambda t: tan(2 * t)),
+           ('tan 3x', lambda t: tan(3 * t)), ('tan 4x', lambda t: tan(4 * t))]
+T.soru(f"Tanımlı olduğu değerler için {k_('sin 3x · cos x − cos 3x · sin x', 'cos² x − sin² x')} ifadesinin en sade biçimi hangisidir?",
        [(a, all(es(f(t), h(t)) for t in (.13, .37, .71, 1.03))) for a, h in adaylar], dogru=True,
-       cozum=f"{k_('2 sin 3x cos 2x', '2 cos 3x cos 2x')} = tan 3x.")
+       cozum=f"Pay sin(3x − x) = sin 2x, payda cos 2x: {k_('sin 2x', 'cos 2x')} = tan 2x.")
 # 14
 xs = [(.31, 1.7), (2.2, .45), (-1.1, 4.0)]
 dogrular = {i for i, h in enumerate((lambda a, b: es(sin(a + b), sin(a) + sin(b)),

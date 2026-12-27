@@ -186,7 +186,7 @@ for x in (.1, .23, 1):
     assert es((cos(3 * x) - cos(7 * x)) / (sin(7 * x) - sin(3 * x)), tan(5 * x))
 assert es(C(80) - C(20), -2 * S(50) * S(30))
 yt, yf = kesir('a + b', 2), kesir('a − b', 2)
-B5 = kutu(5, 'Dönüşüm Formülleri', 'Toplam ve farkı çarpıma çevir: açıların yarı toplamını ve yarı farkını kullan.',
+B5 = kutu(5, 'Dönüşüm Formülleri <span style="margin-left:auto;font-size:11.5px;line-height:18px;background:#7A1230;border-radius:9px;padding:0 9px;align-self:center">Meraklısına: 12. sınıf programında yok</span>', 'Toplam ve farkı çarpıma çevir: açıların yarı toplamını ve yarı farkını kullan.',
     kf(f"sin a + sin b = 2 · sin {yt} · cos {yf}", f"sin a − sin b = 2 · cos {yt} · sin {yf}")
     + kf(f"cos a + cos b = 2 · cos {yt} · cos {yf}", f"cos a − cos b = −2 · sin {yt} · sin {yf}"),
     ornek(1, 'cos 3x + cos x = 0 denkleminin [0, π] aralığında kaç kökü vardır?',
