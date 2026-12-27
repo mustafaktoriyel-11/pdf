@@ -78,7 +78,7 @@
   function merakliPdf(p){return p.sinav==='Meraklısına';}
   function ayni(L){var mm=document.documentElement.classList.contains('mf-mm');return L.filter(function(p){return mm?merakliPdf(p):!merakliPdf(p)&&ortaPdf(p)===ortaSayfa();});}
   /* Meraklısına menüsü: yeni konu grubu buraya eklenir, temayı yeniden yüklemek gerekmez. */
-  var MERAKLI=[['trigonometri','Trigonometri']];
+  var MERAKLI=[['trigonometri','Trigonometri'],['turev','Türev']];
   function merakliMenu(){
     var n=document.getElementById('mf-menu-mm');if(!n)return;var son=n.querySelector('.mf-mm-pdf');
     MERAKLI.forEach(function(g){var h='/p/meraklisina.html#'+g[0];if(n.querySelector('a[href="'+h+'"]'))return;
