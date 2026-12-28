@@ -240,15 +240,59 @@ def kutu_grafik(veriler, x0, x1, adim, w=320, adlar=None, deger=True):
     return c.svg()
 
 
+AKIS_RENK = {'uc': ('#d9f2dc', '#2e7d32'), 'giris': ('#dbeafe', '#1d4ed8'), 'islem': ('#ffe6cc', '#e65100'),
+             'karar': ('#fff3a8', '#a67c00'), 'cikti': ('#eedcfb', '#7b1fa2')}
+
+
+def akis_tur(m):
+    if m in ('Başla', 'Bitir'): return 'uc'
+    if m.endswith('?'): return 'karar'
+    if m.endswith(' yaz'): return 'cikti'
+    if m.endswith((' oku', ' al', ' gir')): return 'giris'
+    return 'islem'
+
+
+def akis_sekil(c, tur, x, y, w, m, boy=12.5):
+    """x: orta, y: üst; yükseklik 30. Oval: başla/bitir, paralelkenar: giriş, dikdörtgen: işlem,
+    eşkenar dörtgen: karar, altı dalgalı dikdörtgen: çıktı."""
+    d, r = AKIS_RENK[tur]; a, b = x - w / 2, x + w / 2
+    if tur == 'uc': c.dik(a, y, w, 30, d, r, 1.6, 15)
+    elif tur == 'islem': c.dik(a, y, w, 30, d, r, 1.6, 0)
+    elif tur == 'giris': c.cok([(a + 14, y), (b + 6, y), (b - 14, y + 30), (a - 6, y + 30)], d, r, 1.6)
+    elif tur == 'karar': c.cok([(x, y - 3), (b, y + 15), (x, y + 33), (a, y + 15)], d, r, 1.6)
+    else: c.yol(f'M{a} {y}H{b}V{y + 27}C{b - w / 4} {y + 19} {x + w / 8} {y + 27} {x} {y + 30}C{x - w / 4} {y + 37} {a + w / 8} {y + 25} {a} {y + 28}Z', d, r, 1.6)
+    c.yz(x, y + (18 if tur == 'cikti' else 19.5), m, LACIVERT, boy)
+
+
 def akis(adimlar, w=300, kosul=()):
-    """Alt alta akış şeması; kosul: eşkenar dörtgen çizilecek adım numaraları."""
-    c = Sek(w, 46 * len(adimlar) - 10)
+    """Alt alta akış şeması. Adım: metin ya da karar için (soru, evet_adımı, hayır_adımı)."""
+    H = sum(100 if isinstance(a, tuple) else 46 for a in adimlar) - 10
+    c = Sek(w, H); x = w / 2; y = 3
     for i, a in enumerate(adimlar):
-        y = 46 * i + 2; x = w / 2
-        if i in kosul: c.cok([(x, y - 1), (x + 110, y + 15), (x, y + 31), (x - 110, y + 15)], '#fff3e0', TURUNCU); c.yz(x, y + 19, a, LACIVERT, 12)
-        else: c.kutu_(x - 100, y, 200, 30, a, rx=15 if i in (0, len(adimlar) - 1) else 6, boy=12.5)
-        if i < len(adimlar) - 1: c.ok_((x, y + 31), (x, y + 45))
+        son = i == len(adimlar) - 1
+        if isinstance(a, tuple):
+            soru, evet, hayir = a; sol, sag = x - 78, x + 78
+            akis_sekil(c, 'karar', x, y, 140, soru, 12)
+            for hx, uc, ad, m in ((sol, x - 70, 'Evet', evet), (sag, x + 70, 'Hayır', hayir)):
+                c.ln((uc, y + 15), (hx, y + 15)); c.ok_((hx, y + 15), (hx, y + 45))
+                c.yz(hx + (-22 if hx < x else 22), y + 33, ad, LACIVERT, 11.5)
+                akis_sekil(c, akis_tur(m), hx, y + 46, 122, m, 11.5)
+                c.ln((hx, y + 77), (hx, y + 88)); c.ln((hx, y + 88), (x, y + 88))
+            if not son: c.ok_((x, y + 88), (x, y + 99))
+            y += 100
+        else:
+            akis_sekil(c, 'karar' if i in kosul else akis_tur(a), x, y, 180, a)
+            if not son: c.ok_((x, y + 31), (x, y + 45))
+            y += 46
     return c.svg()
+
+
+def akis_lejant(sema):
+    """Solda şekillerin anlamı, sağda örnek şema."""
+    c = Sek(190, 5 * 46 - 10)
+    for i, (tur, ad) in enumerate((('uc', 'Başla / Bitir'), ('giris', 'Veri girişi'), ('islem', 'İşlem'), ('karar', 'Karar'), ('cikti', 'Çıktı'))):
+        akis_sekil(c, tur, 95, 3 + 46 * i, 140, ad, 12)
+    return '<div style="display:flex;justify-content:center;align-items:center;gap:26px">' + c.svg() + sema + '</div>'
 
 
 def agac(seviyeler, w=320, h=None):

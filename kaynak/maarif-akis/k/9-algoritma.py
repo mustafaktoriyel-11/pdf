@@ -12,14 +12,14 @@ def cizge(P, E, w=260, h=130, et=None):
 PG = {'A': (30, 65), 'B': (100, 20), 'C': (100, 110), 'D': (185, 65), 'E': (235, 20)}
 EG = [('A', 'B'), ('A', 'C'), ('B', 'D'), ('C', 'D'), ('D', 'E'), ('B', 'C')]
 k('Algoritma Nedir?', 'Bir problemi çözen, sırası belli, sonlu ve açık adımlar dizisidir. Girdi alır, işlem yapar, çıktı verir.',
-  akis(['Başla', 'a ve b’yi al', 'T = a + b', 'O = T / 2', 'O’yu yaz']),
+  akis(['Başla', 'a ve b’yi al', 'T = a + b', 'O = T / 2', 'O’yu yaz', 'Bitir']),
   'Adımlar belirsiz olmazsa herkes (ya da bilgisayar) aynı sonuca ulaşır.',
   ('Şemada a = 6, b = 10 girilirse çıktı nedir?', ['T = 16'], '8'),
   ('Bu algoritma ne hesaplar?', ['toplamın yarısı'], 'İki sayının ortalaması'),
   [('a = 7, b = 7 için çıktı?', '7'), ('Girdiler hangileri?', 'a ve b'), ('Algoritma sonsuza kadar sürebilir mi?', 'Hayır')],
   ('Adım sırası önemsiz mi?', 'T hesaplanmadan O bulunamaz.', 'Önemsiz', 'Önemli'))
-k('Akış Şeması', 'Başla/bitir: yuvarlak köşeli; işlem: dikdörtgen; karar: eşkenar dörtgen; oklar sırayı gösterir.',
-  akis(['Başla', 'n’yi al', 'n > 0 mı?', 'Evet: “pozitif” yaz', 'Bitir'], kosul=(2,)),
+k('Akış Şeması', 'Oval: başla/bitir. Paralelkenar: veri girişi. Dikdörtgen: işlem. Eşkenar dörtgen: karar. Dalgalı şekil: çıktı.',
+  akis_lejant(akis(['Başla', 'n’yi al', ('n > 0 mı?', '“pozitif” yaz', '“değil” yaz'), 'Bitir'])),
   'Şekiller adımın türünü bir bakışta ayırır.',
   ('Karar kutusundan kaç yol çıkar?', ['evet ve hayır'], '2'),
   ('“Fiyatı KDV ile çarp” hangi kutuya yazılır?', ['bu bir işlemdir'], 'Dikdörtgen'),
@@ -62,14 +62,14 @@ def calistir(n):
 S(T, 'x ← 5, y ← 2x + 1, x ← y − x işlemlerinden sonra x kaçtır?', 6, 'y = 11, x = 6.', (5, 11, 16, 4))
 S(T, '47 mod 6 işleminin sonucu kaçtır?', 47 % 6, '47 = 6 · 7 + 5.', (1, 7, 4, 3))
 S(T, 'Aşağıdaki sözde kod n = 8 için ne yazar?', 21, '8 > 5 olduğundan 8 · 2 + 5.', (13, 16, 3, 26), kod('n al', 'eğer n > 5 ise', '    s ← 2·n + 5', 'değilse', '    s ← n − 5', 's yaz'))
-S(T, 'Aynı kurala göre n = 3 için ve n = 6 için yazılan sayıların toplamı kaçtır? (n > 5 ise 2n + 5, değilse n − 5)', 15, '−2 + 17.', (19, 11, 13, 21))
+S(T, 'Akış şemasına göre n = 3 ve n = 9 girildiğinde yazılan iki sayının toplamı kaçtır?', 21, '−2 + 23.', (13, 19, 26, 31), akis(['Başla', 'n al', ('n > 5 mi?', '2n + 5 yaz', 'n − 5 yaz'), 'Bitir']))
 S(T, 'Döngü sonunda yazılan T kaçtır?', sum(range(1, 8)), '1’den 7’ye toplam.', (21, 36, 49, 7), kod('T ← 0', 'i = 1’den 7’ye kadar', '    T ← T + i', 'T yaz'))
 S(T, 'Döngü sonunda yazılan P kaçtır?', 120, '1 · 2 · 3 · 4 · 5.', (15, 24, 60, 720), kod('P ← 1', 'i = 1’den 5’e kadar', '    P ← P · i', 'P yaz'))
 S(T, 'Kod çalıştığında kaç kez “merhaba” yazılır?', len(range(3, 20, 4)), 'i = 3, 7, 11, 15, 19.', (4, 6, 16, 17), kod('i ← 3', 'i < 20 olduğu sürece', '    "merhaba" yaz', '    i ← i + 4'))
 S(T, 'n ← 6 ile başlayıp “n > 1 iken: çiftse n/2, tekse 3n + 1” kuralı uygulanıyor. n = 1 oluncaya kadar kaç adım yapılır?', calistir(6), '6, 3, 10, 5, 16, 8, 4, 2, 1.', (6, 7, 9, 10))
-S(T, 'Sözde kod 1’den 30’a kadar olan sayılardan 3’e tam bölünenleri sayıyor. Çıktı kaçtır?', 10, '30/3.', (9, 11, 15, 3))
+T.m('Akış şemasında “kullanıcıdan sayı al” adımı hangi şekille gösterilir?', 'Paralelkenar', ['Dikdörtgen', 'Eşkenar dörtgen', 'Oval', 'Altı dalgalı dikdörtgen'], 'Veri girişi paralelkenardır.')
 T.m('“Girilen iki sayıdan büyüğünü yaz” algoritmasında karar kutusuna ne yazılmalıdır?', 'a &gt; b mi?', ['a + b', 'b ← a', 'a’yı yaz', 'başla'], 'Karar bir sorudur.')
-T.m('Akış şemasında girdi alma, karar ve bitiş adımlarından hangisi eşkenar dörtgenle gösterilir?', 'Karar', ['Girdi alma', 'Bitiş', 'Girdi ve bitiş', 'Hiçbiri'], 'Karar kutusu.')
+T.m('Akış şemasında X ile gösterilen şeklin görevi hangisidir?', 'Koşulu sınayıp akışı iki kola ayırmak', ['Algoritmayı başlatmak', 'Kullanıcıdan veri almak', 'Matematiksel işlem yapmak', 'Sonucu ekrana yazmak'], 'Eşkenar dörtgen karar şeklidir.', sekil=akis(['X'], kosul=(0,)))
 T.m('a ← 7, b ← 2 için a ile b’nin değerlerini doğru biçimde yer değiştiren adımlar hangisidir?', 't ← a, a ← b, b ← t', ['a ← b, b ← a', 'b ← a, a ← b', 't ← a, b ← t, a ← b', 'a ← b, t ← a, b ← t'], 'Yardımcı değişken önce a’yı saklar.')
 S(T, 'Bir otopark algoritması: saat ≤ 2 ise ücret 50; değilse 50 + 20 · (saat − 2). saat = 6 için ücret kaç TL’dir?', 130, '50 + 80.', (120, 170, 80, 110))
 S(T, 'Not ortalaması algoritması 3 notu toplayıp 3’e bölüyor ve “O ≥ 50 ise geçti” diyor. Notlar 40, 45 ve x ise geçmek için x en az kaçtır?', 65, '85 + x ≥ 150.', (50, 55, 60, 70))

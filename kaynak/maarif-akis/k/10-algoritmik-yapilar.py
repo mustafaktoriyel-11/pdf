@@ -16,7 +16,7 @@ k('Sözde Kod', 'Adımlar programlama diline benzer sade bir dille yazılır: ok
   [('t ← 5; t ← t · 2; t?', '10'), ('a = 3: yaz a · a?', '9'), ('“oku” ne yapar?', 'Girdi alır')],
   ('Atama sırasını unutmak', 'Sonraki adım güncel değeri kullanır.', 't eski', 't güncel'))
 k('Koşul Yapısı', 'Eğer koşul doğruysa bir yol, değilse başka yol izlenir.',
-  akis(['n oku', 'n çift mi?', 'sonucu yaz'], kosul=(1,)), 'Her girdi koşula göre tek bir yola düşer.',
+  akis(['Başla', 'n oku', ('n çift mi?', 'n ← n / 2', 'n ← 3n + 1'), 'n yaz', 'Bitir']), 'Her girdi koşula göre tek bir yola düşer.',
   ('“n çiftse n/2, değilse 3n + 1” için n = 10?', ['çift'], '5'),
   ('Aynı kuralda n = 7?', ['tek'], '22'),
   [('n = 4 sonucu?', '2'), ('n = 1 sonucu?', '4'), ('Koşul kaç sonuç verir?', 'İki: doğru/yanlış')],
@@ -49,9 +49,9 @@ k('İzleme Tablosu', 'Her tekrarda değişkenlerin değerleri tabloda tutulur.',
 
 T = K.T
 def y(x): return f'{x}'
-S(T, '“x oku; y ← 5x − 2; y yaz” algoritmasında x = 6 için çıktı kaçtır?', 28, '30 − 2.', (20, 26, 30, 32), akis(['x oku', 'y ← 5x − 2', 'y yaz']))
+S(T, '“x oku; y ← 5x − 2; y yaz” algoritmasında x = 6 için çıktı kaçtır?', 28, '30 − 2.', (20, 26, 30, 32), akis(['Başla', 'x oku', 'y ← 5x − 2', 'y yaz', 'Bitir']))
 S(T, 'Aynı algoritmanın çıktısı 43 ise girdi kaçtır?', 9, '5x = 45.', (7, 8, 11, 213))
-S(T, '“n çiftse n/2, tekse 3n + 1 yaz” kuralında n = 15 için çıktı kaçtır?', 46, 'Tek: 45 + 1.', (7, 16, 45, 48))
+S(T, 'Akış şemasına göre n = 15 girilirse çıktı kaçtır?', 46, '15 tek: 3 · 15 + 1.', (7, 16, 45, 48), akis(['Başla', 'n oku', ('n çift mi?', 'n ← n / 2', 'n ← 3n + 1'), 'n yaz', 'Bitir']))
 S(T, 'Aynı kural n = 6’dan başlayıp çıktıya yeniden uygulanarak 1’e ulaşılıyor. Kaç uygulama gerekir?', 8, '6→3→10→5→16→8→4→2→1.', (6, 7, 9, 10))
 S(T, 't ← 0; i = 1’den 10’a kadar t ← t + i. Çıktı kaçtır?', 55, '10 · 11/2.', (45, 50, 66, 100), kod('t ← 0', 'i ← 1 den 10 a:', '    t ← t + i', 'yaz t'))
 S(T, 'p ← 1; i = 1’den 5’e kadar p ← p · i. Çıktı kaçtır?', 120, '5!.', (15, 24, 60, 625))
@@ -64,7 +64,7 @@ T.m('f(x) = 2x + 9 fonksiyonunun tersini hesaplayan algoritma hangisidir?', 'Say
 S(T, 'eğer x ≥ 0 ise y ← x − 4, değilse y ← x² . f(−5) + f(5) kaçtır?', 26, '25 + 1.', (2, 10, 24, 34))
 T.m('Aşağıdaki koşullardan hangisi “x 10 ile 20 arasında (uçlar dahil)” durumunu verir?', 'x ≥ 10 ve x ≤ 20', ['x ≥ 10 veya x ≤ 20', 'x &gt; 10 ve x &lt; 20', 'x ≤ 10 ve x ≥ 20', 'x = 10 veya x = 20'], 'İki koşul birlikte.')
 S(T, 'a ← 5, b ← 8; c ← a; a ← b; b ← c. Son durumda a − b kaçtır?', 3, 'Değerler yer değiştirir: 8 − 5.', (-3, 0, 5, 13))
-T.m('Üç sayının en büyüğünü bulan algoritmada ilk adımdan sonra ne yapılmalıdır?', 'Adayı sıradakiyle karşılaştırmak.', ['Sayıları toplamak.', 'En küçüğü atıp bırakmak.', 'Ortalamayı yazmak.', 'Sayıları yeniden okumak.'], 'Karşılaştırma ve güncelleme.')
+T.m('Akış şemasında altı dalgalı dikdörtgen neyi gösterir?', 'Çıktıyı (sonucu yazdırmayı)', ['Veri girişini', 'Karar vermeyi', 'Matematiksel işlemi', 'Algoritmanın başlangıcını'], 'Dalgalı şekil çıktıdır.')
 S(T, '“n oku; k ← 0; n &gt; 0 iken n ← n div 10, k ← k+1; yaz k” (div: tam bölüm). n = 52 307 için çıktı kaçtır?', 5, 'Basamak sayısı.', (4, 6, 7, 17))
 S(T, 'i = 1’den 30’a kadar, i hem 2’ye hem 3’e bölünüyorsa sayaç artıyor. Sayaç kaç olur?', 5, '6’nın katları.', (3, 6, 10, 15))
 T.o(('Bir algoritmada', 'Adımlar sıralı olmalıdır.', 'Döngünün sonlanacağı koşul olmalıdır.', 'Koşulun iki yolu da her çalışmada uygulanır.'), {1, 2}, 'Yalnız bir yol.')
