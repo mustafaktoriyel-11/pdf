@@ -285,6 +285,20 @@ def img(ad, alt): return f"<img src='g/{ad}' alt='{e(alt)}' loading='lazy'/>"
 def sirala(L): return sorted(L, key=lambda p: (-(p.puan or 0), p.uni))
 
 
+KISA = {"elektrik-elektronik-muhendisligi": "elektrik-elektronik", "fizyoterapi-ve-rehabilitasyon": "fizyoterapi",
+        "ilkogretim-matematik-ogretmenligi": "ilkogretim-matematik", "rehberlik-ve-psikolojik-danismanlik": "rehberlik-pdr",
+        "gastronomi-ve-mutfak-sanatlari": "gastronomi", "istanbul-universitesi-cerrahpasa": "cerrahpasa",
+        "istanbul-teknik-universitesi": "itu", "karadeniz-teknik-universitesi": "ktu"}
+
+
+def adres(dos):
+    """Blogger sayfa adresini yaklaşık 39 harfte kırpar; 38'i geçme."""
+    d = KISA.get(dos, dos)
+    for son in ("-taban-puanlari-2026", "-taban-puanlari", "-taban"):
+        if len(d + son) <= (36 if son.endswith("2026") else 38): return d + son
+    raise ValueError(dos)
+
+
 def bolum(i, b):
     dos, ad, tur, alan, baraj, giris, uyari = b
     rng = random.Random(dos)
@@ -295,7 +309,7 @@ def bolum(i, b):
     dev = [p for p in D if p.grup == "Devlet"]
     ust, alt_ = D[0], D[-1]
     ortanca = statistics.median(p.puan for p in dev) if dev else None
-    renk = RENK[alan][1]; slug = dos + "-taban-puanlari-2026"
+    renk = RENK[alan][1]; slug = adres(dos)
     kap = f"{dos}-kapak.jpg"
     kapak(f"{cik}/g/{kap}", i % 4, alan, "2026 YKS YERLEŞTİRME", ad, "taban puanları", f"{unis} üniversite · {TURAD[tur]} puanı", rng)
     ozet = sec(rng,
@@ -360,7 +374,7 @@ def uni(i, u):
     Lis = [p for p in L if p.tur]; On = [p for p in L if not p.tur]
     kont, yer = sum(p.kont for p in L), sum(min(p.yer, p.kont) for p in L)
     alan = ["yonetim", "saglik", "muhendis", "bilim", "ogretmen", "hukuk", "yazilim", "sozel", "dil", "yapi"][i % 10]
-    renk = RENK[alan][1]; slug = dos + "-taban-puanlari-2026"; kap = f"{dos}-kapak.jpg"
+    renk = RENK[alan][1]; slug = adres(dos); kap = f"{dos}-kapak.jpg"
     kapak(f"{cik}/g/{kap}", (i + 2) % 4, alan, "2026 YKS YERLEŞTİRME", ad, "taban puanları", f"{sehir(veriad)} · {len(L)} program", rng, HARF[i])
     ozet = sec(rng,
         f"2026 yerleştirmesinde {ad} listesinde {len(L)} program ve {say(kont)} kontenjan vardı.",
