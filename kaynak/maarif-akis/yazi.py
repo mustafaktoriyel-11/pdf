@@ -20,8 +20,10 @@ JS = r'''() => [...document.querySelectorAll('.kutu')].map(k => {
     soru: temiz(ex), coz: [...y.children].map(temiz), hata: temiz(bir), aciklama: ac, dogru: temiz(s[1]).replace(/<b[^>]*>✓<\/b>\s*/, '')};
 })'''
 def kisa_ad(m): return f"{m['g']} sinif {m['kisa']}"
+# Blogger'ın farklı açtığı adresler
+OZEL = {'9 sinif denklem esitsizlik problem ozeti': '/2026/12/9-sinif-denklem-esitsizlik-problem-ozeti.html'}
 def yol(m):
-    if m.get('yol'): return m['yol']
+    if kisa_ad(m) in OZEL: return OZEL[kisa_ad(m)]
     a = slug(kisa_ad(m))
     while len(a) > 39: a = a.rsplit('-', 1)[0]   # Blogger uzun adresi sözcük sınırından kısaltıyor
     return '/2026/12/' + a + '.html'
