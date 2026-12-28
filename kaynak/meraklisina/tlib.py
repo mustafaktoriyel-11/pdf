@@ -3,7 +3,8 @@ from mk import *
 import sympy as sp
 from sympy.parsing.sympy_parser import parse_expr,standard_transformations,implicit_multiplication
 x,y=sp.symbols('x y',real=True); E=sp.E
-It=lambda a,b:f'∫<span style="display:inline-block;vertical-align:middle;font-size:.68em;line-height:1.2;text-align:left;margin:0 3px 0 1px">{b}<br>{a}</span>'
+import sys as _s,os as _o; _s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..','ortak')); from sinir import sinirli
+It=lambda a,b:sinirli('∫',a,b)
 us=lambda s:f'<sup>{s}</sup>'
 def ts(s,u,son=''): return f'{s}<tspan dy="-6" font-size="10">{u}</tspan><tspan dy="6">{son or "&#8203;"}</tspan>'
 def _den(s,i):          # s[i]=='(' -> kapanışın sonrası

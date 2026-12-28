@@ -1,5 +1,6 @@
 """Yeni düzen konu özeti (sayfa başına bir konu) ortak parçaları. Pilot: kaynak/ozet-pilot-oran/uret.py
 Bu dosyayı paralel çalışan sohbetler DEĞİŞTİRMEZ; konuya özel kod kendi uret.py dosyasında kalır."""
+from sinir import metin as sinir_metin
 import os, re
 from ayt_ozet import *
 
@@ -45,4 +46,4 @@ def yaz_ozet(klasor, pid, konu, altlar, kutular, sinav='TYT', geometri=False):
             return s
         h = re.sub(r'<svg.*?</svg>', boya, h, flags=re.S)
         h = h.replace('</style></head>', '</style><link rel="stylesheet" href="../geometri.css"><meta name="tema" content="turuncu"></head>')
-        open(yol, 'w', encoding='utf-8').write(h)
+        open(yol, 'w', encoding='utf-8').write(sinir_metin(h))

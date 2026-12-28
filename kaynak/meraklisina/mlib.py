@@ -23,8 +23,8 @@ class TestM(Test2):
     def qc(s,m,ans,dog,pool,coz,fig='',ask=''):     # sırasız matematik şıkları (karmaşık sayı vb.)
         chk(ans,dog); H=[oku(p) for p in pool]+[oku(ans)]; assert len(H)==5 and all(not esit(H[i],H[j]) for i in range(5) for j in range(i)),m
         s.Q.append((T(m),fig,T(ask),list(range(5)),lambda i:[T(z) for z in pool[:i]+[ans]+pool[i:]],T(coz)))
-Sg=lambda a,b='∞':f'<span style="white-space:nowrap">∑<span style="display:inline-block;vertical-align:middle;font-size:.68em;line-height:1.2;text-align:left;margin:0 3px 0 2px">{b}<br>{a}</span></span>'
-Pr=lambda a,b='n':Sg(a,b).replace('∑','∏')
+Sg=lambda a,b='∞':sinirli('∑',a,b)
+Pr=lambda a,b='n':sinirli('∏',a,b)
 def tablo(x0,y0,rows,w=34,h=28,c=K,sz=15,bas=True,hl=()):   # kenarlıklı tablo; ilk satır/sütun başlık
     b=''
     for i,r in enumerate(rows):

@@ -2,6 +2,7 @@
 
 Konu uret.py'si: kutu(no, ad, kural, ust, ornek(..), ornek(..), hata(..)) ile kutuları kurar,
 yaz(klasor, ...) ile konu-ozeti.html'i üretir. Sayfalar verilen kutu gruplarıdır."""
+from sinir import ust_alt, metin as sinir_metin
 import os
 
 MAVI, LACIVERT, TURUNCU, KIRMIZI, YESIL, GRI = '#1e3fd8', '#0b1a7a', '#d96a05', '#d02a2a', '#12894f', '#7a81a8'
@@ -213,4 +214,4 @@ def yaz(klasor, pid, konu, baslik_satiri, altlar, serit, bolum, sayfalar, sinav=
          f'<link rel="stylesheet" href="../sablon.css"><title>{konu} – Konu Özeti</title><style>{CSS}{renk}</style></head>'
          f'<body>{govde}</body></html>')
     with open(os.path.join(klasor, 'konu-ozeti.html'), 'w', encoding='utf-8') as f:
-        f.write(h)
+        f.write(sinir_metin(h))

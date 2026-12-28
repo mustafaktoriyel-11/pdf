@@ -8,7 +8,7 @@ SA,MV='#ffd97a','#8fc0ff'; PE='#D6336C'
 lib2.CSS+=MAT+'''
 .mfs-k{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.86em;line-height:1.3;margin:0 2px}.mfs-k>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
 .m{white-space:nowrap}.f1{margin:6px 0 9px 22px;font-size:16px}.pr{display:inline-flex;align-items:center;gap:7px;vertical-align:middle}.pr>b{font-weight:400;font-size:46px;line-height:1;transform:scaleX(.7)}.pr>span{display:grid;grid-template-columns:auto auto;column-gap:26px;row-gap:3px}
-.md{margin:4px 0 8px 22px}.s{font-size:11.7px!important;line-height:1.55!important;margin-bottom:6px!important}.o>span{min-height:36px}.sade .b{font-size:17.5px;line-height:1.62}.sade .f1{font-size:19px;margin:9px 0 12px 24px}.sade .o{margin-top:5px}.o.gen{grid-template-columns:repeat(3,1fr)}.o.gen>span.uz{font-size:15px!important}.sade .o>span{font-size:16px;min-height:42px}.sade .o>span.uz{font-size:12px}.sade p{margin-bottom:9px}.sade .b>p:first-child{margin-top:4px}'''
+.md{margin:4px 0 8px 22px}.s{font-size:11.7px!important;line-height:1.55!important;margin-bottom:-8px!important;padding-bottom:14px}.o>span{min-height:36px}.sade .b{font-size:17.5px;line-height:1.62}.sade .f1{font-size:19px;margin:9px 0 12px 24px}.sade .o{margin-top:5px}.o.gen{grid-template-columns:repeat(3,1fr)}.o.gen>span.uz{font-size:15px!important}.sade .o>span{font-size:16px;min-height:42px}.sade .o>span.uz{font-size:12px}.sade p{margin-bottom:9px}.sade .b>p:first-child{margin-top:4px}'''
 def eg(fn,a,b,Xf,Yf,n=160): return 'M'+'L'.join(f'{Xf(x):.1f} {Yf(fn(x)):.1f}' for x in (a+(b-a)*i/n for i in range(n+1)))
 def crv(fn,a,b,Xf,Yf,c=M,k=3): return path(eg(fn,a,b,Xf,Yf),s=c,k=k)
 def fill(fn,a,b,Xf,Yf,c,g=None):

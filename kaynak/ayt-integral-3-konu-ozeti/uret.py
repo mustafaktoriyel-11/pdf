@@ -28,10 +28,7 @@ def I(f, a, b, n=2000):
 
 
 def integ(a, b):
-    return ('<span style="display:inline-flex;align-items:center;vertical-align:middle">'
-            '<span style="font-family:\'DejaVu Serif\';font-weight:400;font-size:1.65em;line-height:1">∫</span>'
-            '<span style="display:inline-flex;flex-direction:column;justify-content:space-between;font-size:.62em;'
-            f'line-height:1.15;height:2.9em;text-align:left"><span>{b}</span><span>{a}</span></span></span>')
+    return ust_alt('∫', a, b)
 
 
 def boya(g, f, alt, a, b, renk, n=80):

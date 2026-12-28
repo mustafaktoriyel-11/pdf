@@ -90,7 +90,7 @@ S=dict(
  turev=T("f′",27,34),
  teget=EKSEN+'<path d="M10 38C18 8 30 8 42 34M14 14h24"/>'+D((26,14)),
  integral=T('∫',34,36),
- belirli=T('∫',32,35,19)+T('b',12,14,33)+T('a',12,42,30),
+ belirli=T('∫',25,31)+T('b',11,9)+T('a',11,46),
  analitik='<path d="M5 41h38M7 43V5"/><circle cx="27" cy="22" r="13"/>'+D((27,22)),
 )
 AD=dict(**{'temel-cizimler':'cizim','acilar':'aci','cokgenler':'cokgen','dogal-sayilar':'rakam','cevre-ve-alan':'cevre','kesirler-1':'kesir','kesirler-2':'pasta','yuzdeler':'yuzde','kesir-siralama-1':'karsilastir','kesir-siralama-2':'dilim','kesir-ondalik-yuzde':'ondalik','istatistik':'sutun','islem-onceligi':'islem','oruntuler':'oruntu','olasilik':'zar',

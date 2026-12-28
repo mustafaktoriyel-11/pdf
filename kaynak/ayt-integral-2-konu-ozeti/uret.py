@@ -22,10 +22,7 @@ PID = 'ayt-integral-2-konu-ozeti'
 def I(a, b):
     """Sınırlı integral işareti."""
     a, b = (str(v).replace('-', '−') for v in (a, b))
-    return ('<span style="display:inline-flex;align-items:center;vertical-align:middle;margin-right:1px">'
-            '<span style="font-family:DejaVu Serif;font-size:1.75em;font-weight:400;line-height:1">∫</span>'
-            '<span style="display:inline-flex;flex-direction:column;justify-content:space-between;font-size:.66em;'
-            f'line-height:1.05;height:2.75em;text-align:left"><span>{b}</span><span>{a}</span></span></span>')
+    return ust_alt('∫', a, b)
 
 
 def S(f, a, b, n=4000):

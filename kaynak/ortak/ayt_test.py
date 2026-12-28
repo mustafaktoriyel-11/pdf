@@ -21,6 +21,8 @@ Kullanım (kaynak/<ID>/uret.py):
 Kavram sorularında değer yerine True/False ver ve dogru=True yaz; True/False kodda HESAPLANMALI
 (ör. ('I ve II', {1, 2} == dogru_oncul_kumesi)). Kayan noktalı değerler yakınlıkla karşılaştırılır.
 """
+import re
+from sinir import ust_alt, metin as sinir_metin
 import math, os, re
 from collections import Counter
 
@@ -44,8 +46,8 @@ def alt(a, n):
 
 def integral(a='', b='', ic=''):
     """∫ₐᵇ ic (HTML). Sınırsız: integral(ic='x² dx')."""
-    s = f'<span class="sinir"><span>{b}</span><span>{a}</span></span>' if str(a) != '' or str(b) != '' else ''
-    return f'<span class="int">∫</span>{s} {ic}'
+    if str(a) != '' or str(b) != '': return (f'<span style="white-space:nowrap">{ust_alt("∫", a, b)} {ic}</span>' if ic and len(re.sub('<[^>]+>', '', ic)) < 26 else f'{ust_alt("∫", a, b)} {ic}')
+    return f'<span class="int">∫</span> {ic}'
 
 
 def toplam(alt_, ust_, ic=''):
@@ -199,7 +201,7 @@ class Test:
 
     def yaz(self, klasor):
         with open(os.path.join(klasor, 'test.html'), 'w', encoding='utf-8') as f:
-            f.write(self.html())
+            f.write(sinir_metin(self.html()))
         print(self.pid, len(self.S), 'soru · anahtar', self.anahtar(), dict(sorted(Counter(self.anahtar()).items())))
 
 
@@ -218,6 +220,8 @@ body{width:185.6mm}
 .sayfa{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;break-inside:avoid;overflow:hidden}
 .sayfa.yeni{break-before:page}
 .kol{display:flex;flex-direction:column;min-width:0;height:100%;padding-top:10px}
+.onc>div:has(.ustalt){align-items:center}
+.kol.dar .soru svg:not([role=img]){zoom:.88}      /* dolu sütunda şekiller biraz küçülür, şıklar taşmaz */
 .kol+.kol{border-left:1px solid #c9cfe6;padding-left:15px;margin-left:-15px}
 .soru{display:flex;gap:8px;flex:1 0 auto;padding-bottom:12px;font-size:12.8px;line-height:1.45}
 .no{flex:none;background:var(--mavi);color:#fff;font-weight:700;font-size:12px;width:23px;height:23px;line-height:23px;text-align:center;border-radius:6px}
@@ -278,6 +282,7 @@ while(i<sorular.length){
       if(dolu+h>H+8&&adet>0){havuz.appendChild(sorular[i]);break}
       sorular[i].style.flex='';dolu+=h;adet++;i++;
     }
+    if(dolu>H-26)kol.classList.add('dar');
     [].forEach.call(kol.children,function(s){s.style.flex=adet<3&&i>=sorular.length?'0 0 auto':'1 0 auto';
       if(adet<3&&i>=sorular.length)s.style.paddingBottom='26px'});
   }

@@ -1,4 +1,5 @@
 """Modüldeki $...$ yazımını düz HTML'ye çevirir. Tanımadığı komutta hata verir (sessizce bozuk yazı üretmez)."""
+import sys as _s,os as _o; _s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..','ortak')); from sinir import ust_alt
 import re,html
 REL={r'\le':'≤',r'\leq':'≤',r'\ge':'≥',r'\geq':'≥',r'\ne':'≠',r'\neq':'≠',r'\in':'∈',r'\notin':'∉',r'\to':'→',r'\leftarrow':'←',r'\leftrightarrow':'↔',r'\Leftrightarrow':'⇔',r'\Rightarrow':'⇒',r'\sim':'∼',r'\cong':'≅',r'\approx':'≈',r'\equiv':'≡',r'\parallel':'∥',r'\perp':'⊥',r'\subset':'⊂',r'\subseteq':'⊆','=':'=','<':'&lt;','>':'&gt;',':':':'}
 BIN={'+':'+','-':'−','*':'∗',r'\cdot':'·',r'\times':'×',r'\div':'÷',r'\pm':'±',r'\cup':'∪',r'\cap':'∩',r'\setminus':'∖',r'\triangle':'△',r'\oplus':'⊕',r'\circ':'∘',r'\vee':'∨',r'\wedge':'∧',r'\land':'∧',r'\lor':'∨',r'\lnot':'¬',r'\neg':'¬'}
@@ -54,7 +55,7 @@ class _P:
                 if s.al()=='^': u=s.arg(True)
                 else: a=s.arg(True)
             if c==r'\lim': return 'fn',f'<span class="mfs-lim"><span>lim</span><small>{a}</small></span>'
-            return 'fn',f'<span class="mfs-int">∫</span>'+(f'<span class="mfs-sin"><small>{u}</small><small>{a}</small></span>' if u or a else '')
+            return 'fn',ust_alt('∫',a,u) if u or a else '<span class="mfs-int">∫</span>'
         if c in(r'\left',r'\right',r'\big',r'\Big'):
             d=s.al(); d={r'\{':'{',r'\}':'}',r'\lvert':'|',r'\rvert':'|'}.get(d,d)
             if d=='.': return 'ord',''
