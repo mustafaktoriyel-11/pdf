@@ -73,4 +73,4 @@ T.acik_uclu('f(x) = log₂ (x + 2) − 3 fonksiyonu veriliyor.', [('Tanım küme
   'a) (−2, ∞); x = −2.<br>b) (6, 0) ve (0, −2).<br>c) f⁻¹(x) = 2^(x + 3) − 2.')
 T.acik_uclu('Bir çözeltide pH = −log [H⁺] formülü kullanılıyor.', [('[H⁺] = 10⁻⁴ için pH kaçtır?', 3), ('pH = 6 olan çözeltide [H⁺] nedir?', 3), ('İlki ikincisinden kaç kat daha yoğun [H⁺] içerir?', 4)],
   'a) 4.<br>b) 10⁻⁶.<br>c) 100 kat.')
-K.bitir('Logaritmik fonksiyon üstel fonksiyonun tersidir. Grafiği, artan-azalanlığı, tanım kümesi, dönüşümleri, tersi ve logaritmik ölçek örnekleri.', 'Logaritma, üstel fonksiyon, ters fonksiyon.', 'f(x) = logₐ x', 'logaritmik fonksiyonlar')
+K.bitir('Logaritmik fonksiyon üstel fonksiyonun tersidir. Grafiği, artan-azalanlığı, tanım kümesi, dönüşümleri, tersi ve logaritmik ölçek örnekleri.', 'Logaritma, üstel fonksiyon, ters fonksiyon.', 'f(x) = logₐ x', 'logaritmik fonksiyon ozeti')

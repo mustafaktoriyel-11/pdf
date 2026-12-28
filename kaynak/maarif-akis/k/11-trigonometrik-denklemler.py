@@ -83,4 +83,4 @@ T.acik_uclu('2 cos x − √2 = 0 denklemi veriliyor.', [('cos x’i yalnız bı
   'a) cos x = √2/2.<br>b) x = ±π/4 + 2kπ.<br>c) π/4, 7π/4, 9π/4, 15π/4.')
 T.acik_uclu('Bir limanda su derinliği d(t) = 8 + 4 cos(πt/6) metredir (t: gece yarısından itibaren saat, 0 ≤ t &lt; 24). Gemi en az 10 m derinlik istiyor.', [('d(t) = 10 denklemini yaz ve cos değerini bul.', 3), ('Çözümleri bul.', 4), ('İlk 12 saatte geminin girebileceği saat aralıklarını yaz.', 3)],
   'a) cos(πt/6) = 1/2.<br>b) t = 2, 10, 14, 22.<br>c) [0, 2] ve [10, 12].')
-K.bitir('Trigonometrik denklemlerde birim çember yol gösterir. sin x = a, cos x = a, tan x = a, genel çözüm, aralıkta çözüm, katlı açı ve problem örnekleri.', 'Birim çember, trigonometrik fonksiyonlar, denklem.', 'x = α + 2kπ', 'trigonometrik denklemler')
+K.bitir('Trigonometrik denklemlerde birim çember yol gösterir. sin x = a, cos x = a, tan x = a, genel çözüm, aralıkta çözüm, katlı açı ve problem örnekleri.', 'Birim çember, trigonometrik fonksiyonlar, denklem.', 'x = α + 2kπ', 'trigonometrik denklem ozeti')
