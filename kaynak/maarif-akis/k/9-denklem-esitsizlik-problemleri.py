@@ -75,4 +75,4 @@ T.acik_uclu('Bir sinemada tam bilet 180 TL, öğrenci bileti 120 TL’dir. 40 bi
   'a) 180x + 120(40 − x) = 5760.<br>b) x = 16 tam, 24 öğrenci.<br>c) 5760/120 = 48.')
 T.acik_uclu('Bir spor salonunda A planı aylık 400 TL ve her giriş 20 TL; B planı ise her giriş 70 TL’dir.', [('n giriş için iki planın ücretini yaz.', 3), ('Ücretlerin eşit olduğu giriş sayısını bul.', 3), ('Bütçesi 900 TL olan biri hangi planla daha çok giriş yapar?', 4)],
   'a) A: 400 + 20n, B: 70n.<br>b) n = 8.<br>c) A: n ≤ 25; B: n ≤ 12. A planı.')
-K.bitir('Denklem ve eşitsizlik problemlerinde zor olan işlem değil, cümleyi matematiğe çevirmektir. Yaş, ücret, hareket ve tarife sorularında bu çeviriyi adım adım gösteriyorum.', 'Birinci dereceden denklem ve eşitsizlik çözümü, yüzde, oran.', 'ax + b ≤ c', 'denklem esitsizlik problemleri')
+K.bitir('Denklem ve eşitsizlik problemlerinde zor olan işlem değil, cümleyi matematiğe çevirmektir. Yaş, ücret, hareket ve tarife sorularında bu çeviriyi adım adım gösteriyorum.', 'Birinci dereceden denklem ve eşitsizlik çözümü, yüzde, oran.', 'ax + b ≤ c', 'denklem esitsizlik problem ozeti')
