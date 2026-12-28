@@ -65,7 +65,7 @@ def uret(ad):
             f, w, h = sekil[i]
             Y += f'<p style="text-align:center"><img src="{S}/{f}" alt="{x["ad"]} konusunu anlatan şekil" width="{w*2}" height="{h*2}" loading="lazy" style="width:100%;max-width:{min(w, 640)}px;height:auto;border-radius:12px" /></p>\n'
         Y += f'<p>{x["neden"]}</p>\n<p><strong>Örnek:</strong> {x["soru"]}</p>\n<p>' + '<br />'.join(x['coz']) + '</p>\n'
-    Y += '<h2>Sık yapılan hatalar</h2>\n<ul>\n' + ''.join(f'<li>{x["hata"]} {x["aciklama"]} <strong>Doğrusu:</strong> {x["dogru"]}</li>\n' for x in K) + '</ul>\n'
+    Y += '<h2>Sık yapılan hatalar</h2>\n<ul>\n' + ''.join(f'<li><strong>{x["hata"].rstrip(".:")}:</strong> {x["aciklama"]} <strong>Doğrusu:</strong> {x["dogru"]}</li>\n' for x in K) + '</ul>\n'
     Y += ('<h2>Nasıl çalışmalısın?</h2>\n<ol>\n<li>Özette her sayfayı oku, “Sen dene” sorularını kâğıtta çöz.</li>\n<li>Örnekleri çözümü kapatarak yeniden çöz.</li>\n'
           '<li>Testteki 20 soruyu 40 dakika süre tutarak çöz, sonra 2 açık uçlu soruyu adım adım yaz.</li>\n<li>Yanlışlarını kısa çözümlerden kontrol et ve özette ilgili sayfaya dön.</li>\n</ol>\n'
           f'<h2>Bu konudan önce neyi bilmelisin?</h2>\n<p>{m["onbil"]}</p>\n<p>Diğer konular için <a href="{B}/p/{g}-sinif-matematik.html">{g}. sınıf matematik sayfasına</a> bak.</p>\n')
