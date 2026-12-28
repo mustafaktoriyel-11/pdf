@@ -20,7 +20,10 @@ JS = r'''() => [...document.querySelectorAll('.kutu')].map(k => {
     soru: temiz(ex), coz: [...y.children].map(temiz), hata: temiz(bir), aciklama: ac, dogru: temiz(s[1]).replace(/<b[^>]*>✓<\/b>\s*/, '')};
 })'''
 def kisa_ad(m): return f"{m['g']} sinif {m['kisa']}"
-def yol(m): return '/2026/12/' + slug(kisa_ad(m)) + '.html'
+def yol(m):
+    a = slug(kisa_ad(m))
+    while len(a) > 39: a = a.rsplit('-', 1)[0]   # Blogger uzun adresi sözcük sınırından kısaltıyor
+    return '/2026/12/' + a + '.html'
 def uret(ad):
     m = json.load(open(f'{D}/k/{ad}.json', encoding='utf-8')); g, k = m['g'], m['k']
     AD = f'{g}-sinif-{k}'; OZ, TS = AD + '-konu-ozeti', AD + '-test'

@@ -8,6 +8,7 @@ from ayt_test import tablo as vtablo, us, kesir, kok, onculler
 
 def S(T, metin, dogru, cozum, aday, sekil='', sor='', yaz=None, adim=1):
     lo = min([F(str(x)) if isinstance(x, float) else F(x) for x in (dogru, *aday)])   # pozitif cevapta sıfır/eksi şık üretme
+    if adim == 1 and isinstance(dogru, int) and abs(dogru) >= 20: adim = round(abs(dogru) / 10)
     T.n(metin, dogru, cozum, sekil, sor, aday=aday, alt_sinir=None if lo <= 0 else 0 if dogru < 5 else min(1, lo), yaz=yaz, adim=adim)
 
 
