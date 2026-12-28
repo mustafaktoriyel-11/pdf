@@ -105,6 +105,7 @@ class Konu:
         for f in (y, os.path.join(td, 'test.html')):
             h = open(f, encoding='utf-8').read()
             h = h.replace('</head>', '<style>.baslik-kutusu h1{font-size:' + ('15px' if len(s.ad) > 24 else '18px') + ';line-height:25px}.baslik-kutusu .alt{font-size:11.5px;line-height:16px}</style></head>', 1)
+            if f != y: h = h.replace('</head>', '<style>.tb{border-collapse:collapse;margin:4px auto 6px;font-size:12px}.tb td,.tb th{border:1px solid #b9c4f2;padding:1px 7px;text-align:center}.tb th{background:#eef1fc;color:var(--lacivert)}</style></head>', 1)
             open(f, 'w', encoding='utf-8').write(h)
         meta = dict(g=s.g, k=s.k, ad=s.ad, sira=s.sira, giris=giris, onbil=onbil, formul=formul, kisa=kisa, kutu=len(s.B))
         json.dump(meta, open(os.path.join(KOK, 'kaynak', 'maarif-akis', 'k', f'{s.g}-{s.k}.json'), 'w', encoding='utf-8'), ensure_ascii=False)
