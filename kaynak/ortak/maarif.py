@@ -264,3 +264,23 @@ def agac(seviyeler, w=320, h=None):
             if i + 1 < len(seviyeler): dal(i + 1, x + gx + 4, y0 + g * j, y0 + g * (j + 1))
     c.daire(14, H / 2 + 4, 3.5, LACIVERT, LACIVERT, 1); dal(0, 18, 0, H)
     return c.svg()
+
+
+def grf(fs, x0=-5, x1=5, y0=-5, y1=5, b=17, noktalar=(), xi=None, yi=None):
+    """fs: fonksiyonlar (ya da (f, renk) çiftleri); tanımsız ve çerçeve dışı yerler atlanır."""
+    g = G(x0, x1, y0, y1, b=b)
+    for i, f in enumerate(fs):
+        f, renk = f if isinstance(f, tuple) else (f, (MAVI, TURUNCU, '#2e7d32')[i % 3])
+        onceki = None
+        for j in range(int((x1 - x0) * 20) + 1):
+            x = x0 + j / 20
+            try:
+                y = f(x); y = None if isinstance(y, complex) else y
+            except (ZeroDivisionError, ValueError):
+                y = None
+            p = (x, y) if y is not None and y0 - 1e-9 <= y <= y1 + 1e-9 else None
+            if p and onceki: g.cizgi(g.X(onceki[0]), g.Y(onceki[1]), g.X(p[0]), g.Y(p[1]), renk, 2.4)
+            onceki = p
+    for p in noktalar: g.daire(g.X(p[0]), g.Y(p[1]), 3.6, LACIVERT, LACIVERT, 1)
+    g.ex(x1 - 1 if xi is None else xi, 'ga'); g.ey(y1 - 1 if yi is None else yi, 'sa')
+    return g.svg()
