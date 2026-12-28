@@ -17,4 +17,9 @@ subprocess.run(['gh', 'run', 'watch', i, '--repo', R, '--interval', '10'], captu
 log = subprocess.run(['gh', 'run', 'view', i, '--repo', R, '--log'], capture_output=True, text=True).stdout
 import re
 print('\n'.join(re.sub('.*Z ', '', l) for l in log.splitlines() if re.search('TAMAM|Yayınlandı|FARK|HATA|ÖLÜ|ATLA|429|##\\[error', l)))
-print('kuyrukta kalan', len(kalan))
+yj = f'{D}/yayinda.json'; Y = json.load(open(yj)) if os.path.exists(yj) else []
+ok = [g['yol'] for g in grup if re.search('TAMAM [^ ]*' + re.escape(g['yol']), log) or 'ATLA' in log and g['yol'] in log]
+json.dump(sorted(set(Y + ok)), open(yj, 'w'), indent=1)
+if len(ok) < len(grup):
+    kalan = [g for g in grup if g['yol'] not in ok] + kalan; json.dump(kalan, open(kj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('yayınlanan', len(ok), '· kuyrukta kalan', len(kalan))

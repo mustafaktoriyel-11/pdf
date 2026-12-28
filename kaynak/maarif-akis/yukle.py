@@ -23,6 +23,8 @@ for a in ids:
     assert P[f'{AD}-test']['soru'] == 20
     bas = f"{m['g']}. Sınıf {m['ad']} – Konu Özeti ve Test"
     if len(bas) > 65: bas = f"{m['g']}. Sınıf {m['ad']}: Özet ve Test"
+    yj = os.path.join(D, 'yayinda.json'); Y = json.load(open(yj)) if os.path.exists(yj) else []
+    if yol(m) in Y or any(x['yol'] == yol(m) for x in Q): continue
     Q.append(dict(tur='posts', yol=yol(m), adres_basligi=kisa_ad(m), title=bas, labels=[f"{m['g']}. Sınıf"], dosya=f'blogger/yazilar/{AD}.html'))
 open('liste.json', 'w', encoding='utf-8').write(json.dumps(L, ensure_ascii=False, indent=1) + '\n')
 json.dump(Q, open(kj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

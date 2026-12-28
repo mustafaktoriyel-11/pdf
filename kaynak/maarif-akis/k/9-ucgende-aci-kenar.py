@@ -74,7 +74,7 @@ S(T, 'Kenarları 4, 9 ve x olan ikizkenar üçgenin çevresi kaçtır?', 22, 'x 
 S3('ABC üçgeninde m(A) = 90° ve m(B) = 2 · m(C) ise m(C) kaçtır?', 30, '3C = 90.', (45, 60, 15, 36))
 S3('Bir üçgenin dış açıları 2, 3 ve 4 ile orantılıdır. En büyük iç açı kaç derecedir?', 100, '9k = 360: dış açılar 80, 120, 160; iç açılar 100, 60, 20.', (80, 90, 120, 160))
 def esk():
-    s = Sek(250, 165); B, C = (25, 140), (175, 140); A = (100, 140 - 75 * 3**.5); D = (225, 140)
+    s = Sek(260, 170); B, C = (25, 148), (165, 148); A = (95, 148 - 70 * 3**.5); D = (228, 148)
     s.cok([A, B, C]); s.kose([A, B, C], ('A', 'B', 'C')); s.ln(C, D); s.ln(A, D); s.yz(D[0] + 10, D[1] + 5, 'D'); s.es(A, B); s.es(B, C); s.es(C, A);
     return s.svg()
 S3('ABC eşkenar üçgen; B, C, D doğrusal ve |AC| = |CD|’dir. m(ADC) kaç derecedir?', 30, 'ACD = 120°, ikizkenar: (180 − 120)/2.', (20, 40, 45, 60), esk())

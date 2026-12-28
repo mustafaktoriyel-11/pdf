@@ -7,7 +7,8 @@ from ayt_test import tablo as vtablo, us, kesir, kok, onculler
 
 
 def S(T, metin, dogru, cozum, aday, sekil='', sor='', yaz=None, adim=1):
-    T.n(metin, dogru, cozum, sekil, sor, aday=aday, alt_sinir=None, yaz=yaz, adim=adim)
+    lo = min([F(str(x)) if isinstance(x, float) else F(x) for x in (dogru, *aday)])   # pozitif cevapta sıfır/eksi şık üretme
+    T.n(metin, dogru, cozum, sekil, sor, aday=aday, alt_sinir=None if lo <= 0 else min(1, lo), yaz=yaz, adim=adim)
 
 
 def ond(v):
