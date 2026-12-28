@@ -5,7 +5,7 @@ def torba(r, m, w=200):
     n = r + m; s = Sek(w, 90); s.dik(10, 8, w - 20, 74, '#f4f6ff', LACIVERT, 1.6, 18)
     for i in range(n):
         x = 30 + (i % 5) * (w - 60) / 4; y = 30 + (i // 5) * 28
-        s.daire(x, y, 10, LACIVERT, TURUNCU if i < r else MAVI, 1.4)
+        s.daire(x, y, 10, TURUNCU if i < r else MAVI, LACIVERT, 1.4)
     return s.svg()
 def zar_t():
     return '<table class="tb">' + '<tr><th>+</th>' + ''.join(f'<th>{j}</th>' for j in range(1, 7)) + '</tr>' + ''.join('<tr><th>' + str(i) + '</th>' + ''.join(f'<td>{i+j}</td>' for j in range(1, 7)) + '</tr>' for i in range(1, 7)) + '</table>'
