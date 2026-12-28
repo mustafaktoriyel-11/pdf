@@ -190,7 +190,7 @@
     /* Instagram, reklam gibi yerlerin eklediği izleme parametreleri (fbclid, igsh, utm…) ana sayfayı değiştirmez. */
     return !/[?&](q|updated-max|updated-min|max-results|start|label)=/.test(location.search);
   }
-  function yeniKutular(liste,suz,sayi){
+  function yeniKutular(liste,suz,sayi,sonBasa){
     var K={},sira=[],gor={};
     liste.forEach(function(p,i){
       if(gor[p.id]||(suz&&!suz(p)))return;
@@ -209,8 +209,8 @@
         alt:P2.map(function(q){return q.tur+(q.soru?' ('+q.soru+' soru)':'');}).join(' + '),
         kapak:o.kapak,tarih:P2.map(function(q){return q.guncelleme||q.eklenme||'';}).sort().pop(),n:0,i:i});
     });
-    /* Önce en yeni tarih; aynı günde yazılılar (en ileri sınav önce, sonra sınıf), sonra liste sırası. */
-    sira.sort(function(a,b){return (b.tarih>a.tarih)-(b.tarih<a.tarih)||b.n-a.n||a.i-b.i;});
+    /* Önce en yeni tarih; aynı günde yazılılar (en ileri sınav önce, sonra sınıf), sonra liste sırası (sonBasa: listeye en son giren önce; Meraklısına). */
+    sira.sort(function(a,b){return (b.tarih>a.tarih)-(b.tarih<a.tarih)||b.n-a.n||(sonBasa?b.i-a.i:a.i-b.i);});
     return sira.slice(0,sayi||YENI_SAYI);
   }
   function kutuListesi(L){
@@ -232,7 +232,7 @@
     if(!yer&&!sonra&&!once)return;
     stil();
     yukle().then(function(liste){
-      var L=yeniKutular(ayni(liste));if(!L.length)return;
+      var L=yeniKutular(ayni(liste),null,0,mm);if(!L.length)return;
       var kut=el('section','mf-ypdf'+(sonra?'':' mf-ypdf-tek'));kut.id='mf-ypdf';kut.setAttribute('aria-labelledby','mf-ypdf-h');
       var bas=el('div','mf-baslik-satir'),h=el('h2','','Son eklenenler');h.id='mf-ypdf-h';bas.appendChild(h);
       var tum=el('a','','Tümü');tum.href=TABAN+(lgs?'?s=LGS':mm?'?s='+encodeURIComponent('Meraklısına'):'');bas.appendChild(tum);kut.appendChild(bas);
