@@ -3,7 +3,21 @@
 u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-baslamaliyim.html"><span class="mf-k-ikon mf-ik-y"><svg aria-hidden="true" fill="none" focusable="false" height="24" width="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/></svg></span><b>Nereden başlamalıyım?</b><span class="mf-k-a">Konular hangi sırayla çalışılır, dört ayrı yol.</span></a>')})();
 </script>
 <style>@media(min-width:768px){.mf-kartlar{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1024px){.mf-kartlar{grid-template-columns:repeat(4,minmax(0,1fr))!important}}@media(max-width:767px){#mf-yol-k{grid-column:1/-1;display:flex;flex-direction:row;align-items:center;gap:14px}#mf-yol-k .mf-k-ikon{margin:0}}</style>
-<section>
+<style>#mm-alanlar .mf-mm-kutu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:1024px){#mm-alanlar .mf-mm-kutu{grid-template-columns:repeat(4,minmax(0,1fr))}}#mm-alanlar a.mf-sinif{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:0;min-width:0}#mm-alanlar a.mf-secili{outline:2px solid currentColor}section[data-alan][hidden]{display:none!important}section[data-alan] h2{scroll-margin-top:140px}#mm-alanlar{scroll-margin-top:140px}</style>
+<section id="mm-alanlar">
+<div class="mf-baslik-satir"><h2>Alanına göre konular</h2></div>
+<div class="mf-mm-kutu">
+<a class="mf-sinif" href="#trigonometri"><span class="mf-sinif-no">sin</span><span class="mf-sinif-m"><b>Trigonometri</b><span>2 konu + zor sorular</span></span></a>
+<a class="mf-sinif" href="#turev"><span class="mf-sinif-no">f′</span><span class="mf-sinif-m"><b>Türev</b><span>6 konu</span></span></a>
+<a class="mf-sinif" href="#integral"><span class="mf-sinif-no">∫</span><span class="mf-sinif-m"><b>İntegral</b><span>6 konu</span></span></a>
+<a class="mf-sinif" href="#dogrusal-cebir"><span class="mf-sinif-no">[ ]</span><span class="mf-sinif-m"><b>Doğrusal Cebir</b><span>3 konu</span></span></a>
+<a class="mf-sinif" href="#seriler"><span class="mf-sinif-no">∑</span><span class="mf-sinif-m"><b>Seriler</b><span>2 konu</span></span></a>
+<a class="mf-sinif" href="#egriler"><span class="mf-sinif-no">r,θ</span><span class="mf-sinif-m"><b>Eğriler</b><span>2 konu</span></span></a>
+<a class="mf-sinif" href="#sayilar-ve-cebir"><span class="mf-sinif-no">mod</span><span class="mf-sinif-m"><b>Sayılar ve Cebir</b><span>6 konu</span></span></a>
+<a class="mf-sinif" href="#geometri"><span class="mf-sinif-no">△</span><span class="mf-sinif-m"><b>Geometri</b><span>5 konu</span></span></a>
+</div>
+</section>
+<section data-alan="trigonometri">
 <div class="mf-baslik-satir"><h2 id="trigonometri">Trigonometri</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/donusum-ve-ters-donusum-formulleri.html"><span class="mf-sinif-no">a±b</span><span class="mf-sinif-m"><b>Dönüşüm ve Ters Dönüşüm Formülleri</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -11,7 +25,7 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://pdf.mustafaktoriyel.com/k/ayt-meraklisina-trigonometri-yeni-nesil-test/"><span class="mf-sinif-no mf-t">?</span><span class="mf-sinif-m"><b>Trigonometri: Zor Sorular</b><span>10 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="turev">
 <div class="mf-baslik-satir"><h2 id="turev">Türev</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/trigonometrik-fonksiyonlarin-turevi.html"><span class="mf-sinif-no">sin</span><span class="mf-sinif-m"><b>Trigonometrik Fonksiyonların Türevi</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -22,7 +36,7 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/asimptotlar-ve-bukum-noktasi.html"><span class="mf-sinif-no">f″</span><span class="mf-sinif-m"><b>Asimptotlar ve Büküm Noktası</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="integral">
 <div class="mf-baslik-satir"><h2 id="integral">İntegral</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/kismi-integrasyon.html"><span class="mf-sinif-no">u·v</span><span class="mf-sinif-m"><b>Kısmi İntegrasyon</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -33,7 +47,7 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/yay-uzunlugu.html"><span class="mf-sinif-no">L</span><span class="mf-sinif-m"><b>Yay Uzunluğu ve Dönel Yüzey Alanı</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="dogrusal-cebir">
 <div class="mf-baslik-satir"><h2 id="dogrusal-cebir">Doğrusal Cebir</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/matrisler.html"><span class="mf-sinif-no">[ ]</span><span class="mf-sinif-m"><b>Matrisler</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -41,21 +55,21 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/dogrusal-denklem-sistemleri.html"><span class="mf-sinif-no">x,y</span><span class="mf-sinif-m"><b>Doğrusal Denklem Sistemleri</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="seriler">
 <div class="mf-baslik-satir"><h2 id="seriler">Seriler</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/sonsuz-seriler.html"><span class="mf-sinif-no">∑</span><span class="mf-sinif-m"><b>Sonsuz Seriler</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/taylor-acilimi.html"><span class="mf-sinif-no">xⁿ</span><span class="mf-sinif-m"><b>Taylor ve Maclaurin Açılımı</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="egriler">
 <div class="mf-baslik-satir"><h2 id="egriler">Eğriler</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/kutupsal-koordinatlar.html"><span class="mf-sinif-no">r, θ</span><span class="mf-sinif-m"><b>Kutupsal Koordinatlar</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/parametrik-egriler.html"><span class="mf-sinif-no">x(t)</span><span class="mf-sinif-m"><b>Parametrik Eğriler</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="sayilar-ve-cebir">
 <div class="mf-baslik-satir"><h2 id="sayilar-ve-cebir">Sayılar ve Cebir</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/moduler-aritmetik.html"><span class="mf-sinif-no">mod</span><span class="mf-sinif-m"><b>Modüler Aritmetik</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -66,7 +80,7 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/karmasik-sayilarin-kutupsal-bicimi.html"><span class="mf-sinif-no">z</span><span class="mf-sinif-m"><b>Karmaşık Sayıların Kutupsal Biçimi</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
-<section>
+<section data-alan="geometri">
 <div class="mf-baslik-satir"><h2 id="geometri">Geometri</h2></div>
 <div class="mf-siniflar">
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/vektorler.html"><span class="mf-sinif-no">↗</span><span class="mf-sinif-m"><b>Vektörler</b><span>Konu özeti ve 20 soruluk test</span></span></a>
@@ -76,3 +90,12 @@ u.insertAdjacentHTML('afterend','<a class="mf-k" id="mf-yol-k" href="/p/nereden-
 <a class="mf-sinif" href="https://www.mustafaktoriyel.com/2026/12/kuvvet-ekseni-ve-homoteti.html"><span class="mf-sinif-no">○○</span><span class="mf-sinif-m"><b>Kuvvet Ekseni ve Homoteti</b><span>Konu özeti ve 20 soruluk test</span></span></a>
 </div>
 </section>
+<script>
+(function(){var S=[].slice.call(document.querySelectorAll('section[data-alan]')),K=document.getElementById('mm-alanlar');if(!K||!S.length)return;
+function goster(kaydir){var h=location.hash.slice(1),acik=null;S.forEach(function(x){var e=x.getAttribute('data-alan')===h;x.hidden=!e;if(e)acik=x;});
+[].forEach.call(K.querySelectorAll('a.mf-sinif'),function(a){a.classList.toggle('mf-secili',a.getAttribute('href')==='#'+h);});
+if(acik&&kaydir)setTimeout(function(){acik.querySelector('h2').scrollIntoView({block:'start'});},0);}
+window.addEventListener('hashchange',function(){goster(true);});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#trigonometri"]');if(a&&!K.contains(a)){e.preventDefault();K.scrollIntoView({block:'start'});}});
+goster(true);})();
+</script>
