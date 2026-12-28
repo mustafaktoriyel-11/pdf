@@ -21,6 +21,7 @@ JS = r'''() => [...document.querySelectorAll('.kutu')].map(k => {
 })'''
 def kisa_ad(m): return f"{m['g']} sinif {m['kisa']}"
 def yol(m):
+    if m.get('yol'): return m['yol']
     a = slug(kisa_ad(m))
     while len(a) > 39: a = a.rsplit('-', 1)[0]   # Blogger uzun adresi sözcük sınırından kısaltıyor
     return '/2026/12/' + a + '.html'
