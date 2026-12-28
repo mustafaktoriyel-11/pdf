@@ -31,6 +31,10 @@ SIRA = {
  '6. Sınıf': ['Çarpanlar ve Katlar','Deneysel Olasılık','Kesirler ve Ondalık Gösterim','İstatistiksel Araştırma',
               'Geometrik Şekiller','Cebirsel İfadeler ve Örüntüler','Alan ve Çemberin Uzunluğu'],
 }
+_m = os.path.join(KOK, 'kaynak', 'maarif-akis', 'k')
+if os.path.isdir(_m):
+    for _k in sorted((json.load(open(os.path.join(_m, f), encoding='utf-8')) for f in os.listdir(_m) if f.endswith('.json')), key=lambda x: x['sira']):
+        SIRA.setdefault(f"{_k['g']}. Sınıf", []).append(_k['ad'])
 
 YAZILI = r'(?:(\d+)\.\s*Dönem\s+)?(\d+)\.\s*Yazılı'
 
@@ -56,6 +60,9 @@ def coz(yol):
     if ort and 'hazirlik' not in yol and '-yazili' not in yol:   # ortaokul konu paketi: sınav alanı "5. Sınıf", id dosya adından
         m = re.match(r'([5-8]\. Sınıf) (.+)', re.sub(r'\s+', ' ', sol))
     else: ort = None
+    lise = re.match(r'(9|1[01])-sinif-.+-(konu-ozeti|test)\.pdf$', os.path.basename(yol))   # 9-11 Maarif konu paketi
+    if lise and 'yazili' not in yol:
+        m = re.match(r'((?:9|1[01])\. Sınıf) (.+)', re.sub(r'\s+', ' ', sol)); ort = lise
     d = {'sayfa': sayfa, 'boyut_kb': round(os.path.getsize(yol)/1024)}
     test = 'test' in os.path.basename(yol).lower()   # dosya adında Test/Testi geçiyorsa test, yoksa konu özeti
     if m:
@@ -102,7 +109,7 @@ def kapak(pdf, hedef):
     Image.open(on+'.png').convert('RGB').save(hedef, quality=80); os.remove(on+'.png')
 
 def sirala(p):
-    g = {'TYT':0,'AYT':1,'LGS':3,'8. Sınıf':4,'7. Sınıf':5,'6. Sınıf':6,'5. Sınıf':7}.get(p['sinav'], 2)
+    g = {'TYT':0,'AYT':1,'LGS':3,'8. Sınıf':4,'7. Sınıf':5,'6. Sınıf':6,'5. Sınıf':7,'9. Sınıf':2.1,'10. Sınıf':2.2,'11. Sınıf':2.3}.get(p['sinav'], 2)
     s = SIRA.get(p['sinav'], [])
     if p['unite'] in s: k = s.index(p['unite'])
     else:

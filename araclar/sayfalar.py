@@ -8,9 +8,9 @@ import json, os, shutil, html, datetime, glob, re
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://pdf.mustafaktoriyel.com/'
 BLOG = 'https://www.mustafaktoriyel.com'
-GRUP = {'Meraklısına': 'Meraklısına', 'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS', '5. Sınıf': '5. Sınıf Matematik', '6. Sınıf': '6. Sınıf Matematik', '7. Sınıf': '7. Sınıf Matematik'}
+GRUP = {'Meraklısına': 'Meraklısına', 'TYT': 'TYT', 'AYT': 'AYT', 'Yazılı': 'Yazılıya hazırlık', 'LGS': 'Ortaokul · LGS', '5. Sınıf': '5. Sınıf Matematik', '6. Sınıf': '6. Sınıf Matematik', '7. Sınıf': '7. Sınıf Matematik', '9. Sınıf': '9. Sınıf Matematik', '10. Sınıf': '10. Sınıf Matematik', '11. Sınıf': '11. Sınıf Matematik'}
 ORTA = ('LGS', '5. Sınıf', '6. Sınıf', '7. Sınıf', '8. Sınıf')     # ortaokul: liseyle karışmaz
-KONU = ('TYT', 'AYT') + ORTA
+KONU = ('TYT', 'AYT', '9. Sınıf', '10. Sınıf', '11. Sınıf') + ORTA
 e = lambda s: html.escape(str(s), quote=True)
 
 def etiket(p):
