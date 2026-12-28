@@ -8,6 +8,7 @@ permissions:
 jobs:
   baslik:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     env:
       BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
       BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
@@ -21,4 +22,4 @@ jobs:
           name: blogger-yedek
           path: blogger-yedek/
           retention-days: 90
-      - run: python3 araclar/yeni_ac.py
+      - run: python3 -u araclar/yeni_ac.py
