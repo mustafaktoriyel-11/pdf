@@ -3,7 +3,7 @@
 sitemap.xml ve robots.txt üretir. ekle.py sonunda kendiliğinden çağrılır; elle de çalışır:
     python3 araclar/sayfalar.py
 """
-import json, os, shutil, html, datetime
+import json, os, shutil, html, datetime, glob, re
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://pdf.mustafaktoriyel.com/'
@@ -275,6 +275,12 @@ def main():
     open(os.path.join(KOK, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(u) + '\n</urlset>\n')
     open(os.path.join(KOK, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\nDisallow: /g/\n\nSitemap: {SITE}sitemap.xml\n')
+    # ana sayfadaki soru sayısı için: sınıf sayfalarındaki soru bankalarının toplamı (gom.js okur)
+    banka = {'orta': 0, 'lise': 0}
+    for d in glob.glob(os.path.join(KOK, 'blogger/sayfalar/*-sinif*.html')):
+        n = sum(int(x) for x in re.findall(r'<a class="kk"[^>]*data-n="(\d+)"', open(d, encoding='utf-8').read()))
+        banka['orta' if int(os.path.basename(d).split('-')[0]) < 9 else 'lise'] += n
+    json.dump(banka, open(os.path.join(KOK, 'sayi.json'), 'w'))
     print(len(L), 'tanıtım sayfası,', len(S), 'sınav sayfası, sitemap.xml ve robots.txt yazıldı')
 
 if __name__ == '__main__': main()

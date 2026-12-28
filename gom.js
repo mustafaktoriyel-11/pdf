@@ -303,21 +303,22 @@
       });
     }).catch(function(){});
   }
-  /* Temadaki sayılar (<b data-mf-sayi="ozet|test|soru">): özet ve test sayıları liste.json'dan gelir. */
+  /* Ana sayfalardaki satır: "… konu · … soru · hepsi ücretsiz" (Mustafa'nın isteği, 28 Aralık 2026). Kendiliğinden artar.
+     konu: yazılı özetleri dışındaki konu özetleri; "Türev 1, 2, 3" tek konu sayılır.
+     soru: liste.json'daki test, deneme ve yazılı soruları + sayi.json'daki soru bankası soruları (sayi.json'ı araclar/sayfalar.py yazar). */
   function sayilar(){
-    var b=document.querySelectorAll('[data-mf-sayi]');if(!b.length)return;
-    function yaz(n){[].forEach.call(b,function(e){var k=e.getAttribute('data-mf-sayi');if(n[k])e.textContent=n[k].toLocaleString('tr-TR');});}
-    /* Toplam soru sayısı gösterilmez (Mustafa'nın isteği, 27 Aralık 2026); eski temada kalan "… soru ·" parçası silinir. */
-    [].forEach.call(b,function(e){
-      if(e.getAttribute('data-mf-sayi')!=='soru')return;
-      var s=e.nextSibling;if(s&&s.nodeType===3)s.nodeValue=s.nodeValue.replace(/^\s*soru\s*·\s*/,'');
-      e.parentNode.removeChild(e);
-    });
-    yukle().then(function(liste){
-      var n={ozet:0,test:0};
-      ayni(liste).forEach(function(p){if(p.tur==='Konu özeti')n.ozet++;else n.test++;});
-      yaz(n);
-    }).catch(function(){});
+    var k=document.querySelector('.mf-hero-sayilar');if(!k)return;
+    var eski=k.innerHTML;k.style.visibility='hidden';
+    var orta=ortaSayfa(),mm=document.documentElement.classList.contains('mf-mm');
+    Promise.all([yukle(),fetch(TABAN+'sayi.json').then(function(r){if(!r.ok)throw new Error('sayi');return r.json();})]).then(function(c){
+      var konu={},soru=mm?0:orta?c[1].orta:c[1].lise;
+      ayni(c[0]).forEach(function(p){
+        if(p.tur==='Konu özeti'){if(p.sinav!=='Yazılı'&&!/yazılı/i.test(p.unite))konu[p.sinav+'|'+p.ders+'|'+p.unite.replace(/ \d+(:.*)?$/,'')]=1;}
+        else soru+=p.soru||0;
+      });
+      function b(n){return '<b>'+n.toLocaleString('tr-TR')+'</b>';}
+      k.innerHTML=b(Object.keys(konu).length)+' konu · '+b(soru)+' soru · hepsi ücretsiz';
+    }).catch(function(){k.innerHTML=eski;}).then(function(){k.style.visibility='';});
   }
   function basla(){
     try{merakliMenu();}catch(e){}
