@@ -191,7 +191,7 @@ o81=svg(-10,-108,240,132,o)
 ky=[(0,0),(4,1),(2,3)];al=abs(ky[1][0]*ky[2][1]-ky[2][0]*ky[1][1])/2;assert al==5==12-2-2-3
 g=KD(-.4,4.4,-.4,3.4,35,35);q=g.P
 o=''.join(ln(q(i,0),q(i,3),'#c9cce0',1) for i in range(5))+''.join(ln(q(0,j),q(4,j),'#c9cce0',1) for j in range(4))
-o+=cok([q(0,0),q(4,0),q(4,3),q(0,3)],'none',MOR,2,'7 4')+cok([q(*p) for p in ky],'#fdeadb',CV,2.6)+et(*q(3.1,.33),'2',MOR,14)+et(*q(3.45,2.5),'2',MOR,14)+et(*q(.55,2.1),'3',MOR,14)+et(*q(2,1.35),'?',CV,17)
+o+=cok([q(0,0),q(4,0),q(4,3),q(0,3)],'none',MOR,2,'7 4')+cok([q(*p) for p in ky],'#fdeadb',CV,2.6)+et(*q(3.05,.3),'2 br²',MOR,11.5)+et(*q(3.5,2.62),'2 br²',MOR,11.5)+et(*q(.62,2.35),'3 br²',MOR,11.5)+et(*q(2,1.35),'?',CV,17)
 o82=g.svg(o,4,4,0,0)
 assert abs(1.25*.6-.75)<1e-12
 def dk(d,c):

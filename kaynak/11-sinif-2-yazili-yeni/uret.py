@@ -3,6 +3,8 @@ import os,math
 D0=os.path.dirname(os.path.abspath(__file__))
 exec(open(os.path.join(D0,'sekiller.py'),encoding='utf-8').read())
 exec(open(os.path.join(D0,'../9-sinif-2-yazili-yeni/duzen.py'),encoding='utf-8').read())
+exec(open(os.path.join(D0,'../yazili-akis/olcu.py'),encoding='utf-8').read())
+CSS+='.pg.ilk .ss svg{max-height:100px}'
 SY=[]
 def Sy(*a):SY.append(sayfa_(len(SY)+1,*a))
 def sk(pts,et_=(),ek=''):
@@ -15,22 +17,24 @@ def T(*r):return r
 # 1
 assert 8*5//2==20 and 540-(100+110+95+120)==115 and 1440//180+2==10
 b5=duz(5,(60,60),50);m5=(60,60)
-Sy('Çokgende Açı ve Köşegen','İç açılar toplamı (n − 2)·180° • Dış açılar toplamı 360° • Köşegen sayısı n(n − 3)/2',u1,
+Sy('Çokgende Açı ve Köşegen','İç açılar toplamı (n − 2)·180° • Dış açılar toplamı 360° • <span style="white-space:nowrap">Köşegen sayısı n(n − 3)/2</span>',u1,
  tahta('yedigen',('(7 − 2)·180° = 900°','iç toplam'),('7·4 / 2 = 14','köşegen sayısı')),
  tahta('iç toplam 1980° ise n?',('1980 / 180 = 11','n − 2'),('n = 13',''),sek=o13),
  'Bir köşeden çizilen köşegenler çokgeni n − 2 üçgene ayırır.','n(n − 3) her köşegeni iki kez sayar; 2’ye bölmeyi unutma.',
  sira(('Kaç köşegeni vardır?','20'),('x kaç derece?','115°'),('İç açıları toplamı 1440° olan çokgen kaç kenarlıdır?','10'),
-  sekiller=(sk(duz(8,(60,60),52)),sk(b5,[(P(m5,28,a),s) for a,s in zip((90,162,234,306,18),('100°','110°','95°','120°','x'))]),'')))
+  sekiller=(sk(duz(8,(60,60),52)),sekil_(acgen((95,120,115,100,110),(78,62,66)),acilar=[(0,'95°'),(1,'120°'),(2,'x'),(3,'100°'),(4,'110°')]),'')))
 # 2
 assert 180-360/12==150 and 360/40==9
 h6=duz(6,(60,60),44)
+_h=acgen((120,)*6,(46,)*4);_d=(_h[1][0]+42,_h[1][1]);assert abs(derece(_h[1],_h[2],_d)-60)<1e-6
+alt6=sekil_(_h,ek=ln(_h[1],_d,K,1.6,'4 3'),parca=[aci(_h[1],_h[2],_d,'x',CV,14)])
 ex=(2*h6[1][0]-h6[0][0],2*h6[1][1]-h6[0][1])
 Sy('Düzgün Çokgen','Dış açı = 360°/n &nbsp;•&nbsp; iç açı + dış açı = 180°',u2,
  tahta('iç açı 156° ise n?',('180° − 156° = 24°','dış açı'),('360 / 24 = 15','kenar sayısı'),sek=o61),
  tahta('altıgen döşeme yapar mı?',('3·120° = 360°','bir köşede'),('boşluk kalmaz','')),
  'Düzgün çokgende bütün dış açılar eşittir ve toplamları 360°’dir.','Beşgen döşeme yapmaz: 3·108° = 324°, 36° boşluk kalır.',
  sira(('Düzgün onikigenin bir iç açısı kaç derece?','150°'),('Bir dış açısı 40° olan düzgün çokgen kaç kenarlıdır?','9'),('Düzgün altıgende x kaç derece?','60°'),
-  sekiller=('','',sk(h6,[(((h6[1][0]+ex[0])/2+10,(h6[1][1]+ex[1])/2+6),'x')],ln(h6[1],ex,K,1.6,'4 3')))))
+  sekiller=('','',alt6)))
 # 3
 Sy('Dörtgen Ailesi','Kare ⊂ Dikdörtgen ⊂ Paralelkenar &nbsp;•&nbsp; Kare ⊂ Eşkenar dörtgen ⊂ Paralelkenar',u3,
  tahta('paralelkenarın bir açısı 90°',('karşı açı 90°','karşılar eşit'),('komşular 90°','toplam 180°'),('dikdörtgen olur','')),
@@ -40,14 +44,14 @@ Sy('Dörtgen Ailesi','Kare ⊂ Dikdörtgen ⊂ Paralelkenar &nbsp;•&nbsp; Kare
 # 4
 assert math.hypot(5,12)==13 and 3*60==180
 pk=[(0,70),(140,70),(175,0),(35,0)];dk_=[(0,0),(120,0),(120,50),(0,50)]
-O=(87.5,35)
+O=(87.5,35);D4=[(0,52),(124.8,52),(124.8,0),(0,0)]
 Sy('Paralelkenar Ailesinde Köşegen','Köşegenler birbirini ortalar. Dikdörtgende eşit, eşkenar dörtgende diktir. Komşu açılar toplamı 180°.',u4,
  tahta('komşu açı farkı 40°',('x + x + 40° = 180°',''),('x = 70°, diğeri 110°',''),sek=o41),
  tahta('[AE] açıortay, |EC| = ?',('|DE| = |AD| = 7','ikizkenar üçgen'),('|EC| = 12 − 7 = 5',''),sek=o42),
  'Karşılıklı kenarlar paralel olduğu için köşegenin oluşturduğu üçgenler eştir.','Paralelkenarda köşegenler eşit olmak zorunda değildir.',
  sira(('x kaç derece?','60°'),('Dikdörtgende köşegen uzunluğu x = ?','13'),('Paralelkenarda |AO| = 5 ise |AC| = ?','10'),
-  sekiller=(sk(pk,[((24,58),'x'),((120,58),'2x')]),sk(dk_,[((60,62),'12'),((-10,25),'5'),((66,18),'x')],ln(dk_[3],dk_[1],XR,1.6)),
-   sk(pk,[((-8,74),'A'),((182,-4),'C'),((34,56),'5'),((87,24),'O')],ln(pk[0],pk[2],XR,1.6)+ln(pk[1],pk[3],YR,1.6)))))
+  sekiller=(sekil_(par_(120,76,60),'ABCD',acilar=[(0,'x'),(1,'2x')]),sekil_(D4,'ABCD',acilar=[(0,''),(1,''),(2,''),(3,'')],kenarlar=[(0,1,'12'),(1,2,'5')],parca=[(ln(D4[0],D4[2],XR,1.8)+et(60,14,'x',CV,14),None)]),
+   sekil_(pk,'ABCD',parca=[(ln(O,pk[2],XR,1.8)+ln(pk[1],pk[3],YR,1.8)+ln(pk[0],O,CV,2.8)+nokta(O,K,True,2.6)+et(O[0]+1,O[1]-13,'O',K,13)+et(36,44,'5',CV,14),None)]))))
 # 5
 assert math.sqrt(25-9)==4 and (6+12)/2*4==36
 ym=[(0,56),(168,56),(126,0),(42,0)]
@@ -58,20 +62,24 @@ Sy('Yamuk ve Deltoit','İkizkenar yamukta köşegenler eşittir. Deltoitte köş
  tahta('deltoit: |AB| = ?',('|AB| = √(3² + 6²)','dik üçgen'),('= √45 = 3√5',''),sek=o52),
  'İkizkenar yamukta dik inmeler iki eş dik üçgen ayırır; tabanların farkı ikiye bölünür.','Deltoitte iki köşegen de ortalanmaz; yalnız biri ortalanır.',
  sira(('h kaç?','4'),('Alan kaç?','36'),('İkizkenar yamukta x kaç derece?','110°'),
-  sekiller=(ysk([((84,-8),'6'),((84,68),'12'),((12,26),'5'),((156,26),'5'),((51,30),'h')]),
-   ysk([((84,-8),'6'),((84,68),'12'),((51,30),'4')]),sk(ym,[((22,45),'70°'),((52,11),'x')]))))
+  sekiller=(sekil_(ym,'ABCD',kenarlar=[(2,3,'6'),(0,1,'12'),(0,3,'5'),(1,2,'5')],parca=[yuks(ym,'h',YR,14)]),
+   sekil_(ym,'ABCD',kenarlar=[(2,3,'6'),(0,1,'12')],esitler=[(0,3,1),(1,2,1)],parca=[yuks(ym,'4',YR,14)]),sekil_(yam_(150,100,25*math.tan(math.radians(70))),'ABCD',acilar=[(0,'70°'),(3,'x')],esitler=[(0,3,1),(1,2,1)]))))
 # 6
 assert .5*6*8*.5==12 and 10*24/2==120 and (5+11)/2*4==32
 es=[(0,40),(100,0),(200,40),(100,80)]
 ym2=[(0,56),(132,56),(96,0),(36,0)]
 kg=[(0,45),(62,0),(150,40),(70,90)]
+E24=[(0,32.5),(78,65),(156,32.5),(78,0)]
+_o=(60,45);_u=(math.cos(math.radians(30)),-math.sin(math.radians(30)));K4=[(0,45),(_o[0]-_u[0]*70,_o[1]-_u[1]*70),(132,45),(_o[0]+_u[0]*106,_o[1]+_u[1]*106)]
+assert yakin(math.dist(K4[0],K4[2])/math.dist(K4[1],K4[3]),6/8) and abs(derece(_o,K4[2],K4[3])-30)<1e-6
+kos30=sekil_(K4,parca=[(ln(K4[0],K4[2],XR,1.8)+ln(K4[1],K4[3],YR,1.8),None),aci(_o,K4[2],K4[3],'30°'),(et(K4[2][0]+28,45,'e = 6',XR,13),(K4[2][0]+28,45,46,12)),(et(K4[3][0]+28,K4[3][1]-2,'f = 8',YR,13),(K4[3][0]+28,K4[3][1]-2,46,12))])
 Sy('Dörtgende Alan','A = ½·e·f·sin θ &nbsp;•&nbsp; köşegenler dikse A = e·f/2 &nbsp;•&nbsp; yamuk: (a + c)/2·h',u6,
  tahta('e = 8, f = 10, θ = 150°',('sin 150° = ½',''),('½·8·10·½ = 20','alan'),sek=o61b),
  tahta('eşkenar dörtgen: kenar 10, e = 16',('√(10² − 8²) = 6','f/2'),('16·12 / 2 = 96','alan'),sek=o62),
  'Köşegenler dörtgeni dört üçgene ayırır; alanları toplanınca ½·e·f·sin θ çıkar.','Kenarı 10 olan her eşkenar dörtgenin alanı 100 değildir.',
  sira(('e = 6, f = 8, θ = 30°. Alan kaç?','12'),('Köşegenleri 10 ve 24. Alan kaç?','120'),('Alan kaç?','32'),
-  sekiller=(sk(kg,[((86,30),'30°')],ln(kg[0],kg[2],XR,1.6)+ln(kg[1],kg[3],YR,1.6)),sk(es,[((60,32),'24'),((112,62),'10')],ln(es[0],es[2],XR,1.6)+ln(es[1],es[3],YR,1.6)),
-   sk(ym2,[((66,-8),'5'),((66,68),'11'),((45,30),'4')],ln((36,0),(36,56),YR,1.6,'4 3')))))
+  sekiller=(kos30,sekil_(E24,ek=ln(E24[0],E24[2],XR,1.6)+ln(E24[1],E24[3],YR,1.6)+da((78,32.5),E24[2],E24[3],7),parca=[olcu(E24[0],E24[2],'24',44,XR),olcu(E24[1],E24[3],'10',-90,YR)]),
+   sekil_(yam_(143,65,52,30),'ABCD',kenarlar=[(2,3,'5'),(0,1,'11')],parca=[yuks(yam_(143,65,52,30),'4',YR,14)]))))
 # 7
 def serp(pts):
     o=okuc((0,70),(130,70),EKS,1.3,6)+okuc((0,70),(0,0),EKS,1.3,6)+''.join(nokta(p,XR,True,3.4) for p in pts)
@@ -87,7 +95,8 @@ assert 750-2*360==30
 def bc_(a,etk):
     O_=(60,60);Q=P(O_,44,a)
     o=okuc((6,60),(118,60),EKS,1.3,6)+okuc((60,116),(60,4),EKS,1.3,6)+cember(O_,44,K,1.6)+ln(O_,Q,CV,2)+nokta(Q,CV,True,4)
-    return S(-30,0,180,120,o+yazi((Q[0]-30,Q[1]-10),etk,CV,12))
+    o+=aci(O_,(110,60),Q,'θ',XR,14,17)[0]+et(118,72,'x',K,12)+et(70,8,'y',K,12)
+    return S(-44,0,194,120,o+et(Q[0]-7,Q[1]-9,etk,CV,12,'end'))
 assert yakin(math.cos(math.radians(120)),-.5) and yakin(math.sin(math.radians(120)),3**.5/2)
 Sy('Birim Çember','180° = π rad &nbsp;•&nbsp; P(cos θ, sin θ) &nbsp;•&nbsp; sin²x + cos²x = 1 &nbsp;•&nbsp; tan x = sin x / cos x',u8,
  tahta('1110° esas ölçü',('1110° − 3·360° = 30°',''),('30°·π/180° = π/6','radyan'),sek=o81),
@@ -99,7 +108,7 @@ Sy('Birim Çember','180° = π rad &nbsp;•&nbsp; P(cos θ, sin θ) &nbsp;•&n
 def gr(f):
     X_=lambda t:16+t*32;Y_=lambda v:50-v*13
     o=okuc((16,Y_(0)),(232,Y_(0)),EKS,1.3,6)+okuc((16,100),(16,0),EKS,1.3,6)+egri(f,0,2*math.pi,X_,Y_,YR)
-    for t,s_ in ((math.pi,'π'),(2*math.pi,'2π')):o+=ln((X_(t),Y_(0)-3),(X_(t),Y_(0)+3),EKS,1.3)+yazi((X_(t),Y_(0)+14),s_,K,11)
+    for t,s_ in ((math.pi,'π'),(2*math.pi,'2π')):o+=ln((X_(t),Y_(0)-3),(X_(t),Y_(0)+3),EKS,1.3)+yazi((X_(t)+(-8 if s_=='π' else 10),Y_(0)+14),s_,K,11)
     for v,s_ in ((3,'3'),(-3,'−3')):o+=kes((16,Y_(v)),(216,Y_(v)),GRI,1,'2 4')+yazi((5,Y_(v)),s_,K,11)
     return S(-4,-4,242,112,o)
 Sy('Trigonometrik Grafikler','g(x) = k·sin(mx + r) + s: en büyük s + |k|, en küçük s − |k|, T = 2π/|m|. tan ve cot’ta T = π/|m|.',u9,

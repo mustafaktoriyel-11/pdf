@@ -250,8 +250,8 @@ o+=ln((A[0],96),(91,96),GRI,1.2)+ln((123,96),(B[0],96),GRI,1.2)+ln((A[0],91),(A[
 o51=S(2,0,212,104,o)
 s=11;E=(80,45);A=(80,45-3*s);Bb=(80-6*s,45);Dd=(80+6*s,45);Cc=(80,45+6*s)
 assert yakin(math.dist(A,Cc),9*s) and yakin(math.dist(Bb,Dd),12*s) and yakin(math.dist(A,Bb)/s,3*math.sqrt(5))
-o=cok([A,Bb,Cc,Dd],k=K)+ln(A,Cc,XR,1.6)+ln(Bb,Dd,YR,1.6)+da(E,Dd,Cc,7)+ln(A,Bb,CV,3.4)
-o+=yazi((73,31),'3')+yazi((48,55),'6')+yazi((42,19),'?',CV,15)+yazi((80,3),'A')+yazi((5,45),'B')+yazi((80,121),'C')+yazi((155,45),'D')+yazi((88,55),'E')
+o=cok([A,Bb,Cc,Dd],k=K)+ln(A,Cc,XR,1.6)+ln(Bb,Dd,YR,1.6)+da(E,Dd,A,7)+ln(A,Bb,CV,3.4)
+o+=yazi((73,31),'3')+yazi((48,55),'6')+yazi((42,19),'?',CV,15)+yazi((80,3),'A')+yazi((5,45),'B')+yazi((80,121),'C')+yazi((155,45),'D')+yazi((89,56),'E')
 o52=S(0,-4,160,133,o).replace('height="133"','height="116"').replace('width="160"','width="140"')
 def dlt2(dogru):
     A=(48,4);B=(10,24);Cc=(48,70);Dd=(86,24);E=(48,24);c=YR if dogru else KR

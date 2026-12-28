@@ -76,7 +76,7 @@ Sy('Trigonometrik Denklem','sin: x = α + 2kπ ya da π − α + 2kπ &nbsp;•&
  sira(('[0, 2π) aralığında sin x = ½ çözümleri?','π/6, 5π/6'),('[0, 2π) aralığında cos x = −1 çözümü?','π'),('[0, 2π) aralığında tan x = √3 çözümleri?','π/3, 4π/3')))
 # 10
 def nok(x,y):
-    g=KD(-5,5,-4,4,15);return g.svg(g.taban(xad=True)+g.nk(x,y,CV,True,5)+g.yaz(x,y,f'P({sayiyaz(x)}, {sayiyaz(y)})',CV,0,-12,12))
+    g=KD(-5,5,-4,4,15);return g.svg(g.taban(xad=True)+g.nk(x,y,CV,True,5)+g.yaz(x,y,f'P({sayiyaz(x)}, {sayiyaz(y)})',CV,8 if y<0 else -8,-13,12))
 assert 2*(0-3)+1==-5
 Sy('Öteleme, Simetri, Dönme','x ekseni: (x, −y) • y ekseni: (−x, y) • orijin: (−x, −y) • y = x: (y, x) • 90° saat tersi: (−y, x)',u10,
  tahta('P(−5, 2): önce y = x, sonra 90° ↺',('y = x: (2, −5)',''),('(−y, x) = (5, 2)',''),sek=o101),

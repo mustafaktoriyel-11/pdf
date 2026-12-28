@@ -323,7 +323,7 @@ def dik(x,y,a,b,s,et_,ad,c):
     "dik açı sağ altta; a yatay, b düşey"
     A,B,C=(x,y),(x+a*s,y),(x+a*s,y-b*s)
     o=cok([A,B,C],'#f7f8ff',K,2)+da(B,A,C,7)+yay(A,B,C,18,c)
-    return o+et((A[0]+B[0])/2,y+11,et_[0],K,12)+et(B[0]+11,(y+C[1])/2,et_[1],K,12)+et((A[0]+C[0])/2-9,(y+C[1])/2-8,et_[2],K,12)+et(*kutup(A,28,math.degrees(math.atan2(b,a))/2),ad,c,13)
+    return o+et((A[0]+B[0])/2,y+11,et_[0],K,12)+et(B[0]+11,(y+C[1])/2,et_[1],K,12)+et((A[0]+C[0])/2-9,(y+C[1])/2-8,et_[2],K,12)+et(*kutup(A,30 if b/a>.6 else 33,math.degrees(math.atan2(b,a))/2-(0 if b/a>.6 else 1.5)),ad,c,13 if b/a>.6 else 11)
 assert 8**2+15**2==17**2 and 15*3-8*4==13 and 17*5==85
 o81=svg(0,0,214,92,dik(6,76,15,8,5.6,('15','8','17'),'a',XR)+dik(128,76,3,4,16,('3','4','5'),'b',MOR))
 assert 2*5*12==120 and 144-25==119 and yakin(math.cos(2*math.asin(5/13)),119/169)
@@ -406,7 +406,8 @@ assert f1(0)==2 and f1(1)==5 and f2(2)==3 and f2(3)==6
 k=KD(-1.8,4.4,-3.6,7.4,26,10.5);o=k.taban(1,2)+k.ciz(f1,-1.7,1.7,XR)+k.ciz(f2,-.15,3.4,CV)
 for a in((0,2),(1,5)):
     p,q=k.P(*a),k.P(a[0]+2,a[1]+1);o+=okuc(p,(q[0]-5,q[1]+1),MOR,1.8)+nokta(p,XR,True,4)+nokta(q,CV,True,4)
-o102=k.svg(o)
+o+=k.yaz(0,2,'(0, 2)',XR,-30,-3,11)+k.yaz(2,3,'(2, 3)',CV,29,5,11)
+o102=k.svg(o,12)
 def bil(d):
     k=KD(-6.8,6.8,-.4,2.4,11);c=YR if d else KR;o=okuc(k.P(-6.8,0),k.P(6.8,0),EKS,1.1,5)+okuc(k.P(0,-.4),k.P(0,2.4),EKS,1.1,5)
     T1,T2=lambda p:(-p[0],p[1]),lambda p:(p[0]+4,p[1])

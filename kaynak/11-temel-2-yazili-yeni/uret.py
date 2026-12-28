@@ -3,6 +3,7 @@ import os,math
 D0=os.path.dirname(os.path.abspath(__file__))
 exec(open(os.path.join(D0,'sekiller.py'),encoding='utf-8').read())
 exec(open(os.path.join(D0,'../9-sinif-2-yazili-yeni/duzen.py'),encoding='utf-8').read())
+exec(open(os.path.join(D0,'../yazili-akis/olcu.py'),encoding='utf-8').read())
 TY=[]
 def Sy(*a):TY.append(sayfa_(len(TY)+1,*a))
 def sk(pts,et_=(),ek=''):
@@ -15,7 +16,7 @@ def tbl(a,b):
 def tb_(a,b):return f'<div class="sekil">{tbl(a,b)}</div>'
 def grf(b,pt):
     g=KD(0,9,0,7,22,18);x,y=pt;assert x*y==b
-    return g.svg(g.taban()+hip(g,b,b/6.6,8.6)+g.kes(x,y,x,0,XR)+g.kes(x,y,0,y,YR)+g.nk(x,y,K,True,4.5)+yaziy(g,x,0,str(x),XR,0,12)+yaziy(g,0,y,str(y),YR,-11))
+    return g.svg(g.taban()+hip(g,b,b/6.6,8.6)+g.kes(x,y,x,0,XR)+g.kes(x,y,0,y,YR)+g.nk(x,y,K,True,4.5)+yaziy(g,x,0,str(x),XR,0,12)+yaziy(g,0,y,str(y),YR,-11),20,18,6,20)
 # 1
 assert 8/2*5==20 and 15/3*6==30
 Sy('Doğru Orantı','y / x = a (sabit) &nbsp;•&nbsp; f(x) = ax: grafik orijinden geçen doğrudur.',f1,
@@ -62,25 +63,25 @@ Sy('Dörtgende Açılar','İç açılar toplamı 360° &nbsp;•&nbsp; Dış aç
  tahta('açılar 1 : 2 : 3 : 4',('10k = 360°',''),('k = 36°',''),('36°, 72°, 108°, 144°',''),sek=o62),
  'Bir köşegen dörtgeni iki üçgene ayırır: 2 · 180° = 360°.','360° dörtgen içindir; üçgende toplam 180°’dir.',
  sira(('x kaç derece?','70°'),('Açıları 2 : 3 : 6 : 7 olan dörtgenin en büyük açısı?','140°'),('Üç dış açı 100°, 80°, 70°. Dördüncüsü?','110°'),
-  sekiller=(sk(q,[((17,76),'90°'),((112,76),'80°'),((101,25),'120°'),((36,15),'x')]),'','')))
+  sekiller=(sekil_(acgen((90,80,120,70),(150,60)),'ABCD',acilar=[(0,'90°'),(1,'80°'),(2,'120°'),(3,'x')]),'','')))
 # 7
-ym=[(0,70),(150,70),(115,0),(35,0)];es_=[(0,45),(70,90),(140,45),(70,0)]
+ym=[(0,70),(150,70),(115,0),(35,0)];_t=80*math.tan(math.radians(25));E50=[(0,_t),(80,2*_t),(160,_t),(80,0)]
 Sy('Özel Dörtgenler','kare ⊂ dikdörtgen ⊂ paralelkenar &nbsp;•&nbsp; kare ⊂ eşkenar dörtgen ⊂ paralelkenar',f7,
  tahta('köşegenler nasıl?',('paralelkenar','ortalar'),('dikdörtgen','ortalar, eşit'),('eşkenar dörtgen','ortalar, dik'),sek=o71),
  tahta('ikizkenar yamuk',('taban açıları eşit: 70°',''),('180° − 70° = 110°',''),sek=o72),
  'İçteki şekil dıştakinin bütün özelliklerini taşır.','Her kare dikdörtgendir ama her dikdörtgen kare değildir.',
  sira(('Köşegenleri hem dik hem eşit olup birbirini ortalayan dörtgen?','Kare'),('İkizkenar yamukta x kaç derece?','115°'),('Eşkenar dörtgende x kaç derece?','130°'),
-  sekiller=('',sk(ym,[((22,59),'65°'),((45,13),'x')]),sk(es_,[((22,45),'50°'),((70,76),'x')]))))
+  sekiller=('',sekil_(yam_(150,85,32.5*math.tan(math.radians(65))),'ABCD',acilar=[(0,'65°'),(3,'x')],esitler=[(0,3,1),(1,2,1)]),sekil_(E50,'ABCD',acilar=[(0,'50°'),(1,'x')],esitler=[(0,1,1),(1,2,1),(2,3,1),(3,0,1)]))))
 # 8
 assert 12*5==60 and 10*14/2==70 and (6+10)/2*5==40
-pk_=[(0,60),(130,60),(160,0),(30,0)];de=[(0,40),(80,75),(160,40),(80,5)];ya=[(0,60),(150,60),(115,0),(25,0)]
+pk_=[(0,60),(130,60),(160,0),(30,0)];E14=[(0,40),(56,80),(112,40),(56,0)];ya=[(0,60),(150,60),(115,0),(25,0)]
 Sy('Dörtgende Açı ve Alan','Paralelkenar: a·h &nbsp;•&nbsp; dikdörtgen: a·b &nbsp;•&nbsp; eşkenar dörtgen: d₁·d₂/2 &nbsp;•&nbsp; yamuk: (a + c)·h/2',f8,
  tahta('paralelkenar, x = ?',('x + x + 50° = 180°','komşu açılar'),('65° ve 115°',''),sek=o81),
  tahta('eşkenar: d₁ = 30, d₂ = 16',('√(8² + 15²) = 17','kenar'),('çevre 68',''),('alan 240',''),sek=o82),
  'Paralelkenardan bir dik üçgen kesip öbür yana ekleyince tabanı a, yüksekliği h olan dikdörtgen çıkar.','Paralelkenarın alanında yan kenar değil, yükseklik kullanılır.',
  sira(('Alan kaç?','60'),('Eşkenar dörtgenin alanı kaç?','70'),('Yamuğun alanı kaç?','40'),
-  sekiller=(sk(pk_,[((65,72),'12'),((42,30),'5')],ln((30,0),(30,60),YR,1.6,'4 3')),sk(de,[((50,31),'10'),((92,58),'14')],ln(de[0],de[2],XR,1.6)+ln(de[1],de[3],YR,1.6)),
-   sk(ya,[((70,-8),'6'),((75,72),'10'),((35,30),'5')],ln((25,0),(25,60),YR,1.6,'4 3')))))
+  sekiller=(sekil_(par_(144,60/math.sin(math.radians(63)),63),'ABCD',kenarlar=[(0,1,'12')],parca=[yuks(par_(144,60/math.sin(math.radians(63)),63),'5',YR,14)]),sekil_(E14,ek=ln(E14[0],E14[2],XR,1.6)+ln(E14[1],E14[3],YR,1.6)+da((56,40),E14[2],E14[3],7),esitler=[(0,1,1),(1,2,1),(2,3,1),(3,0,1)],parca=[olcu(E14[0],E14[2],'14',50,XR),olcu(E14[1],E14[3],'10',-67,YR)]),
+   sekil_(yam_(130,78,65,20),'ABCD',kenarlar=[(2,3,'6'),(0,1,'10')],parca=[yuks(yam_(130,78,65,20),'5',YR,14)]))))
 CSS+='.tbl{border-collapse:collapse;font-size:13px}.pg.ilk .sekil.buyuk svg{max-height:135px}.tbl td{border:1px solid #b9c0e6;padding:4px 14px;text-align:center}'
 for i in (0,6):TY[i]=TY[i].replace('class="sekil"','class="sekil buyuk"',1)
 yaz_(os.path.join(D0,'konu-ozeti.html'),11,'Temel Matematik','11-sinif-temel-matematik-1-donem-2-yazili','Doğru orantı • Ters orantı • b/x grafiği • Kesişim ve eşitsizlik • En az / en çok • Dörtgenler • Açı ve alan',TY)

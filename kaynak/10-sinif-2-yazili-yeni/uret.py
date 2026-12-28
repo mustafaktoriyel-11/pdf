@@ -3,6 +3,7 @@ import os,math
 D0=os.path.dirname(os.path.abspath(__file__))
 exec(open(os.path.join(D0,'sekiller.py'),encoding='utf-8').read())
 exec(open(os.path.join(D0,'../9-sinif-2-yazili-yeni/duzen.py'),encoding='utf-8').read())
+exec(open(os.path.join(D0,'../yazili-akis/olcu.py'),encoding='utf-8').read())
 P=[]
 def S(*a):P.append(sayfa_(len(P)+1,*a))
 bs=lambda n:sum(1 for d in range(1,n+1) if n%d==0)
@@ -31,14 +32,16 @@ S('Fonksiyon Olma Şartı','A’daki her elemandan tam bir ok çıkar. Grafikte 
  'Bir girdinin iki farklı çıktısı olsaydı f(a) tek bir sayı olmazdı.','İki girdinin aynı çıktıya gitmesi yasak değildir.',
  sira(('Fonksiyon mu?','Evet'),('Fonksiyon mu?','Hayır'),('Görüntü kümesi nedir?','{1, 2}'),
   sekiller=(ok('abc','12',((0,0),(1,0),(2,1))),ok('abc','12',((0,0),(1,1))),ok('abc','123',((0,0),(1,1),(2,1))))))
-def gk(f,a,b,kir=()):
-    g=KD(-3,3,-2,4.4,22,14);return g.svg(g.taban()+g.ciz(f,a,b,YR,2.8,'',kir))
+def gk(f,a,b,kir=(),uc=()):
+    g=KD(-3,3,-2 if not uc else -1.3,4.6,22,14 if not uc else 16)
+    ek=''.join(g.kes(x,y,x,0)+g.kes(x,y,0,y)+g.yaz(x,0,sayiyaz(x),XR,0,11,12)+g.yaz(0,y,sayiyaz(y),YR,-9,0,12) for x,y in uc if x and y)+''.join(g.nk(x,y) for x,y in uc)
+    return g.svg(g.taban()+g.ciz(f,a,b,YR,2.8,'',kir)+ek)
 S('Bire Bir ve Örten','Bire bir: farklı girdiler farklı çıktı verir. Örten: B’de açıkta eleman kalmaz.',f5,
  tahta('f(x) = x⁴ bire bir mi?',('f(−1) = f(1) = 1','aynı çıktı'),('bire bir değil',''),sek=o51),
  tahta('f örten ise B = ?',('görüntü = [−1, 3]','grafikten oku'),('B = [−1, 3]',''),sek=o52),
  'Yatay doğru grafiği iki kez keserse iki farklı x aynı değeri vermiştir.','Bire bir için dikey değil, yatay doğruyla bakılır.',
  sira(('Bire bir mi?','Hayır'),('Bire bir mi?','Evet'),('Görüntü kümesi nedir?','[0, 4]'),
-  sekiller=(gk(lambda x:x*x,-2,2),gk(lambda x:x+1,-2.5,2.5),gk(lambda x:x*x,0,2))))
+  sekiller=(gk(lambda x:x*x,-2,2),gk(lambda x:x+1,-2.5,2.5),gk(lambda x:x*x,0,2,(),((0,0),(2,4))))))
 S('Tek ve Çift Fonksiyon','Çift: f(−x) = f(x), y eksenine göre simetrik. &nbsp;Tek: f(−x) = −f(x), orijine göre simetrik.',f6,
  tahta('f(x) = x⁵ − x',('f(−x) = −x⁵ + x','x yerine −x'),('= −f(x)',''),('tek','')),
  tahta('f(x) = x⁴ − 3',('f(−x) = x⁴ − 3','x yerine −x'),('= f(x)',''),('çift','')),
@@ -46,7 +49,7 @@ S('Tek ve Çift Fonksiyon','Çift: f(−x) = f(x), y eksenine göre simetrik. &n
  sira(('f(x) = x³ + 2x tek mi, çift mi?','tek'),('f çift ve f(3) = 7 ise f(−3) = ?','7'),('f tek ve f(2) = 5 ise f(−2) + f(0) = ?','−5')))
 Rs=parca([(-3,0),(-1,3),(2,-1),(4,2)])
 g=KD(-4,5,-2,4,22,17)
-sg=g.svg(g.taban()+g.ciz(Rs,-3,4,YR,2.8,'',(-1,2))+''.join(g.nk(*p) for p in((-3,0),(-1,3),(2,-1),(4,2)))+''.join(g.yaz(x,0,sayiyaz(x),XR,0,12,11) for x in(-3,-1,2,4))+''.join(g.yaz(0,y,sayiyaz(y),YR,-10,0,11) for y in(-1,2,3))+g.kes(-1,0,-1,3)+g.kes(2,0,2,-1)+g.kes(4,0,4,2)+g.kes(0,3,-1,3)+g.kes(0,-1,2,-1)+g.kes(0,2,4,2))
+sg=g.svg(g.taban()+g.ciz(Rs,-3,4,YR,2.8,'',(-1,2))+''.join(g.nk(*p) for p in((-3,0),(-1,3),(2,-1),(4,2)))+''.join(g.yaz(x,0,sayiyaz(x),XR,0,-11 if x==2 else 12,11) for x in(-3,-1,2,4))+g.kes(-1,0,-1,3)+g.kes(2,0,2,-1)+g.kes(4,0,4,2)+g.kes(0,3,-1,3)+g.kes(0,-1,2,-1)+g.kes(0,2,4,2)+''.join(g.yaz(0,y,sayiyaz(y),YR,11 if y>0 else -9,0 if y>0 else 5,11) for y in(-1,2,3)))
 S('Grafikten Okuma','Tanım x ekseninden, görüntü y ekseninden okunur. Boş nokta dâhil değildir.',f7,
  tahta('f(x) = 2 kaç çözüm?',('y = 2 doğrusunu çiz',''),('x = −2; 1,5; 3','3 çözüm'),sek=o71),
  tahta('hangi aralıkta sabit?',('2 ≤ t ≤ 5','yükseklik 40 m'),('bire bir değil','düz kısım var'),sek=o72),
@@ -54,7 +57,7 @@ S('Grafikten Okuma','Tanım x ekseninden, görüntü y ekseninden okunur. Boş n
  sira(('Görüntü kümesi?','[−1, 3]'),('Hangi aralıkta azalan?','[−1, 2]'),('En büyük değer kaç?','3'),sek=f'<div class="sekil">{sg}</div>'))
 def alan_(a,h,ea,eh):
     T=[(a*.35,-h),(0,0),(a,0)]
-    return kutuk(T,cok(T,'none',K,2.4)+ln(T[0],(T[0][0],0),YR,2,'5 3')+et(a/2,14,ea,XR,13)+et(T[0][0]+6,-h*.4,eh,YR,13,'start'),12,12,8,22)
+    return kutuk(T,cok(T,'none',K,2.4)+ln(T[0],(T[0][0],0),YR,2,'5 3')+da((T[0][0],0),T[0],T[2],8)+et(a/2,14,ea,XR,13)+et(T[0][0]+6,-h*.4,eh,YR,13,'start'),12,12,8,22)
 T=[(52,-70),(0,0),(150,0)];Dd=(90,0)
 bd=kutuk(T,cok(T,'none',K,2.4)+ln(T[0],Dd,K,2)+kose(T,'ABC',11)+et(90,13,'D',K,12)+et(45,13,'2k',CV,12)+et(120,13,'3k',XR,12),14,14,16,20)
 assert 10*6/2==30 and 2*35/10==7 and 45*2/5==18
@@ -66,12 +69,15 @@ S('Üçgende Alan',f'Alan = {fr("taban · yükseklik",2)} &nbsp;•&nbsp; Yükse
 def us(b,c,d,eb,ec,ea,u):
     a=math.sqrt(b*b+c*c-2*b*c*math.cos(math.radians(d)));T=tri(c,b,a,u,0,0);A,B,C=T;G=mer(T)
     return kutuk(T,cok(T,'none',K,2.4)+kose(T,'ABC',11)+yay(A,B,C,14,CV)+aciyaz(A,B,C,f'{d}°',28,CV,12)+kenar(A,B,G,ec,K,11,12)+kenar(A,C,G,eb,K,11,12)+kenar(B,C,G,ea,XR,12,13),22,22,16,22)
+def us2(b,c,d,eb,ec,ea):
+    k=17;T=[(0,0),(c*k,0),(b*k*math.cos(math.radians(d)),-b*k*math.sin(math.radians(d)))]
+    return sekil_(T,'ABC',acilar=[(0,f'{d}°')],kenarlar=[(0,1,ec),(0,2,eb)]+([(1,2,ea,XR)] if ea else []),dolgu='none')
 assert abs(.5*6*8*.5-12)<1e-9 and 9+64-24==49 and abs(9+64-2*3*8*.5-49)<1e-9
 S('Sinüs, Kosinüs ve Alan',f'a² = b² + c² − 2bc·cos A &nbsp;•&nbsp; Alan = {fr(1,2)}bc·sin A &nbsp;•&nbsp; {fr("a","sin A")} = {fr("b","sin B")} = {fr("c","sin C")}',f9,
  tahta('b = ?',(f'{fr(8,"sin 45°")} = {fr("b","sin 30°")}','sinüs teoremi'),('b = 4√2',''),sek=o91),
  tahta('a = ? Alan = ?',('a² = 49 + 64 + 56','cos 120° = −1/2'),('a = 13',''),('Alan = 14√3','½·7·8·√3/2'),sek=o92),
  'Kosinüs teoremi Pisagor’un dik olmayan açı için düzeltilmiş hâlidir.','cos 120° = +1/2 değil, −1/2’dir.',
- sira(('Alan kaç?','12'),('a kaç?','7'),('sin A = 1/2, sin B = 1/4 ve a = 10 ise b = ?','5'),sekiller=(us(6,8,30,'6','8','',14),us(3,8,60,'3','8','a',14),'')))
+ sira(('Alan kaç?','12'),('a kaç?','7'),('sin A = 1/2, sin B = 1/4 ve a = 10 ise b = ?','5'),sekiller=(us2(6,8,30,'6','8',''),us2(3,8,60,'3','8','a'),'')))
 def tb(r):
     return '<table class="tbl">'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in s)+'</tr>' for s in r)+'</table>'
 assert 18/60==.3 and 10/40==.25

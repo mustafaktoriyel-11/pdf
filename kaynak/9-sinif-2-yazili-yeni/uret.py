@@ -21,15 +21,14 @@ def ucgen(a,b,c,ea,eb,ec,u=130):
     "kenar uzunlukları a=BC, b=CA, c=AB; etiketler"
     T=tri(c,b,a,u/max(a,b,c),0,0);A,B,C=T;G=mer(T)
     return kutuk(T,cok(T,'none',K,2.4)+kose(T,'ABC')+kenar(A,B,G,ec,K,11,13)+kenar(A,C,G,eb,K,11,13)+kenar(B,C,G,ea,XR,12,14),24,24,20,22)
-def acili(A_,B_,eA,eB,eC,u=115):
-    T=aciT(A_,B_,180-A_-B_,u);A,B,C=T
-    o=cok(T,'none',K,2.4)+kose(T,'ABC')
-    for v,p,q,e in((A,B,C,eA),(B,A,C,eB),(C,A,B,eC)):
-        if e:o+=yay(v,p,q,15,XR)+aciyaz(v,p,q,e,31,CV,12)
-    return kutuk(T,o,20,20,20,20)
-def disaci(A_,B_,eA,eB,eD):
-    T,Dk,o=dis(A_,B_,115,eA,eB,eD,21,12,.45,dB=19)
-    return kutuk([*T,Dk],o,20,20,20,22)
+exec(open(os.path.join(D0,'../yazili-akis/olcu.py'),encoding='utf-8').read())
+def acili(A_,B_,eA,eB,eC,u=118):
+    return sekil_(aciT(A_,B_,180-A_-B_,u),'ABC',acilar=[(0,eA),(1,eB),(2,eC)],dolgu='none')
+def disaci(A_,B_,eA,eB,eD,ikiz=False):
+    "ABC üçgeni, [BC'nin C ötesinde D; C'deki dış açı"
+    T=aciT(A_,B_,180-A_-B_,112);A,B,C=T;D=(C[0]+58,C[1]);assert abs(derece(C,A,D)-(A_+B_))<1e-6
+    return sekil_(T,'AB',acilar=[(0,eA,XR),(1,eB,YR)],dolgu='none',ek=ln(C,D,K,2,'5 3'),esitler=[(0,1,1,.72),(0,2,1,.72)] if ikiz else (),
+                  parca=[aci(C,A,D,eD,CV,14),(et(C[0],C[1]+12,'C',K,13),(C[0],C[1]+12,10,11)),(et(D[0]+9,D[1],'D',K,13),(D[0]+9,D[1],10,11))])
 P=[]
 # 1
 assert [v for v in range(-20,21) if -3<=v<4]==list(range(-3,4))
@@ -62,7 +61,7 @@ P.append(sayfa_(4,'Doğrusal Fonksiyon',f'f(x) = ax + b &nbsp;•&nbsp; a = {fr(
 g=KD(-3.4,5.4,-1,5,24,18)
 h=lambda x:2-x if x<=2 else x-2
 assert h(-2)==4 and h(0)==2 and h(4)==2 and h(2)==0
-o=g.taban()+g.ciz(h,-2,4,K,3,'',(2,))+g.nk(-2,4)+g.nk(4,2)+g.nk(2,0)+g.yaz(-2,0,'−2',XR,0,12,11)+g.yaz(2,0,'2',XR,0,12,11)+g.yaz(4,0,'4',XR,0,12,11)+g.yaz(0,4,'4',YR,10,0,11)+g.yaz(0,2,'2',YR,10,-4,11)+g.kes(-2,0,-2,4)+g.kes(4,0,4,2)+g.kes(-2,4,0,4)+g.kes(0,2,4,2)
+o=g.taban()+g.ciz(h,-2,4,K,3,'',(2,))+g.nk(-2,4)+g.nk(4,2)+g.nk(2,0)+g.yaz(-2,0,'−2',XR,0,12,11)+g.yaz(2,0,'2',XR,0,12,11)+g.yaz(4,0,'4',XR,0,12,11)+g.yaz(0,4,'4',YR,10,0,11)+g.yaz(0,2,'2',YR,-9,7,11)+g.kes(-2,0,-2,4)+g.kes(4,0,4,2)+g.kes(-2,4,0,4)+g.kes(0,2,4,2)
 sg=g.svg(o)
 P.append(sayfa_(5,'Tanım ve Görüntü Kümesi','Grafiği x eksenine düşür: tanım kümesi. y eksenine düşür: görüntü kümesi.',f5,
  tahta('f: [1, 6] → ℝ, f(x) = −x + 5',('f(1) = 4','sol uç'),('f(6) = −1','sağ uç'),('görüntü = [−1, 4]','küçükten büyüğe')),
@@ -103,7 +102,7 @@ P.append(sayfa_(10,'Üçgende Açılar','İç açılar toplamı 180° &nbsp;•&
  tahta('dış açı kaç?',('35° + 70°','uzak iki açı'),('= 105°',''),sek=o101),
  tahta('ikizkenar, tepe açısı 100°',('180° − 100° = 80°','kalan iki açı'),('80° / 2 = 40°','eşit açılar'),sek=o102),
  'İç açı hem 180° − (α + β) hem de 180° − dış açıdır; öyleyse dış açı α + β olur.','Dış açı yanındaki iç açıya eşit değildir; ikisinin toplamı 180°’dir.',
- sira(('Dış açı kaç derece?','105°'),('B açısı kaç derece?','75°'),('|AB| = |AC|. Tabandaki dış açı kaç derece?','110°'),sekiller=(disaci(40,65,'40°','65°','?'),disaci(45,75,'45°','?','120°'),disaci(40,70,'40°','','?')))))
+ sira(('Dış açı kaç derece?','105°'),('B açısı kaç derece?','75°'),('|AB| = |AC|. Tabandaki dış açı kaç derece?','110°'),sekiller=(disaci(40,65,'40°','65°','?'),disaci(45,75,'45°','?','120°'),disaci(40,70,'40°','','?',True)))))
 
 CSS=CSS_OZET+'''
 .pg{height:962px;display:flex;flex-direction:column;break-before:page;border:1px solid var(--kenar);border-radius:12px;overflow:hidden}
